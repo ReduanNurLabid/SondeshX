@@ -1,57 +1,283 @@
 {
-  "updated_at": "2026-11-28T16:00:44.354039",
-  "total_stories": 5,
+  "updated_at": "2026-11-28T17:00:46.883120",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "61cc49a5-e8ca-5301-99df-075b06723b74",
+      "story_id": "08f2180f-f8d1-5925-899a-2e9c44356877",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "tech_innovation",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Hatirjheel",
+        "#Dhaka",
+        "#Bangladesh"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/28/hatijheel_laptop.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-28T15:35:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.1768,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/shots-fired-another-hatirjheel-internet-office-police-initially-suspect-bid-dominance",
+          "title": "Shots fired at another Hatirjheel internet office; police initially suspect bid for dominance",
+          "snippet": "Shots fired at another Hatirjheel internet office; police initially suspect bid for dominance"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/crime/426020/gunmen-open-fire-at-another-internet-provider%E2%80%99s",
+          "title": "Gunmen open fire at another internet provider’s office in Hatirjheel",
+          "snippet": "Gunmen open fire at another internet provider’s office in Hatirjheel"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/capital/xsrs8eo11f",
+          "title": "হাতিরঝিলে মুখোশ পরে অফিসে ঢুকে গুলি চালাল দুর্বৃত্তরা",
+          "snippet": "হাতিরঝিলে মুখোশ পরে অফিসে ঢুকে গুলি চালাল দুর্বৃত্তরা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজধানীর হাতিরঝিলে ইন্টারনেট সেবা প্রতিষ্ঠানে গুলি চালিয়েছে দুর্বৃত্তরা",
+        "title_en": "Gunmen open fire at another internet provider office in Hatirjheel",
+        "summary_bn": "রাজধানীর হাতিরঝিল এলাকার রামপুরা অংশে ডিএল নেটওয়ার্ক সার্ভিসের অফিসে গুলি চালিয়েছে দুর্বৃত্তরা।",
+        "summary_en": "Unidentified people opened fire at the DL Network Service office in the Rampura part of Hatirjheel.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-28T15:35:00+00:00",
+        "lead_bn": "রাজধানীর হাতিরঝিল এলাকার রামপুরা অংশে ডিএল নেটওয়ার্ক সার্ভিসের অফিসে গুলি চালিয়েছে দুর্বৃত্তরা।",
+        "lead_en": "Unidentified people opened fire at the DL Network Service office in the Rampura part of Hatirjheel.",
+        "bullets_bn": [
+          "ঘটনাটি ঘটে ২৮ নভেম্বর সন্ধ্যা ৭টা ৪৫ মিনিটে।",
+          "গুলিটি একটি ল্যাপটপে এবং পরে দেওয়ালে লাগে, তবে কেউ আহত হয়নি।",
+          "এলাকায় আধিপত্য বিস্তারের চেষ্টার অংশ হিসেবে এই গুলি চালানো হতে পারে বলে প্রাথমিকভাবে সন্দেহ করছে পুলিশ।"
+        ],
+        "bullets_en": [
+          "The incident took place on 28 November at around 7:45pm.",
+          "The bullet hit a laptop and then a wall, and no one was injured.",
+          "Police initially suspected the shooting was part of a bid to establish control in the area."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এর আগে ১৫ নভেম্বর সন্ধ্যায় হাতিরঝিলের ওয়াপদা রোডের স্পিড স্টার ইন্টারনেট অ্যান্ড টেকনোলজি অফিসে ঢুকে দুই কর্মীকে গুলি করেছিল দুর্বৃত্তরা।",
+        "details_en": "Earlier, on the evening of 15 November, unidentified people entered the office of Speed Star Internet and Technology on Wapda Road in Hatirjheel and shot two employees.",
+        "hook_bn": "হাতিরঝিলে ইন্টারনেট অফিসে গুলি",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-28T17:01:38.130342+00:00"
+      }
+    },
+    {
+      "story_id": "3d4cc217-cc52-5f0b-a8bd-0a214b88dd9a",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-28%2Fy3zwxdrb%2Fsylhet1.jpg?rect=0%2C385%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-11-28T16:04:16+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 4.9756,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/gnrm8i8iob",
+          "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক এমপি হাবিবুরের সিলেটের বাড়িতে ভাঙচুর–অগ্নিসংযোগ",
+          "snippet": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক এমপি হাবিবুরের সিলেটের বাড়িতে ভাঙচুর–অগ্নিসংযোগ"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/fugitive-forces-plotting-destabilise-bangladesh-abroad-nitai-roy-chowdhury-1616806",
+          "title": "Fugitive forces plotting to destabilise Bangladesh from abroad: Nitai Roy Chowdhury",
+          "snippet": "Fugitive forces plotting to destabilise Bangladesh from abroad: Nitai Roy Chowdhury"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/sylhet/983891/%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A7%9F%E0%A6%A6%E0%A7%87%E0%A6%B0",
+          "title": "আ.লীগের সাবেক এমপির বাড়িতে অগ্নিসংযোগ, স্থানীয়দের ধাওয়া খেয়ে পালালো হামলাকারীরা",
+          "snippet": "আ.লীগের সাবেক এমপির বাড়িতে অগ্নিসংযোগ, স্থানীয়দের ধাওয়া খেয়ে পালালো হামলাকারীরা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সিলেটে নিষিদ্ধ আওয়ামী লীগ নেতার বাড়িতে ভাঙচুর ও অগ্নিসংযোগ",
+        "title_en": "Vandalism and arson at banned Awami League leader's Sylhet home",
+        "summary_bn": "সিলেটের দক্ষিণ সুরমা উপজেলায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সংসদ সদস্য হাবিবুর রহমান হাবিবের বাড়িতে ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে।",
+        "summary_en": "Vandalism and arson occurred at the house of Habibur Rahman Habib, a former member of parliament and banned Awami League leader, in Sylhet's South Surma upazila.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-28T16:04:16+00:00",
+        "lead_bn": "সিলেটের দক্ষিণ সুরমা উপজেলায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সংসদ সদস্য হাবিবুর রহমান হাবিবের বাড়িতে ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে।",
+        "lead_en": "Vandalism and arson occurred at the house of Habibur Rahman Habib, a former member of parliament and banned Awami League leader, in Sylhet's South Surma upazila.",
+        "bullets_bn": [
+          "হামলার সময় বাড়িতে আগুন দিতে আসা ব্যক্তিদের সঙ্গে গ্রামের কিছু বাসিন্দার পাল্টাপাল্টি ধাওয়ার ঘটনা ঘটে।",
+          "সিলেট মহানগর পুলিশের অতিরিক্ত উপকমিশনার মো. আফজাল হোসেন বলেন, সাবেক এমপি হাবিবুর রহমানের বাড়িতে আগুন দেওয়ার ঘটনা ঘটেনি।",
+          "হামলাকারীদের ফেলে যাওয়া কয়েকটি মোটরসাইকেলে আগুন ধরিয়ে দেওয়া হয়।"
+        ],
+        "bullets_en": [
+          "A clash and chase occurred between the people who came to set fire to the house and some village residents.",
+          "Sylhet Metropolitan Police Additional Deputy Commissioner Md. Afzal Hossain stated that no fire was set at former MP Habibur Rahman's house.",
+          "Several motorcycles left behind by the attackers were set on fire."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সিলেট-৩ আসনের বিএনপির সংসদ সদস্য এম এ মালিকের বাড়িতে পেট্রলবোমা নিক্ষেপের ঘটনার জেরে হাবিবুর রহমানের বাড়িতে অগ্নিসংযোগের ঘটনা ঘটে থাকতে পারে বলে স্থানীয় সূত্র জানিয়েছে। তবে পুলিশের ভাষ্য অনুযায়ী, বর্তমান এমপির বাড়িতে পেট্রলবোমার প্রতিবাদের মিছিলে হামলার জেরে পাল্টাপাল্টি ধাওয়া হয় এবং সাবেক এমপির বাড়িতে আগুন দেওয়ার ঘটনা ঘটেনি।",
+        "details_en": "Local sources indicated that the arson at Habibur Rahman's house might have stemmed from a petrol bomb attack on BNP MP M A Malik's house in the Sylhet-3 constituency. However, according to police, a clash erupted following an attack on a protest procession over the petrol bomb, and no fire was set at the former MP's house.",
+        "hook_bn": "সিলেটে সাবেক এমপির বাড়িতে ভাঙচুর",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-28T17:01:38.130342+00:00"
+      }
+    },
+    {
+      "story_id": "1e8d0107-49c2-595d-8da4-0c92c0ffbf21",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#AmirKhosruMahmoodChowdhury",
+        "#FinanceMinistry",
+        "#BangladeshEconomy",
+        "#Inflation"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Finance%20minister%20event%20Nov%2028.jpeg",
+      "image_caption": null,
+      "published_at": "2026-11-28T14:32:54+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.2479,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/govt-separate-tax-policy-collection-within-3-months-finance-minister-4335211",
+          "title": "Govt to separate tax policy, collection within 3 months: finance minister",
+          "snippet": "Govt to separate tax policy, collection within 3 months: finance minister"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কর নীতি ও কর সংগ্রহ পৃথক করার সময়সীমা ঘোষণা অর্থমন্ত্রীর",
+        "title_en": "Govt to separate tax policy and collection within 3 months, says finance minister",
+        "summary_bn": "অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী জানিয়েছেন, সরকার কর নীতি প্রণয়ন ও কর সংগ্রহ পৃথক করার জন্য ২ থেকে ৩ মাসের সময়সীমা নির্ধারণ করেছে।",
+        "summary_en": "The government has set a deadline of 2-3 months to complete the separation of tax policy formulation from tax collection, Finance Minister Amir Khosru Mahmud Chowdhury said.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-28T14:32:54+00:00",
+        "lead_bn": "অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী জানিয়েছেন, সরকার কর নীতি প্রণয়ন ও কর সংগ্রহ পৃথক করার জন্য ২ থেকে ৩ মাসের সময়সীমা নির্ধারণ করেছে।",
+        "lead_en": "The government has set a deadline of 2-3 months to complete the separation of tax policy formulation from tax collection, Finance Minister Amir Khosru Mahmud Chowdhury said.",
+        "bullets_bn": [
+          "বাংলাদেশ কোনো ঋণখেলাপি হয়নি এবং অতীতের ঋণের বোঝা ও ব্যয় বৃদ্ধির পরও প্রতিটি কিস্তি সময়মতো পরিশোধ করছে বলে জানান অর্থমন্ত্রী।",
+          "জনসাধারণকে প্রকৃত ঋণের পরিমাণ ও মাথাপিছু ঋণ জানানোর জন্য ঋণ ব্যবস্থাপনা বিভাগ আলাদা করা হচ্ছে।",
+          "মূল্যস্ফীতি আরও ২ থেকে ৩ শতাংশ পয়েন্ট কমিয়ে প্রায় ৬ শতাংশে নামিয়ে আনার লক্ষ্য রয়েছে সরকারের।"
+        ],
+        "bullets_en": [
+          "Bangladesh has not defaulted and is repaying every loan instalment on time despite past debt and rising costs, the minister said.",
+          "The debt management department is being separated so citizens can learn actual debt figures and per capita debt.",
+          "The government aims to bring inflation down by a further 2 to 3 percentage points to nearly 6 percent."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ঢাকাট একটি সেমিনারে বক্তব্য দেওয়ার সময় অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী জানান, মূলধন বাজার আরও স্বচ্ছ ও বাজারমুখী করতে অনলাইন ও রিয়েল-টাইম কার্যক্রম এবং সরলীকৃত প্রক্রিয়া চালুর কাজ চলছে। এছাড়া সরকার মূল্যস্ফীতি কমানোর পাশাপাশি নবায়নযোগ্য জ্বালানি, অভ্যন্তরীণ সম্পদ হিসেবে কয়লা এবং বড় অবকাঠামো প্রকল্পে বেসরকারি বিনিয়োগ উৎসাহিত করছে। অক্টোবর মাসে সার্বিক মূল্যস্ফীতি ছিল ৮ দশমিক ২৭ শতাংশ এবং খাদ্য মূল্যস্ফীতি ছিল ৬ দশমিক ৪০ শতাংশ।",
+        "details_en": "Speaking at a seminar in Dhaka, Finance Minister Amir Khosru Mahmud Chowdhury said work is underway to make the capital market transparent and market-oriented through online operations. The government is also encouraging private investment in renewable energy, coal, and major infrastructure. Overall inflation was 8.27 percent in October, while food inflation stood at 6.40 percent.",
+        "hook_bn": "মূল্যস্ফীতি নামবে প্রায় ছয় শতাংশে",
+        "kicker_bn": "অর্থনীতি",
+        "share_value": false,
+        "question_bn": "মূল্যস্ফীতি নিয়ন্ত্রণে সরকারের এই পদক্ষেপে সাধারণ মানুষের জীবনযাত্রায় কতটা স্বস্তি আসবে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-28T17:01:38.130342+00:00"
+      }
+    },
+    {
+      "story_id": "68f94765-37f7-5d30-b8ea-8f2ef8f1ca2a",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
         "governance_law"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#AnwarIbrahim",
-        "#Malaysia",
-        "#Bangladesh"
+        "#Albania",
+        "#Tirana",
+        "#EdiRama"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Malaysia-PM-Anwar-Ibrahim-final.jpg",
+      "image_url": "https://static.dw.com/image/80086841_6.jpg",
       "image_caption": null,
-      "published_at": "2026-11-28T15:00:16+00:00",
+      "published_at": "2026-11-28T16:34:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.6641,
+      "importance_score": 6.0,
+      "rank_score": 3.5067,
       "sources": [
         {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/malaysia-pm-postpones-planned-dhaka-visit-4335231",
-          "title": "Malaysia PM postpones planned Dhaka visit",
-          "snippet": "Malaysia PM postpones planned Dhaka visit"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf",
+          "title": "Albania: Clashes erupt at anti-government protest in Tirana",
+          "snippet": "Albania: Clashes erupt at anti-government protest in Tirana"
         },
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426019/malaysian-prime-minister-s-dhaka-visit-postponed",
-          "title": "Malaysian prime minister's Dhaka visit postponed",
-          "snippet": "Malaysian prime minister's Dhaka visit postponed"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+          "title": "Albania police, protesters clash as thousands rally against the government",
+          "snippet": "Albania police, protesters clash as thousands rally against the government"
         },
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/foreign-policy/malaysian-pm-postpones-planned-visit-bangladesh-thailand-1616896",
-          "title": "Malaysian PM postpones planned visit to Bangladesh, Thailand",
-          "snippet": "Malaysian PM postpones planned visit to Bangladesh, Thailand"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/malaysian-pm-postpones-visit-to-bangladesh-thailand",
-          "title": "Malaysian PM postpones visit to Bangladesh, Thailand",
-          "snippet": "Malaysian PM postpones visit to Bangladesh, Thailand"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1184761",
+          "title": "শিক্ষার্থীদের বিক্ষোভে উত্তাল আলবেনিয়া, পুলিশের সঙ্গে সংঘর্ষ",
+          "snippet": "শিক্ষার্থীদের বিক্ষোভে উত্তাল আলবেনিয়া, পুলিশের সঙ্গে সংঘর্ষ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মালয়েশিয়ার প্রধানমন্ত্রীর ঢাকা সফর স্থগিত",
-        "title_en": "Malaysian PM postpones planned Dhaka visit",
-        "summary_bn": "মালয়েশিয়ার অভ্যন্তরীণ রাজনৈতিক পরিস্থিতির কারণে বাংলাদেশের নির্ধারিত সফর স্থগিত করেছেন দেশটির প্রধানমন্ত্রী আনোয়ার ইব্রাহিম।",
-        "summary_en": "Malaysian Prime Minister Anwar Ibrahim has postponed his official visit to Bangladesh due to internal political situation.",
+        "title_bn": "আলবেনিয়ায় সরকারবিরোধী বিক্ষোভে পুলিশের সঙ্গে সংঘর্ষ",
+        "title_en": "Clashes erupt at anti-government protest in Tirana",
+        "summary_bn": "প্রধানমন্ত্রী এদি রামার পদত্যাগের দাবিতে আলবেনিয়ার রাজধানী তিরানায় হাজার হাজার মানুষের সরকারবিরোধী বিক্ষোভে পুলিশ ও বিক্ষোভকারীদের মধ্যে সংঘর্ষ হয়েছে।",
+        "summary_en": "Clashes broke out between police and protesters in Albania's capital, Tirana, as thousands demanded the resignation of Prime Minister Edi Rama.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -59,330 +285,35 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-28T15:00:16+00:00",
-        "lead_bn": "মালয়েশিয়ার অভ্যন্তরীণ রাজনৈতিক পরিস্থিতির কারণে বাংলাদেশের নির্ধারিত সফর স্থগিত করেছেন দেশটির প্রধানমন্ত্রী আনোয়ার ইব্রাহিম।",
-        "lead_en": "Malaysian Prime Minister Anwar Ibrahim has postponed his official visit to Bangladesh due to internal political situation.",
+        "published_at": "2026-11-28T16:34:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী এদি রামার পদত্যাগের দাবিতে আলবেনিয়ার রাজধানী তিরানায় হাজার হাজার মানুষের সরকারবিরোধী বিক্ষোভে পুলিশ ও বিক্ষোভকারীদের মধ্যে সংঘর্ষ হয়েছে।",
+        "lead_en": "Clashes broke out between police and protesters in Albania's capital, Tirana, as thousands demanded the resignation of Prime Minister Edi Rama.",
         "bullets_bn": [
-          "আগামী ৭ ও ৮ ডিসেম্বর দুই দিনের সফরে ঢাকায় আসার কথা ছিল তার।",
-          "বাংলাদেশ সফরের পর থাইল্যান্ড যাওয়ার পরিকল্পনাও স্থগিত করেছেন তিনি।",
-          "সরকারি উচ্চপদস্থ কর্মকর্তারা গণমাধ্যমকে এই তথ্য জানিয়েছেন।"
+          "বিক্ষোভকারীরা সরকারি ভবনে পাথর ও পেট্রল বোমা নিক্ষেপ করলে পুলিশ কাঁদানে গ্যাস, জলকামান ও রাবার বুলেট ছোড়ে।",
+          "যুক্তরাজ্য থেকে আসা বিক্ষোভকারী আরিয়ান ল্লেশি জানান, মানুষ অনেক দিন ধরে ভুগছে এবং বর্তমান দলগুলো প্রতিনিধিত্ব করছে না।",
+          "এই বিক্ষোভ আলবেনিয়ার স্বাধীনতা ঘোষণার ১১৪তম বার্ষিকীর দিনে অনুষ্ঠিত হয়।"
         ],
         "bullets_en": [
-          "He was scheduled to arrive in Dhaka on December 7 for a two-day visit.",
-          "Anwar has also postponed his scheduled visit to Thailand.",
-          "Government high officials informed media about the postponement."
+          "Police responded with tear gas, water cannons and rubber bullets after protesters attacked government buildings with stones and petrol bombs.",
+          "Arian Lleshi, who traveled from the United Kingdom, stated that people have been suffering for far too long and parties no longer represent them.",
+          "The rally coincided with the 114th anniversary of the country's declaration of independence."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নির্ধারিত সফরে প্রধানমন্ত্রী তারেক রহমানের সঙ্গে দ্বিপক্ষীয় বৈঠক হওয়ার কথা ছিল। এতে migrant worker recruitment and welfare, trade, investment, energy, and defence cooperation নিয়ে আলোচনার কথা ছিল। এর আগে প্রধানমন্ত্রীর কার্যালয় থেকে ২২ নভেম্বর একটি প্রজ্ঞাপন জারি করে সফরের তারিখ নিশ্চিত করা হয়েছিল। জুনে আনোয়ার ইব্রাহিমের আমন্ত্রণে মালয়েশিয়া সফর করেছিলেন তারেক রহমান। এছাড়া গত বছরের ৪ অক্টোবর ঢাকা সফর করেছিলেন আনোয়ার ইব্রাহিম।",
-        "details_en": "Anwar was scheduled to hold bilateral talks with Prime Minister Tarique Rahman on migrant worker recruitment and welfare, trade, investment, energy, and defence cooperation. A gazette notification issued by the Prime Minister's Office on November 22 confirmed the visit dates. Tarique visited Malaysia in June at Anwar's invitation, and Anwar last visited Dhaka on October 4, 2024.",
-        "hook_bn": "মালয়েশিয়ার প্রধানমন্ত্রীর ঢাকা সফর স্থগিত",
+        "details_bn": "প্রধানমন্ত্রী এদি রামার পদত্যাগের দাবিতে আলবেনিয়ায় এটি সর্বশেষ সরকারবিরোধী বিক্ষোভ। দেশটির কমিউনিজমের পতনের পর থেকে আধিপত্য বিস্তারকারী রাজনৈতিক দলগুলো আর জনগণের প্রতিনিধিত্ব করছে না বলে বিক্ষোভকারীরা মন্তব্য করেন।",
+        "details_en": "The protests are the latest in a long series of antigovernment demonstrations demanding the resignation of Prime Minister Edi Rama. Participants stated that political parties dominating the country since the fall of communism no longer represent the population.",
+        "hook_bn": "বিক্ষোভকারীদের ওপর কাঁদানে গ্যাস ও জলকামান",
         "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 5,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-28T16:01:32.136533+00:00"
-      }
-    },
-    {
-      "story_id": "0b4ef45f-b08d-5b1d-b0d4-95d164a604f2",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#ElectionCommission",
-        "#UnionParishad"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aG9sZCUyMHBvbGl0aWNhbCUyMGRpYWxvZ3VlJTIwZW5zdXJlJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk1ODgxNjc5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-11-28T15:24:37+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7711,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426015/ec-to-hold-dialogue-with-55-political-parties-to",
-          "title": "EC to hold dialogue with 55 political parties to ensure fair UP polls",
-          "snippet": "EC to hold dialogue with 55 political parties to ensure fair UP polls"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/ec-hold-dialogue-55-political-parties-ensure-fair-polls-1616876",
-          "title": "EC to hold three-day dialogue with 55 political parties from Sunday",
-          "snippet": "EC to hold three-day dialogue with 55 political parties from Sunday"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইউনিয়ন পরিষদ নির্বাচন অবাধ করতে রাজনৈতিক দলগুলোর সঙ্গে সংলাপ করবে ইসি।",
-        "title_en": "EC to hold political dialogue to ensure fair Union Parishad elections.",
-        "summary_bn": "নির্বাচন কমিশন অবাধ, সুষ্ঠু ও গ্রহণযোগ্য ইউনিয়ন পরিষদ নির্বাচন নিশ্চিত করতে ৫৫টি রাজনৈতিক দলের সঙ্গে সংলাপের সিদ্ধান্ত নিয়েছে।",
-        "summary_en": "The Election Commission has decided to hold a dialogue with 55 political parties to ensure free, fair and acceptable Union Parishad elections.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-28T15:24:37+00:00",
-        "lead_bn": "নির্বাচন কমিশন অবাধ, সুষ্ঠু ও গ্রহণযোগ্য ইউনিয়ন পরিষদ নির্বাচন নিশ্চিত করতে ৫৫টি রাজনৈতিক দলের সঙ্গে সংলাপের সিদ্ধান্ত নিয়েছে।",
-        "lead_en": "The Election Commission has decided to hold a dialogue with 55 political parties to ensure free, fair and acceptable Union Parishad elections.",
-        "bullets_bn": [
-          "নির্বাচন কমিশন ৫৫টি রাজনৈতিক দলের অংশগ্রহণে তিন দিনব্যাপী এই সংলাপের আয়োজন করবে।",
-          "আলোচনার মূল উদ্দেশ্য হলো অবাধ, সুষ্ঠু ও গ্রহণযোগ্য ইউনিয়ন পরিষদ নির্বাচন নিশ্চিত করতে রাজনৈতিক দলগুলোর সহযোগিতা চাওয়া।",
-          "তফসিল অনুযায়ী, ২৯ নভেম্বর ১৮টি দলের সঙ্গে, ৩০ নভেম্বর ১৯টি দল এবং ১ ডিসেম্বর আরও ১৮টি দলের সঙ্গে সংলাপ হবে।"
-        ],
-        "bullets_en": [
-          "The Election Commission will hold this three-day dialogue with the participation of 55 political parties.",
-          "The main objective of the discussions is to seek political parties cooperation in ensuring free, fair and acceptable elections.",
-          "According to the schedule, talks will be held with 18 parties on 29 November, 19 on 30 November and another 18 on 1 December."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "৫৫ রাজনৈতিক দলের সঙ্গে ইসি সংলাপ",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": true,
-        "question_bn": "ইউনিয়ন পরিষদ নির্বাচনে রাজনৈতিক দলগুলোর এই সংলাপ কতটা ভূমিকা রাখবে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-28T16:01:32.136533+00:00"
-      }
-    },
-    {
-      "story_id": "97e0fa4d-50dc-5598-beb4-5848841f05c2",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Naogaon",
-        "#Raninagar",
-        "#CrudeBombs"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1779348417183-5dfebb24e324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y3J1ZGUlMjBib21icyUyMHJlY292ZXJlZCUyMGJ1c2hlcyUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NTg4MTY4MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-11-28T14:40:05+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.6128,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426009/10-crude-bombs-recovered-from-bushes-in-naogaon",
-          "title": "10 crude bombs recovered from bushes in Naogaon",
-          "snippet": "10 crude bombs recovered from bushes in Naogaon"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/crime/10-crude-bombs-recovered-bushes-naogaon-1616846",
-          "title": "10 crude bombs recovered from bushes in Naogaon",
-          "snippet": "10 crude bombs recovered from bushes in Naogaon"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নওগাঁয় ঝোপ থেকে ১০টি ককটেল উদ্ধার করেছে এসআরবি দল",
-        "title_en": "10 crude bombs recovered from bushes in Naogaon",
-        "summary_bn": "নওগাঁর রানীনগরে রাস্তার পাশের ঝোপ থেকে লাল টেপে মোড়ানো ১০টি ককটেল উদ্ধার করেছে এসআরবি দল।",
-        "summary_en": "The SRB team recovered 10 crude bombs wrapped in red tape from bushes beside the road in Raninagar, Naogaon.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-28T14:40:05+00:00",
-        "lead_bn": "নওগাঁর রানীনগরে রাস্তার পাশের ঝোপ থেকে লাল টেপে মোড়ানো ১০টি ককটেল উদ্ধার করেছে এসআরবি দল।",
-        "lead_en": "The SRB team recovered 10 crude bombs wrapped in red tape from bushes beside the road in Raninagar, Naogaon.",
-        "bullets_bn": [
-          "অভিযানের সময় রাস্তার পাশের ঝোপ থেকে বোমাগুলো উদ্ধার করা হয়।",
-          "উদ্ধার করা বোমাগুলো লাল টেপে মোড়ানো ছিল।",
-          "বোমাগুলো সক্রিয় কি না তা পরীক্ষা করতে একটি বিশেষায়িত দল কাজ করবে।"
-        ],
-        "bullets_en": [
-          "During the operation, the team recovered the bombs from bushes beside the road.",
-          "The recovered bombs were wrapped in red tape.",
-          "A specialised team will examine whether the bombs are live."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "নওগাঁয় ঝোপ থেকে ১০ ককটেল উদ্ধার",
-        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-28T16:01:32.136533+00:00"
-      }
-    },
-    {
-      "story_id": "65c3f10b-367f-5695-bde0-bfc55f96bb37",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#SMEFoundation",
-        "#NationalSMEProductFair",
-        "#AbdunNaserKhan"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/28/sme_products_fair.jpg",
-      "image_caption": null,
-      "published_at": "2026-11-28T15:05:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6111,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/13th-national-sme-product-fair-records-tk1419cr-sales-tk2043cr-orders-1616871",
-          "title": "13th National SME Product Fair records Tk14.19cr in sales, Tk20.43cr in orders",
-          "snippet": "13th National SME Product Fair records Tk14.19cr in sales, Tk20.43cr in orders"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/economy/news/1184756",
-          "title": "এসএমই মেলায় সাতদিনে ১৪ কোটি ১৯ লাখ টাকা বিক্রি",
-          "snippet": "এসএমই মেলায় সাতদিনে ১৪ কোটি ১৯ লাখ টাকা বিক্রি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "১৩তম জাতীয় এসএমই পণ্যমেলায় ১৪.১৯ কোটি টাকা বিক্রি হয়েছে",
-        "title_en": "13th National SME Product Fair records Tk14.19cr in sales",
-        "summary_bn": "১৩তম জাতীয় এসএমই পণ্যমেলায় অংশগ্রহণকারী উদ্যোক্তারা ১৪ কোটি ১৯ লাখ টাকার পণ্য বিক্রি করেছেন এবং ২০ কোটি ৪৩ লাখ টাকার ক্রয়াদেশ পেয়েছেন।",
-        "summary_en": "Entrepreneurs participating in the 13th National SME Product Fair recorded sales worth around Tk14.19 crore and received purchase orders worth Tk20.43 crore.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-28T15:05:00+00:00",
-        "lead_bn": "১৩তম জাতীয় এসএমই পণ্যমেলায় অংশগ্রহণকারী উদ্যোক্তারা ১৪ কোটি ১৯ লাখ টাকার পণ্য বিক্রি করেছেন এবং ২০ কোটি ৪৩ লাখ টাকার ক্রয়াদেশ পেয়েছেন।",
-        "lead_en": "Entrepreneurs participating in the 13th National SME Product Fair recorded sales worth around Tk14.19 crore and received purchase orders worth Tk20.43 crore.",
-        "bullets_bn": [
-          "শিল্প সচিব আব্দুন নাসের খান রাজধানীর আগারগাঁওয়ে বাংলাদেশ-চীন মৈত্রী সম্মেলন কেন্দ্রে সমাপনী অনুষ্ঠানে এই তথ্য প্রকাশ করেন।",
-          "অংশগ্রহণকারী উদ্যোক্তারা মোট ২০ কোটি ৪২ লাখ ৭১ হাজার ৫৪৪ টাকার ক্রয়াদেশ পেয়েছেন।",
-          "এসএমই ফাউন্ডেশনের চেয়ারম্যান ও ব্যবস্থাপনা পরিচালক শামীম আহমেদ সমাপনী অনুষ্ঠানে সভাপতিত্ব করেন।"
-        ],
-        "bullets_en": [
-          "Industries Secretary Abdun Naser Khan disclosed the figures at the closing ceremony at the Bangladesh-China Friendship Conference Centre in Agargaon.",
-          "Participating entrepreneurs received purchase orders worth a total of Tk20,42,71,544.",
-          "The closing ceremony was chaired by SME Foundation Chairman and Managing Director Shamim Ahmed."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মেলাটি দেশের বিভিন্ন প্রান্তের ক্ষুদ্র ও মাঝারি উদ্যোক্তাদের একত্রিত করে, যা তাদের পণ্য প্রদর্শন ও বিক্রির সুযোগ করে দেয়। এ ধরনের আয়োজন উদ্যোক্তাদের বাজার সম্প্রসারণ, নতুন ক্রেতাদের সাথে সংযোগ স্থাপন এবং ব্যবসায়িক নেটওয়ার্ক বিকাশে সহায়তা করে।",
-        "details_en": "The fair brought together small and medium-sized entrepreneurs from different parts of the country, giving them an opportunity to display and sell their products. Such events help entrepreneurs expand their markets, connect with new buyers and develop business networks.",
-        "hook_bn": "এসএমই মেলায় ১৪ কোটি ১৯ লাখ টাকা বিক্রি",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-28T16:01:32.136533+00:00"
-      }
-    },
-    {
-      "story_id": "b1c21a15-1da8-5e0e-85ad-af058efc5916",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#ICAB",
-        "#BSRM",
-        "#BSEC"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/ICAB%20award.jpeg",
-      "image_caption": null,
-      "published_at": "2026-11-28T14:07:58+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.4716,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/icab-honours-35-entities-reporting-excellence-4335206",
-          "title": "ICAB honours 35 entities for reporting excellence",
-          "snippet": "ICAB honours 35 entities for reporting excellence"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/industry/q8uwq5o4pq",
-          "title": "আইসিএবির পুরস্কার পেল ৩৫ প্রতিষ্ঠান, সেরাদের সেরা বিএসআরএম স্টিলস",
-          "snippet": "আইসিএবির পুরস্কার পেল ৩৫ প্রতিষ্ঠান, সেরাদের সেরা বিএসআরএম স্টিলস"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "আইসিএবির বার্ষিক প্রতিবেদন পুরস্কার পেল ৩৫ প্রতিষ্ঠান",
-        "title_en": "ICAB honours 35 entities for reporting excellence.",
-        "summary_bn": "দ্য ইনস্টিটিউট অব চার্টার্ড অ্যাকাউন্ট্যান্টস অব বাংলাদেশ ২৫তম অ্যানুয়াল রিপোর্ট অ্যাওয়ার্ড ২০২৫ অনুষ্ঠানে ৩৫টি প্রতিষ্ঠানকে স্বীকৃতি দিয়েছে।",
-        "summary_en": "The Institute of Chartered Accountants of Bangladesh recognised 35 organisations at its 25th Annual Report Award 2025.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-28T14:07:58+00:00",
-        "lead_bn": "দ্য ইনস্টিটিউট অব চার্টার্ড অ্যাকাউন্ট্যান্টস অব বাংলাদেশ ২৫তম অ্যানুয়াল রিপোর্ট অ্যাওয়ার্ড ২০২৫ অনুষ্ঠানে ৩৫টি প্রতিষ্ঠানকে স্বীকৃতি দিয়েছে।",
-        "lead_en": "The Institute of Chartered Accountants of Bangladesh recognised 35 organisations at its 25th Annual Report Award 2025.",
-        "bullets_bn": [
-          "বিএসআরএম স্টিলস লিমিটেড অনুষ্ঠানে সার্বিক বিজয়ী হিসেবে স্বীকৃতি লাভ করেছে।",
-          "অনুষ্ঠানে বক্তব্য দেন অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী ও বিএসইসি চেয়ারম্যান মাসুদ খান।",
-          "ম্যানুফ্যাকচারিং বিভাগে বিএসআরএম স্টিলস গোল্ড এবং ওয়ালটন হাই-টেক ইন্ডাস্ট্রিজ সিলভার জিতেছে।"
-        ],
-        "bullets_en": [
-          "BSRM Steels Limited emerged as the overall winner of the recognition.",
-          "Finance Minister Amir Khosru Mahmud Chowdhury and BSEC Chairman Masud Khan spoke at the event.",
-          "In the manufacturing category, BSRM Steels secured Gold and Walton Hi-Tech Industries won Silver."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ঢাকার র‍্যাডিসন ব্লু ওয়াটার গার্ডেন হোটেলে এই পুরস্কার বিতরণী অনুষ্ঠান আয়োজিত হয়। অনুষ্ঠানে বিএসইসি চেয়ারম্যান মাসুদ খান মূলধন বাজার উন্নয়নে বিশ্বাসযোগ্য আর্থিক প্রতিবেদনের গুরুত্বের ওপর জোর দেন এবং অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী পেশাদার হিসাববিদদের আত্মনিয়ন্ত্রণ জোরদার করার আহ্বান জানান।",
-        "details_en": "The awards ceremony was held at Radisson Blu Water Garden Hotel, with Finance Minister Amir Khosru Mahmud Chowdhury, BSEC Chairman Masud Khan and ICAB President Sabbir Ahmed present.",
-        "hook_bn": "আইসিএবির পুরস্কার পেল ৩৫ প্রতিষ্ঠান",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "স্বচ্ছ আর্থিক প্রতিবেদন নিশ্চিত করতে করপোরেট প্রতিষ্ঠানগুলোর কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 3,
       "trending": false,
       "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-28T16:01:32.136533+00:00"
+        "checked_at": "2026-11-28T17:01:38.130342+00:00"
       }
     }
   ]
