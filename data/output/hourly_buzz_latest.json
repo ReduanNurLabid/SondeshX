@@ -1,80 +1,464 @@
 {
-  "updated_at": "2026-11-29T17:00:42.462965",
-  "total_stories": 1,
+  "updated_at": "2026-11-29T18:00:43.355465",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "1fe28a02-88f7-5765-a9ff-aa2208f53071",
+      "story_id": "9c401951-f7ec-5193-b13c-15b5e9593402",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cmVtaXR0YW5jZSUyMHJlYWNoZXMlMjBiaWxsaW9uJTIwZG9sbGFycyUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTU5NzUyOTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-29T16:00:51+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.363,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1185157",
+          "title": "নভেম্বরের ২৮ দিনে রেমিট্যান্স এলো ২৭০ কোটি ডলার",
+          "snippet": "নভেম্বরের ২৮ দিনে রেমিট্যান্স এলো ২৭০ কোটি ডলার"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নভেম্বরের ২৮ দিনে রেমিট্যান্স এলো ২৭০ কোটি ডলার।",
+        "title_en": "Remittance reaches 270 billion dollars in 28 days of November.",
+        "summary_bn": "চলতি নভেম্বর মাসের চার সপ্তাহে বা ২৮ দিনে দেশে ২৬৯ কোটি ৯০ লাখ মার্কিন ডলারের রেমিট্যান্স পাঠিয়েছেন প্রবাসী বাংলাদেশিরা।",
+        "summary_en": "Expatriate Bangladeshis sent 2.699 billion US dollars in remittance to the country in the four weeks of November.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T16:00:51+00:00",
+        "lead_bn": "চলতি নভেম্বর মাসের চার সপ্তাহে বা ২৮ দিনে দেশে ২৬৯ কোটি ৯০ লাখ মার্কিন ডলারের রেমিট্যান্স পাঠিয়েছেন প্রবাসী বাংলাদেশিরা।",
+        "lead_en": "Expatriate Bangladeshis sent 2.699 billion US dollars in remittance to the country in the four weeks of November.",
+        "bullets_bn": [
+          "নভেম্বরের চার সপ্তাহে দেশে ২৬৯ কোটি ৯০ লাখ ডলার রেমিট্যান্স এসেছে।",
+          "প্রবাসী বাংলাদেশিরা চলতি মাসের ২৮ দিনে এই অর্থ পাঠিয়েছেন।",
+          "রেমিট্যান্সের এই পরিমাণ প্রায় ২.৭০ বিলিয়ন ডলার।"
+        ],
+        "bullets_en": [
+          "The country received 2.699 billion dollars in remittance in four weeks of November.",
+          "Expatriate Bangladeshis sent this money in the 28 days of the current month.",
+          "This amount of remittance is approximately 2.70 billion dollars."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "নভেম্বরের ২৮ দিনে এলো ২৭০ কোটি ডলার",
+        "kicker_bn": "রেমিট্যান্স",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T18:01:53.133390+00:00"
+      }
+    },
+    {
+      "story_id": "98d3c3c0-af3d-53e0-8866-910e13fb67dc",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "climate_environment",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#OrangeBond",
+        "#BSEC",
+        "#SajidaFoundation",
+        "#DhakaStockExchange"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1722871513349-45c61ed6aa5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGVjb25vbXklMjBiYW5nbGFkZXNofGVufDF8MHx8fDE3OTU4NjM2OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-29T18:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.2193,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/economy/news/first-orange-bond-raises-tk-127cr-empower-women-4336131",
+          "title": "First orange bond raises Tk 127cr to empower women",
+          "snippet": "First orange bond raises Tk 127cr to empower women"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/stocks/bangladesh-moves-main-board-thematic-bond-trading-1617831",
+          "title": "Bangladesh moves to main-board thematic bond trading",
+          "snippet": "Bangladesh moves to main-board thematic bond trading"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/market/dumm6uk40t",
+          "title": "দেশের পুঁজিবাজারে প্রথম অরেঞ্জ বন্ডের যাত্রা শুরু, সুবিধা কারা পাবেন, কী কাজে লাগবে এই অর্থ",
+          "snippet": "দেশের পুঁজিবাজারে প্রথম অরেঞ্জ বন্ডের যাত্রা শুরু, সুবিধা কারা পাবেন, কী কাজে লাগবে এই অর্থ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দেশের প্রথম অরেঞ্জ বন্ড থেকে ১২৭ কোটি টাকা সংগৃহীত হয়েছে",
+        "title_en": "First orange bond raises Tk 127cr to empower women",
+        "summary_bn": "নারীর অর্থনৈতিক ক্ষমতায়ন ও সমতা অর্জনে বাংলাদেশের প্রথম অরেঞ্জ বন্ড থেকে ৬৭ জন বিনিয়োগকারীর মাধ্যমে ১২৭ কোটি টাকা তোলা হয়েছে।",
+        "summary_en": "Bangladesh’s first-ever orange bond has raised Tk 127 crore from 67 investors for gender-focused investment.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "climate_environment",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T18:00:00+00:00",
+        "lead_bn": "নারীর অর্থনৈতিক ক্ষমতায়ন ও সমতা অর্জনে বাংলাদেশের প্রথম অরেঞ্জ বন্ড থেকে ৬৭ জন বিনিয়োগকারীর মাধ্যমে ১২৭ কোটি টাকা তোলা হয়েছে।",
+        "lead_en": "Bangladesh’s first-ever orange bond has raised Tk 127 crore from 67 investors for gender-focused investment.",
+        "bullets_bn": [
+          "সাজেদা অরেঞ্জ জিরো-কুপন বন্ডটি ১০ শতাংশ ডিসকাউন্ট হারে এক, দুই ও তিন বছর মেয়াদে ইস্যু করা হয়।",
+          "বন্ডটির অনুমোদিত অভিহিত মূল্য ১৫৮ দশমিক ৫০ কোটি টাকা এবং এর সাবস্ক্রিপশন সমাপনী অনুষ্ঠান ঢাকা স্টক এক্সচেঞ্জে অনুষ্ঠিত হয়।",
+          "বিএসইসি চেয়ারম্যান মাসুদ খান এই ইস্যুটিকে একটি ঐতিহাসিক মাইলফলক হিসেবে বর্ণনা করেছেন।"
+        ],
+        "bullets_en": [
+          "The Sajida Orange Zero-Coupon Bond was issued at a 10 percent discount rate with maturities of one, two and three years.",
+          "It has an approved face value of Tk 158.50 crore and its subscription closing ceremony was held at the Dhaka Stock Exchange.",
+          "BSEC Chairman Masud Khan described the issuance as a historic milestone during the subscription closing ceremony."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "জিরো-কুপন বন্ড হলো এমন একটি ঋণ সিকিউরিটি যা এর মেয়াদের মধ্যে কোনো নিয়মিত সুদ দেয় না। এর পরিবর্তে বিনিয়োগকারীরা অভিহিত মূল্যের চেয়ে ছাড়ে বন্ড কেনেন এবং মেয়াদপূর্তিতে পুরো অভিহিত মূল্য ফেরত পান। ব্র্যাক ইপিএল ইনভেস্টমেন্টস লিমিটেড, ডিএসই, সাজদা ফাউন্ডেশন এবং ইমপ্যাক্ট ইনভেস্টমেন্ট এক্সচেঞ্জ যৌথভাবে অনুষ্ঠানটি আয়োজন করে।",
+        "details_en": "A zero-coupon bond is a debt security that pays no periodic interest during its life. Instead, investors buy it at a discount below its face value and receive the full-face value when it matures. BRAC EPL Investments Ltd, DSE, Sajida Foundation and Impact Investment Exchange jointly organised the event.",
+        "hook_bn": "প্রথম অরেঞ্জ বন্ড থেকে ১২৭ কোটি টাকা সংগৃহীত",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T18:01:53.133390+00:00"
+      }
+    },
+    {
+      "story_id": "34ab2883-8862-51a8-971a-2ba14d1b8b31",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://media.channelionline.com/2026/11/shibli26.jpg?w=1200",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2025-04-21%2Fip86dsgz%2Frumorscanne_2.jpg?rect=0%2C42%2C664%2C349&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-11-29T16:32:49+00:00",
+      "published_at": "2026-11-29T17:32:41+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6816,
+      "importance_score": 6.25,
+      "rank_score": 3.7997,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/shilpakala-director-shibly/",
-          "title": "শিল্পকলার মহাপরিচালক হলেন লতিফুল ইসলাম শিবলী",
-          "snippet": "শিল্পকলার মহাপরিচালক হলেন লতিফুল ইসলাম শিবলী"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/crime/sajz4te5is",
+          "title": "মোহাম্মদপুরে পেট্রলবোমাসহ কার্যক্রম নিষিদ্ধ যুবলীগের নেতা গ্রেপ্তার",
+          "snippet": "মোহাম্মদপুরে পেট্রলবোমাসহ কার্যক্রম নিষিদ্ধ যুবলীগের নেতা গ্রেপ্তার"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/entertainment/news/1185161",
-          "title": "শিল্পকলা একাডেমির নতুন মহাপরিচালক লতিফুল ইসলাম শিবলী",
-          "snippet": "শিল্পকলা একাডেমির নতুন মহাপরিচালক লতিফুল ইসলাম শিবলী"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/uncategorized/post-1227389/",
+          "title": "পেট্রলবোমাসহ নিষিদ্ধ যুবলীগ নেতা গ্রেফতার",
+          "snippet": "পেট্রলবোমাসহ নিষিদ্ধ যুবলীগ নেতা গ্রেফতার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শিল্পকলা একাডেমির নতুন মহাপরিচালক হলেন লতিফুল ইসলাম শিবলী",
-        "title_en": "Latiful Islam Shibli becomes Shilpakala Academy director general",
-        "summary_bn": "নাট্যকার, লেখক ও গীতিকার মো. লতিফুল ইসলাম শিবলী বাংলাদেশ শিল্পকলা একাডেমির নতুন মহাপরিচালক হিসেবে নিয়োগ পেয়েছেন।",
-        "summary_en": "Playwright, writer and lyricist Md. Latiful Islam Shibli has been appointed as the new director general of Bangladesh Shilpakala Academy.",
+        "title_bn": "মোহাম্মদপুরে পেট্রলবোমাসহ নিষিদ্ধ যুবলীগ নেতা গ্রেপ্তার",
+        "title_en": "Proscribed Jubo League leader arrested with petrol bombs in Mohammadpur",
+        "summary_bn": "রাজধানীর মোহাম্মদপুরে দুটি অবিস্ফোরিত পেট্রলবোমাসহ মো. শাহীন নামের কার্যক্রম নিষিদ্ধ যুবলীগের এক নেতাকে গ্রেপ্তার করেছে পুলিশ।",
+        "summary_en": "Police arrested Md Shaheen, a leader of the banned Jubo League, with two unexploded petrol bombs in Mohammadpur.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T16:32:49+00:00",
-        "lead_bn": "নাট্যকার, লেখক ও গীতিকার মো. লতিফুল ইসলাম শিবলী বাংলাদেশ শিল্পকলা একাডেমির নতুন মহাপরিচালক হিসেবে নিয়োগ পেয়েছেন।",
-        "lead_en": "Playwright, writer and lyricist Md. Latiful Islam Shibli has been appointed as the new director general of Bangladesh Shilpakala Academy.",
+        "published_at": "2026-11-29T17:32:41+00:00",
+        "lead_bn": "রাজধানীর মোহাম্মদপুরে দুটি অবিস্ফোরিত পেট্রলবোমাসহ মো. শাহীন নামের কার্যক্রম নিষিদ্ধ যুবলীগের এক নেতাকে গ্রেপ্তার করেছে পুলিশ।",
+        "lead_en": "Police arrested Md Shaheen, a leader of the banned Jubo League, with two unexploded petrol bombs in Mohammadpur.",
         "bullets_bn": [
-          "সরকার তাকে এক বছরের জন্য চুক্তিভিত্তিক নিয়োগ দিয়েছে।",
-          "জনপ্রশাসন মন্ত্রণালয়ের চুক্তি ও বৈদেশিক নিয়োগ শাখা এ সংক্রান্ত প্রজ্ঞাপন জারি করেছে।",
-          "তিনি গ্রেড-১ পদমর্যাদায় এ দায়িত্ব পালন করবেন।"
+          "বছিলা তিন রাস্তার মোড় থেকে শাহীনকে গ্রেপ্তার করা হয়।",
+          "ঢাকা মহানগর পুলিশ জানায় যে নাশকতাকারীরা দুটি পেট্রলবোমার বিস্ফোরণ ঘটিয়ে পালানোর চেষ্টা করেন।",
+          "ঘটনার পর সন্ত্রাসবিরোধী আইন ও বিস্ফোরক আইনে মামলা হয়েছে।"
         ],
         "bullets_en": [
-          "The government has appointed him on a contractual basis for one year.",
-          "The Contract and Foreign Recruitment Branch of the Ministry of Public Administration issued a notification in this regard.",
-          "He will discharge this responsibility with the status of Grade-1."
+          "Shaheen was arrested from the Bosila three-way intersection.",
+          "Dhaka Metropolitan Police stated that saboteurs exploded two petrol bombs and tried to flee.",
+          "A case was filed under the Anti-Terrorism Act and Explosive Substances Act following the incident."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এর আগে এ পদে দায়িত্ব পালন করেছেন কবি রেজাউদ্দিন স্টালিন। জুলাই অভ্যুত্থানে আওয়ামী লীগ সরকারের পতনের পর অন্তর্বর্তী সরকারের সময়ে কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক করা হয়েছিল গীতিকবি লতিফুল ইসলাম শিবলীকে।",
-        "details_en": "Poet Rezauddin Stalin previously served in this post. After the fall of the Awami League government in the July uprising, lyricist Latiful Islam Shibli was made the executive director of Kabi Nazrul Institute during the interim government.",
-        "hook_bn": "শিল্পকলা একাডেমির নতুন মহাপরিচালক লতিফুল ইসলাম শিবলী",
+        "details_bn": "ঢাকা মহানগর পুলিশ এক সংবাদ বিজ্ঞপ্তিতে জানায়, বছিলা তিন রাস্তার মোড়ে নাশকতার উদ্দেশ্যে কার্যক্রম নিষিদ্ধ সংগঠনটির নেতা-কর্মীরা একত্র হচ্ছেন বলে গোপন সূত্রে মোহাম্মদপুর থানা-পুলিশ খবর পায়। পুলিশ পৌঁছালে নাশকতাকারীরা দুটি পেট্রলবোমার বিস্ফোরণ ঘটিয়ে পালানোর চেষ্টা করেন। পুলিশ ধাওয়া করে শাহীনকে দুটি অবিস্ফোরিত পেট্রলবোমাসহ গ্রেপ্তার করে এবং অজ্ঞাতনামা কয়েকজন পালিয়ে যান।",
+        "details_en": "Dhaka Metropolitan Police stated in a press release that Mohammadpur police station received a tip-off that leaders and activists of the banned organization were gathering for sabotage at the Bosila three-way intersection. When police arrived, saboteurs exploded two petrol bombs and tried to escape. Police chased and arrested Shaheen with two unexploded petrol bombs while several unidentified individuals fled.",
+        "hook_bn": "মোহাম্মদপুরে পেট্রলবোমাসহ নিষিদ্ধ যুবলীগ নেতা গ্রেপ্তার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T18:01:53.133390+00:00"
+      }
+    },
+    {
+      "story_id": "fb752090-e481-5706-8c02-861bb06ed6db",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Satkhira",
+        "#JamaatEIslami",
+        "#Debhata",
+        "#MobKilling"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/29/jamaat_leader.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-29T15:20:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.3441,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/satkhira-mob-killing-jamaat-leader-arrested-over-mans-death-1617821",
+          "title": "Satkhira mob killing: Jamaat leader arrested over man's death",
+          "snippet": "Satkhira mob killing: Jamaat leader arrested over man's death"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/satkhira-mob-killing-local-jamaat-leader-arrested-4336216",
+          "title": "Satkhira mob killing: Local Jamaat leader arrested",
+          "snippet": "Satkhira mob killing: Local Jamaat leader arrested"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাতক্ষীরায় গণপিটুনির মামলায় জামায়াত নেতা গ্রেপ্তার",
+        "title_en": "Jamaat leader arrested in Satkhira mob killing case",
+        "summary_bn": "পুলিশ সাতক্ষীরার দেবহাটা উপজেলায় ওয়াহিদুজ্জামান শামীম নামের এক ব্যক্তিকে পিটিয়ে হত্যার ঘটনায় জামায়াত-ই-ইসলামীর এক নেতাকে গ্রেপ্তার করেছে।",
+        "summary_en": "Police have arrested a Jamaat-e-Islami leader in connection with the mob killing of Wahiduzzaman Shamim in Debhata upazila of Satkhira.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T15:20:00+00:00",
+        "lead_bn": "পুলিশ সাতক্ষীরার দেবহাটা উপজেলায় ওয়াহিদুজ্জামান শামীম নামের এক ব্যক্তিকে পিটিয়ে হত্যার ঘটনায় জামায়াত-ই-ইসলামীর এক নেতাকে গ্রেপ্তার করেছে।",
+        "lead_en": "Police have arrested a Jamaat-e-Islami leader in connection with the mob killing of Wahiduzzaman Shamim in Debhata upazila of Satkhira.",
+        "bullets_bn": [
+          "গ্রেপ্তার হওয়া সাদেকিউল ইসলাম জামায়াতের কুলিয়া ইউনিয়ন শাখার সেক্রেটারি এবং কুলিয়া এলাকার বাসিন্দা।",
+          "নিহতের বড় ভাই আবদুল জলিল ১০ জনের নাম উল্লেখ করে এবং অজ্ঞাতনামা আরও ২০০ থেকে ২৫০ জনকে আসামি করে হত্যা মামলা দায়ের করেছেন।",
+          "তদন্তের সময় ভিডিও ফুটেজ দেখে সাদেকিউলকে আসামি হিসেবে শনাক্ত করা হয় এবং তাকে আদালতে পাঠানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "The arrested Sadekul Islam is the secretary of Jamaat's Kuliya union unit and a resident of the Kuliya area.",
+          "Shamim's elder brother Abdul Jalil filed a murder case naming 10 people and accusing another 200-250 unidentified individuals.",
+          "Sadekul was identified as an accused from video footage during the investigation and sent to court."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গত ১৩ অক্টোবর সন্ধ্যার আগে কুলিয়ার একটি চেম্বারে ওয়াহিদুজ্জামান শামীমকে ধর্ম অবমাননার অভিযোগ তুলে মারধর করা হয়। পুলিশ তাকে উদ্ধার করে দেবহাটা উপজেলা স্বাস্থ্য কমপ্লেক্সে ভর্তি করলে রাত ৯টার দিকে আরেকটি দল হাসপাতালে ঢুকে তাকে আবার হামলা চালায় এবং পরে তিনি মারা যান।",
+        "details_en": "On 13 October, before dusk, a group of people allegedly dragged Shamim out of a chamber in Kuliya and beat him over religious insult allegations. Police rescued and admitted him to Debhata Upazila Health Complex, where another crowd attacked him again around 9pm, and he later died.",
+        "hook_bn": "সাতক্ষীরায় গণপিটুনিতে ব্যক্তি হত্যায় জামায়াত নেতা গ্রেপ্তার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T18:01:53.133390+00:00"
+      }
+    },
+    {
+      "story_id": "bdc3197f-15d1-5ebd-a84e-6f7a54701f13",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Pabna",
+        "#RoadAccident",
+        "#Chatmohar"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Mathurapur-union.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-29T18:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.75,
+      "rank_score": 3.3018,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/two-killed-two-hurt-truck-hits-van-pabna-4336261",
+          "title": "Two killed, two hurt as truck hits van in Pabna",
+          "snippet": "Two killed, two hurt as truck hits van in Pabna"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1227395/",
+          "title": "জামালপুরে ট্রাক-মোটরসাইকেল সংঘর্ষে ৩ যুবক নিহত",
+          "snippet": "জামালপুরে ট্রাক-মোটরসাইকেল সংঘর্ষে ৩ যুবক নিহত"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823632/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A7%A9-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+          "title": "জামালপুরে ট্রাক-মোটরসাইকেল সংঘর্ষে ৩ যুবক নিহত",
+          "snippet": "জামালপুরে ট্রাক-মোটরসাইকেল সংঘর্ষে ৩ যুবক নিহত"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/3-dea-d-head-collis-ion-between-truck/",
+          "title": "ট্রাক-মোটরসাইকেলের মুখোমুখি সংঘর্ষে ৩ জনের মৃত্যু",
+          "snippet": "ট্রাক-মোটরসাইকেলের মুখোমুখি সংঘর্ষে ৩ জনের মৃত্যু"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পাবনা ও জামালপুরে সড়ক দুর্ঘটনায় পাঁচজন নিহত হয়েছেন।",
+        "title_en": "Five people were killed in road accidents in Pabna and Jamalpur.",
+        "summary_bn": "পাবনার চাটমোহর ও জামালপুরের ইসলামপুরে পৃথক সড়ক দুর্ঘটনায় পাঁচজন নিহত ও দুজন আহত হয়েছেন।",
+        "summary_en": "Five people were killed and two others were injured in separate road accidents in Pabna's Chatmohar and Jamalpur's Islampur.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T18:00:00+00:00",
+        "lead_bn": "পাবনার চাটমোহর ও জামালপুরের ইসলামপুরে পৃথক সড়ক দুর্ঘটনায় পাঁচজন নিহত ও দুজন আহত হয়েছেন।",
+        "lead_en": "Five people were killed and two others were injured in separate road accidents in Pabna's Chatmohar and Jamalpur's Islampur.",
+        "bullets_bn": [
+          "পাবনার চাটমোহর উপজেলার ভদ্রা বাইপাস মোড়ে বালুবাহী ট্রাকের ধাক্কায় ভ্যানচালক ও এক কৃষক নিহত হন।",
+          "চাটমোহরের দুর্ঘটনায় আহত দুজনকে পাবনা ও রাজশাহী মেডিকেল কলেজ হাসপাতালে চিকিৎসার জন্য নেওয়া হয়।",
+          "জামালপুরের ইসলামপুরে বেগুনবোঝাই ট্রাক ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে তিনজন নিহত হয়েছেন।"
+        ],
+        "bullets_en": [
+          "An auto-van driver and a farmer were killed when a sand-laden truck hit their vehicle at the Bhadra Bypass intersection in Chatmohar upazila, Pabna.",
+          "Two injured people from the Chatmohar accident were taken to Pabna and Rajshahi Medical College hospitals for treatment.",
+          "Three people were killed in a head-on collision between an eggplant-laden truck and a motorcycle in Islampur, Jamalpur."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "পাবনা ও জামালপুরে সড়ক দুর্ঘটনায় নিহত পাঁচ",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 4,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-29T17:02:02.258356+00:00"
+        "checked_at": "2026-11-29T18:01:53.133390+00:00"
+      }
+    },
+    {
+      "story_id": "61eda213-47ea-55ae-9cd5-0ab308e5f471",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Sports",
+        "#BangladeshCricket"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1740800793648-6709d8fcac6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMHdvbWVuJTIwZm9vdGJhbGwlMjB0ZWFtJTIwc3BvcnRzfGVufDF8MHx8fDE3OTU5NzUzMTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-29T16:00:42+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.205,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/football/1185156",
+          "title": "ফিফা প্রীতি ম্যাচ খেলতে সিঙ্গাপুরে মারিয়া-ঋতুপর্ণারা",
+          "snippet": "ফিফা প্রীতি ম্যাচ খেলতে সিঙ্গাপুরে মারিয়া-ঋতুপর্ণারা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ফিফা প্রীতি ম্যাচ খেলতে সিঙ্গাপুরে বাংলাদেশ নারী দল",
+        "title_en": "Bangladesh women football team in Singapore for FIFA friendlies",
+        "summary_bn": "দুটি ফিফা প্রীতি ম্যাচ খেলতে বাংলাদেশ জাতীয় নারী ফুটবল দল সিঙ্গাপুরে পৌঁছেছে।",
+        "summary_en": "The Bangladesh national women football team has arrived in Singapore to play two FIFA friendly matches.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T16:00:42+00:00",
+        "lead_bn": "দুটি ফিফা প্রীতি ম্যাচ খেলতে বাংলাদেশ জাতীয় নারী ফুটবল দল সিঙ্গাপুরে পৌঁছেছে।",
+        "lead_en": "The Bangladesh national women football team has arrived in Singapore to play two FIFA friendly matches.",
+        "bullets_bn": [
+          "বাংলাদেশ দল সিঙ্গাপুরে দুটি ফিফা প্রীতি ম্যাচ খেলবে।",
+          "স্বাগতিক সিঙ্গাপুরের বিপক্ষে মাঠে নামবেন মারিয়া মান্দা ও ঋতুপর্ণারা।",
+          "আগামী ১ ও ৫ ডিসেম্বর ম্যাচ দুটি অনুষ্ঠিত হবে।"
+        ],
+        "bullets_en": [
+          "The Bangladesh team will play two FIFA friendly matches in Singapore.",
+          "Maria Manda, Ritu Porna and others will take the field against hosts Singapore.",
+          "The matches will take place on December 1 and 5."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নতুন কোচের অধীনে এটি বাংলাদেশ জাতীয় নারী ফুটবল দলের প্রথম আন্তর্জাতিক ম্যাচ।",
+        "details_en": "This is the first international match for the Bangladesh national women football team under a new coach.",
+        "hook_bn": "সিঙ্গাপুরে মারিয়া-ঋতুপর্ণারা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T18:01:53.133390+00:00"
       }
     }
   ]
