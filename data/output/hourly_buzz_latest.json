@@ -1,9 +1,97 @@
 {
-  "updated_at": "2026-11-29T14:00:45.210876",
-  "total_stories": 5,
+  "updated_at": "2026-11-29T15:00:45.955699",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "f43cc07b-d4d5-5614-91a2-5cf440234205",
+      "story_id": "8c2f8d6d-a4d9-59bf-a9d2-7a4939c1be73",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#SolarPanel",
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1701921729931-28722c1b747e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMHNldHMlMjBvcGVuaW5nJTIwaG91cnMlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk1OTY0NDg3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-29T14:08:22+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.75,
+      "rank_score": 5.7075,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426105/new-opening-hours-set-for-shops-and-markets",
+          "title": "New opening hours set for shops and markets",
+          "snippet": "New opening hours set for shops and markets"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/9xcb2bi0f3",
+          "title": "সপ্তাহে তিন দিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে",
+          "snippet": "সপ্তাহে তিন দিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/markets-to-stay-open-until-10pm-3-days-a-week",
+          "title": "Markets to stay open until 10pm 3 days a week",
+          "snippet": "Markets to stay open until 10pm 3 days a week"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/new-decision-regarding-keeping-shopping-malls-shops-open/",
+          "title": "শপিং মল-দোকানপাট খোলা রাখার বিষয়ে নতুন সিদ্ধান্ত",
+          "snippet": "শপিং মল-দোকানপাট খোলা রাখার বিষয়ে নতুন সিদ্ধান্ত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দোকানপাট খোলা রাখার সময়সীমা নির্ধারণ করেছে সরকার",
+        "title_en": "Government sets new opening hours for shops and markets",
+        "summary_bn": "সপ্তাহে তিন দিন রাত ১০টা এবং বাকি তিন দিন রাত ৮টা পর্যন্ত দোকানপাট খোলা রাখা যাবে।",
+        "summary_en": "Markets will stay open until 10pm three days a week and until 8pm the remaining three days.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T14:08:22+00:00",
+        "lead_bn": "সপ্তাহে তিন দিন রাত ১০টা এবং বাকি তিন দিন রাত ৮টা পর্যন্ত দোকানপাট খোলা রাখা যাবে।",
+        "lead_en": "Markets will stay open until 10pm three days a week and until 8pm the remaining three days.",
+        "bullets_bn": [
+          "সপ্তাহে তিন দিন রাত ১০টা পর্যন্ত দোকানপাট ও বিপণিবিতান খোলা থাকবে।",
+          "বিদ্যুৎ, জ্বালানি ও খনিজসম্পদমন্ত্রী ইকবাল হাসান মাহমুদ টুকুর সঙ্গে বাংলাদেশ দোকান মালিক সমিতির বৈঠক হয়েছে।",
+          "মার্কেটে সৌরবিদ্যুৎ স্থাপনে ৫ শতাংশ সুদে ঋণ দেবে সরকার।"
+        ],
+        "bullets_en": [
+          "Shops and markets will stay open until 10pm three days a week.",
+          "A meeting was held between power, energy and mineral resources minister Iqbal Hasan Mahmud Tuku and Bangladesh Dokan Malik Samity.",
+          "The government will provide loans at 5% interest for installing solar panels in markets."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বিদ্যুৎ, জ্বালানি ও খনিজসম্পদমন্ত্রী ইকবাল হাসান মাহমুদ টুকুর সঙ্গে বাংলাদেশ দোকান মালিক সমিতির ২৯ নভেম্বর একটি বৈঠক অনুষ্ঠিত হয়। বৈঠকে শপিং মল, বিপণিবিতান ও দোকানপাট খোলা রাখার বিষয়ে নতুন এই সিদ্ধান্ত নেওয়া হয়।",
+        "details_en": "A meeting was held on November 29 between power, energy and mineral resources minister Iqbal Hasan Mahmud Tuku and Bangladesh Dokan Malik Samity. The new decision regarding opening hours of shopping malls, markets and shops was finalized in this meeting.",
+        "hook_bn": "সপ্তাহে তিন দিন রাত ১০টা পর্যন্ত দোকান খোলা",
+        "kicker_bn": "নতুন সিদ্ধান্ত",
+        "share_value": true,
+        "question_bn": "দোকানপাট খোলা রাখার নতুন এই সময়সীমা ব্যবসা-বাণিজ্যে কী প্রভাব ফেলবে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-11-29T15:01:55.875301+00:00"
+      }
+    },
+    {
+      "story_id": "7ea6f5a6-b8f2-5107-9550-3aa082deb5d2",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -13,276 +101,209 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk1OTYwOTI3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.channelionline.com/2026/11/poli.jpg?w=1200",
       "image_caption": null,
-      "published_at": "2026-11-29T13:50:46+00:00",
+      "published_at": "2026-11-29T14:06:37+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8483,
+      "importance_score": 7.25,
+      "rank_score": 4.9865,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/823612/%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A7%AA%E0%A7%AC%E0%A6%A4%E0%A6%AE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%87%E0%A6%9C%E0%A7%87%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6",
-          "title": "তিন বছর পর ৪৬তম বিসিএসের নিয়োগের গেজেট প্রকাশ, চূড়ান্ত নিয়োগ পেলেন ১৪১৬ জন",
-          "snippet": "তিন বছর পর ৪৬তম বিসিএসের নিয়োগের গেজেট প্রকাশ, চূড়ান্ত নিয়োগ পেলেন ১৪১৬ জন"
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/cru-de-bomb-bla-sts-120-locations-arson/",
+          "title": "২২ দিনে ১২০ স্থানে ককটেল বিস্ফোরণ, ১০৭ পরিবহনে অগ্নিসংযোগ",
+          "snippet": "২২ দিনে ১২০ স্থানে ককটেল বিস্ফোরণ, ১০৭ পরিবহনে অগ্নিসংযোগ"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/501802",
+          "title": "২২ দিনে সারাদেশে ১২০ স্থানে ককটেল বিস্ফোরণ, ১০৭ পরিবহনে আগুন",
+          "snippet": "২২ দিনে সারাদেশে ১২০ স্থানে ককটেল বিস্ফোরণ, ১০৭ পরিবহনে আগুন"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/law-and-crime/984101/%E0%A7%A8%E0%A7%A8-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A7%A7%E0%A7%A8%E0%A7%A6-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A7%A7%E0%A7%A6%E0%A7%AD-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87",
+          "title": "২২ দিনে ১২০ স্থানে ককটেল বিস্ফোরণ, ১০৭ পরিবহনে আগুন",
+          "snippet": "২২ দিনে ১২০ স্থানে ককটেল বিস্ফোরণ, ১০৭ পরিবহনে আগুন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "তিন বছর পর ৪৬তম বিসিএসের নিয়োগের গেজেট প্রকাশ",
-        "title_en": "Gazette notification published for 46th BCS appointments after three years",
-        "summary_bn": "দীর্ঘ অপেক্ষার অবসান ঘটিয়ে ৪৬তম বিসিএসের চূড়ান্ত নিয়োগের প্রজ্ঞাপন প্রকাশ করেছে জনপ্রশাসন মন্ত্রণালয়।",
-        "summary_en": "The Ministry of Public Administration has published the final appointment notification for the 46th BCS after a long wait.",
+        "title_bn": "দেশে ২২ দিনে ১২০ স্থানে ককটেল বিস্ফোরণ ও ১০৭ পরিবহনে অগ্নিসংযোগ",
+        "title_en": "Country sees 120 cocktail explosions and 107 vehicle arsons in 22 days",
+        "summary_bn": "পুলিশ সদর দফতর জানিয়েছে, গত ৭ নভেম্বর থেকে ২৮ নভেম্বর পর্যন্ত দেশের বিভিন্ন স্থানে ১২০টি ককটেল বিস্ফোরণ ও ১০৭টি পরিবহনে অগ্নিসংযোগের ঘটনা ঘটেছে।",
+        "summary_en": "Police headquarters said 120 cocktail explosions and 107 vehicle arsons occurred in various parts of the country from November 7 to November 28.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T13:50:46+00:00",
-        "lead_bn": "দীর্ঘ অপেক্ষার অবসান ঘটিয়ে ৪৬তম বিসিএসের চূড়ান্ত নিয়োগের প্রজ্ঞাপন প্রকাশ করেছে জনপ্রশাসন মন্ত্রণালয়।",
-        "lead_en": "The Ministry of Public Administration has published the final appointment notification for the 46th BCS after a long wait.",
+        "published_at": "2026-11-29T14:06:37+00:00",
+        "lead_bn": "পুলিশ সদর দফতর জানিয়েছে, গত ৭ নভেম্বর থেকে ২৮ নভেম্বর পর্যন্ত দেশের বিভিন্ন স্থানে ১২০টি ককটেল বিস্ফোরণ ও ১০৭টি পরিবহনে অগ্নিসংযোগের ঘটনা ঘটেছে।",
+        "lead_en": "Police headquarters said 120 cocktail explosions and 107 vehicle arsons occurred in various parts of the country from November 7 to November 28.",
         "bullets_bn": [
-          "রোববার বিকেলে মন্ত্রণালয়ের ওয়েবসাইটে এ সংক্রান্ত গেজেট প্রকাশ করা হয়।",
-          "নতুন এই প্রজ্ঞাপনের ফলে বাংলাদেশ সরকারি কর্ম কমিশনের সুপারিশপ্রাপ্ত ১ হাজার ৪১৬ জন প্রার্থীর নিয়োগের পথ এগিয়ে গেল।",
-          "গেজেটে নিয়োগ পাওয়া ব্যক্তিদের নির্ধারিত সময়ের মধ্যে সংশ্লিষ্ট কর্তৃপক্ষের কাছে যোগদানের প্রক্রিয়া শুরু হবে।"
+          "এ সময়ে পুলিশের চারটি স্থাপনা ও ২৮টি গাড়িতে অগ্নিসংযোগ ও ভাঙচুর করা হয়েছে।",
+          "পুলিশের তিনটি স্থাপনায় ককটেল বিস্ফোরণ ঘটানো হয়েছে এবং একটি গাড়ি ক্ষতিগ্রস্ত হয়েছে।",
+          "নাশকতার এসব ঘটনায় ৫২টি মামলা দায়েরের পাশাপাশি ৮০ জনকে গ্রেফতার করা হয়েছে।"
         ],
         "bullets_en": [
-          "The relevant gazette was published on the ministry website on Sunday afternoon.",
-          "This new notification advances the employment process for 1,416 candidates recommended by the Bangladesh Public Service Commission.",
-          "Individuals appointed in the gazette will proceed with joining the relevant authorities within the specified time."
+          "Four police installations and 28 vehicles were torched and vandalized during this time.",
+          "Cocktail explosions occurred at three police installations and one vehicle was damaged.",
+          "Law enforcement agencies filed 52 cases and arrested 80 people over these sabotage incidents."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "দীর্ঘ তিন বছর অপেক্ষার পর জনপ্রশাসন মন্ত্রণালয় ৪৬তম বিসিএসের চূড়ান্ত নিয়োগের এই প্রজ্ঞাপন প্রকাশ করেছে। এর মাধ্যমে বাংলাদেশ সরকারি কর্ম কমিশন বা পিএসসি কর্তৃক সুপারিশপ্রাপ্ত ১ হাজার ৪১৬ জন প্রার্থীর সরকারি চাকরিতে যোগদানের আনুষ্ঠানিক প্রক্রিয়া এগিয়ে গেল।",
-        "details_en": "After a long wait of three years, the Ministry of Public Administration published this final appointment notification for the 46th BCS. This advances the official process for 1,416 candidates recommended by the Bangladesh Public Service Commission to join government service.",
-        "hook_bn": "৪৬তম বিসিএসের নিয়োগের গেজেট প্রকাশ",
-        "kicker_bn": "নিয়োগ বিজ্ঞপ্তি",
+        "impact_bn": "এসব ঘটনায় জননিরাপত্তার পাশাপাশি যানবাহন চলাচল ও আইনশৃঙ্খলা রক্ষাকারী বাহিনীর স্থাপনার নিরাপত্তা নিয়ে উদ্বেগ তৈরি হয়েছে।",
+        "impact_en": "These incidents have raised concerns regarding public safety, vehicle movement, and the security of law enforcement installations.",
+        "details_bn": "পুলিশ হেডকোয়ার্টার্সের এআইজি কামারুম মুনিরা জানিয়েছেন, আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখতে আগাম গোয়েন্দা তথ্য সংগ্রহ, নজরদারি বৃদ্ধি, টহল ও চেকপোস্ট স্থাপন এবং দ্রুততম সময়ে রেসপন্স করার কার্যক্রম গ্রহণ করা হয়েছে। তিনি আরও জানান, নিষিদ্ধ সংগঠন এবং কার্যক্রম নিষিদ্ধ দল যাতে নাশকতা সৃষ্টির অপচেষ্টা চালাতে না পারে সে বিষয়ে পুলিশ সর্বোচ্চ সতর্ক অবস্থায় থাকবে।",
+        "details_en": "AIG (Media and Public Relations) Kamarum Munira of police headquarters said activities including early intelligence collection, increased surveillance, patrols, checkpoints, and rapid response have been adopted to keep the law and order situation normal. She added that police will remain on maximum alert so that banned organizations and parties cannot attempt to create sabotage.",
+        "hook_bn": "১২০ স্থানে ককটেল বিস্ফোরণ ও ১০৭ পরিবহনে আগুন",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 7.0,
-      "outlet_count": 1,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 7.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-29T14:02:27.691005+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-11-29T15:01:55.875301+00:00"
       }
     },
     {
-      "story_id": "a811939c-d935-56e1-889a-e81bf7592819",
-      "primary_category": "world_diplomacy",
+      "story_id": "2779ba06-21c5-544d-b518-e4b2be75a395",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
-        "#India",
-        "#GangesTreaty"
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/05/23/f9391e520b57fcbe7c1b1c2b9a82bf99-69a5a8b5393a4.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-29%2F98hzttan%2FIGP-Law-Enforcement-01.jpg?rect=0%2C201%2C2828%2C1485&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-11-29T13:15:00+00:00",
+      "published_at": "2026-11-29T14:12:07+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.6842,
+      "importance_score": 6.5,
+      "rank_score": 4.0294,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-seeks-renewal-ganges-water-sharing-treaty-india-shama-obaed-1617676",
-          "title": "Bangladesh seeks renewal of Ganges Water Sharing Treaty with India: Shama Obaed",
-          "snippet": "Bangladesh seeks renewal of Ganges Water Sharing Treaty with India: Shama Obaed"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/7my7gi4se5",
+          "title": "জনগণকেও আইনশৃঙ্খলা রক্ষার কাজে সম্পৃক্ত করার তাগিদ আইজিপির",
+          "snippet": "জনগণকেও আইনশৃঙ্খলা রক্ষার কাজে সম্পৃক্ত করার তাগিদ আইজিপির"
         },
         {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/national/984068/%E0%A6%97%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%A8-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%9A%E0%A6%BF%E0%A6%A0%E0%A6%BF%E0%A6%B0-%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC-%E0%A6%A6%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4",
-          "title": "গঙ্গা পানি বণ্টন চুক্তি নিয়ে চিঠির জবাব দেবে ভারত, প্রত্যাশা বাংলাদেশের",
-          "snippet": "গঙ্গা পানি বণ্টন চুক্তি নিয়ে চিঠির জবাব দেবে ভারত, প্রত্যাশা বাংলাদেশের"
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/law-order-situation-handled-strictly/",
+          "title": "আইনশৃঙ্খলার অবনতি ঘটানোর চেষ্টা কঠোর হাতে দমনের নির্দেশ আইজিপির",
+          "snippet": "আইনশৃঙ্খলার অবনতি ঘটানোর চেষ্টা কঠোর হাতে দমনের নির্দেশ আইজিপির"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823621/%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%85%E0%A6%AC%E0%A6%A8%E0%A6%A4%E0%A6%BF-%E0%A6%98%E0%A6%9F%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%B0-%E0%A6%85%E0%A6%AA%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%93",
+          "title": "আইনশৃঙ্খলার অবনতি ঘটানোর অপচেষ্টা ঠেকাতে টহল ও চেকপোস্ট বাড়ানোর নির্দেশ আইজিপির",
+          "snippet": "আইনশৃঙ্খলার অবনতি ঘটানোর অপচেষ্টা ঠেকাতে টহল ও চেকপোস্ট বাড়ানোর নির্দেশ আইজিপির"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশ ভারতের সঙ্গে গঙ্গা পানি বণ্টন চুক্তি নবায়ন করতে চায়",
-        "title_en": "Bangladesh seeks renewal of Ganges Water Sharing Treaty with India",
-        "summary_bn": "বাংলাদেশ ভারতের সঙ্গে বিদ্যমান গঙ্গা পানি বণ্টন চুক্তি নবায়ন করতে চায় বলে জানিয়েছেন পররাষ্ট্র প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম।",
-        "summary_en": "Bangladesh wants to renew the existing Ganges Water Sharing Treaty with India, State Minister for Foreign Affairs Shama Obaed Islam said.",
+        "title_bn": "আইনশৃঙ্খলার অবনতির অপচেষ্টা কঠোরভাবে মোকাবিলার নির্দেশ আইজিপির",
+        "title_en": "IGP orders strict action against attempts to deteriorate law and order",
+        "summary_bn": "পুলিশের মহাপরিদর্শক মো. আলী হোসেন ফকির দেশের আইনশৃঙ্খলা পরিস্থিতির অবনতি ঘটানোর যেকোনো অপচেষ্টা কঠোরভাবে মোকাবিলার নির্দেশ দিয়েছেন।",
+        "summary_en": "Inspector General of Police Md. Ali Hossain Fakir has directed to strictly counter any attempt to deteriorate the law and order situation.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T13:15:00+00:00",
-        "lead_bn": "বাংলাদেশ ভারতের সঙ্গে বিদ্যমান গঙ্গা পানি বণ্টন চুক্তি নবায়ন করতে চায় বলে জানিয়েছেন পররাষ্ট্র প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম।",
-        "lead_en": "Bangladesh wants to renew the existing Ganges Water Sharing Treaty with India, State Minister for Foreign Affairs Shama Obaed Islam said.",
+        "published_at": "2026-11-29T14:12:07+00:00",
+        "lead_bn": "পুলিশের মহাপরিদর্শক মো. আলী হোসেন ফকির দেশের আইনশৃঙ্খলা পরিস্থিতির অবনতি ঘটানোর যেকোনো অপচেষ্টা কঠোরভাবে মোকাবিলার নির্দেশ দিয়েছেন।",
+        "lead_en": "Inspector General of Police Md. Ali Hossain Fakir has directed to strictly counter any attempt to deteriorate the law and order situation.",
         "bullets_bn": [
-          "প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম জানিয়েছেন যে ভারত আলোচনা শুরুর চিঠির জবাব দেবে বলে বাংলাদেশ আশা করছে।",
-          "চুক্তির মেয়াদ শেষ হবে ১২ ডিসেম্বর এবং চুক্তির গুরুত্ব সম্পর্কে উভয় দেশই অবগত রয়েছে।",
-          "চূড়ান্ত সিদ্ধান্তের আগে দুই পক্ষকে বসে মতামত বিনিময় করতে হবে বলে জানিয়েছেন শামা ওবায়েদ।"
+          "মাঠপর্যায়ের পুলিশ কর্মকর্তাদের টহল ও চেকপোস্ট কার্যক্রম বাড়ানোর ওপর গুরুত্বারোপ করেছেন আইজিপি।",
+          "সামাজিক যোগাযোগমাধ্যমে ছড়ানো অপপ্রচারে প্রভাবিত না হয়ে প্রয়োজনীয় আইনানুগ ব্যবস্থা নেওয়ার নির্দেশ দেওয়া হয়েছে।",
+          "কমিউনিটি পুলিশিংয়ের মাধ্যমে আইনশৃঙ্খলা রক্ষায় জনগণকে সম্পৃক্ত করার পরামর্শ দিয়েছেন পুলিশপ্রধান।"
         ],
         "bullets_en": [
-          "State Minister Shama Obaed Islam said Bangladesh expects India to respond to the letter to initiate negotiations.",
-          "The treaty expires on 12 December, and both countries are aware of the significance of the treaty.",
-          "Shama Obaed stated that the two sides need to sit and exchange views before making a final decision."
+          "The IGP emphasized increasing patrol and checkpost activities of field-level police officers.",
+          "Instructions were given to take necessary legal action without being influenced by propaganda spread on social media.",
+          "The police chief advised involving the public in maintaining law and order through community policing."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "গঙ্গা পানি বণ্টন চুক্তি নবায়ন করতে চায় বাংলাদেশ",
-        "kicker_bn": "পররাষ্ট্র মন্ত্রণালয়",
+        "details_bn": "পুলিশ সদর দপ্তরে অক্টোবর মাসের অপরাধ পরিস্থিতি পর্যালোচনায় আয়োজিত মাসিক অপরাধ পর্যালোচনা সভায় এসব নির্দেশনা দেওয়া হয়। অতিরিক্ত আইজিপি মো. আহসান হাবীব পলাশ সভায় সভাপতিত্ব করেন এবং বডি-ওর্ন ক্যামেরা ব্যবহারের নির্দেশ দেন। সভায় সিআইডি, এসবিসহ বিভিন্ন ইউনিটের প্রধানেরা ভার্চ্যুয়ালি যুক্ত ছিলেন।",
+        "details_en": "These directives were given at the monthly crime review meeting for the month of October held at the police headquarters. Additional IGP Md. Ahsan Habib Palash presided over the meeting and instructed the use of body-worn cameras. Heads of various units including CID and SB joined the meeting virtually.",
+        "hook_bn": "আইনশৃঙ্খলার অবনতির অপচেষ্টা কঠোর হাতে দমন",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "আইনশৃঙ্খলা রক্ষায় সাধারণ মানুষকে কীভাবে সম্পৃক্ত করা যেতে পারে বলে আপনি মনে করেন?"
       },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
+      "desk_importance": 6.0,
+      "outlet_count": 3,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-29T14:02:27.691005+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-11-29T15:01:55.875301+00:00"
       }
     },
     {
-      "story_id": "c3195297-184f-5495-9921-caf4f52cfb82",
-      "primary_category": "economy_business",
+      "story_id": "d83649fe-d0da-5f8b-8956-460ed9189c5a",
+      "primary_category": "society_education",
       "interest_categories": [
-        "economy_business",
         "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-13%2F32ufhp23%2FBDBank.jpg?rect=0%2C15%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1435527173128-983b87201f4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmF0aW9uYWwlMjB1bml2ZXJzaXR5JTIwY2FsZW5kYXIlMjBsYWJlbHMlMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NTk2NDUwNnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-29T12:57:15+00:00",
+      "published_at": "2026-11-29T14:55:28+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.9705,
+      "importance_score": 6.0,
+      "rank_score": 3.5796,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/bank/5am78p8o65",
-          "title": "আগামী বছর ব্যাংকে ছুটি ৩০ দিন, মার্চে টানা ৯দিন, আর কোন মাসে কত ছুটি",
-          "snippet": "আগামী বছর ব্যাংকে ছুটি ৩০ দিন, মার্চে টানা ৯দিন, আর কোন মাসে কত ছুটি"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/banks-to-observe-31-holidays-in-2027-bb",
-          "title": "Banks to observe 31 holidays in 2027: BB",
-          "snippet": "Banks to observe 31 holidays in 2027: BB"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/economy/news/1185097",
-          "title": "২০২৭ সালে ব্যাংকে ছুটি ৩১ দিন, ঈদুল ফিতর ও আজহায় কয়দিন",
-          "snippet": "২০২৭ সালে ব্যাংকে ছুটি ৩১ দিন, ঈদুল ফিতর ও আজহায় কয়দিন"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823618/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%B9%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A3%E0%A7%80-%E0%A6%93-%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%BE-%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE",
+          "title": "জাতীয় বিশ্ববিদ্যালয়ের ডেস্ক ক্যালেন্ডারে বেগম খালেদা জিয়াকে ‘শেখ মুজিবের সহধর্মিনী’ ও ‘শেখ হাসিনার মা’ উল্লেখ",
+          "snippet": "জাতীয় বিশ্ববিদ্যালয়ের ডেস্ক ক্যালেন্ডারে বেগম খালেদা জিয়াকে ‘শেখ মুজিবের সহধর্মিনী’ ও ‘শেখ হাসিনার মা’ উল্লেখ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "আগামী বছর ব্যাংকে ছুটি ৩১ দিন",
-        "title_en": "Banks to observe 31 holidays next year",
-        "summary_bn": "বাংলাদেশ ব্যাংক আগামী বছরের জন্য মোট ৩১ দিনের ব্যাংকের ছুটির তালিকা প্রকাশ করেছে।",
-        "summary_en": "Bangladesh Bank has released a list of a total of 31 bank holidays for the upcoming year.",
+        "title_bn": "জাতীয় বিশ্ববিদ্যালয়ের ক্যালেন্ডারে খালেদা জিয়াকে শেখ হাসিনার মা ও মুজিবের সহধর্মিণী বলা হয়েছে।",
+        "title_en": "National University calendar labels Khaleda Zia as Sheikh Hasina's mother and Mujib's wife.",
+        "summary_bn": "জাতীয় বিশ্ববিদ্যালয়ের ২০২৭ সালের ক্যালেন্ডারে গুরুতর ভুল তথ্য ছাপানো হয়েছে যাতে বেগম খালেদা জিয়াকে শেখ হাসিনার মা ও বঙ্গবন্ধু শেখ মুজিবুর রহমানের সহধর্মিণী হিসেবে উপস্থাপন করা হয়েছে।",
+        "summary_en": "National University's 2027 calendar contains grave misinformation presenting Begum Khaleda Zia as Sheikh Hasina's mother and Bangabandhu Sheikh Mujibur Rahman's wife.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
           "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T12:57:15+00:00",
-        "lead_bn": "বাংলাদেশ ব্যাংক আগামী বছরের জন্য মোট ৩১ দিনের ব্যাংকের ছুটির তালিকা প্রকাশ করেছে।",
-        "lead_en": "Bangladesh Bank has released a list of a total of 31 bank holidays for the upcoming year.",
+        "published_at": "2026-11-29T14:55:28+00:00",
+        "lead_bn": "জাতীয় বিশ্ববিদ্যালয়ের ২০২৭ সালের ক্যালেন্ডারে গুরুতর ভুল তথ্য ছাপানো হয়েছে যাতে বেগম খালেদা জিয়াকে শেখ হাসিনার মা ও বঙ্গবন্ধু শেখ মুজিবুর রহমানের সহধর্মিণী হিসেবে উপস্থাপন করা হয়েছে।",
+        "lead_en": "National University's 2027 calendar contains grave misinformation presenting Begum Khaleda Zia as Sheikh Hasina's mother and Bangabandhu Sheikh Mujibur Rahman's wife.",
         "bullets_bn": [
-          "এর মধ্যে ৩০ দিন সবার জন্য সরকারি ছুটি এবং ১ দিন ছুটি থাকবে শুধু তিন পার্বত্য অঞ্চলে।",
-          "ব্যাংককর্মীরা মার্চ ও মে মাসে সবচেয়ে বেশি আট দিন করে ছুটি পাবেন।",
-          "বাংলাদেশ ব্যাংক ছুটির এই তালিকা দেশের সব ব্যাংকের ব্যবস্থাপনা পরিচালক ও প্রধান নির্বাহী কর্মকর্তার কাছে পাঠিয়েছে।"
+          "ভুল তথ্যটি একটি ছবিতে ব্যবহৃত ব্যানারে ছাপা হয়েছে যেখানে সাবেক প্রধানমন্ত্রী ও বিএনপি চেয়ারপারসন বেগম খালেদা জিয়ার কবর জিয়ারত, পুষ্পার্ঘ্য অর্পণ ও ফাতেহা পাঠ দেখানো হয়েছে।",
+          "বিতর্কিত এই ক্যালেন্ডার দেশের বিভিন্ন কলেজের অধ্যক্ষদের নিয়ে আয়োজিত এক সম্মেলনে অতিথিদের মাঝে বিতরণ করা হয়েছে।",
+          "ইত্তেফাক পত্রিকার প্রতিবেদন অনুযায়ী এই ভুল তথ্যগুলো প্রকাশিত হয়েছে।"
         ],
         "bullets_en": [
-          "Out of these, 30 days are public holidays for everyone and one day is exclusively for the three hill districts.",
-          "Bank employees will get the highest number of holidays in March and May, with eight days in each month.",
-          "Bangladesh Bank has sent this holiday list to the managing directors and chief executive officers of all banks in the country."
+          "The erroneous information was printed on a banner in a picture showing former Prime Minister and BNP Chairperson Begum Khaleda Zia visiting a grave, laying wreaths and reciting Fateha.",
+          "This controversial calendar was distributed to guests at a conference organized for principals of various colleges across the country.",
+          "These false details were reported by the Ittefaq newspaper."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বাংলাদেশ ব্যাংক সরকারঘোষিত ছুটির সঙ্গে মিলিয়ে আগামী বছরের ছুটির এই তালিকা প্রকাশ করেছে। নির্দেশনার চিঠি দেশের সব ব্যাংকের ব্যবস্থাপনা পরিচালক ও প্রধান নির্বাহী কর্মকর্তার কাছে পাঠানো হয়েছে। নতুন তালিকায় মার্চ ও মে মাসে সবচেয়ে বেশি ৮ দিন করে ছুটির কথা বলা হয়েছে। এছাড়া শবে বরাত, আন্তর্জাতিক মাতৃভাষা দিবস, বাংলা নববর্ষ এবং মে দিবসের মতো বিশেষ দিনগুলোতেও ছুটি রাখা হয়েছে।",
-        "details_en": "Bangladesh Bank has published this holiday list for the next year in alignment with government-declared holidays. The directive letter has been sent to the managing directors and chief executive officers of all banks in the country. The new list mentions the highest number of 8 days off in March and May respectively. Additionally, holidays are designated for special occasions such as Shab-e-Barat, International Mother Language Day, Bangla New Year, and May Day.",
-        "hook_bn": "আগামী বছর ব্যাংকে ছুটি ৩১ দিন",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": true,
-        "question_bn": "আগামী বছরের ছুটির তালিকা অনুযায়ী আপনার কি কোনো বিশেষ ছুটির পরিকল্পনা আছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-29T14:02:27.691005+00:00"
-      }
-    },
-    {
-      "story_id": "ca87a8ae-7a79-58f0-9fb5-286a2397d874",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Balochistan",
-        "#Pakistan",
-        "#Kohlu"
-      ],
-      "image_url": "https://www.thehindu.com/theme/images/og-image.png",
-      "image_caption": null,
-      "published_at": "2026-11-29T13:49:31+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5577,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/coal-mine-workers-abducted-and-killed-by-militants-in-pakistans-balochistan/article71757843.ece",
-          "title": "11 coal mine workers abducted and killed by militants in Pakistan's Balochistan",
-          "snippet": "11 coal mine workers abducted and killed by militants in Pakistan's Balochistan"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "পাকিস্তানের বেলুচিস্তানে ১১ জন কয়লা শ্রমিক অপহৃত ও নিহত",
-        "title_en": "11 coal mine workers abducted and killed in Pakistan's Balochistan",
-        "summary_bn": "পাকিস্তানের বেলুচিস্তান প্রদেশে অজ্ঞাত মিলিশিয়ারা ১১ জন কয়লা শ্রমিককে অপহরণের পর হত্যা করেছে।",
-        "summary_en": "Unidentified militants abducted and killed 11 coal mine workers in Pakistan's Balochistan province.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-29T13:49:31+00:00",
-        "lead_bn": "পাকিস্তানের বেলুচিস্তান প্রদেশে অজ্ঞাত মিলিশিয়ারা ১১ জন কয়লা শ্রমিককে অপহরণের পর হত্যা করেছে।",
-        "lead_en": "Unidentified militants abducted and killed 11 coal mine workers in Pakistan's Balochistan province.",
-        "bullets_bn": [
-          "কোহলু জেলার চামালাং এলাকায় কয়লা শ্রমিকদের বহনকারী দুটি গাড়িতে হামলা চালায় আক্রমণকারীরা।",
-          "জ্যেষ্ঠ পুলিশ কর্মকর্তা তৈয়ব ইকবাল জানান, পরে হোসরি পাহাড়ি এলাকা থেকে তাদের মরদেহ উদ্ধার করা হয়।",
-          "এ ঘটনায় কোনো বিদ্রোহী গোষ্ঠী বা ব্যক্তি দায় স্বীকার করেনি।"
-        ],
-        "bullets_en": [
-          "Attackers ambushed two vehicles carrying coal miners in Kohlu district's Chamalang area.",
-          "Senior police officer Tayyab Iqbal said their bodies were later recovered in the Housri mountains.",
-          "No insurgent group or individual has claimed responsibility for the attack."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আফগানিস্তান সীমান্তবর্তী বেলুচিস্তান প্রদেশে সাম্প্রতিক বছরগুলোতে বেসামরিক নাগরিক ও নিরাপত্তা বাহিনীর ওপর অপহরণ ও হামলার ঘটনা বৃদ্ধি পেয়েছে, যা সরকারকে সন্ত্রাসবিরোধী অভিযান জোরদার করতে বাধ্য করেছে।",
-        "details_en": "The Balochistan province bordering Afghanistan has witnessed a surge in abductions and attacks on civilians and security forces in recent years, prompting the government to intensify anti-terror operations.",
-        "hook_bn": "বেলুচিস্তানে ১১ কয়লা শ্রমিক নিহত",
+        "details_bn": "জাতীয় বিশ্ববিদ্যালয়ের ২০২৭ সালের প্রকাশিত ক্যালেন্ডারে সাবেক প্রধানমন্ত্রী ও বিএনপি চেয়ারপারসন বেগম খালেদা জিয়াকে ভুলভাবে শেখ হাসিনার মা এবং বঙ্গবন্ধু শেখ মুজিবুর রহমানের সহধর্মিণী হিসেবে উল্লেখ করা হয়। কবর জিয়ারত, পুষ্পার্ঘ্য অর্পণ ও ফাতেহা পাঠের একটি ছবির ব্যানারে এই ভুল তথ্য আসে। দেশের বিভিন্ন কলেজের অধ্যক্ষদের নিয়ে আয়োজিত একটি সম্মেলনে অতিথিদের মাঝে এই ক্যালেন্ডারটি উপস্থাপন করা হয়।",
+        "details_en": "The 2027 calendar published by the National University incorrectly mentioned former Prime Minister and BNP Chairperson Begum Khaleda Zia as Sheikh Hasina's mother and Bangabandhu Sheikh Mujibur Rahman's wife. This false information appeared on a banner in a picture depicting grave visitation, wreath-laying and Fateha recitation. The calendar was presented to guests at a conference organized for principals of various colleges across the country.",
+        "hook_bn": "জাতীয় বিশ্ববিদ্যালয়ের ক্যালেন্ডারে খালেদা জিয়াকে ভুল পরিচয়",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
@@ -290,92 +311,151 @@
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 8.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-29T14:02:27.691005+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-11-29T15:01:55.875301+00:00"
       }
     },
     {
-      "story_id": "9f959353-c411-5c72-89c7-c81701cbebf7",
-      "primary_category": "climate_environment",
+      "story_id": "a2152324-b2e8-51c3-bf7b-fc0aa3a33a98",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "climate_environment",
+        "world_diplomacy",
         "economy_business"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#SolarPower",
-        "#Bangladesh",
-        "#EnergyConference"
+        "#France",
+        "#Economy",
+        "#INSEE"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/09/solar.jpeg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c214b-1795957067.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-11-29T12:55:00+00:00",
+      "published_at": "2026-11-29T14:40:04+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.9619,
+      "importance_score": 5.0,
+      "rank_score": 2.4492,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/energy/unused-coal-plant-land-could-generate-5461mw-solar-power-bangladesh-study-1617651",
-          "title": "Unused coal plant land could generate 5,461MW of solar power in Bangladesh: Study",
-          "snippet": "Unused coal plant land could generate 5,461MW of solar power in Bangladesh: Study"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/power-energy/426101/titumir-govt-aims-to-build-diversified-energy",
-          "title": "Titumir: Govt aims to build diversified energy structure to reduce import dependence",
-          "snippet": "Titumir: Govt aims to build diversified energy structure to reduce import dependence"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/501786",
-          "title": "মহেশখালীতে ২,০২৩ মেগাওয়াট সৌরবিদ্যুতের সম্ভাবনা",
-          "snippet": "মহেশখালীতে ২,০২৩ মেগাওয়াট সৌরবিদ্যুতের সম্ভাবনা"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom?traffic_source=rss",
+          "title": "France slips into recession: What next for ailing economy as elections loom",
+          "snippet": "France slips into recession: What next for ailing economy as elections loom"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কয়লা বিদ্যুৎকেন্দ্রের অব্যবহৃত জমিতে ৫,৪৬১ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদন সম্ভব",
-        "title_en": "Unused coal plant land could generate 5,461MW solar power",
-        "summary_bn": "বাংলাদেশে কয়লা বিদ্যুৎকেন্দ্রের অব্যবহৃত জমিতে ৫,৪৬১ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদন করা সম্ভব বলে এক গবেষণায় উঠে এসেছে।",
-        "summary_en": "Bangladesh could generate 5,461 megawatts of solar electricity using unused land from coal-fired power plants, a study says.",
+        "title_bn": "প্রাক-নির্বাচনী সময়ে অর্থনৈতিক মন্দার মুখে ফ্রান্স",
+        "title_en": "France slips into technical recession ahead of election",
+        "summary_bn": "জাতীয় পরিসংখ্যান সংস্থার তথ্য অনুযায়ী, আসন্ন প্রেসিডেন্ট নির্বাচনের আগে ফ্রান্স একটি কারিগরি মন্দার মধ্যে পড়েছে।",
+        "summary_en": "France has slipped into a technical recession months before a presidential election, according to national statistics office data.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
+          "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T12:55:00+00:00",
-        "lead_bn": "বাংলাদেশে কয়লা বিদ্যুৎকেন্দ্রের অব্যবহৃত জমিতে ৫,৪৬১ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদন করা সম্ভব বলে এক গবেষণায় উঠে এসেছে।",
-        "lead_en": "Bangladesh could generate 5,461 megawatts of solar electricity using unused land from coal-fired power plants, a study says.",
+        "published_at": "2026-11-29T14:40:04+00:00",
+        "lead_bn": "জাতীয় পরিসংখ্যান সংস্থার তথ্য অনুযায়ী, আসন্ন প্রেসিডেন্ট নির্বাচনের আগে ফ্রান্স একটি কারিগরি মন্দার মধ্যে পড়েছে।",
+        "lead_en": "France has slipped into a technical recession months before a presidential election, according to national statistics office data.",
         "bullets_bn": [
-          "১৩টি কয়লা বিদ্যুৎকেন্দ্র এবং একটি এলএনজি পাওয়ার হাবে ১৪,১৬৬ একর অব্যবহৃত জমি রয়েছে।",
-          "গবেষণায় মহেশখালীতে এককভাবে ২,০২৩ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদনের সম্ভাবনা পাওয়া গেছে।",
-          "প্রস্তাবিত সৌর প্রকল্পগুলো ২০ বছরে এলএনজি আমদানিতে ৩,১৫,৫১৯ কোটি টাকা সাশ্রয় করতে পারে।"
+          "তৃতীয় প্রান্তিকে দেশটির অর্থনীতি আগের তিন মাসের তুলনায় ০.২ শতাংশ সংকুচিত হয়েছে।",
+          "অর্থমন্ত্রী রোল্যান্ড লেসকুরে জানিয়েছেন যে বাজেটটি যত দ্রুত সম্ভব গ্রহণ করতে হবে।",
+          "রপ্তানি কমে যাওয়া এবং আমদানির বৃদ্ধির কারণে বৈদেশিক বাণিজ্য থেকে অর্থনৈতিক আউটপুট ০.৬ শতাংশ কমেছে।"
         ],
         "bullets_en": [
-          "Thirteen coal power plants and an LNG hub collectively have 14,166 acres of unused land.",
-          "Maheshkhali alone has the potential to accommodate 2,023MW of solar power generation.",
-          "Proposed solar projects could save Tk3,15,519 crore in LNG import costs over 20 years."
+          "The country's economy contracted by 0.2 percent in the third quarter compared with the previous three months.",
+          "Finance Minister Roland Lescure stated that a budget must be adopted as soon as possible.",
+          "Foreign trade took off 0.6 percentage points from economic output as exports fell and imports grew."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঢাকায় অনুষ্ঠিত চতুর্থ বাংলাদেশ এনার্জি কনফারেন্সে এই গবেষণা উপস্থাপন করা হয়। কোস্টাল লাইভলিহুড অ্যান্ড এনভায়রনমেন্টাল অ্যাকশন নেটওয়ার্কের এক গবেষণা কর্মকর্তা জানান, প্রস্তাবিত প্রকল্পগুলো কয়লা থেকে বিদ্যুৎ উৎপাদনের তুলনায় ১৫ কোটি ৪৮ লাখ টন কার্বন ডাই অক্সাইড নির্গমন রোধ করতে পারে। এদিকে এশিয়ান ডেভেলপমেন্ট ব্যাংক, এশিয়ান ইনফ্রাস্ট্রাকচার ইনভেস্টমেন্ট ব্যাংক এবং বিশ্বব্যাংক গ্রুপ ২০০০ থেকে ২০২৬ সালের মধ্যে দেশের জ্বালানি খাতে ১৫.২৪৫ বিলিয়ন ডলার অর্থায়ন করেছে।",
-        "details_en": "The study was presented at the 4th Bangladesh Energy Conference in Dhaka. A research officer of the Coastal Livelihood and Environmental Action Network said the projects could prevent 154.8 million tonnes of carbon dioxide emissions. Meanwhile, the Asian Development Bank, Asian Infrastructure Investment Bank and World Bank Group provided $15.245 billion in energy sector financing between 2000 and 2026.",
-        "hook_bn": "মহেশখালীতে সৌরবিদ্যুতের বড় সম্ভাবনা",
-        "kicker_bn": "নতুন গবেষণা",
+        "details_bn": "জীবনযাত্রার ক্রমবর্ধমান ব্যয় এবং সংস্কারের অভাবের বিরুদ্ধে দেশব্যাপী বিক্ষোভের পর এই অর্থনৈতিক সংকোচন দেখা দিয়েছে। এর ফলে প্রধানমন্ত্রী সেবাস্তিয়ান লেকর্নুর সংখ্যালঘু সরকারের পক্ষে বাজেট ঘাটতি নিয়ন্ত্রণ করা এবং এই বছরের ০.৫ শতাংশ বার্ষিক প্রবৃদ্ধির লক্ষ্যমাত্রা অর্জন করা আরও কঠিন হয়ে পড়েছে। সরকার এমন একটি বাজেট পাসের জন্য সংগ্রাম করছে যা চলতি বছরের ৫.৪ শতাংশ থেকে আগামী বছর আর্থিক ঘাটতি ৫ শতাংশে নামিয়ে আনতে চায়।",
+        "details_en": "The contraction follows nationwide protests against the rising cost of living and the lack of reforms. This economic data makes it harder for Prime Minister Sebastien Lecornu's minority government to rein in the budget deficit and reach the 0.5 percent annual growth target. The government has struggled to pass a budget aiming to cut the fiscal deficit from 5.4 percent this year to 5 percent next year.",
+        "hook_bn": "অর্থনীতি সংকুচিত হয়ে মন্দায় পড়েছে ফ্রান্স",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
-        "question_bn": "দেশে নবায়নযোগ্য জ্বালানির ব্যবহার বাড়াতে অব্যবহৃত জমির সঠিক সদ্ব্যবহার কীভাবে নিশ্চিত করা যায় বলে আপনি মনে করেন?"
+        "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
+      "desk_importance": 5.0,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 3.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-29T14:02:27.691005+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-11-29T15:01:55.875301+00:00"
+      }
+    },
+    {
+      "story_id": "58d998fe-4042-5491-8a30-7cfc50446ef1",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Kurds",
+        "#Syria",
+        "#Turkey",
+        "#Iraq"
+      ],
+      "image_url": "https://static.dw.com/image/76665723_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-29T14:33:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4326,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-all-1573-rdf",
+          "title": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
+          "snippet": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মধ্যপ্রাচ্যে কুর্দিদের রাজনৈতিক আশার ক্ষেত্রে একটি কঠিন বছর পার হচ্ছে।",
+        "title_en": "The year brings severe setbacks for Kurdish political hopes in the Middle East.",
+        "summary_bn": "সিরিয়ায় কুর্দিদের স্বশাসনের অবসান ঘটেছে এবং ইরাক ও তুরস্কেও তারা বিভিন্ন রাজনৈতিক চ্যালেঞ্জের মুখোমুখি হচ্ছে।",
+        "summary_en": "Kurdish self-rule in Syria has ended as political and military challenges mount across the region.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T14:33:00+00:00",
+        "lead_bn": "সিরিয়ায় কুর্দিদের স্বশাসনের অবসান ঘটেছে এবং ইরাক ও তুরস্কেও তারা বিভিন্ন রাজনৈতিক চ্যালেঞ্জের মুখোমুখি হচ্ছে।",
+        "lead_en": "Kurdish self-rule in Syria has ended as political and military challenges mount across the region.",
+        "bullets_bn": [
+          "দামেস্কের নতুন নেতৃত্ব জানুয়ারির চুক্তির মাধ্যমে উত্তর-পূর্বাঞ্চলের বড় অংশের নিয়ন্ত্রণ নিজেদের হাতে নিয়েছে।",
+          "তুরস্কে পিকেকে দলের বিলুপ্তির ঘোষণা এলেও নিরস্ত্রীকরণ প্রক্রিয়া এখনো অসম্পূর্ণ রয়ে গেছে।",
+          "জার্মান ইনস্টিটিউট ফর গ্লোবাল অ্যান্ড এরিয়া স্টাডিজের দাস্তান জাসিম বলেছেন পশ্চিমা মিত্রতা সবসময় সুবিধাবাদী।"
+        ],
+        "bullets_en": [
+          "The new leadership in Damascus took control of large parts of the northeast under a January agreement.",
+          "Efforts to end the conflict with the PKK continue, but the disarmament process remains incomplete in Turkey.",
+          "Dastan Jasim of GIGA stated that western alliances with the Kurds are always alliances of convenience."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সিরিয়ায় গৃহযুদ্ধের সময় ২০১২ সালে কুর্দিদের স্বশাসনের ব্যবস্থা গড়ে উঠেছিল। চলতি বছরের জানুয়ারিতে কুর্দি নেতৃত্বাধীন সিরিয়ান ডেমোক্রেটিক ফোর্সেস বা এসডিএফ কেন্দ্রীয় সরকারের কাছে অঞ্চল ও অবকাঠামো হস্তান্তরে সম্মত হয় এবং তাদের যোদ্ধাদের সিরিয়ার সশস্ত্র বাহিনীতে যুক্ত করার কথা বলা হয়। এদিকে ইরাকে কেন্দ্রীয় সরকারের চাপ বৃদ্ধির পাশাপাশি কুর্দি দলগুলোর মধ্যে অভ্যন্তরীণ কোন্দল অব্যাহত রয়েছে।",
+        "details_en": "A de facto Kurdish system of self-rule had emerged in Syria in 2012 during the Syrian civil war. In January, an agreement stipulated that the SDF would hand over territories and infrastructure to the central government in Damascus, ending their independent political and military project. Meanwhile in Iraq, central government pressure and infighting among leading Kurdish parties continue.",
+        "hook_bn": "পশ্চিমা মিত্রতা সবসময় সুবিধাবাদী",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 3.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-11-29T15:01:55.875301+00:00"
       }
     }
   ]
