@@ -1,66 +1,219 @@
 {
-  "updated_at": "2026-11-29T20:00:46.567988",
-  "total_stories": 1,
+  "updated_at": "2026-11-29T21:00:46.531755",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "e30ecd1d-e8d5-561b-afa5-852bd9ddfaa1",
-      "primary_category": "economy_business",
+      "story_id": "fe538f68-e63c-50ff-ac11-30afd71daa81",
+      "primary_category": "society_education",
       "interest_categories": [
+        "society_education",
+        "governance_law",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#SUST",
+        "#Gopalganj",
+        "#Muksudpur",
+        "#Anthropology"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZWR1Y2F0aW9uJTIwdW5pdmVyc2l0eSUyMHN0dWRlbnRzJTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk1OTg2MDc5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-29T19:15:26+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.4256,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/426126/sust-teachers-students-attacked-stranded-in",
+          "title": "SUST teachers, students attacked, stranded in Gopalganj",
+          "snippet": "SUST teachers, students attacked, stranded in Gopalganj"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/dhaka/984140/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%9F%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F",
+          "title": "গোপালগঞ্জে আটকা পড়েছেন শাহজালাল বিশ্ববিদ্যালয় শিক্ষার্থীরা, গাড়িতে হামলায় ২ জন আহত",
+          "snippet": "গোপালগঞ্জে আটকা পড়েছেন শাহজালাল বিশ্ববিদ্যালয় শিক্ষার্থীরা, গাড়িতে হামলায় ২ জন আহত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গোপালগঞ্জে শাবিপ্রবির শিক্ষক-শিক্ষার্থীদের গাড়িতে হামলা ও ভাঙচুরের ঘটনা ঘটেছে।",
+        "title_en": "SUST teachers and students came under attack in Gopalganj.",
+        "summary_bn": "গোপালগঞ্জের মুকসুদপুর উপজেলায় শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের নৃবিজ্ঞান বিভাগের ফিল্ড ওয়ার্কে যাওয়া শিক্ষক-শিক্ষার্থীদের গাড়িতে হামলা হয়েছে।",
+        "summary_en": "A fieldwork team of Shahjalal University of Science and Technology teachers and students came under attack in Gopalganj.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T19:15:26+00:00",
+        "lead_bn": "গোপালগঞ্জের মুকসুদপুর উপজেলায় শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের নৃবিজ্ঞান বিভাগের ফিল্ড ওয়ার্কে যাওয়া শিক্ষক-শিক্ষার্থীদের গাড়িতে হামলা হয়েছে।",
+        "lead_en": "A fieldwork team of Shahjalal University of Science and Technology teachers and students came under attack in Gopalganj.",
+        "bullets_bn": [
+          "হামলায় দুই জন শিক্ষক ও শিক্ষার্থী আহত হয়েছেন এবং তাদের মধ্যে একজনের মাথায় আঘাত লেগেছে ও অন্যজনের পিঠে ভাঙা কাচ ঢুকে গেছে।",
+          "আহত ও সংশ্লিষ্ট শিক্ষক-শিক্ষার্থীরা হামলার পর গোপালগঞ্জের মুকসুদপুর উপজেলার ছাগলছিরা এলাকায় নিরাপত্তার আশঙ্কায় কয়েক ঘণ্টা আটকা পড়েছিলেন।",
+          "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের নৃবিজ্ঞান বিভাগের শিক্ষক ও শিক্ষার্থীরা পটুয়াখালীর কুয়াকাটায় ফিল্ড ওয়ার্কে যাওয়ার পথে এই হামলার শিকার হন।"
+        ],
+        "bullets_en": [
+          "Two people were injured in the attack, with one sustaining a head injury and another having broken glass enter their back.",
+          "The teachers and students remained stranded for hours amid safety fears in the Chagolchira area of Gopalganj's Muksudpur upazila.",
+          "The SUST Anthropology Department teachers and students were travelling for academic fieldwork to Kuakata in Patuakhali when the incident occurred."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের নৃবিজ্ঞান বিভাগের শিক্ষক ও শিক্ষার্থীরা পটুয়াখালীর কুয়াকাটার উদ্দেশে ফিল্ড ওয়ার্কে যাওয়ার জন্য রওনা দিয়েছিলেন। ভ্রমণের একপর্যায়ে গোপালগঞ্জের মুকসুদপুর উপজেলার ছাগলছিরা এলাকায় পৌঁছালে তাদের গাড়িতে হামলা ও ভাঙচুরের ঘটনা ঘটে। এই হামলায় দুই জন আহত হন এবং তাদের মধ্যে একজনের মাথায় আঘাত লাগে ও অন্যজনের পিঠে ভাঙা কাচ ঢুকে যায়। হামলার পর নিরাপত্তাহীনতার কারণে শিক্ষক ও শিক্ষার্থীদের দলটি দীর্ঘ সময় ধরে আটকা পড়ে থাকে।",
+        "details_en": "Teachers and students of the Shahjalal University of Science and Technology Anthropology Department set out for academic fieldwork to Kuakata in Patuakhali. Upon reaching the Chagolchira area in Gopalganj's Muksudpur upazila, their vehicle came under attack and vandalism. The incident left two individuals injured, with one suffering a head injury and another having broken glass pierce their back. Following the attack, the group remained stranded for hours amid safety concerns.",
+        "hook_bn": "গোপালগঞ্জে শাবিপ্রবি শিক্ষার্থীদের গাড়িতে হামলা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T21:01:38.433166+00:00"
+      }
+    },
+    {
+      "story_id": "96974972-0987-5054-b908-da7fa29f121a",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#ElectricVehicle",
-        "#BangladeshAutoIndustries",
-        "#Mirsarai",
-        "#Chattogram"
+        "#Sherpur",
+        "#ChhatraLeague",
+        "#BangladeshPolice"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/SUV-fixture-machine.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/chhatra_league.jpg",
       "image_caption": null,
-      "published_at": "2026-11-29T18:00:00+00:00",
+      "published_at": "2026-11-29T18:15:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.203,
+      "importance_score": 6.25,
+      "rank_score": 3.3286,
       "sources": [
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/economy/news/countrys-first-ev-plant-eyes-december-production-4336151",
-          "title": "Country’s first EV plant eyes December production",
-          "snippet": "Country’s first EV plant eyes December production"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/26-activists-banned-chhatra-league-detained-sherpur-while-preparing-rally-1618021",
+          "title": "26 activists of banned Chhatra League detained in Sherpur while preparing for rally",
+          "snippet": "26 activists of banned Chhatra League detained in Sherpur while preparing for rally"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426122/26-chhatra-league-activists-detained-while",
+          "title": "Police foil BCL procession, detain 26 in Sherpur",
+          "snippet": "Police foil BCL procession, detain 26 in Sherpur"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মীরসরাইয়ে দেশের প্রথম ইভি কারখানার উৎপাদন ডিসেম্বরে শুরু",
-        "title_en": "Countrys first EV plant eyes December production",
-        "summary_bn": "বাংলাদেশের প্রথম বৈদ্যুতিক যান প্রস্তুতকারী কারখানা ডিসেম্বরের মাঝামাঝিতে উৎপাদনে যাওয়ার প্রস্তুতি নিচ্ছে।",
-        "summary_en": "The countrys first electric vehicle manufacturing plant is set to begin production by the middle of December.",
+        "title_bn": "শেরপুরে নিষিদ্ধ ঘোষিত ছা্ত্ৰলীগের ২৬ নেতাকর্মী আটক",
+        "title_en": "26 BCL activists detained in Sherpur",
+        "summary_bn": "শেরপুরের ঝিনাইগাতী উপজেলায় মিছিলের প্রস্তুতিকালে নিষিদ্ধ ঘোষিত বাংলাদেশ ছাত্রলীদের ২৬ জন নেতা ও কর্মীকে আটক করেছে পুলিশ।",
+        "summary_en": "Police detained 26 leaders and activists of the banned Bangladesh Chhatra League in Sherpur's Jhinaigati upazila while they prepared for a procession.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T18:00:00+00:00",
-        "lead_bn": "বাংলাদেশের প্রথম বৈদ্যুতিক যান প্রস্তুতকারী কারখানা ডিসেম্বরের মাঝামাঝিতে উৎপাদনে যাওয়ার প্রস্তুতি নিচ্ছে।",
-        "lead_en": "The countrys first electric vehicle manufacturing plant is set to begin production by the middle of December.",
+        "published_at": "2026-11-29T18:15:00+00:00",
+        "lead_bn": "শেরপুরের ঝিনাইগাতী উপজেলায় মিছিলের প্রস্তুতিকালে নিষিদ্ধ ঘোষিত বাংলাদেশ ছাত্রলীদের ২৬ জন নেতা ও কর্মীকে আটক করেছে পুলিশ।",
+        "lead_en": "Police detained 26 leaders and activists of the banned Bangladesh Chhatra League in Sherpur's Jhinaigati upazila while they prepared for a procession.",
         "bullets_bn": [
-          "বাংলাদেশ অটো ইন্ডাস্ট্রিজ লিমিটেড মীরসরাইয়ের বিশেষ অর্থনৈতিক অঞ্চলে এই কারখানা গড়ে তুলেছে।",
-          "কারখানাটি বর্তমানে গ্যাস সংযোগের অপেক্ষায় রয়েছে বলে জানিয়েছে সংশ্লিষ্ট কর্তৃপক্ষ।",
-          "গ্যাস সংযোগ পাওয়ার সঙ্গে সঙ্গেই উৎপাদন শুরু হবে বলে জানান প্রধান ব্যবসা কর্মকর্তা মোহাম্মদ সাজ্জাদ হোসেন।"
+          "ঝিনাইগাতী উপজেলার দারিকালীনাগর এলাকা থেকে তাদের আটক করা হয়।",
+          "পুলিশ জানিয়েছে, ৫০ থেকে ৬০ জনের একটি দল মিছিল বের করার প্রস্তুতি নিচ্ছিল।",
+          "আটককৃতদের বিরুদ্ধে আইনি ব্যবস্থা নেওয়া হচ্ছে বলে জানান ঝিনাইগাতী থানার ভারপ্রাপ্ত কর্মকর্তা এস এম নূর মোহাম্মদ।"
         ],
         "bullets_en": [
-          "Bangladesh Auto Industries Limited developed the plant at the National Special Economic Zone in Mirsarai.",
-          "The plant is now awaiting a gas connection to begin production.",
-          "Chief business officer Mohammad Sajjad Hossain stated production will start immediately after gas supply."
+          "They were detained from the Darikalinagar area of Jhinaigati upazila on Sunday night.",
+          "Police said a group of 50 to 60 people was preparing to bring out a procession.",
+          "Jhinaigati Police Station Officer-in-Charge SM Nur Mohammad said legal action was being taken against them."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "চট্টগ্রামের মীরসরাই উপজেলায় জাতীয় বিশেষ অর্থনৈতিক অঞ্চলে ১০০ একর জমির ওপর এই কারখানা তৈরি করেছে বাংলাদেশ অটো ইন্ডাস্ট্রিজ লিমিটেড। এর মধ্যে প্রায় ৬০ একর জমিতে প্রয়োজনীয় সুবিধা ও সংযোগ অবকাঠামো তৈরি করা হয়েছে। অর্থনৈতিক অঞ্চলের কেন্দ্রীয় সরবরাহ পয়েন্টের সঙ্গে সংযোগকারী ৩.৬ কিলোমিটার অভ্যন্তরীণ গ্যাস পাইপলাইনের কাজ শেষের পথে রয়েছে। কর্তৃপক্ষ তিনটি উৎপাদনমুখী কারখানাকে অগ্রাধিকার ভিত্তিতে গ্যাস সরবরাহের অনুমোদন দিয়েছে। পাইপলাইন স্থাপন ও চাপ পরীক্ষার পর গ্যাস সরবরাহ শুরু হবে।",
-        "details_en": "Bangladesh Auto Industries Limited developed the plant on 100 acres of land at the National Special Economic Zone in Mirsarai upazila of Chattogram. The company has developed necessary facilities on around 60 acres. Work on a 3.6-kilometre internal gas pipeline linking the plant to the central supply point is nearing completion. The authority approved priority gas supply to three production-ready plants, including BAIL. Pipeline installation and pressure tests will precede the gas supply.",
-        "hook_bn": "'ম্যান, মেশিন অ্যান্ড ম্যাটেরিয়ালস আর রেডি'",
-        "kicker_bn": "নতুন কারখানা",
-        "share_value": true,
-        "question_bn": "দেশে বৈদ্যুতিক যান উৎপাদনে যাওয়া শুরু হলে যাতায়াত ব্যবস্থায় কেমন পরিবর্তন আসবে বলে আপনার মনে হয়?"
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "শেরপুরে মিছিলের প্রস্তুতিকালে ২৬ নেতাকর্মী আটক",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T21:01:38.433166+00:00"
+      }
+    },
+    {
+      "story_id": "abc08921-7f71-56fd-8713-48af48546bc5",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGVmZW5zZSUyMHNlY3JldGFyeSUyMHJlbW92ZWQlMjBzZWNyZXRhcnklMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTU5ODYwODV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-29T18:01:34+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.0283,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1185164",
+          "title": "সরানো হলো প্রতিরক্ষা সচিবকে, খাদ্য মন্ত্রণালয়ে নতুন সচিব",
+          "snippet": "সরানো হলো প্রতিরক্ষা সচিবকে, খাদ্য মন্ত্রণালয়ে নতুন সচিব"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "প্রতিরক্ষা সচিবকে সরানো হয়েছে এবং নতুন সচিব নিয়োগ দেওয়া হয়েছে",
+        "title_en": "Defense secretary removed and new secretary appointed",
+        "summary_bn": "প্রতিরক্ষা মন্ত্রণালয়ের সচিব মো. আশরাফ উদ্দিনকে সরিয়ে দেওয়া হয়েছে এবং খাদ্য মন্ত্রণালয়ের ভারপ্রাপ্ত সচিব নিয়োগ পেয়েছেন মু. জসীম উদ্দিন খান।",
+        "summary_en": "Defense Ministry Secretary Md. Ashraf Uddin has been removed and Mu. Jasim Uddin Khan has been appointed acting secretary of the Food Ministry.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T18:01:34+00:00",
+        "lead_bn": "প্রতিরক্ষা মন্ত্রণালয়ের সচিব মো. আশরাফ উদ্দিনকে সরিয়ে দেওয়া হয়েছে এবং খাদ্য মন্ত্রণালয়ের ভারপ্রাপ্ত সচিব নিয়োগ পেয়েছেন মু. জসীম উদ্দিন খান।",
+        "lead_en": "Defense Ministry Secretary Md. Ashraf Uddin has been removed and Mu. Jasim Uddin Khan has been appointed acting secretary of the Food Ministry.",
+        "bullets_bn": [
+          "প্রতিরক্ষা সচিব মো. আশরাফ উদ্দিনকে তার দায়িত্ব থেকে সরিয়ে দেওয়া হয়েছে।",
+          "খাদ্য মন্ত্রণালয়ের ভারপ্রাপ্ত সচিব হিসেবে নিয়োগ পেয়েছেন মু. জসীম উদ্দিন খান।",
+          "মু. জসীম উদ্দিন খান এর আগে খাদ্য অধিদপ্তরের মহাপরিচালক (অতিরিক্ত সচিব) হিসেবে দায়িত্ব পালন করছিলেন।"
+        ],
+        "bullets_en": [
+          "Defense Secretary Md. Ashraf Uddin has been removed from his responsibilities.",
+          "Mu. Jasim Uddin Khan has been appointed as the acting secretary of the Food Ministry.",
+          "Mu. Jasim Uddin Khan was previously serving as the Director General (Additional Secretary) of the Directorate of Food."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "প্রতিরক্ষা সচিবকে সরানো হলো",
+        "kicker_bn": "প্রশাসন",
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
@@ -68,7 +221,7 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-29T20:01:44.912727+00:00"
+        "checked_at": "2026-11-29T21:01:38.433166+00:00"
       }
     }
   ]
