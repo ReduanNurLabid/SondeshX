@@ -1,148 +1,231 @@
 {
-  "updated_at": "2026-11-29T09:00:44.672900",
-  "total_stories": 3,
+  "updated_at": "2026-11-29T10:00:45.437793",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "96c2b77d-bd66-52e4-9f8a-46ad8373172b",
-      "primary_category": "governance_law",
+      "story_id": "624affd4-513d-53de-86e0-68251b4bb03a",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy",
-        "society_education"
+        "economy_business",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
-        "#Governance"
+        "#Pakistan",
+        "#TCB",
+        "#Trade"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-29%2Fovtakmpi%2Ffa196e30-5c2e-4f59-8053-d5ebcc5ce76d.jfif?rect=0%2C144%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1722871513349-45c61ed6aa5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGVjb25vbXklMjBiYW5nbGFkZXNofGVufDF8MHx8fDE3OTU5NDY0ODl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-29T07:58:55+00:00",
+      "published_at": "2026-11-29T09:14:34+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.9492,
+      "importance_score": 7.75,
+      "rank_score": 5.7428,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/ixc8pmwih7",
-          "title": "ভালো চাকরি আর বিয়ের আশ্বাসে সাগরপথে নেওয়া হচ্ছিল মালয়েশিয়া, ৩১৭ জন উদ্ধার, আটক ৭",
-          "snippet": "ভালো চাকরি আর বিয়ের আশ্বাসে সাগরপথে নেওয়া হচ্ছিল মালয়েশিয়া, ৩১৭ জন উদ্ধার, আটক ৭"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426074/bangladesh-pakistan-sign-5-year-mou-to-boost",
+          "title": "Bangladesh, Pakistan sign 5-year MoU to boost essential commodities trade",
+          "snippet": "Bangladesh, Pakistan sign 5-year MoU to boost essential commodities trade"
         },
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/823566/%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%AA%E0%A6%A5%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC-%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0-%E0%A7%A9%E0%A7%A7%E0%A7%AD",
-          "title": "সাগরপথে মালয়েশিয়ায় মানবপাচারের চেষ্টা, উদ্ধার ৩১৭",
-          "snippet": "সাগরপথে মালয়েশিয়ায় মানবপাচারের চেষ্টা, উদ্ধার ৩১৭"
+          "name": "The Business Standard Economy",
+          "url": "https://www.tbsnews.net/economy/tcb-signs-five-year-mou-pakistans-tcp-stabilise-essential-commodity-market-1617246",
+          "title": "TCB signs five-year MoU with Pakistan's TCP to stabilise essential commodity market",
+          "snippet": "TCB signs five-year MoU with Pakistan's TCP to stabilise essential commodity market"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/vak49ihr6s",
+          "title": "পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের",
+          "snippet": "পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/bangladesh-pakistan-sign-5-year-mou-to-stabilise-essential-commodity-market",
+          "title": "Bangladesh, Pakistan sign MoU on essential commodity trade",
+          "snippet": "Bangladesh, Pakistan sign MoU on essential commodity trade"
         }
       ],
       "daily_buzz": {
-        "title_bn": "টেকনাফ উপকূলে ৩১৭ জন উদ্ধার, আটক ৭",
-        "title_en": "Three hundred seventeen rescued off Teknaf coast, seven detained",
-        "summary_bn": "মালয়েশিয়া নেওয়ার চেষ্টার সময় কক্সবাজারের টেকনাফ উপকূল থেকে নারী ও শিশুসহ ৩১৭ জনকে উদ্ধার করেছে কোস্টগার্ড এবং সাতজনকে আটক করা হয়েছে।",
-        "summary_en": "Coast Guard rescued three hundred seventeen people including women and children and detained seven during an attempt to take them to Malaysia from Teknaf coast.",
+        "title_bn": "বাংলাদেশ ও পাকিস্তানের মধ্যে পাঁচ বছর মেয়াদি বাণিজ্য সমঝোতা সই হয়েছে।",
+        "title_en": "Bangladesh and Pakistan signed a five-year trade memorandum of understanding.",
+        "summary_bn": "নিত্যপ্রয়োজনীয় পণ্য ও কৃষি পণ্যের জিটুজি বাণিজ্য বাড়াতে বাংলাদেশ ও পাকিস্তানের মধ্যে পাঁচ বছর মেয়াদি সমঝোতা স্মারক সই হয়েছে।",
+        "summary_en": "Bangladesh and Pakistan signed a five-year memorandum of understanding to expand government-to-government trade in essential commodities and agricultural products.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy",
-          "society_education"
+          "economy_business",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T07:58:55+00:00",
-        "lead_bn": "মালয়েশিয়া নেওয়ার চেষ্টার সময় কক্সবাজারের টেকনাফ উপকূল থেকে নারী ও শিশুসহ ৩১৭ জনকে উদ্ধার করেছে কোস্টগার্ড এবং সাতজনকে আটক করা হয়েছে।",
-        "lead_en": "Coast Guard rescued three hundred seventeen people including women and children and detained seven during an attempt to take them to Malaysia from Teknaf coast.",
+        "published_at": "2026-11-29T09:14:34+00:00",
+        "lead_bn": "নিত্যপ্রয়োজনীয় পণ্য ও কৃষি পণ্যের জিটুজি বাণিজ্য বাড়াতে বাংলাদেশ ও পাকিস্তানের মধ্যে পাঁচ বছর মেয়াদি সমঝোতা স্মারক সই হয়েছে।",
+        "lead_en": "Bangladesh and Pakistan signed a five-year memorandum of understanding to expand government-to-government trade in essential commodities and agricultural products.",
         "bullets_bn": [
-          "উদ্ধার হওয়া ব্যক্তিদের মধ্যে ২৭০ জন বাংলাদেশের নাগরিক এবং অন্যরা কক্সবাজারের রোহিঙ্গা আশ্রয়শিবিরের বাসিন্দা।",
-          "কোস্টগার্ডের চট্টগ্রাম মিডিয়া কর্মকর্তা লেফটেন্যান্ট কমান্ডার সুমন আল মুকিত ট্রলারসহ ৩১৭ জনকে উদ্ধারের বিষয়টি নিশ্চিত করেন।",
-          "পুরুষদের ভালো চাকরি এবং মেয়েদের বিয়ের প্রলোভন দেখিয়ে টেকনাফে আনা হয়েছিল বলে কোস্টগার্ড ও স্থানীয় লোকজন জানান।"
+          "ট্রেডিং করপোরেশন অব বাংলাদেশ এবং ট্রেডিং করপোরেশন অব পাকিস্তানের মধ্যে এই সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।",
+          "চুক্তির আওতায় চাল, গম, চিনি, ভোজ্যতেল, ডাল, আলু, পেঁয়াজ এবং কৃষি উপকরণ আমদানি ও রপ্তানি করা যাবে।",
+          "উভয় দেশ নিজেদের প্রয়োজন অনুযায়ী এই পণ্যগুলো আমদানি ও রপ্তানি করতে পারবে।"
         ],
         "bullets_en": [
-          "Among the rescued people, two hundred seventy are Bangladeshi citizens and others are residents of Rohingya camps in Cox's Bazar.",
-          "Coast Guard Chittagong media official Lieutenant Commander Sumon Al Mukit confirmed the rescue of three hundred seventeen people along with the trawler.",
-          "Coast Guard and locals stated that men were lured with good jobs and women with marriage proposals before being brought to Teknaf."
+          "The memorandum of understanding was signed between the Trading Corporation of Bangladesh and the Trading Corporation of Pakistan.",
+          "Under the agreement, rice, wheat, sugar, edible oil, pulses, potatoes, onions, and agricultural inputs can be imported and exported.",
+          "Both countries will be able to import and export these commodities based on their respective needs."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মালয়েশিয়া পাঠানোর উদ্দেশ্যে উদ্ধার হওয়া ব্যক্তিদের টেকনাফের বাহারছড়া ইউনিয়নের বিভিন্ন ঘাট দিয়ে ট্রলারে তোলা হয়েছিল। উখিয়া ও টেকনাফের বিভিন্ন রোহিঙ্গা ক্যাম্প ছাড়াও কক্সবাজার, চট্টগ্রাম, বান্দরবানসহ দেশের বিভিন্ন জেলা থেকে তাঁদের নিয়ে আসা হয়। মানব পাচারকারী দলের সদস্যরা বাহারছড়ার পাহাড়ের বিভিন্ন আস্তানায় তাঁদের আটকে রেখে পরে বড় নৌযানে তুলে দেন।",
-        "details_en": "The rescued individuals were loaded onto a trawler through various ghats of Baharchhara union in Teknaf with the intention of sending them to Malaysia. They were brought from various districts including Cox's Bazar, Chittagong, Bandarban, besides Rohingya camps in Ukhiya and Teknaf. Members of the human trafficking gang kept them confined in hideouts in the hills of Baharchhara before transferring them to a larger boat.",
-        "hook_bn": "টেকনাফ উপকূলে ৩১৭ জন উদ্ধার, আটক ৭",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "নিত্যপণ্যের সরবরাহ ব্যবস্থা শক্তিশালী করা, খাদ্যনিরাপত্তা নিশ্চিত করা এবং আমদানির বিকল্প উৎস সম্প্রসারণের লক্ষ্যে পাকিস্তানের সঙ্গে সরকারি পর্যায়ে বাণিজ্য সহযোগিতার নতুন দ্বার উন্মোচিত হয়েছে। সচিবালয়ে এই সমঝোতা স্মারক স্বাক্ষরিত হয়।",
+        "details_en": "New doors of government-to-government trade cooperation with Pakistan have opened to strengthen the supply system of essential commodities, ensure food security, and expand alternative sources of import. The memorandum was signed at the secretariat.",
+        "hook_bn": "বাংলাদেশ ও পাকিস্তানের মধ্যে নতুন বাণিজ্য সমঝোতা",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": null
+        "question_bn": "নিত্যপ্রয়োজনীয় পণ্যের আমদানির বিকল্প উৎস সম্প্রসারণে এই সমঝোতা কেমন ভূমিকা রাখবে বলে আপনার মনে হয়?"
       },
       "desk_importance": 7.0,
-      "outlet_count": 2,
+      "outlet_count": 5,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-29T09:02:03.692724+00:00"
+        "checked_at": "2026-11-29T10:02:15.512318+00:00"
       }
     },
     {
-      "story_id": "2ee9f532-00e4-52fa-830d-9554c722f7a9",
-      "primary_category": "governance_law",
+      "story_id": "9c732f6c-6091-581f-b5cf-d437226e919f",
+      "primary_category": "economy_business",
       "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshBank",
+        "#MFS",
+        "#BFIU",
+        "#Gopalganj"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/27/gopalganj-mfs.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-29T09:40:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5274,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/over-1-lakh-mfs-accounts-closed-including-those-opened-gopalganj-over-suspicious",
+          "title": "Over 1 lakh MFS accounts closed, including those opened in Gopalganj, over suspicious transactions: BB",
+          "snippet": "Over 1 lakh MFS accounts closed, including those opened in Gopalganj, over suspicious transactions: BB"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সন্দেহজনক লেনদেনের অভিযোগে লক্ষাধিক এমএফএস হিসাব বন্ধ করেছে বাংলাদেশ ব্যাংক।",
+        "title_en": "Bangladesh Bank closes over one lakh MFS accounts over suspicious transactions.",
+        "summary_bn": "সন্দেহজনক লেনদেন শনাক্ত হওয়ায় বাংলাদেশ ব্যাংকের নির্দেশে এক লক্ষের বেশি মোবাইল আর্থিক সেবার হিসাব বন্ধ করেছে এমএফএস প্রদানকারীরা।",
+        "summary_en": "More than one lakh mobile financial service accounts have been closed following suspicious transactions, according to Bangladesh Bank.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T09:40:00+00:00",
+        "lead_bn": "সন্দেহজনক লেনদেন শনাক্ত হওয়ায় বাংলাদেশ ব্যাংকের নির্দেশে এক লক্ষের বেশি মোবাইল আর্থিক সেবার হিসাব বন্ধ করেছে এমএফএস প্রদানকারীরা।",
+        "lead_en": "More than one lakh mobile financial service accounts have been closed following suspicious transactions, according to Bangladesh Bank.",
+        "bullets_bn": [
+          "বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিটের সবুজ সংকেত না পাওয়া পর্যন্ত এই হিসাবগুলো বন্ধ থাকবে।",
+          "বাংলাদেশ ব্যাংকের মুখপাত্র ও নির্বাহী পরিচালক আরিফ হোসেন খান এ তথ্য জানিয়েছেন।",
+          "ঢাকাসহ অন্যান্য জেলায় বসবাসকারী গোপালগঞ্জের বাসিন্দাদের খোলা হিসাবও এর মধ্যে রয়েছে।"
+        ],
+        "bullets_en": [
+          "The accounts will remain closed until the Bangladesh Financial Intelligence Unit gives the green light to reopen them.",
+          "Bangladesh Bank spokesperson and Executive Director Arief Hossain Khan provided the information.",
+          "Accounts opened in Gopalganj by people now living in Dhaka or other districts were also included."
+        ],
+        "impact_bn": "গোপালগঞ্জের এমএফএস গ্রাহকেরা অ্যাকাউন্ট সচল রাখতে না পেরে জরুরি প্রয়োজনে টাকা উত্তোলন, তহবিল স্থানান্তর বা সঞ্চয় ব্যবহার করতে পারছেন না।",
+        "impact_en": "MFS customers in Gopalganj are unable to withdraw money, transfer funds or access savings for urgent needs due to account suspensions.",
+        "details_bn": "বাংলাদেশ ব্যাংক সূত্র জানিয়েছে, বন্ধ হওয়া হিসাবের প্রকৃত সংখ্যা আরও বেশি। ব্যক্তিগত অ্যাকাউন্ট স্থগিত থাকায় গোপালগঞ্জের গ্রাহকেরা ভোগান্তিতে পড়েছেন এবং সচল হিসাবের গ্রাহকেরাও হিসাব বন্ধের ভয়ে টাকা তুলে নিচ্ছেন। এই বিঘ্ন শুরু হয়েছিল ের দুপুর নাগাদ এবং সন্ধ্যা পর্যন্ত স্বাভাবিক সেবা শুরু হয়নি।",
+        "details_en": "A senior Bangladesh Bank official stated that the actual number of closed accounts was even higher. The disruption began around noon on Wednesday and normal services had not resumed as of prompting active customers to withdraw their balances out of fear.",
+        "hook_bn": "বন্ধ লক্ষাধিক এমএফএস অ্যাকাউন্ট, ভোগান্তিতে গ্রাহক",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এমএফএস হিসাব কি বর্তমানে সচল রয়েছে?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T10:02:15.512318+00:00"
+      }
+    },
+    {
+      "story_id": "baed8886-afbf-55c7-8507-539a57939e7f",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#JamaatEIslami",
-        "#MiaGolamParwar",
-        "#Bangladesh"
+        "#SardarMdSakhawatHusain",
+        "#DhakaMedicalCollegeHospital",
+        "#ChattogramMedicalCollegeHospital"
       ],
-      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMGphbWFhdCUyMGlzbGFtaSUyMGFubm91bmNlcyUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NTk0Mjg5OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/29/image-451367-1795939380.jpg",
       "image_caption": null,
-      "published_at": "2026-11-29T08:14:51+00:00",
+      "published_at": "2026-11-29T08:10:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.25,
-      "rank_score": 3.7349,
+      "rank_score": 3.5098,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426070/jamaat-to-hold-protest-rallies-across-bangladesh",
-          "title": "Jamaat to hold protest rallies across Bangladesh Monday",
-          "snippet": "Jamaat to hold protest rallies across Bangladesh Monday"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/two-neuroscience-centres-be-established-dhaka-ctg-sakhawat-1617276",
+          "title": "Two neuroscience centres to be established in Dhaka, Ctg: Sakhawat",
+          "snippet": "Two neuroscience centres to be established in Dhaka, Ctg: Sakhawat"
         },
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/823569/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8B%E0%A6%AD-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-%E0%A6%B8%E0%A6%AB%E0%A6%B2-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0",
-          "title": "সারা দেশে বিক্ষোভ কর্মসূচি সফল করতে জামায়াতের জরুরি নির্দেশনা",
-          "snippet": "সারা দেশে বিক্ষোভ কর্মসূচি সফল করতে জামায়াতের জরুরি নির্দেশনা"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/health/post-1227034/",
+          "title": "ঢাকা ও চট্টগ্রামে নিউরোসায়েন্স সেন্টার স্থাপন করবে সরকার",
+          "snippet": "ঢাকা ও চট্টগ্রামে নিউরোসায়েন্স সেন্টার স্থাপন করবে সরকার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশ জামায়াতে ইসলামীর সারা দেশে বিক্ষোভ সমাবেশ ও মিছিল ঘোষণা",
-        "title_en": "Bangladesh Jamaat-e-Islami announces nationwide protest rallies and processions",
-        "summary_bn": "বাংলাদেশ জামায়াতে ইসলামী দেশের সব উপজেলা ও থানায় বিক্ষোভ সমাবেশ ও মিছিল করবে বলে ঘোষণা দিয়েছে।",
-        "summary_en": "Bangladesh Jamaat-e-Islami has announced that it will hold protest rallies and processions in all upazilas and thanas across the country.",
+        "title_bn": "ঢাকা ও চট্টগ্রামে দুটি নিউরোসায়েন্স সেন্টার স্থাপন করা হবে",
+        "title_en": "Two neuroscience centres will be established in Dhaka and Chattogram",
+        "summary_bn": "বিশেষায়িত চিকিৎসা বাড়াতে ঢাকা ও চট্টগ্রামে দুটি নিউরোসায়েন্স সেন্টার স্থাপন করা হবে বলে জানিয়েছেন স্বাস্থ্য ও পরিবার কল্যাণমন্ত্রী সরদার মো. সাখাওয়াত হোসেন।",
+        "summary_en": "Health and Family Welfare Minister Sardar Md Sakhawat Husain said two neuroscience centres will be established in Dhaka and Chattogram.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T08:14:51+00:00",
-        "lead_bn": "বাংলাদেশ জামায়াতে ইসলামী দেশের সব উপজেলা ও থানায় বিক্ষোভ সমাবেশ ও মিছিল করবে বলে ঘোষণা দিয়েছে।",
-        "lead_en": "Bangladesh Jamaat-e-Islami has announced that it will hold protest rallies and processions in all upazilas and thanas across the country.",
+        "published_at": "2026-11-29T08:10:00+00:00",
+        "lead_bn": "বিশেষায়িত চিকিৎসা বাড়াতে ঢাকা ও চট্টগ্রামে দুটি নিউরোসায়েন্স সেন্টার স্থাপন করা হবে বলে জানিয়েছেন স্বাস্থ্য ও পরিবার কল্যাণমন্ত্রী সরদার মো. সাখাওয়াত হোসেন।",
+        "lead_en": "Health and Family Welfare Minister Sardar Md Sakhawat Husain said two neuroscience centres will be established in Dhaka and Chattogram.",
         "bullets_bn": [
-          "দলের পক্ষ থেকে পূর্বঘোষিত এ কর্মসূচি সর্বাত্মকভাবে সফল করার আহ্বান জানানো হয়েছে।",
-          "জামায়াতের সেক্রেটারি জেনারেল এবং সাবেক এমপি মিয়া গোলাম পারওয়ার দেশবাসীর প্রতি কর্মসূচিতে অংশগ্রহণের আহ্বান জানিয়ে একটি বিবৃতি দিয়েছেন।",
-          "কেন্দ্রীয় প্রচার বিভাগের সিনিয়র প্রচার-সহকারী মুজিবুল আলমের স্বাক্ষরিত এক বিবৃতিতে এসব নির্দেশনার কথা জানানো হয়।"
+          "চলতি সপ্তাহে ঢাকা মেডিকেল কলেজ হাসপাতাল ও চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের পরিচালকদের সঙ্গে বৈঠক অনুষ্ঠিত হবে।",
+          "বৈঠকে অবকাঠামো, কর্মপরিকল্পনা ও আর্থিক প্রয়োজন নির্ধারণ করা হবে বলে জানান মন্ত্রী।",
+          "চলতি অর্থবছরের মধ্যেই প্রয়োজনীয় তহবিল বরাদ্দের উদ্যোগ নেবে সরকার।"
         ],
         "bullets_en": [
-          "The party has called on people to make the previously announced program a success.",
-          "Jamaat Secretary General and former MP Mia Golam Parwar issued a statement urging people to participate in the program.",
-          "These directives were announced in a statement signed by Mujibul Alam, senior publicity assistant of the central publicity department."
+          "Meetings will be held this week with the directors of Dhaka Medical College Hospital and Chattogram Medical College Hospital.",
+          "The meetings will determine infrastructure, action plans and financial requirements, the minister said.",
+          "The government will take initiatives to allocate required funds within the current fiscal year."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "১১ দলীয় ঐক্যের সাত দফা দাবি আদায় এবং দেশের আইনশৃঙ্খলা পরিস্থিতির অবনতির প্রতিবাদে বাংলাদেশ জামায়াতে ইসলামী সারা দেশে এই কর্মসূচি পালন করবে। রোববার কেন্দ্রীয় প্রচার বিভাগের সিনিয়র প্রচার-সহকারী মুজিবুল আলমের স্বাক্ষরিত এক বিবৃতিতে এই নির্দেশনার কথা জানানো হয়। এছাড়া জামায়াত সেক্রেটারি জেনারেল এবং সাবেক এমপি মিয়া গোলাম পারওয়ার দেশবাসীর প্রতি পূর্বঘোষিত কর্মসূচি সফল করার আহ্বান জানিয়ে বিবৃতি দিয়েছেন।",
-        "details_en": "Bangladesh Jamaat-e-Islami is holding the program to press home the seven-point demands of the 11-party alliance and in protest against the deterioration of the country's law and order situation. The directives were issued on Sunday in a statement signed by Mujibul Alam, senior publicity assistant of the central publicity department. Jamaat Secretary General and former MP Mia Golam Parwar also issued a statement urging people to make the previously announced program a success.",
-        "hook_bn": "উপজেলায় জামায়াতের বিক্ষোভ সমাবেশ ও মিছিল",
-        "kicker_bn": "জরুরি নির্দেশনা",
+        "details_bn": "আগরগাঁওয়ের জাতীয় স্নায়ুবিজ্ঞান ইনস্টিটিউট ও হাসপাতালে বিশ্ব মুভমেন্ট ডিজর্ডারস ডে ২০২৬ উপলক্ষে আয়োজিত আলোচনা সভায় প্রধান অতিথির বক্তব্যে স্বাস্থ্যমন্ত্রী জানান, দেশে বর্তমানে প্রায় ৮২ হাজার চিকিৎসকের ঘাটতি রয়েছে এবং সরকার দ্রুত ৫ হাজার চিকিৎসক নিয়োগের উদ্যোগ নিচ্ছে।",
+        "details_en": "Addressing a discussion marking World Movement Disorders Day 2026 at the National Institute of Neurosciences and Hospital in Agargaon, the health minister said the country has a shortage of around 82,000 doctors and the government is taking measures to recruit 5,000 doctors.",
+        "hook_bn": "ঢাকা ও চট্টগ্রামে দুটি নিউরোসায়েন্স সেন্টার হবে",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": "আপনার এলাকায় আইনশৃঙ্খলা পরিস্থিতি নিয়ে আপনার মতামত কী?"
+        "question_bn": "বিশেষায়িত চিকিৎসা সেবা বাড়ানোর এই উদ্যোগ সাধারণ মানুষের কতটুকু উপকারে আসবে বলে আপনার মনে হয়?"
       },
       "desk_importance": 6.0,
       "outlet_count": 2,
@@ -150,89 +233,217 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-29T09:02:03.692724+00:00"
+        "checked_at": "2026-11-29T10:02:15.512318+00:00"
       }
     },
     {
-      "story_id": "f48d61eb-2930-5330-83f0-7d5d83289383",
-      "primary_category": "society_education",
+      "story_id": "282f2398-aeb3-59d5-9046-eb751377fbad",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
-        "climate_environment"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Gopalganj",
-        "#HSC",
-        "#DhakaEducationBoard"
+        "#NarayanganjBNP",
+        "#AbulKawsarAsha",
+        "#AwamiLeague"
       ],
-      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZWR1Y2F0aW9uJTIwdW5pdmVyc2l0eSUyMHN0dWRlbnRzJTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk1ODc0NDg5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/29/bnp_convener.jpg",
       "image_caption": null,
-      "published_at": "2026-11-29T08:33:15+00:00",
+      "published_at": "2026-11-29T09:35:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.944,
+      "importance_score": 5.0,
+      "rank_score": 2.4378,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/education/426072/gopalganj-hsc-supplementary-exams-shifted-to",
-          "title": "Gopalganj HSC supplementary exams shifted to Faridpur, Madaripur",
-          "snippet": "Gopalganj HSC supplementary exams shifted to Faridpur, Madaripur"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/education/examination/8z1yqbfg3f",
-          "title": "গোপালগঞ্জ থেকে সরিয়ে নেওয়া হলো এইচএসসির সাপ্লিমেন্টারি পরীক্ষা, দেখে নিন কেন্দ্র",
-          "snippet": "গোপালগঞ্জ থেকে সরিয়ে নেওয়া হলো এইচএসসির সাপ্লিমেন্টারি পরীক্ষা, দেখে নিন কেন্দ্র"
-        },
-        {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/education/gopalganj-hsc-supplementary-exams-be-held-faridpur-madaripur-1617251",
-          "title": "Gopalganj's supplementary HSC exams to be held in Faridpur, Madaripur",
-          "snippet": "Gopalganj's supplementary HSC exams to be held in Faridpur, Madaripur"
+          "url": "https://www.tbsnews.net/bangladesh/narayanganj-mps-son-issued-show-cause-notice-bnp-over-alleged-ties-banned-awami-league",
+          "title": "Narayanganj MP's son issued show-cause notice by BNP over alleged ties with banned Awami League",
+          "snippet": "Narayanganj MP's son issued show-cause notice by BNP over alleged ties with banned Awami League"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গোপালগঞ্জের এইচএসসি সাপ্লিমেন্টারি পরীক্ষা ফরিদপুর ও মাদারীপুরে স্থানান্তরিত হয়েছে।",
-        "title_en": "Gopalganj HSC supplementary exams shifted to Faridpur and Madaripur.",
-        "summary_bn": "অनুসূচিত পরিবেশ না থাকায় গোপালগঞ্জের পাঁচটি কেন্দ্রের উচ্চ মাধ্যমিক সার্টিফিকেট এবং সমমানের সম্পূরক পরীক্ষা পার্শ্ববর্তী জেলার কেন্দ্রে স্থানান্তরিত করা হয়েছে।",
-        "summary_en": "Due to an unfavourable environment in Gopalganj, HSC and equivalent supplementary exams at five centres have been moved to neighbouring districts.",
+        "title_bn": "নারায়ণগঞ্জে বিএনপি নেতার ছেলেকে কারণ দর্শানোর নোটিশ দেওয়া হয়েছে",
+        "title_en": "Narayanganj BNP issues show-cause notice to party leader's son",
+        "summary_bn": "নারায়ণগঞ্জ মহানগর বিএনপি দলীয় নেতার বিরুদ্ধে নিষিদ্ধ আওয়ামী লীগের সঙ্গে সম্পৃক্ততার অভিযোগে কারণ দর্শানোর নোটিশ দিয়েছে।",
+        "summary_en": "The Narayanganj city BNP issued a show-cause notice to a party leader over alleged ties with the banned Awami League.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T09:35:00+00:00",
+        "lead_bn": "নারায়ণগঞ্জ মহানগর বিএনপি দলীয় নেতার বিরুদ্ধে নিষিদ্ধ আওয়ামী লীগের সঙ্গে সম্পৃক্ততার অভিযোগে কারণ দর্শানোর নোটিশ দিয়েছে।",
+        "lead_en": "The Narayanganj city BNP issued a show-cause notice to a party leader over alleged ties with the banned Awami League.",
+        "bullets_bn": [
+          "নোটিশটি ২৬ নভেম্বর দেওয়া হয় এবং ২৭ নভেম্বর রাতে তা প্রকাশ্যে আসে।",
+          "মহানগর বিএনপির আহ্বায়ক ও সদস্য সচিব এই নোটিশ স্বাক্ষর করেন।",
+          "অভিযুক্ত নেতা দাবি করেছেন যে তিনি নোটিশ পেয়ে লিখিত জবাব দিয়েছেন।"
+        ],
+        "bullets_en": [
+          "The notice was issued on 26 November and came to light on the night of 27 November.",
+          "The notice was signed by the metropolitan BNP convener and member secretary.",
+          "The accused leader confirmed receiving the notice and said he submitted a written reply."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নারায়ণগঞ্জ মহানগর বিএনপি দলীয় শৃঙ্খলা ভঙ্গের অভিযোগে যৌথ আহ্বায়ক আবুল কাওসার আশাকে কারণ দর্শানোর নোটিশ দিয়েছে। তিনি নারায়ণগঞ্জ-৫ আসনের বিএনপির সাংসদ অ্যাডভোকেট আবুল কালামের ছেলে এবং তাঁর রাজনৈতিক সচিব। নোটিশে অভিযোগ করা হয়, তিনি ব্যক্তিগত লাভের জন্য সাবেক সংসদ সদস্য শামীম ওসমান ও সেলিম ওসমানের সহযোগীদের সরকারি কার্যক্রমে যুক্ত করেছেন এবং দলীয় নেতাকর্মীদের বাদ দিয়ে তাদের প্রাধান্য দিয়েছেন।",
+        "details_en": "The Narayanganj city BNP issued a show-cause notice to Joint Convener Abul Kawsar Asha over alleged close ties with Awami League and Jatiyo Party leaders. Asha is the son of Narayanganj-5 MP Advocate Abul Kalam and serves as his political secretary. The notice accused him of involving associates of former MPs Shamim Osman and Salim Osman in key government activities and giving them prominence over dedicated BNP activists.",
+        "hook_bn": "নারায়ণগঞ্জে বিএনপি নেতার ছেলেকে কারণ দর্শানোর নোটিশ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T10:02:15.512318+00:00"
+      }
+    },
+    {
+      "story_id": "90b87247-70b1-5dcb-b1a3-6f5e58f4e504",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#MahdiAmin",
+        "#NariMaitree",
+        "#BangladeshShilpakalaAcademy"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/29/mahdi_amin_at_tobacco_harms_.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-29T08:35:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.301,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/govt-drafting-rules-under-amended-tobacco-control-law-protect-youth-mahdi-amin-1617301",
+          "title": "Govt drafting rules under amended tobacco control law to protect youth: Mahdi Amin",
+          "snippet": "Govt drafting rules under amended tobacco control law to protect youth: Mahdi Amin"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "তরুণদের রক্ষায় তামাক নিয়ন্ত্রণ আইনের অধীনে বিধিমালা তৈরি করছে সরকার",
+        "title_en": "Govt drafting rules under amended tobacco control law to protect youth",
+        "summary_bn": "তরুণদের তামাক ও নিকোটিন পণ্যের ক্ষতিকর প্রভাব থেকে বাঁচাতে সংশোধিত তামাক নিয়ন্ত্রণ আইনের অধীনে বিধিমালা তৈরির কাজ শুরু করেছে সরকার।",
+        "summary_en": "The government has begun drafting rules under the amended tobacco control law to protect young people from tobacco and nicotine products.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "society_education",
-          "climate_environment"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-29T08:33:15+00:00",
-        "lead_bn": "অनুসূচিত পরিবেশ না থাকায় গোপালগঞ্জের পাঁচটি কেন্দ্রের উচ্চ মাধ্যমিক সার্টিফিকেট এবং সমমানের সম্পূরক পরীক্ষা পার্শ্ববর্তী জেলার কেন্দ্রে স্থানান্তরিত করা হয়েছে।",
-        "lead_en": "Due to an unfavourable environment in Gopalganj, HSC and equivalent supplementary exams at five centres have been moved to neighbouring districts.",
+        "published_at": "2026-11-29T08:35:00+00:00",
+        "lead_bn": "তরুণদের তামাক ও নিকোটিন পণ্যের ক্ষতিকর প্রভাব থেকে বাঁচাতে সংশোধিত তামাক নিয়ন্ত্রণ আইনের অধীনে বিধিমালা তৈরির কাজ শুরু করেছে সরকার।",
+        "lead_en": "The government has begun drafting rules under the amended tobacco control law to protect young people from tobacco and nicotine products.",
         "bullets_bn": [
-          "ঢাকা শিক্ষা বোর্ড একটি চিঠিতে এই সিদ্ধান্ত জানিয়েছে।",
-          "পরীক্ষাগুলো ফরিদপুর এবং মাদারীপুরের বিকল্প ভেন্যুতে অনুষ্ঠিত হবে।",
-          "উচ্চ মাধ্যমিক সার্টিফিকেট এবং সমমানের পরীক্ষার ফলাফল প্রকাশিত হয়েছিল ৩১ অক্টোবর।"
+          "প্রধানমন্ত্রীর শিক্ষা বিষয়ক উপদেষ্টা মাহদী আমীন ২৯ নভেম্বর এই কথা জানান।",
+          "বাংলাদেশ শিল্পকলা একাডেমিতে নারী মৈত্রী আয়োজিত এক যুব সম্মেলনে এই কথা বলা হয়।",
+          "তামাক ও নিকোটিন পণ্যের ক্রমবর্ধমান লভ্যতা তরুণদের স্বাস্থ্য, শিক্ষা ও ভবিষ্যতের জন্য হুমকি বলে উল্লেখ করা হয়।"
         ],
         "bullets_en": [
-          "The Dhaka Education Board announced this decision in a letter.",
-          "The exams will be held at alternative venues in Faridpur and Madaripur.",
-          "The HSC and equivalent examination results were published on 31 October."
+          "Mahdi Amin, the prime minister's adviser on education, shared this information on 29 November.",
+          "The remarks came at a youth conference organised by Nari Maitree at Bangladesh Shilpakala Academy.",
+          "The growing availability of tobacco and nicotine products threatens young people's health, education, and future."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "গোপালগঞ্জের এইচএসসি সাপ্লিমেন্টারি পরীক্ষা অন্য জেলায়",
-        "kicker_bn": "নতুন কেন্দ্র",
-        "share_value": true,
-        "question_bn": "পরীক্ষাকেন্দ্র পরিবর্তনের এই সিদ্ধান্তে শিক্ষার্থীদের প্রস্তুতিতে কী ধরনের প্রভাব পড়তে পারে বলে আপনার মনে হয়?"
+        "details_bn": "কনফারেন্সে উপস্থাপিত তথ্য অনুযায়ী, বাংলাদেশে প্রাপ্তবয়স্কদের মধ্যে তামাক ব্যবহারের হার ৩৫.৩ শতাংশ। গ্লোবাল অ্যাডাল্ট টোবাকো সার্ভে ২০১৭ এর প্রাক্কলন অনুযায়ী প্রায় ৩ কোটি ৭৮ লাখ প্রাপ্তবয়স্ক মানুষ তামাক ব্যবহার করতেন। তামাক অ্যাটলাস ২০২৫ এর তথ্যমতে, বাংলাদেশে প্রতি বছর প্রায় দুই লাখ মানুষের মৃত্যু হয় তামাকজনিত রোগে। ঢাকা বিশ্ববিদ্যালয় এবং জনস হপকিন্স বিশ্ববিদ্যালয়ের স্বাস্থ্য অর্থনীতি ইনস্টিটিউটের গবেষণা অনুযায়ী, ২০২৪-২৫ অর্থবছরে তামাক খাত থেকে প্রায় ৪১ হাজার কোটি টাকা রাজস্ব আয় হয়েছে।",
+        "details_en": "According to figures presented at the conference, Bangladesh has an adult tobacco-use rate of 35.3%. The Global Adult Tobacco Survey 2017 estimated around 37.8 million adults used tobacco. Tobacco-related diseases claim nearly 2,00,000 lives annually in Bangladesh, according to the Tobacco Atlas 2025. Research by the Institute of Health Economics at the University of Dhaka and Johns Hopkins University found Bangladesh generated around Tk410 billion in tobacco-related revenue in the 2024-25 fiscal year.",
+        "hook_bn": "দেশের ভবিষ্যৎ নির্ভর করে তরুণদের ওপর",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 3,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-29T09:02:03.692724+00:00"
+        "checked_at": "2026-11-29T10:02:15.512318+00:00"
+      }
+    },
+    {
+      "story_id": "5b19262b-f7fa-50ef-aaff-73ac5eba113a",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#AmirKhosruMahmudChowdhury",
+        "#Inflation",
+        "#MinistryOfPlanning"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Amir%20Khosru%20.jpeg",
+      "image_caption": null,
+      "published_at": "2026-11-29T08:22:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.2731,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/imported-inflation-beyond-govt-control-finance-minister-4335751",
+          "title": "Imported inflation beyond govt control: finance minister",
+          "snippet": "Imported inflation beyond govt control: finance minister"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আমদানিকৃত মূল্যস্ফীতির ওপর সরকারের কোনো নিয়ন্ত্রণ নেই বলে জানিয়েছেন অর্থমন্ত্রী।",
+        "title_en": "Imported inflation is beyond government control, says finance minister.",
+        "summary_bn": "অর্থ ও পরিকল্পনা মন্ত্রী আমির খসরু মাহমুদ চৌধুরী বলেছেন, খাদ্য মূল্যস্ফীতি কমলেও বৈশ্বিক বাজার ব্যবস্থার কারণে আমদানিকৃত মূল্যস্ফীতির ওপর সরকারের কোনো নিয়ন্ত্রণ নেই।",
+        "summary_en": "Finance and Planning Minister Amir Khosru Mahmud Chowdhury said food inflation has eased, but the government has no control over imported inflation driven by global market dynamics.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T08:22:17+00:00",
+        "lead_bn": "অর্থ ও পরিকল্পনা মন্ত্রী আমির খসরু মাহমুদ চৌধুরী বলেছেন, খাদ্য মূল্যস্ফীতি কমলেও বৈশ্বিক বাজার ব্যবস্থার কারণে আমদানিকৃত মূল্যস্ফীতির ওপর সরকারের কোনো নিয়ন্ত্রণ নেই।",
+        "lead_en": "Finance and Planning Minister Amir Khosru Mahmud Chowdhury said food inflation has eased, but the government has no control over imported inflation driven by global market dynamics.",
+        "bullets_bn": [
+          "পরিকল্পনা মন্ত্রণালয়ে আয়োজিত এক কর্মশালায় মন্ত্রী বলেন গ্যাস, সার এবং নিত্যপণ্যের চড়া আন্তর্জাতিক দাম আমদানির খরচ বাড়িয়ে দিচ্ছে।",
+          "অক্টোবর মাসে খাদ্য মূল্যস্ফীতির হার কমে ৬ দশমিক ৪ শতাংশে নেমেছে যা এক বছর আগে ৭ দশমিক ০৮ শতাংশ ছিল।",
+          "অর্থনীতি একটি স্থিতিশীলতার মধ্য দিয়ে যাওয়ায় আরও কিছু সময় অর্থনৈতিক প্রবৃদ্ধি শ্লথ থাকবে বলে তিনি জানান।"
+        ],
+        "bullets_en": [
+          "High international prices for gas, fertiliser and essential commodities are driving up import costs, he said at a workshop at the Planning Ministry.",
+          "Food inflation edged down to 6.4 percent in October from 7.08 percent a year ago following a reduction in taxes on some essentials.",
+          "Economic growth will remain sluggish for some more time as the economy passes through a stabilisation phase, he said."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাজধানীর পরিকল্পনা মন্ত্রণালয়ে পাঁচ বছর মেয়াদী কৌশলগত কাঠামোর সংস্কার ও উন্নয়ন বিষয়ক কর্মশালায় অর্থ ও পরিকল্পনা মন্ত্রী আমির খসরু মাহমুদ চৌধুরী জানান, একটিমাত্র গ্যাসের চালান আমদানিতেও বিপুল পরিমাণ বৈদেশিক মুদ্রা ব্যয় হয় যা সার্বিক দামে প্রভাব ফেলে। এ সময় তিনি ব্যাংকিং খাতের অতীত দায় এবং বাংলাদেশ পরিসংখ্যান ব্যুরোর সঠিক তথ্য প্রকাশের বিভিন্ন পরিকল্পনার কথাও উল্লেখ করেন।",
+        "details_en": "Speaking at a workshop titled Reform and Development on Five-Year Strategic Framework at the Planning Ministry in Dhaka, Finance and Planning Minister Amir Khosru Mahmud Chowdhury stated that a significant amount of foreign currency is spent on importing a single lot of gas. He also mentioned plans for the Bangladesh Bureau of Statistics and addressed liabilities in the banking sector.",
+        "hook_bn": "'আমরা মূল্যস্ফীতি আমদানি করছি, এর ওপর নিয়ন্ত্রণ নেই'",
+        "kicker_bn": "অর্থনীতি",
+        "share_value": false,
+        "question_bn": "দ্রব্যমূল্যের বর্তমান পরিস্থিতি নিয়ে আপনার অভিজ্ঞতা কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T10:02:15.512318+00:00"
       }
     }
   ]
