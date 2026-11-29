@@ -1,79 +1,316 @@
 {
-  "updated_at": "2026-11-29T02:00:52.679982",
-  "total_stories": 1,
+  "updated_at": "2026-11-29T03:00:48.992992",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "0669939e-be61-51fd-adcb-4fce6b3d816d",
-      "primary_category": "world_diplomacy",
+      "story_id": "54f28b3d-c073-5263-b184-20d517c8bc22",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy"
+        "economy_business",
+        "world_diplomacy",
+        "tech_innovation"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#BenjaminNetanyahu",
-        "#GadiEisenkot",
-        "#Israel"
+        "#BangladeshBank",
+        "#Barta"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6af59859b365e-1794480217_7d04da-1795858876.jpg?resize=1200%2C630&quality=80",
+      "image_url": "https://images.unsplash.com/photo-1722871513349-45c61ed6aa5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGVjb25vbXklMjBiYW5nbGFkZXNofGVufDF8MHx8fDE3OTU4NjM2OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-28T18:48:52+00:00",
+      "published_at": "2026-11-29T02:47:52+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 1.9947,
+      "importance_score": 7.25,
+      "rank_score": 5.1894,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-          "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-          "snippet": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/426040/bb-to-save-6-7m-annually-via-faster-lc-info",
+          "title": "BB to save $6-$7m annually via faster LC info exchange",
+          "snippet": "BB to save $6-$7m annually via faster LC info exchange"
         },
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/international/501592",
-          "title": "নেতানিয়াহুকে হটাতে হামাসকে সন্ত্রাসী হিসেবে স্বীকৃতি ইসরায়েলি আরব দলের",
-          "snippet": "নেতানিয়াহুকে হটাতে হামাসকে সন্ত্রাসী হিসেবে স্বীকৃতি ইসরায়েলি আরব দলের"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/bangladesh-bank-steps-in-as-open-market-dollar-breaches-tk-130",
+          "title": "Bangladesh Bank steps in as open-market dollar breaches Tk 130",
+          "snippet": "Bangladesh Bank steps in as open-market dollar breaches Tk 130"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নেতানিয়াহু আইজেনকোটের সঙ্গে প্রধানমন্ত্রী পদ ঘোরার প্রস্তাব দিয়েছেন।",
-        "title_en": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot.",
-        "summary_bn": "ইসরায়েলের কেয়ারটেকার প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু প্রধান প্রতিদ্বন্দ্বী গাডি আইজেনকোটের সঙ্গে রোটেশন পদ্ধতিতে প্রধানমন্ত্রী পদ ভাগাভাগির প্রস্তাব দিয়েছেন।",
-        "summary_en": "Israel’s caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his main rival Gadi Eisenkot.",
+        "title_bn": "বাংলাদেশ ব্যাংক এলসি তথ্য বিনিময়ের নতুন প্ল্যাটফর্ম চালু করেছে।",
+        "title_en": "Bangladesh Bank launched a new platform for LC information exchange.",
+        "summary_bn": "বাংলাদেশ ব্যাংক স্থানীয় এলসির তথ্য বিনিময় দ্রুত ও নিরাপদ করতে বার্তা প্ল্যাটফর্ম চালু করেছে।",
+        "summary_en": "Bangladesh Bank launched the Barta platform to make local LC information exchange faster and safer.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "economy_business",
+          "world_diplomacy",
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-28T18:48:52+00:00",
-        "lead_bn": "ইসরায়েলের কেয়ারটেকার প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু প্রধান প্রতিদ্বন্দ্বী গাডি আইজেনকোটের সঙ্গে রোটেশন পদ্ধতিতে প্রধানমন্ত্রী পদ ভাগাভাগির প্রস্তাব দিয়েছেন।",
-        "lead_en": "Israel’s caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his main rival Gadi Eisenkot.",
+        "published_at": "2026-11-29T02:47:52+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংক স্থানীয় এলসির তথ্য বিনিময় দ্রুত ও নিরাপদ করতে বার্তা প্ল্যাটফর্ম চালু করেছে।",
+        "lead_en": "Bangladesh Bank launched the Barta platform to make local LC information exchange faster and safer.",
         "bullets_bn": [
-          "আইজেনকোট নেতানিয়াহুর প্রস্তাব নিয়ে আলোচনার জন্য অবিলম্বে বৈঠকের প্রস্তাব দিয়েছেন।",
-          "নেতানিয়াহু বলেছেন আইজেনকোট প্রথমে প্রধানমন্ত্রী হিসেবে দায়িত্ব পালন করবেন।",
-          "আইজেনকোট আগামী ডিসেম্বরের ৬ তারিখের মধ্যে পরবর্তী সরকার গঠনের ঘোষণা দেওয়ার প্রতিশ্রুতি দিয়েছেন।"
+          "বাংলাদেশ রিয়াল-টাইম ট্রেড অ্যারেঞ্জমেন্ট বা বার্তা নামের এই কেন্দ্রীয় ডিজিটাল প্ল্যাটফর্মটি চালু করা হয়েছে।",
+          "এই উদ্যোগের মাধ্যমে বাংলাদেশের বার্ষিক ৬ থেকে ৭ মিলিয়ন মার্কিন ডলার সাশ্রয় হবে বলে আশা করা হচ্ছে।",
+          "এদিকে বাংলাদেশ ব্যাংক খোলা বাজারে মার্কিন ডলারের দাম ১৩০ টাকা ছাড়িয়ে যাওয়ার পর পদক্ষেপ নিয়েছে।"
         ],
         "bullets_en": [
-          "Eisenkot responded by offering immediate talks to see if the proposal is serious.",
-          "Netanyahu said Eisenkot should serve first as prime minister in the agreement.",
-          "Eisenkot pledged to announce the formation of Israel's next government by December 6."
+          "The centralized digital platform is named Bangladesh Real-time Trade Arrangement or Barta.",
+          "Bangladesh is expected to save around $6-$7 million annually through this initiative.",
+          "Meanwhile, Bangladesh Bank stepped in as the open-market dollar breached Tk 130."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "আইজেনকোট সেন্ট্রিস্ট ইয়াশার পার্টির নেতৃত্ব দিচ্ছেন এবং তাকে নতুন সরকার গঠনের জন্য ইসরায়েলের প্রেসিডেন্ট মনোনীত করেছেন। নেতানিয়াহুর দল জানিয়েছে তিনি কোয়ালিশন আলোচনার জন্য বৈঠকে মিলিত হবেন।",
-        "details_en": "Eisenkot leads the centrist Yashar party and was tapped by Israel’s president to form a new government. Netanyahu’s party said he would meet Eisenkot early on Sunday for coalition talks.",
-        "hook_bn": "প্রথমে প্রধানমন্ত্রী হবেন আইজেনকোট",
-        "kicker_bn": "ঐক্য সরকার",
+        "details_bn": "এদিকে বাংলাদেশের কৃষি রপ্তানি আন্তর্জাতিক বাজারে বাড়লেও গুণগত মান নিয়ন্ত্রণ এবং ক্রেতার আস্থা অর্জন বড় চ্যালেঞ্জ হিসেবে রয়ে গেছে। এই পরিস্থিতিতে সরকার আধুনিক প্যাকেজিং এবং সরাসরি সমন্বয়ের মাধ্যমে রপ্তানি সক্ষমতা বাড়ানোর ওপর জোর দিচ্ছে।",
+        "details_en": "While Bangladesh's agricultural exports are rising in international markets, quality control and winning buyer confidence remain major challenges. In this situation, the government is emphasizing enhancing export capacity through modern packaging and direct coordination.",
+        "hook_bn": "বার্তা প্ল্যাটফর্মে সাশ্রয় ৬ থেকে ৭ মিলিয়ন ডলার",
+        "kicker_bn": "অর্থনীতি",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 7.0,
       "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 4.0,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-29T02:01:56.965236+00:00"
+        "checked_at": "2026-11-29T03:01:38.772578+00:00"
+      }
+    },
+    {
+      "story_id": "ec230433-b7bc-50c8-9bcd-5e9c9ab2c4a5",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Climate",
+        "#Environment"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1788738088879-10e0d5584b27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bWluaXN0ZXJzJTIwYXNzdXJlJTIwcGVybWFuZW50JTIwc29sdXRpb24lMjBlbnZpcm9ubWVudHxlbnwxfDB8fHwxNzk1OTIxMjc4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-29T01:01:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.4795,
+      "sources": [
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823501/%E0%A6%AD%E0%A6%AC%E0%A6%A6%E0%A6%B9-%E0%A6%9C%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%A4%E0%A6%BE-%E0%A6%B8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%C2%A0%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B0",
+          "title": "ভবদহ জলাবদ্ধতা সমস্যার স্থায়ী সমাধানে চার মন্ত্রী প্রতিমন্ত্রীর আশ্বাস",
+          "snippet": "ভবদহ জলাবদ্ধতা সমস্যার স্থায়ী সমাধানে চার মন্ত্রী প্রতিমন্ত্রীর আশ্বাস"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1184802",
+          "title": "ভবদহের জলাবদ্ধতা সমাধানে চার মন্ত্রী-প্রতিমন্ত্রীর আশ্বাস",
+          "snippet": "ভবদহের জলাবদ্ধতা সমাধানে চার মন্ত্রী-প্রতিমন্ত্রীর আশ্বাস"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভবদহ জলাবদ্ধতা সমস্যার স্থায়ী সমাধানের আশ্বাস দিয়েছেন চার মন্ত্রী-প্রতিমন্ত্রী",
+        "title_en": "Four ministers assure permanent solution to Bhabadaha waterlogging problem",
+        "summary_bn": "যশোরের দুঃখ হিসেবে পরিচিত ভবদহ এলাকার জলাবদ্ধতার স্থায়ী সমাধানের আশ্বাস দিয়েছেন সরকারের চার মন্ত্রী-প্রতিমন্ত্রী।",
+        "summary_en": "Four government ministers have assured a permanent solution to the waterlogging problem in the Bhabadaha area, known as the sorrow of Jashore.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T01:01:00+00:00",
+        "lead_bn": "যশোরের দুঃখ হিসেবে পরিচিত ভবদহ এলাকার জলাবদ্ধতার স্থায়ী সমাধানের আশ্বাস দিয়েছেন সরকারের চার মন্ত্রী-প্রতিমন্ত্রী।",
+        "lead_en": "Four government ministers have assured a permanent solution to the waterlogging problem in the Bhabadaha area, known as the sorrow of Jashore.",
+        "bullets_bn": [
+          "চার মন্ত্রী-প্রতিমন্ত্রী অভয়নগর উপজেলায় অবস্থিত ২১ ভেন্ট স্লুইস গেট পরিদর্শন করেন।",
+          "স্লুইস গেটের বর্তমান পরিস্থিতি দেখার পর তারা স্থানীয় ভবদহ কলেজ মাঠে স্থানীয়দের উদ্দেশ্যে বক্তৃতা করেন।",
+          "তারা বক্তৃতায় ভবদহ সমস্যার স্থায়ী সমাধানে সরকারের নানা পদক্ষেপের কথা তুলে ধরেন।"
+        ],
+        "bullets_en": [
+          "Four ministers and state ministers inspected the 21-vent sluice gate located in Abhaynagar upazila.",
+          "After observing the current situation of the sluice gate, they addressed locals at the local Bhabadaha College ground.",
+          "During their speeches, they highlighted various government steps for the permanent solution of the Bhabadaha problem."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যশোরের দুঃখ হিসেবে পরিচিত ভবদহ এলাকার জলাবদ্ধতার স্থায়ী সমাধানের আশ্বাস দিয়েছেন সরকারের চার মন্ত্রী-প্রতিমন্ত্রী। ২৮ নভেম্বর বিকেলে অভয়নগর উপজেলায় ২১ ভেন্ট স্লুইস গেট পরিদর্শন শেষে স্থানীয় ভবদহ কলেজ মাঠে স্থানীয়দের উদ্দেশ্যে বক্তৃতা করেন তারা। এ সময় তারা ভবদহ সমস্যার স্থায়ী সমাধানে সরকারের নানা পদক্ষেপের কথা তুলে ধরেন।",
+        "details_en": "Four government ministers and state ministers assured a permanent solution to the waterlogging in the Bhabadaha area, known as the sorrow of Jashore. On the afternoon of November 28, after inspecting the 21-vent sluice gate in Abhaynagar upazila, they addressed locals at the Bhabadaha College ground, highlighting various government steps for a permanent solution.",
+        "hook_bn": "ভবদহ জলাবদ্ধতা সমাধানে মন্ত্রীদের আশ্বাস",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "ভবদহ এলাকার জলাবদ্ধতা নিরসনে কী ধরনের পদক্ষেপ নেওয়া প্রয়োজন বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T03:01:38.772578+00:00"
+      }
+    },
+    {
+      "story_id": "88fdf27f-7dd4-57c7-aba7-4f6de397aced",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#CaliforniaEarthquake",
+        "#ManhattanBeach",
+        "#USGS"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/mahl3g/article71755732.ece/alternates/LANDSCAPE_1200/2026-11-28T193412Z_2026637033_RC26XOAMFREV_RTRMADP_3_CALIFORNIA-EARTHQUAKE.JPG",
+      "image_caption": null,
+      "published_at": "2026-11-28T23:04:27+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 2.8664,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
+          "title": "Magnitude 5 earthquake hits California: USGS",
+          "snippet": "Magnitude 5 earthquake hits California: USGS"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823513/%E0%A6%B6%E0%A6%A4%E0%A6%BE%E0%A6%A7%E0%A6%BF%E0%A6%95-%E0%A6%97%E0%A7%81%E0%A6%AE-%E0%A6%96%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%89%E0%A6%B2-%E0%A6%86%E0%A6%B9%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87",
+          "title": "শতাধিক গুম-খুনের মামলা: জিয়াউল আহসানের পক্ষে আসামিপক্ষের যুক্তিতর্ক আজ",
+          "snippet": "শতাধিক গুম-খুনের মামলা: জিয়াউল আহসানের পক্ষে আসামিপক্ষের যুক্তিতর্ক আজ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্রের ক্যালিফোর্নিয়ায় ৫ মাত্রার ভূমিকম্প আঘাত হেনেছে",
+        "title_en": "Magnitude 5 earthquake hits California in the United States",
+        "summary_bn": "যুক্তরাষ্ট্রের ভূতাত্ত্বিক জরিপ সংস্থা জানিয়েছে, স্থানীয় সময় ২৮ নভেম্বর ২০২৬ তারিখে ক্যালিফোর্নিয়ার ম্যানহাটন বিচ এলাকায় ৫ মাত্রার একটি ভূমিকম্প আঘাত হেনেছে।",
+        "summary_en": "An earthquake of preliminary magnitude 5 hit the area of Manhattan Beach, California, on November 28, 2026, according to the United States Geological Survey.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-28T23:04:27+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের ভূতাত্ত্বিক জরিপ সংস্থা জানিয়েছে, স্থানীয় সময় ২৮ নভেম্বর ২০২৬ তারিখে ক্যালিফোর্নিয়ার ম্যানহাটন বিচ এলাকায় ৫ মাত্রার একটি ভূমিকম্প আঘাত হেনেছে।",
+        "lead_en": "An earthquake of preliminary magnitude 5 hit the area of Manhattan Beach, California, on November 28, 2026, according to the United States Geological Survey.",
+        "bullets_bn": [
+          "ভূমিকম্পটির কেন্দ্রস্থল ছিল ডাউনটাউন লস অ্যাঞ্জেলেসের দক্ষিণ-পশ্চিমে অবস্থিত ম্যানহাটন বিচ থেকে ৩ মাইল বা ৫ কিলোমিটার দক্ষিণ-পশ্চিমে।",
+          "লস অ্যাঞ্জেলেস ফায়ার ডিপার্টমেন্ট শহরের অবকাঠামোতে কোনো ক্ষতি বা আহত হওয়ার ঘটনা ঘটেনি বলে নিশ্চিত করেছে।",
+          "প্রধান ভূমিকম্পের পর বেশ কয়েকটি আফটারশক অনুভূত হয়, যার একটির কারণে পাসাদেনার রোজ বোল স্টেডিয়ামের প্রেস বক্স কেঁপে ওঠে।"
+        ],
+        "bullets_en": [
+          "The quake was centred 3 miles or 5 km southwest of Manhattan Beach, a coastal city southwest of downtown Los Angeles.",
+          "The Los Angeles Fire Department confirmed that no damage or injuries were reported in the city after examining infrastructure.",
+          "The quake was followed by dozens of aftershocks, one of which caused the press box to sway at the historic Rose Bowl stadium in Pasadena."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ক্যালিফোর্নিয়া অঞ্চলে ছোট ও বড় ফল্ট থাকায় সেখানে প্রায়ই ভূমিকম্প হয়ে থাকে, যদিও অনেক কম্পন অনুভূত হওয়ার মতো হয় না। তবে এই কম্পনটি ২০১৪ সালের পর থেকে দক্ষিণ ক্যালিফোর্নিয়ার জনবহুল অঞ্চলে হওয়া সবচেয়ে বড় ভূমিকম্প। লমিটায় বসবাসকারী টেরেস নামের ৬৬ বছর বয়সী এক অফিস ক্লার্কের মতে, তার ঘরের সাজানো বোতলগুলো মেঝেতে পড়ে যায় এবং তার কুকুর বিছানার নিচ থেকে ভয়ে পালিয়ে যায়।",
+        "details_en": "California is crisscrossed by faults, and temblors are commonplace, though many are too small to be felt. Teresa Macias, a 66-year-old office clerk in Lomita, stated that painted bottles decorated by her fell to the floor and her dog ran scared from underneath her bed during the shaking. The quake was the largest in densely populated Southern California since 2014.",
+        "hook_bn": "ক্যালিফোর্নিয়ায় ৫ মাত্রার ভূমিকম্প অনুভূত",
+        "kicker_bn": "ভূমিকম্প",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T03:01:38.772578+00:00"
+      }
+    },
+    {
+      "story_id": "5527127a-2da5-5127-8ab7-78f7974bb957",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-28%2Fr0xdws6u%2FAI-.reuters.jpg?rect=0%2C15%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-11-29T02:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.5986,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/technology/cyberworld/2z76dm9m9e",
+          "title": "এআইয়ের কারণে এনক্রিপশন প্রযুক্তির নিরপত্তা কি অকার্যকর হয়ে যাচ্ছে",
+          "snippet": "এআইয়ের কারণে এনক্রিপশন প্রযুক্তির নিরপত্তা কি অকার্যকর হয়ে যাচ্ছে"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+          "title": "Iran used Starlink in attacks on U.S. forces: report",
+          "snippet": "Iran used Starlink in attacks on U.S. forces: report"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/182-citizens-condemn-speakers-comments-on-indias-role-in-bangladeshs-liberation-war",
+          "title": "182 citizens condemn speaker’s comments on India’s role in Bangladesh’s Liberation War",
+          "snippet": "182 citizens condemn speaker’s comments on India’s role in Bangladesh’s Liberation War"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এআইয়ের কারণে এনক্রিপশন প্রযুক্তির নিরাপত্তা অকার্যকর হওয়ার গুঞ্জন উঠেছে",
+        "title_en": "Rumours emerge that AI has rendered encryption technology security ineffective",
+        "summary_bn": "কম্পিউটারবিজ্ঞানী ও এআই বিশেষজ্ঞদের ধারণার ভিত্তিতে এআইয়ের কারণে এনক্রিপশন প্রযুক্তির নিরাপত্তা অকার্যকর হয়ে যাওয়ার গুঞ্জন রটেছে।",
+        "summary_en": "Rumours have spread that encryption technology security has become ineffective due to AI, based on ideas from computer scientists and AI experts.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-29T02:00:00+00:00",
+        "lead_bn": "কম্পিউটারবিজ্ঞানী ও এআই বিশেষজ্ঞদের ধারণার ভিত্তিতে এআইয়ের কারণে এনক্রিপশন প্রযুক্তির নিরাপত্তা অকার্যকর হয়ে যাওয়ার গুঞ্জন রটেছে।",
+        "lead_en": "Rumours have spread that encryption technology security has become ineffective due to AI, based on ideas from computer scientists and AI experts.",
+        "bullets_bn": [
+          "কম্পিউটারবিজ্ঞানী স্কট অ্যারনসন একটি ব্লগ বার্তায় এআই প্রতিষ্ঠানগুলোর বিরুদ্ধে ক্রিপ্টোসিস্টেম ভেঙে দেওয়ার মতো বিস্ফোরক তথ্য লুকিয়ে রাখার কথা লিখেছেন।",
+          "শীর্ষস্থানীয় ওপেনএআই ও অ্যানথ্রপিকের মতো এআই প্রতিষ্ঠানগুলো এনক্রিপশন প্রযুক্তির নিরাপত্তাকে দুর্বল করে দিতে পারে বলে ধারণা করা হচ্ছে।",
+          "এনক্রিপশন প্রযুক্তির নিরাপত্তা ভেঙে ফেলা গেলে অনলাইনে ব্যাংকিং লেনদেন ও ব্যক্তিগত তথ্য চরম ঝুঁকিতে পড়তে পারে।"
+        ],
+        "bullets_en": [
+          "Computer scientist Scott Aaronson wrote in a blog post that AI companies are hiding explosive information that will break cryptosystems.",
+          "It is suspected that leading AI companies like OpenAI and Anthropic may have discovered things that could weaken encryption security.",
+          "If encryption technology security is broken, online banking transactions and personal data could fall into extreme risk."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "অনলাইনে আদান-প্রদান করা তথ্যের নিরাপত্তায় প্রযুক্তিপ্রতিষ্ঠানগুলো মেসেজিং অ্যাপ ও ই-মেইল সেবায় এন্ড-টু-এন্ড এনক্রিপশন পদ্ধতি ব্যবহার করে। তবে সম্প্রতি বেশ কয়েকজন কম্পিউটারবিজ্ঞানী ও এআই বিশেষজ্ঞ এনক্রিপশন প্রযুক্তি অকার্যকর হয়ে যাওয়ার ইঙ্গিত দিয়েছেন। এই বিপদের গুঞ্জন মূলত আরএসএ নামের একটি প্রযুক্তিকে কেন্দ্র করে ছড়াচ্ছে, যা মৌলিক সংখ্যা ব্যবহার করে বার্তাগুলো সাংকেতিক করে তোলে।",
+        "details_en": "Tech companies use end-to-end encryption in messaging apps and email services to secure online data. However, recently several computer scientists and AI experts have indicated that encryption technology has become ineffective. Rumours of this danger are mainly spreading around a technology named RSA, which uses prime numbers to scramble messages.",
+        "hook_bn": "এনক্রিপশন প্রযুক্তির নিরাপত্তা অকার্যকর হওয়ার গুঞ্জন",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": "এআই প্রযুক্তির অগ্রগতির কারণে আপনার ব্যক্তিগত তথ্যের নিরাপত্তা নিয়ে কি আপনার কোনো উদ্বেগ রয়েছে?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-29T03:01:38.772578+00:00"
       }
     }
   ]
