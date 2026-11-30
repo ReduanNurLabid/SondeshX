@@ -1,75 +1,399 @@
 {
-  "updated_at": "2026-11-30T20:00:52.783812",
-  "total_stories": 1,
+  "updated_at": "2026-11-30T21:00:47.387664",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "0c51805c-5d1f-5a04-99fe-b9d792903ce1",
-      "primary_category": "economy_business",
+      "story_id": "d956beaf-26ac-596d-b43b-668edd74a185",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "economy_business",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#PadmaBridge",
-        "#Gopalganj",
-        "#BangladeshTransport"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1658522407908-9274685aef53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFkbWElMjBicmlkZ2UlMjBidXMlMjBzZXJ2aWNlcyUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTYwNjg4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8d3JpdCUyMGZpbGVkJTIwY2hhbGxlbmdpbmclMjBleGVjdXRpdmUlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTYwNzI0NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-30T19:07:41+00:00",
+      "published_at": "2026-11-30T19:42:39+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.6533,
+      "importance_score": 6.6,
+      "rank_score": 4.0387,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426237/padma-bridge-bus-services-to-21-districts-resume",
-          "title": "Padma Bridge bus services to 21 districts resume Tuesday",
-          "snippet": "Padma Bridge bus services to 21 districts resume Tuesday"
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/law-and-crime/984355/%E2%80%98%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%9F%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0",
+          "title": "‘নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা দেওয়ার সিদ্ধান্ত চ্যালেঞ্জ করে হাইকোর্টে রিট হবে’",
+          "snippet": "‘নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা দেওয়ার সিদ্ধান্ত চ্যালেঞ্জ করে হাইকোর্টে রিট হবে’"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পদ্মাসেতু হয়ে ২১ জেলার বাস চলাচল থেকে শুরু",
-        "title_en": "Padma Bridge bus services to 21 districts resume Tuesday",
-        "summary_bn": "গোপালগঞ্জে চলমান ৪৮ ঘণ্টার লকডাউন শেষ হওয়ায় পদ্মা সেতু দিয়ে ২১ জেলার বাস চলাচল ভোর ৪টা ৪৫ মিনিটে আবার শুরু হবে।",
-        "summary_en": "Padma Bridge bus services to 21 districts will resume Tuesday at 4:45am as the 48-hour lockdown in Gopalganj ends.",
+        "title_bn": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতার সিদ্ধান্ত চ্যালেঞ্জ করে রিট হবে",
+        "title_en": "Writ to be filed challenging executive magistrates judicial power",
+        "summary_bn": "সুপ্রিম কোর্টের সিনিয়র আইনজীবী মোহাম্মদ শিশির মনির জানিয়েছেন নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রদানের সিদ্ধান্তকে চ্যালেঞ্জ করে হাইকোর্টে রিট মামলা দায়ের করা হবে।",
+        "summary_en": "Supreme Court senior lawyer Mohammad Shishir Monir stated that a writ petition will be filed in the High Court challenging the decision to grant judicial power to executive magistrates.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T19:07:41+00:00",
-        "lead_bn": "গোপালগঞ্জে চলমান ৪৮ ঘণ্টার লকডাউন শেষ হওয়ায় পদ্মা সেতু দিয়ে ২১ জেলার বাস চলাচল ভোর ৪টা ৪৫ মিনিটে আবার শুরু হবে।",
-        "lead_en": "Padma Bridge bus services to 21 districts will resume Tuesday at 4:45am as the 48-hour lockdown in Gopalganj ends.",
+        "published_at": "2026-11-30T19:42:39+00:00",
+        "lead_bn": "সুপ্রিম কোর্টের সিনিয়র আইনজীবী মোহাম্মদ শিশির মনির জানিয়েছেন নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রদানের সিদ্ধান্তকে চ্যালেঞ্জ করে হাইকোর্টে রিট মামলা দায়ের করা হবে।",
+        "lead_en": "Supreme Court senior lawyer Mohammad Shishir Monir stated that a writ petition will be filed in the High Court challenging the decision to grant judicial power to executive magistrates.",
         "bullets_bn": [
-          "পরিবহন অপারেটররা ভোর ৪টা ৪৫ মিনিটে বাস পরিষেবাগুলো পুনরায় চালুর প্রস্তুতি নিয়েছেন।",
-          "গোপালগঞ্জে আরোপ করা ৪৮ ঘণ্টার লকডাউন শেষ হচ্ছে।",
-          "পদ্মাসেতু হয়ে মোট ২১ জেলার বাস চলাচল পুনরায় শুরু হবে।"
+          "জামায়াতে ইসলামীর অন্যতম আইনজীবী মোহাম্মদ শিশির মনির ফেসবুক পোস্টে রিট মামলার এই তথ্য জানান।",
+          "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রদানের সিদ্ধান্তকে চ্যালেঞ্জ করে ১ ডিসেম্বর হাইকোর্টে রিট মামলা দায়ের করা হবে।",
+          "এর আগে দেশের বিভিন্ন স্থানে রাজনৈতিক সহিংসতা প্রতিরোধের কথা উল্লেখ করা হয়েছিল।"
         ],
         "bullets_en": [
-          "Transport operators prepare to restart services at 4:45am.",
-          "The 48-hour lockdown in Gopalganj comes to an end.",
-          "Bus services will resume to a total of 21 districts via Padma Bridge."
+          "Jamaat-e-Islami lawyer Mohammad Shishir Monir shared this information about the writ petition in a Facebook post.",
+          "The writ petition challenging the decision to give judicial power to executive magistrates will be filed in the High Court on December 1.",
+          "Earlier, the prevention of political violence in various parts of the country was mentioned."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "২১ জেলায় বাস চলাচল শুরু",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": true,
-        "question_bn": "পদ্মাসেতু হয়ে বাস চলাচল শুরু হওয়ায় যাতায়াতে আপনার কী ধরনের সুবিধা হবে বলে মনে করেন?"
+        "hook_bn": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতার সিদ্ধান্ত চ্যালেঞ্জ করে রিট",
+        "kicker_bn": "আইনি পদক্ষেপ",
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T20:01:50.641371+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-11-30T21:01:33.368866+00:00"
+      }
+    },
+    {
+      "story_id": "ee0e22ec-43a8-56ea-8d88-3abde50d76f4",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1646083485909-342e1697c2bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dWxmJTIwa3Jpc3RlcnNzb24lMjBlbGVjdGVkJTIwcHJpbWUlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NjA3MjQ3OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-30T18:29:15+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.6,
+      "rank_score": 3.7631,
+      "sources": [
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823801/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8%E0%A7%87-%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A7%87%E0%A6%93-%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%87%E0%A6%A1%E0%A7%87%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80",
+          "title": "নির্বাচনে হেরেও ফের সুইডেনের প্রধানমন্ত্রী নির্বাচিত উলফ ক্রিস্টারসন",
+          "snippet": "নির্বাচনে হেরেও ফের সুইডেনের প্রধানমন্ত্রী নির্বাচিত উলফ ক্রিস্টারসন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নির্বাচনে হেরেও সুইডেনের প্রধানমন্ত্রী নির্বাচিত উলফ ক্রিস্টারসন",
+        "title_en": "Ulf Kristersson is elected prime minister of Sweden despite election defeat",
+        "summary_bn": "নির্বাচনে একক সংখ্যাগরিষ্ঠতা না পেয়েও বামপন্থী জোটের শরিক দলের সমর্থনে সুইডেনের প্রধানমন্ত্রী নির্বাচিত হয়েছেন উলফ ক্রিস্টারসন।",
+        "summary_en": "Ulf Kristersson was elected prime minister of Sweden with support from a left-wing alliance partner despite lacking a majority.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T18:29:15+00:00",
+        "lead_bn": "নির্বাচনে একক সংখ্যাগরিষ্ঠতা না পেয়েও বামপন্থী জোটের শরিক দলের সমর্থনে সুইডেনের প্রধানমন্ত্রী নির্বাচিত হয়েছেন উলফ ক্রিস্টারসন।",
+        "lead_en": "Ulf Kristersson was elected prime minister of Sweden with support from a left-wing alliance partner despite lacking a majority.",
+        "bullets_bn": [
+          "বামপন্থী জোটের এক গুরুত্বপূর্ণ শরিক দল শিবির বদলে তার পক্ষে সমর্থন দিয়েছে।",
+          "দ্য গার্ডিয়ানের তথ্যানযায়ী, এই সমর্থনের ফলে নতুন করে চারদলীয় সংখ্যালঘু সরকার গঠনের সুযোগ তৈরি হয়েছে।",
+          "নতুন সরকারে ক্রিস্টারসনের মডারেট পার্টির পাশাপাশি থাকবে সংশ্লিষ্ট দলগুলো।"
+        ],
+        "bullets_en": [
+          "A key partner party of the left-wing alliance changed sides to support him.",
+          "According to The Guardian, this support creates an opportunity to form a new four-party minority government.",
+          "The new government will include Kristersson's Moderate Party alongside the respective parties."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "টানা দুই মাসের রাজনৈতিক অচলাবস্থা কাটিয়ে মধ্য-ডানপন্থী নেতা উলফ ক্রিস্টারসন সুইডেনের প্রধানমন্ত্রীর চেয়ারে বসছেন। নতুন সরকারে তার মডারেট পার্টি ছাড়াও সংশ্লিষ্ট পক্ষগুলো যুক্ত থাকবে।",
+        "details_en": "Centre-right leader Ulf Kristersson is taking the prime minister's chair in Sweden after overcoming two months of political deadlock. The new government will include his Moderate Party along with the related parties.",
+        "hook_bn": "সুইডেনের প্রধানমন্ত্রী নির্বাচিত উলফ ক্রিস্টারসন",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-11-30T21:01:33.368866+00:00"
+      }
+    },
+    {
+      "story_id": "9ba8d569-588d-5a1a-925e-b3a40b47d376",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-30%2Fkwvxrm73%2FCapture.PNG?rect=0%2C84%2C910%2C478&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-11-30T20:46:28+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.2715,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/1vjfzrm9l6",
+          "title": "যৌথ বাহিনীর টহল দলের ওপর হামলা, চারটি গাড়ি ভাঙচুর",
+          "snippet": "যৌথ বাহিনীর টহল দলের ওপর হামলা, চারটি গাড়ি ভাঙচুর"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গোপালগঞ্জে যৌথ বাহিনীর টহল দলের ওপর হামলা ও চারটি গাড়ি ভাঙচুর",
+        "title_en": "Joint forces' patrol team attacked and four vehicles vandalized in Gopalganj",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা কাশিয়ানীতে যৌথ বাহিনীর টহল দলের ওপর হামলা চালিয়ে চারটি গাড়ি ভাঙচুর করেছেন।",
+        "summary_en": "Leaders and activists of the banned Awami League attacked a joint forces patrol team in Kaspiani, vandalizing four vehicles.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T20:46:28+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা কাশিয়ানীতে যৌথ বাহিনীর টহল দলের ওপর হামলা চালিয়ে চারটি গাড়ি ভাঙচুর করেছেন।",
+        "lead_en": "Leaders and activists of the banned Awami League attacked a joint forces patrol team in Kaspiani, vandalizing four vehicles.",
+        "bullets_bn": [
+          "ঢাকা-খুলনা মহাসড়কের হিরণ্যকান্দি এলাকায় এই হামলায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্যরা আহত হয়েছেন।",
+          "উপজেলার একটি মসজিদের মাইক থেকে যৌথ বাহিনী গ্রেপ্তারে আসছে বলে ঘোষণা দেওয়া হয়।",
+          "হামলাকারীরা নির্বাহী ম্যাজিস্ট্রেট, বিজিবি ও এসআরবির একটি করে গাড়ি এবং একটি ব্যক্তিগত গাড়ি ভাঙচুর করেন।"
+        ],
+        "bullets_en": [
+          "Law enforcement members were injured in the attack at the Hiranyakandi area on the Dhaka-Khulna highway.",
+          "An announcement was made from a mosque loudspeaker in the upazila claiming the joint forces came to make arrests.",
+          "The attackers vandalized one vehicle each belonging to the executive magistrate, BGB, SRB, and a private car."
+        ],
+        "impact_bn": "গোপালগঞ্জের ভেতর দিয়ে দূরপাল্লার ও আন্তজেলা বাস চলাচল বন্ধ ছিল এবং কাশিয়ানী উপজেলার বিভিন্ন হাটবাজারের অনেক দোকান বন্ধ ছিল।",
+        "impact_en": "Long-distance and inter-district buses movement through Gopalganj remained suspended, and many shops in Kashiani upazila markets stayed closed.",
+        "details_bn": "ঢাকা-খুলনা মহাসড়কের কাশিয়ানী উপজেলার বিভিন্ন স্থানে গাছ কেটে যান চলাচলে প্রতিবন্ধকতা সৃষ্টির পর যৌথ বাহিনী গাছ সরাতে যায়। এর আগে দেশের বিভিন্ন স্থানে বাস ও ট্রেনে আগুন, পেট্রলবোমা নিক্ষেপ এবং ককটেল বিস্ফোরণের ঘটনা ঘটে।",
+        "details_en": "After trees were felled on the Dhaka-Khulna highway in Kashiani upazila to create traffic obstacles, the joint forces went to remove the trees. Earlier, incidents of arson on buses and trains, petrol bomb hurling, and cocktail explosions occurred in various parts of the country.",
+        "hook_bn": "যৌথ বাহিনীর ওপর হামলা, চার গাড়ি ভাঙচুর",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-11-30T21:01:33.368866+00:00"
+      }
+    },
+    {
+      "story_id": "c420e0e0-c014-50c2-847e-073aff7dbd20",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#OldDhaka",
+        "#Jatrabari",
+        "#CrudeBomb",
+        "#DhakaMedical"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/183863/17237.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-30T21:00:57.599594+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 2.4,
+      "rank_score": 0.5759,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/four-injured-in-crude-bomb-explosions-in-old-dhaka-jatrabari",
+          "title": "Four injured in crude bomb explosions in Old Dhaka, Jatrabari",
+          "snippet": "Four injured in crude bomb explosions in Old Dhaka, Jatrabari"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পুরান ঢাকা ও যাত্রাবাড়ীতে ককটেল বিস্ফোরণে চারজন আহত হয়েছেন।",
+        "title_en": "Four people were injured in crude bomb explosions in Old Dhaka and Jatrabari.",
+        "summary_bn": "রাজধানীর সিএমএম আদালত এলাকা এবং যাত্রাবাড়ীতে আলাদা ককটেল বিস্ফোরণে একজন চিত্রশিল্পীসহ চারজন আহত হয়েছেন।",
+        "summary_en": "Four people, including a painter, were injured in separate crude bomb explosions in the CMM Court area and Jatrabari.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T21:00:57.599594+00:00",
+        "lead_bn": "রাজধানীর সিএমএম আদালত এলাকা এবং যাত্রাবাড়ীতে আলাদা ককটেল বিস্ফোরণে একজন চিত্রশিল্পীসহ চারজন আহত হয়েছেন।",
+        "lead_en": "Four people, including a painter, were injured in separate crude bomb explosions in the CMM Court area and Jatrabari.",
+        "bullets_bn": [
+          "সিএমএম আদালতের কাছে জেলা প্রশাসকের কার্যালয়ের পাশের গলিতে ককটেল বিস্ফোরণে তিনজন সামান্য আহত হন।",
+          "যাত্রাবাড়ী গোলচত্বরের ফ্লাইওভার থেকে দুর্বৃত্তদের ছোড়া ককটেলের স্প্লিন্টারে ৪০ বছর বয়সী শাহাবুদ্দিন নামের এক চিত্রশিল্পী আহত হন।",
+          "আহত শাহাবুদ্দিনকে ঢাকা মেডিকেল কলেজ হাসপাতালের জরুরি বিভাগে ভর্তি করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "Three people sustained minor injuries when a crude bomb exploded in an alley near the Deputy Commissioner's Office.",
+          "A 40-year-old painter named Shahabuddin was injured by splinters from a crude bomb hurled from the Jatrabari roundabout flyover.",
+          "The injured painter was rushed to the emergency department of Dhaka Medical College Hospital."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কোতোয়ালি থানার ভারপ্রাপ্ত কর্মকর্তা রবিউল ইসলাম জানান, দুর্বৃত্তরা রাস্তা পাশে ককটেল ফেলে পালিয়ে যায় এবং এ ঘটনায় আইনি প্রক্রিয়া চলছে। ঢাকা মেডিকেল কলেজ হাসপাতাল পুলিশ ক্যাম্পের ইনচার্জ পরিদর্শক মো লুৎফর রহমান জানান, আহত শাহাবুদ্দিনকে রাত আটটা কুড়ির দিকে হাসপাতালের জরুরি বিভাগে আনা হয়।",
+        "details_en": "Kotwali Police Station Officer-in-Charge Rabiul Islam said miscreants threw the crude bomb beside the road before fleeing and legal proceedings were underway. DMCH police camp in-charge Inspector Md Habibur Rahman said Shahabuddin was brought to the emergency department around 8:20pm.",
+        "hook_bn": "রাজধানীতে ককটেল বিস্ফোরণে চারজন আহত",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-11-30T21:01:33.368866+00:00"
+      }
+    },
+    {
+      "story_id": "83bd73fc-568e-578e-8cec-f4b28ce8b40d",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Estonia",
+        "#Russia",
+        "#Narva"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/lmkcop/article71762517.ece/alternates/LANDSCAPE_1200/2026-11-30T165323Z_584208021_RC2BYOA5V910_RTRMADP_3_UKRAINE-CRISIS-ESTONIA-RUSSIA.JPG",
+      "image_caption": null,
+      "published_at": "2026-11-30T18:17:03+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 2.12,
+      "rank_score": 0.3837,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece",
+          "title": "Estonia to close border with Russia amid sabotage claims",
+          "snippet": "Estonia to close border with Russia amid sabotage claims"
+        },
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-rdf",
+          "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+          "snippet": "Estonia shuts border with Russia over alleged Russian sabotage plot"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাশিয়া সীমান্তে ক্রসিং বন্ধ করল এস্তোনিয়া",
+        "title_en": "Estonia closes border with Russia",
+        "summary_bn": "রাশিয়ার বিরুদ্ধে অন্তর্ঘাত চেষ্টার অভিযোগ এনে সীমান্ত ক্রসিং বন্ধ করে দিয়েছে ন্যাটো ও ইউরোপীয় ইউনিয়নের সদস্য এস্তোনিয়া।",
+        "summary_en": "NATO and EU member Estonia closed its border crossings with Russia after alleging a Moscow-orchestrated sabotage attempt.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T18:17:03+00:00",
+        "lead_bn": "রাশিয়ার বিরুদ্ধে অন্তর্ঘাত চেষ্টার অভিযোগ এনে সীমান্ত ক্রসিং বন্ধ করে দিয়েছে ন্যাটো ও ইউরোপীয় ইউনিয়নের সদস্য এস্তোনিয়া।",
+        "lead_en": "NATO and EU member Estonia closed its border crossings with Russia after alleging a Moscow-orchestrated sabotage attempt.",
+        "bullets_bn": [
+          "নরমাল ও পথচারীদের সীমান্ত পয়েন্টগুলো অন্তত ছয় মাসের জন্য বন্ধ রাখা হয়েছে।",
+          "সীমান্ত বন্ধের বিষয়ে ক্রেমলিন প্রতিবেশী দেশের অমিত্রসুলভ রাজনীতির নিন্দা জানিয়েছে।",
+          "সীমান্তের দুই পাশেই মানুষ কষ্ট পাবে বলে জানিয়েছে ক্রেমলিন।"
+        ],
+        "bullets_en": [
+          "Road and pedestrian border points are closed for at least six months.",
+          "The Kremlin slammed its neighbor's unfriendly politics ahead of the closure.",
+          "The Kremlin stated that people will suffer on both sides of the border."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাজধানী তালিনের কাছে একটি ড্রোন কারখানায় অন্তর্ঘাতমূলক অগ্নিসংযোগের চেষ্টার ঘটনার পর ১৩ লাখ জনসংখ্যার দেশটি রাশিয়া সীমান্ত ক্রসিং বন্ধ করার নির্দেশ দেয়। রাশিয়া-ইউক্রেন যুদ্ধের মধ্যে রাশিয়া-ইইউ সীমান্ত ক্রসিংগুলোর মধ্যে এটি অন্যতম একটি ছিল।",
+        "details_en": "A foiled arson attempt on a drone factory near the capital Tallinn prompted the country of 1.3 million people to order its border points with Russia shut. This was one of the few remaining Russia-EU crossings during the Ukraine war.",
+        "hook_bn": "রাশিয়া সীমান্ত বন্ধ করল এস্তোনিয়া",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-11-30T21:01:33.368866+00:00"
+      }
+    },
+    {
+      "story_id": "0eb99abd-b973-5b7c-ba4b-470fc449c31f",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#COP31",
+        "#ClimateFinance"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/183860/17232.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-30T21:00:57.599594+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 2.4,
+      "rank_score": 0.5759,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bangladesh-secures-629m-in-climate-grants-at-cop31",
+          "title": "Bangladesh secures $62.9m in climate grants at COP31",
+          "snippet": "Bangladesh secures $62.9m in climate grants at COP31"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "জলবায়ু সম্মেলনে বাংলাদেশ পেয়েছে ৬ কোটি ২৯ লাখ ডলার",
+        "title_en": "Bangladesh secures $62.9m in climate grants at COP31",
+        "summary_bn": "জলবায়ু সম্মেলনে বাংলাদেশ প্রায় ৬ কোটি ২৯ লাখ ডলার জলবায়ু তহবিল অর্জনে প্রতিশ্রুতি পেয়েছে বলে জানিয়েছেন একজন মন্ত্রী।",
+        "summary_en": "Bangladesh secured commitments of about $62.9 million in climate funding at the COP31 climate summit, a minister said.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T21:00:57.599594+00:00",
+        "lead_bn": "জলবায়ু সম্মেলনে বাংলাদেশ প্রায় ৬ কোটি ২৯ লাখ ডলার জলবায়ু তহবিল অর্জনে প্রতিশ্রুতি পেয়েছে বলে জানিয়েছেন একজন মন্ত্রী।",
+        "lead_en": "Bangladesh secured commitments of about $62.9 million in climate funding at the COP31 climate summit, a minister said.",
+        "bullets_bn": [
+          "বাংলাদেশ উপকূলীয় এলাকায় জলবায়ু সহনশীলতা প্রকল্পে ব্যবহারের জন্য ৩ কোটি ডলারের অনুদান পেয়েছে।",
+          "বৈশ্বিক ঝুঁকি এবং অন্যান্য ধরনের বিমা অর্থায়নে সহায়তার জন্য ৩ কোটি ইউরো অনুদান পাবে দেশ।",
+          "পরিবেশমন্ত্রী আবদুল আউয়াল মিন্টু সংবাদ সম্মেলনে এই তহবিলের তথ্য জানান।"
+        ],
+        "bullets_en": [
+          "Bangladesh was selected for a $30 million grant for climate resilience projects in coastal areas.",
+          "The country will receive 30 million euros from the Global Shield against Climate Risks for insurance.",
+          "Environment Minister Abdul Awal Mintoo disclosed the funding details at a press conference."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "তুরস্কের আন্তালিয়ায় জাতিসংঘের জলবায়ু আলোচনা কোনো রাজনৈতিক চুক্তি ছাড়াই শেষ হয়। বিশ্বব্যাংকের প্রাক্কলন অনুযায়ী, জলবায়ু প্রভাবে বাংলাদেশ প্রতি বছর প্রায় ১৫.২ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে।",
+        "details_en": "UN climate talks in Antalya, Turkiye, ended without a political agreement. According to World Bank estimates, Bangladesh suffers annual economic losses of about $15.2 billion from climate impacts.",
+        "hook_bn": "জলবায়ু তহবিলে মিলল প্রায় ৬ কোটি ডলার",
+        "kicker_bn": "জলবায়ু তহবিল",
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-11-30T21:01:33.368866+00:00"
       }
     }
   ]
