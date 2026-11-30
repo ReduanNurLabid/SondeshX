@@ -1,142 +1,198 @@
 {
-  "updated_at": "2026-11-30T04:00:50.297363",
-  "total_stories": 2,
+  "updated_at": "2026-11-30T05:00:44.224387",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "f056d785-c496-59ac-971e-94857f836e01",
-      "primary_category": "climate_environment",
+      "story_id": "7e3156aa-a88f-5ec2-a387-c4d84a3ccfb4",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "climate_environment",
-        "world_diplomacy"
+        "world_diplomacy",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Dhaka",
-        "#AirQuality",
-        "#AQI"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://images.unsplash.com/photo-1630987871777-f7b2d62894d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGhha2ElMjBhaXIlMjBxdWFsaXR5JTIwcmVtYWlucyUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTYwMTEyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjAxNDkyMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-30T03:56:32+00:00",
+      "published_at": "2026-11-30T04:43:38+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4883,
+      "importance_score": 4.8,
+      "rank_score": 2.2638,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/dhaka/426137/dhaka-air-quality-remains-unhealthy-monday",
-          "title": "Dhaka air quality remains 'unhealthy' Monday morning",
-          "snippet": "Dhaka air quality remains 'unhealthy' Monday morning"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823682/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0",
+          "title": "সৌদি আরবের জেদ্দা সমুদ্রবন্দরে হামলার দাবি হুথিদের",
+          "snippet": "সৌদি আরবের জেদ্দা সমুদ্রবন্দরে হামলার দাবি হুথিদের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকার বাতাস অস্বাস্থ্যকর অবস্থায় রয়েছে",
-        "title_en": "Dhaka air quality remains unhealthy",
-        "summary_bn": "রাজধানীর বায়ুমানের সূচক ১৭৭ পয়েন্ট নিয়ে ঢাকার বাতাস অস্বাস্থ্যকর অবস্থায় রয়েছে।",
-        "summary_en": "Dhaka air quality remained unhealthy with an Air Quality Index score of 177.",
+        "title_bn": "সৌদি আরবের জেদ্দা সমুদ্রবন্দরে হামলার দাবি হুথিদের",
+        "title_en": "Houthis claim attacks on Jeddah port in Saudi Arabia",
+        "summary_bn": "সৌদি আরবের বেসামরিক স্থাপনায় হামলার জবাবে দেশটিতে পাঁচটি হামলার দাবি করেছেন হুথি সামরিক মুখপাত্র ইয়াহিয়া সারি।",
+        "summary_en": "Houthi military spokesman Yahya Sarea claimed five attacks on Saudi Arabia in response to strikes on civilian installations.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
-          "world_diplomacy"
+          "world_diplomacy",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T03:56:32+00:00",
-        "lead_bn": "রাজধানীর বায়ুমানের সূচক ১৭৭ পয়েন্ট নিয়ে ঢাকার বাতাস অস্বাস্থ্যকর অবস্থায় রয়েছে।",
-        "lead_en": "Dhaka air quality remained unhealthy with an Air Quality Index score of 177.",
+        "published_at": "2026-11-30T04:43:38+00:00",
+        "lead_bn": "সৌদি আরবের বেসামরিক স্থাপনায় হামলার জবাবে দেশটিতে পাঁচটি হামলার দাবি করেছেন হুথি সামরিক মুখপাত্র ইয়াহিয়া সারি।",
+        "lead_en": "Houthi military spokesman Yahya Sarea claimed five attacks on Saudi Arabia in response to strikes on civilian installations.",
         "bullets_bn": [
-          "এই স্কোর নিয়ে রাজধানী বিশ্বের সবচেয়ে দূষিত শহরগুলোর তালিকায় ৬ষ্ঠ অবস্থানে রয়েছে।",
-          "তালিকায় পাকিস্তানের লাহোর প্রথম স্থানে রয়েছে।",
-          "ভারতের দিল্লি ও মিশরের কায়রো যথাক্রমে দ্বিতীয় ও তৃতীয় স্থানে রয়েছে।"
+          "হুথিরা সৌদি আরবের লোহিত সাগর উপকূলের জেদ্দা বন্দর ও আল-আহসা প্রদেশের উসমানিয়া গ্যাস প্ল্যান্টে আঘাত হেনেছে।",
+          "হুথি সামরিক মুখপাত্র ইয়াহিয়া সারি এক্সে দেওয়া এক পোস্টে এই হামলার দাবি করেছেন।",
+          "রাজধানী রিয়াদের একটি সামরিক স্থাপনা এবং পূর্বাঞ্চলীয় এলাকায় এই হামলা চালানো হয়েছে।"
         ],
         "bullets_en": [
-          "The capital ranked 6th among the world's most polluted cities with this score.",
-          "Pakistan's Lahore occupied the top spot on the list.",
-          "India's Delhi and Egypt's Cairo occupied the second and third spots respectively."
+          "The Houthis hit Jeddah port on Saudi Arabia's Red Sea coast and the Othmaniyya gas plant in Al-Ahsa province.",
+          "Houthi military spokesman Yahya Sarea claimed the attacks in a post on X.",
+          "The attacks targeted a military installation in the capital Riyadh and an eastern area."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "পাকিস্তানের লাহোর, ভারতের দিল্লি ও মিশরের কায়রোর এয়ার কোয়ালিটি ইনডেক্স বা একিউআই স্কোর ছিল যথাক্রমে ৪৮৫, ২৬৯ এবং ২০৫। এর আগে সকাল সাড়ে আটটায় ঢাকার অবস্থান অন্যরকম ছিল।",
-        "details_en": "Pakistan's Lahore, India's Delhi and Egypt's Cairo occupied the top three spots on the list, with AQI scores of 485, 269 and 205 respectively. Earlier, at 8:30 am, the city ranked differently.",
-        "hook_bn": "ঢাকার বাতাস অস্বাস্থ্যকর, স্কোর ১৭৭",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার এলাকার বায়ুর অবস্থা কেমন দেখছেন?"
+        "details_bn": "ইয়েমেনের ঘরবাড়ি, কারখানা, স্কুল ও বন্দরসহ বেসামরিক স্থাপনায় সৌদি আরবের হামলার জবাবে হুথিরা এই হামলা চালিয়েছে বলে দাবি করা হয়েছে।",
+        "details_en": "The Houthis claimed the attacks were in response to Saudi attacks on civilian installations in Yemen, including homes, factories, schools and ports.",
+        "hook_bn": "সৌদি আরবের জেদ্দা বন্দরে হুথিদের হামলা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T04:01:57.054911+00:00"
+        "checked_at": "2026-11-30T05:02:13.770763+00:00"
       }
     },
     {
-      "story_id": "7e18f2b9-98dc-5fb9-bdaa-438e78306030",
+      "story_id": "42399313-620b-5401-954f-710ff1c0e9c0",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/11/Tahana.png",
+      "image_caption": null,
+      "published_at": "2026-11-30T03:33:09+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.1153,
+      "sources": [
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1227451/",
+          "title": "গাইবান্ধায় যুবলীগ নেতাকে আটকের পর থানায় পেট্রোল বোমা বিস্ফোরণ",
+          "snippet": "গাইবান্ধায় যুবলীগ নেতাকে আটকের পর থানায় পেট্রোল বোমা বিস্ফোরণ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গাইবান্ধার পলাশবাড়ী থানায় পেট্রোল বোমা বিস্ফোরণ",
+        "title_en": "Petrol bomb explodes at Palashbari police station in Gaibandha",
+        "summary_bn": "গাইবান্ধার পলাশবাড়ী থানায় যুবলীগ নেতাকে আটকের পর থানা ফটকের কাছে পেট্রোল বোমা বিস্ফোরণের ঘটনা ঘটেছে।",
+        "summary_en": "A petrol bomb exploded near the gate of Palashbari police station in Gaibandha after a Jubo League leader was detained.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T03:33:09+00:00",
+        "lead_bn": "গাইবান্ধার পলাশবাড়ী থানায় যুবলীগ নেতাকে আটকের পর থানা ফটকের কাছে পেট্রোল বোমা বিস্ফোরণের ঘটনা ঘটেছে।",
+        "lead_en": "A petrol bomb exploded near the gate of Palashbari police station in Gaibandha after a Jubo League leader was detained.",
+        "bullets_bn": [
+          "২৯ নভেম্বর রাত ৯টার দিকে এ ঘটনা ঘটে এবং বিকট শব্দে এলাকায় আতঙ্ক ছড়িয়ে পড়ে।",
+          "দুর্বৃত্তরা পলাশবাড়ী ফ্লাইওভারের ওপর থেকে থানার দিকে পেট্রোল বোমাটি নিক্ষেপ করে বলে পুলিশ জানিয়েছে।",
+          "এ ঘটনায় কেউ হতাহত হয়েছেন কি না, তা তাৎক্ষণিকভাবে জানা যায়নি।"
+        ],
+        "bullets_en": [
+          "The incident took place around 9 pm on November 29, spreading panic in the area with a loud sound.",
+          "Police stated that miscreants threw the petrol bomb towards the station from the Palashbari flyover.",
+          "It could not be known immediately whether anyone was injured in this incident."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "পলাশবাড়ী থানার পুলিশ জানায়, রাতে যুবলীগের এক নেতাকে আটকের পর থানা ফটকের কাছে এই বিস্ফোরণ ঘটে। বিস্ফোরণের শব্দ শুনে পুলিশ সদস্যরা ঘটনাস্থলে গিয়ে কাউকে পাননি। পলাশবাড়ী থানার অফিসার ইনচার্জ মো. আখতার হোসেন জানান, কে বা কারা বোমা নিক্ষেপ করেছে তা শনাক্ত করতে পুলিশ কাজ করছে এবং আটকের সঙ্গে এর যোগসূত্র রয়েছে কি না তা তদন্ত করা হচ্ছে।",
+        "details_en": "Police of Palashbari police station said the explosion occurred near the station gate after a Jubo League leader was detained at night. Hearing the explosion, police personnel went to the spot but found no one. Palashbari police station officer-in-charge Md. Akhter Hossain said police are working to identify who threw the bomb and are investigating whether it has any link to the detention.",
+        "hook_bn": "পলাশবাড়ী থানায় পেট্রোল বোমা বিস্ফোরণ",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-30T05:02:13.770763+00:00"
+      }
+    },
+    {
+      "story_id": "423f2a64-2182-5f48-bdb9-373cea26836f",
       "primary_category": "economy_business",
       "interest_categories": [
-        "economy_business"
+        "economy_business",
+        "climate_environment"
       ],
       "region": "national",
       "tags": [
         "#Economy",
         "#Finance"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2021-08%2F11157a8e-1eb3-49cf-bad4-dd91490b2f6d%2F03.jfif?rect=0%2C91%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z2xvYmFsJTIwcmljZSUyMHByaWNlcyUyMHJpc2luZyUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTYwMTQ5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-30T03:33:53+00:00",
+      "published_at": "2026-11-30T04:55:41+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4346,
+      "importance_score": 2.4,
+      "rank_score": 0.5726,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/24vukg4sb0",
-          "title": "মেট্রোরেলের পর নারায়ণগঞ্জ-জয়দেবপুরে বৈদ্যুতিক ট্রেনের প্রকল্প, পরে চট্টগ্রাম পর্যন্ত সম্প্রসারণ",
-          "snippet": "মেট্রোরেলের পর নারায়ণগঞ্জ-জয়দেবপুরে বৈদ্যুতিক ট্রেনের প্রকল্প, পরে চট্টগ্রাম পর্যন্ত সম্প্রসারণ"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823687/%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AE%E0%A6%9C%E0%A7%81%E0%A6%A4%E0%A7%87%E0%A6%93-%E0%A6%95%E0%A6%AE%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE",
+          "title": "রেকর্ড মজুতেও কমছে না, বিশ্ববাজারে চালের দাম ঊর্ধ্বমুখী",
+          "snippet": "রেকর্ড মজুতেও কমছে না, বিশ্ববাজারে চালের দাম ঊর্ধ্বমুখী"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নারায়ণগঞ্জ থেকে জয়দেবপুর পর্যন্ত বৈদ্যুতিক ট্রেন চালুর পরিকল্পনা নিয়েছে রেলওয়ে",
-        "title_en": "Bangladesh Railway plans to introduce electric trains from Narayanganj to Joydebpur",
-        "summary_bn": "মেট্রোরেলের পর সাধারণ রেলব্যবস্থায় বৈদ্যুতিক ট্রেন চালুর পরিকল্পনা নিয়েছে রেলওয়ে, যার ব্যয় ধরা হয়েছে ৩ হাজার ৮২২ কোটি টাকা।",
-        "summary_en": "Following the metro rail, Bangladesh Railway plans to introduce electric trains in the general railway system, with a project cost of Tk 3,822 crore.",
+        "title_bn": "রেকর্ড মজুতেও বিশ্ববাজারে চালের দাম বাড়ছে",
+        "title_en": "Global rice prices are rising despite record stocks.",
+        "summary_bn": "জাতিসংঘের খাদ্য ও কৃষি সংস্থার তথ্য অনুযায়ী বৈশ্বিক চালের মূল্যসূচক বেড়েছে ১ দশমিক ৬ শতাংশ।",
+        "summary_en": "According to FAO, the global rice price index increased by 1.6 percent.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "economy_business",
+          "climate_environment"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T03:33:53+00:00",
-        "lead_bn": "মেট্রোরেলের পর সাধারণ রেলব্যবস্থায় বৈদ্যুতিক ট্রেন চালুর পরিকল্পনা নিয়েছে রেলওয়ে, যার ব্যয় ধরা হয়েছে ৩ হাজার ৮২২ কোটি টাকা।",
-        "lead_en": "Following the metro rail, Bangladesh Railway plans to introduce electric trains in the general railway system, with a project cost of Tk 3,822 crore.",
+        "published_at": "2026-11-30T04:55:41+00:00",
+        "lead_bn": "জাতিসংঘের খাদ্য ও কৃষি সংস্থার তথ্য অনুযায়ী বৈশ্বিক চালের মূল্যসূচক বেড়েছে ১ দশমিক ৬ শতাংশ।",
+        "lead_en": "According to FAO, the global rice price index increased by 1.6 percent.",
         "bullets_bn": [
-          "প্রথমে নারায়ণগঞ্জ থেকে গাজীপুরের জয়দেবপুর পর্যন্ত ৫২ দশমিক ৩২ কিলোমিটার রেলপথের ওপর বিদ্যুতের তার বসানো হবে।",
-          "একনেক গত ১৬ সেপ্টেম্বর প্রকল্পটি অনুমোদন করেছে এবং প্রকল্পের কাজ শেষ করার লক্ষ্য ধরা হয়েছে ২০৩১ সালের জুনে।",
-          "এই প্রকল্পের আওতায় পাঁচ কোচের ১৬ সেট ট্রেন কেনা হবে এবং জয়দেবপুর প্রান্তে হবে ট্রেন মেরামতের কারখানা।"
+          "বৈশ্বিক চালের মূল্যসূচক গত বছরের একই সময়ের তুলনায় ১৪ শতাংশ বেড়েছে।",
+          "বিশ্ববাজারে সরবরাহ কমে যাওয়ার কারণে চালের দাম ক্রমান্বয়ে বাড়ছে।",
+          "প্রধান উৎপাদনকারী দেশগুলোয় প্রতিকূল আবহাওয়া চালের দাম বাড়ার আরেকটি কারণ।"
         ],
         "bullets_en": [
-          "Electricity wires will be installed over 52.32 kilometres of railway tracks initially from Narayanganj to Gazipur's Joydebpur.",
-          "ECNEC approved the project on September 16, and the project work is targeted to be completed by June 2031.",
-          "Sixteen sets of five-coach trains will be purchased under this project, and a train repair workshop will be built at the Joydebpur end."
+          "The global rice price index increased by 14 percent compared to the same period last year.",
+          "Rice prices are gradually increasing due to a decrease in supply in the global market.",
+          "Adverse weather in major producing countries is another reason for the price hike."
         ],
-        "impact_bn": "বৈদ্যুতিক ট্রেন চালু হলে পরিচালনায় খরচ কমবে, যাতায়াতের সময়ও সাশ্রয় হবে এবং কার্বন নিঃসরণ না থাকায় দূষণ কমবে।",
-        "impact_en": "The operation cost will decrease and travel time will be saved if electric trains are launched, while pollution will reduce due to no carbon emission.",
-        "details_bn": "বাংলাদেশে বৈদ্যুতিক ট্রেন চালুর লক্ষ্যে ২০২১ সালে তুরস্কের পরামর্শক প্রতিষ্ঠান তুমাসকে ৮ কোটি টাকায় নিয়োগ দেওয়া হয় এবং সম্ভাব্যতা যাচাইয়ের কাজ শেষ পর্যায়ে রয়েছে। বর্তমানে ডিজেলচালিত ইঞ্জিনের মূল্যবৃদ্ধির ফলে ব্যয় বাড়ার পাশাপাশি ৬৭ শতাংশ ইঞ্জিন আয়ুষ্কাল পেরিয়ে ঘন ঘন বিকل হচ্ছে।",
-        "details_en": "Turkish consultancy firm Tumas was appointed for Tk 8 crore in 2021 to launch electric trains in Bangladesh, and feasibility studies are in the final stage. Currently, due to the price hike of diesel, operational costs have increased, and 67 percent of engines have exceeded their economic lifespan, frequently breaking down.",
-        "hook_bn": "নারায়ণগঞ্জ থেকে জয়দেবপুর পর্যন্ত বৈদ্যুতিক ট্রেন",
-        "kicker_bn": "নতুন প্রকল্প",
-        "share_value": true,
-        "question_bn": "নারায়ণগঞ্জ থেকে জয়দেবপুর রুটে বৈদ্যুতিক ট্রেন চালু হলে আপনার যাতায়াতে কেমন সুবিধা হবে বলে মনে করেন?"
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বিশ্ববাজারে সরবরাহ কমে যাওয়া, প্রধান উৎপাদনকারী দেশগুলোয় প্রতিকূল আবহাওয়া এবং বিশ্বজুড়ে বাড়তি চাহিদার কারণে চালের দাম ক্রমান্বয়ে বাড়ছে। জাতিসংঘের খাদ্য ও কৃষি সংস্থার সর্বশেষ প্রকাশিত তথ্য অনুযায়ী, ২০২৬ সালের অক্টোবরে বৈশ্বিক চালের মূল্যসূচক আগের মাসের তুলনায় বেড়েছে ১ দশমিক ৬ শতাংশ। গত বছরের একই সময়ের তুলনায় এই বৃদ্ধি ১৪ শতাংশ। বিশেষ করে দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার দেশগুলোতে বহুল ব্যবহৃত চালের দাম প্রভাবিত হচ্ছে।",
+        "details_en": "Rice prices are gradually increasing due to decreased global supply, adverse weather in major producing countries, and increased worldwide demand. According to the latest data published by the Food and Agriculture Organization of the United Nations, the global rice price index increased by 1.6 percent in October 2026 compared to the previous month. This increase is 14 percent compared to the same period last year, especially affecting widely used rice in South and Southeast Asian countries.",
+        "hook_bn": "বিশ্ববাজারে চালের দাম ঊর্ধ্বমুখী",
+        "kicker_bn": "দাম বাড়ছে",
+        "share_value": false,
+        "question_bn": "বিশ্ববাজারে চালের দাম বৃদ্ধির প্রভাব কি স্থানীয় বাজারে পড়তে পারে বলে আপনার মনে হয়?"
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T04:01:57.054911+00:00"
+        "checked_at": "2026-11-30T05:02:13.770763+00:00"
       }
     }
   ]
