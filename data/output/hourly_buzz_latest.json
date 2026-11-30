@@ -1,426 +1,142 @@
 {
-  "updated_at": "2026-11-30T03:00:48.147008",
-  "total_stories": 6,
+  "updated_at": "2026-11-30T04:00:50.297363",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "638ff899-ef74-5894-9929-0952a05574e0",
-      "primary_category": "economy_business",
+      "story_id": "f056d785-c496-59ac-971e-94857f836e01",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "economy_business"
+        "climate_environment",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#NationalBoardOfRevenue",
-        "#RashedAlMahmudTitumir",
-        "#TaxCollection"
+        "#Dhaka",
+        "#AirQuality",
+        "#AQI"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_cdb9fc40b374bc64f2c3e9665e05089c.jpg",
+      "image_url": "https://images.unsplash.com/photo-1630987871777-f7b2d62894d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGhha2ElMjBhaXIlMjBxdWFsaXR5JTIwcmVtYWlucyUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTYwMTEyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-30T03:01:02.200302+00:00",
+      "published_at": "2026-11-30T03:56:32+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5895,
+      "importance_score": 5.0,
+      "rank_score": 2.4883,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/tax-hunt-ahead-for-eligible-middle-income-earners",
-          "title": "Tax hunt ahead for eligible middle-income earners",
-          "snippet": "Tax hunt ahead for eligible middle-income earners"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/426137/dhaka-air-quality-remains-unhealthy-monday",
+          "title": "Dhaka air quality remains 'unhealthy' Monday morning",
+          "snippet": "Dhaka air quality remains 'unhealthy' Monday morning"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মধ্যবিত্ত করদাতাদের আওতায় আনতে বিশেষ কর্মসূচি শুরু হচ্ছে।",
-        "title_en": "Special programme launched to bring middle-income earners under tax net.",
-        "summary_bn": "জাতীয় রাজস্ব বোর্ড মধ্যবিত্ত করদাতাদের করের আওতায় আনতে একটি বিশেষ কর্মসূচি শুরু করেছে।",
-        "summary_en": "The National Board of Revenue has started a special programme to bring middle-income people onto the tax net.",
+        "title_bn": "ঢাকার বাতাস অস্বাস্থ্যকর অবস্থায় রয়েছে",
+        "title_en": "Dhaka air quality remains unhealthy",
+        "summary_bn": "রাজধানীর বায়ুমানের সূচক ১৭৭ পয়েন্ট নিয়ে ঢাকার বাতাস অস্বাস্থ্যকর অবস্থায় রয়েছে।",
+        "summary_en": "Dhaka air quality remained unhealthy with an Air Quality Index score of 177.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "climate_environment",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T03:01:02.200302+00:00",
-        "lead_bn": "জাতীয় রাজস্ব বোর্ড মধ্যবিত্ত করদাতাদের করের আওতায় আনতে একটি বিশেষ কর্মসূচি শুরু করেছে।",
-        "lead_en": "The National Board of Revenue has started a special programme to bring middle-income people onto the tax net.",
+        "published_at": "2026-11-30T03:56:32+00:00",
+        "lead_bn": "রাজধানীর বায়ুমানের সূচক ১৭৭ পয়েন্ট নিয়ে ঢাকার বাতাস অস্বাস্থ্যকর অবস্থায় রয়েছে।",
+        "lead_en": "Dhaka air quality remained unhealthy with an Air Quality Index score of 177.",
         "bullets_bn": [
-          "প্রধানমন্ত্রীর অর্থ ও পরিকল্পনা উপদেষ্টা ড. রাশেদ আল মাহমুদ তিতুমীর এনবিআরকে মধ্যবিত্ত শ্রেণির ওপর নজর দিতে নির্দেশ দিয়েছেন।",
-          "এনবিআরের ট্যাক্স সার্ভে অ্যান্ড ইন্সপেকশন বিভাগ রাজস্ব বাড়ানোর এই ক্র্যাশ কোর্স নিয়ে কাজ শুরু করেছে।",
-          "সব মাঠপর্যায়ের কর অফিসকে ১২ ডিসেম্বরের মধ্যে টিআইএনধারী ও রিটার্ন দাখিলকারীদের তথ্য জমা দিতে বলা হয়েছে।"
+          "এই স্কোর নিয়ে রাজধানী বিশ্বের সবচেয়ে দূষিত শহরগুলোর তালিকায় ৬ষ্ঠ অবস্থানে রয়েছে।",
+          "তালিকায় পাকিস্তানের লাহোর প্রথম স্থানে রয়েছে।",
+          "ভারতের দিল্লি ও মিশরের কায়রো যথাক্রমে দ্বিতীয় ও তৃতীয় স্থানে রয়েছে।"
         ],
         "bullets_en": [
-          "Finance and Planning Adviser Dr Rashed Al Mahmud Titumir instructed the NBR to focus on the middle-income group.",
-          "The NBR's Tax Survey and Inspection Department has started working on the revenue-raising crash course.",
-          "All field-level tax offices were asked to submit data on TIN-holders and return filers by December 12."
+          "The capital ranked 6th among the world's most polluted cities with this score.",
+          "Pakistan's Lahore occupied the top spot on the list.",
+          "India's Delhi and Egypt's Cairo occupied the second and third spots respectively."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বাংলাদেশে কর-জিডিপি অনুপাত কম থাকায় এবং রাজস্ব আয়ের ঘাটতি থাকায় সরকার ও রাজস্ব কর্তৃপক্ষ এই উদ্যোগ নিয়েছে। বিদ্যমান কর閾 অনুযায়ী বার্ষিক চার লাখ টাকার বেশি আয়করযোগ্য আয়ের ব্যক্তিদের কর দিতে হয়। প্রায় ১ কোটি ১১ লাখ টিআইএনধারীর মধ্যে মাত্র প্রায় ৫০ লাখ মানুষ কর রিটার্ন জমা দেন।",
-        "details_en": "The government and revenue authority took this initiative due to a low tax-GDP ratio and a yawning gap between budgeted spending needs and revenue incomes. Under the existing tax threshold, individuals with an annual taxable income exceeding Tk 400,000 are liable to pay income tax. The number of TIN-holders is usually around 11 million, of whom only around 5.0 million submit tax returns.",
-        "hook_bn": "১২ ডিসেম্বরের মধ্যে টিআইএন ও রিটার্নের তথ্য জমা দিতে হবে",
-        "kicker_bn": "নতুন তারিখ",
+        "details_bn": "পাকিস্তানের লাহোর, ভারতের দিল্লি ও মিশরের কায়রোর এয়ার কোয়ালিটি ইনডেক্স বা একিউআই স্কোর ছিল যথাক্রমে ৪৮৫, ২৬৯ এবং ২০৫। এর আগে সকাল সাড়ে আটটায় ঢাকার অবস্থান অন্যরকম ছিল।",
+        "details_en": "Pakistan's Lahore, India's Delhi and Egypt's Cairo occupied the top three spots on the list, with AQI scores of 485, 269 and 205 respectively. Earlier, at 8:30 am, the city ranked differently.",
+        "hook_bn": "ঢাকার বাতাস অস্বাস্থ্যকর, স্কোর ১৭৭",
+        "kicker_bn": "সতর্কতা",
         "share_value": true,
-        "question_bn": "মধ্যবিত্তের জন্য করের আওতা বাড়ানো নিয়ে আপনার মতামত কী?"
+        "question_bn": "আপনার এলাকার বায়ুর অবস্থা কেমন দেখছেন?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T03:04:37.820441+00:00"
+        "checked_at": "2026-11-30T04:01:57.054911+00:00"
       }
     },
     {
-      "story_id": "f93b5e2b-d343-5d1e-aa9d-9a1fba3669d7",
-      "primary_category": "society_education",
+      "story_id": "7e18f2b9-98dc-5fb9-bdaa-438e78306030",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-23%2F3tvhjqoc%2Fkid-health-thumb.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-11-30T02:00:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3505,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/lifestyle/health/bo3d138p0p",
-          "title": "দেশে আবার হুপিং কাশি, যেসব লক্ষণ দেখলে সতর্ক হবেন",
-          "snippet": "দেশে আবার হুপিং কাশি, যেসব লক্ষণ দেখলে সতর্ক হবেন"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রাজধানীতে নতুন করে পাঁচজন হুপিং কাশির রোগী শনাক্ত হয়েছে",
-        "title_en": "Five new whooping cough patients have been identified in the capital",
-        "summary_bn": "রাজধানীতে চিকিৎসাধীন অবস্থায় নতুন করে পাঁচজন হুপিং কাশির রোগী শনাক্ত হয়েছেন বলে প্রথম আলোর খবরে প্রকাশ পেয়েছে।",
-        "summary_en": "Five new whooping cough patients have been identified undergoing treatment in the capital, according to a report in Prothom Alo.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-30T02:00:00+00:00",
-        "lead_bn": "রাজধানীতে চিকিৎসাধীন অবস্থায় নতুন করে পাঁচজন হুপিং কাশির রোগী শনাক্ত হয়েছেন বলে প্রথম আলোর খবরে প্রকাশ পেয়েছে।",
-        "lead_en": "Five new whooping cough patients have been identified undergoing treatment in the capital, according to a report in Prothom Alo.",
-        "bullets_bn": [
-          "প্রথম আলো পত্রিকার ২৯ নভেম্বর প্রকাশিত খবর অনুযায়ী এই পাঁচজন রোগী রাজধানীতে চিকিৎসাধীন রয়েছেন।",
-          "বিশ্ব স্বাস্থ্য সংস্থার ২০২৪ সালের তথ্য অনুযায়ী ২০১৭ সালে দেশে হুপিং কাশির কোনো রোগী শনাক্ত হয়নি।",
-          "২০১৮ থেকে ২০২০ সাল পর্যন্ত দেশে ১৬ জন হুপিং কাশির রোগী শনাক্ত হয়েছিল।"
-        ],
-        "bullets_en": [
-          "According to a Prothom Alo report published on 29 November, these five patients are undergoing treatment in the capital.",
-          "According to World Health Organization data for 2024, no whooping cough patients were identified in the country in 2017.",
-          "From 2018 to 2020, a total of 16 whooping cough patients were identified in the country."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বরডেটেলা পারটুসিস নামের ব্যাকটেরিয়ার সংক্রমণে হুপিং কাশি হয়ে থাকে। আক্রান্ত ব্যক্তির হাঁচি-কাশির মাধ্যমে এই জীবাণু ছড়ায় এবং এটি অত্যন্ত ছোঁয়াচে একটি রোগ। বিশ্ব স্বাস্থ্য সংস্থার তথ্য অনুযায়ী ২০২১ থেকে ২০২৩ সাল পর্যন্ত দেশে হুপিং কাশির কোনো রোগীর তথ্য পাওয়া যায়নি।",
-        "details_en": "Whooping cough is caused by the infection of a bacterium named Bordetella pertussis. This germ spreads through the sneezing and coughing of an infected person, and it is a highly contagious disease. According to World Health Organization data, no patient information for whooping cough was found in the country from 2021 to 2023.",
-        "hook_bn": "রাজধানীতে নতুন করে পাঁচ হুপিং কাশি রোগী",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "সংক্রামক রোগ প্রতিরোধে আপনার এলাকায় টিকা নেওয়ার ব্যবস্থা সম্পর্কে আপনার অভিজ্ঞতা কী?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T03:04:37.820441+00:00"
-      }
-    },
-    {
-      "story_id": "8a4a9d94-332c-53d2-9ece-08584903bb72",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Chattogram",
-        "#BNP",
-        "#Police",
-        "#HasinaMohiuddin"
+        "#Economy",
+        "#Finance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/selim_akhtar_chowdhury_detained.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2021-08%2F11157a8e-1eb3-49cf-bad4-dd91490b2f6d%2F03.jfif?rect=0%2C91%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-11-30T01:20:00+00:00",
+      "published_at": "2026-11-30T03:33:53+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.2617,
+      "rank_score": 2.4346,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/bnp-activists-block-police-vehicle-over-failure-detain-hasina-mohiuddin-1618061",
-          "title": "BNP activists block police vehicle over failure to detain Hasina Mohiuddin",
-          "snippet": "BNP activists block police vehicle over failure to detain Hasina Mohiuddin"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/24vukg4sb0",
+          "title": "মেট্রোরেলের পর নারায়ণগঞ্জ-জয়দেবপুরে বৈদ্যুতিক ট্রেনের প্রকল্প, পরে চট্টগ্রাম পর্যন্ত সম্প্রসারণ",
+          "snippet": "মেট্রোরেলের পর নারায়ণগঞ্জ-জয়দেবপুরে বৈদ্যুতিক ট্রেনের প্রকল্প, পরে চট্টগ্রাম পর্যন্ত সম্প্রসারণ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "চট্টগ্রামে পুলিশ বাহন আটকে বিএনপিকর্মীদের বিক্ষোভ",
-        "title_en": "BNP activists block police vehicle in Chattogram",
-        "summary_bn": "চট্টগ্রামে সেলিম আখতার চৌধুরীকে আটকের পর হাসিনাকে না নেওয়ায় পুলিশ ভ্যান আটকে বিক্ষোভ করেছেন বিএনপিকর্মীরা।",
-        "summary_en": "BNP activists blocked a police vehicle and staged protests in Chattogram after police detained Selim Akhtar Chowdhury without detaining Hasina Mohiuddin.",
+        "title_bn": "নারায়ণগঞ্জ থেকে জয়দেবপুর পর্যন্ত বৈদ্যুতিক ট্রেন চালুর পরিকল্পনা নিয়েছে রেলওয়ে",
+        "title_en": "Bangladesh Railway plans to introduce electric trains from Narayanganj to Joydebpur",
+        "summary_bn": "মেট্রোরেলের পর সাধারণ রেলব্যবস্থায় বৈদ্যুতিক ট্রেন চালুর পরিকল্পনা নিয়েছে রেলওয়ে, যার ব্যয় ধরা হয়েছে ৩ হাজার ৮২২ কোটি টাকা।",
+        "summary_en": "Following the metro rail, Bangladesh Railway plans to introduce electric trains in the general railway system, with a project cost of Tk 3,822 crore.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T01:20:00+00:00",
-        "lead_bn": "চট্টগ্রামে সেলিম আখতার চৌধুরীকে আটকের পর হাসিনাকে না নেওয়ায় পুলিশ ভ্যান আটকে বিক্ষোভ করেছেন বিএনপিকর্মীরা।",
-        "lead_en": "BNP activists blocked a police vehicle and staged protests in Chattogram after police detained Selim Akhtar Chowdhury without detaining Hasina Mohiuddin.",
+        "published_at": "2026-11-30T03:33:53+00:00",
+        "lead_bn": "মেট্রোরেলের পর সাধারণ রেলব্যবস্থায় বৈদ্যুতিক ট্রেন চালুর পরিকল্পনা নিয়েছে রেলওয়ে, যার ব্যয় ধরা হয়েছে ৩ হাজার ৮২২ কোটি টাকা।",
+        "lead_en": "Following the metro rail, Bangladesh Railway plans to introduce electric trains in the general railway system, with a project cost of Tk 3,822 crore.",
         "bullets_bn": [
-          "পুলিশ দক্ষিণ খুলশীর একটি পাঁচতলা ভবন ঘেরাও করে অভিযান চালায়।",
-          "চসিকের সাবেক প্রধান স্বাস্থ্য কর্মকর্তা সেলিম আখতার চৌধুরীকে আটক করে পুলিশ।",
-          "হাসিনা মহিউদ্দিনকে হেফাজতে না নেওয়ায় বিএনপিকর্মীরা গাড়িটির পথরোধ করেন।"
+          "প্রথমে নারায়ণগঞ্জ থেকে গাজীপুরের জয়দেবপুর পর্যন্ত ৫২ দশমিক ৩২ কিলোমিটার রেলপথের ওপর বিদ্যুতের তার বসানো হবে।",
+          "একনেক গত ১৬ সেপ্টেম্বর প্রকল্পটি অনুমোদন করেছে এবং প্রকল্পের কাজ শেষ করার লক্ষ্য ধরা হয়েছে ২০৩১ সালের জুনে।",
+          "এই প্রকল্পের আওতায় পাঁচ কোচের ১৬ সেট ট্রেন কেনা হবে এবং জয়দেবপুর প্রান্তে হবে ট্রেন মেরামতের কারখানা।"
         ],
         "bullets_en": [
-          "Police conducted a raid after surrounding a five-storey building in South Khulshi.",
-          "Police detained Selim Akhtar Chowdhury, former chief health officer of Chattogram City Corporation.",
-          "BNP activists blocked the vehicle because Hasina Mohiuddin was not taken into custody."
+          "Electricity wires will be installed over 52.32 kilometres of railway tracks initially from Narayanganj to Gazipur's Joydebpur.",
+          "ECNEC approved the project on September 16, and the project work is targeted to be completed by June 2031.",
+          "Sixteen sets of five-coach trains will be purchased under this project, and a train repair workshop will be built at the Joydebpur end."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশ ২৯ নভেম্বর সন্ধ্যা সাড়ে সাতটার দিকে দক্ষিণ খুলশীর ভিআইপি আবাসিক এলাকার ৫২ নম্বর প্লটের লিজাস হাউস নামক ভবনে অভিযান চালায়। প্রায় তিন ঘণ্টা পর রাত সাড়ে এগারোটার দিকে সেলিম আখতার চৌধুরীকে নিচে নামিয়ে পুলিশি গাড়িতে তোলা হয়। গাড়িটি খুলশী থানার উদ্দেশে রওনা দিলে বিএনপিকর্মীরা এর পথরোধ করেন এবং স্লোগান দিয়ে অবস্থান নেন।",
-        "details_en": "Police launched a raid at around 7.30pm on 29 November at a five-storey building known as Liza's House located at Plot No 52 in the VIP Residential Area of South Khulshi. After a three-hour operation, police brought Selim Akhtar Chowdhury downstairs at around 11.30pm and put him in a police vehicle. When the vehicle set off for Khulshi Police Station, BNP activists blocked its path and staged a sit-in.",
-        "hook_bn": "চট্টগ্রামে পুলিশ ভ্যান আটকে বিএনপিকর্মীদের বিক্ষোভ",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "impact_bn": "বৈদ্যুতিক ট্রেন চালু হলে পরিচালনায় খরচ কমবে, যাতায়াতের সময়ও সাশ্রয় হবে এবং কার্বন নিঃসরণ না থাকায় দূষণ কমবে।",
+        "impact_en": "The operation cost will decrease and travel time will be saved if electric trains are launched, while pollution will reduce due to no carbon emission.",
+        "details_bn": "বাংলাদেশে বৈদ্যুতিক ট্রেন চালুর লক্ষ্যে ২০২১ সালে তুরস্কের পরামর্শক প্রতিষ্ঠান তুমাসকে ৮ কোটি টাকায় নিয়োগ দেওয়া হয় এবং সম্ভাব্যতা যাচাইয়ের কাজ শেষ পর্যায়ে রয়েছে। বর্তমানে ডিজেলচালিত ইঞ্জিনের মূল্যবৃদ্ধির ফলে ব্যয় বাড়ার পাশাপাশি ৬৭ শতাংশ ইঞ্জিন আয়ুষ্কাল পেরিয়ে ঘন ঘন বিকل হচ্ছে।",
+        "details_en": "Turkish consultancy firm Tumas was appointed for Tk 8 crore in 2021 to launch electric trains in Bangladesh, and feasibility studies are in the final stage. Currently, due to the price hike of diesel, operational costs have increased, and 67 percent of engines have exceeded their economic lifespan, frequently breaking down.",
+        "hook_bn": "নারায়ণগঞ্জ থেকে জয়দেবপুর পর্যন্ত বৈদ্যুতিক ট্রেন",
+        "kicker_bn": "নতুন প্রকল্প",
+        "share_value": true,
+        "question_bn": "নারায়ণগঞ্জ থেকে জয়দেবপুর রুটে বৈদ্যুতিক ট্রেন চালু হলে আপনার যাতায়াতে কেমন সুবিধা হবে বলে মনে করেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T03:04:37.820441+00:00"
-      }
-    },
-    {
-      "story_id": "343b6668-fec9-545c-bffb-657da37dd432",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "climate_environment"
-      ],
-      "region": "national",
-      "tags": [
-        "#Beximco",
-        "#ICB",
-        "#KorotoaSolar",
-        "#BSEC"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/10/09/infographic_beximco-sukuk.jpg",
-      "image_caption": null,
-      "published_at": "2026-11-30T01:05:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2293,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/icb-plans-tk200cr-push-revive-beximcos-stalled-korotoa-solar-repay-sukuk-investors-1618056",
-          "title": "ICB plans Tk200cr push to revive Beximco’s stalled Korotoa Solar to repay sukuk investors",
-          "snippet": "ICB plans Tk200cr push to revive Beximco’s stalled Korotoa Solar to repay sukuk investors"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বক্সিওর স্থগিত করতোয়া সোলার চালুর পরিকল্পনা আইসিপির",
-        "title_en": "ICB plans push to revive Beximco's Korotoa Solar",
-        "summary_bn": "বিনিয়োগকারীদের অর্থ পরিশোধে বেক্সিমকোর স্থগিত ত্রিশ মেগাওয়াট করতোয়া সোলার প্রকল্পে প্রায় দুই শ কোটি টাকা বিনিয়োগের পরিকল্পনা করেছে আইসিপি।",
-        "summary_en": "The ICB plans to invest around Tk200 crore to revive Beximco's stalled 30MW Korotoa Solar project to repay investors.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-30T01:05:00+00:00",
-        "lead_bn": "বিনিয়োগকারীদের অর্থ পরিশোধে বেক্সিমকোর স্থগিত ত্রিশ মেগাওয়াট করতোয়া সোলার প্রকল্পে প্রায় দুই শ কোটি টাকা বিনিয়োগের পরিকল্পনা করেছে আইসিপি।",
-        "lead_en": "The ICB plans to invest around Tk200 crore to revive Beximco's stalled 30MW Korotoa Solar project to repay investors.",
-        "bullets_bn": [
-          "প্রস্তাবিত বিনিয়োগটি সিকিং ফান্ডের অর্থ এবং বাংলাদেশ পাওয়ার ডেভেলপমেন্ট বোর্ডের পাওনা থেকে অর্থায়ন করা হবে।",
-          "প্রকল্পটি থেকে প্রতি মাসে প্রায় আট কোটি টাকার অতিরিক্ত নগদ প্রবাহ তৈরি হবে বলে আশা করা হচ্ছে।",
-          "পরিকল্পনাটি বাস্তবায়নে বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশনের অনুমোদন এবং সুকুকের মেয়াদ বাড়ানো প্রয়োজন।"
-        ],
-        "bullets_en": [
-          "The proposed investment would be financed from the sinking fund and receivables from the Bangladesh Power Development Board.",
-          "The revived project is expected to generate around Tk8 crore in additional monthly cash flow.",
-          "The plan is subject to BSEC approval and an extension of the sukuk maturity period."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বিদেশি মুদ্রার ওঠানামার কারণে তেস্তা সোলার প্রকল্পের খরচ বাড়ায় বেক্সিমকো করতোয়া সোলার প্রকল্পের তহবিল সরিয়ে নেয়। পরে ২০২৪ সালের আগস্ট মাসের গণ-অভ্যুত্থানের সময় অগ্নিকাণ্ডে প্রকল্পটির ব্যাপক ক্ষয়ক্ষতি হয়। সরকারের পরিবর্তনের পর বেক্সিমকো লিমিটেড আর্থিক সংকটে পড়ে এবং প্রকল্পটির কাজ বন্ধ হয়ে যায়। বর্তমানে আইসিপি সব আর্থিক অ্যাকাউন্ট নিয়ন্ত্রণ করে সরকারি বিদ্যুৎ বিক্রির আয় থেকে কুপন পেমেন্ট দিচ্ছে।",
-        "details_en": "Foreign currency fluctuations increased machinery import costs for Teesta Solar, prompting Beximco to divert funds from the smaller plant. The project suffered further from an arson attack during the August 2024 mass uprising. Beximco Limited later fell into a financial crisis after the change of government, halting further investment. The ICB took control of financial accounts and has been paying semi-annual coupon payments using electricity sales revenue.",
-        "hook_bn": "করতোয়া সোলার চালুর পরিকল্পনা আইসিপির",
-        "kicker_bn": "বিনিয়োগ",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T03:04:37.820441+00:00"
-      }
-    },
-    {
-      "story_id": "3ee4c4e0-fb04-5f13-81e3-0b352ae546da",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1558121151-7d52178e50d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGVvcGxlJTIwaW5jbHVkaW5nJTIwY2hpbGRyZW4lMjBraWxsZWQlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NjAwNzg3M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-11-30T02:34:52+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5002,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1185194",
-          "title": "মিয়ানমারে জান্তা বাহিনীর ভয়াবহ বিমান হামলা, শিশুসহ নিহত ৭০",
-          "snippet": "মিয়ানমারে জান্তা বাহিনীর ভয়াবহ বিমান হামলা, শিশুসহ নিহত ৭০"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মিয়ানমারে জান্তা বাহিনীর বিমান হামলায় শিশুসহ ৭০ জনের বেশি নিহত।",
-        "title_en": "Over 70 people including children killed in Myanmar junta airstrikes.",
-        "summary_bn": "মিয়ানমারের শান, রাখাইন ও ম্যাগওয়ে অঞ্চলে জান্তা বাহিনীর বিমান হামলায় শিশুসহ ৭০ জনের বেশি মানুষ নিহত হয়েছেন।",
-        "summary_en": "Over 70 people including children were killed in separate junta airstrikes in Myanmar's Shan, Rakhine, and Magway regions.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-30T02:34:52+00:00",
-        "lead_bn": "মিয়ানমারের শান, রাখাইন ও ম্যাগওয়ে অঞ্চলে জান্তা বাহিনীর বিমান হামলায় শিশুসহ ৭০ জনের বেশি মানুষ নিহত হয়েছেন।",
-        "lead_en": "Over 70 people including children were killed in separate junta airstrikes in Myanmar's Shan, Rakhine, and Magway regions.",
-        "bullets_bn": [
-          "জান্তা বাহিনীর পৃথক বিমান হামলায় শিশুসহ ৭০ জনের বেশি মানুষ প্রাণ হারিয়েছেন।",
-          "এই বিমান হামলাগুলোতে অর্ধশতাধিক মানুষ আহত হয়েছেন।",
-          "মিয়ানমারের শান, রাখাইন ও ম্যাগওয়ে অঞ্চলে এই বিমান হামলাগুলো চালানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "Over 70 people including children lost their lives in separate junta airstrikes.",
-          "More than fifty people were injured in these airstrikes.",
-          "The airstrikes were carried out in Myanmar's Shan, Rakhine, and Magway regions."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "মিয়ানমারে বিমান হামলায় শিশুসহ নিহত ৭০",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T03:04:37.820441+00:00"
-      }
-    },
-    {
-      "story_id": "5ba1ae92-acaf-5562-8708-10dba905a53e",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#KimJongUn",
-        "#XiJinping",
-        "#China",
-        "#NorthKorea"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-      "image_caption": null,
-      "published_at": "2026-11-30T02:41:45+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4469,
-      "sources": [
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "title": "Kim Jong Un to visit China, says state media",
-          "snippet": "Kim Jong Un to visit China, says state media"
-        },
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
-          "title": "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping",
-          "snippet": "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রাষ্ট্রপতি শি জিনপিংয়ের আমন্ত্রণে চীন সফর করবেন কিম জং উন।",
-        "title_en": "Kim Jong Un to visit China at the invitation of President Xi Jinping.",
-        "summary_bn": "উভয় দেশের রাষ্ট্রীয় সংবাদমাধ্যমের তথ্য অনুযায়ী, চীনা প্রেসিডেন্ট শি জিনপিংয়ের আমন্ত্রণে চীন সফর করবেন উত্তর কোরিয়ার নেতা কিম জং উন।",
-        "summary_en": "North Korean leader Kim Jong Un is due to visit China on the invitation of President Xi Jinping, according to state media.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-30T02:41:45+00:00",
-        "lead_bn": "উভয় দেশের রাষ্ট্রীয় সংবাদমাধ্যমের তথ্য অনুযায়ী, চীনা প্রেসিডেন্ট শি জিনপিংয়ের আমন্ত্রণে চীন সফর করবেন উত্তর কোরিয়ার নেতা কিম জং উন।",
-        "lead_en": "North Korean leader Kim Jong Un is due to visit China on the invitation of President Xi Jinping, according to state media.",
-        "bullets_bn": [
-          "এটি ক্ষমতা গ্রহণের পর থেকে কিম জং উনের সপ্তম চীন সফর হবে।",
-          "সফরের নির্দিষ্ট তারিখসহ কোনো বিবরণ এখনো প্রকাশ করা হয়নি।",
-          "ফ্লোরিডায় জি২০ সম্মেলনে শি জিনপিং ও ডোনাল্ড ট্রাম্পের বৈঠকের কয়েক সপ্তাহ আগে এই সফর হচ্ছে।"
-        ],
-        "bullets_en": [
-          "The trip would be Mr. Kim’s seventh visit to China since taking office in late 2011.",
-          "No further details of the state visit have been made public, including the exact dates of the visit.",
-          "Their meeting will take place weeks before Xi flies to the G20 summit in Florida where he will meet US President Donald Trump."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এই সফরের আগে শি জিনপিং এশিয়া-প্যাসিফিক ইকোনমিক কো-অপারেশন সম্মেলনের ফাঁদে সেনজেন শহরে ট্রাম্প এবং ভ্লাদিমির পুতিনের সঙ্গে বৈঠক করেন। ট্রাম্প ও কিমের মধ্যে একটি বৈঠক আয়োজনের চেষ্টা করা হলেও শেষ পর্যন্ত তা হয়নি। কিম জং উন সম্ভবত শি জিনপিংয়ের সঙ্গে ট্রাম্প ও পুতিনের আলোচনার ফলাফল জানতে আগ্রহী হতে পারেন।",
-        "details_en": "The visit comes just after Xi met Trump and Russian leader Vladimir Putin in Shenzhen, on the sidelines of the annual Asia-Pacific Economic Co-operation summit. Efforts were made at that summit to arrange a meeting between Trump and Kim, which did not materialise. The North Korean leader may be keen to hear the outcome of Xi's discussion with Trump and Putin.",
-        "hook_bn": "চীন সফর করবেন কিম জং উন",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T03:04:37.820441+00:00"
+        "checked_at": "2026-11-30T04:01:57.054911+00:00"
       }
     }
   ]
