@@ -1,88 +1,83 @@
 {
-  "updated_at": "2026-11-30T12:00:47.583788",
+  "updated_at": "2026-11-30T13:01:07.113442",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "e6cf4098-af15-55c4-b6e8-c1cfe8632744",
-      "primary_category": "society_education",
+      "story_id": "e7e9917d-2bad-595c-aa34-4b20b4d987bb",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
-        "governance_law",
-        "economy_business"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#HighCourt",
-        "#EducationMinistry",
-        "#SchoolAdmission",
-        "#Quota"
+        "#DhakaCourt",
+        "#BombExplosion",
+        "#KotwaliPolice"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/26/highcourt.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/939691658_1461383742145392_1559448244846758966_n.jpg",
       "image_caption": null,
-      "published_at": "2026-11-30T11:40:00+00:00",
+      "published_at": "2026-11-30T11:45:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.5,
-      "rank_score": 5.5108,
+      "rank_score": 5.217,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/education/hc-stays-2-quota-education-ministry-employees-children-govt-school-admissions",
-          "title": "HC stays 2% quota for education ministry employees' children in govt school admissions",
-          "snippet": "HC stays 2% quota for education ministry employees' children in govt school admissions"
+          "url": "https://www.tbsnews.net/bangladesh/crime/two-injured-crude-bomb-explosion-dhaka-court-premises-1618656",
+          "title": "Two injured in crude bomb explosion at Dhaka court premises",
+          "snippet": "Two injured in crude bomb explosion at Dhaka court premises"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/426193/two-injured-in-crude-bomb-blast-at-dhaka-court",
+          "title": "Two injured in crude bomb blast at Dhaka court",
+          "snippet": "Two injured in crude bomb blast at Dhaka court"
         },
         {
           "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/rzvnbh07x5",
-          "title": "শিক্ষা মন্ত্রণালয়ের কর্মকর্তা-কর্মচারীর সন্তানদের সরকারি স্কুলে ভর্তিতে আসন সংরক্ষণ ৬ মাসের জন্য স্থগিত",
-          "snippet": "শিক্ষা মন্ত্রণালয়ের কর্মকর্তা-কর্মচারীর সন্তানদের সরকারি স্কুলে ভর্তিতে আসন সংরক্ষণ ৬ মাসের জন্য স্থগিত"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/law-courts/news/1185449",
-          "title": "সরকারি স্কুলে ভর্তিতে মন্ত্রণালয়ের ২ শতাংশ কোটা স্থগিত",
-          "snippet": "সরকারি স্কুলে ভর্তিতে মন্ত্রণালয়ের ২ শতাংশ কোটা স্থগিত"
+          "url": "https://www.prothomalo.com/bangladesh/crime/ovf4k9j87e",
+          "title": "ঢাকার ডিসি অফিস-জজকোর্ট প্রাঙ্গণে আবার ককটেল বিস্ফোরণ, আহত ২",
+          "snippet": "ঢাকার ডিসি অফিস-জজকোর্ট প্রাঙ্গণে আবার ককটেল বিস্ফোরণ, আহত ২"
         },
         {
           "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/law-and-crime/984264/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A7%A8-%E0%A6%B6%E0%A6%A4%E0%A6%BE%E0%A6%82%E0%A6%B6-%E0%A6%86%E0%A6%B8%E0%A6%A8",
-          "title": "শিক্ষা মন্ত্রণালয়ের কর্মীদের সন্তানদের ২ শতাংশ আসন সংরক্ষণের বিধান স্থগিত",
-          "snippet": "শিক্ষা মন্ত্রণালয়ের কর্মীদের সন্তানদের ২ শতাংশ আসন সংরক্ষণের বিধান স্থগিত"
+          "url": "https://www.banglatribune.com/law-and-crime/984280/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%9C-%E0%A6%95%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
+          "title": "ঢাকার জজ কোর্ট প্রাঙ্গণে আবারও ককটেল বিস্ফোরণ, ২ হকার আহত",
+          "snippet": "ঢাকার জজ কোর্ট প্রাঙ্গণে আবারও ককটেল বিস্ফোরণ, ২ হকার আহত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "হাইকোর্ট সরকারি স্কুলে ভর্তির ২ শতাংশ কোটা স্থগিত করেছেন।",
-        "title_en": "High Court stays 2% quota in government school admissions.",
-        "summary_bn": "হাইকোর্ট সরকারি মাধ্যমিক বিদ্যালয়ে শিক্ষা মন্ত্রণালয়ের কর্মীদের সন্তানদের জন্য সংরক্ষিত ২ শতাংশ ভর্তির কোটা ছয় মাসের জন্য স্থগিত করেছেন।",
-        "summary_en": "The High Court stayed for six months a provision reserving 2% of seats in government secondary school admissions for education ministry employees' children.",
+        "title_bn": "ঢাকার আদালত প্রাঙ্গণে ককটেল বিস্ফোরণে দুই হকার আহত",
+        "title_en": "Two injured in crude bomb explosion at Dhaka court",
+        "summary_bn": "ঢাকার মহানগর দায়রা জজ আদালত প্রাঙ্গণে ককটেল বিস্ফোরণে রুবেল ও উদয় নামের দুজন ফুটপাত ব্যবসায়ী আহত হয়েছেন।",
+        "summary_en": "Two roadside vendors named Rubel and Uday were injured in a crude bomb explosion at the Dhaka Metropolitan Sessions Judge Court premises.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T11:40:00+00:00",
-        "lead_bn": "হাইকোর্ট সরকারি মাধ্যমিক বিদ্যালয়ে শিক্ষা মন্ত্রণালয়ের কর্মীদের সন্তানদের জন্য সংরক্ষিত ২ শতাংশ ভর্তির কোটা ছয় মাসের জন্য স্থগিত করেছেন।",
-        "lead_en": "The High Court stayed for six months a provision reserving 2% of seats in government secondary school admissions for education ministry employees' children.",
+        "published_at": "2026-11-30T11:45:00+00:00",
+        "lead_bn": "ঢাকার মহানগর দায়রা জজ আদালত প্রাঙ্গণে ককটেল বিস্ফোরণে রুবেল ও উদয় নামের দুজন ফুটপাত ব্যবসায়ী আহত হয়েছেন।",
+        "lead_en": "Two roadside vendors named Rubel and Uday were injured in a crude bomb explosion at the Dhaka Metropolitan Sessions Judge Court premises.",
         "bullets_bn": [
-          "বিচারপতি মো. তৌফিক ইনাম ও বিচারপতি মাহমুদ হাসানের বেঞ্চ এই আদেশ দেন।",
-          "আইনজীবী এ কে রাশেদুল হক আদালতে রিটের পক্ষে শুনানি করেন।",
-          "শূন্য আসন থাকলে তা সাধারণ আবেদনকারীদের মধ্য থেকে পূরণ করার কথা ছিল।"
+          "কোতোয়ালি থানার উপপরিদর্শক সোহাগ জানান যে বিস্ফোরণটি ৩০ নভেম্বর বিকেল পাঁচটার দিকে ঘটে।",
+          "ঘটনার পর পুলিশ ঘটনাস্থল পরিদর্শন করে এবং আশপাশের এলাকায় নিরাপত্তা জোরদার করে।",
+          "এই বিস্ফোরণের ঘটনায় এখন পর্যন্ত কাউকে আটক করা হয়নি।"
         ],
         "bullets_en": [
-          "The bench of Justice Md Taufiq Enam and Justice Mahmud Hasan passed the order.",
-          "Advocate AK Rashedul Haque represented the petitioner in court.",
-          "Vacant seats were to be filled from among general applicants if no eligible applicants were available."
+          "Sohag, a sub-inspector of Kotwali Police Station, stated that the explosion occurred around 5pm on 30 November.",
+          "Police visited the scene after the incident and stepped up security in and around the area.",
+          "No one has been detained in connection with the blast so far."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গত ১৩ অক্টোবর প্রকাশিত ভর্তি নীতির ১৭.৫ ধারায় শিক্ষা মন্ত্রণালয় ও অধীন দপ্তরের কর্মচারীদের সন্তানদের জন্য দুই শতাংশ আসন সংরক্ষণের বিধান ছিল। এই বিধানকে অসাংবিধানিক ও বৈষম্যমূলক চ্যালেঞ্জ করে সুপ্রিম কোর্টের আইনজীবী মো. শহীদুল ইসলাম আইনি নোটিশ পাঠান এবং পরবর্তীতে রিট করেন।",
-        "details_en": "Under Clause 17.5 of the admission policy published on 13 October, two percent of seats were reserved for employees of the education ministry and subordinate offices. Supreme Court lawyer Md Shahidul Islam sent a legal notice challenging the provision as unconstitutional and later filed a writ petition.",
-        "hook_bn": "সরকারি স্কুলে ভর্তির ২ শতাংশ কোটা স্থগিত",
-        "kicker_bn": "রায় ঘোষণা",
-        "share_value": true,
-        "question_bn": "সরকারি বিদ্যালয়ে ভর্তির এই কোটা ব্যবস্থা নিয়ে আপনার মতামত কী?"
+        "details_bn": "ঘটনার একজন প্রত্যক্ষদর্শী জানান যে তিনি একটি মামলার বিষয়ে আদালতে গিয়ে বাড়ি ফেরার প্রস্তুতি নেওয়ার সময় হঠাৎ একটি বিকট শব্দ শোনেন এবং দূর থেকে ধোঁয়া দেখতে পান। এর আগে ৯ নভেম্বর ঢাকার চিফ মেট্রোপলিটন ম্যাজিস্ট্রেট আদালত প্রাঙ্গণের প্রধান গেটের সামনে একটি ককটেল বিস্ফোরিত হয়েছিল।",
+        "details_en": "An eyewitness stated that he had gone to the court in connection with a case and as he was preparing to return home, he suddenly heard a loud explosion and saw smoke from a distance. Earlier, a crude bomb exploded in front of the main gate of the Dhaka Chief Metropolitan Magistrate Court around 5:20pm on 9 November.",
+        "hook_bn": "আদালত প্রাঙ্গণে ককটেল বিস্ফোরণে আহত দুই হকার",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 7.0,
       "outlet_count": 4,
@@ -90,79 +85,283 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T12:01:57.727961+00:00"
+        "checked_at": "2026-11-30T13:03:47.331842+00:00"
       }
     },
     {
-      "story_id": "bbc4153b-5bcd-5831-8854-6a34794fef52",
-      "primary_category": "society_education",
+      "story_id": "85a10c4c-5ec8-546a-a9f6-574c7bfe697f",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "society_education",
-        "climate_environment"
+        "climate_environment",
+        "economy_business",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Measles",
-        "#Bangladesh",
-        "#NationalAffairs"
+        "#Climate",
+        "#Environment"
       ],
-      "image_url": "https://images.unsplash.com/photo-1542810634-71277d95dcbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bW9yZSUyMGNoaWxkcmVuJTIwZGllJTIwbWVhc2xlcyUyMGVkdWNhdGlvbnxlbnwxfDB8fHwxNzk2MDQwMDkzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2022-03%2F7c0a7375-81dc-4899-a2cd-ea6020d180d7%2Fprothomalo_bangla_2020_09_2773ce11_9c3f_48aa_88fe_3b9873db1b55_frame_1600X1067.png?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-11-30T11:07:27+00:00",
+      "published_at": "2026-11-30T12:51:23+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0115,
+      "importance_score": 7.0,
+      "rank_score": 4.8445,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/health/426178/measles-outbreak-death-toll-reaches-1-393-as-4",
-          "title": "Measles outbreak: Death toll reaches 1,393 as 4 die in 24 hours",
-          "snippet": "Measles outbreak: Death toll reaches 1,393 as 4 die in 24 hours"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/four-more-children-die-with-measles-symptoms",
-          "title": "Four more children die with measles symptoms",
-          "snippet": "Four more children die with measles symptoms"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/823748/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A7%AA-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%86%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A7%A7%E0%A7%AA%E0%A7%AC%E0%A7%A7",
-          "title": "হামের উপসর্গে আরও ৪ জনের মৃত্যু, আক্রান্ত ১৪৬১",
-          "snippet": "হামের উপসর্গে আরও ৪ জনের মৃত্যু, আক্রান্ত ১৪৬১"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/pmcz8pupvu",
+          "title": "খাদ্যনিরাপত্তায় দক্ষিণ এশিয়ায় বাংলাদেশ সবচেয়ে বেশি চাপের মুখে",
+          "snippet": "খাদ্যনিরাপত্তায় দক্ষিণ এশিয়ায় বাংলাদেশ সবচেয়ে বেশি চাপের মুখে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "হামের উপসর্গ নিয়ে আরও চার জনের মৃত্যু",
-        "title_en": "Four more children die with measles symptoms",
-        "summary_bn": "দেশে গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও চার জনের মৃত্যু হয়েছে।",
-        "summary_en": "Four more children die with measles symptoms in the country.",
+        "title_bn": "খাদ্যনিরাপত্তায় দক্ষিণ এশিয়ায় বাংলাদেশ সবচেয়ে বেশি চাপের মুখে",
+        "title_en": "Bangladesh faces the highest pressure on food security in South Asia",
+        "summary_bn": "বিশ্বব্যাংকের হালনাগাদ প্রতিবেদনে বলা হয়েছে, খাদ্যনিরাপত্তায় দক্ষিণ এশিয়ার দেশগুলোর মধ্যে বাংলাদেশ সবচেয়ে বেশি চাপের মুখে রয়েছে।",
+        "summary_en": "Bangladesh is under the most pressure regarding food security among South Asian countries, according to a World Bank update.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T12:51:23+00:00",
+        "lead_bn": "বিশ্বব্যাংকের হালনাগাদ প্রতিবেদনে বলা হয়েছে, খাদ্যনিরাপত্তায় দক্ষিণ এশিয়ার দেশগুলোর মধ্যে বাংলাদেশ সবচেয়ে বেশি চাপের মুখে রয়েছে।",
+        "lead_en": "Bangladesh is under the most pressure regarding food security among South Asian countries, according to a World Bank update.",
+        "bullets_bn": [
+          "২০২৬ সালের সেপ্টেম্বর থেকে ডিসেম্বর পর্যন্ত খাদ্যসংকটের মৌসুমে দেশের প্রায় ১ কোটি ৮১ লাখ মানুষ তীব্র খাদ্যনিরাপত্তাহীনতার মুখে পড়তে পারে।",
+          "বন্যায় প্রায় ৮০ হাজার হেক্টর জমির ফসল ক্ষতিগ্রস্ত হয়েছে এবং ২ লাখ ৩০ হাজার কৃষক পরিবার ক্ষতির শিকার হয়েছে।",
+          "ক্রয়ক্ষমতা কমে যাওয়া, জলবায়ুজনিত অভিঘাত এবং জ্বালানির উচ্চ ব্যয় বড় চ্যালেঞ্জ হয়ে উঠছে।"
+        ],
+        "bullets_en": [
+          "Approximately 1.81 million people in the country may face severe food insecurity during the food crisis season from September to December 2026.",
+          "Floods damaged crops on about 80,000 hectares of land and affected 230,000 farming families.",
+          "Declining purchasing power, climate shocks, and high fuel costs are emerging as major challenges."
+        ],
+        "impact_bn": "বন্যায় প্রায় ৮০ হাজার হেক্টর জমির ফসল ক্ষতিগ্রস্ত হয়েছে এবং ২ লাখ ৩০ হাজার কৃষক পরিবার ক্ষতির শিকার হয়েছে।",
+        "impact_en": "Floods damaged crops on about 80,000 hectares of land and affected 230,000 farming families.",
+        "details_bn": "বিশ্বব্যাংকের প্রকাশিত খাদ্য ও পুষ্টি নিরাপত্তার হালনাগাদ প্রতিবেদনে বলা হয়েছে, ক্রয়ক্ষমতা কমে যাওয়া, জলবায়ুজনিত অভিঘাত, পরিবহন ও জ্বালানির উচ্চ ব্যয় এবং সামাজিক সুরক্ষার অসম বণ্টন দক্ষিণ এশিয়ার খাদ্যনিরাপত্তার জন্য বড় চ্যালেঞ্জ হয়ে উঠছে। এ ছাড়া অত্যন্ত শক্তিশালী এল নিনোর সম্ভাবনার কারণে বাংলাদেশসহ এই অঞ্চলে স্বাভাবিকের চেয়ে কম বৃষ্টি এবং তাপমাত্রা বেড়ে যাওয়ার ঝুঁকি রয়েছে। বিশ্বজুড়ে উচ্চ উৎপাদন ব্যয় ও বাণিজ্য বিঘ্নের কারণে খাদ্য ও পুষ্টির পরিস্থিতি এখনো নাজুক বলে জানিয়েছে বিশ্বব্যাংক।",
+        "details_en": "According to the World Bank's updated food and nutrition security report, declining purchasing power, climate shocks, high transport and fuel costs, and uneven distribution of social protection are emerging as major challenges for South Asian food security. Additionally, the potential for a very strong El Nino poses risks of below-normal rainfall and increased temperatures in Bangladesh and the region. The World Bank stated that global food and nutrition security remains fragile due to high production costs and trade disruptions.",
+        "hook_bn": "খাদ্যনিরাপত্তায় দক্ষিণ এশিয়ায় বাংলাদেশ সবচেয়ে বেশি চাপের মুখে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকায় খাদ্যপণ্যের দাম ও খাদ্যনিরাপত্তার পরিস্থিতি কেমন দেখছেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-30T13:03:47.331842+00:00"
+      }
+    },
+    {
+      "story_id": "7787ec0f-b50e-5de7-8c87-616ff01c70c3",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Dengue",
+        "#DGHS"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/03/dengue.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-30T12:25:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.723,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/health/dengue-death-toll-reaches-533-one-more-dies-1618741",
+          "title": "Dengue: Death toll reaches 533 as one more dies",
+          "snippet": "Dengue: Death toll reaches 533 as one more dies"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ডেঙ্গুতে আরও একজনের মৃত্যু, মোট মৃত ৫৩৩ জন",
+        "title_en": "Dengue death toll reaches 533 as one more dies",
+        "summary_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী ৩০ নভেম্বর পর্যন্ত ২৪ ঘণ্টায় ডেঙ্গুতে আরও একজনের মৃত্যু হয়েছে এবং এই বছরে মোট মৃত্যুর সংখ্যা ৫৩৩ জনে দাঁড়িয়েছে।",
+        "summary_en": "One more person died of dengue in the 24 hours until 30 November, taking this year's death toll to 533.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "society_education",
-          "climate_environment"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T11:07:27+00:00",
-        "lead_bn": "দেশে গত ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও চার জনের মৃত্যু হয়েছে।",
-        "lead_en": "Four more children die with measles symptoms in the country.",
+        "published_at": "2026-11-30T12:25:00+00:00",
+        "lead_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী ৩০ নভেম্বর পর্যন্ত ২৪ ঘণ্টায় ডেঙ্গুতে আরও একজনের মৃত্যু হয়েছে এবং এই বছরে মোট মৃত্যুর সংখ্যা ৫৩৩ জনে দাঁড়িয়েছে।",
+        "lead_en": "One more person died of dengue in the 24 hours until 30 November, taking this year's death toll to 533.",
         "bullets_bn": [
-          "স্বাস্থ্য অধিদপ্তরের নিয়মিত হেলথ বুলেটিনে ৩০ নভেম্বর এই তথ্য জানানো হয়েছে।",
-          "চলতি বছর নিশ্চিতভাবে হামে আক্রান্ত হয়ে ১০৬ জনের মৃত্যু হয়েছে।",
-          "হামের উপসর্গ নিয়ে ১ হাজার ২৮৭ জনের মৃত্যু হয়েছে।"
+          "স্বাস্থ্য অধিদপ্তরের দৈনিক আপডেট অনুযায়ী মারা যাওয়া ব্যক্তি খুলনা বিভাগের বাসিন্দা ছিলেন।",
+          "একই সময়ে সারা দেশের হাসপাতালে নতুন ৯৩৪ জন ডেঙ্গু রোগী ভর্তি হয়েছেন।",
+          "বর্তমানে সারা দেশের হাসপাতালে ৪,০১৮ জন ডেঙ্গু রোগী চিকিৎসাধীন রয়েছেন।"
         ],
         "bullets_en": [
-          "The Directorate General of Health Services shared this information in its regular health bulletin on 30 November.",
-          "A total of 106 people died from confirmed measles infections this year.",
-          "A total of 1,287 people died with measles symptoms."
+          "The deceased was from Khulna division, according to the daily update of the Directorate General of Health Services.",
+          "During the same period, 934 new dengue patients were admitted to hospitals across the country.",
+          "Currently, 4,018 dengue patients are receiving treatment at hospitals nationwide."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "স্বাস্থ্য অধিদপ্তরের নিয়মিত হেলথ বুলেটিনে জানানো হয় যে সকাল ৮টা থেকে পরবর্তী ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে চার জনের মৃত্যু হয়েছে। সব মিলিয়ে হাম ও এর উপসর্গে মৃত্যুর সংখ্যা বেড়ে দাঁড়িয়েছে ১ হাজার ৩৯৩ জনে এবং আক্রান্তের সংখ্যা দাঁড়িয়েছে ১ হাজার ৪৬১ জনে।",
-        "details_en": "The regular health bulletin of the Directorate General of Health Services stated that four people died with measles symptoms in the 24 hours starting from 8 am on Friday. In total, the death toll from measles and its symptoms rose to 1,393, and infections reached 1,461.",
-        "hook_bn": "হামের উপসর্গ নিয়ে একদিনে মৃত চার",
+        "details_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী ৩০ নভেম্বর পর্যন্ত এই বছরে ডেঙ্গুতে আক্রান্ত হয়ে হাসপাতালে ভর্তি হওয়া রোগীর মোট সংখ্যা বেড়ে ১৮১,৬২০ জনে পৌঁছেছে।",
+        "details_en": "The cumulative number of reported dengue cases this year has reached 181,620, according to the Directorate General of Health Services.",
+        "hook_bn": "ডেঙ্গুতে আরও একজনের মৃত্যু, মোট ৫৩৩",
         "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-30T13:03:47.331842+00:00"
+      }
+    },
+    {
+      "story_id": "2dec3eb8-38dc-5341-b1f8-96e01d1d0ed8",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1606326608690-4e0281b1e588?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aHNjJTIwZXF1aXZhbGVudCUyMHN1cHBsZW1lbnRhcnklMjBleGFtcyUyMGVkdWNhdGlvbnxlbnwxfDB8fHwxNzk2MDQzODA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-11-30T12:03:25+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.6259,
+      "sources": [
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823752/%E0%A6%86%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%95%E0%A6%BE%E0%A6%B2-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%9A%E0%A6%B2%E0%A6%AC%E0%A7%87",
+          "title": "আগামীকাল শুরু এইচএসসি সাপ্লিমেন্টারি পরীক্ষা, চলবে ১৫ ডিসেম্বর পর্যন্ত",
+          "snippet": "আগামীকাল শুরু এইচএসসি সাপ্লিমেন্টারি পরীক্ষা, চলবে ১৫ ডিসেম্বর পর্যন্ত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষা শুরু হচ্ছে",
+        "title_en": "HSC and equivalent supplementary exams begin",
+        "summary_bn": "দেশে প্রথমবারের মতো এইচএসসি ও সমমানের সাপ্লিমেন্টারি লিখিত পরীক্ষা শুরু হচ্ছে।",
+        "summary_en": "The country's first HSC and equivalent supplementary written exams are beginning.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T12:03:25+00:00",
+        "lead_bn": "দেশে প্রথমবারের মতো এইচএসসি ও সমমানের সাপ্লিমেন্টারি লিখিত পরীক্ষা শুরু হচ্ছে।",
+        "lead_en": "The country's first HSC and equivalent supplementary written exams are beginning.",
+        "bullets_bn": [
+          "এবারের পরীক্ষায় মোট ৩ লাখ ৬১৯৫২ জন শিক্ষার্থী অংশ নিচ্ছেন।",
+          "এক বিষয়ে পরীক্ষায় অংশ নিচ্ছেন ২ লাখ ৫৩ হাজার ৭৭২ জন শিক্ষার্থী।",
+          "দুই বিষয়ে পরীক্ষায় অংশ নিচ্ছেন ১ লাখ ৮ হাজার ১৮০ জন শিক্ষার্থী।"
+        ],
+        "bullets_en": [
+          "A total of 3,61,952 students are participating in this year's exams.",
+          "2,53,772 students are participating in the exam for one subject.",
+          "1,08,180 students are participating in the exam for two subjects."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আন্তঃশিক্ষা বোর্ড সমন্বয় কমিটির সভাপতি ও ঢাকা শিক্ষা বোর্ডের চেয়ারম্যান অধ্যাপক সৈয়দ আক্তারুজ্জামান তথ্য জানিয়েছেন। লিখিত এ পরীক্ষা চলবে ১৫ ডিসেম্বর পর্যন্ত।",
+        "details_en": "Professor Syed Aktheruzzaman, president of the Inter-Education Board Coordination Committee and chairman of the Dhaka Education Board, provided the information. The written exams will continue until December 15.",
+        "hook_bn": "৩ লাখ ৬১ হাজার শিক্ষার্থীর সাপ্লিমেন্টারি পরীক্ষা শুরু",
+        "kicker_bn": "পরীক্ষা শুরু",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-30T13:03:47.331842+00:00"
+      }
+    },
+    {
+      "story_id": "a554024e-87b4-5e4f-aa5b-e23833e08bc7",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-30%2F70aa9kjz%2FUmar-Faruk.jpg?rect=0%2C7%2C600%2C315&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-11-30T12:41:12+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.1364,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/nps3iqcesk",
+          "title": "সাংবাদিক নেতা ওমর ফারুক গ্রেপ্তার",
+          "snippet": "সাংবাদিক নেতা ওমর ফারুক গ্রেপ্তার"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/journalist-omar-faruk-in-police-custody",
+          "title": "Journalist Omar Faruk in police custody",
+          "snippet": "Journalist Omar Faruk in police custody"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/omar-faruk-arrested-discrimation-case/",
+          "title": "বৈষম্যবিরোধী মামলায় সাংবাদিক নেতা ওমর ফারুক গ্রেপ্তার",
+          "snippet": "বৈষম্যবিরোধী মামলায় সাংবাদিক নেতা ওমর ফারুক গ্রেপ্তার"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাংবাদিক নেতা ওমর ফারুক গ্রেপ্তার",
+        "title_en": "Journalist leader Omar Faruk arrested",
+        "summary_bn": "বাংলাদেশ ফেডারেল সাংবাদিক ইউনিয়নের একাংশের সভাপতি ওমর ফারুককে মোহাম্মদপুর থানা-পুলিশ গ্রেপ্তার করেছে।",
+        "summary_en": "Mohammadpur police station arrested Omar Faruk, president of a faction of Bangladesh Federal Union of Journalists.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T12:41:12+00:00",
+        "lead_bn": "বাংলাদেশ ফেডারেল সাংবাদিক ইউনিয়নের একাংশের সভাপতি ওমর ফারুককে মোহাম্মদপুর থানা-পুলিশ গ্রেপ্তার করেছে।",
+        "lead_en": "Mohammadpur police station arrested Omar Faruk, president of a faction of Bangladesh Federal Union of Journalists.",
+        "bullets_bn": [
+          "পুলিশের তেজগাঁও বিভাগের উপকমিশনার ইবনে মিজান জানান, বৈষম্যবিরোধী আন্দোলনের সময়ের একটি মামলায় তাঁকে গ্রেপ্তার দেখানো হয়েছে।",
+          "ওমর ফারুক বাংলাদেশ সংবাদ সংস্থায় কর্মরত আছেন এবং দীর্ঘদিন ধরে সাংবাদিক ইউনিয়নের সঙ্গে যুক্ত।",
+          "বৈষম্যবিরোধী মামলায় গ্রেপ্তার দেখিয়ে তাঁকে ইতোমধ্যে আদালতে পাঠানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "Ibn মিজান, deputy commissioner of the Tejgaon division of police, said he was shown arrested in a case from the anti-discrimination movement.",
+          "Omar Faruk works at Bangladesh Sangbad Sangstha and has been involved with the journalists union for a long time.",
+          "He has already been sent to court after being shown arrested in the anti-discrimination case."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মোহাম্মদপুর থানার ভারপ্রাপ্ত কর্মকর্তা আব্দুল হালিম জানান, বৈষম্যবিরোধী আন্দোলনের ঘটনায় গেল বছরের জুনে এই মামলা হয়।",
+        "details_en": "Mohammadpur police station officer-in-charge Abdul Halim said the case was filed in June of last year over the events of the anti-discrimination movement.",
+        "hook_bn": "সাংবাদিক নেতা ওমর ফারুক গ্রেপ্তার",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
@@ -172,231 +371,7 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T12:01:57.727961+00:00"
-      }
-    },
-    {
-      "story_id": "f699f749-d039-52fc-8f23-28ec3b2ce4b5",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "tech_innovation",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#BKash",
-        "#Visa",
-        "#Bangladesh"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1667566455648-262db767912b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGF5JTIwdXRpbGl0eSUyMGVkdWNhdGlvbiUyMGZlZXMlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk2MDQwMDk4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-11-30T11:59:56+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5952,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/business/426189/pay-utility-education-fees-via-bkash-app%E2%80%99s-visa",
-          "title": "Pay utility, education fees via bKash app’s Visa pass-through facility",
-          "snippet": "Pay utility, education fees via bKash app’s Visa pass-through facility"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বিকাশ অ্যাপের মাধ্যমে ভিসা কার্ড দিয়ে ইউটিলিটি ও শিক্ষাপ্রতিষ্ঠানের ফি পরিশোধ করা যাবে।",
-        "title_en": "Pay utility and education fees via bKash app using Visa cards.",
-        "summary_bn": "গ্রাহকেরা এখন বিকাশ অ্যাপ থেকে সরাসরি ভিসা কার্ড ব্যবহার করে বিদ্যুৎ, গ্যাস, পানি এবং শিক্ষাপ্রতিষ্ঠানের ফি পরিশোধ করতে পারবেন।",
-        "summary_en": "Customers can now pay electricity, gas, water, and academic institution fees directly using Visa cards from the bKash app.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "tech_innovation",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-30T11:59:56+00:00",
-        "lead_bn": "গ্রাহকেরা এখন বিকাশ অ্যাপ থেকে সরাসরি ভিসা কার্ড ব্যবহার করে বিদ্যুৎ, গ্যাস, পানি এবং শিক্ষাপ্রতিষ্ঠানের ফি পরিশোধ করতে পারবেন।",
-        "lead_en": "Customers can now pay electricity, gas, water, and academic institution fees directly using Visa cards from the bKash app.",
-        "bullets_bn": [
-          "এই সুবিধা পেতে ওয়ালেটে শূন্য ব্যালেন্স থাকলেও পেমেন্ট করা যাবে।",
-          "বাংলাদেশের যেকোনো বাণিজ্যিক ব্যাংক থেকে ইস্যু করা ভিসা ডেবিট ও ক্রেডিট কার্ডে এই সুবিধা পাওয়া যাবে।",
-          "পাস-থ্রু পেমেন্ট ব্যবস্থার কারণে গ্রাহকদের আর নির্দিষ্ট প্রক্রিয়া অনুসরণ করতে হবে না।"
-        ],
-        "bullets_en": [
-          "Payments can be made instantly even with zero balance in the wallet.",
-          "The facility is available for Visa debit and credit cards issued by any commercial bank in Bangladesh.",
-          "With the pass-through payment facility, customers are no longer required to follow previous steps."
-        ],
-        "impact_bn": "গ্রাহকেরা জিরো ব্যালেন্স বা শূন্য ওয়ালেট ব্যালেন্স রেখেই ভিসা কার্ডের মাধ্যমে তাৎক্ষণিকভাবে ইউটিলিটি ও শিক্ষার ফি পরিশোধ করতে পারবেন।",
-        "impact_en": "Customers can instantly pay utility and education fees using Visa cards even with a zero balance in their wallet.",
-        "details_bn": "ঢাকা ট্রিবিউনের প্রতিবেদন অনুযায়ী, বিকাশ অ্যাপের নতুন ভিসা পাস-থ্রু সুবিধার মাধ্যমে গ্রাহকেরা কোনো ঝামেলা ছাড়াই সরাসরি ব্যাংক কার্ড দিয়ে বিল ও ফি দিতে পারবেন।",
-        "details_en": "According to the Dhaka Tribune report, customers can now pay bills and fees directly using bank cards through the new Visa pass-through facility on the bKash app.",
-        "hook_bn": "বিকাশ অ্যাপে আসছে ভিসা কার্ডের সুবিধা",
-        "kicker_bn": "নতুন সেবা",
-        "share_value": true,
-        "question_bn": "আপনি কি বিকাশ অ্যাপের মাধ্যমে ভিসা কার্ড দিয়ে বিল পরিশোধ করতে স্বাচ্ছন্দ্যবোধ করেন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T12:01:57.727961+00:00"
-      }
-    },
-    {
-      "story_id": "bf5862b1-e4cb-5113-9964-ff5f92e264cb",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#RodrigoDuterte",
-        "#InternationalCriminalCourt",
-        "#TheHague"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/ani94t/article71760701.ece/alternates/LANDSCAPE_1200/2026-11-30T095848Z_616407063_RC28YOA6REDX_RTRMADP_3_WARCRIMES-PHILIPPINES-DUTERTE.JPG",
-      "image_caption": null,
-      "published_at": "2026-11-30T11:26:32+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0859,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against-humanity-at-icc/article71760576.ece",
-          "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
-          "snippet": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-          "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-          "snippet": "Ex-Philippine leader Duterte pleads not guilty at ICC trial"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "আইসিসিতে মানবতার বিরুদ্ধে অপরাধের অভিযোগ অস্বীকার করেছেন দুতার্তে",
-        "title_en": "Duterte pleads not guilty to crimes against humanity at ICC",
-        "summary_bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তে আন্তর্জাতিক অপরাধ আদালতে তার বিরুদ্ধে আনা মানবতার বিরুদ্ধে অপরাধের তিনটি অভিযোগ অস্বীকার করেছেন।",
-        "summary_en": "Former Philippine President Rodrigo Duterte pleaded not guilty to three charges of crimes against humanity at the International Criminal Court.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-30T11:26:32+00:00",
-        "lead_bn": "ফিলিপাইনের সাবেক প্রেসিডেন্ট রদ্রিগো দুতার্তে আন্তর্জাতিক অপরাধ আদালতে তার বিরুদ্ধে আনা মানবতার বিরুদ্ধে অপরাধের তিনটি অভিযোগ অস্বীকার করেছেন।",
-        "lead_en": "Former Philippine President Rodrigo Duterte pleaded not guilty to three charges of crimes against humanity at the International Criminal Court.",
-        "bullets_bn": [
-          "নেদারল্যান্ডসের দ্য হেগে বিচারকাজ আনুষ্ঠানিকভাবে শুরু করেন প্রিজাইডিং বিচারক জোয়ানা করনার।",
-          "আইসিসির কৌঁসুলিরা যুক্তি দেবেন যে মাদকবিরোধী অভিযানের হত্যাকাণ্ডগুলো মানবতার অপরাধ।",
-          "সাবেক রাষ্ট্রপতির আইনজীবীরা বলছেন যে তার ভঙ্গুর স্বাস্থ্য আত্মপক্ষ সমর্থনে বাধা।"
-        ],
-        "bullets_en": [
-          "Presiding judge Joanna Korner formally opened the trial in The Hague, Netherlands.",
-          "ICC prosecutors will argue that killings in the drug crackdown amounted to crimes against humanity.",
-          "Lawyers for the former president argue that his frail health prevents him from participating in his defense."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আন্তর্জাতিক অপরাধ আদালতে বিচার শুরু হওয়া ৮১ বছর বয়সী রদ্রিগো দুতার্তে ধূসর স্যুট পরে আদালতে হাজির হন। দোষী সাব্যস্ত হলে তার যাবজ্জীবন কারাদণ্ড হতে পারে। একটি স্বাধীন প্যানেল তার স্বাস্থ্য পরীক্ষা করে তাকে বিচারে ফিট ঘোষণা করেছে। অন্যদিকে অধিকার গোষ্ঠীগুলোর মতে, তার মাদকবিরোধী যুদ্ধ ৩০,০০০ মানুষের প্রাণ কেড়ে নিয়েছিল।",
-        "details_en": "Eighty-one-year-old Rodrigo Duterte appeared in court wearing a gray suit for the opening of the trial. If convicted, he faces a maximum sentence of life imprisonment. An independent panel deemed him fit to stand trial, while rights groups say his years-long drug war killed 30,000 people.",
-        "hook_bn": "'আমি সব অভিযোগ অস্বীকার করছি'",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T12:01:57.727961+00:00"
-      }
-    },
-    {
-      "story_id": "24525dbb-0704-5b2a-9d5a-4c7b92b93236",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Chapainawabganj",
-        "#BorderGuardBangladesh",
-        "#Heroin"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/09/01/1660100471-four-arrested-with-hoarded-diesel-stock-l.jpg",
-      "image_caption": null,
-      "published_at": "2026-11-30T10:20:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.5433,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/crime/man-held-65-kgs-heroin-60-crude-bombs-chapainawabganj-1618561",
-          "title": "Man held with 6.5-kg of heroin, 60 crude bombs in Chapainawabganj",
-          "snippet": "Man held with 6.5-kg of heroin, 60 crude bombs in Chapainawabganj"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/bangladesh/post-1227634/",
-          "title": "চাঁপাইনবাবগঞ্জে ৮ কেজি হেরোইনসদৃশ মাদকসহ গ্রেফতার ১",
-          "snippet": "চাঁপাইনবাবগঞ্জে ৮ কেজি হেরোইনসদৃশ মাদকসহ গ্রেফতার ১"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চাঁপাইনবাবগঞ্জে ৬.৫ কেজি হেরোইন ও ৬০টি ককটেলসহ একজন গ্রেফতার",
-        "title_en": "Man held with 6.5-kg of heroin and 60 crude bombs in Chapainawabganj",
-        "summary_bn": "বর্ডার গার্ড বাংলাদেশ (বিজিবি) চাঁপাইনবাবগঞ্জ জেলার ভোলাহাট সীমান্তসংলগ্ন একটি বাড়ি থেকে ৬.৫ কেজি হেরোইন ও ৬০টি ককটেলসহ মনিরুল ইসলাম মিন্টু নামের এক ব্যক্তিকে গ্রেফতার করেছে।",
-        "summary_en": "Border Guard Bangladesh arrested Monirul Islam Mintu with 6.5 kilograms of heroin and 60 crude bombs from a house along Bholahat border in Chapainawabganj.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-11-30T10:20:00+00:00",
-        "lead_bn": "বর্ডার গার্ড বাংলাদেশ (বিজিবি) চাঁপাইনবাবগঞ্জ জেলার ভোলাহাট সীমান্তসংলগ্ন একটি বাড়ি থেকে ৬.৫ কেজি হেরোইন ও ৬০টি ককটেলসহ মনিরুল ইসলাম মিন্টু নামের এক ব্যক্তিকে গ্রেফতার করেছে।",
-        "lead_en": "Border Guard Bangladesh arrested Monirul Islam Mintu with 6.5 kilograms of heroin and 60 crude bombs from a house along Bholahat border in Chapainawabganj.",
-        "bullets_bn": [
-          "অভিযুক্ত ৬০ বছর বয়সী মনিরুল ইসলাম মিন্টুর ছোট জামবাড়িয়া গ্রামের বাড়ি থেকে মাদক ও ককটেলগুলো জব্দ করা হয়।",
-          "বিজিবি-৫৯ এর কমান্ডিং অফিসার লেফটেন্যান্ট কর্নেল কাজী আল-আমিন জানান, গোপন সংবাদের ভিত্তিতে এই অভিযান চালানো হয়।",
-          "পরে এই ঘটনায় বিজিবি সদস্যরা মনিরুল ইসলামকে গ্রেফতার করেন।"
-        ],
-        "bullets_en": [
-          "The drugs and crude bombs were seized from the house of 60-year-old Monirul Islam at Choto Jambaria village.",
-          "BGB-59 commanding officer Lieutenant Colonel Kazi Al-Amin stated that the drive was conducted acting on a tip-off.",
-          "Later, the BGB members arrested Monirul in connection with the incident."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এদিকে সারাবাংলার প্রতিবেদনে জানানো হয়, চাঁপাইনবাবগঞ্জের গোমস্তাপুরে স্পেশাল রেসপন্স ব্যাটালিয়নের (এসআরবি-৫) অভিযানে ৮ কেজি ৫১৫ গ্রাম হেরোইনসদৃশ মাদকসহ মো. জাহাঙ্গীর নামের আরেক ব্যক্তিকে গ্রেফতার করা হয়েছে। ২৯ নভেম্বর সন্ধ্যার দিকে বোয়ালিয়া ইউনিয়নের পলাশবনা গ্রামের একটি আমবাগানে এই অভিযান চালানো হয়।",
-        "details_en": "Separately, Sarabangla reported that the Special Response Battalion arrested Md Jahangir with 8.515 kg of heroin-like drugs in Gomostapur of Chapainawabganj on the evening of 29 November at an mango orchard in Palashbona village.",
-        "hook_bn": "চাঁপাইনবাবগঞ্জে হেরোইন ও ককটেলসহ গ্রেফতার ১",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-11-30T12:01:57.727961+00:00"
+        "checked_at": "2026-11-30T13:03:47.331842+00:00"
       }
     }
   ]
