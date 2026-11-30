@@ -1,74 +1,158 @@
 {
-  "updated_at": "2026-11-30T05:00:44.224387",
-  "total_stories": 3,
+  "updated_at": "2026-11-30T06:00:44.184422",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "7e3156aa-a88f-5ec2-a387-c4d84a3ccfb4",
-      "primary_category": "world_diplomacy",
+      "story_id": "e94b211a-bfbf-53a0-a658-3a70552dd3e9",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy",
-        "society_education"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#Economy",
+        "#Finance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjAxNDkyMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-03-23%2Fk9s5y637%2F720e0420_01e3_4fea_865b_55ca7aa70335.jfif?rect=0%2C3%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-11-30T04:43:38+00:00",
+      "published_at": "2026-11-30T05:08:28+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 4.8,
-      "rank_score": 2.2638,
+      "importance_score": 8.5,
+      "rank_score": 6.8674,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/823682/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0",
-          "title": "সৌদি আরবের জেদ্দা সমুদ্রবন্দরে হামলার দাবি হুথিদের",
-          "snippet": "সৌদি আরবের জেদ্দা সমুদ্রবন্দরে হামলার দাবি হুথিদের"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/industry/o5rxazd81u",
+          "title": "এক দিন বিরতি দিয়ে সোনার দাম আবার বাড়ল ভরিতে ২,০৯৯ টাকা",
+          "snippet": "এক দিন বিরতি দিয়ে সোনার দাম আবার বাড়ল ভরিতে ২,০৯৯ টাকা"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/gold-price-increases-again-4/",
+          "title": "দেশের বাজারে আবারও বাড়ল স্বর্ণের দাম",
+          "snippet": "দেশের বাজারে আবারও বাড়ল স্বর্ণের দাম"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/economy/501906",
+          "title": "সোনার দাম ভ‌রিতে বাড়লো ২১০০ টাকা",
+          "snippet": "সোনার দাম ভ‌রিতে বাড়লো ২১০০ টাকা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সৌদি আরবের জেদ্দা সমুদ্রবন্দরে হামলার দাবি হুথিদের",
-        "title_en": "Houthis claim attacks on Jeddah port in Saudi Arabia",
-        "summary_bn": "সৌদি আরবের বেসামরিক স্থাপনায় হামলার জবাবে দেশটিতে পাঁচটি হামলার দাবি করেছেন হুথি সামরিক মুখপাত্র ইয়াহিয়া সারি।",
-        "summary_en": "Houthi military spokesman Yahya Sarea claimed five attacks on Saudi Arabia in response to strikes on civilian installations.",
+        "title_bn": "দেশের বাজারে সোনার দাম ভরিতে ২ হাজার ৯৯ টাকা বাড়ল।",
+        "title_en": "Gold prices increased by 2,099 taka per bhori in local markets.",
+        "summary_bn": "দেশের বাজারে এক দিন বিরতির পর আবার বেড়েছে সোনার দাম এবং ভরিপ্রতি সর্বোচ্চ ২ হাজার ৯৯ টাকা বাড়ানো হয়েছে।",
+        "summary_en": "Gold prices in the local market increased again after a one-day pause, with a maximum rise of 2,099 taka per bhori.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "society_education"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T04:43:38+00:00",
-        "lead_bn": "সৌদি আরবের বেসামরিক স্থাপনায় হামলার জবাবে দেশটিতে পাঁচটি হামলার দাবি করেছেন হুথি সামরিক মুখপাত্র ইয়াহিয়া সারি।",
-        "lead_en": "Houthi military spokesman Yahya Sarea claimed five attacks on Saudi Arabia in response to strikes on civilian installations.",
+        "published_at": "2026-11-30T05:08:28+00:00",
+        "lead_bn": "দেশের বাজারে এক দিন বিরতির পর আবার বেড়েছে সোনার দাম এবং ভরিপ্রতি সর্বোচ্চ ২ হাজার ৯৯ টাকা বাড়ানো হয়েছে।",
+        "lead_en": "Gold prices in the local market increased again after a one-day pause, with a maximum rise of 2,099 taka per bhori.",
         "bullets_bn": [
-          "হুথিরা সৌদি আরবের লোহিত সাগর উপকূলের জেদ্দা বন্দর ও আল-আহসা প্রদেশের উসমানিয়া গ্যাস প্ল্যান্টে আঘাত হেনেছে।",
-          "হুথি সামরিক মুখপাত্র ইয়াহিয়া সারি এক্সে দেওয়া এক পোস্টে এই হামলার দাবি করেছেন।",
-          "রাজধানী রিয়াদের একটি সামরিক স্থাপনা এবং পূর্বাঞ্চলীয় এলাকায় এই হামলা চালানো হয়েছে।"
+          "বাংলাদেশ জুয়েলার্স সমিতি সোনার দাম বাড়ার এই ঘোষণা দেয়।",
+          "দাম বাড়ার পর ২২ ক্যারেটের এক ভরি সোনার দাম হয়েছে ২ লাখ ৩ হাজার ৬৫৩ টাকা।",
+          "সোনা ও রুপার দামের সঙ্গে ভরিতে আড়াই হাজার টাকা ভ্যাট যুক্ত করা থাকায় ক্রেতাদের আলাদা করে ভ্যাট দিতে হবে না।"
         ],
         "bullets_en": [
-          "The Houthis hit Jeddah port on Saudi Arabia's Red Sea coast and the Othmaniyya gas plant in Al-Ahsa province.",
-          "Houthi military spokesman Yahya Sarea claimed the attacks in a post on X.",
-          "The attacks targeted a military installation in the capital Riyadh and an eastern area."
+          "The Bangladesh Jeweller Association announced this price increase for gold.",
+          "Following the hike, 22-karat gold is priced at 2,03,653 taka per bhori.",
+          "VAT of 2,500 taka per bhori is included with gold and silver prices, so buyers do not need to pay separate VAT."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইয়েমেনের ঘরবাড়ি, কারখানা, স্কুল ও বন্দরসহ বেসামরিক স্থাপনায় সৌদি আরবের হামলার জবাবে হুথিরা এই হামলা চালিয়েছে বলে দাবি করা হয়েছে।",
-        "details_en": "The Houthis claimed the attacks were in response to Saudi attacks on civilian installations in Yemen, including homes, factories, schools and ports.",
-        "hook_bn": "সৌদি আরবের জেদ্দা বন্দরে হুথিদের হামলা",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "এর আগে সোনার দাম সর্বোচ্চ ২ হাজার ৬২৪ টাকা বেড়েছিল এবং গত ৯ দিনে সোনার দাম দুইবার কমেছে ও ছয়বার বেড়েছে। বিশ্ববাজারে সোনার দাম বাড়ার পর দেশের বাজারে এই দাম বাড়ানো হলো। আন্তর্জাতিক বাজারে সোনার স্পট মূল্য আউন্সপ্রতি ৩ হাজার ৬৭০ ডলার ৭০ সেন্ট হয়েছে।",
+        "details_en": "Previously, gold prices rose by a maximum of 2,624 taka having decreased twice and increased six times over the past 9 days. This domestic price increase follows a rise in international gold prices, where spot gold reached 3,670 dollars and 70 cents per ounce.",
+        "hook_bn": "সোনার দাম ভরিতে বাড়ল দুই হাজার ৯৯ টাকা",
+        "kicker_bn": "দাম বাড়ছে",
+        "share_value": true,
+        "question_bn": "সোনার এই লাগাতার দাম বাড়া নিয়ে আপনার কী মনে হয়?"
       },
+      "desk_importance": 8.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T05:02:13.770763+00:00"
+        "checked_at": "2026-11-30T06:01:37.348092+00:00"
       }
     },
     {
-      "story_id": "42399313-620b-5401-954f-710ff1c0e9c0",
+      "story_id": "1c979a3a-2cdc-5d26-9591-30e1093caddd",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#MinistryOfPublicAdministration",
+        "#MdAshrafUddin",
+        "#AbuTaherMdMasudRana"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_4b7c27ea228390aaf712721aefdecc84.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-30T06:00:51.922051+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.8983,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/govt-sends-16-senior-officials-into-compulsory-retirement",
+          "title": "Govt sends 16 senior officials into compulsory retirement",
+          "snippet": "Govt sends 16 senior officials into compulsory retirement"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সরকার ১৬ জন জ্যেষ্ঠ কর্মকর্তাকে বাধ্যতামূলক অবসরে পাঠিয়েছে।",
+        "title_en": "Govt sends 16 senior officials into compulsory retirement.",
+        "summary_bn": "সরকার ১২ জন অতিরিক্ত সচিব ও চারজন যুগ্ম সচিবকে বাধ্যতামূলক অবসরে পাঠিয়েছে এবং প্রতিরক্ষা সচিবকে পদ থেকে সরিয়ে দিয়েছে।",
+        "summary_en": "The government has sent 12 additional secretaries and four joint secretaries into compulsory retirement and removed the defence secretary.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T06:00:51.922051+00:00",
+        "lead_bn": "সরকার ১২ জন অতিরিক্ত সচিব ও চারজন যুগ্ম সচিবকে বাধ্যতামূলক অবসরে পাঠিয়েছে এবং প্রতিরক্ষা সচিবকে পদ থেকে সরিয়ে দিয়েছে।",
+        "lead_en": "The government has sent 12 additional secretaries and four joint secretaries into compulsory retirement and removed the defence secretary.",
+        "bullets_bn": [
+          "জনপ্রশাসন মন্ত্রণালয় এসংক্রান্ত পৃথক গেজেট বিজ্ঞপ্তি জারি করেছে।",
+          "অপসারিত প্রতিরক্ষা সচিব মো. আশরাফ উদ্দিনকে জনপ্রশাসন মন্ত্রণালয়ে ন্যস্ত করা হয়েছে।",
+          "খাদ্য সচিব আবু তাহের মো. মাসুদ রানাকে নতুন প্রতিরক্ষা সচিব হিসেবে পদায়ন করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "The Ministry of Public Administration issued separate gazette notifications in this regard on Sunday night.",
+          "Removed Defence Secretary Md Ashraf Uddin has been attached to the Ministry of Public Administration.",
+          "Food Secretary Abu Taher Md Masud Rana has been transferred to the Ministry of Defence as the new defence secretary."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বিজ্ঞপ্তিতে কর্মকর্তাদের বাধ্যতামূলক অবসরের কারণ নির্দিষ্ট করা হয়নি। তবে সংশ্লিষ্ট কর্মকর্তারা স্থানীয় গণমাধ্যমকে জানিয়েছেন, আওয়ামী লীগ ও দলটির নেতৃত্বের সঙ্গে কথিত সম্পৃক্ততার অভিযোগে তাদের চাকরি থেকে অপসারণ করা হয়েছে। বাধ্যতামূলক অবসরে পাঠানো যুগ্ম সচিবদের মধ্যে রয়েছেন জনপ্রশাসন মন্ত্রণালয়ের বিশেষ ভারপ্রাপ্ত কর্মকর্তা নিরদ চন্দ্র মণ্ডল, মনিরা বেগম, আল মামুন মুরশেদ ও মোহাম্মদ নুরুল ইসলাম। এছাড়া খাদ্য অধিদপ্তরের মহাপরিচালক এবং অতিরিক্ত সচিব মো. জসীম উদ্দিন খানকে খাদ্য মন্ত্রণালয়ের ভারপ্রাপ্ত সচিব হিসেবে নিয়োগ দেওয়া হয়েছে।",
+        "details_en": "The notifications did not specify the reasons for the compulsory retirement of the officials. However, officials concerned said they were removed from service over their alleged links with the Awami League and their association with the party's leadership, according to local media reports. Among the joint secretaries sent into compulsory retirement are Nirod Chandra Mondal, special officer of the Ministry of Public Administration; Monira Begum; Al Mamun Murshed; and Mohammad Nurul Islam. Meanwhile, Food Director General and additional secretary Md Jasim Uddin Khan has been appointed acting secretary of the Ministry of Food.",
+        "hook_bn": "১৬ জ্যেষ্ঠ কর্মকর্তা বাধ্যতামূলক অবসরে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "প্রশাসনে এমন রদবদল নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-30T06:01:37.348092+00:00"
+      }
+    },
+    {
+      "story_id": "886eb25b-0903-5d54-b943-79c7af75bce0",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -78,121 +162,220 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/11/Tahana.png",
+      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk1OTg5Njg3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-11-30T03:33:09+00:00",
+      "published_at": "2026-11-30T05:47:13+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 4.8,
-      "rank_score": 2.1153,
+      "importance_score": 6.25,
+      "rank_score": 3.854,
       "sources": [
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/bangladesh/post-1227451/",
-          "title": "গাইবান্ধায় যুবলীগ নেতাকে আটকের পর থানায় পেট্রোল বোমা বিস্ফোরণ",
-          "snippet": "গাইবান্ধায় যুবলীগ নেতাকে আটকের পর থানায় পেট্রোল বোমা বিস্ফোরণ"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1185247",
+          "title": "ইউপি নির্বাচনে নির্দলীয় ভোট হলেও দলগুলোর পৃষ্ঠপোষকতা থাকবে: সিইসি",
+          "snippet": "ইউপি নির্বাচনে নির্দলীয় ভোট হলেও দলগুলোর পৃষ্ঠপোষকতা থাকবে: সিইসি"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/501899",
+          "title": "ইউপি নির্বাচন নির্দলীয় হলেও দলীয় পৃষ্ঠপোষকতা থাকবে : সিইসি",
+          "snippet": "ইউপি নির্বাচন নির্দলীয় হলেও দলীয় পৃষ্ঠপোষকতা থাকবে : সিইসি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গাইবান্ধার পলাশবাড়ী থানায় পেট্রোল বোমা বিস্ফোরণ",
-        "title_en": "Petrol bomb explodes at Palashbari police station in Gaibandha",
-        "summary_bn": "গাইবান্ধার পলাশবাড়ী থানায় যুবলীগ নেতাকে আটকের পর থানা ফটকের কাছে পেট্রোল বোমা বিস্ফোরণের ঘটনা ঘটেছে।",
-        "summary_en": "A petrol bomb exploded near the gate of Palashbari police station in Gaibandha after a Jubo League leader was detained.",
+        "title_bn": "ইউপি নির্বাচনে দলীয় পৃষ্ঠপোষকতা থাকবে বলে জানিয়েছেন সিইসি",
+        "title_en": "CEC says political patronage will remain in union parishad elections",
+        "summary_bn": "প্রধান নির্বাচন কমিশনার এ এম এম নাসির উদ্দিন জানিয়েছেন, ইউনিয়ন পরিষদ নির্বাচন নির্দলীয় ভিত্তিতে অনুষ্ঠিত হলেও রাজনৈতিক দলগুলোর পৃষ্ঠপোষকতা থাকবে।",
+        "summary_en": "Chief Election Commissioner A M M Nasir Uddin stated that political patronage will remain in union parishad elections despite being held on a non-partisan basis.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T03:33:09+00:00",
-        "lead_bn": "গাইবান্ধার পলাশবাড়ী থানায় যুবলীগ নেতাকে আটকের পর থানা ফটকের কাছে পেট্রোল বোমা বিস্ফোরণের ঘটনা ঘটেছে।",
-        "lead_en": "A petrol bomb exploded near the gate of Palashbari police station in Gaibandha after a Jubo League leader was detained.",
+        "published_at": "2026-11-30T05:47:13+00:00",
+        "lead_bn": "প্রধান নির্বাচন কমিশনার এ এম এম নাসির উদ্দিন জানিয়েছেন, ইউনিয়ন পরিষদ নির্বাচন নির্দলীয় ভিত্তিতে অনুষ্ঠিত হলেও রাজনৈতিক দলগুলোর পৃষ্ঠপোষকতা থাকবে।",
+        "lead_en": "Chief Election Commissioner A M M Nasir Uddin stated that political patronage will remain in union parishad elections despite being held on a non-partisan basis.",
         "bullets_bn": [
-          "২৯ নভেম্বর রাত ৯টার দিকে এ ঘটনা ঘটে এবং বিকট শব্দে এলাকায় আতঙ্ক ছড়িয়ে পড়ে।",
-          "দুর্বৃত্তরা পলাশবাড়ী ফ্লাইওভারের ওপর থেকে থানার দিকে পেট্রোল বোমাটি নিক্ষেপ করে বলে পুলিশ জানিয়েছে।",
-          "এ ঘটনায় কেউ হতাহত হয়েছেন কি না, তা তাৎক্ষণিকভাবে জানা যায়নি।"
+          "প্রধান নির্বাচন কমিশনার এ এম এম নাসির উদ্দিন এই তথ্য জানিয়েছেন।",
+          "ইউনিয়ন পরিষদ নির্বাচন নির্দলীয় ভিত্তিতে অনুষ্ঠিত হবে।",
+          "এই নির্বাচনে দলগুলোর পৃষ্ঠপোষকতা অব্যাহত থাকবে।"
         ],
         "bullets_en": [
-          "The incident took place around 9 pm on November 29, spreading panic in the area with a loud sound.",
-          "Police stated that miscreants threw the petrol bomb towards the station from the Palashbari flyover.",
-          "It could not be known immediately whether anyone was injured in this incident."
+          "Chief Election Commissioner A M M Nasir Uddin provided this information.",
+          "Union parishad elections will be held on a non-partisan basis.",
+          "Patronage from political parties will continue in these elections."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "পলাশবাড়ী থানার পুলিশ জানায়, রাতে যুবলীগের এক নেতাকে আটকের পর থানা ফটকের কাছে এই বিস্ফোরণ ঘটে। বিস্ফোরণের শব্দ শুনে পুলিশ সদস্যরা ঘটনাস্থলে গিয়ে কাউকে পাননি। পলাশবাড়ী থানার অফিসার ইনচার্জ মো. আখতার হোসেন জানান, কে বা কারা বোমা নিক্ষেপ করেছে তা শনাক্ত করতে পুলিশ কাজ করছে এবং আটকের সঙ্গে এর যোগসূত্র রয়েছে কি না তা তদন্ত করা হচ্ছে।",
-        "details_en": "Police of Palashbari police station said the explosion occurred near the station gate after a Jubo League leader was detained at night. Hearing the explosion, police personnel went to the spot but found no one. Palashbari police station officer-in-charge Md. Akhter Hossain said police are working to identify who threw the bomb and are investigating whether it has any link to the detention.",
-        "hook_bn": "পলাশবাড়ী থানায় পেট্রোল বোমা বিস্ফোরণ",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ইউপি নির্বাচনে থাকবে রাজনৈতিক দলগুলোর পৃষ্ঠপোষকতা",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T05:02:13.770763+00:00"
+        "checked_at": "2026-11-30T06:01:37.348092+00:00"
       }
     },
     {
-      "story_id": "423f2a64-2182-5f48-bdb9-373cea26836f",
-      "primary_category": "economy_business",
+      "story_id": "a3d2a632-6256-5170-9480-4083dcfc07fc",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "economy_business",
-        "climate_environment"
+        "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#StraitOfHormuz",
+        "#Iran",
+        "#UnitedStates",
+        "#AbbasAraghchi"
       ],
-      "image_url": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z2xvYmFsJTIwcmljZSUyMHByaWNlcyUyMHJpc2luZyUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTYwMTQ5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-11-30T04:55:41+00:00",
+      "published_at": "2026-11-30T03:57:40+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 2.4,
-      "rank_score": 0.5726,
+      "importance_score": 6.0,
+      "rank_score": 3.1963,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/823687/%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AE%E0%A6%9C%E0%A7%81%E0%A6%A4%E0%A7%87%E0%A6%93-%E0%A6%95%E0%A6%AE%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE",
-          "title": "রেকর্ড মজুতেও কমছে না, বিশ্ববাজারে চালের দাম ঊর্ধ্বমুখী",
-          "snippet": "রেকর্ড মজুতেও কমছে না, বিশ্ববাজারে চালের দাম ঊর্ধ্বমুখী"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+          "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+          "snippet": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রেকর্ড মজুতেও বিশ্ববাজারে চালের দাম বাড়ছে",
-        "title_en": "Global rice prices are rising despite record stocks.",
-        "summary_bn": "জাতিসংঘের খাদ্য ও কৃষি সংস্থার তথ্য অনুযায়ী বৈশ্বিক চালের মূল্যসূচক বেড়েছে ১ দশমিক ৬ শতাংশ।",
-        "summary_en": "According to FAO, the global rice price index increased by 1.6 percent.",
+        "title_bn": "হরমুজ প্রণালী পুনরায় চালুর দুই দিনের প্রস্তাব এখনো বিবেচনায় আছে",
+        "title_en": "Strait of Hormuz two-day reopening proposal remains on the table",
+        "summary_bn": "যুক্তরাষ্ট্র ইরানের দাবি মানলে হরমুজ প্রণালী খুলে দেওয়ার দুই দিনের প্রস্তাব এখনো বিবেচনায় আছে বলে জানিয়েছেন দেশটির পররাষ্ট্রমন্ত্রী আব্বাস আরাগচি।",
+        "summary_en": "Iranian Foreign Minister Abbas Araghchi said the two-day proposal to reopen the Strait of Hormuz remains on the table if Washington meets Tehran's terms.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "climate_environment"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-11-30T04:55:41+00:00",
-        "lead_bn": "জাতিসংঘের খাদ্য ও কৃষি সংস্থার তথ্য অনুযায়ী বৈশ্বিক চালের মূল্যসূচক বেড়েছে ১ দশমিক ৬ শতাংশ।",
-        "lead_en": "According to FAO, the global rice price index increased by 1.6 percent.",
+        "published_at": "2026-11-30T03:57:40+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ইরানের দাবি মানলে হরমুজ প্রণালী খুলে দেওয়ার দুই দিনের প্রস্তাব এখনো বিবেচনায় আছে বলে জানিয়েছেন দেশটির পররাষ্ট্রমন্ত্রী আব্বাস আরাগচি।",
+        "lead_en": "Iranian Foreign Minister Abbas Araghchi said the two-day proposal to reopen the Strait of Hormuz remains on the table if Washington meets Tehran's terms.",
         "bullets_bn": [
-          "বৈশ্বিক চালের মূল্যসূচক গত বছরের একই সময়ের তুলনায় ১৪ শতাংশ বেড়েছে।",
-          "বিশ্ববাজারে সরবরাহ কমে যাওয়ার কারণে চালের দাম ক্রমান্বয়ে বাড়ছে।",
-          "প্রধান উৎপাদনকারী দেশগুলোয় প্রতিকূল আবহাওয়া চালের দাম বাড়ার আরেকটি কারণ।"
+          "যুক্তরাষ্ট্রের শর্ত মানলে হরমুজ প্রণালী খুলে দেওয়ার প্রস্তাবটিকে যৌক্তিক ও ভারসাম্যপূর্ণ বলে বর্ণনা করেছেন ইরানের পররাষ্ট্রমন্ত্রী আব্বাস আরাগচি।",
+          "যুক্তরাষ্ট্রের সঙ্গে আলোচনায় নতুন কোনো অগ্রগতি নেই বলে জানান ইরানের পররাষ্ট্রমন্ত্রী আব্বাস আরাগচি।",
+          "হরমুজ প্রণালীতে মাইন বিস্ফোরণে তিনটি তেল ট্যাংকার ক্ষতিগ্রস্ত হয়েছে বলে জানিয়েছে ইরানের ইসলামিক রেভল্যুশনারি গার্ড কোর।"
         ],
         "bullets_en": [
-          "The global rice price index increased by 14 percent compared to the same period last year.",
-          "Rice prices are gradually increasing due to a decrease in supply in the global market.",
-          "Adverse weather in major producing countries is another reason for the price hike."
+          "Iranian Foreign Minister Abbas Araghchi described the offer to reopen the Strait of Hormuz as reasonable and balanced if the US agrees to terms.",
+          "Araghchi stated there are no new developments in negotiations with Washington.",
+          "Iran's Islamic Revolutionary Guard Corps said three oil tankers exploded after hitting naval mines in the Strait of Hormuz."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বিশ্ববাজারে সরবরাহ কমে যাওয়া, প্রধান উৎপাদনকারী দেশগুলোয় প্রতিকূল আবহাওয়া এবং বিশ্বজুড়ে বাড়তি চাহিদার কারণে চালের দাম ক্রমান্বয়ে বাড়ছে। জাতিসংঘের খাদ্য ও কৃষি সংস্থার সর্বশেষ প্রকাশিত তথ্য অনুযায়ী, ২০২৬ সালের অক্টোবরে বৈশ্বিক চালের মূল্যসূচক আগের মাসের তুলনায় বেড়েছে ১ দশমিক ৬ শতাংশ। গত বছরের একই সময়ের তুলনায় এই বৃদ্ধি ১৪ শতাংশ। বিশেষ করে দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার দেশগুলোতে বহুল ব্যবহৃত চালের দাম প্রভাবিত হচ্ছে।",
-        "details_en": "Rice prices are gradually increasing due to decreased global supply, adverse weather in major producing countries, and increased worldwide demand. According to the latest data published by the Food and Agriculture Organization of the United Nations, the global rice price index increased by 1.6 percent in October 2026 compared to the previous month. This increase is 14 percent compared to the same period last year, especially affecting widely used rice in South and Southeast Asian countries.",
-        "hook_bn": "বিশ্ববাজারে চালের দাম ঊর্ধ্বমুখী",
-        "kicker_bn": "দাম বাড়ছে",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "হরমুজ প্রণালী পুনরায় চালুর প্রস্তাব এখনো টেবিলে রয়েছে",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": "বিশ্ববাজারে চালের দাম বৃদ্ধির প্রভাব কি স্থানীয় বাজারে পড়তে পারে বলে আপনার মনে হয়?"
+        "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-11-30T05:02:13.770763+00:00"
+        "checked_at": "2026-11-30T06:01:37.348092+00:00"
+      }
+    },
+    {
+      "story_id": "ef43f163-3d26-5a69-adbc-4b234b022655",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "tech_innovation",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#MuhammadZeeshanAli",
+        "#Tiangong",
+        "#China",
+        "#Pakistan"
+      ],
+      "image_url": "https://static.dw.com/image/80093803_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-11-30T04:19:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.75,
+      "rank_score": 2.9964,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf",
+          "title": "Pakistani astronaut returns from China's space station",
+          "snippet": "Pakistani astronaut returns from China's space station"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/asia/pakistani-astronaut-returns-earth-after-historic-trip-chinas-space-station-1618171",
+          "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+          "snippet": "Pakistani astronaut returns to Earth after historic trip to China's space station"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/pakistan-first-astronaut-returns-earth/",
+          "title": "মহাকাশ অভিযান শেষে পৃথিবীতে ফিরলেন পাকিস্তানের প্রথম নভোচারী",
+          "snippet": "মহাকাশ অভিযান শেষে পৃথিবীতে ফিরলেন পাকিস্তানের প্রথম নভোচারী"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মহাকাশ অভিযান শেষে পৃথিবীতে ফিরলেন পাকিস্তানের প্রথম নভোচারী",
+        "title_en": "Pakistani astronaut returns to Earth from China space station",
+        "summary_bn": "চীনের মহাকাশ স্টেশন থেকে অভিযান শেষে শেনঝৌ-২৩ মহাকাশযানে চড়ে পৃথিবীতে ফিরেছেন পাকিস্তানের প্রথম নভোচারী মুহাম্মদ জিশান আলী।",
+        "summary_en": "Pakistani astronaut Muhammad Zeeshan Ali has returned to Earth aboard the Shenzhou-23 spacecraft after visiting China's space station.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "tech_innovation",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-11-30T04:19:00+00:00",
+        "lead_bn": "চীনের মহাকাশ স্টেশন থেকে অভিযান শেষে শেনঝৌ-২৩ মহাকাশযানে চড়ে পৃথিবীতে ফিরেছেন পাকিস্তানের প্রথম নভোচারী মুহাম্মদ জিশান আলী।",
+        "lead_en": "Pakistani astronaut Muhammad Zeeshan Ali has returned to Earth aboard the Shenzhou-23 spacecraft after visiting China's space station.",
+        "bullets_bn": [
+          "শেনঝৌ-২৩ মহাকাশযানটি চীনের উত্তরাঞ্চলের ইনার মঙ্গোলিয়ার ডংফেং অবতরণকেন্দ্রে অবতরণ করে।",
+          "মহাকাশযানে মুহাম্মদ জিশান আলী ছাড়াও দুজন চীনা নভোচারী ছিলেন এবং চিকিৎসা কর্মীরা জানিয়েছেন তারা ভালো স্বাস্থ্য আছেন।",
+          "মুহাম্মদ জিশান আলী গত নভেম্বরের ২৪ তারিখে চীনের মহাকাশ স্টেশনে যাত্রা করেছিলেন।"
+        ],
+        "bullets_en": [
+          "The Shenzhou-23 spacecraft touched down at the Dongfeng landing site in northern China's Inner Mongolia region.",
+          "Muhammad Zeeshan Ali was on board with two Chinese astronauts, and medical personnel reported they are in good health.",
+          "Muhammad Zeeshan Ali traveled to China's space station on November 24."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "আমার হৃদয় মহাকাশ স্টেশনে নক্ষত্রদের মাঝে রয়ে গেছে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-11-30T06:01:37.348092+00:00"
       }
     }
   ]
