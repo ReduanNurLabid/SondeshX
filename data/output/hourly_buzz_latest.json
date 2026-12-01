@@ -1,235 +1,94 @@
 {
-  "updated_at": "2026-12-01T13:00:52.130010",
-  "total_stories": 6,
+  "updated_at": "2026-12-01T14:00:51.288036",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "0013ec9e-a4ea-5b67-9369-b5931f62626e",
+      "story_id": "c1206927-4397-5b76-98de-212c891af91d",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "world_diplomacy"
+        "economy_business",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#TIB",
+        "#ExecutiveMagistrates",
+        "#Judiciary",
+        "#Bangladesh"
       ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/5366/live/e96370b0-ed79-11f1-a094-5fdc692f3e33.jpg",
+      "image_url": "https://images.unsplash.com/photo-1760872646618-13594fc00567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dGliJTIwZGVtYW5kcyUyMHdpdGhkcmF3YWwlMjBqdWRpY2lhbCUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NjEzMzY5M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-01T12:16:40+00:00",
+      "published_at": "2026-12-01T13:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.25,
-      "rank_score": 6.4225,
+      "importance_score": 6.5,
+      "rank_score": 4.0992,
       "sources": [
         {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cv98x94r4xggo?at_medium=RSS&at_campaign=rss",
-          "title": "এবার স্থল সীমান্ত দিয়ে ফেরার প্রস্তুতির কথা বললেন শেখ হাসিনা, সরকার বলছে প্রত্যর্পণই একমাত্র পথ",
-          "snippet": "এবার স্থল সীমান্ত দিয়ে ফেরার প্রস্তুতির কথা বললেন শেখ হাসিনা, সরকার বলছে প্রত্যর্পণই একমাত্র পথ"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/tib-demands-withdrawal-gazette-granting-judicial-powers-executive-magistrates-1620051",
+          "title": "TIB demands withdrawal of gazette granting judicial powers to executive magistrates",
+          "snippet": "TIB demands withdrawal of gazette granting judicial powers to executive magistrates"
         },
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/hasina-will-not-be-brought-back-using-travel-document-zahed",
-          "title": "Hasina will not be brought back using travel document: Zahed",
-          "snippet": "Hasina will not be brought back using travel document: Zahed"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/rights/news/tib-calls-revoking-executive-magistrates-new-powers-arrest-issue-warrants-4337746",
+          "title": "TIB calls for revoking executive magistrates’ new powers to arrest, issue warrants",
+          "snippet": "TIB calls for revoking executive magistrates’ new powers to arrest, issue warrants"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/post-1228230/",
+          "title": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রত্যাহারের দাবি টিআইবি’র",
+          "snippet": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রত্যাহারের দাবি টিআইবি’র"
         }
       ],
       "daily_buzz": {
-        "title_bn": "১৬ই ডিসেম্বর দেশে ফেরার প্রস্তুতি নিচ্ছেন শেখ হাসিনা",
-        "title_en": "Sheikh Hasina prepares to return home on December 16",
-        "summary_bn": "বার্তা সংস্থা রয়টার্সকে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা জানিয়েছেন, প্রয়োজনে মৃত্যুর ঝুঁকি নিয়েও আগামী ১৬ই ডিসেম্বর ভারতের সঙ্গে স্থল সীমান্ত দিয়ে তিনি দেশে ফিরতে প্রস্তুত।",
-        "summary_en": "Ousted prime minister Sheikh Hasina told Reuters she is prepared to return home through the land border with India on December 16, risking death if necessary.",
+        "title_bn": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রত্যাহারের দাবি জানিয়েছে টিআইবি।",
+        "title_en": "TIB demands withdrawal of judicial powers granted to executive magistrates.",
+        "summary_bn": "ট্রান্সপারেন্সি ইন্টারন্যাশনাল বাংলাদেশ নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা দেওয়ার প্রজ্ঞাপন অবিলম্বে প্রত্যাহারের দাবি জানিয়েছে।",
+        "summary_en": "Transparency International Bangladesh has demanded the immediate withdrawal of a gazette granting judicial powers to executive magistrates.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T12:16:40+00:00",
-        "lead_bn": "বার্তা সংস্থা রয়টার্সকে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা জানিয়েছেন, প্রয়োজনে মৃত্যুর ঝুঁকি নিয়েও আগামী ১৬ই ডিসেম্বর ভারতের সঙ্গে স্থল সীমান্ত দিয়ে তিনি দেশে ফিরতে প্রস্তুত।",
-        "lead_en": "Ousted prime minister Sheikh Hasina told Reuters she is prepared to return home through the land border with India on December 16, risking death if necessary.",
-        "bullets_bn": [
-          "বাংলাদেশ সরকার জানিয়েছে শেখ হাসিনা সাজাপ্রাপ্ত ভয়ংকর আসামি এবং তাকে ট্রাভেল ডকুমেন্ট দিয়ে আনা হবে না।",
-          "প্রধানমন্ত্রীর উপদেষ্টা জাহেদ উর রহমান সচিবালয়ে এক সংবাদ সম্মেলনে বলেছেন, ভারত সরকার যেন শেখ হাসিনাকে প্রত্যর্পণ করে।",
-          "শেখ হাসিনা ২০২৪ সালের অগাস্টে ক্ষমতাচ্যুত হওয়ার পর থেকেই ভারতে অবস্থান করছেন।"
-        ],
-        "bullets_en": [
-          "The Bangladesh government stated that Hasina is a convicted dangerous accused and will not be brought back using a travel document.",
-          "Adviser to the prime minister Zahed Ur Rahman said at a press briefing at the Secretariat that the Indian government should extradite Hasina.",
-          "Sheikh Hasina has been in India since she was ousted in August 2024."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "২০২৪ সালের অগাস্টে ক্ষমতাচ্যুত হওয়ার পর শেখ হাসিনা ভারতে আছেন এবং গত অগাস্টে দিল্লিতে এক সংবাদ সম্মেলন থেকে তিনি প্রথমবারের মতো দেশে ফেরার ঘোষণা দিয়েছিলেন। তার ঢাকার ফেরার ক্ষেত্রে বড় বাধা হলো তার কাছে বৈধ কোনো পাসপোর্ট নেই এবং তার আইনি টিম পাসপোর্ট ও জাতীয় পরিচয়পত্র সংক্রান্ত কিছু তথ্য চেয়ে সম্প্রতি দিল্লিতে বাংলাদেশ হাইকমিশনে ই-মেইল পাঠিয়েছে। বর্তমান সরকার বরাবরই শেখ হাসিনাকে প্রত্যর্পণের জন্য ভারতের কাছে অনুরোধ করে আসছে এবং ভারত এ ইস্যুতে আইনি প্রক্রিয়ার কথা বলে আসছে। কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গত দুই দিনের লকডাউন কর্মসূচিকে ঘিরে দেশের বিভিন্ন জায়গায় সড়ক অবরোধ, সহিংসতা ও যানবাহনে আগুন দেওয়ার ঘটনার পর শেখ হাসিনার এই নতুন বক্তব্য এল।",
-        "details_en": "Sheikh Hasina has been in India since being ousted in August 2024 and first announced her return from a press conference in Delhi last August. A major barrier to her return is that she does not have a valid passport, and her legal team recently emailed the Bangladesh High Commission in Delhi requesting information regarding her passport and national identity card. The current government has consistently requested India to extradite Hasina, while India has referred to legal processes on the issue. Hasina's new statement came after road blocks, violence, and arson across the country surrounding a two-day lockdown program called by the banned Awami League.",
-        "hook_bn": "প্রয়োজনে মৃত্যুর ঝুঁকি নিয়েও দেশে ফিরব",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "স্থল সীমান্ত দিয়ে শেখ হাসিনার দেশে ফেরার ঘোষণা নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 8.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 9.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T13:17:28.812686+00:00"
-      }
-    },
-    {
-      "story_id": "4951363f-9617-5996-abdd-54c9b394784f",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "tech_innovation"
-      ],
-      "region": "national",
-      "tags": [
-        "#ExportPromotionBureau",
-        "#BangladeshExports",
-        "#GarmentExports"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Chittagong%20Port_RAJIB%20RAIHAN%20%284%29.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-01T12:25:58+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.0045,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/bangladeshs-exports-grow-295-november-4337701",
-          "title": "Bangladesh’s exports grow 2.95% in November",
-          "snippet": "Bangladesh’s exports grow 2.95% in November"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/rmg/garment-exports-decline-slightly-november-amid-labour-unrest-1620011",
-          "title": "Garment exports decline slightly in November amid labour unrest",
-          "snippet": "Garment exports decline slightly in November amid labour unrest"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নভেম্বরে বাংলাদেশের রপ্তানি আয় বেড়ে ৪ বিলিয়ন ডলার হয়েছে।",
-        "title_en": "Bangladesh exports grow to $4 billion in November.",
-        "summary_bn": "রপ্তানি উন্নয়ন ব্যুরোর তথ্য অনুযায়ী, নভেম্বর মাসে বাংলাদেশের মার্চেন্ডাইজ রপ্তানি ২.৯৫ শতাংশ বেড়ে ৪ বিলিয়ন ডলারে পৌঁছেছে।",
-        "summary_en": "Bangladesh merchandise exports grew 2.95 percent year-on-year to $4 billion in November, according to Export Promotion Bureau data.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
           "economy_business",
-          "tech_innovation"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T12:25:58+00:00",
-        "lead_bn": "রপ্তানি উন্নয়ন ব্যুরোর তথ্য অনুযায়ী, নভেম্বর মাসে বাংলাদেশের মার্চেন্ডাইজ রপ্তানি ২.৯৫ শতাংশ বেড়ে ৪ বিলিয়ন ডলারে পৌঁছেছে।",
-        "lead_en": "Bangladesh merchandise exports grew 2.95 percent year-on-year to $4 billion in November, according to Export Promotion Bureau data.",
+        "published_at": "2026-12-01T13:30:00+00:00",
+        "lead_bn": "ট্রান্সপারেন্সি ইন্টারন্যাশনাল বাংলাদেশ নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা দেওয়ার প্রজ্ঞাপন অবিলম্বে প্রত্যাহারের দাবি জানিয়েছে।",
+        "lead_en": "Transparency International Bangladesh has demanded the immediate withdrawal of a gazette granting judicial powers to executive magistrates.",
         "bullets_bn": [
-          "অক্টোবর ২০২৬-এর ৩.৯৯ বিলিয়ন ডলারের তুলনায় নভেম্বর মাসের রপ্তানি ০.৩৬ শতাংশ বেশি হয়েছে।",
-          "অর্থবছর ২০২৬-২৭ এর জুলাই-নভেম্বর সময়ে মোট ২১.০৯ বিলিয়ন ডলার মূল্যের পণ্য পাঠানো হয়েছে।",
-          "শ্রম অসন্তোষের মাঝেও সার্বিক রপ্তানি বাড়লেও নভেম্বরে পোশাক রপ্তানি সামান্য কমেছে।"
+          "সরকার ৩০ নভেম্বর দেশজুড়ে নির্বাহী ম্যাজিস্ট্রেটদের এই ক্ষমতা দিয়ে প্রজ্ঞাপন জারি করে।",
+          "টিআইবি নির্বাহী পরিচালক ড. ইফতেখারুজ্জামান বলেন এই সিদ্ধান্ত বিচার বিভাগের স্বাধীনতার পরিপন্থী।",
+          "সংস্থাটি সতর্ক করে বলেছে এই পদক্ষেপে নির্বাহী ক্ষমতার অপব্যবহারের ঝুঁকি তৈরি হতে পারে।"
         ],
         "bullets_en": [
-          "Merchandise exports exceeded October 2026's $3.99 billion by 0.36 percent.",
-          "Goods worth $21.09 billion were shipped in the July-November period of fiscal year 2026-27.",
-          "Apparel exports fell slightly in November despite overall export growth amid labour unrest."
+          "The government issued the gazette on 30 November granting the powers across the country.",
+          "TIB Executive Director Dr Iftekharuzzaman said the decision contradicts judicial separation.",
+          "The watchdog warned the move could facilitate the abuse of executive authority."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "রপ্তানি উন্নয়ন ব্যুরোর তথ্য অনুযায়ী, জুলাই-নভেম্বর সময়ে দেশটির রপ্তানি আগের বছরের একই সময়ের তুলনায় ৫.৩১ শতাংশ বৃদ্ধি পেয়েছে। তবে সার্বিক রপ্তানি বৃদ্ধির মাঝেও শ্রম অসন্তোষের কারণে নভেম্বর মাসে পোশাক রপ্তানি বছরওয়ারি ০.৪০ শতাংশ এবং অক্টোবর মাসের তুলনায় ১.২৪ শতাংশ হ্রাস পেয়েছে।",
-        "details_en": "According to Export Promotion Bureau data, the country's exports grew 5.31 percent year-on-year in the July-November period. Despite overall export growth during November, apparel exports fell 0.40 percent year-on-year and 1.24 percent from October amid labour unrest.",
-        "hook_bn": "নভেম্বরে রপ্তানি বেড়ে চার বিলিয়ন ডলার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "impact_bn": "এই সিদ্ধান্তের ফলে নাগরিকদের মৌলিক অধিকার হুমকির মুখে পড়তে পারে বলে জানিয়েছে টিআইবি।",
+        "impact_en": "The move could threaten citizens' fundamental rights, according to TIB.",
+        "details_bn": "সন্ত্রাস, নাশকতা ও সহিংসতা প্রতিরোধের যুক্তিতে সরকার নির্বাহী ম্যাজিস্ট্রেটদের অপরাধ আমলে নেওয়া, গ্রেপ্তার, পরোয়ানা জারি এবং কারাগারে পাঠানোর ক্ষমতা দিয়েছে। টিআইবি জানায়, ২০০৭ সালে মাসদার হোসেন মামলার পর বিচার বিভাগ ও নির্বাহী বিভাগের পৃথকীকরণ অর্জিত হয়েছিল। ফৌজদারি কার্যবিধির ১১(৪) ধারা অনুযায়ী হাইকোর্ট বিভাগের সঙ্গে পরামর্শ সাপেক্ষে সাময়িকভাবে বিচারিক দায়িত্ব দেওয়া যেতে পারে।",
+        "details_en": "The government empowered executive magistrates to take cognisance of offences, make arrests, issue arrest warrants and send persons to judicial custody to prevent terrorism, sabotage and violence. TIB noted that judicial separation was established in 2007 following the Masdar Hossain case. Under Section 11(4) of the Code, judicial duties can be temporarily assigned after consultation with the High Court Division.",
+        "hook_bn": "'মৌলিক অধিকার ও বিচার বিভাগের স্বাধীনতা হুমকির মুখে'",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "নির্বাহী ম্যাজিস্ট্রেটদের এই ক্ষমতা প্রদান নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
+      "desk_importance": 6.0,
+      "outlet_count": 3,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T13:17:28.812686+00:00"
+        "checked_at": "2026-12-01T14:02:07.171151+00:00"
       }
     },
     {
-      "story_id": "84c3fd6f-150f-50f5-972c-559fc189a432",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#BangladeshBank",
-        "#Remittance"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Remittance%20%281%29.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-01T12:15:54+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.9562,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/remittances-hit-three-month-high-november-4337696",
-          "title": "Remittances hit three-month high in November",
-          "snippet": "Remittances hit three-month high in November"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/remittances-edge-18-294b-november-1619876",
-          "title": "Remittances edge up 1.8% to $2.94b in November",
-          "snippet": "Remittances edge up 1.8% to $2.94b in November"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নভেম্বরে রেমিট্যান্স পৌঁছেছে তিন মাসের সর্বউচ্চ ২.৯৪ বিলিয়ন ডলারে।",
-        "title_en": "Remittances hit a three-month high of $2.94 billion in November.",
-        "summary_bn": "বছর শেষের পেমেন্ট চাপের কারণে বৈদেশিক মুদ্রার চাহিদা বৃদ্ধির মধ্যে নভেম্বর মাসে বাংলাদেশ ২.৯৪ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে।",
-        "summary_en": "Bangladesh received $2.94 billion in remittances in November amid growing demand for foreign exchange due to year-end payment pressure.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T12:15:54+00:00",
-        "lead_bn": "বছর শেষের পেমেন্ট চাপের কারণে বৈদেশিক মুদ্রার চাহিদা বৃদ্ধির মধ্যে নভেম্বর মাসে বাংলাদেশ ২.৯৪ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে।",
-        "lead_en": "Bangladesh received $2.94 billion in remittances in November amid growing demand for foreign exchange due to year-end payment pressure.",
-        "bullets_bn": [
-          "অক্টোবরে রেমিট্যান্স ইনপ্রো প্রবাহ ছিল ২.৮৭ বিলিয়ন ডলার এবং সেপ্টেম্বরে ছিল ২.৭৬ বিলিয়ন ডলার।",
-          "গত বছরের একই মাসের তুলনায় নভেম্বর মাসের এই ইনপ্রো প্রবাহ মাত্র ১.৮ শতাংশ বৃদ্ধি পেয়েছে।",
-          "চলতি অর্থবছরের প্রথম পাঁচ মাসে (জুলাই-নভেম্বর) বাংলাদেশ ১৪.৪১ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে।"
-        ],
-        "bullets_en": [
-          "Inflows stood at $2.87 billion in October and $2.76 billion in September.",
-          "Compared with the same month last year, November's inflow grew by only 1.8 percent.",
-          "Bangladesh received $14.41 billion in remittances in the first five months of the current fiscal year (July-November)."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বাংলাদেশ ব্যাংক জানিয়েছে, জুন মাস থেকে মাসিক রেমিট্যান্সের পরিমাণ ৩ বিলিয়ন ডলারের নিচে রয়েছে। মধ্যপ্রাচ্যের যুদ্ধের কারণে অভিবাসী কর্মীদের আয় ও কর্মসংস্থান ব্যাহত হওয়ায় এই ফিগারটি প্রত্যাশার চেয়ে কম হয়েছে বলে শিল্প সংশ্লিষ্টরা জানিয়েছেন। কেন্দ্রীয় ব্যাংকের একজন ঊর্ধ্বতন কর্মকর্তা বলেছেন, বৈদেশিক মুদ্রার বাজারের ওপর চাপ কমাতে দেশের এখন উচ্চ বৈদেশিক মুদ্রা আয় প্রয়োজন। দ্য ডেইলি স্টার বিজনেস ও দ্য বিজনেস স্ট্যান্ডার্ডের প্রতিবেদন অনুযায়ী, গত বছরের একই মাসে রেমিট্যান্স এসেছিল ২.৮৯ বিলিয়ন ডলার এবং চলতি অর্থবছরের প্রথম পাঁচ মাসের এই মোট প্রবাহ গত বছরের একই সময়ের তুলনায় ১০.৫ শতাংশ বেশি।",
-        "details_en": "Monthly remittances have remained below the $3 billion mark since June, according to Bangladesh Bank. Industry insiders said the November figure fell short of expectations due to the war in the Middle East disrupting migrant workers' incomes and employment. A senior central bank official said the country needs higher foreign currency earnings to ease pressure on the foreign exchange market. Inflow stood at $2.89 billion in the same month last year, while the five-month total grew by 10.5 percent from a year earlier, data from The Daily Star Business and The Business Standard showed.",
-        "hook_bn": "নভেম্বরে রেমিট্যান্স ২.৯৪ বিলিয়ন ডলার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "মধ্যপ্রাচ্যের পরিস্থিতি আপনার পরিবারের রেমিট্যান্স পাঠানোর ওপর কেমন প্রভাব ফেলেছে?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T13:17:28.812686+00:00"
-      }
-    },
-    {
-      "story_id": "92f944df-c84f-599c-84d7-c3cc8984e124",
+      "story_id": "9bc92dd7-9bc6-506f-8eb7-b951ef65e2f6",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -239,198 +98,276 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/new-project-8-20261201184724.jpg?cid=502290",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Flkuzo5yt%2Fbnp.jpeg?rect=0%2C180%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-01T12:47:24+00:00",
+      "published_at": "2026-12-01T06:20:20+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.499,
+      "importance_score": 7.5,
+      "rank_score": 3.6087,
       "sources": [
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/502290",
-          "title": "চাকরি থেকে বরখাস্ত হচ্ছেন ডিএমপির সাবেক যুগ্ম কমিশনার বিপ্লব কুমার",
-          "snippet": "চাকরি থেকে বরখাস্ত হচ্ছেন ডিএমপির সাবেক যুগ্ম কমিশনার বিপ্লব কুমার"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/bangladesh/capital/3309xw959t",
+          "title": "নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ ট্রাফিক পুলিশের",
+          "snippet": "নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ ট্রাফিক পুলিশের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পলায়নের অভিযোগে চাকরি থেকে বরখাস্ত হচ্ছেন বিপ্লব কুমার সরকার",
-        "title_en": "Biplob Kumar Sarkar to be dismissed from service over fleeing charge",
-        "summary_bn": "পলায়নের অভিযোগে ডিএমপির সাবেক যুগ্ম পুলিশ কমিশনার বিপ্লব কুমার সরকারকে চাকরি থেকে বরখাস্ত করা হচ্ছে।",
-        "summary_en": "Former DMP Joint Police Commissioner Biplob Kumar Sarkar is being dismissed from service over fleeing charges.",
+        "title_bn": "নয়াপল্টনে বিএনপির সমাবেশ ঘিরে ট্রাফিক পুলিশের বিশেষ পরিকল্পনা",
+        "title_en": "Traffic police take special plan for BNP rally in Nayapaltan",
+        "summary_bn": "রাজধানীর নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ দিয়েছে ট্রাফিক পুলিশ।",
+        "summary_en": "Traffic police advised using alternative roads to avoid traffic congestion surrounding the BNP rally in Nayapaltan.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T12:47:24+00:00",
-        "lead_bn": "পলায়নের অভিযোগে ডিএমপির সাবেক যুগ্ম পুলিশ কমিশনার বিপ্লব কুমার সরকারকে চাকরি থেকে বরখাস্ত করা হচ্ছে।",
-        "lead_en": "Former DMP Joint Police Commissioner Biplob Kumar Sarkar is being dismissed from service over fleeing charges.",
+        "published_at": "2026-12-01T06:20:20+00:00",
+        "lead_bn": "রাজধানীর নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ দিয়েছে ট্রাফিক পুলিশ।",
+        "lead_en": "Traffic police advised using alternative roads to avoid traffic congestion surrounding the BNP rally in Nayapaltan.",
         "bullets_bn": [
-          "স্বরাষ্ট্র মন্ত্রণালয়ের একটি ঊর্ধ্বতন দায়িত্বশীল সূত্র এ তথ্য নিশ্চিত করেছে।",
-          "তার ফাইল প্রস্তুত করা হয়েছে এবং স্বরাষ্ট্র সচিবের অনুমোদন পেলেই প্রজ্ঞাপন জারি করা হবে।",
-          "এর আগে বিনা অনুমতিতে কর্মস্থলে অনুপস্থিত থাকায় তাকে সাময়িক বরখাস্ত করা হয়েছিল।"
+          "সমাবেশস্থলের চারদিকে বিশেষ ডাইভারশন এবং কাকরাইলসহ প্রধান সংযোগস্থলগুলোয় বিকল্প রুট নির্ধারণ করা হয়েছে।",
+          "ঢাকা মেট্রোপলিটন পুলিশের অতিরিক্ত পুলিশ কমিশনার মো. আনিসুর রহমান এই তথ্য জানান।",
+          "ঢাকার বাইরে থেকে আসা নেতা-কর্মীদের যানবাহনের জন্য ঢাকা বিশ্ববিদ্যালয় থেকে পরীবাগ পর্যন্ত পার্কিংয়ের ব্যবস্থা করা হয়েছে।"
         ],
         "bullets_en": [
-          "A senior responsible source at the Ministry of Home Affairs confirmed the information.",
-          "His file is prepared and a notification will be issued once approved by the Home Secretary.",
-          "Earlier, he was temporarily suspended for being absent from work without permission."
+          "Special diversions around the rally venue and alternative routes at major connection points including Kakrail have been designated.",
+          "Md. Anisur Rahman, Additional Police Commissioner of Dhaka Metropolitan Police, shared this information.",
+          "Parking arrangements for vehicles of leaders and activists coming from outside Dhaka have been made from Dhaka University to Paribag."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এর আগে ২৪ ফেব্রুয়ারি মৌখিক বা লিখিতভাবে অবহিত না করে বিনা অনুমতিতে কর্মস্থলে অনুপস্থিত থাকায় ডিএমপির সাবেক যুগ্ম পুলিশ কমিশনার বিপ্লব কুমার সরকারকে সাময়িক বরখাস্ত করা হয়েছিল।",
-        "details_en": "Earlier, former DMP Joint Police Commissioner Biplob Kumar Sarkar was temporarily suspended for being absent from work without permission and without oral or written notification.",
-        "hook_bn": "পলায়নের অভিযোগে বরখাস্ত হচ্ছেন বিপ্লব কুমার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "রাজধানীর নয়াপল্টনে বাংলাদেশ জাতীয়তাবাদী দলের (বিএনপি) সমাবেশ শুরু হয়েছে এবং সমাবেশে অংশ নিতে সকাল থেকে খণ্ড খণ্ড মিছিল নিয়ে নেতা-কর্মীরা আসতে শুরু করেছেন। সমাবেশকে কেন্দ্র করে নগরীতে গণপরিবহন ও মানুষের চাপ স্বাভাবিকের চেয়ে অনেক বাড়বে এবং পাঁচ লাখ মানুষের সমাগম হতে পারে বলে ধারণা করা হচ্ছে। পুলিশ কমিশনার ঢাকা বিশ্ববিদ্যালয়ের পুরো এলাকা থেকে পরীবাগ পর্যন্ত খালি জায়গা, খেলার মাঠ এবং প্রশস্ত রাস্তায় এক সারিতে গাড়ি পার্কিংয়ের নির্দেশ দিয়েছেন।",
+        "details_en": "The BNP rally has started in Nayapaltan, and leaders and activists have started coming in small processions since morning to join the rally. Due to the rally, public transport and human pressure in the city will increase much more than normal, and it is estimated that five lakh people may gather. The police commissioner has instructed to park vehicles in a single line on vacant spaces, playgrounds, and wide roads from the entire Dhaka University area to Paribag.",
+        "hook_bn": "পল্টনকেন্দ্রিক চারদিকে ডাইভারশন কার্যকর করা হয়েছে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "বিকল্প রাস্তা ব্যবহারের এই নির্দেশনা যানজট কমাতে কতটা সাহায্য করবে বলে আপনার মনে হয়?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
-      "trending": false,
+      "trending": true,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T13:17:28.812686+00:00"
+        "checked_at": "2026-12-01T14:02:07.171151+00:00"
       }
     },
     {
-      "story_id": "2ceee797-6f66-59ed-8f73-81a39a8e2cbe",
-      "primary_category": "society_education",
+      "story_id": "639a3a48-7bdb-55a4-b8bd-27954b6b0766",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "society_education",
-        "governance_law"
+        "sports_fitness",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
+        "#BangladeshFootball",
+        "#TohuraKhatun",
+        "#Singapore"
       ],
-      "image_url": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YWRtaXNzaW9uJTIwdGVzdHMlMjBjbHVzdGVyJTIwdW5pdmVyc2l0aWVzJTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTYxMzEwNDV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c3RhZGl1bSUyMGZvb3RiYWxsJTIwY3JpY2tldCUyMHNwb3J0cyUyMG1hdGNofGVufDF8MHx8fDE3OTYxMzM3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-01T12:43:03+00:00",
+      "published_at": "2026-12-01T13:41:50+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4844,
+      "rank_score": 3.5328,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/education/news/1185860",
-          "title": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা শুরু ১৯ মার্চ",
-          "snippet": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা শুরু ১৯ মার্চ"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/sport/football/426316/tohura-nets-brace-as-bangladesh-thrash-singapore",
+          "title": "Tohura nets brace as Bangladesh thrash Singapore 5-1 in first friendly",
+          "snippet": "Tohura nets brace as Bangladesh thrash Singapore 5-1 in first friendly"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা শুরু ১৯ মার্চ।",
-        "title_en": "Admission tests for 24 cluster universities begin March 19.",
-        "summary_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক প্রথম বর্ষের ভর্তি পরীক্ষা আগামী ১৯ মার্চ শুরু করার প্রাথমিক সিদ্ধান্ত নেওয়া হয়েছে।",
-        "summary_en": "A preliminary decision has been taken to start the 2026-27 academic year first-year undergraduate admission tests for 24 cluster universities on March 19.",
+        "title_bn": "সিঙ্গাপুরকে ৫-১ গোলে হারাল বাংলাদেশ নারী ফুটবল দল",
+        "title_en": "Bangladesh women beat Singapore 5-1 in friendly",
+        "summary_bn": "ফিফা আন্তর্জাতিক প্রীতি ম্যাচের প্রথমটিতে সিঙ্গাপুরকে ৫-১ গোলে হারিয়েছে বাংলাদেশ নারী জাতীয় ফুটবল দল।",
+        "summary_en": "Bangladesh women national football team thrashed hosts Singapore 5-1 in their first international friendly.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law"
+          "sports_fitness",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T12:43:03+00:00",
-        "lead_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক প্রথম বর্ষের ভর্তি পরীক্ষা আগামী ১৯ মার্চ শুরু করার প্রাথমিক সিদ্ধান্ত নেওয়া হয়েছে।",
-        "lead_en": "A preliminary decision has been taken to start the 2026-27 academic year first-year undergraduate admission tests for 24 cluster universities on March 19.",
+        "published_at": "2026-12-01T13:41:50+00:00",
+        "lead_bn": "ফিফা আন্তর্জাতিক প্রীতি ম্যাচের প্রথমটিতে সিঙ্গাপুরকে ৫-১ গোলে হারিয়েছে বাংলাদেশ নারী জাতীয় ফুটবল দল।",
+        "lead_en": "Bangladesh women national football team thrashed hosts Singapore 5-1 in their first international friendly.",
         "bullets_bn": [
-          "পরীক্ষা আগামী ১৯ মার্চ শুরু করার প্রাথমিক সিদ্ধান্ত নেওয়া হয়েছে।",
-          "ভর্তি পরীক্ষা ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক প্রথম বর্ষের জন্য নির্ধারিত।",
-          "পরীক্ষাটি গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের অধীনে অনুষ্ঠিত হবে।"
+          "ম্যাচটি অনুষ্ঠিত হয় বিশান স্টেডিয়ামে।",
+          "বাংলাদেশের হয়ে জোড়া গোল করেন তহুরা খাতুন।",
+          "দুই ম্যাচের প্রীতি সিরিজের অংশ এটি।"
         ],
         "bullets_en": [
-          "A preliminary decision was taken to start the exams on March 19.",
-          "The admission test is meant for the 2026-27 academic year first-year undergraduate program.",
-          "The examination will be held under 24 cluster universities."
+          "The match took place at Bishan Stadium.",
+          "Tohura Khatun scored twice for Bangladesh.",
+          "This was the first of a two-match friendly series."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ১৯ মার্চ",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": true,
-        "question_bn": "গুচ্ছভুক্ত বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার এই প্রাথমিক তারিখ নিয়ে আপনার মতামত কী?"
+        "hook_bn": "সিঙ্গাপুরের বিপক্ষে ৫-১ গোলের জয়",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T13:17:28.812686+00:00"
+        "checked_at": "2026-12-01T14:02:07.171151+00:00"
       }
     },
     {
-      "story_id": "47ef6c65-3d3d-53b9-8c59-ec24db098854",
-      "primary_category": "society_education",
+      "story_id": "9ece3a4c-4cd6-5c17-9048-cc7f48278825",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "society_education",
-        "governance_law"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
+        "#BangladeshBank",
+        "#Sukuk",
+        "#Investment"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2F479eny5v%2F16.jpg?rect=0%2C0%2C1276%2C670&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/30/bangladesh-bank-bond.jpg",
       "image_caption": null,
-      "published_at": "2026-12-01T12:32:00+00:00",
+      "published_at": "2026-12-01T13:40:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4475,
+      "rank_score": 3.5266,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/education/6enz29l5xb",
-          "title": "শিক্ষার্থীদের ল্যাপটপ দেবে সরকার, কারা পাবেন জানালেন প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা",
-          "snippet": "শিক্ষার্থীদের ল্যাপটপ দেবে সরকার, কারা পাবেন জানালেন প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/investors-rush-tk3000cr-sukuk-bids-exceed-target-more-10-times-1620066",
+          "title": "Investors rush for Tk3,000cr Sukuk, bids exceed target by more than 10 times",
+          "snippet": "Investors rush for Tk3,000cr Sukuk, bids exceed target by more than 10 times"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দেশের শীর্ষ জিপিএ-৫ প্রাপ্ত শিক্ষার্থীদের ল্যাপটপ দেবে সরকার",
-        "title_en": "Government will provide laptops to top GPA-5 students of the country",
-        "summary_bn": "প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা মাহদী আমিন জানিয়েছেন, দেশের ১১টি শিক্ষা বোর্ডের প্রতিটিতে জিপিএ–৫ পাওয়া শিক্ষার্থীদের মধ্য থেকে শীর্ষ ১০০ জনকে ল্যাপটপ দেওয়া হবে।",
-        "summary_en": "Prime Minister's Education Adviser Mahadi Amin stated that top 100 students among GPA-5 achievers in each of the 11 education boards will get laptops.",
+        "title_bn": "সুফুক বিডের পরিমাণ লক্ষ্যমাত্রার চেয়ে দশ গুণ ছাড়াল",
+        "title_en": "Investors bid over ten times the target for government Sukuk",
+        "summary_bn": "বিনিয়োগকারীরা সরকারের তিন হাজার কোটি টাকার স্বল্পমেয়াদী সুসুক কেনার জন্য ৩০ হাজার ২৬৮ কোটি টাকার বিড জমা দিয়েছেন।",
+        "summary_en": "Investors submitted bids worth Tk30,268 crore for the government's Tk3,000 crore short-term Sukuk.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T12:32:00+00:00",
-        "lead_bn": "প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা মাহদী আমিন জানিয়েছেন, দেশের ১১টি শিক্ষা বোর্ডের প্রতিটিতে জিপিএ–৫ পাওয়া শিক্ষার্থীদের মধ্য থেকে শীর্ষ ১০০ জনকে ল্যাপটপ দেওয়া হবে।",
-        "lead_en": "Prime Minister's Education Adviser Mahadi Amin stated that top 100 students among GPA-5 achievers in each of the 11 education boards will get laptops.",
+        "published_at": "2026-12-01T13:40:00+00:00",
+        "lead_bn": "বিনিয়োগকারীরা সরকারের তিন হাজার কোটি টাকার স্বল্পমেয়াদী সুসুক কেনার জন্য ৩০ হাজার ২৬৮ কোটি টাকার বিড জমা দিয়েছেন।",
+        "lead_en": "Investors submitted bids worth Tk30,268 crore for the government's Tk3,000 crore short-term Sukuk.",
         "bullets_bn": [
-          "বাংলাদেশ–চীন মৈত্রী সম্মেলন কেন্দ্রে ইউএনওদের সঙ্গে নির্বাহী সংলাপে এই ল্যাপটপ উপহার দেওয়ার ঘোষণা দেওয়া হয়।",
-          "মেয়েদের পড়াশোনা স্নাতক পাস পর্যন্ত অবৈতনিক করা হয়েছে এবং বৃত্তির সংখ্যা বাড়ানো হয়েছে।",
-          "জানুয়ারির মধ্যে ষষ্ঠ থেকে দ্বাদশ শ্রেণির প্রথম, দ্বিতীয় ও তৃতীয় স্থান অর্জনকারী মেয়েদের বিনা মূল্যে বাইসাইকেল দেওয়া হবে।"
+          "বাংলাদেশ ব্যাংক সফল বিডারদের মাঝে প্রো-রাটা ভিত্তিতে সুসুক বরাদ্দ করেছে।",
+          "এই সুসুকের মেয়াদ ১৮২ দিন এবং বার্ষিক ইজারা ভাড়ার হার ৭.৫০ শতাংশ।",
+          "বরাদ্দকৃত সুসুক আগামী ২ ডিসেম্বর থেকে সেকেন্ডারি বাজারে লেনদেন করা যাবে।"
         ],
         "bullets_en": [
-          "The announcement of gifting laptops was made during an executive dialogue with UNOs at the Bangladesh-China Friendship Conference Center.",
-          "Girls' education has been made tuition-free up to graduation and the number of stipends has been increased.",
-          "Female students ranking first, second, and third from sixth to twelfth grade will get free bicycles within January."
+          "Bangladesh Bank allocated the Sukuk to successful bidders on a pro-rata basis.",
+          "The Sukuk has a tenure of 182 days and offers an annual Ijara rental rate of 7.50%.",
+          "The allocated Sukuk will be tradable on the secondary market from 2 December."
         ],
-        "impact_bn": "জানুয়ারি থেকে প্রাথমিক পর্যায়ে বিনা মূল্যে স্কুলড্রেস, স্কুলব্যাগ, জুতা এবং প্রথম থেকে পঞ্চম শ্রেণি পর্যন্ত শিশুদের পুষ্টিকর খাবার দেওয়া হবে।",
-        "impact_en": "From January, primary students will receive free school dresses, school bags, shoes, and nutritious food for grades one to five.",
-        "details_bn": "মন্ত্রিপরিষদ বিভাগের আয়োজনে ইউএনওদের নিয়ে প্রথম কার্য অধিবেশনের প্রথম সেশনে শিক্ষাক্ষেত্রে সরকারের বিভিন্ন নীতিমালার বিষয় তুলে ধরা হয়। সেখানে শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন ও উপদেষ্টা মাহদী আমিন ইউএনওদের বিভিন্ন নীতিমালা ও নির্বাচনী ইশতেহারের অঙ্গীকারগুলো অবহিত করেন।",
-        "details_en": "Government policies in education were presented in the first session of the first working session with UNOs organized by the Cabinet Division. Education and Primary and Mass Education Minister A N M Ehsanul Haque Milan and Adviser Mahadi Amin briefed the UNOs on various policies and election manifesto commitments.",
-        "hook_bn": "সেরা শিক্ষার্থীদের ল্যাপটপ দেবে সরকার",
-        "kicker_bn": "শিক্ষা উদ্যোগ",
+        "impact_bn": "সাধারণ খুচরা বিনিয়োগকারীরা এই শরিয়াহভিত্তিক সরকারি বিনিয়োগ সরঞ্জামে প্রবেশের সুযোগ পেয়ে ৫২.৭০ কোটি টাকার সুসুক বরাদ্দ পেয়েছেন।",
+        "impact_en": "Retail investors expanded opportunities to access Shariah-compliant government investment instruments with Tk52.70 crore allocated against successful bids.",
+        "details_bn": "বাংলাদেশ ব্যাংকের হেডকোয়ার্টারে আয়োজিত নিলামে দ্বিতীয় শর্ট-টার্ম বাংলাদেশ গভমেন্ট ইনভেস্টমেন্ট সুসুক (শর্ট-টার্ম বিজিআইএস-১৮২ দিন) এর জন্য এই বরাদ্দ দেওয়া হয়। সরকারের গুরুত্বপূর্ণ গ্রামীণ অবকাঠামো উন্নয়ন প্রকল্পের বিপরীতে অগ্রাধিকার ভিত্তিতে এই সুসুক ইস্যু করা হয়েছে। ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলো তাদের ক্রয়কৃত সুসুক সংবিধিবদ্ধ তারল্য অনুপাত হিসেবে রাখতে পারবে।",
+        "details_en": "The allocation was made at an auction held at Bangladesh Bank headquarters for the second Short-Term Bangladesh Government Investment Sukuk. It was issued against the government's Important Rural Infrastructure Development Project on Priority Basis. Banks and financial institutions can hold their purchased Sukuk as part of their Statutory Liquidity Reserve.",
+        "hook_bn": "৩০০০ কোটি টাকার সুসুকের বিপরীতে ৩০২৬৮ কোটি টাকার বিড",
+        "kicker_bn": "বিনিয়োগ",
         "share_value": true,
-        "question_bn": "আপনার এলাকার শিক্ষাপ্রতিষ্ঠানগুলোতে এই সরকারি উদ্যোগগুলো সঠিকভাবে বাস্তবায়িত হচ্ছে কি না তা জানান।"
+        "question_bn": "সরকারের শরিয়াহভিত্তিক এই স্বল্পমেয়াদী সুসুক বিনিয়োগে আপনার অভিজ্ঞতা কেমন?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T13:17:28.812686+00:00"
+        "checked_at": "2026-12-01T14:02:07.171151+00:00"
+      }
+    },
+    {
+      "story_id": "49b04553-00c3-5960-a258-54f22c5f0195",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Israel",
+        "#GadiEisenkot",
+        "#BenjaminNetanyahu"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/01/israeli_former_military_chief_gadi_eisenkot.png",
+      "image_caption": null,
+      "published_at": "2026-12-01T13:05:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.6106,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-eisenkot-reaches-coalition-agreement-centre-right-political-party",
+          "title": "Israel's Eisenkot reaches a coalition agreement with a centre-right political party",
+          "snippet": "Israel's Eisenkot reaches a coalition agreement with a centre-right political party"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/international/502301",
+          "title": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট",
+          "snippet": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট",
+        "title_en": "Israel Eisenkot reaches a coalition agreement with a political party",
+        "summary_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে পৌঁছেছেন গাদি আইজেনকোট এবং একটি কেন্দ্র-ডানপন্থী রাজনৈতিক দল একটি জোট চুক্তিতে পৌঁছেছে।",
+        "summary_en": "Israel Eisenkot and a centre-right political party have reached a coalition agreement, moving closer to forming a government.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T13:05:00+00:00",
+        "lead_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে পৌঁছেছেন গাদি আইজেনকোট এবং একটি কেন্দ্র-ডানপন্থী রাজনৈতিক দল একটি জোট চুক্তিতে পৌঁছেছে।",
+        "lead_en": "Israel Eisenkot and a centre-right political party have reached a coalition agreement, moving closer to forming a government.",
+        "bullets_bn": [
+          "গাদি আইজেনকোট একটি কেন্দ্র-ডানপন্থী রাজনৈতিক দলের সঙ্গে জোট চুক্তি করেছেন।",
+          "ইসরায়েলে সরকার গঠনের প্রক্রিয়াটি এই চুক্তির মাধ্যমে এগিয়ে চলেছে।",
+          "বেনিয়ামিন নেতানিয়াহুর সঙ্গে সম্পর্কিত রাজনৈতিক প্রেক্ষাপটে এই ঘটনা ঘটেছে।"
+        ],
+        "bullets_en": [
+          "Gadi Eisenkot has reached a coalition agreement with a centre-right political party.",
+          "This agreement brings Israel closer to government formation.",
+          "The political development takes place within the context of Benjamin Netanyahu."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 3.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T14:02:07.171151+00:00"
       }
     }
   ]
