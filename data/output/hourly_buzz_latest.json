@@ -1,376 +1,80 @@
 {
-  "updated_at": "2026-12-01T15:01:00.406405",
-  "total_stories": 5,
+  "updated_at": "2026-12-01T16:00:48.031836",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "cf4e1fb8-f775-573f-bc15-89d967fe9f2d",
-      "primary_category": "world_diplomacy",
+      "story_id": "a5a9d28f-4d15-5da6-a3ed-02a02ed82471",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
+        "governance_law",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjEzNzMzM3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-06-25%2Fca7lvgdr%2FKurigramBSF.webp?rect=0%2C53%2C640%2C336&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-01T14:40:15+00:00",
+      "published_at": "2026-12-01T15:37:15+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.5077,
+      "importance_score": 5.25,
+      "rank_score": 2.6932,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/823962/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%AA%E0%A7%81%E0%A6%A8%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%AC%E0%A6%BF%E0%A6%B2",
-          "title": "ভারতের লোকসভায় বিতর্কিত সীমানা পুনর্নির্ধারণ বিল পাস",
-          "snippet": "ভারতের লোকসভায় বিতর্কিত সীমানা পুনর্নির্ধারণ বিল পাস"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারতের লোকসভায় সীমানা পুনর্নির্ধারণ বিল পাস হয়েছে।",
-        "title_en": "Boundary delimitation bill passed in Indian Lok Sabha.",
-        "summary_bn": "বিরোধীদের তীব্র আপত্তি ও উত্তপ্ত বিতর্কের মধ্যেই ভারতের লোকসভায় সংসদীয় আসনের সীমানা পুনর্নির্ধারণসংক্রান্ত সংবিধানের ১৩২তম সংশোধনী বিল পাস হয়েছে।",
-        "summary_en": "The 132nd constitutional amendment bill regarding parliamentary constituency boundary delimitation was passed in the Indian Lok Sabha amid fierce opposition objections.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T14:40:15+00:00",
-        "lead_bn": "বিরোধীদের তীব্র আপত্তি ও উত্তপ্ত বিতর্কের মধ্যেই ভারতের লোকসভায় সংসদীয় আসনের সীমানা পুনর্নির্ধারণসংক্রান্ত সংবিধানের ১৩২তম সংশোধনী বিল পাস হয়েছে।",
-        "lead_en": "The 132nd constitutional amendment bill regarding parliamentary constituency boundary delimitation was passed in the Indian Lok Sabha amid fierce opposition objections.",
-        "bullets_bn": [
-          "সংসদের বিশেষ অধিবেশনে বিলটির পক্ষে ভোট দেন ৩৬৩ জন সংসদ সদস্য।",
-          "সংসদীয় আসনের সীমানা পুনর্নির্ধারণ ও নারী আসন সংরক্ষণ বাস্তবায়নের লক্ষ্যে বিলটি আনা হয়েছে।",
-          "এই বিল ঘিরে দেশটির বিভিন্ন রাজ্যের রাজনৈতিক প্রতিনিধিত্বের ভারসাম্য নিয়ে নতুন বিতর্ক তৈরি হয়েছে।"
-        ],
-        "bullets_en": [
-          "A total of 363 members of parliament voted in favor of the bill during the special session.",
-          "The bill was brought to implement parliamentary constituency boundary delimitation and women seat reservation.",
-          "This bill has created a new debate regarding the balance of political representation among the country's various states."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বিরোধীদের তীব্র আপত্তি ও উত্তপ্ত বিতর্কের মধ্যেই ১ ডিসেম্বর সংসদীয় আসনের সীমানা পুনর্নির্ধারণসংক্রান্ত সংবিধানের ১৩২তম সংশোধনী বিলটি লোকসভায় পাস হয়। সংসদীয় আসনের সীমানা পুনর্নির্ধারণ ও নারী আসন সংরক্ষণ বাস্তবায়নের লক্ষ্যে আনা এই বিলের পক্ষে সংসদের বিশেষ অধিবেশনে ৩৬৩ জন সংসদ সদস্য ভোট দেন।",
-        "details_en": "Amid fierce opposition objections and heated debate, the 132nd constitutional amendment bill regarding parliamentary constituency boundary delimitation was passed in the Lok Sabha on 1 December. A total of 363 members of parliament voted in favor of the bill, which was introduced to implement boundary delimitation and women seat reservation.",
-        "hook_bn": "ভারতের লোকসভায় সীমানা পুনর্নির্ধারণ বিল পাস",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T15:02:49.436568+00:00"
-      }
-    },
-    {
-      "story_id": "c8a891c3-4113-501c-ada2-e4bfda2996ff",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Sports",
-        "#BangladeshCricket"
-      ],
-      "image_url": "https://media.channelionline.com/2026/12/426007.jpg?w=1200",
-      "image_caption": null,
-      "published_at": "2026-12-01T14:56:40+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8857,
-      "sources": [
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/bangladesh-start-poorly-against-proteas/",
-          "title": "প্রোটিয়াদের বিপক্ষে ওয়ানডেতে শুরুটা ভালো হল না বাংলাদেশের",
-          "snippet": "প্রোটিয়াদের বিপক্ষে ওয়ানডেতে শুরুটা ভালো হল না বাংলাদেশের"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/2tth3e1h7b",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত",
+          "snippet": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত"
         },
         {
           "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/sports/502322",
-          "title": "ওয়ানডেতেও হার দিয়ে শুরু বাংলাদেশের",
-          "snippet": "ওয়ানডেতেও হার দিয়ে শুরু বাংলাদেশের"
+          "url": "https://www.dhakapost.com/country/502328",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত",
+          "snippet": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সাউথ আফ্রিকার বিপক্ষে প্রথম ওয়ানডেতে হেরে গেল বাংলাদেশ।",
-        "title_en": "Bangladesh lost the first ODI against South Africa.",
-        "summary_bn": "সাউথ আফ্রিকার বিপক্ষে তিন ম্যাচ ওয়ানডে সিরিজের প্রথমটিতে ৬ উইকেটে হেরে ১-০তে পিছিয়ে পড়েছে বাংলাদেশ।",
-        "summary_en": "Bangladesh fell 1-0 behind after losing the first of a three-match ODI series by six wickets against South Africa.",
+        "title_bn": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত",
+        "title_en": "Bangladeshi youth injured in BSF firing at Haluaghat border",
+        "summary_bn": "ময়মনসিংহের হালুয়াঘাট সীমান্তে ভারতীয় সীমান্তরক্ষী বাহিনীর গুলিতে হারেজ আলী নামের এক বাংলাদেশি যুবক আহত হয়েছেন।",
+        "summary_en": "A Bangladeshi youth named Harez Ali was injured in Indian Border Security Force firing at the Haluaghat border in Mymensingh.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness",
-          "governance_law"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T14:56:40+00:00",
-        "lead_bn": "সাউথ আফ্রিকার বিপক্ষে তিন ম্যাচ ওয়ানডে সিরিজের প্রথমটিতে ৬ উইকেটে হেরে ১-০তে পিছিয়ে পড়েছে বাংলাদেশ।",
-        "lead_en": "Bangladesh fell 1-0 behind after losing the first of a three-match ODI series by six wickets against South Africa.",
+        "published_at": "2026-12-01T15:37:15+00:00",
+        "lead_bn": "ময়মনসিংহের হালুয়াঘাট সীমান্তে ভারতীয় সীমান্তরক্ষী বাহিনীর গুলিতে হারেজ আলী নামের এক বাংলাদেশি যুবক আহত হয়েছেন।",
+        "lead_en": "A Bangladeshi youth named Harez Ali was injured in Indian Border Security Force firing at the Haluaghat border in Mymensingh.",
         "bullets_bn": [
-          "কুগম্পো সিটির বাফেলো পার্কে টসে জিতে আগে ব্যাট করে ৪৯.৩ ওভারে ২৪৫ রানে থামে বাংলাদেশ।",
-          "জবাবে নেমে ৩৬.৫ ওভারে জয়ের লক্ষ্যে পৌঁছে যায় সাউথ আফ্রিকা।",
-          "বাংলাদেশ বোলারদের মধ্যে তানভীর ইসলাম দুটি এবং মেহেদী হাসান মিরাজ ও মোস্তাফিজুর রহমান একটি করে উইকেট নেন।"
+          "ঘটনাটি ঘটে হালুয়াঘাট উপজেলার গাবরাখালী এলাকায় সীমান্তের ১১৩২-৬ নম্বর পিলারের কাছে।",
+          "বর্ডার গার্ড বাংলাদেশের ৩৯ বিজিবির অধিনায়ক লেফটেন্যান্ট কর্নেল মো. নুরুল আজিম বায়েজীদ এই তথ্য জানান।",
+          "আহত হারেজ আলীকে উন্নত চিকিৎসার জন্য ময়মনসিংহ মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে।"
         ],
         "bullets_en": [
-          "Batting first after winning the toss at Buffalo Park in East London, Bangladesh were bowled out for 245 in 49.3 overs.",
-          "In reply, South Africa reached the target in 36.5 overs.",
-          "Among Bangladeshi bowlers, Tanvir Islam took two wickets while Mehidy Hasan Miraz and Mustafizur Rahman took one wicket each."
+          "The incident took place near pillar number 1132-6 of the border in Gabrakhali area of Haluaghat upazila.",
+          "Border Guard Bangladesh 39 BGB captain Lieutenant Colonel Md. Nurul Azim Bayezid provided this information.",
+          "Injured Harez Ali was sent to Mymensingh Medical College Hospital for advanced treatment."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সাউথ আফ্রিকার বিপক্ষে টেস্টে ২-০ ব্যবধানে হারের পর ওয়ানডে সিরিজেও শুরুটা ভালো হয়নি বাংলাদেশের। তাওহীদ হৃদয়ের ফিফটিতে লড়াইয়ের পুঁজি পেলেও প্রোটিয়াদের তিন ফিফটির সামনে লড়াই জমাতে পারেনি বাংলাদেশ। রান তাড়ায় লুহান-ড্রি প্রিটোরিয়াস ও কুইন্টন ডি কক ঝড়ো জুটি গড়েন। এর আগে বাংলাদেশের পক্ষে তাওহীদ হৃদয় ৬৮ এবং পারভেজ হোসেন ইমন ৪৩ রান করেন।",
-        "details_en": "Following a 2-0 defeat in the Test series against South Africa, Bangladesh also had a poor start in the ODI series. Although Towhid Hridoy's fifty provided a fighting total, Bangladesh failed to put up a fight against three fifties from the Proteas. Chasing the target, Lhuan-dre Pretorius and Quinton de Kock built a strong opening partnership. Earlier for Bangladesh, Towhid Hridoy scored 68 runs and Parvez Hossain Emon scored 43 runs.",
-        "hook_bn": "সাউথ আফ্রিকার বিপক্ষে ওয়ানডেতে হার বাংলাদেশের",
+        "details_bn": "পুলিশ ও স্থানীয় সূত্র জানায়, হারেজ আলীর গোয়ালঘর থেকে একটি গরু ছুটে ভারতীয় সীমান্তের কাছাকাছি চলে যায়। গরুটি ফিরিয়ে আনতে তিনি সীমান্তের কাছে গেলে বিএসএফ সদস্যরা তাঁকে লক্ষ্য করে গুলি ছোড়েন। তাঁর ডান কাঁধে গুলি লেগেছে। প্রথমে তাঁকে হালুয়াঘাট উপজেলা স্বাস্থ্য কমপ্লেক্সে প্রাথমিক চিকিৎসা দেওয়া হয়। হালুয়াঘাট থানার ভারপ্রাপ্ত কর্মকর্তা জালাল উদ্দিন যুবকের ভাষ্যের কথা জানান। তবে বিজিবির পক্ষ থেকে বলা হয়, তিনি শূন্যরেখা অতিক্রম করে ভারতের অভ্যন্তরে প্রায় চার থেকে পাঁচ শ গজ ভেতরে প্রবেশ করেছিলেন এবং চোরাচালানের পণ্যের বাহক হিসেবে কাজ করতেন বলে তাদের কাছে তথ্য রয়েছে।",
+        "details_en": "Police and local sources stated that a cow ran from Harez Ali's cattle shed near the Indian border. When he went near the border to bring back the cow, BSF members opened fire targeting him. He sustained a bullet injury on his right shoulder. Initially, he was given first aid at the Haluaghat Upazila Health Complex. Haluaghat police station officer-in-charge Jalal Uddin mentioned the youth's account. However, the BGB stated that he crossed the zero line and entered about four to five hundred yards inside India, and they have information that he worked as a carrier of smuggled goods.",
+        "hook_bn": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 2,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T15:02:49.436568+00:00"
-      }
-    },
-    {
-      "story_id": "4db54807-4fce-5c82-9ae3-db3ae254503b",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#AwamiLeague",
-        "#Narsingdi",
-        "#Monohardi"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Narsingdi%20cocktail%20blasts.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-01T13:50:30+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.6459,
-      "sources": [
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/5-injured-crude-bomb-blast-during-awami-league-procession-narsingdi-4337791",
-          "title": "5 injured in crude bomb blast during Awami League procession in Narsingdi",
-          "snippet": "5 injured in crude bomb blast during Awami League procession in Narsingdi"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1185894",
-          "title": "আওয়ামী লীগের মিছিলে হাতবোমা বিস্ফোরণে দুজন নিহত",
-          "snippet": "আওয়ামী লীগের মিছিলে হাতবোমা বিস্ফোরণে দুজন নিহত"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নরসিংদীর মনোহরদীতে হাতবোমা বিস্ফোরণে দুজন নিহত ও পাঁচজন আহত হয়েছেন।",
-        "title_en": "Two killed and five injured in crude bomb blasts in Narsingdi.",
-        "summary_bn": "নরসিংদীর মনোহরদীতে নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে বহন করা হাতবোমা বিস্ফোরণে দুজন নিহত ও পাঁচজন আহত হয়েছেন।",
-        "summary_en": "Two people were killed and five others injured in crude bomb explosions during an Awami League procession in Monohardi, Narsingdi.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T13:50:30+00:00",
-        "lead_bn": "নরসিংদীর মনোহরদীতে নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে বহন করা হাতবোমা বিস্ফোরণে দুজন নিহত ও পাঁচজন আহত হয়েছেন।",
-        "lead_en": "Two people were killed and five others injured in crude bomb explosions during an Awami League procession in Monohardi, Narsingdi.",
-        "bullets_bn": [
-          "মািশাকান্দী এলাকার মনোহরদী-হাতিরদিয়া বাইপাস সড়কে দুপুর দুইটার দিকে বিস্ফোরণগুলো ঘটে।",
-          "পুলিশ ও স্থানীয় সূত্রে জানা যায়, দেড়শতাধিক কর্মী মিছিলে অংশ নিয়ে তিনটি হাতবোমা বিস্ফোরণ ঘটায়।",
-          "মনোহরদী থানা পুলিশ ঘটনাস্থলে পৌঁছালে তাদের লক্ষ্য করেও হাতবোমা ছোড়া হয়।"
-        ],
-        "bullets_en": [
-          "The explosions occurred around 2:00pm on the Monohardi-Hatirdia bypass road in the Maishakandi area.",
-          "Police and locals reported that over 150 activists gathered and detonated three crude bombs.",
-          "When Monohardi police arrived at the scene, crude bombs were also hurled at them."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ঘটনার সময় প্রোটেস্টারদের বহনকারী একটি ব্যাটারিচালিত অটোরিকশার ভেতরে রাখা হাতবোমাগুলো বিস্ফোরিত হয়। আহত ব্যক্তিদের মধ্যে আমিন মোল্লা মনোহরদী উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসাধীন আছেন এবং চারজনকে গাজীপুরের কাপাসিয়া উপজেলা স্বাস্থ্য কমপ্লেক্সে পাঠানো হয়। গুরুতর আহত অবস্থায় ফাহিম নামের একজনকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়। তবে জিউ নিউজ ২৪-এর তথ্য অনুযায়ী নিহত দুজনের তাৎক্ষণিক নাম-পরিচয় জানা যায়নি।",
-        "details_en": "The crude bombs allegedly kept inside a battery-run auto-rickshaw carrying some of the protesters exploded, injuring five people. Amin Molla is receiving treatment at Monohardi Upazila Health Complex, while four others were taken to Kapasia Upazila Health Complex in Gazipur. Fahim, in critical condition, was referred to Dhaka Medical College Hospital. Jago News 24 reported that the identities of the two deceased were not immediately known.",
-        "hook_bn": "মনোহরদীতে বোমা বিস্ফোরণে নিহত দুই",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T15:02:49.436568+00:00"
-      }
-    },
-    {
-      "story_id": "2246df0b-9cee-596a-8f1a-4e1bf97d48e2",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-07%2Fepewzf54%2FUntitled-1.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-01T13:28:07+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.75,
-      "rank_score": 3.0201,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/edtw97u0x5",
-          "title": "বাংলাদেশের মুক্তিযুদ্ধে ভারতের অবদান নথিভুক্ত ইতিহাস: স্পিকারের বক্তব্য নিয়ে প্রশ্নে জয়সোয়াল",
-          "snippet": "বাংলাদেশের মুক্তিযুদ্ধে ভারতের অবদান নথিভুক্ত ইতিহাস: স্পিকারের বক্তব্য নিয়ে প্রশ্নে জয়সোয়াল"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/politics/post-1228237/",
-          "title": "মুক্তিযুদ্ধে সমর্থন ব্যক্তিগত মতামতের বিষয় নয়, নথিভুক্ত ইতিহাস: ভারত",
-          "snippet": "মুক্তিযুদ্ধে সমর্থন ব্যক্তিগত মতামতের বিষয় নয়, নথিভুক্ত ইতিহাস: ভারত"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মুক্তিযুদ্ধে ভারতের অবদান নথিভুক্ত ইতিহাস, মন্তব্য রণধীর জয়সোয়ালের",
-        "title_en": "Indian support in Bangladesh liberation war is documented history, says Jaiswal",
-        "summary_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল বলেছেন, বাংলাদেশের মুক্তিযুদ্ধে ভারত যা করেছে তা নথিভুক্ত ইতিহাস এবং তা শত চেষ্টা করেও মোছা যাবে না।",
-        "summary_en": "Indian External Affairs Ministry spokesperson Randhir Jaiswal said that what India did during Bangladesh liberation war is documented history.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T13:28:07+00:00",
-        "lead_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল বলেছেন, বাংলাদেশের মুক্তিযুদ্ধে ভারত যা করেছে তা নথিভুক্ত ইতিহাস এবং তা শত চেষ্টা করেও মোছা যাবে না।",
-        "lead_en": "Indian External Affairs Ministry spokesperson Randhir Jaiswal said that what India did during Bangladesh liberation war is documented history.",
-        "bullets_bn": [
-          "জাতীয় সংসদের স্পিকার হাফিজ উদ্দিন আহমদের সাম্প্রতিক মন্তব্যের জবাবে ভারতের পররাষ্ট্র মন্ত্রণালয় এই অবস্থান তুলে ধরে।",
-          "রণধীর জয়সোয়াল জানান, অপারেশন সার্চলাইটের সময় ২৫ মার্চ জনগণের ওপর অত্যাচারের ঐতিহাসিক বাস্তবতা চুনকাম করে মোছা যাবে না।",
-          "গঙ্গা পানিচুক্তির নবায়নের বিষয়ে যৌথ নদী কমিশন সিদ্ধান্ত নেবে বলে জানান ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র।"
-        ],
-        "bullets_en": [
-          "The Indian External Affairs Ministry stated its position in response to recent remarks by National Parliament Speaker Hafiz Uddin Ahmad.",
-          "Randhir Jaiswal stated that the historical reality of atrocities on March 25 during Operation Searchlight cannot be erased by whitewashing.",
-          "The Indian ministry spokesperson stated that the Joint Rivers Commission will decide on the renewal of the Ganges water treaty."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "জাতীয় সংসদের স্পিকার হাফিজ উদ্দিন আহমদ সম্প্রতি পাকিস্তান সফরে গিয়ে মুক্তিযুদ্ধ চলাকালে ভারতের ভূমিকা নিয়ে মন্তব্য করেন। তিনি ভারতকে মুসলিমবিরোধী আখ্যা দিয়ে বলেন, ভারতের লক্ষ্য ছিল পাকিস্তানকে দুর্বল করা। ঢাকায় ফেরার পর তিনি ভারতের প্রতি কৃতজ্ঞতা প্রকাশ করলেও জানান যে মানবতাবোধে অনুপ্রাণিত হয়ে ভারত বাংলাদেশকে সমর্থন করেনি। এছাড়া ব্রিফিংয়ে শেখ হাসিনার স্বদেশ প্রত্যাবর্তন এবং গঙ্গা চুক্তি নিয়ে ভারতের অবস্থানের বিষয়েও প্রশ্ন করা হয়।",
-        "details_en": "National Parliament Speaker Hafiz Uddin Ahmad recently visited Pakistan and made remarks regarding India's role during the liberation war, calling India anti-Muslim and stating India's goal was to weaken Pakistan. After returning to Dhaka, he expressed gratitude to India while stating India did not support Bangladesh out of humanism. During the briefing, questions were also raised about Sheikh Hasina's potential return and India's stance on the Ganges treaty.",
-        "hook_bn": "'নথিভুক্ত ইতিহাস মোছা যাবে না'",
-        "kicker_bn": "ভারতের প্রতিক্রিয়া",
-        "share_value": false,
-        "question_bn": "মুক্তিযুদ্ধে ভারতের ভূমিকা নিয়ে দুই দেশের সম্পর্কের এই টানাপোড়েনকে আপনি কীভাবে দেখেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T15:02:49.436568+00:00"
-      }
-    },
-    {
-      "story_id": "53a9cfe4-c6f4-52e5-bdf7-d7512d489a19",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Mauritania",
-        "#Senegal",
-        "#Spain"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b0ecdc6a664-1796132294.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-01T13:41:44+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3138,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
-          "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
-          "snippet": "More than 100 killed after boat carrying migrants capsizes off Mauritania"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1185893",
-          "title": "ইউরোপে যাওয়ার পথে নৌকাডুবি, শতাধিক অভিবাসনপ্রত্যাশী নিহত",
-          "snippet": "ইউরোপে যাওয়ার পথে নৌকাডুবি, শতাধিক অভিবাসনপ্রত্যাশী নিহত"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/foreign/europe/984556/%E0%A6%AE%E0%A7%8C%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%89%E0%A6%AA%E0%A6%95%E0%A7%82%E0%A6%B2%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B6%E0%A7%80-%E0%A6%A8%E0%A7%8C%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-          "title": "মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশী নৌকাডুবি, নিহত ১০০",
-          "snippet": "মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশী নৌকাডুবি, নিহত ১০০"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মৌরিতানিয়া উপকূলে নৌকাডুবিতে শতাধিক অভিবাসনপ্রত্যাশীর মৃত্যু",
-        "title_en": "More than 100 migrants die in boat capsizing off Mauritania",
-        "summary_bn": "পশ্চিম আফ্রিকা থেকে ইউরোপে যাওয়ার পথে মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশীদের বহনকারী একটি নৌকা ডুবে শতাধিক মানুষ নিহত হয়েছেন।",
-        "summary_en": "More than 100 people died after a boat carrying migrants capsized off the coast of Mauritania.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T13:41:44+00:00",
-        "lead_bn": "পশ্চিম আফ্রিকা থেকে ইউরোপে যাওয়ার পথে মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশীদের বহনকারী একটি নৌকা ডুবে শতাধিক মানুষ নিহত হয়েছেন।",
-        "lead_en": "More than 100 people died after a boat carrying migrants capsized off the coast of Mauritania.",
-        "bullets_bn": [
-          "নৌকাটিতে প্রায় ৩০০ জন আরোহী ছিলেন বলে জানিয়েছেন বার্গনির মেয়র জিব্রিল ফায়ে।",
-          "সেনেগালের ডাকার অঞ্চলের মৎস্য শহর বার্গনি থেকে স্পেনের উদ্দেশ্যে যাত্রা করেছিল নৌকাটি।",
-          "স্পেনের স্বরাষ্ট্রমন্ত্রীর পরিসংখ্যান অনুযায়ী, চলতি বছরের জানুয়ারি থেকে ১৫ নভেম্বর পর্যন্ত ২৪ হাজার ৩৬৪ জন অভিবাসী স্পেনের ক্যানারি দ্বীপপুঞ্জে পৌঁছেছেন।"
-        ],
-        "bullets_en": [
-          "About 300 people were on board the boat, according to Djibril Faye, the mayor of Bargny.",
-          "The boat departed from Bargny, a fishing town in Senegal’s Dakar region, and was headed toward Spain.",
-          "A total of 24,364 migrants reached Spain’s Canary Islands between January 1 and November 15, according to the Spanish Interior Ministry."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সেনেগালে অর্থনৈতিক সংকট, উচ্চ যুব বেকারত্ব এবং মাছের সরবরাহ হ্রাসের কারণে সাম্প্রতিক মাসগুলোতে দেশ ছেড়ে যাওয়ার হার বেড়েছে। সেনেগালের প্রেসিডেন্ট বাসিরু দিওমায়ে ফায়ে এই যাত্রার আয়োজক পাচারকারীদের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়ার হুমকি দিয়েছেন। এর আগে নভেম্বরের শুরুতে উত্তর-পশ্চিম সেনেগাল উপকূলে স্পেনের দিকে যাওয়া একটি নৌকা ডুবে অন্তত ৩৪ জন মারা গিয়েছিলেন। জাতিসংঘের শরণার্থী সংস্থার তথ্য অনুযায়ী, নভেম্বরের প্রথম ১২ দিনেই ক্যানারি দ্বীপপুঞ্জে আট হাজার ২০০ জনের বেশি অভিবাসী পৌঁছেছেন।",
-        "details_en": "Departures from Senegal have surged in recent months as the country faces an economic crisis, high youth unemployment and dwindling fishing stocks. Senegal’s President Bassirou Diomaye Faye threatened to crack down on smugglers organising the crossings. Earlier in November, at least 34 people died in a similar incident when a boat sank off northwestern Senegal. More than 8,200 migrants arrived in the Canary Islands in the first 12 days of November, according to the United Nations refugee agency.",
-        "hook_bn": "মৌরিতানিয়া উপকূলে নৌকাডুবি, শতাধিক নিহত",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T15:02:49.436568+00:00"
+        "checked_at": "2026-12-01T16:01:49.221945+00:00"
       }
     }
   ]
