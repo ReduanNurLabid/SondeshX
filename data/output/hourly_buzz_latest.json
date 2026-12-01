@@ -1,286 +1,150 @@
 {
-  "updated_at": "2026-12-01T04:00:49.645727",
-  "total_stories": 4,
+  "updated_at": "2026-12-01T05:00:47.799381",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "60b73b80-c1e4-5ece-904f-2eb3cef12f42",
-      "primary_category": "governance_law",
+      "story_id": "d55f219e-fe81-5115-8965-40de31963b41",
+      "primary_category": "society_education",
       "interest_categories": [
+        "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#Brahmanbaria",
+        "#RoadAccident",
+        "#Suhilpur"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Fnt2iw3k4%2Fkushtiadh057220261130kushtia-police-1.jpg?rect=0%2C53%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1713623311317-d3c43a4be4cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8a2lsbGVkJTIwY2FyJTIwdHJ1Y2slMjBjb2xsaXNpb24lMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NjEwMTM0OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-01T03:18:56+00:00",
+      "published_at": "2026-12-01T03:42:44+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.0461,
+      "importance_score": 6.75,
+      "rank_score": 4.2202,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/0vomj4onhb",
-          "title": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগের আটক নেতাকে থানায় নিতে স্থানীয়দের বাধা, হাত নেড়ে ফিরলেন বাড়ি",
-          "snippet": "কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগের আটক নেতাকে থানায় নিতে স্থানীয়দের বাধা, হাত নেড়ে ফিরলেন বাড়ি"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/accidents/426245/four-killed-in-car-truck-collision-in-brahmanbaria",
+          "title": "Four killed in car-truck collision in Brahmanbaria",
+          "snippet": "Four killed in car-truck collision in Brahmanbaria"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1185586",
-          "title": "স্বেচ্ছাসেবক লীগ নেতাকে ছিনিয়ে নেওয়ায় বিএনপির ৩ নেতা বহিষ্কার",
-          "snippet": "স্বেচ্ছাসেবক লীগ নেতাকে ছিনিয়ে নেওয়ায় বিএনপির ৩ নেতা বহিষ্কার"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/4-driving-trainees-killed-head-collision-between-truck-and-private-car-brahmanbaria",
+          "title": "4 driving trainees killed in head-on collision between truck, car in Brahmanbaria",
+          "snippet": "4 driving trainees killed in head-on collision between truck, car in Brahmanbaria"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1227872/",
+          "title": "ব্রাহ্মণবাড়িয়ায় ট্রাকচাপায় প্রাইভেটকারের ৪ যাত্রী নিহত",
+          "snippet": "ব্রাহ্মণবাড়িয়ায় ট্রাকচাপায় প্রাইভেটকারের ৪ যাত্রী নিহত"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823834/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%AD%E0%A6%BF%E0%A6%82-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F",
+          "title": "ব্রাহ্মণবাড়িয়ায় ড্রাইভিং প্রশিক্ষণের সময় ট্রাক-প্রাইভেটকার সংঘর্ষে নিহত ৪",
+          "snippet": "ব্রাহ্মণবাড়িয়ায় ড্রাইভিং প্রশিক্ষণের সময় ট্রাক-প্রাইভেটকার সংঘর্ষে নিহত ৪"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কুষ্টিয়ায় পুলিশের কাছ থেকে স্বেচ্ছাসেবক লীগ নেতাকে விடுাল স্থানীয়রা",
-        "title_en": "Locals free Sramik League leader from police custody in Kushtia",
-        "summary_bn": "কুষ্টিয়ায় বাধার মুখে কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগের এক নেতাকে ছেড়ে দিয়েছে পুলিশ।",
-        "summary_en": "Police released a banned Sramik League leader in Kushtia following resistance from locals.",
+        "title_bn": "ব্রাহ্মণবাড়িয়ায় ট্রাক-প্রাইভেটকার সংঘর্ষে চার জন নিহত",
+        "title_en": "Four killed in car-truck collision in Brahmanbaria",
+        "summary_bn": "ব্রাহ্মণবাড়িয়ায় বালুবোঝাই ট্রাক ও প্রাইভেটকারের মুখোমুখি সংঘর্ষে চার জন নিহত হয়েছেন।",
+        "summary_en": "Four people were killed in a head-on collision between a private car and a sand-laden truck in Brahmanbaria.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T03:18:56+00:00",
-        "lead_bn": "কুষ্টিয়ায় বাধার মুখে কার্যক্রম নিষিদ্ধ স্বেচ্ছাসেবক লীগের এক নেতাকে ছেড়ে দিয়েছে পুলিশ।",
-        "lead_en": "Police released a banned Sramik League leader in Kushtia following resistance from locals.",
+        "published_at": "2026-12-01T03:42:44+00:00",
+        "lead_bn": "ব্রাহ্মণবাড়িয়ায় বালুবোঝাই ট্রাক ও প্রাইভেটকারের মুখোমুখি সংঘর্ষে চার জন নিহত হয়েছেন।",
+        "lead_en": "Four people were killed in a head-on collision between a private car and a sand-laden truck in Brahmanbaria.",
         "bullets_bn": [
-          "পুলিশ খাজানগর এলাকা থেকে আনিসুল হককে আটক করে গাড়িতে তুলেছিল।",
-          "চালকলের শ্রমিকসহ শতাধিক মানুষ পুলিশের গাড়ি আটকে স্লোগান দেন।",
-          "পুলিশের ভারপ্রাপ্ত কর্মকর্তা ঘটনাস্থলে গিয়ে আনিসুলকে গাড়ি থেকে নামিয়ে দেন।"
+          "দুর্ঘটনাটি ঘটে ১ ডিসেম্বর সকাল সাড়ে সাতটার দিকে কুমিল্লা-সিলেট আঞ্চলিক মহাসড়কের সুহিলপুর এলাকায়।",
+          "দুর্ঘটনার সময় প্রাইভেটকারটিতে ড্রাইভিং প্রশিক্ষণ চলছিল বলে পুলিশ ও স্থানীয় সূত্রে জানা গেছে।",
+          "এ ঘটনায় আরও একজন আহত হয়েছেন এবং নিহতদের মধ্যে একজনের নাম সাইফুল।"
         ],
         "bullets_en": [
-          "Police detained Anisul Hoque from the Khajanagar area and put him in a vehicle.",
-          "Over a hundred people, including rice mill workers, blocked the police vehicle and chanted slogans.",
-          "The officer-in-charge went to the spot and made Anisul get down from the vehicle."
+          "The accident occurred at around 7:30am on the Comilla-Sylhet regional highway in the Suhilpur area.",
+          "Police and local sources stated that driving training was taking place inside the private car during the collision.",
+          "Another person was injured in the incident, and one of the deceased was identified as Saiful."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "পুলিশের গাড়ি আটকে নেতাকে ছাড়াল স্থানীয়রা",
+        "details_bn": "পুলিশ ও স্থানীয় সূত্রে জানা যায়, সকালে চার জন আরোহী নিয়ে ঘাটুরা থেকে সুহিলপুরের দিকে যাচ্ছিল প্রাইভেটকারটি। এই সময় বিপরীত দিক থেকে আসা বালুবোঝাই ট্রাকের সঙ্গে মুখোমুখি সংঘর্ষ হয়। খাঁটিহাতা হাইওয়ে থানার অফিসার ইনচার্জ গণমাধ্যমকে দুর্ঘটনা ও হতাহতের বিষয়টি নিশ্চিত করেছেন।",
+        "details_en": "According to police and local sources, the private car was travelling from Ghatua with four occupants towards Suhilpur when the head-on collision occurred with the sand-laden truck coming from the opposite direction. The officer-in-charge of Khatihata highway police station confirmed the accident and casualties to the media.",
+        "hook_bn": "ব্রাহ্মণবাড়িয়ায় ট্রাক-প্রাইভেটকার সংঘর্ষে নিহত ৪",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
+      "desk_importance": 6.0,
+      "outlet_count": 5,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T04:01:43.463362+00:00"
+        "checked_at": "2026-12-01T05:02:47.673292+00:00"
       }
     },
     {
-      "story_id": "529a6e78-d7f8-5a98-9f4c-cb01bb3e0540",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#RooppurNuclearPowerPlant",
-        "#BangladeshAtomicEnergyCommission",
-        "#Pabna"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/23/rooppur_1.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-01T02:45:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.884,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/energy/rooppur-n-plant-secures-two-years-fuel-supply-both-units-1619296",
-          "title": "Rooppur receives final uranium shipment, secures 2 years' fuel for both units",
-          "snippet": "Rooppur receives final uranium shipment, secures 2 years' fuel for both units"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/f4hz6ctie5",
-          "title": "রূপপুর বিদ্যুৎকেন্দ্রে এল শেষ চালান, মজুত দুই বছরের পারমাণবিক জ্বালানি",
-          "snippet": "রূপপুর বিদ্যুৎকেন্দ্রে এল শেষ চালান, মজুত দুই বছরের পারমাণবিক জ্বালানি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রূপপুর বিদ্যুৎকেন্দ্রে এল শেষ চালান, মজুত দুই বছরের জ্বালানি",
-        "title_en": "Rooppur receives final uranium shipment, securing two years of fuel",
-        "summary_bn": "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের জন্য দশম ও শেষ ইউরেনিয়াম জ্বালানি চালান পাবনার প্রকল্প সাইটে পৌঁছেছে।",
-        "summary_en": "The tenth and final uranium fuel shipment for the Rooppur Nuclear Power Plant has reached the project site in Pabna.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T02:45:00+00:00",
-        "lead_bn": "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের জন্য দশম ও শেষ ইউরেনিয়াম জ্বালানি চালান পাবনার প্রকল্প সাইটে পৌঁছেছে।",
-        "lead_en": "The tenth and final uranium fuel shipment for the Rooppur Nuclear Power Plant has reached the project site in Pabna.",
-        "bullets_bn": [
-          "এই চালানের মাধ্যমে রূপপুরের উভয় ইউনিটের আগামী দুই বছরের জন্য প্রয়োজনীয় জ্বালানি নিশ্চিত করা হয়েছে।",
-          "বাংলাদেশ পরমাণু শক্তি কমিশন জানিয়েছে, এই চালানের মধ্য দিয়ে প্রথম ও দ্বিতীয় ইউনিটের প্রাথমিক জ্বালানি আমদানি সম্পন্ন হলো।",
-          "প্রকল্প সাইটে পৌঁছানো জ্বালানি চালিত ট্রাকগুলো কঠোর নিরাপত্তার আওতায় ছিল এবং আইনশৃঙ্খলা বাহিনী এই অপারেশন পরিচালনা করেছে।"
-        ],
-        "bullets_en": [
-          "This shipment secures the required fuel for both units of Rooppur for the next two years.",
-          "The Bangladesh Atomic Energy Commission stated that this consignment completes planned imports for initial loading and refuelling.",
-          "Fuel-laden trucks reached the project site under strict security arrangements coordinated by law enforcement agencies."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বাংলাদেশ পরমাণু শক্তি কমিশনের প্রেস বিজ্ঞপ্তিতে জানানো হয়, ইউনিট-২ এর প্রাথমিক লোডিংয়ের জন্য মোট ১৬৪টি এবং ইউনিট-১ এর প্রথম রিফুয়েলিংয়ের জন্য ৪৮টি অ্যাসেম্বলি আট ও দুই চালানে আনা হয়েছে। সব মিলিয়ে ১০টি চালানে এই জ্বালানি আনা হয়। বর্তমানে ইউনিট-১ পরীক্ষামূলক বিদ্যুৎ উৎপাদন চালিয়ে যাচ্ছে এবং জাতীয় গ্রিডে বিদ্যুৎ সরবরাহ করছে।",
-        "details_en": "According to a press release by the Bangladesh Atomic Energy Commission, a total of 164 assemblies for Unit 2 arrived in eight shipments while 48 assemblies for Unit 1 came in two shipments, completing 10 planned shipments. Meanwhile, Unit 1 continues trial power generation and supplies electricity to the national grid.",
-        "hook_bn": "রূপপুর কেন্দ্রে এল শেষ জ্বালানি চালান",
-        "kicker_bn": "পরমাণু জ্বালানি",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T04:01:43.463362+00:00"
-      }
-    },
-    {
-      "story_id": "1673206e-a511-5b8f-9828-8b24d7a1cf19",
+      "story_id": "41afac0f-199b-5868-8972-ef673fca94ae",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#BoardOfPeace",
-        "#Gaza",
-        "#DonaldTrump",
-        "#TonyBlair"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/6t8l91/article71501287.ece/alternates/LANDSCAPE_1200/2026-09-23T160224Z_97190875_RC2YONACXCH3_RTRMADP_3_USA-TRUMP-BOARD-OF-PEACE.JPG",
+      "image_url": "https://images.unsplash.com/photo-1533797387460-5bb8e7985b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aXNyYWVsJTIwYXBwbGllcyUyMGRlYXRoJTIwcGVuYWx0eSUyMGRpcGxvbWFjeXxlbnwxfDB8fHwxNzk2MTAxMzU0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-01T02:48:54+00:00",
+      "published_at": "2026-12-01T04:49:39+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3317,
+      "importance_score": 6.0,
+      "rank_score": 3.5564,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/trumps-board-of-peace-proposes-245-billion-blueprint-to-begin-gaza-reconstruction/article71501269.ece",
-          "title": "Trump's Board of Peace proposes $2.45 billion blueprint to begin Gaza reconstruction",
-          "snippet": "Trump's Board of Peace proposes $2.45 billion blueprint to begin Gaza reconstruction"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/middle-east/i3eikpdxgq",
-          "title": "গাজা শান্তি পরিকল্পনা: বোর্ড অব পিসের কর্মকর্তাদের সঙ্গে ট্রাম্পের বৈঠক",
-          "snippet": "গাজা শান্তি পরিকল্পনা: বোর্ড অব পিসের কর্মকর্তাদের সঙ্গে ট্রাম্পের বৈঠক"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823840/%E0%A6%AB%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%9B%E0%A7%87",
+          "title": "ফিলিস্তিনি বন্দীদের মৃত্যুদণ্ড দেওয়া শুরু করেছে ইসরায়েল",
+          "snippet": "ফিলিস্তিনি বন্দীদের মৃত্যুদণ্ড দেওয়া শুরু করেছে ইসরায়েল"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বোর্ড অব পিসের ২.৪৫ বিলিয়ন ডলারের গাজা পুনর্গঠন পরিকল্পনা প্রস্তাব",
-        "title_en": "Board of Peace proposes $2.45 billion Gaza reconstruction plan",
-        "summary_bn": "যুক্তরাষ্ট্র সমর্থিত বোর্ড অব পিস গাজায় পুনর্গঠন ও শাসনব্যবস্থা শুরুর জন্য ছয় মাসের ২.৪৫ বিলিয়ন ডলারের পরিকল্পনা প্রস্তাব করেছে।",
-        "summary_en": "The U.S.-backed Board of Peace is proposing a six-month, $2.45 billion plan to begin reconstruction and governance in Gaza.",
+        "title_bn": "ইসরায়েল ফিলিস্তিনি বন্দীর মৃত্যুদণ্ডের আবেদন করেছে",
+        "title_en": "Israel applies for the death penalty of a Palestinian prisoner",
+        "summary_bn": "ইসরায়েলের সামরিক প্রসিকিউশন গত মে মাসে মৃত্যুদণ্ড বিল পাসের পর প্রথমবারের মতো কোনো ফিলিস্তিনি বন্দীর মৃত্যুদণ্ডের আবেদন করেছে।",
+        "summary_en": "Israel's military prosecution has applied for the death penalty of a Palestinian prisoner for the first time since the death penalty bill was passed in May.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T02:48:54+00:00",
-        "lead_bn": "যুক্তরাষ্ট্র সমর্থিত বোর্ড অব পিস গাজায় পুনর্গঠন ও শাসনব্যবস্থা শুরুর জন্য ছয় মাসের ২.৪৫ বিলিয়ন ডলারের পরিকল্পনা প্রস্তাব করেছে।",
-        "lead_en": "The U.S.-backed Board of Peace is proposing a six-month, $2.45 billion plan to begin reconstruction and governance in Gaza.",
+        "published_at": "2026-12-01T04:49:39+00:00",
+        "lead_bn": "ইসরায়েলের সামরিক প্রসিকিউশন গত মে মাসে মৃত্যুদণ্ড বিল পাসের পর প্রথমবারের মতো কোনো ফিলিস্তিনি বন্দীর মৃত্যুদণ্ডের আবেদন করেছে।",
+        "lead_en": "Israel's military prosecution has applied for the death penalty of a Palestinian prisoner for the first time since the death penalty bill was passed in May.",
         "bullets_bn": [
-          "নিউইয়র্কে জাতিসংঘের সাধারণ পরিষদের সাইডলাইনে বোর্ডের সভায় ৬৬টি প্রকল্পের এই ব্লুপ্রিন্ট উন্মোচন করা হয়।",
-          "পূর্ণ পুনর্গঠনে মাঝারি মেয়াদে প্রায় ৩৫.২ বিলিয়ন এবং পরবর্তী ১০ বছরে ৭১.৪ বিলিয়ন ডলার খরচ হবে বলে বোর্ড জানিয়েছে।",
-          "এই প্রস্তাবের লক্ষ্য প্রধানত সম্ভাব্য দাতারা, যারা যুদ্ধবিধ্বস্ত অঞ্চলের পুনর্গঠনের ব্যয় বহন করবেন।"
+          "মৃত্যুদণ্ডের মুখোমুখি হওয়া ওই ফিলিস্তিনির নাম কাদরি সামারা।",
+          "গত সেপ্টেম্বরে আলেই ঘটনার সঙ্গে তিনি জড়িত ছিলেন।",
+          "অধিকৃত পশ্চিম তীরে প্রাণঘাতী সন্ত্রাসী কর্মকাণ্ডে দোষী সাব্যস্ত কেবল ফিলিস্তিনিদের মৃত্যুদণ্ড দেওয়ার সুযোগ তৈরি হয়েছে।"
         ],
         "bullets_en": [
-          "The governors unveiled a 66-project blueprint at a meeting of the group's board in New York on the sidelines of the UN General Assembly.",
-          "The board noted that full reconstruction will cost roughly $35.2 billion over the medium term and another $71.4 billion in the next 10 years.",
-          "The proposal is largely aimed at potential donors who will be asked to foot the bill for reconstruction of the war-devastated territory."
+          "The Palestinian facing the death penalty is named Kadri Samara.",
+          "He was involved in the incident at Alei last September.",
+          "The application creates an opportunity to sentence only Palestinians convicted of lethal terrorist acts in the occupied West Bank to death."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "গাজা পুনর্গঠনে আড়াই বিলিয়ন ডলারের প্রস্তাব",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T04:01:43.463362+00:00"
-      }
-    },
-    {
-      "story_id": "8f21ce26-e3e7-5762-8174-0f641a45a407",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMHRha2VuJTIwaW5pdGlhdGl2ZSUyMGJ1aWxkJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk2MDk3NzAzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-01T03:52:58+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5712,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1185594",
-          "title": "পদ্মা-যমুনায় আরও ২টি সেতু নির্মাণের উদ্যোগ",
-          "snippet": "পদ্মা-যমুনায় আরও ২টি সেতু নির্মাণের উদ্যোগ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "পদ্মা ও যমুনা নদীর ওপর আরও দুটি সেতু নির্মাণের উদ্যোগ নিয়েছে সরকার।",
-        "title_en": "The government has taken the initiative to build two more bridges over the Padma and Jamuna rivers.",
-        "summary_bn": "পদ্মা ও যমুনা নদীর ওপর আরও দুটি সেতু নির্মাণের উদ্যোগ গ্রহণ করেছে সরকার।",
-        "summary_en": "The government has taken the initiative to construct two more bridges over the Padma and Jamuna rivers.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T03:52:58+00:00",
-        "lead_bn": "পদ্মা ও যমুনা নদীর ওপর আরও দুটি সেতু নির্মাণের উদ্যোগ গ্রহণ করেছে সরকার।",
-        "lead_en": "The government has taken the initiative to construct two more bridges over the Padma and Jamuna rivers.",
-        "bullets_bn": [
-          "পদ্মা নদীর ওপর সেতু নির্মাণের উদ্যোগ নেওয়া হয়েছে।",
-          "যমুনা নদীর ওপর সেতু নির্মাণের উদ্যোগ নেওয়া হয়েছে।",
-          "সরকার এই দুটি সেতু নির্মাণের পদক্ষেপ নিয়েছে।"
-        ],
-        "bullets_en": [
-          "An initiative has been taken to build a bridge over the Padma River.",
-          "An initiative has been taken to build a bridge over the Jamuna River.",
-          "The government has taken steps to construct these two bridges."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "পদ্মা ও যমুনায় আরও দুটি সেতু",
-        "kicker_bn": "নতুন উদ্যোগ",
+        "details_bn": "গত মে মাসে ইসরায়েলে মৃত্যুদণ্ড বিল পাস হয়। এর পর প্রথমবারের মতো সামরিক প্রসিকিউশনের পক্ষ থেকে এই আবেদন জানানো হয়, যার মাধ্যমে অধিকৃত পশ্চিম তীরে প্রাণঘাতী সন্ত্রাসী কর্মকাণ্ডে দোষী সাব্যস্ত ফিলিস্তিনিদের মৃত্যুদণ্ড দেওয়ার সুযোগ তৈরি হয়েছে। কাদরি সামারা গত সেপ্টেম্বরে আলেই ঘটনার সঙ্গে যুক্ত ছিলেন।",
+        "details_en": "The death penalty bill was passed in Israel last May. Following this, the military prosecution submitted the application for the first time, creating the opportunity to sentence Palestinians convicted of lethal terrorist acts in the occupied West Bank to death. Kadri Samara was involved in the Alei incident last September.",
+        "hook_bn": "ফিলিস্তিনি বন্দীর মৃত্যুদণ্ডের আবেদন করল ইসরায়েল",
+        "kicker_bn": "রায় ঘোষণা",
         "share_value": false,
         "question_bn": null
       },
@@ -290,7 +154,80 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T04:01:43.463362+00:00"
+        "checked_at": "2026-12-01T05:02:47.673292+00:00"
+      }
+    },
+    {
+      "story_id": "7775dbb0-1498-5f14-9f91-09cc74e6c449",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "international",
+      "tags": [
+        "#Anthropic",
+        "#Cybersecurity"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1781643431772-dc4ef4bbb8cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y29tcGFueSUyMGFudGhyb3BpYyUyMHVuY292ZXJzJTIwY3liZXJzZWN1cml0eSUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5NjEwMTM2N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-01T04:15:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.8903,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-rdf",
+          "title": "Anthropic's models uncover potential cybersecurity weakness",
+          "snippet": "Anthropic's models uncover potential cybersecurity weakness"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+          "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+          "snippet": "Anthropic unveils method to theoretically break post-quantum encryption"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কৃত্রিম বুদ্ধিমত্তা প্রতিষ্ঠান অ্যানথ্রপিক সাইবার নিরাপত্তার দুর্বলতা খুঁজে পেয়েছে।",
+        "title_en": "AI company Anthropic uncovers cybersecurity weakness and encryption vulnerability.",
+        "summary_bn": "কৃত্রিম বুদ্ধিমত্তা প্রতিষ্ঠান অ্যানথ্রপিক সাইবার নিরাপত্তার একটি সম্ভাব্য দুর্বলতা এবং তাত্ত্বিকভাবে পোস্ট-কোয়ান্টম এনক্রিপশন ভাঙার পদ্ধতি উন্মোচন করেছে।",
+        "summary_en": "AI company Anthropic has uncovered a potential cybersecurity weakness and unveiled a method to theoretically break post-quantum encryption.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T04:15:00+00:00",
+        "lead_bn": "কৃত্রিম বুদ্ধিমত্তা প্রতিষ্ঠান অ্যানথ্রপিক সাইবার নিরাপত্তার একটি সম্ভাব্য দুর্বলতা এবং তাত্ত্বিকভাবে পোস্ট-কোয়ান্টম এনক্রিপশন ভাঙার পদ্ধতি উন্মোচন করেছে।",
+        "lead_en": "AI company Anthropic has uncovered a potential cybersecurity weakness and unveiled a method to theoretically break post-quantum encryption.",
+        "bullets_bn": [
+          "এআই কোম্পানি অ্যানথ্রপিক এই আবিষ্কার করেছে।",
+          "বিশেষজ্ঞরা বলছেন এটি বিদ্যমান সিস্টেমে কোনো তাৎক্ষণিক হুমকি সৃষ্টি করে না।",
+          "এআই কোম্পানিটি জানিয়েছে যে তাদের এই আবিষ্কার এনক্রিপ্ট করা তথ্যের নিরাপত্তার জন্য কোনো বাস্তব হুমকি তৈরি করে না।"
+        ],
+        "bullets_en": [
+          "The AI company Anthropic made the discovery.",
+          "Experts say it poses no immediate threat to existing systems.",
+          "The AI company says its discovery poses no practical threat to the security of encrypted information."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "পোস্ট-কোয়ান্টম এনক্রিপশন ভাঙার পদ্ধতি আবিষ্কার",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T05:02:47.673292+00:00"
       }
     }
   ]
