@@ -1,155 +1,447 @@
 {
-  "updated_at": "2026-12-01T06:00:46.678461",
-  "total_stories": 2,
+  "updated_at": "2026-12-01T07:00:49.500944",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "5a06ec87-085c-57d0-b5d8-f44af3bd0c67",
-      "primary_category": "economy_business",
+      "story_id": "9d2fb3d1-6d5b-5ef6-bd9a-4bc2b5368664",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
+        "governance_law",
+        "tech_innovation"
       ],
       "region": "national",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1722871513349-45c61ed6aa5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGVjb25vbXklMjBiYW5nbGFkZXNofGVufDF8MHx8fDE3OTYxMDQ5MzB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Fdyeeum0j%2Fbnp-1.jpeg?rect=0%2C113%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-01T05:56:56+00:00",
+      "published_at": "2026-12-01T06:41:33+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.7427,
+      "importance_score": 8.0,
+      "rank_score": 6.2792,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1185634",
-          "title": "ঢাকায় নিজস্ব কার্গো স্টেশন করতে চায় ডিএইচএল, প্রধানমন্ত্রীর সঙ্গে বৈঠক",
-          "snippet": "ঢাকায় নিজস্ব কার্গো স্টেশন করতে চায় ডিএইচএল, প্রধানমন্ত্রীর সঙ্গে বৈঠক"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/zlpvy4gkvh",
+          "title": "নয়াপল্টনে বিএনপির বিজয় সমাবেশে আসছেন নেতা-কর্মীরা, বক্তব্য দেবেন তারেক রহমান",
+          "snippet": "নয়াপল্টনে বিএনপির বিজয় সমাবেশে আসছেন নেতা-কর্মীরা, বক্তব্য দেবেন তারেক রহমান"
         },
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/502175",
-          "title": "প্রধানমন্ত্রীর সঙ্গে ডিএইচএল সিইওর সাক্ষাৎ",
-          "snippet": "প্রধানমন্ত্রীর সঙ্গে ডিএইচএল সিইওর সাক্ষাৎ"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/bnp-holds-rally-nayapaltan-mark-victory-month-pm-attend-1619486",
+          "title": "BNP supporters assemble in Nayapaltan for rally marking Month of Victory, PM to attend",
+          "snippet": "BNP supporters assemble in Nayapaltan for rally marking Month of Victory, PM to attend"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426254/pm-announces-month-long-programs-marking-55th",
+          "title": "PM announces month-long programs marking 55th Victory Day anniversary",
+          "snippet": "PM announces month-long programs marking 55th Victory Day anniversary"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/politics/post-1227963/",
+          "title": "বিজয় উৎসবের উদ্বোধনী সমাবেশের জন্য প্রস্তুত বিএনপির মঞ্চ",
+          "snippet": "বিজয় উৎসবের উদ্বোধনী সমাবেশের জন্য প্রস্তুত বিএনপির মঞ্চ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "প্রধানমন্ত্রীর সঙ্গে ডিএইচএল সিইওর সাক্ষাৎ",
-        "title_en": "DHL CEO meets with the Prime Minister",
-        "summary_bn": "আন্তর্জাতিক পণ্য পরিবহন ও লজিস্টিকস সেবাদানকারী প্রতিষ্ঠান ডিএইচএল এক্সপ্রেসের প্রধান নির্বাহী কর্মকর্তা জন পিয়ারসন প্রধানমন্ত্রী তারেক রহমানের সঙ্গে সাক্ষাৎ করেছেন।",
-        "summary_en": "John Pearson, CEO of international freight and logistics service provider DHL Express, met with Prime Minister Tarique Rahman.",
+        "title_bn": "নয়াপল্টনে বিএনপির বিজয় সমাবেশে যোগ দিয়েছেন নেতা-কর্মীরা",
+        "title_en": "BNP supporters join Victory Day rally in Nayapaltan",
+        "summary_bn": "রাজধানীর নয়াপল্টনে বিএনপির মাসব্যাপী বিজয় উৎসবের উদ্বোধনী সমাবেশে যোগ দিতে দলটির নেতা-কর্মীরা জড়ো হচ্ছেন।",
+        "summary_en": "BNP leaders and activists have gathered in Nayapaltan, Dhaka, for the opening rally of the party's month-long victory festival.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
+          "governance_law",
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T05:56:56+00:00",
-        "lead_bn": "আন্তর্জাতিক পণ্য পরিবহন ও লজিস্টিকস সেবাদানকারী প্রতিষ্ঠান ডিএইচএল এক্সপ্রেসের প্রধান নির্বাহী কর্মকর্তা জন পিয়ারসন প্রধানমন্ত্রী তারেক রহমানের সঙ্গে সাক্ষাৎ করেছেন।",
-        "lead_en": "John Pearson, CEO of international freight and logistics service provider DHL Express, met with Prime Minister Tarique Rahman.",
+        "published_at": "2026-12-01T06:41:33+00:00",
+        "lead_bn": "রাজধানীর নয়াপল্টনে বিএনপির মাসব্যাপী বিজয় উৎসবের উদ্বোধনী সমাবেশে যোগ দিতে দলটির নেতা-কর্মীরা জড়ো হচ্ছেন।",
+        "lead_en": "BNP leaders and activists have gathered in Nayapaltan, Dhaka, for the opening rally of the party's month-long victory festival.",
         "bullets_bn": [
-          "ডিএইচএল ঢাকায় নিজস্ব কার্গো স্টেশন করতে চায়।",
-          "প্রধানমন্ত্রীর সঙ্গে ডিএইচএল এক্সপ্রেসের প্রধান নির্বাহী কর্মকর্তা জন পিয়ারসন সাক্ষাৎ করেছেন।",
-          "বৈঠকে ঢাকায় নিজস্ব কার্গো স্টেশন স্থাপন সংক্রান্ত বিষয়ে আলোচনা হয়েছে।"
+          "বিএনপির চেয়ারম্যান ও প্রধানমন্ত্রী তারেক রহমান সমাবেশে প্রধান অতিথি হিসেবে বক্তব্য দেবেন এবং উৎসবের উদ্বোধন করবেন।",
+          "ঢাকা মহানগর উত্তর বিএনপির জন্য স্কাউট ভবন এবং দক্ষিণের জন্য নাইটিঙ্গেল মোড় পর্যন্ত জায়গা নির্ধারিত হয়েছে।",
+          "সমাবেশ ঘিরে ট্রাফিক পুলিশ বিশেষ ডাইভারশন ব্যবস্থা ও বিকল্প রুট এবং যানবাহনের জন্য পার্কিং এলাকা নির্ধারণ করেছে।"
         ],
         "bullets_en": [
-          "DHL wants to establish its own cargo station in Dhaka.",
-          "John Pearson, CEO of DHL Express, met with the Prime Minister.",
-          "The meeting included discussions regarding the establishment of DHL's own cargo station in Dhaka."
+          "BNP Chairman and Prime Minister Tarique Address will address the rally as chief guest and inaugurate the festival.",
+          "Specific areas were designated for Dhaka North BNP up to Scout Bhaban and South up to Nightingale intersection.",
+          "Traffic police set up special diversion systems, alternative routes, and parking areas around the rally venue."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "ঢাকায় কার্গো স্টেশন করতে চায় ডিএইচএল",
+        "hook_bn": "নয়াপল্টনে বিএনপির সমাবেশে নেতাকর্মীদের ঢল",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "নয়াপল্টনের সমাবেশ ঘিরে আপনার এলাকায় যাতায়াতে কি কোনো সমস্যা হয়েছে?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 7,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T07:01:47.054487+00:00"
+      }
+    },
+    {
+      "story_id": "f897228f-5988-5318-b678-7c4b3427a109",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.channelionline.com/2026/12/fire.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-01T06:26:53+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.74,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/dhaka-5-buses-catch-fire-including-manarat/",
+          "title": "রাজধানীতে মানারাত ইউনিভার্সিটির চারটিসহ ৫ বাসে আগুন",
+          "snippet": "রাজধানীতে মানারাত ইউনিভার্সিটির চারটিসহ ৫ বাসে আগুন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজধানীর শাহ আলী থানায় পাঁচটি বাসে আগুন দিয়েছে দুর্বৃত্তরা",
+        "title_en": "Miscreants set fire to five buses in Shah Ali police station area",
+        "summary_bn": "রাজধানীর শাহ আলী থানার বেড়িবাঁধ এলাকায় পার্কিং করে রাখা পাঁচটি বাসে আগুন দিয়েছে দুর্বৃত্তরা, যার মধ্যে চারটি মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটির।",
+        "summary_en": "Miscreants set fire to five parked buses in the Beribandh area of Shah Ali police station, including four from Manarat International University.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T06:26:53+00:00",
+        "lead_bn": "রাজধানীর শাহ আলী থানার বেড়িবাঁধ এলাকায় পার্কিং করে রাখা পাঁচটি বাসে আগুন দিয়েছে দুর্বৃত্তরা, যার মধ্যে চারটি মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটির।",
+        "lead_en": "Miscreants set fire to five parked buses in the Beribandh area of Shah Ali police station, including four from Manarat International University.",
+        "bullets_bn": [
+          "আগুন লাগার ঘটনায় কোনো হতাহতের খবর পাওয়া যায়নি বলে জানিয়েছেন ফায়ার সার্ভিসের নিয়ন্ত্রণকক্ষের কর্তব্যরত কর্মকর্তা রাশেদ বিন খালেদ।",
+          "৩০ নভেম্বর দিবাগত রাত ১টা ৪০ মিনিটের দিকে এ ঘটনা ঘটে এবং রাত ২টা ৫ মিনিটের মধ্যে আগুন নিয়ন্ত্রণে আসে।",
+          "ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে কাজ শুরু করে।"
+        ],
+        "bullets_en": [
+          "Fire service control room on-duty official Rashed Bin Khaled stated that no casualties were reported in the fire incident.",
+          "The incident took place at around 1:40 am on the night of Monday 30 November, and the fire was brought under control by 2:05 am.",
+          "Three units of the fire service went to the spot and started working to control the fire."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সম্প্রতি রাজধানীসহ দেশের বিভিন্ন স্থানে বাস ও ট্রেনে অগ্নিসংযোগ, সরকারি-বেসরকারি স্থাপনায় পেট্রলবোমা নিক্ষেপ এবং ককটেল বিস্ফোরণসহ নানা নাশকতা ও সহিংসতার ঘটনা ঘটছে। এসব ঘটনার জন্য কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে দায়ী করেছে আইনশৃঙ্খলা রক্ষাকারী বাহিনী। আইনশৃঙ্খলা রক্ষাকারী বাহিনীর আশঙ্কা, দেশে আরও কিছুদিন চোরাগোপ্তা হামলা ও নাশকতা চলতে পারে। যানবাহনের পাশাপাশি রাষ্ট্রীয় গুরুত্বপূর্ণ স্থাপনা, বিদ্যুৎ উপকেন্দ্র, গ্যাসক্ষেত্র এবং সরকারি-বেসরকারি ব্যাংকও হামলার লক্ষ্যবস্তু হতে পারে। এ পরিস্থিতিতে এসব স্থাপনার নিরাপত্তা জোরদারের নির্দেশ দিয়েছে পুলিশ সদর দপ্তর।",
+        "details_en": "Recently, various incidents of sabotage and violence including arson on buses and trains, throwing petrol bombs at public and private establishments, and cocktail explosions are taking place in the capital and across the country. Law enforcement agencies have blamed the banned Awami League for these incidents. Law enforcement agencies apprehend that stealthy attacks and sabotage may continue in the country for some more days. Along with vehicles, vital national installations, power substations, gas fields, and public and private banks could also be targets of attacks. In this situation, the Police Headquarters has ordered to strengthen the security of these establishments.",
+        "hook_bn": "শাহ আলী থানায় পাঁচটি বাসে আগুন",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T07:01:47.054487+00:00"
+      }
+    },
+    {
+      "story_id": "1024ee72-f7d8-52fd-9767-46f27c338198",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#Idra",
+        "#UNDP",
+        "#Microinsurance"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2022/06/05/poverty.png",
+      "image_caption": null,
+      "published_at": "2026-12-01T06:05:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.6999,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/idra-undp-move-finalise-microinsurance-framework-low-income-households-1619491",
+          "title": "Idra, UNDP move to finalise microinsurance framework for low-income households",
+          "snippet": "Idra, UNDP move to finalise microinsurance framework for low-income households"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/economy/502183",
+          "title": "স্বল্প আয়ের মানুষের জন্য সাশ্রয়ী বিমার নীতিমালা আসছে",
+          "snippet": "স্বল্প আয়ের মানুষের জন্য সাশ্রয়ী বিমার নীতিমালা আসছে"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "স্বল্প আয়ের মানুষের জন্য বিমা নীতিমালা চূড়ান্ত করছে ইড্রা ও ইউএনডিপি",
+        "title_en": "Idra and UNDP move to finalise microinsurance framework for low-income households",
+        "summary_bn": "স্বল্প আয়ের পরিবারের জন্য সাশ্রয়ী বিমা নিশ্চিত করতে একটি রেগুলেটরি ফ্রেমওয়ার্ক চূড়ান্ত করার কাজ করছে ইড্রা ও ইউএনডিপি।",
+        "summary_en": "Idra and UNDP are working to finalise a regulatory framework to expand affordable insurance coverage for low-income households.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T06:05:00+00:00",
+        "lead_bn": "স্বল্প আয়ের পরিবারের জন্য সাশ্রয়ী বিমা নিশ্চিত করতে একটি রেগুলেটরি ফ্রেমওয়ার্ক চূড়ান্ত করার কাজ করছে ইড্রা ও ইউএনডিপি।",
+        "lead_en": "Idra and UNDP are working to finalise a regulatory framework to expand affordable insurance coverage for low-income households.",
+        "bullets_bn": [
+          "প্রস্তাবিত বিমা মডেলে ঝুঁকি নেবে ইড্রার লাইসেন্সপ্রাপ্ত বিমা কোম্পানিগুলো।",
+          "মির Nadia Nivin বলেছেন, মাইক্রোইনস্যুরেন্স নিম্ন আয়ের পরিবারগুলোকে দারিদ্র্যের ঝুঁকি থেকে রক্ষা করতে পারে।",
+          "পূর্ণাঙ্গভাবে চালুর আগে পাইলট কর্মসূচি পরিচালনার পরিকল্পনা রয়েছে।"
+        ],
+        "bullets_en": [
+          "Idra-licensed insurance companies will bear the insurance risks in the proposed model.",
+          "Mir Nadia Nivin said microinsurance can protect low-income families from poverty shocks.",
+          "Pilot programmes are planned before a nationwide rollout."
+        ],
+        "impact_bn": "মাইক্রোইনস্যুরেন্সের মাধ্যমে স্বল্প আয়ের পরিবারগুলো দারিদ্র্যের দিকে ঠেলে দেওয়া আর্থিক ঝুঁকি থেকে রক্ষা পেতে পারে।",
+        "impact_en": "Microinsurance can protect low-income families from the shocks that push them back into poverty.",
+        "details_bn": "খসড়া ফ্রেমওয়ার্ক পর্যালোচনা এবং চূড়ান্ত করার আগে মতামত নিতে গত ৩০ নভেম্বর ঢাকায় একটি জাতীয় ভ্যালিডেশন ওয়ার্কশপ অনুষ্ঠিত হয়। এতে সরকারি প্রতিনিধি, নিয়ন্ত্রক সংস্থা, বিমা কোম্পানি, মাইক্রোফাইন্যান্স ইনস্টিটিউশন এবং ডিজিটাল সার্ভিস প্রোভাইডাররা অংশ নেন।",
+        "details_en": "A national validation workshop was held in Dhaka on 30 November, bringing together government representatives, regulators, insurers, microfinance institutions, digital service providers and development partners to review the draft.",
+        "hook_bn": "স্বল্প আয়ের মানুষের জন্য সাশ্রয়ী বিমা নীতিমালা আসছে",
+        "kicker_bn": "নতুন নীতিমালা",
+        "share_value": true,
+        "question_bn": "স্বল্প আয়ের মানুষের জন্য এই ধরনের বিমা সেবা কতটা কার্যকর হতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T07:01:47.054487+00:00"
+      }
+    },
+    {
+      "story_id": "27468239-a586-50f5-a604-c51afc6cb42a",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMHJlcXVlc3RlZCUyMGV4dHJhZGl0aW9uJTIwc2hlaWtoJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk2MTA4NDk3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-01T06:54:02+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5746,
+      "sources": [
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823861/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%81%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%B0%E0%A7%8D%E0%A6%AA%E0%A6%A3",
+          "title": "শেখ হাসিনার পাশাপাশি আসাদুজ্জামান খানের প্রত্যর্পণ চেয়েছে বাংলাদেশ: তথ্য উপদেষ্টা",
+          "snippet": "শেখ হাসিনার পাশাপাশি আসাদুজ্জামান খানের প্রত্যর্পণ চেয়েছে বাংলাদেশ: তথ্য উপদেষ্টা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শেখ হাসিনা ও আসাদুজ্জামান খানের প্রত্যর্পণ চেয়েছে বাংলাদেশ",
+        "title_en": "Bangladesh requested extradition of Sheikh Hasina and Asaduzzaman Khan",
+        "summary_bn": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা ও সাবেক স্বরাষ্ট্রমন্ত্রী আসাদুজ্জামান খান কামালকে ফিরিয়ে আনতে ভারতের কাছে প্রত্যর্পণের অনুরোধ জানিয়েছে সরকার।",
+        "summary_en": "The government has requested India to extradite ousted former prime minister Sheikh Hasina and former home minister Asaduzzaman Khan Kamal.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T06:54:02+00:00",
+        "lead_bn": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা ও সাবেক স্বরাষ্ট্রমন্ত্রী আসাদুজ্জামান খান কামালকে ফিরিয়ে আনতে ভারতের কাছে প্রত্যর্পণের অনুরোধ জানিয়েছে সরকার।",
+        "lead_en": "The government has requested India to extradite ousted former prime minister Sheikh Hasina and former home minister Asaduzzaman Khan Kamal.",
+        "bullets_bn": [
+          "ভারতের কাছে শেখ হাসিনার পাশাপাশি আসাদুজ্জামান খান কামালের প্রত্যর্পণ চেয়েছে বাংলাদেশ।",
+          "প্রধানমন্ত্রীর তথ্য ও সম্প্রচারবিষয়ক উপদেষ্টা ডা. জাহেদ উর রহমান এ তথ্য জানিয়েছেন।",
+          "সচিবালয়ে সরকারের বিভিন্ন কার্যক্রমের অগ্রগতি নিয়ে আয়োজিত এক প্রেসে এ কথা জানানো হয়।"
+        ],
+        "bullets_en": [
+          "Bangladesh has asked India for the extradition of Asaduzzaman Khan Kamal along with Sheikh Hasina.",
+          "Prime Minister's Information and Broadcasting Adviser Dr. Zahed Ur Rahman shared this information.",
+          "This was stated at a press conference at the secretariat regarding the progress of government activities."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা ও সাবেক স্বরাষ্ট্রমন্ত্রী আসাদুজ্জামান খান কামালকে দেশে ফিরিয়ে আনার উদ্যোগ নিয়েছে সরকার। এ লক্ষ্যে ভারত সরকারের কাছে তাদের প্রত্যর্পণের অনুরোধ জানানো হয়েছে। সচিবালয়ে সরকারের বিভিন্ন কার্যক্রমের অগ্রগতি নিয়ে আয়োজিত এক প্রেসে প্রধানমন্ত্রীর তথ্য ও সম্প্রচারবিষয়ক উপদেষ্টা ডা. জাহেদ উর রহমান এই তথ্য জানান।",
+        "details_en": "The government has taken the initiative to bring back ousted former prime minister Sheikh Hasina and former home minister Asaduzzaman Khan Kamal to the country. To this end, an extradition request has been made to the Indian government. Prime Minister's Information and Broadcasting Adviser Dr. Zahed Ur Rahman disclosed this information at a press briefing at the secretariat regarding the progress of government activities.",
+        "hook_bn": "শেখ হাসিনা ও আসাদুজ্জামান খানের প্রত্যর্পণ চেয়োগ",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
+      "desk_importance": 6.0,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T06:02:33.197049+00:00"
+        "checked_at": "2026-12-01T07:01:47.054487+00:00"
       }
     },
     {
-      "story_id": "c3f689a7-697d-5baf-9de5-cfd4cff6e495",
+      "story_id": "f43a09b9-451f-5d75-9fcb-3f788bea8244",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#KimJongUn",
-        "#XiJinping",
-        "#NorthKorea",
-        "#China"
+        "#Pakistan",
+        "#Netflix",
+        "#India",
+        "#PTA"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/1ryvfv/article71763641.ece/alternates/LANDSCAPE_1200/North_Korea_China_4323_.jpg",
+      "image_url": "https://th-i.thgim.com/public/incoming/qk92hp/article71590959.ece/alternates/LANDSCAPE_1200/2026-10-14T133503Z_405461333_RC27C6A0RDQJ_RTRMADP_3_NETFLIX-LAYOFFS.JPG",
       "image_caption": null,
-      "published_at": "2026-12-01T03:01:22+00:00",
+      "published_at": "2026-12-01T06:09:47+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.0252,
+      "importance_score": 5.0,
+      "rank_score": 2.3789,
       "sources": [
         {
           "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
-          "title": "North Korea’s Kim heads to China for first state visit",
-          "snippet": "North Korea’s Kim heads to China for first state visit"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
-          "title": "North Korea’s Kim Jong Un travels to China for first state visit",
-          "snippet": "North Korea’s Kim Jong Un travels to China for first state visit"
+          "url": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece",
+          "title": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India",
+          "snippet": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India"
         }
       ],
       "daily_buzz": {
-        "title_bn": "উত্তর কোরিয়ার নেতা কিম জং উন চীনের উদ্দেশ্যে রওনা হয়েছেন",
-        "title_en": "North Korean leader Kim Jong Un is traveling to China",
-        "summary_bn": "উত্তর কোরিয়ার শীর্ষ নেতা কিম জং উন তাঁর প্রথম রাষ্ট্রীয় সফরে বিশেষ ট্রেনে করে চীনের উদ্দেশ্যে যাত্রা করেছেন বলে জানিয়েছে দেশটির রাষ্ট্রীয় সংবাদমাধ্যম।",
-        "summary_en": "North Korean leader Kim Jong Un is traveling to China aboard his special train for his first state visit, official media said.",
+        "title_bn": "নেটফ্লিক্সে ভারতীয় কনটেন্ট বন্ধের অনুরোধ পাকিস্তানের",
+        "title_en": "Pakistan asks Netflix to block Indian content",
+        "summary_bn": "পাকিস্তানের টেলিযোগাযোগ নিয়ন্ত্রক সংস্থা নেটফ্লিক্সকে দেশটিতে ভারতীয় কনটেন্ট অবিলম্বে স্থগিত করার অনুরোধ জানিয়েছে।",
+        "summary_en": "Pakistan’s telecommunications regulator asked Netflix to suspend Indian-origin content in Pakistan until further notice.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T03:01:22+00:00",
-        "lead_bn": "উত্তর কোরিয়ার শীর্ষ নেতা কিম জং উন তাঁর প্রথম রাষ্ট্রীয় সফরে বিশেষ ট্রেনে করে চীনের উদ্দেশ্যে যাত্রা করেছেন বলে জানিয়েছে দেশটির রাষ্ট্রীয় সংবাদমাধ্যম।",
-        "lead_en": "North Korean leader Kim Jong Un is traveling to China aboard his special train for his first state visit, official media said.",
+        "published_at": "2026-12-01T06:09:47+00:00",
+        "lead_bn": "পাকিস্তানের টেলিযোগাযোগ নিয়ন্ত্রক সংস্থা নেটফ্লিক্সকে দেশটিতে ভারতীয় কনটেন্ট অবিলম্বে স্থগিত করার অনুরোধ জানিয়েছে।",
+        "lead_en": "Pakistan’s telecommunications regulator asked Netflix to suspend Indian-origin content in Pakistan until further notice.",
         "bullets_bn": [
-          "কিম জং উন ৩০ নভেম্বর ২০২৬ তারিখে সন্ধ্যায় পিয়ংইয়ং থেকে তাঁর ব্যক্তিগত ট্রেনে রওনা হন।",
-          "তাঁর সাথে শীর্ষ কর্মকর্তা জো ইয়ং ওয়ান এবং পররাষ্ট্রমন্ত্রী চোয়ে সন হুই সহ অন্যান্যরা রয়েছেন।",
-          "চায়না ও উত্তর কোরিয়ার রাষ্ট্রীয় সংবাদমাধ্যম জানিয়েছে, প্রেসিডেন্ট শি জিনপিংয়ের আমন্ত্রণে কিম চীন সফর করছেন।"
+          "পিটিএ নেটফ্লিক্সকে ভারতীয় চলচ্চিত্র, নাটক, ওয়েব সিরিজ এবং প্রামাণ্যচিত্র ব্লক করতে বলেছে।",
+          "ভারতে পাকিস্তানি কনটেন্টের ওপর নিষেধাজ্ঞার কারণে এই পদক্ষেপ নেওয়া হয়েছে বলে পিটিএ জানিয়েছে।",
+          "পিটিএ নেটফ্লিক্সকে তিন কার্যদিবসের মধ্যে ভারতে পাকিস্তানি কনটেন্ট নিয়ে তাদের সিদ্ধান্ত ব্যাখ্যা করতে বলেছে।"
         ],
         "bullets_en": [
-          "Mr. Kim left Pyongyang by his private train on November 30, 2026, evening.",
-          "Top officials including senior Workers Party official Jo Yong Won and Foreign Minister Choe Son Hui accompanied him.",
-          "North Korean and Chinese state media reported that Mr. Kim would visit China at the invitation of President Xi Jinping."
+          "The PTA asked the global streaming giant to immediately block access in Pakistan to Indian films, TV dramas, web series and documentaries.",
+          "The PTA said its request followed restrictions on Pakistani-origin content in India.",
+          "The PTA also asked Netflix to explain its decisions on Pakistani content in India within three working days."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বিশেষজ্ঞদের মতে, ইউক্রেন যুদ্ধে রাশিয়াকে অস্ত্র ও সেনা সরবরাহের পর কিম জং উন এখন চীনের সাথে অর্থনৈতিক সহযোগিতা বাড়াতে চান। চীনা প্রেসিডেন্ট শি জিনপিং এই সম্পর্ককে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বিরুদ্ধে দরকষাকষির হাতিয়ার হিসেবে ব্যবহার করতে পারেন বলে বিশ্লেষকরা মনে করছেন।",
-        "details_en": "Experts said Mr. Kim, who has prioritised Russia in recent years by supplying weapons and troops, now wants bigger economic cooperation with China. Analysts added that Mr. Xi likely assesses that strengthened ties with North Korea would increase his leverage in dealings with U.S. President Donald Trump.",
-        "hook_bn": "চীনের উদ্দেশ্যে রওনা হয়েছেন কিম জং উন",
-        "kicker_bn": "রাষ্ট্রীয় সফর",
+        "details_bn": "এর আগে গত সপ্তাহে ভারতের সরকার একটি চলচ্চিত্র শ্রমিক ইউনিয়নের আপত্তির পর নেটফ্লিক্সকে ভারতে পাকিস্তানি সিরিজ জো বাচে হ্যায় সং সমৈত লো প্রচার না করার অনুরোধ করেছিল। পিটিএ জানায় যে নেটফ্লিক্স এই সিরিজটি ভারতে মুক্তি দেবে না—এমন খবরের পরই তারা এই অনুরোধ করেছে।",
+        "details_en": "Last week, the Indian government had asked Netflix not to air the Pakistani series in India after objections from a film workers’ union. The PTA said its request followed reports that Netflix would not release its first Urdu-language Pakistani series Jo Bachay Hain Sang Samait Lo in India.",
+        "hook_bn": "নেটফ্লিক্সে ভারতীয় কনটেন্ট বন্ধের অনুরোধ পাকিস্তানের",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
+      "desk_importance": 5.0,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T06:02:33.197049+00:00"
+        "checked_at": "2026-12-01T07:01:47.054487+00:00"
+      }
+    },
+    {
+      "story_id": "76315858-27e8-5917-91ca-97756602ef28",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "economy_business",
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Nvidia",
+        "#JensenHuang",
+        "#USChina"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Jensen%20Huang%20NVIDIA%20CEO.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-01T05:50:46+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3358,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns-4337431",
+          "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+          "snippet": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এনভিডিয়া নতুন কমপ্লায়েন্স প্রধানকে সিইও হুয়াংয়ের অধীনে রাখায় সুশাসনের উদ্বেগ তৈরি হয়েছে",
+        "title_en": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+        "summary_bn": "এনভিডিয়ার নতুন কমপ্লায়েন্স প্রধান প্রধান নির্বাহী জেনসেন হুয়াং এবং বোর্ডের কাছে রিপোর্ট করবেন, যা সুশাসনের উদ্বেগ তৈরি করেছে।",
+        "summary_en": "Nvidia's new compliance chief will report to CEO Jensen Huang and the board, fueling governance concerns.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "economy_business",
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T05:50:46+00:00",
+        "lead_bn": "এনভিডিয়ার নতুন কমপ্লায়েন্স প্রধান প্রধান নির্বাহী জেনসেন হুয়াং এবং বোর্ডের কাছে রিপোর্ট করবেন, যা সুশাসনের উদ্বেগ তৈরি করেছে।",
+        "lead_en": "Nvidia's new compliance chief will report to CEO Jensen Huang and the board, fueling governance concerns.",
+        "bullets_bn": [
+          "কমপ্লায়েন্স প্রধান, চিফ সিকিউরিটি অফিসার এবং গ্লোবাল ইন্টেলিজেন্সের ভিপি সবাই সিইও হুয়াংয়ের কাছে রিপোর্ট করবেন।",
+          "মার্কিন আইনপ্রণেতাদের চাপের মুখে বৈশ্বিক এআই চিপ রফতানির ওপর নজরদারি বাড়াতে এই পদক্ষেপ নেওয়া হয়েছে।",
+          "এনভিডিয়ার বোর্ড এই মুহূর্তে বড় ধরনের কোনো পরিবর্তনের পরিকল্পনা করছে না।"
+        ],
+        "bullets_en": [
+          "All three new roles including the chief compliance officer will report to CEO Huang.",
+          "The move follows pressure from US lawmakers over global AI chip exports and tracking technology.",
+          "Nvidia's board is not planning sweeping changes at this time, according to a person familiar with the matter."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "সিইও হুয়াংয়ের অধীনে এনভিডিিয়ার নতুন কমপ্লায়েন্স প্রধান",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 3.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T07:01:47.054487+00:00"
       }
     }
   ]
