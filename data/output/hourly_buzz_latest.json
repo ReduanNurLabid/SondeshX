@@ -1,224 +1,148 @@
 {
-  "updated_at": "2026-12-01T12:00:53.073930",
-  "total_stories": 5,
+  "updated_at": "2026-12-01T13:00:52.130010",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "5fcb8599-c5e9-53f6-a7ef-acbaa2fad4e9",
-      "primary_category": "economy_business",
+      "story_id": "0013ec9e-a4ea-5b67-9369-b5931f62626e",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "economy_business"
+        "governance_law",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#BAJUS",
-        "#GoldPrice",
-        "#Bangladesh"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/183951/gold-fe-2.jpg",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/5366/live/e96370b0-ed79-11f1-a094-5fdc692f3e33.jpg",
       "image_caption": null,
-      "published_at": "2026-12-01T12:01:01.738557+00:00",
+      "published_at": "2026-12-01T12:16:40+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.618,
+      "importance_score": 8.25,
+      "rank_score": 6.4225,
       "sources": [
+        {
+          "name": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cv98x94r4xggo?at_medium=RSS&at_campaign=rss",
+          "title": "এবার স্থল সীমান্ত দিয়ে ফেরার প্রস্তুতির কথা বললেন শেখ হাসিনা, সরকার বলছে প্রত্যর্পণই একমাত্র পথ",
+          "snippet": "এবার স্থল সীমান্ত দিয়ে ফেরার প্রস্তুতির কথা বললেন শেখ হাসিনা, সরকার বলছে প্রত্যর্পণই একমাত্র পথ"
+        },
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/gold-prices-fall-in-bangladesh-after-five-day-rally",
-          "title": "Gold prices fall in Bangladesh after five-day rally",
-          "snippet": "Gold prices fall in Bangladesh after five-day rally"
+          "url": "https://thefinancialexpress.com.bd/national/hasina-will-not-be-brought-back-using-travel-document-zahed",
+          "title": "Hasina will not be brought back using travel document: Zahed",
+          "snippet": "Hasina will not be brought back using travel document: Zahed"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দেশের বাজারে সোনার দাম কমাল বাজুস",
-        "title_en": "Gold prices fall in Bangladesh domestic market",
-        "summary_bn": "বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশন দেশের বাজারে ২২ ক্যারেটের এক ভরি সোনার দাম ১,৫৭৪ টাকা কমিয়েছে।",
-        "summary_en": "The Bangladesh Jewellers' Association has cut the rate of top-grade 22-carat gold by Tk 1,574 a Bhori.",
+        "title_bn": "১৬ই ডিসেম্বর দেশে ফেরার প্রস্তুতি নিচ্ছেন শেখ হাসিনা",
+        "title_en": "Sheikh Hasina prepares to return home on December 16",
+        "summary_bn": "বার্তা সংস্থা রয়টার্সকে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা জানিয়েছেন, প্রয়োজনে মৃত্যুর ঝুঁকি নিয়েও আগামী ১৬ই ডিসেম্বর ভারতের সঙ্গে স্থল সীমান্ত দিয়ে তিনি দেশে ফিরতে প্রস্তুত।",
+        "summary_en": "Ousted prime minister Sheikh Hasina told Reuters she is prepared to return home through the land border with India on December 16, risking death if necessary.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T12:01:01.738557+00:00",
-        "lead_bn": "বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশন দেশের বাজারে ২২ ক্যারেটের এক ভরি সোনার দাম ১,৫৭৪ টাকা কমিয়েছে।",
-        "lead_en": "The Bangladesh Jewellers' Association has cut the rate of top-grade 22-carat gold by Tk 1,574 a Bhori.",
+        "published_at": "2026-12-01T12:16:40+00:00",
+        "lead_bn": "বার্তা সংস্থা রয়টার্সকে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা জানিয়েছেন, প্রয়োজনে মৃত্যুর ঝুঁকি নিয়েও আগামী ১৬ই ডিসেম্বর ভারতের সঙ্গে স্থল সীমান্ত দিয়ে তিনি দেশে ফিরতে প্রস্তুত।",
+        "lead_en": "Ousted prime minister Sheikh Hasina told Reuters she is prepared to return home through the land border with India on December 16, risking death if necessary.",
         "bullets_bn": [
-          "নতুন দাম অনুযায়ী ২২ ক্যারেটের এক ভরি সোনার দাম হয়েছে ২,০২,০৭৯ টাকা।",
-          "বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশন জানিয়েছে, এই নতুন দাম কার্যকর হয়েছে।",
-          "অন্যান্য মানের সোনার দামও কমানো হয়েছে তবে রূপার দাম অপরিবর্তিত রয়েছে।"
+          "বাংলাদেশ সরকার জানিয়েছে শেখ হাসিনা সাজাপ্রাপ্ত ভয়ংকর আসামি এবং তাকে ট্রাভেল ডকুমেন্ট দিয়ে আনা হবে না।",
+          "প্রধানমন্ত্রীর উপদেষ্টা জাহেদ উর রহমান সচিবালয়ে এক সংবাদ সম্মেলনে বলেছেন, ভারত সরকার যেন শেখ হাসিনাকে প্রত্যর্পণ করে।",
+          "শেখ হাসিনা ২০২৪ সালের অগাস্টে ক্ষমতাচ্যুত হওয়ার পর থেকেই ভারতে অবস্থান করছেন।"
         ],
         "bullets_en": [
-          "The new price of 22-carat gold is set at Tk 202,079 a Bhori.",
-          "The Bangladesh Jewellers' Association reported that the new price applies from the morning.",
-          "Rates for other purities have come down while the silver price is unchanged."
+          "The Bangladesh government stated that Hasina is a convicted dangerous accused and will not be brought back using a travel document.",
+          "Adviser to the prime minister Zahed Ur Rahman said at a press briefing at the Secretariat that the Indian government should extradite Hasina.",
+          "Sheikh Hasina has been in India since she was ousted in August 2024."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এর আগে বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশন ২২ ক্যারেটের সোনার দাম ভরিপ্রতি ২,০৯৯ টাকা বাড়িয়ে ২,০৩,৬৫৩ টাকা করেছিল। এছাড়া গত ২৫ নভেম্বর ২,৮৫৮ টাকা কমানোর পর দাম ১,৯৬,৮৩০ টাকায় নেমেছিল। বৈশ্বিক বাজারের সাথে সঙ্গ রেখে গত ২৯ জানুয়ারি অভ্যন্তরীণ বাজারে সোনার সর্বোচ্চ দাম ২,৮৬,০০১ টাকায় পৌঁছেছিল।",
-        "details_en": "BAJUS had earlier raised the 22-carat price by Tk 2,099 to Tk 203,653, the fourth hike in five days, adding Tk 6,823 in total. A Tk 2,858 cut on Nov 25 had earlier brought the price down to Tk 196,830. Domestic prices peaked at a record Tk 286,001 a Bhori on Jan 29, tracking the global market.",
-        "hook_bn": "সোনার ভরি কমল ১,৫৭৪ টাকা",
-        "kicker_bn": "দাম কমছে",
-        "share_value": true,
-        "question_bn": "দেশের বাজারে সোনার দাম কমা নিয়ে আপনার মতামত কী?"
+        "details_bn": "২০২৪ সালের অগাস্টে ক্ষমতাচ্যুত হওয়ার পর শেখ হাসিনা ভারতে আছেন এবং গত অগাস্টে দিল্লিতে এক সংবাদ সম্মেলন থেকে তিনি প্রথমবারের মতো দেশে ফেরার ঘোষণা দিয়েছিলেন। তার ঢাকার ফেরার ক্ষেত্রে বড় বাধা হলো তার কাছে বৈধ কোনো পাসপোর্ট নেই এবং তার আইনি টিম পাসপোর্ট ও জাতীয় পরিচয়পত্র সংক্রান্ত কিছু তথ্য চেয়ে সম্প্রতি দিল্লিতে বাংলাদেশ হাইকমিশনে ই-মেইল পাঠিয়েছে। বর্তমান সরকার বরাবরই শেখ হাসিনাকে প্রত্যর্পণের জন্য ভারতের কাছে অনুরোধ করে আসছে এবং ভারত এ ইস্যুতে আইনি প্রক্রিয়ার কথা বলে আসছে। কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গত দুই দিনের লকডাউন কর্মসূচিকে ঘিরে দেশের বিভিন্ন জায়গায় সড়ক অবরোধ, সহিংসতা ও যানবাহনে আগুন দেওয়ার ঘটনার পর শেখ হাসিনার এই নতুন বক্তব্য এল।",
+        "details_en": "Sheikh Hasina has been in India since being ousted in August 2024 and first announced her return from a press conference in Delhi last August. A major barrier to her return is that she does not have a valid passport, and her legal team recently emailed the Bangladesh High Commission in Delhi requesting information regarding her passport and national identity card. The current government has consistently requested India to extradite Hasina, while India has referred to legal processes on the issue. Hasina's new statement came after road blocks, violence, and arson across the country surrounding a two-day lockdown program called by the banned Awami League.",
+        "hook_bn": "প্রয়োজনে মৃত্যুর ঝুঁকি নিয়েও দেশে ফিরব",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "স্থল সীমান্ত দিয়ে শেখ হাসিনার দেশে ফেরার ঘোষণা নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T12:02:53.008741+00:00"
-      }
-    },
-    {
-      "story_id": "24e172b6-ce5a-5552-9e14-1e6a651be91a",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness"
-      ],
-      "region": "national",
-      "tags": [
-        "#NigarSultanaJoty",
-        "#NahidaAkter",
-        "#BangladeshCricketTeam",
-        "#NewZealandTour"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8am90eSUyMG5haGlkYSUyMGxlYWQlMjBiYW5nbGFkZXNoJTIwc3BvcnRzfGVufDF8MHx8fDE3OTYxMjY1NDd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-01T11:25:58+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.4315,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/sport/cricket/426292/joty-to-lead-bangladesh-in-new-zealand-tour",
-          "title": "Joty to lead Bangladesh in New Zealand tour, Nahida named T20I captain",
-          "snippet": "Joty to lead Bangladesh in New Zealand tour, Nahida named T20I captain"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/cricket/pn3lina2zr",
-          "title": "নিউজিল্যান্ড সিরিজের নারী দলে নতুন মুখ আফিয়া আসিমা",
-          "snippet": "নিউজিল্যান্ড সিরিজের নারী দলে নতুন মুখ আফিয়া আসিমা"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/bangladesh-womens-cricket-squad-announcement-new-zealand-odi/",
-          "title": "জ্যোতি-নাহিদার নেতৃত্বে যাদের নিয়ে নিউজিল্যান্ড যাচ্ছে বাংলাদেশ",
-          "snippet": "জ্যোতি-নাহিদার নেতৃত্বে যাদের নিয়ে নিউজিল্যান্ড যাচ্ছে বাংলাদেশ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নিউজিল্যান্ড সফরে বাংলাদেশ দলের অধিনায়ক জ্যোতি ও নাহিদা",
-        "title_en": "Joty and Nahida to lead Bangladesh in New Zealand tour",
-        "summary_bn": "আসন্ন নিউজিল্যান্ড সফরে ওয়ানডে দলের নেতৃত্ব দেবেন নিগার সুলতানা জ্যোতি এবং টি-টোয়েন্টি দলের অধিনায়ক হয়েছেন নাহিদা আক্তার।",
-        "summary_en": "Nigar Sultana Joty will lead the ODI team while Nahida Akter has been named T20I captain for the upcoming New Zealand tour.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T11:25:58+00:00",
-        "lead_bn": "আসন্ন নিউজিল্যান্ড সফরে ওয়ানডে দলের নেতৃত্ব দেবেন নিগার সুলতানা জ্যোতি এবং টি-টোয়েন্টি দলের অধিনায়ক হয়েছেন নাহিদা আক্তার।",
-        "lead_en": "Nigar Sultana Joty will lead the ODI team while Nahida Akter has been named T20I captain for the upcoming New Zealand tour.",
-        "bullets_bn": [
-          "ডিসেম্বরে নিউজিল্যান্ড সফর করবে বাংলাদেশ নারী ক্রিকেট দল।",
-          "আসিয়া আসিমা নারী দলের নিউজিল্যান্ড সফরের স্কোয়াডে নতুন মুখ হিসেবে অন্তর্ভুক্ত হয়েছেন।",
-          "আগামী ৫ ডিসেম্বর নিউজিল্যান্ডের উদ্দেশে ঢাকা ছাড়বে বাংলাদেশ নারী দল।"
-        ],
-        "bullets_en": [
-          "The Bangladesh women's cricket team will tour New Zealand in December.",
-          "Afia Asima is a new face in the women's squad for the New Zealand tour.",
-          "The Bangladesh women's team will fly to New Zealand on December 5."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ডিসেম্বরে অনুষ্ঠিত হতে যাওয়া এই সফরে ১০ ডিসেম্বর নেলসনে প্রথম টি-টোয়েন্টি ম্যাচ অনুষ্ঠিত হবে।",
-        "details_en": "During the tour scheduled for December, the first T20I will be played in Nelson on December 10.",
-        "hook_bn": "৫ ডিসেম্বর নিউজিল্যান্ড যাচ্ছে বাংলাদেশ নারী দল",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
+      "desk_importance": 8.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T12:02:53.008741+00:00"
+        "checked_at": "2026-12-01T13:17:28.812686+00:00"
       }
     },
     {
-      "story_id": "c1681c7f-8a5a-5e8e-b2fc-da49fff98f19",
+      "story_id": "4951363f-9617-5996-abdd-54c9b394784f",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business",
-        "world_diplomacy",
         "tech_innovation"
       ],
       "region": "national",
       "tags": [
-        "#ForeignAid",
-        "#ERD",
-        "#BangladeshEconomy"
+        "#ExportPromotionBureau",
+        "#BangladeshExports",
+        "#GarmentExports"
       ],
-      "image_url": "https://images.unsplash.com/photo-1521790797524-b2497295b8a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Zm9yZWlnbiUyMGFzc2lzdGFuY2UlMjBjb21taXRtZW50cyUyMGRvdWJsZSUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTYxMjY1NTF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Chittagong%20Port_RAJIB%20RAIHAN%20%284%29.jpg",
       "image_caption": null,
-      "published_at": "2026-12-01T11:30:28+00:00",
+      "published_at": "2026-12-01T12:25:58+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.25,
-      "rank_score": 5.0975,
+      "rank_score": 5.0045,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/business/426294/foreign-assistance-commitments-double-in",
-          "title": "Foreign assistance commitments double in Jul-Oct’FY27",
-          "snippet": "Foreign assistance commitments double in Jul-Oct’FY27"
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/bangladeshs-exports-grow-295-november-4337701",
+          "title": "Bangladesh’s exports grow 2.95% in November",
+          "snippet": "Bangladesh’s exports grow 2.95% in November"
         },
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/foreign-assistance-commitments-doubled-year-on-year",
-          "title": "Foreign assistance commitments doubled year-on-year",
-          "snippet": "Foreign assistance commitments doubled year-on-year"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/rmg/garment-exports-decline-slightly-november-amid-labour-unrest-1620011",
+          "title": "Garment exports decline slightly in November amid labour unrest",
+          "snippet": "Garment exports decline slightly in November amid labour unrest"
         }
       ],
       "daily_buzz": {
-        "title_bn": "অর্থবছরের প্রথম চার মাসে বৈদেশিক সহায়তা প্রতিশ্রুতি দ্বিগুণের বেশি বেড়েছে।",
-        "title_en": "Foreign assistance commitments double in the first four months of the fiscal year.",
-        "summary_bn": "অর্থবছরের প্রথম চার মাসে বাংলাদেশে বৈদেশিক সহায়তার প্রতিশ্রুতি বেড়ে ২,৬৭১.৯৫ মিলিয়ন ডলারে দাঁড়িয়েছে।",
-        "summary_en": "Foreign aid commitments to Bangladesh reached $2,671.95 million in the first four months of FY27.",
+        "title_bn": "নভেম্বরে বাংলাদেশের রপ্তানি আয় বেড়ে ৪ বিলিয়ন ডলার হয়েছে।",
+        "title_en": "Bangladesh exports grow to $4 billion in November.",
+        "summary_bn": "রপ্তানি উন্নয়ন ব্যুরোর তথ্য অনুযায়ী, নভেম্বর মাসে বাংলাদেশের মার্চেন্ডাইজ রপ্তানি ২.৯৫ শতাংশ বেড়ে ৪ বিলিয়ন ডলারে পৌঁছেছে।",
+        "summary_en": "Bangladesh merchandise exports grew 2.95 percent year-on-year to $4 billion in November, according to Export Promotion Bureau data.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business",
-          "world_diplomacy",
           "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T11:30:28+00:00",
-        "lead_bn": "অর্থবছরের প্রথম চার মাসে বাংলাদেশে বৈদেশিক সহায়তার প্রতিশ্রুতি বেড়ে ২,৬৭১.৯৫ মিলিয়ন ডলারে দাঁড়িয়েছে।",
-        "lead_en": "Foreign aid commitments to Bangladesh reached $2,671.95 million in the first four months of FY27.",
+        "published_at": "2026-12-01T12:25:58+00:00",
+        "lead_bn": "রপ্তানি উন্নয়ন ব্যুরোর তথ্য অনুযায়ী, নভেম্বর মাসে বাংলাদেশের মার্চেন্ডাইজ রপ্তানি ২.৯৫ শতাংশ বেড়ে ৪ বিলিয়ন ডলারে পৌঁছেছে।",
+        "lead_en": "Bangladesh merchandise exports grew 2.95 percent year-on-year to $4 billion in November, according to Export Promotion Bureau data.",
         "bullets_bn": [
-          "জুলাই থেকে অক্টোবর সময়ের মধ্যে এই প্রতিশ্রুতি আগের বছরের একই সময়ের ১,২০৬ মিলিয়ন ডলারের তুলনায় দ্বিগুণ হয়েছে।",
-          "অর্থনৈতিক সম্পর্ক বিভাগের এফএবিএ উইং জুলাই থেকে অক্টোবর ২০২৬ সময়ের জন্য এই পরিসংখ্যান সংকলন করেছে।",
-          "ইআরডি-র অস্থায়ী উপাত্ত অনুযায়ী প্রতিশ্রুতি বছরওয়ারি প্রায় ১২২% বৃদ্ধি পেয়েছে।"
+          "অক্টোবর ২০২৬-এর ৩.৯৯ বিলিয়ন ডলারের তুলনায় নভেম্বর মাসের রপ্তানি ০.৩৬ শতাংশ বেশি হয়েছে।",
+          "অর্থবছর ২০২৬-২৭ এর জুলাই-নভেম্বর সময়ে মোট ২১.০৯ বিলিয়ন ডলার মূল্যের পণ্য পাঠানো হয়েছে।",
+          "শ্রম অসন্তোষের মাঝেও সার্বিক রপ্তানি বাড়লেও নভেম্বরে পোশাক রপ্তানি সামান্য কমেছে।"
         ],
         "bullets_en": [
-          "Commitments more than doubled compared to the $1,206 million committed in the same period a year earlier.",
-          "The figures for July to October 2026 were compiled by the FABA wing of the ERD.",
-          "Commitments rose by about 122% year-on-year according to provisional data from the Economic Relations Division."
+          "Merchandise exports exceeded October 2026's $3.99 billion by 0.36 percent.",
+          "Goods worth $21.09 billion were shipped in the July-November period of fiscal year 2026-27.",
+          "Apparel exports fell slightly in November despite overall export growth amid labour unrest."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "অর্থনৈতিক সম্পর্ক বিভাগের (ইআরডি) অর্থনৈতিক সম্পর্ক বিভাগের এফএবিএ উইং কর্তৃক সংকলিত এবং প্রকাশিত অস্থায়ী উপাত্তে এই তথ্য উঠে এসেছে।",
-        "details_en": "The figures were compiled by the FABA wing of the ERD for July to October 2026, according to provisional data from the Economic Relations Division.",
-        "hook_bn": "বৈদেশিক সহায়তার প্রতিশ্রুতি দ্বিগুণ হয়েছে",
-        "kicker_bn": "অর্থনীতি",
+        "details_bn": "রপ্তানি উন্নয়ন ব্যুরোর তথ্য অনুযায়ী, জুলাই-নভেম্বর সময়ে দেশটির রপ্তানি আগের বছরের একই সময়ের তুলনায় ৫.৩১ শতাংশ বৃদ্ধি পেয়েছে। তবে সার্বিক রপ্তানি বৃদ্ধির মাঝেও শ্রম অসন্তোষের কারণে নভেম্বর মাসে পোশাক রপ্তানি বছরওয়ারি ০.৪০ শতাংশ এবং অক্টোবর মাসের তুলনায় ১.২৪ শতাংশ হ্রাস পেয়েছে।",
+        "details_en": "According to Export Promotion Bureau data, the country's exports grew 5.31 percent year-on-year in the July-November period. Despite overall export growth during November, apparel exports fell 0.40 percent year-on-year and 1.24 percent from October amid labour unrest.",
+        "hook_bn": "নভেম্বরে রপ্তানি বেড়ে চার বিলিয়ন ডলার",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": "বৈদেশিক সহায়তার এই বৃদ্ধি দেশের উন্নয়নে কীভাবে ভূমিকা রাখতে পারে বলে আপনি মনে করেন?"
+        "question_bn": null
       },
       "desk_importance": 7.0,
       "outlet_count": 2,
@@ -226,145 +150,287 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T12:02:53.008741+00:00"
+        "checked_at": "2026-12-01T13:17:28.812686+00:00"
       }
     },
     {
-      "story_id": "69183156-3f17-50ef-9c48-c22b5bb0a3a9",
-      "primary_category": "world_diplomacy",
+      "story_id": "84c3fd6f-150f-50f5-972c-559fc189a432",
+      "primary_category": "economy_business",
       "interest_categories": [
+        "economy_business",
         "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Kyiv",
-        "#VolodymyrZelenskyy",
-        "#VitaliKlitschko",
-        "#Russia"
+        "#BangladeshBank",
+        "#Remittance"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0eac23-1796123683.jpg?resize=1920%2C1440",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Remittance%20%281%29.jpg",
       "image_caption": null,
-      "published_at": "2026-12-01T11:15:45+00:00",
+      "published_at": "2026-12-01T12:15:54+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3903,
+      "importance_score": 7.25,
+      "rank_score": 4.9562,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
-          "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-          "snippet": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv"
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/remittances-hit-three-month-high-november-4337696",
+          "title": "Remittances hit three-month high in November",
+          "snippet": "Remittances hit three-month high in November"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/remittances-edge-18-294b-november-1619876",
+          "title": "Remittances edge up 1.8% to $2.94b in November",
+          "snippet": "Remittances edge up 1.8% to $2.94b in November"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইউক্রেনের রাজধানীতে রুশ হামলায় চার জন নিহত",
-        "title_en": "Russian attacks on Ukraine's capital Kyiv kill four people",
-        "summary_bn": "ইউক্রেনের রাজধানী কিয়েভে রুশ হামলায় চার জন নিহত হয়েছেন এবং অন্তত কুড়ি জন আহত হয়েছেন।",
-        "summary_en": "Russian attacks on Kyiv have killed four people and left at least 20 people wounded.",
+        "title_bn": "নভেম্বরে রেমিট্যান্স পৌঁছেছে তিন মাসের সর্বউচ্চ ২.৯৪ বিলিয়ন ডলারে।",
+        "title_en": "Remittances hit a three-month high of $2.94 billion in November.",
+        "summary_bn": "বছর শেষের পেমেন্ট চাপের কারণে বৈদেশিক মুদ্রার চাহিদা বৃদ্ধির মধ্যে নভেম্বর মাসে বাংলাদেশ ২.৯৪ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে।",
+        "summary_en": "Bangladesh received $2.94 billion in remittances in November amid growing demand for foreign exchange due to year-end payment pressure.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "economy_business",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T11:15:45+00:00",
-        "lead_bn": "ইউক্রেনের রাজধানী কিয়েভে রুশ হামলায় চার জন নিহত হয়েছেন এবং অন্তত কুড়ি জন আহত হয়েছেন।",
-        "lead_en": "Russian attacks on Kyiv have killed four people and left at least 20 people wounded.",
+        "published_at": "2026-12-01T12:15:54+00:00",
+        "lead_bn": "বছর শেষের পেমেন্ট চাপের কারণে বৈদেশিক মুদ্রার চাহিদা বৃদ্ধির মধ্যে নভেম্বর মাসে বাংলাদেশ ২.৯৪ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে।",
+        "lead_en": "Bangladesh received $2.94 billion in remittances in November amid growing demand for foreign exchange due to year-end payment pressure.",
         "bullets_bn": [
-          "কিয়েভের মেয়র ভিটালি ক্লিটশকো হামলায় অন্তত কুড়ি জন আহত হওয়ার কথা নিশ্চিত করেছেন।",
-          "ইউক্রেনের বিমান বাহিনী জানিয়েছে যে পাঁচটি রুশ টিইউ-১৬০ বোমারু বিমান ক্রুজ ক্ষেপণাস্ত্র নিক্ষেপ করেছে।",
-          "ঝুঁকির উচ্চ স্তরের কারণে ডিনিপ্রো নদীর ওপর কিয়েভের সমস্ত সেতুতে যান চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে।"
+          "অক্টোবরে রেমিট্যান্স ইনপ্রো প্রবাহ ছিল ২.৮৭ বিলিয়ন ডলার এবং সেপ্টেম্বরে ছিল ২.৭৬ বিলিয়ন ডলার।",
+          "গত বছরের একই মাসের তুলনায় নভেম্বর মাসের এই ইনপ্রো প্রবাহ মাত্র ১.৮ শতাংশ বৃদ্ধি পেয়েছে।",
+          "চলতি অর্থবছরের প্রথম পাঁচ মাসে (জুলাই-নভেম্বর) বাংলাদেশ ১৪.৪১ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে।"
         ],
         "bullets_en": [
-          "Kyiv Mayor Vitali Klitschko confirmed that at least 20 people were wounded in the attacks.",
-          "Ukraine's air force said that five Russian Tu-160 bombers launched cruise missiles.",
-          "Traffic was temporarily closed on all of Kyiv's bridges across the Dnipro River because of an air raid alert."
+          "Inflows stood at $2.87 billion in October and $2.76 billion in September.",
+          "Compared with the same month last year, November's inflow grew by only 1.8 percent.",
+          "Bangladesh received $14.41 billion in remittances in the first five months of the current fiscal year (July-November)."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রেক্ষাপট হিসেবে ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি ইউক্রেনে দিবালোকের ক্ষেপণাস্ত্র হামলার বিষয়ে একটি জনসতর্কতা জারি করেছিলেন। হামলার আগে কর্তৃপক্ষ কিয়েভসহ বিভিন্ন শহরে নির্দিষ্ট কিছু সড়ক এবং সেতু চলাচল বন্ধ করে দেয়।",
-        "details_en": "President Volodymyr Zelenskyy warned that Russia was preparing to launch daytime missile strikes on Ukraine, placing Kyiv and other cities on high alert. Authorities closed certain roads and bridges to traffic ahead of the anticipated strikes.",
-        "hook_bn": "কিয়েভে রুশ হামলায় চার জন নিহত",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": null
+        "details_bn": "বাংলাদেশ ব্যাংক জানিয়েছে, জুন মাস থেকে মাসিক রেমিট্যান্সের পরিমাণ ৩ বিলিয়ন ডলারের নিচে রয়েছে। মধ্যপ্রাচ্যের যুদ্ধের কারণে অভিবাসী কর্মীদের আয় ও কর্মসংস্থান ব্যাহত হওয়ায় এই ফিগারটি প্রত্যাশার চেয়ে কম হয়েছে বলে শিল্প সংশ্লিষ্টরা জানিয়েছেন। কেন্দ্রীয় ব্যাংকের একজন ঊর্ধ্বতন কর্মকর্তা বলেছেন, বৈদেশিক মুদ্রার বাজারের ওপর চাপ কমাতে দেশের এখন উচ্চ বৈদেশিক মুদ্রা আয় প্রয়োজন। দ্য ডেইলি স্টার বিজনেস ও দ্য বিজনেস স্ট্যান্ডার্ডের প্রতিবেদন অনুযায়ী, গত বছরের একই মাসে রেমিট্যান্স এসেছিল ২.৮৯ বিলিয়ন ডলার এবং চলতি অর্থবছরের প্রথম পাঁচ মাসের এই মোট প্রবাহ গত বছরের একই সময়ের তুলনায় ১০.৫ শতাংশ বেশি।",
+        "details_en": "Monthly remittances have remained below the $3 billion mark since June, according to Bangladesh Bank. Industry insiders said the November figure fell short of expectations due to the war in the Middle East disrupting migrant workers' incomes and employment. A senior central bank official said the country needs higher foreign currency earnings to ease pressure on the foreign exchange market. Inflow stood at $2.89 billion in the same month last year, while the five-month total grew by 10.5 percent from a year earlier, data from The Daily Star Business and The Business Standard showed.",
+        "hook_bn": "নভেম্বরে রেমিট্যান্স ২.৯৪ বিলিয়ন ডলার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "মধ্যপ্রাচ্যের পরিস্থিতি আপনার পরিবারের রেমিট্যান্স পাঠানোর ওপর কেমন প্রভাব ফেলেছে?"
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
+      "desk_importance": 7.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T12:02:53.008741+00:00"
+        "checked_at": "2026-12-01T13:17:28.812686+00:00"
       }
     },
     {
-      "story_id": "b4afdf96-3f09-5b31-a2a1-67dbda80533a",
-      "primary_category": "climate_environment",
+      "story_id": "92f944df-c84f-599c-84d7-c3cc8984e124",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "climate_environment",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Climate",
-        "#Environment"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/new-project-4-20261201175904.jpg?cid=502281",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/new-project-8-20261201184724.jpg?cid=502290",
       "image_caption": null,
-      "published_at": "2026-12-01T11:59:05+00:00",
+      "published_at": "2026-12-01T12:47:24+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.2118,
+      "importance_score": 6.0,
+      "rank_score": 3.499,
       "sources": [
         {
           "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/502281",
-          "title": "ডিসেম্বরে ২ দফা শৈত্যপ্রবাহের পূর্বাভাস, থাকবে ঘন কুয়াশা",
-          "snippet": "ডিসেম্বরে ২ দফা শৈত্যপ্রবাহের পূর্বাভাস, থাকবে ঘন কুয়াশা"
+          "url": "https://www.dhakapost.com/national/502290",
+          "title": "চাকরি থেকে বরখাস্ত হচ্ছেন ডিএমপির সাবেক যুগ্ম কমিশনার বিপ্লব কুমার",
+          "snippet": "চাকরি থেকে বরখাস্ত হচ্ছেন ডিএমপির সাবেক যুগ্ম কমিশনার বিপ্লব কুমার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ডিসেম্বরে মৃদু থেকে মাঝারি শৈত্যপ্রবাহ ও ঘন কুয়াশার পূর্বাভাস আবহাওয়া অধিদপ্তরের",
-        "title_en": "Met office forecasts mild to moderate cold waves and dense fog in December",
-        "summary_bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর জানিয়েছে, ডিসেম্বরে দেশের পশ্চিম ও উত্তরাঞ্চলে এক থেকে দুই দফা মৃদু থেকে মাঝারি শৈত্যপ্রবাহ বয়ে যেতে পারে।",
-        "summary_en": "The Bangladesh Meteorological Department has stated that one to two mild to moderate cold waves may sweep over the western and northern regions in December.",
+        "title_bn": "পলায়নের অভিযোগে চাকরি থেকে বরখাস্ত হচ্ছেন বিপ্লব কুমার সরকার",
+        "title_en": "Biplob Kumar Sarkar to be dismissed from service over fleeing charge",
+        "summary_bn": "পলায়নের অভিযোগে ডিএমপির সাবেক যুগ্ম পুলিশ কমিশনার বিপ্লব কুমার সরকারকে চাকরি থেকে বরখাস্ত করা হচ্ছে।",
+        "summary_en": "Former DMP Joint Police Commissioner Biplob Kumar Sarkar is being dismissed from service over fleeing charges.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T11:59:05+00:00",
-        "lead_bn": "বাংলাদেশ আবহাওয়া অধিদপ্তর জানিয়েছে, ডিসেম্বরে দেশের পশ্চিম ও উত্তরাঞ্চলে এক থেকে দুই দফা মৃদু থেকে মাঝারি শৈত্যপ্রবাহ বয়ে যেতে পারে।",
-        "lead_en": "The Bangladesh Meteorological Department has stated that one to two mild to moderate cold waves may sweep over the western and northern regions in December.",
+        "published_at": "2026-12-01T12:47:24+00:00",
+        "lead_bn": "পলায়নের অভিযোগে ডিএমপির সাবেক যুগ্ম পুলিশ কমিশনার বিপ্লব কুমার সরকারকে চাকরি থেকে বরখাস্ত করা হচ্ছে।",
+        "lead_en": "Former DMP Joint Police Commissioner Biplob Kumar Sarkar is being dismissed from service over fleeing charges.",
         "bullets_bn": [
-          "ডিসেম্বরে তাপমাত্রা ৬ থেকে ১০ ডিগ্রি সেলসিয়াসে নেমে আসার আশঙ্কা রয়েছে।",
-          "নদী অববাহিকায় মধ্যরাত থেকে সকাল পর্যন্ত মাঝারি থেকে ঘন কুয়াশা পড়তে পারে।",
-          "দক্ষিণ বঙ্গোপসাগর ও তৎসংলগ্ন এলাকায় এক থেকে দুটি লঘুচাপ সৃষ্টি হতে পারে।"
+          "স্বরাষ্ট্র মন্ত্রণালয়ের একটি ঊর্ধ্বতন দায়িত্বশীল সূত্র এ তথ্য নিশ্চিত করেছে।",
+          "তার ফাইল প্রস্তুত করা হয়েছে এবং স্বরাষ্ট্র সচিবের অনুমোদন পেলেই প্রজ্ঞাপন জারি করা হবে।",
+          "এর আগে বিনা অনুমতিতে কর্মস্থলে অনুপস্থিত থাকায় তাকে সাময়িক বরখাস্ত করা হয়েছিল।"
         ],
         "bullets_en": [
-          "Temperatures are feared to drop to 6 to 10 degrees Celsius in December.",
-          "Medium to dense fog may occur in river basins from midnight to morning.",
-          "One to two low pressures may form in the south Bay of Bengal and adjoining areas."
+          "A senior responsible source at the Ministry of Home Affairs confirmed the information.",
+          "His file is prepared and a notification will be issued once approved by the Home Secretary.",
+          "Earlier, he was temporarily suspended for being absent from work without permission."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নভেম্বর মাসে দেশে স্বাভাবিকের তুলনায় ১১৯ দশমিক ১ শতাংশ বেশি বৃষ্টিপাত রেকর্ড করা হয়েছে। ওই মাসে গড় স্বাভাবিক বৃষ্টিপাতের পরিমাণ ছিল ২৭ মিলিমিটার, যার বিপরীতে রেকর্ড করা হয় ৫৯ মিলিমিটার বৃষ্টিপাত। বঙ্গোপসাগরে সৃষ্ট ঘূর্ণিঝড় মুরাসু ও আকভানের প্রভাবে এই অতিরিক্ত বৃষ্টিপাত হয়।",
-        "details_en": "A 119.1 percent higher rainfall than normal was recorded in the country in November. The average normal rainfall for that month was 27 millimeters, against which 59 millimeters was recorded. This excess rainfall occurred due to the impact of cyclones Murasu and Akvan formed in the Bay of Bengal.",
-        "hook_bn": "ডিসেম্বরে শৈত্যপ্রবাহ ও ঘন কুয়াশার পূর্বাভাস",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার এলাকায় কুয়াশা ও শীতের অনুভূতি কেমন শুরু হয়েছে?"
+        "details_bn": "এর আগে ২৪ ফেব্রুয়ারি মৌখিক বা লিখিতভাবে অবহিত না করে বিনা অনুমতিতে কর্মস্থলে অনুপস্থিত থাকায় ডিএমপির সাবেক যুগ্ম পুলিশ কমিশনার বিপ্লব কুমার সরকারকে সাময়িক বরখাস্ত করা হয়েছিল।",
+        "details_en": "Earlier, former DMP Joint Police Commissioner Biplob Kumar Sarkar was temporarily suspended for being absent from work without permission and without oral or written notification.",
+        "hook_bn": "পলায়নের অভিযোগে বরখাস্ত হচ্ছেন বিপ্লব কুমার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
-      "trending": true,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T13:17:28.812686+00:00"
+      }
+    },
+    {
+      "story_id": "2ceee797-6f66-59ed-8f73-81a39a8e2cbe",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YWRtaXNzaW9uJTIwdGVzdHMlMjBjbHVzdGVyJTIwdW5pdmVyc2l0aWVzJTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTYxMzEwNDV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-01T12:43:03+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4844,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1185860",
+          "title": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা শুরু ১৯ মার্চ",
+          "snippet": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা শুরু ১৯ মার্চ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা শুরু ১৯ মার্চ।",
+        "title_en": "Admission tests for 24 cluster universities begin March 19.",
+        "summary_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক প্রথম বর্ষের ভর্তি পরীক্ষা আগামী ১৯ মার্চ শুরু করার প্রাথমিক সিদ্ধান্ত নেওয়া হয়েছে।",
+        "summary_en": "A preliminary decision has been taken to start the 2026-27 academic year first-year undergraduate admission tests for 24 cluster universities on March 19.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T12:43:03+00:00",
+        "lead_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক প্রথম বর্ষের ভর্তি পরীক্ষা আগামী ১৯ মার্চ শুরু করার প্রাথমিক সিদ্ধান্ত নেওয়া হয়েছে।",
+        "lead_en": "A preliminary decision has been taken to start the 2026-27 academic year first-year undergraduate admission tests for 24 cluster universities on March 19.",
+        "bullets_bn": [
+          "পরীক্ষা আগামী ১৯ মার্চ শুরু করার প্রাথমিক সিদ্ধান্ত নেওয়া হয়েছে।",
+          "ভর্তি পরীক্ষা ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক প্রথম বর্ষের জন্য নির্ধারিত।",
+          "পরীক্ষাটি গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের অধীনে অনুষ্ঠিত হবে।"
+        ],
+        "bullets_en": [
+          "A preliminary decision was taken to start the exams on March 19.",
+          "The admission test is meant for the 2026-27 academic year first-year undergraduate program.",
+          "The examination will be held under 24 cluster universities."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ১৯ মার্চ",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "গুচ্ছভুক্ত বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার এই প্রাথমিক তারিখ নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T12:02:53.008741+00:00"
+        "checked_at": "2026-12-01T13:17:28.812686+00:00"
+      }
+    },
+    {
+      "story_id": "47ef6c65-3d3d-53b9-8c59-ec24db098854",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2F479eny5v%2F16.jpg?rect=0%2C0%2C1276%2C670&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-01T12:32:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4475,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/education/6enz29l5xb",
+          "title": "শিক্ষার্থীদের ল্যাপটপ দেবে সরকার, কারা পাবেন জানালেন প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা",
+          "snippet": "শিক্ষার্থীদের ল্যাপটপ দেবে সরকার, কারা পাবেন জানালেন প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দেশের শীর্ষ জিপিএ-৫ প্রাপ্ত শিক্ষার্থীদের ল্যাপটপ দেবে সরকার",
+        "title_en": "Government will provide laptops to top GPA-5 students of the country",
+        "summary_bn": "প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা মাহদী আমিন জানিয়েছেন, দেশের ১১টি শিক্ষা বোর্ডের প্রতিটিতে জিপিএ–৫ পাওয়া শিক্ষার্থীদের মধ্য থেকে শীর্ষ ১০০ জনকে ল্যাপটপ দেওয়া হবে।",
+        "summary_en": "Prime Minister's Education Adviser Mahadi Amin stated that top 100 students among GPA-5 achievers in each of the 11 education boards will get laptops.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T12:32:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রীর শিক্ষা উপদেষ্টা মাহদী আমিন জানিয়েছেন, দেশের ১১টি শিক্ষা বোর্ডের প্রতিটিতে জিপিএ–৫ পাওয়া শিক্ষার্থীদের মধ্য থেকে শীর্ষ ১০০ জনকে ল্যাপটপ দেওয়া হবে।",
+        "lead_en": "Prime Minister's Education Adviser Mahadi Amin stated that top 100 students among GPA-5 achievers in each of the 11 education boards will get laptops.",
+        "bullets_bn": [
+          "বাংলাদেশ–চীন মৈত্রী সম্মেলন কেন্দ্রে ইউএনওদের সঙ্গে নির্বাহী সংলাপে এই ল্যাপটপ উপহার দেওয়ার ঘোষণা দেওয়া হয়।",
+          "মেয়েদের পড়াশোনা স্নাতক পাস পর্যন্ত অবৈতনিক করা হয়েছে এবং বৃত্তির সংখ্যা বাড়ানো হয়েছে।",
+          "জানুয়ারির মধ্যে ষষ্ঠ থেকে দ্বাদশ শ্রেণির প্রথম, দ্বিতীয় ও তৃতীয় স্থান অর্জনকারী মেয়েদের বিনা মূল্যে বাইসাইকেল দেওয়া হবে।"
+        ],
+        "bullets_en": [
+          "The announcement of gifting laptops was made during an executive dialogue with UNOs at the Bangladesh-China Friendship Conference Center.",
+          "Girls' education has been made tuition-free up to graduation and the number of stipends has been increased.",
+          "Female students ranking first, second, and third from sixth to twelfth grade will get free bicycles within January."
+        ],
+        "impact_bn": "জানুয়ারি থেকে প্রাথমিক পর্যায়ে বিনা মূল্যে স্কুলড্রেস, স্কুলব্যাগ, জুতা এবং প্রথম থেকে পঞ্চম শ্রেণি পর্যন্ত শিশুদের পুষ্টিকর খাবার দেওয়া হবে।",
+        "impact_en": "From January, primary students will receive free school dresses, school bags, shoes, and nutritious food for grades one to five.",
+        "details_bn": "মন্ত্রিপরিষদ বিভাগের আয়োজনে ইউএনওদের নিয়ে প্রথম কার্য অধিবেশনের প্রথম সেশনে শিক্ষাক্ষেত্রে সরকারের বিভিন্ন নীতিমালার বিষয় তুলে ধরা হয়। সেখানে শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন ও উপদেষ্টা মাহদী আমিন ইউএনওদের বিভিন্ন নীতিমালা ও নির্বাচনী ইশতেহারের অঙ্গীকারগুলো অবহিত করেন।",
+        "details_en": "Government policies in education were presented in the first session of the first working session with UNOs organized by the Cabinet Division. Education and Primary and Mass Education Minister A N M Ehsanul Haque Milan and Adviser Mahadi Amin briefed the UNOs on various policies and election manifesto commitments.",
+        "hook_bn": "সেরা শিক্ষার্থীদের ল্যাপটপ দেবে সরকার",
+        "kicker_bn": "শিক্ষা উদ্যোগ",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার শিক্ষাপ্রতিষ্ঠানগুলোতে এই সরকারি উদ্যোগগুলো সঠিকভাবে বাস্তবায়িত হচ্ছে কি না তা জানান।"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T13:17:28.812686+00:00"
       }
     }
   ]
