@@ -1,373 +1,376 @@
 {
-  "updated_at": "2026-12-01T14:00:51.288036",
+  "updated_at": "2026-12-01T15:01:00.406405",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "c1206927-4397-5b76-98de-212c891af91d",
-      "primary_category": "governance_law",
+      "story_id": "cf4e1fb8-f775-573f-bc15-89d967fe9f2d",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "governance_law",
-        "economy_business",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#TIB",
-        "#ExecutiveMagistrates",
-        "#Judiciary",
-        "#Bangladesh"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1760872646618-13594fc00567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dGliJTIwZGVtYW5kcyUyMHdpdGhkcmF3YWwlMjBqdWRpY2lhbCUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NjEzMzY5M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-01T13:30:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0992,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/tib-demands-withdrawal-gazette-granting-judicial-powers-executive-magistrates-1620051",
-          "title": "TIB demands withdrawal of gazette granting judicial powers to executive magistrates",
-          "snippet": "TIB demands withdrawal of gazette granting judicial powers to executive magistrates"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/rights/news/tib-calls-revoking-executive-magistrates-new-powers-arrest-issue-warrants-4337746",
-          "title": "TIB calls for revoking executive magistrates’ new powers to arrest, issue warrants",
-          "snippet": "TIB calls for revoking executive magistrates’ new powers to arrest, issue warrants"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1228230/",
-          "title": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রত্যাহারের দাবি টিআইবি’র",
-          "snippet": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রত্যাহারের দাবি টিআইবি’র"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা প্রত্যাহারের দাবি জানিয়েছে টিআইবি।",
-        "title_en": "TIB demands withdrawal of judicial powers granted to executive magistrates.",
-        "summary_bn": "ট্রান্সপারেন্সি ইন্টারন্যাশনাল বাংলাদেশ নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা দেওয়ার প্রজ্ঞাপন অবিলম্বে প্রত্যাহারের দাবি জানিয়েছে।",
-        "summary_en": "Transparency International Bangladesh has demanded the immediate withdrawal of a gazette granting judicial powers to executive magistrates.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T13:30:00+00:00",
-        "lead_bn": "ট্রান্সপারেন্সি ইন্টারন্যাশনাল বাংলাদেশ নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা দেওয়ার প্রজ্ঞাপন অবিলম্বে প্রত্যাহারের দাবি জানিয়েছে।",
-        "lead_en": "Transparency International Bangladesh has demanded the immediate withdrawal of a gazette granting judicial powers to executive magistrates.",
-        "bullets_bn": [
-          "সরকার ৩০ নভেম্বর দেশজুড়ে নির্বাহী ম্যাজিস্ট্রেটদের এই ক্ষমতা দিয়ে প্রজ্ঞাপন জারি করে।",
-          "টিআইবি নির্বাহী পরিচালক ড. ইফতেখারুজ্জামান বলেন এই সিদ্ধান্ত বিচার বিভাগের স্বাধীনতার পরিপন্থী।",
-          "সংস্থাটি সতর্ক করে বলেছে এই পদক্ষেপে নির্বাহী ক্ষমতার অপব্যবহারের ঝুঁকি তৈরি হতে পারে।"
-        ],
-        "bullets_en": [
-          "The government issued the gazette on 30 November granting the powers across the country.",
-          "TIB Executive Director Dr Iftekharuzzaman said the decision contradicts judicial separation.",
-          "The watchdog warned the move could facilitate the abuse of executive authority."
-        ],
-        "impact_bn": "এই সিদ্ধান্তের ফলে নাগরিকদের মৌলিক অধিকার হুমকির মুখে পড়তে পারে বলে জানিয়েছে টিআইবি।",
-        "impact_en": "The move could threaten citizens' fundamental rights, according to TIB.",
-        "details_bn": "সন্ত্রাস, নাশকতা ও সহিংসতা প্রতিরোধের যুক্তিতে সরকার নির্বাহী ম্যাজিস্ট্রেটদের অপরাধ আমলে নেওয়া, গ্রেপ্তার, পরোয়ানা জারি এবং কারাগারে পাঠানোর ক্ষমতা দিয়েছে। টিআইবি জানায়, ২০০৭ সালে মাসদার হোসেন মামলার পর বিচার বিভাগ ও নির্বাহী বিভাগের পৃথকীকরণ অর্জিত হয়েছিল। ফৌজদারি কার্যবিধির ১১(৪) ধারা অনুযায়ী হাইকোর্ট বিভাগের সঙ্গে পরামর্শ সাপেক্ষে সাময়িকভাবে বিচারিক দায়িত্ব দেওয়া যেতে পারে।",
-        "details_en": "The government empowered executive magistrates to take cognisance of offences, make arrests, issue arrest warrants and send persons to judicial custody to prevent terrorism, sabotage and violence. TIB noted that judicial separation was established in 2007 following the Masdar Hossain case. Under Section 11(4) of the Code, judicial duties can be temporarily assigned after consultation with the High Court Division.",
-        "hook_bn": "'মৌলিক অধিকার ও বিচার বিভাগের স্বাধীনতা হুমকির মুখে'",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "নির্বাহী ম্যাজিস্ট্রেটদের এই ক্ষমতা প্রদান নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T14:02:07.171151+00:00"
-      }
-    },
-    {
-      "story_id": "9bc92dd7-9bc6-506f-8eb7-b951ef65e2f6",
-      "primary_category": "governance_law",
-      "interest_categories": [
+        "world_diplomacy",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Flkuzo5yt%2Fbnp.jpeg?rect=0%2C180%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjEzNzMzM3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-01T06:20:20+00:00",
+      "published_at": "2026-12-01T14:40:15+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.5,
-      "rank_score": 3.6087,
+      "rank_score": 5.5077,
       "sources": [
         {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/bangladesh/capital/3309xw959t",
-          "title": "নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ ট্রাফিক পুলিশের",
-          "snippet": "নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ ট্রাফিক পুলিশের"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/823962/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%AA%E0%A7%81%E0%A6%A8%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%AC%E0%A6%BF%E0%A6%B2",
+          "title": "ভারতের লোকসভায় বিতর্কিত সীমানা পুনর্নির্ধারণ বিল পাস",
+          "snippet": "ভারতের লোকসভায় বিতর্কিত সীমানা পুনর্নির্ধারণ বিল পাস"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নয়াপল্টনে বিএনপির সমাবেশ ঘিরে ট্রাফিক পুলিশের বিশেষ পরিকল্পনা",
-        "title_en": "Traffic police take special plan for BNP rally in Nayapaltan",
-        "summary_bn": "রাজধানীর নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ দিয়েছে ট্রাফিক পুলিশ।",
-        "summary_en": "Traffic police advised using alternative roads to avoid traffic congestion surrounding the BNP rally in Nayapaltan.",
+        "title_bn": "ভারতের লোকসভায় সীমানা পুনর্নির্ধারণ বিল পাস হয়েছে।",
+        "title_en": "Boundary delimitation bill passed in Indian Lok Sabha.",
+        "summary_bn": "বিরোধীদের তীব্র আপত্তি ও উত্তপ্ত বিতর্কের মধ্যেই ভারতের লোকসভায় সংসদীয় আসনের সীমানা পুনর্নির্ধারণসংক্রান্ত সংবিধানের ১৩২তম সংশোধনী বিল পাস হয়েছে।",
+        "summary_en": "The 132nd constitutional amendment bill regarding parliamentary constituency boundary delimitation was passed in the Indian Lok Sabha amid fierce opposition objections.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "world_diplomacy",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T06:20:20+00:00",
-        "lead_bn": "রাজধানীর নয়াপল্টনে বিএনপির সমাবেশ ঘিরে যানজট এড়াতে বিকল্প রাস্তা ব্যবহারের পরামর্শ দিয়েছে ট্রাফিক পুলিশ।",
-        "lead_en": "Traffic police advised using alternative roads to avoid traffic congestion surrounding the BNP rally in Nayapaltan.",
+        "published_at": "2026-12-01T14:40:15+00:00",
+        "lead_bn": "বিরোধীদের তীব্র আপত্তি ও উত্তপ্ত বিতর্কের মধ্যেই ভারতের লোকসভায় সংসদীয় আসনের সীমানা পুনর্নির্ধারণসংক্রান্ত সংবিধানের ১৩২তম সংশোধনী বিল পাস হয়েছে।",
+        "lead_en": "The 132nd constitutional amendment bill regarding parliamentary constituency boundary delimitation was passed in the Indian Lok Sabha amid fierce opposition objections.",
         "bullets_bn": [
-          "সমাবেশস্থলের চারদিকে বিশেষ ডাইভারশন এবং কাকরাইলসহ প্রধান সংযোগস্থলগুলোয় বিকল্প রুট নির্ধারণ করা হয়েছে।",
-          "ঢাকা মেট্রোপলিটন পুলিশের অতিরিক্ত পুলিশ কমিশনার মো. আনিসুর রহমান এই তথ্য জানান।",
-          "ঢাকার বাইরে থেকে আসা নেতা-কর্মীদের যানবাহনের জন্য ঢাকা বিশ্ববিদ্যালয় থেকে পরীবাগ পর্যন্ত পার্কিংয়ের ব্যবস্থা করা হয়েছে।"
+          "সংসদের বিশেষ অধিবেশনে বিলটির পক্ষে ভোট দেন ৩৬৩ জন সংসদ সদস্য।",
+          "সংসদীয় আসনের সীমানা পুনর্নির্ধারণ ও নারী আসন সংরক্ষণ বাস্তবায়নের লক্ষ্যে বিলটি আনা হয়েছে।",
+          "এই বিল ঘিরে দেশটির বিভিন্ন রাজ্যের রাজনৈতিক প্রতিনিধিত্বের ভারসাম্য নিয়ে নতুন বিতর্ক তৈরি হয়েছে।"
         ],
         "bullets_en": [
-          "Special diversions around the rally venue and alternative routes at major connection points including Kakrail have been designated.",
-          "Md. Anisur Rahman, Additional Police Commissioner of Dhaka Metropolitan Police, shared this information.",
-          "Parking arrangements for vehicles of leaders and activists coming from outside Dhaka have been made from Dhaka University to Paribag."
+          "A total of 363 members of parliament voted in favor of the bill during the special session.",
+          "The bill was brought to implement parliamentary constituency boundary delimitation and women seat reservation.",
+          "This bill has created a new debate regarding the balance of political representation among the country's various states."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রাজধানীর নয়াপল্টনে বাংলাদেশ জাতীয়তাবাদী দলের (বিএনপি) সমাবেশ শুরু হয়েছে এবং সমাবেশে অংশ নিতে সকাল থেকে খণ্ড খণ্ড মিছিল নিয়ে নেতা-কর্মীরা আসতে শুরু করেছেন। সমাবেশকে কেন্দ্র করে নগরীতে গণপরিবহন ও মানুষের চাপ স্বাভাবিকের চেয়ে অনেক বাড়বে এবং পাঁচ লাখ মানুষের সমাগম হতে পারে বলে ধারণা করা হচ্ছে। পুলিশ কমিশনার ঢাকা বিশ্ববিদ্যালয়ের পুরো এলাকা থেকে পরীবাগ পর্যন্ত খালি জায়গা, খেলার মাঠ এবং প্রশস্ত রাস্তায় এক সারিতে গাড়ি পার্কিংয়ের নির্দেশ দিয়েছেন।",
-        "details_en": "The BNP rally has started in Nayapaltan, and leaders and activists have started coming in small processions since morning to join the rally. Due to the rally, public transport and human pressure in the city will increase much more than normal, and it is estimated that five lakh people may gather. The police commissioner has instructed to park vehicles in a single line on vacant spaces, playgrounds, and wide roads from the entire Dhaka University area to Paribag.",
-        "hook_bn": "পল্টনকেন্দ্রিক চারদিকে ডাইভারশন কার্যকর করা হয়েছে",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "বিকল্প রাস্তা ব্যবহারের এই নির্দেশনা যানজট কমাতে কতটা সাহায্য করবে বলে আপনার মনে হয়?"
+        "details_bn": "বিরোধীদের তীব্র আপত্তি ও উত্তপ্ত বিতর্কের মধ্যেই ১ ডিসেম্বর সংসদীয় আসনের সীমানা পুনর্নির্ধারণসংক্রান্ত সংবিধানের ১৩২তম সংশোধনী বিলটি লোকসভায় পাস হয়। সংসদীয় আসনের সীমানা পুনর্নির্ধারণ ও নারী আসন সংরক্ষণ বাস্তবায়নের লক্ষ্যে আনা এই বিলের পক্ষে সংসদের বিশেষ অধিবেশনে ৩৬৩ জন সংসদ সদস্য ভোট দেন।",
+        "details_en": "Amid fierce opposition objections and heated debate, the 132nd constitutional amendment bill regarding parliamentary constituency boundary delimitation was passed in the Lok Sabha on 1 December. A total of 363 members of parliament voted in favor of the bill, which was introduced to implement boundary delimitation and women seat reservation.",
+        "hook_bn": "ভারতের লোকসভায় সীমানা পুনর্নির্ধারণ বিল পাস",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": true,
-      "social_appeal": 7.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T14:02:07.171151+00:00"
+        "checked_at": "2026-12-01T15:02:49.436568+00:00"
       }
     },
     {
-      "story_id": "639a3a48-7bdb-55a4-b8bd-27954b6b0766",
+      "story_id": "c8a891c3-4113-501c-ada2-e4bfda2996ff",
       "primary_category": "sports_fitness",
       "interest_categories": [
         "sports_fitness",
-        "world_diplomacy"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshFootball",
-        "#TohuraKhatun",
-        "#Singapore"
+        "#Sports",
+        "#BangladeshCricket"
       ],
-      "image_url": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c3RhZGl1bSUyMGZvb3RiYWxsJTIwY3JpY2tldCUyMHNwb3J0cyUyMG1hdGNofGVufDF8MHx8fDE3OTYxMzM3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.channelionline.com/2026/12/426007.jpg?w=1200",
       "image_caption": null,
-      "published_at": "2026-12-01T13:41:50+00:00",
+      "published_at": "2026-12-01T14:56:40+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5328,
+      "importance_score": 6.25,
+      "rank_score": 3.8857,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/sport/football/426316/tohura-nets-brace-as-bangladesh-thrash-singapore",
-          "title": "Tohura nets brace as Bangladesh thrash Singapore 5-1 in first friendly",
-          "snippet": "Tohura nets brace as Bangladesh thrash Singapore 5-1 in first friendly"
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/bangladesh-start-poorly-against-proteas/",
+          "title": "প্রোটিয়াদের বিপক্ষে ওয়ানডেতে শুরুটা ভালো হল না বাংলাদেশের",
+          "snippet": "প্রোটিয়াদের বিপক্ষে ওয়ানডেতে শুরুটা ভালো হল না বাংলাদেশের"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/sports/502322",
+          "title": "ওয়ানডেতেও হার দিয়ে শুরু বাংলাদেশের",
+          "snippet": "ওয়ানডেতেও হার দিয়ে শুরু বাংলাদেশের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সিঙ্গাপুরকে ৫-১ গোলে হারাল বাংলাদেশ নারী ফুটবল দল",
-        "title_en": "Bangladesh women beat Singapore 5-1 in friendly",
-        "summary_bn": "ফিফা আন্তর্জাতিক প্রীতি ম্যাচের প্রথমটিতে সিঙ্গাপুরকে ৫-১ গোলে হারিয়েছে বাংলাদেশ নারী জাতীয় ফুটবল দল।",
-        "summary_en": "Bangladesh women national football team thrashed hosts Singapore 5-1 in their first international friendly.",
+        "title_bn": "সাউথ আফ্রিকার বিপক্ষে প্রথম ওয়ানডেতে হেরে গেল বাংলাদেশ।",
+        "title_en": "Bangladesh lost the first ODI against South Africa.",
+        "summary_bn": "সাউথ আফ্রিকার বিপক্ষে তিন ম্যাচ ওয়ানডে সিরিজের প্রথমটিতে ৬ উইকেটে হেরে ১-০তে পিছিয়ে পড়েছে বাংলাদেশ।",
+        "summary_en": "Bangladesh fell 1-0 behind after losing the first of a three-match ODI series by six wickets against South Africa.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "sports_fitness",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T13:41:50+00:00",
-        "lead_bn": "ফিফা আন্তর্জাতিক প্রীতি ম্যাচের প্রথমটিতে সিঙ্গাপুরকে ৫-১ গোলে হারিয়েছে বাংলাদেশ নারী জাতীয় ফুটবল দল।",
-        "lead_en": "Bangladesh women national football team thrashed hosts Singapore 5-1 in their first international friendly.",
+        "published_at": "2026-12-01T14:56:40+00:00",
+        "lead_bn": "সাউথ আফ্রিকার বিপক্ষে তিন ম্যাচ ওয়ানডে সিরিজের প্রথমটিতে ৬ উইকেটে হেরে ১-০তে পিছিয়ে পড়েছে বাংলাদেশ।",
+        "lead_en": "Bangladesh fell 1-0 behind after losing the first of a three-match ODI series by six wickets against South Africa.",
         "bullets_bn": [
-          "ম্যাচটি অনুষ্ঠিত হয় বিশান স্টেডিয়ামে।",
-          "বাংলাদেশের হয়ে জোড়া গোল করেন তহুরা খাতুন।",
-          "দুই ম্যাচের প্রীতি সিরিজের অংশ এটি।"
+          "কুগম্পো সিটির বাফেলো পার্কে টসে জিতে আগে ব্যাট করে ৪৯.৩ ওভারে ২৪৫ রানে থামে বাংলাদেশ।",
+          "জবাবে নেমে ৩৬.৫ ওভারে জয়ের লক্ষ্যে পৌঁছে যায় সাউথ আফ্রিকা।",
+          "বাংলাদেশ বোলারদের মধ্যে তানভীর ইসলাম দুটি এবং মেহেদী হাসান মিরাজ ও মোস্তাফিজুর রহমান একটি করে উইকেট নেন।"
         ],
         "bullets_en": [
-          "The match took place at Bishan Stadium.",
-          "Tohura Khatun scored twice for Bangladesh.",
-          "This was the first of a two-match friendly series."
+          "Batting first after winning the toss at Buffalo Park in East London, Bangladesh were bowled out for 245 in 49.3 overs.",
+          "In reply, South Africa reached the target in 36.5 overs.",
+          "Among Bangladeshi bowlers, Tanvir Islam took two wickets while Mehidy Hasan Miraz and Mustafizur Rahman took one wicket each."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "সিঙ্গাপুরের বিপক্ষে ৫-১ গোলের জয়",
+        "details_bn": "সাউথ আফ্রিকার বিপক্ষে টেস্টে ২-০ ব্যবধানে হারের পর ওয়ানডে সিরিজেও শুরুটা ভালো হয়নি বাংলাদেশের। তাওহীদ হৃদয়ের ফিফটিতে লড়াইয়ের পুঁজি পেলেও প্রোটিয়াদের তিন ফিফটির সামনে লড়াই জমাতে পারেনি বাংলাদেশ। রান তাড়ায় লুহান-ড্রি প্রিটোরিয়াস ও কুইন্টন ডি কক ঝড়ো জুটি গড়েন। এর আগে বাংলাদেশের পক্ষে তাওহীদ হৃদয় ৬৮ এবং পারভেজ হোসেন ইমন ৪৩ রান করেন।",
+        "details_en": "Following a 2-0 defeat in the Test series against South Africa, Bangladesh also had a poor start in the ODI series. Although Towhid Hridoy's fifty provided a fighting total, Bangladesh failed to put up a fight against three fifties from the Proteas. Chasing the target, Lhuan-dre Pretorius and Quinton de Kock built a strong opening partnership. Earlier for Bangladesh, Towhid Hridoy scored 68 runs and Parvez Hossain Emon scored 43 runs.",
+        "hook_bn": "সাউথ আফ্রিকার বিপক্ষে ওয়ানডেতে হার বাংলাদেশের",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 1,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T15:02:49.436568+00:00"
+      }
+    },
+    {
+      "story_id": "4db54807-4fce-5c82-9ae3-db3ae254503b",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#AwamiLeague",
+        "#Narsingdi",
+        "#Monohardi"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Narsingdi%20cocktail%20blasts.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-01T13:50:30+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.6459,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/5-injured-crude-bomb-blast-during-awami-league-procession-narsingdi-4337791",
+          "title": "5 injured in crude bomb blast during Awami League procession in Narsingdi",
+          "snippet": "5 injured in crude bomb blast during Awami League procession in Narsingdi"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1185894",
+          "title": "আওয়ামী লীগের মিছিলে হাতবোমা বিস্ফোরণে দুজন নিহত",
+          "snippet": "আওয়ামী লীগের মিছিলে হাতবোমা বিস্ফোরণে দুজন নিহত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নরসিংদীর মনোহরদীতে হাতবোমা বিস্ফোরণে দুজন নিহত ও পাঁচজন আহত হয়েছেন।",
+        "title_en": "Two killed and five injured in crude bomb blasts in Narsingdi.",
+        "summary_bn": "নরসিংদীর মনোহরদীতে নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে বহন করা হাতবোমা বিস্ফোরণে দুজন নিহত ও পাঁচজন আহত হয়েছেন।",
+        "summary_en": "Two people were killed and five others injured in crude bomb explosions during an Awami League procession in Monohardi, Narsingdi.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T13:50:30+00:00",
+        "lead_bn": "নরসিংদীর মনোহরদীতে নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে বহন করা হাতবোমা বিস্ফোরণে দুজন নিহত ও পাঁচজন আহত হয়েছেন।",
+        "lead_en": "Two people were killed and five others injured in crude bomb explosions during an Awami League procession in Monohardi, Narsingdi.",
+        "bullets_bn": [
+          "মািশাকান্দী এলাকার মনোহরদী-হাতিরদিয়া বাইপাস সড়কে দুপুর দুইটার দিকে বিস্ফোরণগুলো ঘটে।",
+          "পুলিশ ও স্থানীয় সূত্রে জানা যায়, দেড়শতাধিক কর্মী মিছিলে অংশ নিয়ে তিনটি হাতবোমা বিস্ফোরণ ঘটায়।",
+          "মনোহরদী থানা পুলিশ ঘটনাস্থলে পৌঁছালে তাদের লক্ষ্য করেও হাতবোমা ছোড়া হয়।"
+        ],
+        "bullets_en": [
+          "The explosions occurred around 2:00pm on the Monohardi-Hatirdia bypass road in the Maishakandi area.",
+          "Police and locals reported that over 150 activists gathered and detonated three crude bombs.",
+          "When Monohardi police arrived at the scene, crude bombs were also hurled at them."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ঘটনার সময় প্রোটেস্টারদের বহনকারী একটি ব্যাটারিচালিত অটোরিকশার ভেতরে রাখা হাতবোমাগুলো বিস্ফোরিত হয়। আহত ব্যক্তিদের মধ্যে আমিন মোল্লা মনোহরদী উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসাধীন আছেন এবং চারজনকে গাজীপুরের কাপাসিয়া উপজেলা স্বাস্থ্য কমপ্লেক্সে পাঠানো হয়। গুরুতর আহত অবস্থায় ফাহিম নামের একজনকে ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়। তবে জিউ নিউজ ২৪-এর তথ্য অনুযায়ী নিহত দুজনের তাৎক্ষণিক নাম-পরিচয় জানা যায়নি।",
+        "details_en": "The crude bombs allegedly kept inside a battery-run auto-rickshaw carrying some of the protesters exploded, injuring five people. Amin Molla is receiving treatment at Monohardi Upazila Health Complex, while four others were taken to Kapasia Upazila Health Complex in Gazipur. Fahim, in critical condition, was referred to Dhaka Medical College Hospital. Jago News 24 reported that the identities of the two deceased were not immediately known.",
+        "hook_bn": "মনোহরদীতে বোমা বিস্ফোরণে নিহত দুই",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T14:02:07.171151+00:00"
+        "checked_at": "2026-12-01T15:02:49.436568+00:00"
       }
     },
     {
-      "story_id": "9ece3a4c-4cd6-5c17-9048-cc7f48278825",
-      "primary_category": "economy_business",
+      "story_id": "2246df0b-9cee-596a-8f1a-4e1bf97d48e2",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "economy_business"
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshBank",
-        "#Sukuk",
-        "#Investment"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/30/bangladesh-bank-bond.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-07%2Fepewzf54%2FUntitled-1.jpg?rect=0%2C0%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-01T13:40:00+00:00",
+      "published_at": "2026-12-01T13:28:07+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5266,
+      "importance_score": 5.75,
+      "rank_score": 3.0201,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/banking/investors-rush-tk3000cr-sukuk-bids-exceed-target-more-10-times-1620066",
-          "title": "Investors rush for Tk3,000cr Sukuk, bids exceed target by more than 10 times",
-          "snippet": "Investors rush for Tk3,000cr Sukuk, bids exceed target by more than 10 times"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সুফুক বিডের পরিমাণ লক্ষ্যমাত্রার চেয়ে দশ গুণ ছাড়াল",
-        "title_en": "Investors bid over ten times the target for government Sukuk",
-        "summary_bn": "বিনিয়োগকারীরা সরকারের তিন হাজার কোটি টাকার স্বল্পমেয়াদী সুসুক কেনার জন্য ৩০ হাজার ২৬৮ কোটি টাকার বিড জমা দিয়েছেন।",
-        "summary_en": "Investors submitted bids worth Tk30,268 crore for the government's Tk3,000 crore short-term Sukuk.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T13:40:00+00:00",
-        "lead_bn": "বিনিয়োগকারীরা সরকারের তিন হাজার কোটি টাকার স্বল্পমেয়াদী সুসুক কেনার জন্য ৩০ হাজার ২৬৮ কোটি টাকার বিড জমা দিয়েছেন।",
-        "lead_en": "Investors submitted bids worth Tk30,268 crore for the government's Tk3,000 crore short-term Sukuk.",
-        "bullets_bn": [
-          "বাংলাদেশ ব্যাংক সফল বিডারদের মাঝে প্রো-রাটা ভিত্তিতে সুসুক বরাদ্দ করেছে।",
-          "এই সুসুকের মেয়াদ ১৮২ দিন এবং বার্ষিক ইজারা ভাড়ার হার ৭.৫০ শতাংশ।",
-          "বরাদ্দকৃত সুসুক আগামী ২ ডিসেম্বর থেকে সেকেন্ডারি বাজারে লেনদেন করা যাবে।"
-        ],
-        "bullets_en": [
-          "Bangladesh Bank allocated the Sukuk to successful bidders on a pro-rata basis.",
-          "The Sukuk has a tenure of 182 days and offers an annual Ijara rental rate of 7.50%.",
-          "The allocated Sukuk will be tradable on the secondary market from 2 December."
-        ],
-        "impact_bn": "সাধারণ খুচরা বিনিয়োগকারীরা এই শরিয়াহভিত্তিক সরকারি বিনিয়োগ সরঞ্জামে প্রবেশের সুযোগ পেয়ে ৫২.৭০ কোটি টাকার সুসুক বরাদ্দ পেয়েছেন।",
-        "impact_en": "Retail investors expanded opportunities to access Shariah-compliant government investment instruments with Tk52.70 crore allocated against successful bids.",
-        "details_bn": "বাংলাদেশ ব্যাংকের হেডকোয়ার্টারে আয়োজিত নিলামে দ্বিতীয় শর্ট-টার্ম বাংলাদেশ গভমেন্ট ইনভেস্টমেন্ট সুসুক (শর্ট-টার্ম বিজিআইএস-১৮২ দিন) এর জন্য এই বরাদ্দ দেওয়া হয়। সরকারের গুরুত্বপূর্ণ গ্রামীণ অবকাঠামো উন্নয়ন প্রকল্পের বিপরীতে অগ্রাধিকার ভিত্তিতে এই সুসুক ইস্যু করা হয়েছে। ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলো তাদের ক্রয়কৃত সুসুক সংবিধিবদ্ধ তারল্য অনুপাত হিসেবে রাখতে পারবে।",
-        "details_en": "The allocation was made at an auction held at Bangladesh Bank headquarters for the second Short-Term Bangladesh Government Investment Sukuk. It was issued against the government's Important Rural Infrastructure Development Project on Priority Basis. Banks and financial institutions can hold their purchased Sukuk as part of their Statutory Liquidity Reserve.",
-        "hook_bn": "৩০০০ কোটি টাকার সুসুকের বিপরীতে ৩০২৬৮ কোটি টাকার বিড",
-        "kicker_bn": "বিনিয়োগ",
-        "share_value": true,
-        "question_bn": "সরকারের শরিয়াহভিত্তিক এই স্বল্পমেয়াদী সুসুক বিনিয়োগে আপনার অভিজ্ঞতা কেমন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-01T14:02:07.171151+00:00"
-      }
-    },
-    {
-      "story_id": "49b04553-00c3-5960-a258-54f22c5f0195",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#Israel",
-        "#GadiEisenkot",
-        "#BenjaminNetanyahu"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/01/israeli_former_military_chief_gadi_eisenkot.png",
-      "image_caption": null,
-      "published_at": "2026-12-01T13:05:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6106,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-eisenkot-reaches-coalition-agreement-centre-right-political-party",
-          "title": "Israel's Eisenkot reaches a coalition agreement with a centre-right political party",
-          "snippet": "Israel's Eisenkot reaches a coalition agreement with a centre-right political party"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/edtw97u0x5",
+          "title": "বাংলাদেশের মুক্তিযুদ্ধে ভারতের অবদান নথিভুক্ত ইতিহাস: স্পিকারের বক্তব্য নিয়ে প্রশ্নে জয়সোয়াল",
+          "snippet": "বাংলাদেশের মুক্তিযুদ্ধে ভারতের অবদান নথিভুক্ত ইতিহাস: স্পিকারের বক্তব্য নিয়ে প্রশ্নে জয়সোয়াল"
         },
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/international/502301",
-          "title": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট",
-          "snippet": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/politics/post-1228237/",
+          "title": "মুক্তিযুদ্ধে সমর্থন ব্যক্তিগত মতামতের বিষয় নয়, নথিভুক্ত ইতিহাস: ভারত",
+          "snippet": "মুক্তিযুদ্ধে সমর্থন ব্যক্তিগত মতামতের বিষয় নয়, নথিভুক্ত ইতিহাস: ভারত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট",
-        "title_en": "Israel Eisenkot reaches a coalition agreement with a political party",
-        "summary_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে পৌঁছেছেন গাদি আইজেনকোট এবং একটি কেন্দ্র-ডানপন্থী রাজনৈতিক দল একটি জোট চুক্তিতে পৌঁছেছে।",
-        "summary_en": "Israel Eisenkot and a centre-right political party have reached a coalition agreement, moving closer to forming a government.",
+        "title_bn": "মুক্তিযুদ্ধে ভারতের অবদান নথিভুক্ত ইতিহাস, মন্তব্য রণধীর জয়সোয়ালের",
+        "title_en": "Indian support in Bangladesh liberation war is documented history, says Jaiswal",
+        "summary_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল বলেছেন, বাংলাদেশের মুক্তিযুদ্ধে ভারত যা করেছে তা নথিভুক্ত ইতিহাস এবং তা শত চেষ্টা করেও মোছা যাবে না।",
+        "summary_en": "Indian External Affairs Ministry spokesperson Randhir Jaiswal said that what India did during Bangladesh liberation war is documented history.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "governance_law"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T13:05:00+00:00",
-        "lead_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে পৌঁছেছেন গাদি আইজেনকোট এবং একটি কেন্দ্র-ডানপন্থী রাজনৈতিক দল একটি জোট চুক্তিতে পৌঁছেছে।",
-        "lead_en": "Israel Eisenkot and a centre-right political party have reached a coalition agreement, moving closer to forming a government.",
+        "published_at": "2026-12-01T13:28:07+00:00",
+        "lead_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল বলেছেন, বাংলাদেশের মুক্তিযুদ্ধে ভারত যা করেছে তা নথিভুক্ত ইতিহাস এবং তা শত চেষ্টা করেও মোছা যাবে না।",
+        "lead_en": "Indian External Affairs Ministry spokesperson Randhir Jaiswal said that what India did during Bangladesh liberation war is documented history.",
         "bullets_bn": [
-          "গাদি আইজেনকোট একটি কেন্দ্র-ডানপন্থী রাজনৈতিক দলের সঙ্গে জোট চুক্তি করেছেন।",
-          "ইসরায়েলে সরকার গঠনের প্রক্রিয়াটি এই চুক্তির মাধ্যমে এগিয়ে চলেছে।",
-          "বেনিয়ামিন নেতানিয়াহুর সঙ্গে সম্পর্কিত রাজনৈতিক প্রেক্ষাপটে এই ঘটনা ঘটেছে।"
+          "জাতীয় সংসদের স্পিকার হাফিজ উদ্দিন আহমদের সাম্প্রতিক মন্তব্যের জবাবে ভারতের পররাষ্ট্র মন্ত্রণালয় এই অবস্থান তুলে ধরে।",
+          "রণধীর জয়সোয়াল জানান, অপারেশন সার্চলাইটের সময় ২৫ মার্চ জনগণের ওপর অত্যাচারের ঐতিহাসিক বাস্তবতা চুনকাম করে মোছা যাবে না।",
+          "গঙ্গা পানিচুক্তির নবায়নের বিষয়ে যৌথ নদী কমিশন সিদ্ধান্ত নেবে বলে জানান ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র।"
         ],
         "bullets_en": [
-          "Gadi Eisenkot has reached a coalition agreement with a centre-right political party.",
-          "This agreement brings Israel closer to government formation.",
-          "The political development takes place within the context of Benjamin Netanyahu."
+          "The Indian External Affairs Ministry stated its position in response to recent remarks by National Parliament Speaker Hafiz Uddin Ahmad.",
+          "Randhir Jaiswal stated that the historical reality of atrocities on March 25 during Operation Searchlight cannot be erased by whitewashing.",
+          "The Indian ministry spokesperson stated that the Joint Rivers Commission will decide on the renewal of the Ganges water treaty."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ইসরায়েলে সরকার গঠনের দ্বারপ্রান্তে আইজেনকোট",
+        "details_bn": "জাতীয় সংসদের স্পিকার হাফিজ উদ্দিন আহমদ সম্প্রতি পাকিস্তান সফরে গিয়ে মুক্তিযুদ্ধ চলাকালে ভারতের ভূমিকা নিয়ে মন্তব্য করেন। তিনি ভারতকে মুসলিমবিরোধী আখ্যা দিয়ে বলেন, ভারতের লক্ষ্য ছিল পাকিস্তানকে দুর্বল করা। ঢাকায় ফেরার পর তিনি ভারতের প্রতি কৃতজ্ঞতা প্রকাশ করলেও জানান যে মানবতাবোধে অনুপ্রাণিত হয়ে ভারত বাংলাদেশকে সমর্থন করেনি। এছাড়া ব্রিফিংয়ে শেখ হাসিনার স্বদেশ প্রত্যাবর্তন এবং গঙ্গা চুক্তি নিয়ে ভারতের অবস্থানের বিষয়েও প্রশ্ন করা হয়।",
+        "details_en": "National Parliament Speaker Hafiz Uddin Ahmad recently visited Pakistan and made remarks regarding India's role during the liberation war, calling India anti-Muslim and stating India's goal was to weaken Pakistan. After returning to Dhaka, he expressed gratitude to India while stating India did not support Bangladesh out of humanism. During the briefing, questions were also raised about Sheikh Hasina's potential return and India's stance on the Ganges treaty.",
+        "hook_bn": "'নথিভুক্ত ইতিহাস মোছা যাবে না'",
+        "kicker_bn": "ভারতের প্রতিক্রিয়া",
+        "share_value": false,
+        "question_bn": "মুক্তিযুদ্ধে ভারতের ভূমিকা নিয়ে দুই দেশের সম্পর্কের এই টানাপোড়েনকে আপনি কীভাবে দেখেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-01T15:02:49.436568+00:00"
+      }
+    },
+    {
+      "story_id": "53a9cfe4-c6f4-52e5-bdf7-d7512d489a19",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Mauritania",
+        "#Senegal",
+        "#Spain"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b0ecdc6a664-1796132294.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-01T13:41:44+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3138,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
+          "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+          "snippet": "More than 100 killed after boat carrying migrants capsizes off Mauritania"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1185893",
+          "title": "ইউরোপে যাওয়ার পথে নৌকাডুবি, শতাধিক অভিবাসনপ্রত্যাশী নিহত",
+          "snippet": "ইউরোপে যাওয়ার পথে নৌকাডুবি, শতাধিক অভিবাসনপ্রত্যাশী নিহত"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/foreign/europe/984556/%E0%A6%AE%E0%A7%8C%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%89%E0%A6%AA%E0%A6%95%E0%A7%82%E0%A6%B2%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B6%E0%A7%80-%E0%A6%A8%E0%A7%8C%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+          "title": "মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশী নৌকাডুবি, নিহত ১০০",
+          "snippet": "মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশী নৌকাডুবি, নিহত ১০০"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মৌরিতানিয়া উপকূলে নৌকাডুবিতে শতাধিক অভিবাসনপ্রত্যাশীর মৃত্যু",
+        "title_en": "More than 100 migrants die in boat capsizing off Mauritania",
+        "summary_bn": "পশ্চিম আফ্রিকা থেকে ইউরোপে যাওয়ার পথে মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশীদের বহনকারী একটি নৌকা ডুবে শতাধিক মানুষ নিহত হয়েছেন।",
+        "summary_en": "More than 100 people died after a boat carrying migrants capsized off the coast of Mauritania.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T13:41:44+00:00",
+        "lead_bn": "পশ্চিম আফ্রিকা থেকে ইউরোপে যাওয়ার পথে মৌরিতানিয়া উপকূলে অভিবাসনপ্রত্যাশীদের বহনকারী একটি নৌকা ডুবে শতাধিক মানুষ নিহত হয়েছেন।",
+        "lead_en": "More than 100 people died after a boat carrying migrants capsized off the coast of Mauritania.",
+        "bullets_bn": [
+          "নৌকাটিতে প্রায় ৩০০ জন আরোহী ছিলেন বলে জানিয়েছেন বার্গনির মেয়র জিব্রিল ফায়ে।",
+          "সেনেগালের ডাকার অঞ্চলের মৎস্য শহর বার্গনি থেকে স্পেনের উদ্দেশ্যে যাত্রা করেছিল নৌকাটি।",
+          "স্পেনের স্বরাষ্ট্রমন্ত্রীর পরিসংখ্যান অনুযায়ী, চলতি বছরের জানুয়ারি থেকে ১৫ নভেম্বর পর্যন্ত ২৪ হাজার ৩৬৪ জন অভিবাসী স্পেনের ক্যানারি দ্বীপপুঞ্জে পৌঁছেছেন।"
+        ],
+        "bullets_en": [
+          "About 300 people were on board the boat, according to Djibril Faye, the mayor of Bargny.",
+          "The boat departed from Bargny, a fishing town in Senegal’s Dakar region, and was headed toward Spain.",
+          "A total of 24,364 migrants reached Spain’s Canary Islands between January 1 and November 15, according to the Spanish Interior Ministry."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সেনেগালে অর্থনৈতিক সংকট, উচ্চ যুব বেকারত্ব এবং মাছের সরবরাহ হ্রাসের কারণে সাম্প্রতিক মাসগুলোতে দেশ ছেড়ে যাওয়ার হার বেড়েছে। সেনেগালের প্রেসিডেন্ট বাসিরু দিওমায়ে ফায়ে এই যাত্রার আয়োজক পাচারকারীদের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়ার হুমকি দিয়েছেন। এর আগে নভেম্বরের শুরুতে উত্তর-পশ্চিম সেনেগাল উপকূলে স্পেনের দিকে যাওয়া একটি নৌকা ডুবে অন্তত ৩৪ জন মারা গিয়েছিলেন। জাতিসংঘের শরণার্থী সংস্থার তথ্য অনুযায়ী, নভেম্বরের প্রথম ১২ দিনেই ক্যানারি দ্বীপপুঞ্জে আট হাজার ২০০ জনের বেশি অভিবাসী পৌঁছেছেন।",
+        "details_en": "Departures from Senegal have surged in recent months as the country faces an economic crisis, high youth unemployment and dwindling fishing stocks. Senegal’s President Bassirou Diomaye Faye threatened to crack down on smugglers organising the crossings. Earlier in November, at least 34 people died in a similar incident when a boat sank off northwestern Senegal. More than 8,200 migrants arrived in the Canary Islands in the first 12 days of November, according to the United Nations refugee agency.",
+        "hook_bn": "মৌরিতানিয়া উপকূলে নৌকাডুবি, শতাধিক নিহত",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 3.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-01T14:02:07.171151+00:00"
+        "checked_at": "2026-12-01T15:02:49.436568+00:00"
       }
     }
   ]
