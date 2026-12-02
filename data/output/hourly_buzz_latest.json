@@ -1,310 +1,95 @@
 {
-  "updated_at": "2026-12-02T10:00:43.172095",
+  "updated_at": "2026-12-02T11:00:49.884257",
   "total_stories": 6,
   "stories": [
     {
-      "story_id": "d9b19ea5-0b68-5133-a359-990108135f0c",
-      "primary_category": "governance_law",
+      "story_id": "ff2cefef-bf09-5a2f-9f3f-a30ef9bdef3c",
+      "primary_category": "society_education",
       "interest_categories": [
-        "governance_law",
         "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Kushtia",
-        "#GkIrrigationProject"
+        "#MeaslesOutbreak",
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://images.unsplash.com/photo-1630330349438-206954d8ad14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cHJpbWUlMjBtaW5pc3RlciUyMHRhcmlxdWUlMjByYWhtYW4lMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTYyMDU3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1722944759942-791464a16ee0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bWVhc2xlcyUyMGRlYXRoJTIwdG9sbCUyMGJhbmdsYWRlc2glMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NjIwOTI4Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-02T09:41:53+00:00",
+      "published_at": "2026-12-02T10:33:33+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.8866,
+      "importance_score": 7.5,
+      "rank_score": 5.4768,
       "sources": [
         {
           "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426388/pm-reaches-kushtia-to-launch-gk-irrigation-project",
-          "title": "PM reaches Kushtia to launch GK irrigation project",
-          "snippet": "PM reaches Kushtia to launch GK irrigation project"
+          "url": "https://www.dhakatribune.com/bangladesh/health/426401/measles-outbreak-death-toll-reaches-1-402-as-five",
+          "title": "Measles outbreak: Death toll reaches 1,402 as five die in 24 hours",
+          "snippet": "Measles outbreak: Death toll reaches 1,402 as five die in 24 hours"
         },
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/pm-reaches-kushtia-launch-gk-irrigation-project-1620826",
-          "title": "PM reaches Kushtia to launch GK irrigation project",
-          "snippet": "PM reaches Kushtia to launch GK irrigation project"
+          "url": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-bangladesh-crosses-1400-1620936",
+          "title": "Measles death toll in Bangladesh crosses 1,400",
+          "snippet": "Measles death toll in Bangladesh crosses 1,400"
         },
         {
           "name": "Channel i",
-          "url": "https://www.channelionline.com/prime-minister-tareq-rahman-kushtia/",
-          "title": "কুষ্টিয়ায় পৌঁছেছেন প্রধানমন্ত্রী",
-          "snippet": "কুষ্টিয়ায় পৌঁছেছেন প্রধানমন্ত্রী"
+          "url": "https://www.channelionline.com/5-more-die-fever-dhaka/",
+          "title": "হামে আরও ৫ জনের মৃত্যু",
+          "snippet": "হামে আরও ৫ জনের মৃত্যু"
         },
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/824091/%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%87%E0%A6%9A-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%81%E0%A6%A8%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A7%87%E0%A6%B0",
-          "title": "কুষ্টিয়ায় সেচ প্রকল্পের পুনর্বাসন কার্যক্রমের উদ্বোধনী অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
-          "snippet": "কুষ্টিয়ায় সেচ প্রকল্পের পুনর্বাসন কার্যক্রমের উদ্বোধনী অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী"
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/health/984704/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%86%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A7%A7%E0%A7%A9%E0%A7%AE%E0%A7%AC",
+          "title": "হামের উপসর্গে আরও পাঁচজনের মৃত্যু, আক্রান্ত ১৩৮৬",
+          "snippet": "হামের উপসর্গে আরও পাঁচজনের মৃত্যু, আক্রান্ত ১৩৮৬"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কুষ্টিয়ায় গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের উদ্বোধন করলেন প্রধানমন্ত্রী তারেক রহমান।",
-        "title_en": "Prime Minister Tarique Rahman inaugurated the GK irrigation project in Kushtia.",
-        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান কুষ্টিয়ায় গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের জরুরি রক্ষণাবেক্ষণ ও পুনর্বাসন কার্যক্রমের উদ্বোধন করেছেন।",
-        "summary_en": "Prime Minister Tarique Rahman inaugurated the emergency maintenance and rehabilitation work of the Ganges-Kobadak irrigation project in Kushtia.",
+        "title_bn": "দেশে হামে মৃত্যুর সংখ্যা বেড়ে ১ হাজার ৪০২ জনে পৌঁছেছে",
+        "title_en": "Measles death toll in Bangladesh reaches 1,402",
+        "summary_bn": "দেশে ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও পাঁচজনের মৃত্যু হয়েছে এবং নতুন ৮২ জন নিশ্চিত রোগী শনাক্ত হয়েছেন।",
+        "summary_en": "Five more people died with measles symptoms in 24 hours, while 82 new confirmed cases were recorded.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-02T09:41:53+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান কুষ্টিয়ায় গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের জরুরি রক্ষণাবেক্ষণ ও পুনর্বাসন কার্যক্রমের উদ্বোধন করেছেন।",
-        "lead_en": "Prime Minister Tarique Rahman inaugurated the emergency maintenance and rehabilitation work of the Ganges-Kobadak irrigation project in Kushtia.",
+        "published_at": "2026-12-02T10:33:33+00:00",
+        "lead_bn": "দেশে ২৪ ঘণ্টায় হামের উপসর্গ নিয়ে আরও পাঁচজনের মৃত্যু হয়েছে এবং নতুন ৮২ জন নিশ্চিত রোগী শনাক্ত হয়েছেন।",
+        "lead_en": "Five more people died with measles symptoms in 24 hours, while 82 new confirmed cases were recorded.",
         "bullets_bn": [
-          "প্রধানমন্ত্রী কুষ্টিয়ায় গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের জরুরি রক্ষণাবেক্ষণ ও পুনর্বাসন প্রকল্পের উদ্বোধন করেন।",
-          "অনুষ্ঠানে কৃষকদের জন্য কার্ড ও পরিবার কার্ড বিতরণের কথা রয়েছে।",
-          "এছাড়া ধর্মীয় নেতাদের মাঝে ভাতা প্রদানের কর্মসূচিও রয়েছে।"
+          "ঢাকা ও রংপুর বিভাগে নতুন ৫টি সন্দেহজনক মৃত্যুর মধ্যে ২টি করে মৃত্যু হয়েছে।",
+          "স্বাস্থ্য অধিদপ্তরের হেলথ ইমার্জেন্সি অপারেশন সেন্টার ও কন্ট্রোল রুম এই তথ্য জানিয়েছে।",
+          "১৫ মার্চ থেকে শুরু হওয়া প্রাদুর্ভাবে হাম এবং হামের উপসর্গে মোট আক্রান্ত ও মৃত্যুর তথ্য বিজ্ঞপ্তিতে জানানো হয়েছে।"
         ],
         "bullets_en": [
-          "The Prime Minister inaugurated the emergency maintenance and rehabilitation project of the Ganges-Kobadak irrigation project in Kushtia.",
-          "Farmers' cards and family cards are scheduled to be distributed at the programme.",
-          "Allowances are also to be provided to religious leaders."
+          "Dhaka and Rangpur divisions each reported 2 of the 5 new suspected fatalities.",
+          "The Health Emergency Operation Centre and Control Room of the Directorate General of Health Services provided the data.",
+          "The figures cover cases and deaths from 15 March onwards."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সমাজকল্যাণ মন্ত্রণালয়ের আয়োজিত এই কর্মসূচিতে সভাপতিত্ব করেন সমাজকল্যাণ মন্ত্রী অধ্যাপক ডা. এ জেড এম জাহিদ হোসেন। প্রধানমন্ত্রীকে বহনকারী হেলিকপ্টার যশোর থেকে কুষ্টিয়া জেলা পুলিশ লাইনসের হেলিপ্যাডে অবতরণ করে এবং পরে তিনি কুষ্টিয়া পৌরসভার চৌড়হাস ঈদগah ময়দান সংলগ্ন অনুষ্ঠানে পৌঁছান।",
-        "details_en": "The programme organised by the Ministry of Social Welfare was chaired by Social Welfare Minister Professor Dr AZM Zahid Hossain. The helicopter carrying the Prime Minister landed at the Kushtia district police lines helipad from Jashore, and he later reached the venue adjacent to the Kushtia Municipality Chowrahas Eidgah ground.",
-        "hook_bn": "কুষ্টিয়ায় সেচ প্রকল্পের উদ্বোধন করলেন প্রধানমন্ত্রী",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "আপনার এলাকায় সেচ প্রকল্পের অবস্থা কেমন?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 5,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-02T10:03:34.960813+00:00"
-      }
-    },
-    {
-      "story_id": "525ad2fb-f678-5d8d-bb1a-b10c616996dc",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#SayeedKhokon",
-        "#DhakaCourt",
-        "#JulyMovement"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/29/936729332_2555755694917052_2992658710873744497_n.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-02T09:10:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.9958,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/sayeed-khokon-sent-jail-after-third-phase-remand-july-murder-case-1620846",
-          "title": "Sayeed Khokon sent to jail after third phase of remand in July murder case",
-          "snippet": "Sayeed Khokon sent to jail after third phase of remand in July murder case"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/court/426383/former-dscc-mayor-sayeed-khokon-sent-to-jail-after",
-          "title": "Former DSCC mayor Sayeed Khokon sent to jail after 14 days of remand",
-          "snippet": "Former DSCC mayor Sayeed Khokon sent to jail after 14 days of remand"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রিমান্ড শেষে কারাগারে সাবেক মেয়র সাঈদ খোকন",
-        "title_en": "Former mayor Sayeed Khokon sent to jail after remand",
-        "summary_bn": "জুলাই আন্দোলন চলাকালে কিশোর হত্যা মামলায় তিন দফায় চৌদ্দ দিনের রিমান্ড শেষে সাবেক ঢাকা দক্ষিণ সিটি করপোরেশনের মেয়র মোহাম্মদ সাঈদ খোকনকে কারাগারে পাঠানোর নির্দেশ দিয়েছে আদালত।",
-        "summary_en": "A Dhaka court has ordered former Dhaka South City Corporation mayor Mohammad Sayeed Khokon to be sent to jail after completing 14 days of remand in a murder case.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-02T09:10:00+00:00",
-        "lead_bn": "জুলাই আন্দোলন চলাকালে কিশোর হত্যা মামলায় তিন দফায় চৌদ্দ দিনের রিমান্ড শেষে সাবেক ঢাকা দক্ষিণ সিটি করপোরেশনের মেয়র মোহাম্মদ সাঈদ খোকনকে কারাগারে পাঠানোর নির্দেশ দিয়েছে আদালত।",
-        "lead_en": "A Dhaka court has ordered former Dhaka South City Corporation mayor Mohammad Sayeed Khokon to be sent to jail after completing 14 days of remand in a murder case.",
-        "bullets_bn": [
-          "তদন্ত কর্মকর্তার আবেদনের পরিপ্রেক্ষিতে ঢাকা মহানগর হাকিম আমিনুল ইসলাম জুনায়েদ এই আদেশ দেন।",
-          "শুনানির সময় সাঈদ খোকনের পক্ষে কোনো আইনজীবী উপস্থিত ছিলেন না এবং কোনো আবেদনও জমা দেওয়া হয়নি।",
-          "তদন্তকালে প্রধান ঘটনার বিষয়ে এড়িয়ে যাওয়া এবং বিভিন্ন সময় ভিন্ন তথ্য দিয়ে তদন্তকারীদের বিভ্রান্ত করার চেষ্টা করেছেন তিনি।"
-        ],
-        "bullets_en": [
-          "Dhaka Metropolitan Magistrate Aminul Islam Junaid passed the order following an application by the investigation officer.",
-          "No lawyer represented Khokon during the hearing and no application was submitted on his behalf.",
-          "He attempted to mislead investigators during questioning by avoiding the main incident and providing different information at different times."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "জুলাই আন্দোলন চলাকালে আব্দুল মোতালেব নামের এক কিশোর হত্যা মামলায় মোহাম্মদ সাঈদ খোকনকে রিমান্ডে নেওয়া হয়েছিল। প্রাথমিক জিজ্ঞাসাবাদ ও তদন্তে আন্দোলন দমনে অর্থ ও অস্ত্র সরবরাহ এবং হামলার নির্দেশ দেওয়ার অভিযোগ পাওয়া গেছে।",
-        "details_en": "The case concerns the killing of teenager Abdul Motaleb during the July movement. Preliminary questioning and investigation revealed his alleged involvement in attacks on the Anti-Discrimination Student Movement and supplying money and weapons.",
-        "hook_bn": null,
-        "kicker_bn": null,
+        "details_bn": "স্বাস্থ্য অধিদপ্তরের সংবাদ বিজ্ঞপ্তিতে জানানো হয়, গত ১৫ মার্চ থেকে হামের এই প্রাদুর্ভাব শুরু হয়েছে। ইতিমধ্যে সারা দেশে মোট মৃত্যুর সংখ্যা ১ হাজার ৪০২ জনে দাঁড়িয়েছে এবং নতুন করে ১ হাজার ৩০৪ জন সন্দেহজনক রোগী শনাক্ত হয়েছেন।",
+        "details_en": "According to the Directorate General of Health Services, the measles outbreak began on 15 March. The total death toll across the country has reached 1,402, with 1,304 new suspected patients identified recently.",
+        "hook_bn": "হামে আরও ৫ জনের মৃত্যু",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 7.0,
-      "outlet_count": 2,
+      "outlet_count": 4,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T10:03:34.960813+00:00"
+        "checked_at": "2026-12-02T11:02:04.365085+00:00"
       }
     },
     {
-      "story_id": "8cd71d5c-5828-56d1-b497-f95b7ba4fae4",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#ShahHusainImam",
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1601655781320-205e34c94eb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Zm9ybWVyJTIwZWRpdG9yJTIwc2hhaCUyMGh1c2FpbiUyMGVkdWNhdGlvbnxlbnwxfDB8fHwxNzk2MjA1NzkxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-02T10:00:49.291373+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4953,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/former-fe-editor-shah-husain-imam-no-more",
-          "title": "Former FE editor Shah Husain Imam no more",
-          "snippet": "Former FE editor Shah Husain Imam no more"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সাবেক এফই সম্পাদক শাহ হুসাইন ইমাম আর নেই",
-        "title_en": "Former FE editor Shah Husain Imam no more",
-        "summary_bn": "দ্য ফিন্যান্সিয়াল এক্সপ্রেসের সাবেক সম্পাদক শাহ হুসাইন ইমাম মারা গেছেন।",
-        "summary_en": "Former The Financial Express editor Shah Husain Imam has passed away.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-02T10:00:49.291373+00:00",
-        "lead_bn": "দ্য ফিন্যান্সিয়াল এক্সপ্রেসের সাবেক সম্পাদক শাহ হুসাইন ইমাম মারা গেছেন।",
-        "lead_en": "Former The Financial Express editor Shah Husain Imam has passed away.",
-        "bullets_bn": [
-          "তিনি দ্য ফিন্যান্সিয়াল এক্সপ্রেসের সাবেক সম্পাদক ছিলেন।",
-          "তার মৃত্যুর খবরটি দ্য ফিন্যান্সিয়াল এক্সপ্রেস প্রকাশ করেছে।",
-          "খবরটিতে তার প্রয়াণের বিষয়টি জানানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "He was a former editor of The Financial Express.",
-          "The news of his death was reported by The Financial Express.",
-          "The report confirmed his passing."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "সাবেক এফই সম্পাদক শাহ হুসাইন ইমাম আর নেই",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-02T10:03:34.960813+00:00"
-      }
-    },
-    {
-      "story_id": "b056bd95-fabf-513d-a816-0023c745fead",
-      "primary_category": "tech_innovation",
-      "interest_categories": [
-        "tech_innovation"
-      ],
-      "region": "national",
-      "tags": [
-        "#DNCC",
-        "#AmarDhaka",
-        "#CivicServices"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1644088379091-d574269d422f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dGVjaG5vbG9neSUyMGlubm92YXRpb24lMjBkaWdpdGFsfGVufDF8MHx8fDE3OTYyMDU3OTV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-02T09:21:12+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4019,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/dhaka/426382/dncc-launches-%E2%80%98amar-dhaka%E2%80%99-app-to-streamline-civic",
-          "title": "DNCC launches ‘Amar Dhaka’ app to streamline civic services",
-          "snippet": "DNCC launches ‘Amar Dhaka’ app to streamline civic services"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ডিএনসিসি চালু করল অমর ঢাকা অ্যাপ",
-        "title_en": "DNCC launches Amar Dhaka app",
-        "summary_bn": "নাগরিক সেবা সহজ করতে অমর ঢাকা অ্যাপ চালু করেছে ঢাকা উত্তর সিটি কর্পোরেশন।",
-        "summary_en": "Dhaka North City Corporation has launched the Amar Dhaka app to streamline civic services.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-02T09:21:12+00:00",
-        "lead_bn": "নাগরিক সেবা সহজ করতে অমর ঢাকা অ্যাপ চালু করেছে ঢাকা উত্তর সিটি কর্পোরেশন।",
-        "lead_en": "Dhaka North City Corporation has launched the Amar Dhaka app to streamline civic services.",
-        "bullets_bn": [
-          "প্ল্যাটফর্মটি ব্যবহার করে বাসিন্দারা সরাসরি সিটি কর্পোরেশনের কাছে সমস্যা জানাতে পারবেন।",
-          "অ্যাপের মাধ্যমে আট ধরনের নাগরিক সমস্যার কথা জানানো যাবে।",
-          "ব্যবহারকারীরা তাদের করা অভিযোগের অগ্রগতির অবস্থা ট্র্যাক করতে পারবেন।"
-        ],
-        "bullets_en": [
-          "Residents can use the platform to report problems directly to the city corporation.",
-          "The platform allows users to report eight types of civic problems.",
-          "Users can track the progress of their complaints."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "নাগরিক সেবায় এল অমর ঢাকা অ্যাপ",
-        "kicker_bn": "নতুন সেবা",
-        "share_value": true,
-        "question_bn": "আপনার এলাকায় সিটি কর্পোরেশনের সেবার মান উন্নত করতে এই ধরনের অ্যাপ কতটা কার্যকরী হতে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-02T10:03:34.960813+00:00"
-      }
-    },
-    {
-      "story_id": "1bf112ed-864f-5bd9-bc96-45ef939c4dfa",
+      "story_id": "83ea2ba0-32e7-557a-bdbb-6f05b032a696",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -314,144 +99,381 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/akter-hossen-20261202154656.jpg?cid=502483",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2023-02%2F9f4bef2e-193d-4918-9231-977f73747359%2Fc83bc1f6-91ce-4d75-a77e-93b080f0646a.jpg?rect=0%2C52%2C790%2C415&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-02T09:46:56+00:00",
+      "published_at": "2026-12-02T10:24:55+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8258,
+      "importance_score": 7.5,
+      "rank_score": 5.4315,
       "sources": [
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/502483",
-          "title": "ইউপি তফসিল আগামী সপ্তাহের শেষে, থাকছে না প্রবাসীদের ভোটের সুযোগ",
-          "snippet": "ইউপি তফসিল আগামী সপ্তাহের শেষে, থাকছে না প্রবাসীদের ভোটের সুযোগ"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/lp5r22fo4j",
+          "title": "বিএনপি ও জামায়াত–জোটের সঙ্গে সংলাপের তারিখ জানাল ইসি",
+          "snippet": "বিএনপি ও জামায়াত–জোটের সঙ্গে সংলাপের তারিখ জানাল ইসি"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/ec-schedules-up-poll-dialogue-with-jamaat-alliance-on-dec-6-bnp-on-dec-8",
+          "title": "EC sets talks with Jamaat Dec 6, BNP Dec 8",
+          "snippet": "EC sets talks with Jamaat Dec 6, BNP Dec 8"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/politics/post-1228517/",
+          "title": "ইসির সংলাপ: জামায়াত ৬ ডিসেম্বর ও বিএনপি ৮ ডিসেম্বর",
+          "snippet": "ইসির সংলাপ: জামায়াত ৬ ডিসেম্বর ও বিএনপি ৮ ডিসেম্বর"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইউপি নির্বাচনের তফসিল আগামী সপ্তাহের শেষে, প্রবাসীদের ভোট নেই",
-        "title_en": "UP election schedule in late next week, no expatriate voting",
-        "summary_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনে প্রবাসী ভোটারদের ভোট দেওয়ার কোনো সুযোগ নেই বলে জানিয়েছে নির্বাচন কমিশন।",
-        "summary_en": "The Election Commission stated that there is no opportunity for expatriate voters to cast votes in the upcoming union parishad election.",
+        "title_bn": "বিএনপি ও জামায়াত জোটের সঙ্গে সংলাপের নতুন তারিখ ঘোষণা করল ইসি",
+        "title_en": "EC announces new dates for talks with BNP and Jamaat alliance",
+        "summary_bn": "নির্বাচন কমিশন ইউনিয়ন পরিষদ নির্বাচন সামনে রেখে আগামী ৬ ডিসেম্বর জামায়াতে ইসলামীর নেতৃত্বাধীন ১১-দলীয় ঐক্য এবং ৮ ডিসেম্বর বিএনপির সঙ্গে সংলাপ করবে।",
+        "summary_en": "The Election Commission will hold talks with the Jamaat-led 11-party alliance on December 6 and the BNP on December 8 ahead of union parishad polls.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-02T09:46:56+00:00",
-        "lead_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনে প্রবাসী ভোটারদের ভোট দেওয়ার কোনো সুযোগ নেই বলে জানিয়েছে নির্বাচন কমিশন।",
-        "lead_en": "The Election Commission stated that there is no opportunity for expatriate voters to cast votes in the upcoming union parishad election.",
+        "published_at": "2026-12-02T10:24:55+00:00",
+        "lead_bn": "নির্বাচন কমিশন ইউনিয়ন পরিষদ নির্বাচন সামনে রেখে আগামী ৬ ডিসেম্বর জামায়াতে ইসলামীর নেতৃত্বাধীন ১১-দলীয় ঐক্য এবং ৮ ডিসেম্বর বিএনপির সঙ্গে সংলাপ করবে।",
+        "lead_en": "The Election Commission will hold talks with the Jamaat-led 11-party alliance on December 6 and the BNP on December 8 ahead of union parishad polls.",
         "bullets_bn": [
-          "নির্বাচন আয়োজনের সার্বিক প্রস্তুতি ইতোমধ্যে সম্পন্ন করেছে নির্বাচন কমিশন।",
-          "নির্বাচন কমিশন সচিবালয়ের সিনিয়র সচিব আখতার আহমেদ এই তথ্য জানিয়েছেন।",
-          "আগামী সপ্তাহের শেষদিকে অর্থাৎ ডিসেম্বরের দ্বিতীয় সপ্তাহে তফসিল ঘোষণা করা হতে পারে।"
+          "ইসি সচিবালয়ের জ্যেষ্ঠ সচিব আখতার আহমেদ নির্বাচন ভবনে সাংবাদিকদের এই নতুন সূচির কথা জানান।",
+          "নির্বাচন কমিশন ইউপি নির্বাচন সামনে রেখে ৭ ডিসেম্বর আইনশৃঙ্খলা-বিষয়ক সভা করবে।",
+          "আসন্ন ইউনিয়ন পরিষদ নির্বাচন হবে পাঁচ ধাপে এবং প্রথম ধাপের ভোট হবে আগামী ২১ জানুয়ারি।"
         ],
         "bullets_en": [
-          "The Election Commission has already completed overall preparations for organizing the election.",
-          "Senior Secretary of the Election Commission Secretariat Akhter Ahmed provided this information.",
-          "The schedule may be announced towards the end of next week, meaning the second week of December."
+          "EC Secretariat Senior Secretary Akhtar Ahmed announced the new schedule to journalists at the election building.",
+          "The Election Commission will hold a law and order meeting on December 7 ahead of the union parishad elections.",
+          "The upcoming union parishad elections will be held in five phases, with the first phase of voting on January 21."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নির্বাচন কমিশন সচিবালয়ের সিনিয়র সচিব আখতার আহমেদ জানান, আগামী ৭ ডিসেম্বর আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে নির্বাচন কমিশনের একটি গুরুত্বপূর্ণ বৈঠক অনুষ্ঠিত হবে। ওই বৈঠকের পরই নির্বাচনের চূড়ান্ত সিদ্ধান্ত নেওয়া হবে। এছাড়া রাজনৈতিক দলগুলোর সঙ্গে পূর্বনির্ধারিত সূচিতে পরিবর্তন এনে আগামী ৬ ডিসেম্বর জামায়াত জোটের সঙ্গে এবং ৮ ডিসেম্বর বিএনপির সঙ্গে মতবিনিময় সভা করবে নির্বাচন কমিশন।",
-        "details_en": "Election Commission Secretariat Senior Secretary Akhter Ahmed stated that an important meeting between the Election Commission and law enforcement agencies will be held on December 7. The final decision on the election will be taken after that meeting. In addition, changing the pre-scheduled itinerary with political parties, the Election Commission will hold exchange meetings with the Jamaat alliance on December 6 and with the BNP on December 8.",
-        "hook_bn": "ইউপি নির্বাচনে প্রবাসীদের ভোট নেই",
-        "kicker_bn": null,
+        "details_bn": "ইউনিয়ন পরিষদ নির্বাচন সামনে রেখে নিবন্ধনের ক্রম অনুসারে রাজনৈতিক দলগুলোর সঙ্গে তিন দিনের সংলাপের আয়োজন করেছিল নির্বাচন কমিশন। বিএনপি নির্ধারিত দিনের বদলে পরবর্তী সময়ে সংলাপে বসতে চাওয়ায় এবং জামায়াতে ইসলামী জোটগতভাবে অংশ নিতে চাওয়ায় ইসি এই নতুন সূচি ঠিক করে। এর আগে ৩০ নভেম্বর ও ২৯ নভেম্বর বিভিন্ন রাজনৈতিক দলের সঙ্গে সংলাপ অনুষ্ঠিত হয়।",
+        "details_en": "Ahead of the union parishad elections, the Election Commission had organized a three-day dialogue with political parties according to registration order. The EC fixed this new schedule after the BNP wanted to hold talks at a later time instead of the scheduled day and Jamaat-intending to participate as an alliance. Earlier, dialogues with various political parties were held on November 30 and November 29.",
+        "hook_bn": "নির্বাচন কমিশনের সঙ্গে সংলাপের নতুন সূচি ঘোষণা",
+        "kicker_bn": "নতুন তারিখ",
         "share_value": true,
-        "question_bn": null
+        "question_bn": "রাজনৈতিক দলগুলোর সঙ্গে নির্বাচন কমিশনের এই সংলাপ নিয়ে আপনার মতামত কী?"
       },
       "desk_importance": 7.0,
-      "outlet_count": 1,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T10:03:34.960813+00:00"
+        "checked_at": "2026-12-02T11:02:04.365085+00:00"
       }
     },
     {
-      "story_id": "0d2a421c-e88c-53c0-908e-be9ff4f33026",
+      "story_id": "cb2836db-668a-5b22-93e8-a78a836042b5",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "tech_innovation",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#HighCourt",
+        "#CabinetDivision",
+        "#ExecutiveMagistrates"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/02/highcourt.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-02T08:05:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 5.401,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/court/high-court-suspends-executive-magistrates-judicial-power-1620786",
+          "title": "High Court stays circular granting judicial powers to executive magistrates",
+          "snippet": "High Court stays circular granting judicial powers to executive magistrates"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/nirbaahii-myaajisttrettder-baarrti-kssmtaa-deoy-aar-prjnyaapn-sthgit",
+          "title": "নির্বাহী ম্যাজিস্ট্রেটদের বাড়তি ক্ষমতা দেওয়ার প্রজ্ঞাপন স্থগিত",
+          "snippet": "নির্বাহী ম্যাজিস্ট্রেটদের বাড়তি ক্ষমতা দেওয়ার প্রজ্ঞাপন স্থগিত"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/hc-stays-notification-granting-executive-magistrates-extra-powers",
+          "title": "HC stays notification granting executive magistrates extra powers",
+          "snippet": "HC stays notification granting executive magistrates extra powers"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নির্বাহী ম্যাজিস্ট্রেটদের বিচারিক ক্ষমতা দেওয়ার প্রজ্ঞাপন হাইকোর্ট স্থগিত করেছে",
+        "title_en": "High Court stays notification granting executive magistrates extra powers",
+        "summary_bn": "হাইকোর্ট একটি ক্যাবিনেট ডিভিশন সার্কুলার স্থগিত করেছে যা নির্বাহী ম্যাজিস্ট্রেটদের অপরাধ আমলে নেওয়া এবং গ্রেফতার করার ক্ষমতা দিয়েছিল।",
+        "summary_en": "The High Court has stayed a Cabinet Division circular that empowered executive magistrates to take cognisance of offences and make arrests.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T08:05:00+00:00",
+        "lead_bn": "হাইকোর্ট একটি ক্যাবিনেট ডিভিশন সার্কুলার স্থগিত করেছে যা নির্বাহী ম্যাজিস্ট্রেটদের অপরাধ আমলে নেওয়া এবং গ্রেফতার করার ক্ষমতা দিয়েছিল।",
+        "lead_en": "The High Court has stayed a Cabinet Division circular that empowered executive magistrates to take cognisance of offences and make arrests.",
+        "bullets_bn": [
+          "বিচারপতি শিকদার মাহমুদুর রাজী ও বিচারপতি ফাতেমা আনোয়ারের বেঞ্চ ২ ডিসেম্বর এই আদেশ দেন।",
+          "সন্ত্রাস, নাশকতা ও সহিংসতা রোধে ৩০ নভেম্বর এই প্রজ্ঞাপন জারি করা হয়েছিল।",
+          "নির্বাহী ম্যাজিস্ট্রেটরা জামিন বা রিমান্ড শুনানি করতে পারতেন না।"
+        ],
+        "bullets_en": [
+          "The bench of Justice Sikder Mahmudur Razee and Justice Fatema Anwar passed the order on 2 December.",
+          "The notification was issued on 30 November to prevent terrorism, sabotage, and violence.",
+          "Executive magistrates could not hear bail or police remand applications."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "দেশের বিভিন্ন স্থানে অনলাইনভিত্তিক কর্মসূচিকে কেন্দ্র করে সহিংসতার পর সরকার এই ক্ষমতা দেয়। বিদ্যমান বিচারিক ব্যবস্থায় বিচারিক ম্যাজিস্ট্রেটরা এই ক্ষমতা প্রয়োগ করেন।",
+        "details_en": "The government granted the powers amid violence in different parts of the country over programmes announced online. Under the existing judicial system, judicial magistrates exercise these powers.",
+        "hook_bn": "ম্যাজিস্ট্রেটদের বাড়তি ক্ষমতা স্থগিত",
+        "kicker_bn": "রায় ঘোষণা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T11:02:04.365085+00:00"
+      }
+    },
+    {
+      "story_id": "d5cc8498-342b-5682-b456-88958b80ceef",
+      "primary_category": "society_education",
+      "interest_categories": [
         "society_education"
       ],
       "region": "national",
       "tags": [
-        "#NationalUniversity",
         "#Bangladesh",
-        "#Governance"
+        "#NationalAffairs"
       ],
-      "image_url": "https://images.unsplash.com/photo-1787706370856-0b3af25fdefd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmF0aW9uYWwlMjB1bml2ZXJzaXR5JTIwb2ZmaWNpYWxzJTIwYXJyZXN0ZWQlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTYyMDU4MTR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1504817343863-5092a923803e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmF0aW9uYWwlMjB1bml2ZXJzaXR5JTIwcHVibGlzaGVzJTIwaG9ub3VycyUyMGVkdWNhdGlvbnxlbnwxfDB8fHwxNzk2MjA5MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-02T09:54:07+00:00",
+      "published_at": "2026-12-02T10:42:37+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8738,
+      "importance_score": 7.25,
+      "rank_score": 5.1626,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426393/four-national-university-officials-arrested-over",
-          "title": "Four National University officials arrested over alleged calendar tampering",
-          "snippet": "Four National University officials arrested over alleged calendar tampering"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824111/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A7%AA%E0%A7%A9-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE",
+          "title": "জাতীয় বিশ্ববিদ্যালয়ে ৪৩ কর্মদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ",
+          "snippet": "জাতীয় বিশ্ববিদ্যালয়ে ৪৩ কর্মদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ"
         },
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/crime/4-national-university-officials-arrested-over-alleged-ai-manipulation-khaleda-zia",
-          "title": "4 National University officials arrested over alleged AI manipulation of Khaleda Zia image in calendar",
-          "snippet": "4 National University officials arrested over alleged AI manipulation of Khaleda Zia image in calendar"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/dhaka/984694/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%8F%E0%A6%86%E0%A6%87-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%9B%E0%A6%AC%E0%A6%BF",
-          "title": "জাতীয় বিশ্ববিদ্যালয়ের ক্যালেন্ডারে এআই দিয়ে ছবি বিকৃতির অভিযোগ, গ্রেফতার ৪",
-          "snippet": "জাতীয় বিশ্ববিদ্যালয়ের ক্যালেন্ডারে এআই দিয়ে ছবি বিকৃতির অভিযোগ, গ্রেফতার ৪"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/education/502513",
+          "title": "জাতীয় বিশ্ববিদ্যালয়ের অনার্স প্রথম বর্ষের পরীক্ষার ফল প্রকাশ",
+          "snippet": "জাতীয় বিশ্ববিদ্যালয়ের অনার্স প্রথম বর্ষের পরীক্ষার ফল প্রকাশ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জাতীয় বিশ্ববিদ্যালয়ের চার কর্মকর্তা এআই বিকৃতি মামলায় গ্রেফতার",
-        "title_en": "Four National University officials arrested over AI manipulation case",
-        "summary_bn": "জাতীয় বিশ্ববিদ্যালয়ের চার কর্মকর্তাকে গ্রেফতার করেছে পুলিশ এবং তাদের বিরুদ্ধে এআই দিয়ে ছবি বিকৃতির অভিযোগ আনা হয়েছে।",
-        "summary_en": "Police arrested four National University officials over allegations of AI manipulation of images.",
+        "title_bn": "জাতীয় বিশ্ববিদ্যালয়ের অনার্স প্রথম বর্ষের ফল প্রকাশ",
+        "title_en": "National University publishes honours first-year results",
+        "summary_bn": "জাতীয় বিশ্ববিদ্যালয়ের অধীনে ২০২৫ সালের অনার্স প্রথম বর্ষ পরীক্ষার ফল প্রকাশিত হয়েছে এবং গড় পাসের হার ৮৬ দশমিক ১৯ শতাংশ।",
+        "summary_en": "The National University has published the 2025 honours first-year exam results with an overall pass rate of 86.19 percent.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "tech_innovation",
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-02T09:54:07+00:00",
-        "lead_bn": "জাতীয় বিশ্ববিদ্যালয়ের চার কর্মকর্তাকে গ্রেফতার করেছে পুলিশ এবং তাদের বিরুদ্ধে এআই দিয়ে ছবি বিকৃতির অভিযোগ আনা হয়েছে।",
-        "lead_en": "Police arrested four National University officials over allegations of AI manipulation of images.",
+        "published_at": "2026-12-02T10:42:37+00:00",
+        "lead_bn": "জাতীয় বিশ্ববিদ্যালয়ের অধীনে ২০২৫ সালের অনার্স প্রথম বর্ষ পরীক্ষার ফল প্রকাশিত হয়েছে এবং গড় পাসের হার ৮৬ দশমিক ১৯ শতাংশ।",
+        "lead_en": "The National University has published the 2025 honours first-year exam results with an overall pass rate of 86.19 percent.",
         "bullets_bn": [
-          "২০২৭ সালের ডেস্ক ক্যালেন্ডারে কৃত্রিম বুদ্ধিমত্তা প্রযুক্তি ব্যবহার করে ছবি সম্পাদনার মাধ্যমে বিকৃতি করা হয়েছে।",
-          "বিশ্ববিদ্যালয় ও সরকারের সুনাম ক্ষুণ্ন করার ষড়যন্ত্রের অভিযোগে তাদের বিরুদ্ধে একটি মামলা দায়ের করা হয়েছে।",
-          "নাশকতায় জড়িত থাকার সন্দেহে গাছা থানার পুলিশ তাদের জিজ্ঞাসাবাদ করছে।"
+          "পরীক্ষা শেষ হওয়ার মাত্র ৪৩ কর্মদিবসের মধ্যে বিশ্ববিদ্যালয় কর্তৃপক্ষ এ ফল প্রকাশ করে।",
+          "এবছর সারাদেশের ৮৭৭টি কলেজের ৪ লাখ ২০ হাজার ১৬৪ জন শিক্ষার্থী পরীক্ষায় অংশ নেন।",
+          "পরীক্ষাটি ৩৪৩টি কেন্দ্রে অনুষ্ঠিত হয় যাতে নিয়মিত ও অনিয়মিত শিক্ষার্থীরা অংশ নেন।"
         ],
         "bullets_en": [
-          "Images on the 2027 desk calendar were manipulated using artificial intelligence technology.",
-          "A case has been filed against them on charges of conspiring to damage the reputation of the government and university.",
-          "Police of Gacha Police Station are interrogating them on suspicion of involvement in sabotage."
+          "The university authority published the results within just 43 working days of the exam ending.",
+          "A total of 4,20,164 students from 877 colleges across the country participated in the exams this year.",
+          "The examinations were held across 343 centres featuring regular and irregular students."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নভেম্বরের ২৭ তারিখে প্রিন্টিং ফার্মের অজ্ঞাত ব্যক্তিরা সিল করা প্যাকেজে ক্যালেন্ডারগুলো বিশ্ববিদ্যালয়ের প্রকিউরমেন্ট ডিপার্টমেন্টের সহকারী পরিচালক মো. জামিল হোসেনের কাছে পৌঁছে দেন। এ ঘটনায় গাজীপুর মেট্রোপলিটন পুলিশের গাছা থানার ওসির পক্ষ থেকে বিষয়টি নিশ্চিত করা হয়েছে।",
-        "details_en": "On November 27, unidentified people from the printing firm delivered the calendars in sealed packages to Md Jamil Hossain, an assistant director in the university's Procurement Department. The matter was confirmed by the officer-in-charge of Gacha Police Station under the Gazipur Metropolitan Police.",
-        "hook_bn": "ক্যালেন্ডারে এআই দিয়ে ছবি বিকৃতির অভিযোগ, গ্রেফতার ৪",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "এআই প্রযুক্তি ব্যবহার করে ছবি বিকৃতির এই ঘটনায় আপনার কী মত?"
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "অনার্স প্রথম বর্ষের ফল প্রকাশ",
+        "kicker_bn": "ফলাফল",
+        "share_value": true,
+        "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
+      "desk_importance": 7.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T10:03:34.960813+00:00"
+        "checked_at": "2026-12-02T11:02:04.365085+00:00"
+      }
+    },
+    {
+      "story_id": "39b1414f-5e7d-550c-ad07-ec838b3abb0e",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#UAE",
+        "#Sudan",
+        "#Quad"
+      ],
+      "image_url": "https://static.dw.com/image/74752604_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-02T10:39:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4469,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/uae-pulls-out-of-sudan-quad-mediation-group/a-80115079?maca=en-rss-en-all-1573-rdf",
+          "title": "UAE pulls out of Sudan 'Quad' mediation group",
+          "snippet": "UAE pulls out of Sudan 'Quad' mediation group"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+          "title": "UAE withdraws from Quad group set up to end war in Sudan",
+          "snippet": "UAE withdraws from Quad group set up to end war in Sudan"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/uae-withdraws-sudan-peace-quadrant/",
+          "title": "সুদানে যুদ্ধ বন্ধে গঠিত কোয়াড থেকে সরে দাঁড়াল আমিরাত",
+          "snippet": "সুদানে যুদ্ধ বন্ধে গঠিত কোয়াড থেকে সরে দাঁড়াল আমিরাত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সুদানে যুদ্ধ বন্ধের কোয়াড জোট ছাড়ল সংযুক্ত আরব আমিরাত",
+        "title_en": "UAE pulls out of Sudan Quad mediation group",
+        "summary_bn": "সুদানে শান্তি ফেরাতে কাজ করা চার দেশের কোয়াড কূটনৈতিক জোট থেকে সরে দাঁড়ানোর ঘোষণা দিয়েছে সংযুক্ত আরব আমিরাত।",
+        "summary_en": "The United Arab Emirates announced its withdrawal from the Quad group of countries working to bring peace to Sudan.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T10:39:00+00:00",
+        "lead_bn": "সুদানে শান্তি ফেরাতে কাজ করা চার দেশের কোয়াড কূটনৈতিক জোট থেকে সরে দাঁড়ানোর ঘোষণা দিয়েছে সংযুক্ত আরব আমিরাত।",
+        "lead_en": "The United Arab Emirates announced its withdrawal from the Quad group of countries working to bring peace to Sudan.",
+        "bullets_bn": [
+          "অন্যান্য মধ্যস্থতাকারী অংশীদারদের সাথে দৃষ্টিভঙ্গি না মেলায় এই সিদ্ধান্ত নিয়েছে সংযুক্ত আরব আমিরাত।",
+          "যুক্তরাষ্ট্র, সউদী আরব ও মিসরকে এই সিদ্ধান্তের কথা জানিয়ে দিয়েছে আমিরাতের পররাষ্ট্র মন্ত্রণালয়।",
+          "এই সিদ্ধান্তের ফলে আমিরাত এখন সুদানের ভবিষ্যৎ নিয়ে আর কোনো আলোচনায় অংশ নেবে না।"
+        ],
+        "bullets_en": [
+          "The UAE stated its decision was based on other mediating partners not sharing their vision on peace.",
+          "The Ministry of Foreign Affairs informed the United States, Saudi Arabia and Egypt about the withdrawal.",
+          "With this decision, the UAE is no longer a participant in any discussions concerning the future of Sudan."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "কোয়াড জোট ছাড়ল সংযুক্ত আরব আমিরাত",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 3.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T11:02:04.365085+00:00"
+      }
+    },
+    {
+      "story_id": "63bc0134-1cdb-578e-ae05-07f0d164d0e7",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Kiran",
+        "#Noakhali",
+        "#BangladeshPolice"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1760872646618-13594fc00567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8a2lyYW4lMjByZW1hbmRlZCUyMGRheXMlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTYyMDkzMjR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-02T10:40:34+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.8291,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/crime/426402/ex-mp-kiran-remanded-for-five-days-over-crude-bomb",
+          "title": "Ex-MP Kiran remanded for five days over crude bomb attack on police",
+          "snippet": "Ex-MP Kiran remanded for five days over crude bomb attack on police"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/law-courts/502509",
+          "title": "পুলিশের ওপর ককটেল নিক্ষেপ : সাবেক এমপি কিরন ৫ দিনের রিমান্ডে",
+          "snippet": "পুলিশের ওপর ককটেল নিক্ষেপ : সাবেক এমপি কিরন ৫ দিনের রিমান্ডে"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাবেক এমপি কিরন ৫ দিনের রিমান্ডে",
+        "title_en": "Ex-MP Kiran remanded for five days",
+        "summary_bn": "পুলিশের ওপর ককটেল নিক্ষেপের ঘটনায় সাবেক নোয়াখালী-৩ সংসদ সদস্য কিরনকে পাঁচ দিনের রিমান্ডে নেওয়া হয়েছে।",
+        "summary_en": "Former Noakhali-3 lawmaker Kiran has been placed on a five-day remand over a crude bomb attack on police.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T10:40:34+00:00",
+        "lead_bn": "পুলিশের ওপর ককটেল নিক্ষেপের ঘটনায় সাবেক নোয়াখালী-৩ সংসদ সদস্য কিরনকে পাঁচ দিনের রিমান্ডে নেওয়া হয়েছে।",
+        "lead_en": "Former Noakhali-3 lawmaker Kiran has been placed on a five-day remand over a crude bomb attack on police.",
+        "bullets_bn": [
+          "পুলিশের ওপর ককটেল নিক্ষেপের অভিযোগে সাবেক এই সংসদ সদস্যকে রিমান্ডে পাঠানো হয়।",
+          "ঘটনাটি ঘটে একটি মিছিল চলাকালে, যা ৫ নভেম্বর আয়োজিত হয়েছিল।",
+          "তদন্তের অংশ হিসেবে এই রিমান্ড মঞ্জুর করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "The former lawmaker was remanded over allegations of hurling crude bombs at police.",
+          "The incident took place during a procession that was organised on November 5.",
+          "The remand has been granted as part of the investigation into the incident."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "সাবেক এমপি কিরন পাঁচ দিনের রিমান্ডে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T11:02:04.365085+00:00"
       }
     }
   ]
