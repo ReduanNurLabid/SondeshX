@@ -1,217 +1,65 @@
 {
-  "updated_at": "2026-12-02T05:00:43.228950",
-  "total_stories": 3,
+  "updated_at": "2026-12-02T06:00:47.615311",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "8cbabdf1-935b-5b87-abc9-452d8710ad61",
-      "primary_category": "governance_law",
+      "story_id": "d1fc1f03-5e83-5097-9238-f67f0bd760be",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#MamunurRashid",
-        "#Noakhali",
-        "#AwamiLeague"
+        "#DhakaStockExchange",
+        "#BangladeshBank",
+        "#RoyalCapital"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/02/kiron_mp_al.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_23c958009814b604dad3e72bf53fa478.jpg",
       "image_caption": null,
-      "published_at": "2026-12-02T03:10:00+00:00",
+      "published_at": "2026-12-02T06:00:56.813240+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.3966,
+      "importance_score": 6.0,
+      "rank_score": 3.5988,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/former-noakhali-3-mp-mamunur-rashid-detained-dhaka-1620476",
-          "title": "Former Noakhali-3 MP Mamunur Rashid detained in Dhaka",
-          "snippet": "Former Noakhali-3 MP Mamunur Rashid detained in Dhaka"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/ex-awami-league-mp-mamunur-rashid-kiran-arrested-dhaka-4338276",
-          "title": "Ex-Awami League MP Mamunur Rashid Kiran arrested in Dhaka",
-          "snippet": "Ex-Awami League MP Mamunur Rashid Kiran arrested in Dhaka"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1228354/",
-          "title": "নোয়াখালীর সাবেক এমপি কিরন গ্রেফতার",
-          "snippet": "নোয়াখালীর সাবেক এমপি কিরন গ্রেফতার"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/stock/dsex-hits-3-month-high-what-drives-the-rally",
+          "title": "DSEX hits 3-month high: What drives the rally",
+          "snippet": "DSEX hits 3-month high: What drives the rally"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাজধানীর ভাটারা থেকে সাবেক এমপি মামুনুর রশিদ গ্রেফতার",
-        "title_en": "Former MP Mamunur Rashid detained in Dhaka",
-        "summary_bn": "ঢাকা মহানগর পুলিশের গোয়েন্দা বিভাগ রাজধানীর ভাটারা এলাকা থেকে নোয়াখালী-৩ আসনের সাবেক সংসদ সদস্য মামুনুর রশিদকে আটক করেছে।",
-        "summary_en": "The Detective Branch of Dhaka Metropolitan Police detained former Noakhali-3 MP Mamunur Rashid from the capital's Bhatara area.",
+        "title_bn": "তিন মাসের মধ্যে সর্বোচ্চ অবস্থানে ঢাকা স্টক এক্সচেঞ্জের সূচক",
+        "title_en": "Dhaka Stock Exchange index hits a three-month high",
+        "summary_bn": "ব্যাংক শেয়ারে ক্রেতাদের প্রবল আগ্রহের কারণে ঢাকা স্টক এক্সচেঞ্জের প্রধান সূচক তিন মাসের মধ্যে প্রথমবারের মতো ৫,৬০০ পয়েন্ট অতিক্রম করেছে।",
+        "summary_en": "The benchmark index of the Dhaka Stock Exchange crossed the 5,600-point mark for the first time in three months due to buying interest in bank stocks.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-02T03:10:00+00:00",
-        "lead_bn": "ঢাকা মহানগর পুলিশের গোয়েন্দা বিভাগ রাজধানীর ভাটারা এলাকা থেকে নোয়াখালী-৩ আসনের সাবেক সংসদ সদস্য মামুনুর রশিদকে আটক করেছে।",
-        "lead_en": "The Detective Branch of Dhaka Metropolitan Police detained former Noakhali-3 MP Mamunur Rashid from the capital's Bhatara area.",
+        "published_at": "2026-12-02T06:00:56.813240+00:00",
+        "lead_bn": "ব্যাংক শেয়ারে ক্রেতাদের প্রবল আগ্রহের কারণে ঢাকা স্টক এক্সচেঞ্জের প্রধান সূচক তিন মাসের মধ্যে প্রথমবারের মতো ৫,৬০০ পয়েন্ট অতিক্রম করেছে।",
+        "lead_en": "The benchmark index of the Dhaka Stock Exchange crossed the 5,600-point mark for the first time in three months due to buying interest in bank stocks.",
         "bullets_bn": [
-          "গোয়েন্দা পুলিশের গুলশান বিভাগের একটি দল ভাটারা থানাধীন ইউনাইটেড হাউজিং এলাকার একটি বাসা থেকে তাকে আটক করে।",
-          "নির্দিষ্ট তথ্যের ভিত্তিতে অভিযান চালিয়ে তাকে আটক করা হয়েছে বলে গোয়েন্দা পুলিশের একজন কর্মকর্তা জানিয়েছেন।",
-          "আটকের পর তাকে ঢাকা মহানগর গোয়েন্দা পুলিশের কার্যালয়ে নিয়ে যাওয়া হয়েছে।"
+          "বাজারের অপারেটররা এই উল্লম্ফনকে নিয়ন্ত্রক সংস্থার বিভিন্ন উদ্যোগ এবং আরও নীতি সুদ হ্রাসের আশрার ফল হিসেবে দেখছেন।",
+          "বাংলাদেশ ব্যাংক মুদ্রানীতির ক্রমান্বয়ে শিথিলকরণের অংশ হিসেবে নীতি সুদ হার ৫০ ভিত্তি পয়েন্ট কমিয়ে ৯.৫ শতাংশ করেছে।",
+          "রয়্যাল ক্যাপিটালের গবেষণা প্রধান মো. আকরামুল আলম জানান যে কম সুদের হার বিনিয়োগকারীদের ব্যাংক আমানত থেকে পুঁজিবাজারে তহবিল সরাতে উৎসাহিত করতে পারে।"
         ],
         "bullets_en": [
-          "A team from the Detective Branch Gulshan division detained him from a house in the United Housing area under Bhatara Police Station.",
-          "A Detective Branch official stated that he was detained following an operation based on specific information.",
-          "Following his detention, he was taken to the Detective Branch office."
+          "Market operators attributed the rally to regulatory initiatives and expectations of a further policy rate cut.",
+          "Bangladesh Bank cut the policy rate by 50 basis points to 9.5 per cent as part of easing monetary policy.",
+          "Md Akramul Alam of Royal Capital said lower interest rates could encourage investors to move funds from bank deposits to equities."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মামুনুর রশিদ ২০১৪, ২০১৮ এবং ২০২৪ সালের জাতীয় নির্বাচনে আওয়ামী লীগের প্রার্থী হিসেবে নোয়াখালী-৩ আসন থেকে সংসদ সদস্য নির্বাচিত হয়েছিলেন। এছাড়া তিনি আওয়ামী লীগের বেগমগঞ্জ উপজেলা ইউনিটের সাধারণ সম্পাদক হিসেবেও দায়িত্ব পালন করেছেন।",
-        "details_en": "Mamunur Rashid was elected MP from Noakhali-3 as an Awami League candidate in the 2014, 2018 and 2024 national elections. He also served as the general secretary of the Awami League's Begumganj upazila unit.",
-        "hook_bn": "ভাটারা থেকে সাবেক এমপি মামুনুর রশিদ আটক",
-        "kicker_bn": null,
+        "details_bn": "বাংলাদেশ ব্যাংক মূল্যস্ফীতি নিয়ন্ত্রণে থাকলে নীতি সুদ হার আরও কমানোর সম্ভাবনার ইঙ্গিত দিয়েছে। এছাড়া বাজারে তারল্য বাড়াতে এবং বিনিয়োগ বাড়াতে প্রস্তাবিত টি প্লাস ওয়ান সেটেলমেন্ট এবং স্ক্রিপ নেটিং সুবিধা চালুর উদ্যোগ নেওয়া হয়েছে। পাশাপাশি গাজীপুর, সাভার ও আশুলিয়ায় পোশাক কারখানায় শ্রমিক বিক্ষোভের পর স্বাভাবিক উৎপাদন শুরু হওয়ায় বাজারের পরিস্থিতি স্থিতিশীল রাখতে সহায়তা করেছে।",
+        "details_en": "Bangladesh Bank signalled the possibility of a policy rate cut if inflation remains under control. Regulatory initiatives include the proposed introduction of T+1 settlement and scrip netting facilities by January to improve market liquidity. The market also drew support from the return to normal operations at garment factories following wage-related protests in Gazipur, Savar and Ashulia.",
+        "hook_bn": "পুঁজিবাজারে তিন মাসের মধ্যে সর্বোচ্চ সূচক",
+        "kicker_bn": "বাজার পরিস্থিতি",
         "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
-      "trending": true,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-02T05:03:33.378827+00:00"
-      }
-    },
-    {
-      "story_id": "385d54b5-72c7-5b9e-b0fe-e6e981676fe2",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/malay-20261202105515.jpg?cid=502408",
-      "image_caption": null,
-      "published_at": "2026-12-02T04:55:15+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5746,
-      "sources": [
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/probash/502408",
-          "title": "নয় মাসে ৫ হাজার ৭১৭ বাংলাদেশিকে ফেরত পাঠিয়েছে মালয়েশিয়া",
-          "snippet": "নয় মাসে ৫ হাজার ৭১৭ বাংলাদেশিকে ফেরত পাঠিয়েছে মালয়েশিয়া"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চলতি বছরের প্রথম ৯ মাসে ৫ হাজার ৭১৭ বাংলাদেশিকে ফেরত পাঠিয়েছে মালয়েশিয়া।",
-        "title_en": "Malaysia sent back 5,717 Bangladeshis in the first nine months of this year.",
-        "summary_bn": "চলতি বছরের প্রথম ৯ মাসে অবৈধভাবে অবস্থানরত ৫ হাজার ৭১৭ জন বাংলাদেশিকে নিজ দেশে ফেরত পাঠিয়েছে মালয়েশিয়া সরকার।",
-        "summary_en": "The government of Malaysia sent back 5,717 unauthorized Bangladeshis in the first nine months of this year.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-02T04:55:15+00:00",
-        "lead_bn": "চলতি বছরের প্রথম ৯ মাসে অবৈধভাবে অবস্থানরত ৫ হাজার ৭১৭ জন বাংলাদেশিকে নিজ দেশে ফেরত পাঠিয়েছে মালয়েশিয়া সরকার।",
-        "lead_en": "The government of Malaysia sent back 5,717 unauthorized Bangladeshis in the first nine months of this year.",
-        "bullets_bn": [
-          "মালয়েশিয়ার সংসদে সংসদ সদস্য তেরেসা ককের প্রশ্নের জবাবে এই তথ্য জানান দেশটির স্বরাষ্ট্রমন্ত্রী দাতুক সেরি সাইফুদ্দিন নাসুশন ইসমাইল।",
-          "গত ১ জানুয়ারি থেকে ৫ অক্টোবর পর্যন্ত বিভিন্ন দেশের মোট ৪৬ হাজার ৩৮৪ জন নাগরিককে ফেরত পাঠিয়েছে দেশটি।",
-          "বহিষ্কৃতদের তালিকায় বাংলাদেশিদের অবস্থান তৃতীয়, আর শীর্ষে রয়েছে ইন্দোনেশিয়া এবং দ্বিতীয় অবস্থানে রয়েছে মিয়ানমার।"
-        ],
-        "bullets_en": [
-          "The country's Home Minister Datuk Seri Saifuddin Nasution Ismail revealed the information in response to a question from MP Teresa Kok in parliament.",
-          "The country sent back a total of 46,384 foreign nationals from January 1 to October 5.",
-          "Bangladeshis hold the third position among the deportees, while Indonesia ranks first and Myanmar second."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "স্বরাষ্ট্রমন্ত্রী জানান, বহিষ্কৃতদের মধ্যে ৩৫ হাজার ৪০৯ জন পুরুষ এবং ১০ হাজার ৯৭৫ জন নারী। এর মধ্যে ইন্দোনেশিয়ার ১৭ হাজার ৪৩৮ জন, মিয়ানমারের ১১ হাজার ৫৬৯ জন, বাংলাদেশের ৫ হাজার ৭১৭ জন, ফিলিপাইনের ৩ হাজার ৮২৫ জন এবং থাইল্যান্ডের ১ হাজার ৯২৬ জন নাগরিক রয়েছেন। বৈধ ইউএনএইচসিআর পরিচয়পত্রধারীদের আটক কেন্দ্রে না রেখে ছেড়ে দেওয়া হয় এবং বহিষ্কারের আগে অভিবাসন বিভাগ তিনটি ধাপে যাচাই-বাছাই সম্পন্ন করে।",
-        "details_en": "The Home Minister stated that among the deportees, 35,409 were men and 10,975 were women. This includes 17,438 Indonesian citizens, 11,569 from Myanmar, 5,717 from Bangladesh, 3,825 from the Philippines, and 1,926 from Thailand. Those with valid UNHCR identity cards are released rather than held in detention centers, and the immigration department conducts a rigorous three-step verification before deportation.",
-        "hook_bn": "মালয়েশিয়া থেকে ফেরত ৫ হাজার ৭১৭ বাংলাদেশি",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-02T05:03:33.378827+00:00"
-      }
-    },
-    {
-      "story_id": "8d7383b4-60ea-5495-ab63-878d76168f56",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/t-1.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-02T04:01:50+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3954,
-      "sources": [
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1228363/",
-          "title": "নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতার অপব্যবহার না করার নির্দেশ প্রধানমন্ত্রীর",
-          "snippet": "নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতার অপব্যবহার না করার নির্দেশ প্রধানমন্ত্রীর"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতার অপব্যবহার না করার নির্দেশ প্রধানমন্ত্রীর",
-        "title_en": "Prime Minister directs executive magistrates not to abuse power.",
-        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতা অপব্যবহার না করার নির্দেশ দিয়ে মাঠ প্রশাসনের কর্মকর্তাদের সতর্ক করেছেন।",
-        "summary_en": "Prime Minister Tarique Rahman warned field administration officials, directing executive magistrates not to abuse their powers.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-02T04:01:50+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতা অপব্যবহার না করার নির্দেশ দিয়ে মাঠ প্রশাসনের কর্মকর্তাদের সতর্ক করেছেন।",
-        "lead_en": "Prime Minister Tarique Rahman warned field administration officials, directing executive magistrates not to abuse their powers.",
-        "bullets_bn": [
-          "সংলাপে ৫০৩ জন ইউএনও অংশ নেন এবং ডা. জুবাইদা রহমান উপস্থিত ছিলেন।",
-          "উপজেলা স্বাস্থ্য কমপ্লেক্সগুলোকে ১৫০ শয্যায় উন্নীত করার পরিকল্পনা রয়েছে সরকারের।",
-          "ধর্মমন্ত্রী কাজী শাহ মোফাজ্জাল হোসাইন কায়কোবাদ সফল ইউএনওদের পুরস্কৃত করার ঘোষণা দেন।"
-        ],
-        "bullets_en": [
-          "Five hundred and three UNOs joined the dialogue attended by Dr. Zubaida Rahman.",
-          "The government plans to upgrade upazila health complexes to one hundred fifty beds.",
-          "Religious Affairs Minister Kazi Shah Mofazzal Hossain Kaykobad announced rewards for successful UNOs."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ক্ষমতার অপব্যবহার না করার নির্দেশ প্রধানমন্ত্রীর",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
+        "question_bn": "পুঁজিবাজারের বর্তমান পরিস্থিতি নিয়ে আপনার মতামত কী?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
@@ -219,7 +67,287 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T05:03:33.378827+00:00"
+        "checked_at": "2026-12-02T06:01:51.324990+00:00"
+      }
+    },
+    {
+      "story_id": "e3b3cf0b-401e-58ad-b966-bd169c5765f0",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#TariqueRahman",
+        "#Jashore",
+        "#BangladeshAirForce",
+        "#Kushtia"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_07270d71af824afee3bc32be2fae953d.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-02T06:00:56.813240+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4992,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/pm-attends-baf-academys-president-parade-in-jashore",
+          "title": "PM attends BAF Academy's President Parade in Jashore",
+          "snippet": "PM attends BAF Academy's President Parade in Jashore"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যশোরে বিএএফ একাডেমির প্রেসিডেন্ট প্যারেডে প্রধানমন্ত্রী তারিক রহমান",
+        "title_en": "Prime Minister Tarique Rahman attends BAF Academy President Parade in Jashore",
+        "summary_bn": "প্রধানমন্ত্রী তারিক রহমান যশোরে বাংলাদেশ এয়ার ফোর্স একাডেমির প্রেসিডেন্ট প্যারেডে প্রধান অতিথি হিসেবে উপস্থিত ছিলেন।",
+        "summary_en": "Prime Minister Tarique Rahman attended the President Parade of the Bangladesh Air Force Academy in Jashore as the chief guest.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T06:00:56.813240+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারিক রহমান যশোরে বাংলাদেশ এয়ার ফোর্স একাডেমির প্রেসিডেন্ট প্যারেডে প্রধান অতিথি হিসেবে উপস্থিত ছিলেন।",
+        "lead_en": "Prime Minister Tarique Rahman attended the President Parade of the Bangladesh Air Force Academy in Jashore as the chief guest.",
+        "bullets_bn": [
+          "অনুষ্ঠানে প্রধানমন্ত্রীর স্ত্রী ও কার্ডিওলজিস্ট ড. জুবাইদা রহমান উপস্থিত ছিলেন।",
+          "সেনাবাহিনী প্রধান জেনারেল ওয়াকার-উজ-জামান ও নৌবাহিনী প্রধান এডমিরাল খন্দকার মেজবাউল আজিম অনুষ্ঠানে অংশ নেন।",
+          "যশোর থেকে প্রধানমন্ত্রী কুষ্টিয়ায় গিয়ে বিভিন্ন কর্মসূচিতে অংশ নেবেন।"
+        ],
+        "bullets_en": [
+          "The Prime Minister's wife and cardiologist Dr Zubaida Rahman was present at the ceremony.",
+          "Army Chief General Waker-Uz-Zaman and Navy Chief Admiral Khandaker Mezbaul Azim attended the programme.",
+          "From Jashore, the Prime Minister will travel to Kushtia to attend various programmes."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "যশোরে বিমান বাহিনীর প্যারেডে প্রধানমন্ত্রী তারিক রহমান",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T06:01:51.324990+00:00"
+      }
+    },
+    {
+      "story_id": "95b21c85-28cb-5ecf-aee9-31e736543103",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#MinistryOfAgriculture",
+        "#RiceDiversification",
+        "#Chinigura",
+        "#Kalijira"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_6882182578fdf0061c332af6f144c1fc.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-02T06:00:56.813240+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4992,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/govt-moves-to-diversify-rice-use-protect-aromatic-varieties",
+          "title": "Govt moves to diversify rice use, protect aromatic varieties",
+          "snippet": "Govt moves to diversify rice use, protect aromatic varieties"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সুগন্ধি চালের ব্যবহার বাড়াতে ও আমদানিকৃত গমের ওপর নির্ভরতা কমাতে কমিটি গঠন করেছে সরকার।",
+        "title_en": "Govt forms committee to diversify rice use and protect aromatic varieties.",
+        "summary_bn": "কৃষি মন্ত্রণালয় চালের ব্যবহার বহুমুখী করতে এবং চিনিগুড়া ও কালিজিরার মতো সুগন্ধি চালের চাষ বাড়াতে ১০ সদস্যের একটি কমিটি গঠন করেছে।",
+        "summary_en": "The Ministry of Agriculture formed a 10-member committee to diversify rice utilisation and promote traditional aromatic varieties.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T06:00:56.813240+00:00",
+        "lead_bn": "কৃষি মন্ত্রণালয় চালের ব্যবহার বহুমুখী করতে এবং চিনিগুড়া ও কালিজিরার মতো সুগন্ধি চালের চাষ বাড়াতে ১০ সদস্যের একটি কমিটি গঠন করেছে।",
+        "lead_en": "The Ministry of Agriculture formed a 10-member committee to diversify rice utilisation and promote traditional aromatic varieties.",
+        "bullets_bn": [
+          "কৃষি মন্ত্রণালয়ের অতিরিক্ত সচিবকে কমিটির আহ্বায়ক ও যুগ্ম সচিবকে সদস্যসচিব করা হয়েছে।",
+          "কমিটিতে বাণিজ্য ও খাদ্য মন্ত্রণালয় এবং কৃষি গবেষণা ও উন্নয়ন প্রতিষ্ঠানের প্রতিনিধিরা রয়েছেন।",
+          "উৎপাদন বাড়াতে ফসল অঞ্চল নির্ধারণের বিষয়টিও বিবেচনা করবে এই প্যানেল।"
+        ],
+        "bullets_en": [
+          "An additional secretary of the ministry was appointed as chairman and the joint secretary as member secretary.",
+          "The panel includes representatives from commerce and food ministries alongside key agricultural research institutions.",
+          "The committee will also consider crop zoning as a strategy to boost production."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "চালের ব্যবহার বহুমুখী করা, দেশীয় সুগন্ধি চাল সংরক্ষণ এবং গমের আটার ওপর নির্ভরতা কমানোর উদ্যোগের অংশ হিসেবে ২৬ নভেম্বর এই কমিটি গঠন করা হয়। চিনিগুড়া ও কালিজিরার মতো প্রিমিয়াম স্থানীয় জাতের চাষ বাড়ানো এবং চালভিত্তিক খাদ্য উৎপাদন সম্প্রসারণও এই উদ্যোগের লক্ষ্য।",
+        "details_en": "The committee was formed on November 26 as part of an initiative to diversify rice utilisation, conserve indigenous aromatic varieties, and reduce dependence on wheat flour, while expanding rice-based food production and premium local varieties like Chinigura and Kalijira.",
+        "hook_bn": "চিনিগুড়া ও কালিজিরা চাল রক্ষায় নতুন কমিটি",
+        "kicker_bn": "কৃষি মন্ত্রণালয়",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T06:01:51.324990+00:00"
+      }
+    },
+    {
+      "story_id": "30cb189e-ba42-5ae2-9d73-0a21113a2124",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#MobasherAlamBhuiyan",
+        "#UKPolice",
+        "#BangladeshMP"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjEzNzMzM3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-02T05:54:10+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.483,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426356/bangladeshi-mp-mobasher-released-after-four-hour",
+          "title": "Bangladeshi MP Mobasher released after four-hour UK police detention",
+          "snippet": "Bangladeshi MP Mobasher released after four-hour UK police detention"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাজ্যে চার ঘণ্টা পুলিশ হেফাজতে থাকার পর মুক্তি পেলেন এমপি মোবাশ্বের",
+        "title_en": "MP Mobasher released after four-hour UK police detention",
+        "summary_bn": "যুক্তরাজ্যে চার ঘণ্টা পুলিশ হেফাজতে থাকার পর মুক্তি পেয়েছেন বাংলাদেশি সংসদ সদস্য মোবাশ্বের আলম ভূঁইয়া।",
+        "summary_en": "Bangladeshi MP Mobasher Alam Bhuiyan was released after being detained by UK police for four hours.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T05:54:10+00:00",
+        "lead_bn": "যুক্তরাজ্যে চার ঘণ্টা পুলিশ হেফাজতে থাকার পর মুক্তি পেয়েছেন বাংলাদেশি সংসদ সদস্য মোবাশ্বের আলম ভূঁইয়া।",
+        "lead_en": "Bangladeshi MP Mobasher Alam Bhuiyan was released after being detained by UK police for four hours.",
+        "bullets_bn": [
+          "মোবাশ্বের আলম ভূঁইয়া তাঁর স্ত্রী আফসানা তপন নয়নকে নিয়ে ভ্রমণ করছিলেন।",
+          "তাঁদের সঙ্গে ছিল তাঁদের ছয় বছর বয়সী কন্যা ও তাঁর ভাই।",
+          "পুলিশ হেফাজতে থাকার পর তিনি মুক্তি পান।"
+        ],
+        "bullets_en": [
+          "Mobasher Alam Bhuiyan was travelling with his wife Afsana Tapan Nayan.",
+          "Their six-year-old daughter and his brother were also with them.",
+          "He was released after being held in police custody."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মোবাশ্বের আলম ভূঁইয়া যুক্তরাজ্যে ভ্রমণ করার সময় চার ঘণ্টা পুলিশ হেফাজতে ছিলেন। তাঁর সঙ্গে তাঁর স্ত্রী আফসানা তপন নয়ন, ছয় বছর বয়সী কন্যা এবং তাঁর ভাই ছিলেন।",
+        "details_en": "Mobasher Alam Bhuiyan was held in UK police detention for four hours while travelling with his wife Afsana Tapan Nayan, their six-year-old daughter and his brother.",
+        "hook_bn": "যুক্তরাজ্যে চার ঘণ্টা পুলিশ হেফাজতে মোবাশ্বের",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T06:01:51.324990+00:00"
+      }
+    },
+    {
+      "story_id": "cb707dc9-1b2f-52a7-a2fa-6f237dbff061",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#JeffreyEpstein",
+        "#USHouse",
+        "#USSenate"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-02T04:41:23+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.8011,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss",
+          "title": "US House passes bill to force further Epstein file releases",
+          "snippet": "US House passes bill to force further Epstein file releases"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্রের হাউজ অব রিপ্রেজেন্টেটিভসে এপস্টাইন ফাইলের বিল পাস হয়েছে।",
+        "title_en": "US House passes bill for Epstein file releases.",
+        "summary_bn": "যুক্তরাষ্ট্রের হাউজ অব রিপ্রেজেন্টেটিভস এমন একটি বিল পাস করেছে যা আরও বেশি জেফ্রি এপস্টাইন নথি প্রকাশের পথ উন্মুক্ত করবে।",
+        "summary_en": "The United States House of Representatives passed a bill to pave the way for releasing more Jeffrey Epstein records.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T04:41:23+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের হাউজ অব রিপ্রেজেন্টেটিভস এমন একটি বিল পাস করেছে যা আরও বেশি জেফ্রি এপস্টাইন নথি প্রকাশের পথ উন্মুক্ত করবে।",
+        "lead_en": "The United States House of Representatives passed a bill to pave the way for releasing more Jeffrey Epstein records.",
+        "bullets_bn": [
+          "এই বিলে ৪১৯ ভোট পড়ে এবং চারজন রিপাবলিকান এর বিপক্ষে ভোট দেন।",
+          "বিলের প্রবক্তারা জানান যে এটি যৌন নিপীড়নের শিকার ব্যক্তিদের সম্পূর্ণ নথি দেখতে সহায়তা করবে।",
+          "বিলটি এখন বিবেচনার জন্য সেনেটে পাঠানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "The bill received 419 votes in favour, with four Republicans voting against it.",
+          "Proponents stated that the bill would allow abuse victims to access full records.",
+          "The bill now goes to the Senate for consideration."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যুক্তরাষ্ট্রের ফেডারেল সরকারের সাথে নিউ মেক্সিকোর মতো অঙ্গরাজ্যের দ্বন্দ্বের প্রেক্ষাপটে এই বিল এসেছে। নিউ মেক্সিকো আগস্ট মাসে অপ্রকাশিত এপস্টাইন ফাইল চেয়ে মামলা করেছিল। ১৭ জন রাজ্য অ্যাটর্নি জেনারেলের একটি জোট এই বিল পাসের পক্ষে কাজ করেছে। অক্টোবরে হাউজের নেতাদের কাছে পাঠানো এক চিঠিতে তারা জানান যে স্বচ্ছতার অভাবে তাদের রাজ্যগুলোর তদন্ত বাধাগ্রস্ত হচ্ছে।",
+        "details_en": "The bill comes as the federal government clashes with states such as New Mexico, which sued for unredacted Epstein files in August. A coalition of 17 state attorneys general advocated for the bill, writing in October that lack of transparency impeded state investigations.",
+        "hook_bn": "এপস্টাইন ফাইল প্রকাশের বিল পাস যুক্তরাষ্ট্রে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T06:01:51.324990+00:00"
       }
     }
   ]
