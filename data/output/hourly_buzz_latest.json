@@ -1,110 +1,156 @@
 {
-  "updated_at": "2026-12-02T01:00:45.749257",
+  "updated_at": "2026-12-02T02:00:47.575215",
   "total_stories": 4,
   "stories": [
     {
-      "story_id": "2816fac9-7a79-5b36-bb95-b3f9d50d9e5e",
-      "primary_category": "tech_innovation",
+      "story_id": "2ba6104e-b3c8-5dbd-b76b-a49e4e9ca5d6",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "tech_innovation",
-        "economy_business",
-        "society_education"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshArmy",
-        "#ISPR",
-        "#Disinformation"
+        "#BangladeshExports",
+        "#Remittance",
+        "#EPB"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184005/fake-army.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184052/p1-info-export-remittance-outline.jpg",
       "image_caption": null,
-      "published_at": "2026-12-02T01:00:57.821510+00:00",
+      "published_at": "2026-12-02T02:00:56.005456+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4994,
+      "importance_score": 4.8,
+      "rank_score": 2.3018,
       "sources": [
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/army-warns-of-ai-generated-disinformation-spreading-across-social-media",
-          "title": "Army warns of AI-generated disinformation spreading across social media",
-          "snippet": "Army warns of AI-generated disinformation spreading across social media"
+          "url": "https://thefinancialexpress.com.bd/economy/jul-nov-exports-up-50pc-remittances-increase-105pc",
+          "title": "Jul-Nov exports up 5.0pc, remittances increase 10.5pc",
+          "snippet": "Jul-Nov exports up 5.0pc, remittances increase 10.5pc"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সেনাবাহিনী নিয়ে কৃত্রিম বুদ্ধিমত্তার ভুয়া অপপ্রচার রোধে সতর্কবার্তা আইএসপিআর-এর",
-        "title_en": "ISPR warns against AI-generated disinformation campaigns targeting the Bangladesh Army",
-        "summary_bn": "সামাজিক যোগাযোগ মাধ্যমে বাংলাদেশ সেনাবাহিনীর বিরুদ্ধে কৃত্রিম বুদ্ধিমত্তা প্রযুক্তির অপব্যবহার করে ভুয়া তথ্য ছড়ানোর বিষয়ে সতর্ক করেছে আন্তঃবাহিনী জনসংযোগ পরিদপ্তর।",
-        "summary_en": "The Inter-Services Public Relations warned the public against AI-generated false content targeting the Bangladesh Army circulating on social media.",
+        "title_bn": "জুলাই-নভেম্বরে রফতানি ও রেমিট্যান্স বেড়েছে",
+        "title_en": "Jul-Nov exports and remittances increase",
+        "summary_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে রফতানি ও রেমিট্যান্স আয় বেড়ে যথাক্রমে ২১.০৯ বিলিয়ন এবং ১৪.৪১ বিলিয়ন ডলারে পৌঁছেছে।",
+        "summary_en": "Bangladesh sees export and remittance earnings both on a pickup with receipts growing over 5.0 per cent and 10.50 per cent respectively.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "economy_business",
-          "society_education"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-02T01:00:57.821510+00:00",
-        "lead_bn": "সামাজিক যোগাযোগ মাধ্যমে বাংলাদেশ সেনাবাহিনীর বিরুদ্ধে কৃত্রিম বুদ্ধিমত্তা প্রযুক্তির অপব্যবহার করে ভুয়া তথ্য ছড়ানোর বিষয়ে সতর্ক করেছে আন্তঃবাহিনী জনসংযোগ পরিদপ্তর।",
-        "lead_en": "The Inter-Services Public Relations warned the public against AI-generated false content targeting the Bangladesh Army circulating on social media.",
+        "published_at": "2026-12-02T02:00:56.005456+00:00",
+        "lead_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে রফতানি ও রেমিট্যান্স আয় বেড়ে যথাক্রমে ২১.০৯ বিলিয়ন এবং ১৪.৪১ বিলিয়ন ডলারে পৌঁছেছে।",
+        "lead_en": "Bangladesh sees export and remittance earnings both on a pickup with receipts growing over 5.0 per cent and 10.50 per cent respectively.",
         "bullets_bn": [
-          "আইএসপিআর জানিয়েছে যে তারা এই অপপ্রচারের পেছনে থাকা ব্যক্তিদের শনাক্ত করার কাজ করছে।",
-          "সেনাবাহিনীর মিডিয়া উইং জনসাধারণকে সত্যতা যাচাই না করে এই ধরনের উপকরণ ছড়াতে বা শেয়ার করতে নিষেধ করেছে।",
-          "সন্দেহজনক ভিডিওর দৃশ্য ও শব্দে অসংগতি খুঁজতে এবং নির্ভরযোগ্য ফ্যাক্ট-চেকিং সেবা ব্যবহার করতে বলা হয়েছে।"
+          "চলতি অর্থবছরের প্রথম পাঁচ মাসে সামগ্রিক পণ্য রফতানি ৫.৩১ শতাংশ বেড়ে ২১.০৯ বিলিয়ন ডলারে দাঁড়িয়েছে।",
+          "কেন্দ্রীয় ব্যাংকের তথ্য অনুযায়ী, এই সময়ে বাংলাদেশ ১৪.৪১ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে যা আগের বছরের একই সময়ের চেয়ে ১০.৫ শতাংশ বেশি।",
+          "রপ্তানি উন্নয়ন ব্যুরো জানিয়েছে যে তারা দীর্ঘমেয়াদী রপ্তানি লক্ষ্য অর্জনে রপ্তানি বহুমুখীকরণ এবং বাজার প্রসারে সহায়তা অব্যাহত রাখবে।"
         ],
         "bullets_en": [
-          "The ISPR stated that it was working to identify those behind the disinformation campaign.",
-          "The military's media wing asked people not to circulate or share such material without checking authenticity.",
-          "Users were advised to look for visual and audio inconsistencies and use reliable fact-checking services."
+          "Overall merchandise exports during the first five months of the current fiscal year increased 5.31 per cent to US$ 21.09 billion year on year.",
+          "Bangladesh received remittances worth $14.41 billion during the period under review, up 10.5 per cent from a year earlier, according to the central bank.",
+          "The EPB reaffirmed that it would continue to support export diversification and market expansion to sustain growth momentum."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সামাজিক যোগাযোগ মাধ্যমের বিভিন্ন প্ল্যাটফর্মে কৃত্রিম বুদ্ধিমত্তা প্রযুক্তি ব্যবহার করে বাংলাদেশ সেনাবাহিনীর বিরুদ্ধে মিথ্যা ও বিভ্রান্তিকর তথ্য তৈরি ও প্রচারের মাধ্যমে জনমনে বিভ্রান্তি সৃষ্টির দূরভিসন্ধিমূলক অপচেষ্টা লক্ষ করা গেছে বলে জানিয়েছে আইএসপিআর। নির্ভরযোগ্য তথ্যের জন্য সেনাবাহিনীর এবং সশস্ত্র বাহিনীর নিজস্ব অফিসিয়াল ফেসবুক পেজ অনুসরণ করতে বলা হয়েছে।",
-        "details_en": "The ISPR stated that malicious attempts to create public confusion by generating and circulating false and misleading content against the Bangladesh Army using AI technology on various social media platforms have been observed. The public was urged to follow the official Facebook page of the army and armed forces for reliable information.",
-        "hook_bn": "সেনাবাহিনী নিয়ে ভুয়া অপপ্রচারে বিভ্রান্ত না হওয়ার আহ্বান",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "সামাজিক যোগাযোগ মাধ্যমে ভুয়া ও বিভ্রান্তিকর তথ্য রোধে সাধারণ মানুষ কীভাবে আরও সতর্ক হতে পারে বলে আপনার মনে হয়?"
+        "details_bn": "নভেম্বরে মজুরি বৃদ্ধি সংক্রান্ত মাসব্যাপী শ্রমিক অসন্তোষের কারণে প্রায় ৯০০ কারখানায় উৎপাদন ব্যাহত হওয়ায় তৈরি পোশাক রপ্তানি সামান্য হ্রাস পেয়েছে। তবে ইপিবি প্রকাশিত তথ্য অনুযায়ী, নভেম্বর মাসে সার্বিক রপ্তানি আগের বছরের একই সময়ের তুলনায় ২.৯৫ শতাংশ বেড়ে ৪.০ বিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "details_en": "Readymade garment exports in November declined mainly due to month-long labour unrest over wage increases that disrupted production in around 900 factories. Overall exports in November rose 2.95 per cent year on year to $4.0 billion, up from $3.89 billion a year earlier.",
+        "hook_bn": "২১ বিলিয়ন ডলার ছাড়াল রফতানি আয়",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T01:01:57.663722+00:00"
+        "checked_at": "2026-12-02T02:02:36.262868+00:00"
       }
     },
     {
-      "story_id": "912981cd-c718-5ba7-bf0b-8c026382e5b1",
+      "story_id": "9196a015-2de5-548f-99cb-b5f95cb38934",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/dubai-20261202075250.jpg?cid=502376",
+      "image_caption": null,
+      "published_at": "2026-12-02T01:52:50+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.2839,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/probash/502376",
+          "title": "প্রেস উইংয়ের ভূমিকা নিয়ে প্রবাসী সাংবাদিকদের অসন্তোষ",
+          "snippet": "প্রেস উইংয়ের ভূমিকা নিয়ে প্রবাসী সাংবাদিকদের অসন্তোষ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দুবাই কনসুলেটের বিজয় দিবস অনুষ্ঠান নিয়ে প্রবাসী সাংবাদিকদের অসন্তোষ",
+        "title_en": "Expatriate journalists express discontent over Dubai Consulate Victory Day event",
+        "summary_bn": "সংযুক্ত আরব আমিরাতে কর্মরত প্রবাসী সাংবাদিকরা দুবাইস্থ বাংলাদেশ কনসুলেটের বিজয় দিবস উদযাপনের সংবাদ সংগ্রহ ও গণমাধ্যমকর্মীদের আমন্ত্রণ জানানোর দায়িত্ব বাইরের এক ব্যক্তির হাতে ন্যস্ত করায় তীব্র অসন্তোষ প্রকাশ করেছেন।",
+        "summary_en": "Expatriate journalists working in the United Arab Emirates expressed severe discontent after the task of inviting media workers and collecting news for the Bangladesh Consulate in Dubai's Victory Day celebration was assigned to an outside individual.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T01:52:50+00:00",
+        "lead_bn": "সংযুক্ত আরব আমিরাতে কর্মরত প্রবাসী সাংবাদিকরা দুবাইস্থ বাংলাদেশ কনসুলেটের বিজয় দিবস উদযাপনের সংবাদ সংগ্রহ ও গণমাধ্যমকর্মীদের আমন্ত্রণ জানানোর দায়িত্ব বাইরের এক ব্যক্তির হাতে ন্যস্ত করায় তীব্র অসন্তোষ প্রকাশ করেছেন।",
+        "lead_en": "Expatriate journalists working in the United Arab Emirates expressed severe discontent after the task of inviting media workers and collecting news for the Bangladesh Consulate in Dubai's Victory Day celebration was assigned to an outside individual.",
+        "bullets_bn": [
+          "কনসুলেটের নির্ধারিত প্রেস উইংয়ের পরিবর্তে বাইরের একজন কমিউনিটি প্রতিনিধি সংবাদকর্মীদের আমন্ত্রণ জানানো এবং কাকে রাখা বা বাদ দেওয়া হবে তা তদারকি করছেন।",
+          "বাংলাদেশ প্রেসক্লাব ইউএই’র সভাপতি ও এনটিভি’র স্পেশাল করেসপন্ডেন্ট মামুনুর রশীদ জানান যে বর্তমানে কনসুলেটে গুরুত্বপূর্ণ বৈঠকের পর প্রেস উইং থেকে কোনো আনুষ্ঠানিক সংবাদ বিজ্ঞপ্তি দেওয়া হচ্ছে না।",
+          "বাংলাদেশ প্রেসক্লাব ইউএই-এর সহ-সভাপতি মো. মোদাচ্ছের শাহ অভিযোগ করেন যে ফ্যাসিস্ট সরকারের আমলের এক বিতর্কিত ব্যক্তি এখনো কনসুলেটে সক্রিয় রয়েছেন।"
+        ],
+        "bullets_en": [
+          "Instead of the consulate's designated press wing, an outside community representative is overseeing media invitations and deciding who is included or excluded.",
+          "Mamunur Rashid, president of Bangladesh Press Club UAE and special correspondent for NTV, stated that the press wing currently issues no formal press releases after important consulate meetings.",
+          "Md. Modachher Shah, vice-president of Bangladesh Press Club UAE, alleged that a controversial individual from the fascist government's tenure remains active at the consulate."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আসন্ন বিজয় দিবস উপলক্ষ্যে দুবাইস্থ বাংলাদেশ কনসুলেট জেনারেল কমিউনিটিকে নিয়ে অনুষ্ঠান আয়োজন করছে। কনসাল জেনারেলের নেতৃত্বে কনসুলেট প্রাঙ্গণে প্রস্তুতি সভা হলেও বাইরের এক কমিউনিটি প্রতিনিধি মিডিয়া ব্যবস্থাপনা তদারকি করায় পেশাদারিত্বের পরিপন্থী ও বিভাজন তৈরির অভিযোগ তুলেছেন সাংবাদিকরা। বাংলাদেশ প্রেসক্লাব ইউএই’র নেতারা জানান, প্রেস উইংয়ের নিয়মিত তথ্যপ্রবাহ বন্ধ থাকায় বিকল্প উৎস থেকে তথ্য সংগ্রহ করতে হচ্ছে। এছাড়া কনসুলেটে যোগাযোগের চেষ্টা করা হলেও সংশ্লিষ্ট কর্মকর্তা সাড়া দেননি।",
+        "details_en": "The Bangladesh Consulate General in Dubai is organizing an event with the community for the upcoming Victory Day. Although preparation meetings are held on consulate premises under the Consul General, journalists complained that letting an outside community representative oversee media management contradicts professionalism and creates division. Bangladesh Press Club UAE leaders stated that due to halted regular information flow from the press wing, they must gather news from alternative sources. Furthermore, attempts to contact the relevant press wing official received no response.",
+        "hook_bn": "দুবাই কনসুলেটের অনুষ্ঠান ব্যবস্থাপনা নিয়ে অসন্তোষ",
+        "kicker_bn": "দুবাই কনসুলেট",
+        "share_value": false,
+        "question_bn": "কূটনৈতিক মিশনে গণমাধ্যম ব্যবস্থাপনায় বাইরের ব্যক্তির হস্তক্ষেপ বন্ধে কী করা উচিত বলে আপনি মনে করেন?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T02:02:36.262868+00:00"
+      }
+    },
+    {
+      "story_id": "66c3944c-7ba3-5a87-a649-fa805d74f6fa",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law",
         "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
         "#WarrenBuffett",
         "#BerkshireHathaway"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/zgoblg/article71766971.ece/alternates/LANDSCAPE_1200/US_Philanthropy_Warren_Buffett_23753.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/warren-buffett.jpg",
       "image_caption": null,
-      "published_at": "2026-12-01T23:33:58+00:00",
+      "published_at": "2026-12-02T00:06:44+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.75,
-      "rank_score": 4.1891,
+      "importance_score": 3.0,
+      "rank_score": 0.8055,
       "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
-          "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
-          "snippet": "Warren Buffett, investing titan who appealed to the masses, dies at 96"
-        },
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
-          "title": "Warren Buffett: Oracle of Omaha dies",
-          "snippet": "Warren Buffett: Oracle of Omaha dies"
-        },
         {
           "name": "The Daily Star",
           "url": "https://www.thedailystar.net/news/bangladesh/obituary/news/warren-buffett-dies-96-4338251",
@@ -112,198 +158,117 @@
           "snippet": "Warren Buffett dies at 96"
         },
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
-          "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
-          "snippet": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/warren-buffett-investing-titan-who-appealed-masses-dies-96-1620446",
+          "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+          "snippet": "Warren Buffett, investing titan who appealed to the masses, dies at 96"
         }
       ],
       "daily_buzz": {
-        "title_bn": "৯৬ বছর বয়সে মারা গেছেন বিনিয়োগকারী ওয়ারেন বাফেট",
-        "title_en": "Investor Warren Buffett dies at the age of 96",
-        "summary_bn": "মার্কিন বিনিয়োগকারী ও বার্কশায়ার হাথওয়ের প্রধান ওয়ারেন বাফেট ৯৬ বছর বয়সে মারা গেছেন বলে কোম্পানিটি জানিয়েছে।",
-        "summary_en": "US investor and Berkshire Hathaway chief Warren Buffett has died at the age of 96, the company said.",
+        "title_bn": "বিনিয়োগকারী ওয়ারেন বাফেট মারা গেছেন",
+        "title_en": "Investor Warren Buffett has died",
+        "summary_bn": "বার্কশায়ার হ্যাথাওয়ের প্রধান ওয়ারেন বাফেট ৯৬ বছর বয়সে মারা গেছেন বলে কোম্পানিটি জানিয়েছে।",
+        "summary_en": "Warren Buffett, who built Berkshire Hathaway, has died at the age of 96, the company said.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
+          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T23:33:58+00:00",
-        "lead_bn": "মার্কিন বিনিয়োগকারী ও বার্কশায়ার হাথওয়ের প্রধান ওয়ারেন বাফেট ৯৬ বছর বয়সে মারা গেছেন বলে কোম্পানিটি জানিয়েছে।",
-        "lead_en": "US investor and Berkshire Hathaway chief Warren Buffett has died at the age of 96, the company said.",
+        "published_at": "2026-12-02T00:06:44+00:00",
+        "lead_bn": "বার্কশায়ার হ্যাথাওয়ের প্রধান ওয়ারেন বাফেট ৯৬ বছর বয়সে মারা গেছেন বলে কোম্পানিটি জানিয়েছে।",
+        "lead_en": "Warren Buffett, who built Berkshire Hathaway, has died at the age of 96, the company said.",
         "bullets_bn": [
-          "কোম্পানিটি এই মৃত্যুর খবর জানিয়েছে।",
-          "তিনি ২০২৫ সালের শেষ দিকে বার্কশায়ার হাথওয়ের প্রধান নির্বাহী কর্মকর্তার পদ থেকে অবসর নেন।",
-          "তিনি ওমাহার ওরাকল নামে পরিচিত ছিলেন এবং মূল্যভিত্তিক বিনিয়োগের জন্য বিখ্যাত ছিলেন।"
+          "বাফেট ২০২৫ সালের শেষে বার্কশায়ারের প্রধান নির্বাহী কর্মকর্তার পদ থেকে অবসর নেন।",
+          "তিনি ওমাহা শহরের নামানুসারে ওরাকল অব ওমাহা নামে পরিচিত ছিলেন।",
+          "বার্কশায়ার হ্যাথাওয়ে টেক্সটাইল প্রস্তুতকারক থেকে এক ট্রিলিয়ন ডলারের বেশি মূল্যের প্রতিষ্ঠানে রূপান্তরিত হয়।"
         ],
         "bullets_en": [
-          "The company announced the death on Tuesday.",
-          "He retired as Berkshire Hathaway chief executive officer at the end of 2025.",
-          "He was known as the Oracle of Omaha and exemplified value investing."
+          "Buffett had retired as Berkshire's chief executive officer at the end of 2025.",
+          "He was known as the Oracle of Omaha after the Nebraska city where he grew up.",
+          "Berkshire was transformed from a struggling textile maker into a more than $1 trillion colossus."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ওয়ারেন বাফেট বার্কশায়ারকে একটি ব্যর্থ নিউ ইংল্যান্ড টেক্সটাইল কোম্পানি থেকে ১ দশমিক ১ ট্রিলিয়ন ডলারের কংলোমারেটে রূপান্তর করেছিলেন। তিনি ছয় দশক ধরে বার্কশায়ারের দায়িত্বে ছিলেন এবং এর প্রধান নির্বাহী কর্মকর্তা পদ ছাড়ার পর চেয়ারম্যান হিসেবে সাড়ে আট মাস দায়িত্ব পালন করে চেয়ারম্যান এমিরিটাস হন। তিনি প্রায় ২০০টি ব্যবসা পরিচালনা করতেন।",
-        "details_en": "Warren Buffett transformed Berkshire from a failing New England textile company into a $1.1 trillion conglomerate. He was at the helm of Berkshire for six decades and stayed on as chairman another 8-1/2 months before becoming chairman emeritus, owning close to 200 businesses.",
-        "hook_bn": "মারা গেছেন বিনিয়োগকারী ওয়ারেন বাফেট",
+        "details_bn": "ওয়ারেন বাফেট ছয় দশক বার্কশায়ারের নেতৃত্বে ছিলেন এবং প্রধান নির্বাহী পদ ছাড়ার পর সাড়ে আট মাস চেয়ারম্যান হিসেবে দায়িত্ব পালন করেন। তিনি এমন কোম্পানি বা স্টক অধিগ্রহণ ও ধরে রাখার জন্য পরিচিত ছিলেন যা তার কাছে ভালো পরিচালিত কিন্তু অবমূল্যায়িত মনে হতো। তার কোম্পানি গেইকো কার ইন্স্যুরেন্স, বিএনএসএফ রেলওয়ে এবং ডেইরি কুইনসহ প্রায় ২০০ ব্যবসা পরিচালনা করে এবং অ্যাপল ও কোকা-কোলার মতো ব্র্যান্ডের বড় শেয়ারহোল্ডার হয়।",
+        "details_en": "Warren Buffett led Berkshire for six decades and stayed on as chairman for another 8-1/2 months after stepping down as CEO. Known for value investing, he acquired companies he considered well-run and underpriced. Berkshire grew to own close to 200 businesses including Geico car insurance and BNSF railroad, alongside major stakes in Apple and Coca-Cola.",
+        "hook_bn": "মারা গেছেন বিনিয়োগকারী ওয়ারেন বাফেট",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 5,
-      "trending": true,
-      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T01:01:57.663722+00:00"
+        "checked_at": "2026-12-02T02:02:36.262868+00:00"
       }
     },
     {
-      "story_id": "4fabdb70-3ccd-5eea-8310-868b92ee4ffc",
-      "primary_category": "tech_innovation",
+      "story_id": "42b90b83-40f2-55f6-aa20-0e0b1b1b5b2a",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "tech_innovation",
         "world_diplomacy",
         "economy_business"
       ],
       "region": "international",
       "tags": [
-        "#MarkCarney",
-        "#Canada",
-        "#CyberSecurity"
+        "#LeticiaOcampos",
+        "#SantiagoPena",
+        "#UenoBank",
+        "#Paraguay"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/ajbln2/article71767634.ece/alternates/LANDSCAPE_1200/Canada_Carney_747_9.jpg",
+      "image_url": "https://th-i.thgim.com/public/incoming/6j471c/article71766963.ece/alternates/LANDSCAPE_1200/AFP_D97Q6UB.jpg",
       "image_caption": null,
-      "published_at": "2026-12-02T00:23:00+00:00",
+      "published_at": "2026-12-01T23:08:08+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4097,
+      "importance_score": 3.4,
+      "rank_score": 0.9779,
       "sources": [
         {
           "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/hackers-breached-some-canadian-government-data-pm-carney/article71767572.ece",
-          "title": "Hackers breached some Canadian government data: PM Carney",
-          "snippet": "Hackers breached some Canadian government data: PM Carney"
+          "url": "https://www.thehindu.com/news/international/paraguay-arrests-former-first-lady-in-probe-of-bank-collapse-that-toppled-her-husband/article71766954.ece",
+          "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
+          "snippet": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband"
         }
       ],
       "daily_buzz": {
-        "title_bn": "এআই সরঞ্জামের সাহায্যে কানাডার সরকারি তথ্য হ্যাক হয়েছে",
-        "title_en": "Hackers breached some Canadian government data using AI tools",
-        "summary_bn": "কৃত্রিম বুদ্ধিমত্তা সম্পন্ন সরঞ্জাম ব্যবহার করে হ্যাকাররা কানাডার কিছু সরকারি তথ্য হাতিয়ে নিয়েছে বলে প্রধানমন্ত্রী মার্ক কার্নি জানিয়েছেন।",
-        "summary_en": "Hackers using AI-enabled tools compromised some Canadian government data, Prime Minister Mark Carney said.",
+        "title_bn": "প্যারাগুয়েতে সাবেক ফার্স্ট লেডি লেতিসিয়া ওকামপোস গ্রেপ্তার",
+        "title_en": "Paraguay arrests former first lady Leticia Ocampos in bank collapse probe",
+        "summary_bn": "অর্থ পাচার ও অবৈধ সম্পদ অর্জনের সন্দেহে প্যারাগুয়ে পুলিশ সাবেক ফার্স্ট লেডি লেতিসিয়া ওকামপোসকে গ্রেপ্তার করেছে।",
+        "summary_en": "Paraguayan Police arrested former first lady Leticia Ocampos on suspicion of money laundering and illicit enrichment.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
           "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-02T00:23:00+00:00",
-        "lead_bn": "কৃত্রিম বুদ্ধিমত্তা সম্পন্ন সরঞ্জাম ব্যবহার করে হ্যাকাররা কানাডার কিছু সরকারি তথ্য হাতিয়ে নিয়েছে বলে প্রধানমন্ত্রী মার্ক কার্নি জানিয়েছেন।",
-        "lead_en": "Hackers using AI-enabled tools compromised some Canadian government data, Prime Minister Mark Carney said.",
+        "published_at": "2026-12-01T23:08:08+00:00",
+        "lead_bn": "অর্থ পাচার ও অবৈধ সম্পদ অর্জনের সন্দেহে প্যারাগুয়ে পুলিশ সাবেক ফার্স্ট লেডি লেতিসিয়া ওকামপোসকে গ্রেপ্তার করেছে।",
+        "lead_en": "Paraguayan Police arrested former first lady Leticia Ocampos on suspicion of money laundering and illicit enrichment.",
         "bullets_bn": [
-          "কর্তৃপক্ষ সরকারি ডিজিটাল নেটওয়ার্কে হ্যাকারদের অননুমোদিত কার্যকলাপ শনাক্ত করে কিছু পাবলিক পেজ সাময়িকভাবে অফলাইন করে দেয়।",
-          "প্রতিরক্ষা মন্ত্রী ডেভিড ম্যাকগুইন্টি জানান যে একাধিক সরকারি মন্ত্রণালয় প্রভাবিত হয়েছে এবং সাইট বন্ধ রাখা হয়েছে।",
-          "বৈদেশিক বিষয়কমন্ত্রী আনিতা আনন্দ জানান যে রপ্তানি নিয়ন্ত্রণ ব্যবস্থা থেকে অন্তত এক লাখ পঁচিশ হাজার ফাইল চুরি হয়েছে।"
+          "আসুনসিওনে তার বাড়িতে তল্লাশি চালিয়ে পুলিশ লেতিসিয়া ওকামপোসের ফোন জব্দ করে।",
+          "প্রসিকিউটর সিলভিয়া গঞ্জালেজ জানান যে তিনি সহযোগিতা করতে রাজি হয়েছেন।",
+          "তাকে ২ ডিসেম্বর জিজ্ঞাসাবাদের জন্য তলব করা হবে।"
         ],
         "bullets_en": [
-          "Authorities detected unauthorised activity by hackers on digital networks and took several public-facing pages offline temporarily.",
-          "Defence Minister David McGuinty said numerous government ministries had been affected and had shut down websites.",
-          "Foreign Affairs Minister Anita Anand said at least 125,000 files were stolen from the government export control system."
+          "Police seized Ms. Ocampos' phone during a search of her home in Asuncion.",
+          "Prosecutor Silvia Gonzalez said she had agreed to cooperate.",
+          "She will be summoned for questioning on December 2, 2026."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "কানাডার কর্তৃপক্ষ ডিজিটাল নেটওয়ার্কে অননুমোদিত কার্যকলাপ শনাক্ত করার পর সরকার প্রতিকারমূলক পদক্ষেপ নিচ্ছে এবং প্রভাবিত পক্ষগুলোর সাথে যোগাযোগ করা হবে। প্রতিরক্ষা মন্ত্রীর মতে সাইবার নিরাপত্তা সংস্থা দেশীয় ও আন্তর্জাতিক অংশীদারদের সাথে কাজ করছে। বৈদেশিক বিষয়কমন্ত্রী জানান যে সামরিক পণ্য ও বাণিজ্যিক তথ্য সংবলিত ফাইল চুরি হলেও গত সপ্তাহে সব সেবা পুনরুদ্ধার করা হয়েছে।",
-        "details_en": "Canadian authorities detected unauthorised activity on digital networks, and the government is now taking remedial actions to contact affected parties. Defence Minister David McGuinty said the cybersecurity agency is working with domestic and international partners to apply patches. Foreign Affairs Minister Anita Anand noted that while export and import permit application services were suspended, all services were restored last week.",
-        "hook_bn": "কানাডার সরকারি তথ্য হ্যাক করেছে হ্যাকাররা",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-02T01:01:57.663722+00:00"
-      }
-    },
-    {
-      "story_id": "0e60a94c-a900-523a-ad1a-2c4298985faf",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Fk4sal5j4%2FQatar-Saudi-Arabia.png?rect=0%2C27%2C565%2C297&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-01T23:04:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2332,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/middle-east/5kwulemtga",
-          "title": "কাতারের সঙ্গে প্রতিরক্ষা চুক্তি সই করেছে সৌদি আরব",
-          "snippet": "কাতারের সঙ্গে প্রতিরক্ষা চুক্তি সই করেছে সৌদি আরব"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
-          "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-          "snippet": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "কাতারের সঙ্গে প্রতিরক্ষা চুক্তি করেছে সৌদি আরব",
-        "title_en": "Saudi Arabia signs defence pact with Qatar",
-        "summary_bn": "উপসাগরীয় অঞ্চলে উত্তেজনা বাড়তে থাকার প্রেক্ষাপটে প্রতিবেশী দেশ কাতারের সঙ্গে একটি প্রতিরক্ষা সহযোগিতা চুক্তি সই করেছে সৌদি আরব।",
-        "summary_en": "Saudi Arabia has signed a defence cooperation pact with neighbouring Qatar amid escalating tensions in the Gulf region.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-01T23:04:00+00:00",
-        "lead_bn": "উপসাগরীয় অঞ্চলে উত্তেজনা বাড়তে থাকার প্রেক্ষাপটে প্রতিবেশী দেশ কাতারের সঙ্গে একটি প্রতিরক্ষা সহযোগিতা চুক্তি সই করেছে সৌদি আরব।",
-        "lead_en": "Saudi Arabia has signed a defence cooperation pact with neighbouring Qatar amid escalating tensions in the Gulf region.",
-        "bullets_bn": [
-          "সৌদি আরবের প্রতিরক্ষামন্ত্রী খালিদ বিন সালমান আল সৌদ সামাজিক যোগাযোগমাধ্যম এক্সে দ্বিপক্ষীয় এ চুক্তির কথা জানান।",
-          "কাতারের প্রতিরক্ষামন্ত্রী সৌদ বিন আবদুল রহমান বিন হাসান আল থানির সৌদি আরব সফরের সময় এ চুক্তি হয়।",
-          "রিয়াদ ও দোহার মধ্যে হওয়া এ চুক্তির বিস্তারিত কিছু জানানো হয়নি।"
-        ],
-        "bullets_en": [
-          "Saudi Defence Minister Khalid bin Salman Al Saud announced the bilateral agreement in a post on social media platform X.",
-          "The agreement was signed during the visit of Qatari Defence Minister Saud bin Abdulrahman bin Hasan Al Thani to Saudi Arabia.",
-          "No details of the agreement signed between Riyadh and Doha were disclosed."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ইয়েমেনের ইরানপন্থী হুতিরা সৌদি আরবে একের পর এক হামলা চালিয়ে যাওয়ার প্রেক্ষাপটে এ চুক্তি সই হলো। সম্প্রতি সৌদি আরব, তুরস্ক আর পাকিস্তানের মধ্যে সই হওয়া মক্কা যৌথ প্রতিরক্ষা চুক্তি আনুষ্ঠানিকভাবে কার্যকর হওয়ার পরপরই কাতারের সঙ্গে নতুন এ প্রতিরক্ষা চুক্তি সই হলো।",
-        "details_en": "The signing comes as Iran-backed Houthis in Yemen continue to launch attacks on Saudi Arabia. The new defence agreement with Qatar follows the recent official implementation of the Mecca Joint Defence Agreement signed between Saudi Arabia, Turkey and Pakistan.",
-        "hook_bn": "কাতারের সঙ্গে সৌদি আরবের প্রতিরক্ষা চুক্তি সই",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "আসুনসিওনে সাবেক ফার্স্ট লেডি গ্রেপ্তার",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T01:01:57.663722+00:00"
+        "checked_at": "2026-12-02T02:02:36.262868+00:00"
       }
     }
   ]
