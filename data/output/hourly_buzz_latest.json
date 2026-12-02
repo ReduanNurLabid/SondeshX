@@ -1,76 +1,309 @@
 {
-  "updated_at": "2026-12-02T00:00:48.370233",
-  "total_stories": 1,
+  "updated_at": "2026-12-02T01:00:45.749257",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "229d83b6-5c2b-5cc4-9f47-a01e0c8b0579",
-      "primary_category": "world_diplomacy",
+      "story_id": "2816fac9-7a79-5b36-bb95-b3f9d50d9e5e",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
+        "tech_innovation",
+        "economy_business",
+        "society_education"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#NorthKorea",
-        "#China",
-        "#KimJongUn",
-        "#XiJinping"
+        "#BangladeshArmy",
+        "#ISPR",
+        "#Disinformation"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/9iqtr0/article71766961.ece/alternates/LANDSCAPE_1200/2026-12-01T223008Z_1149482383_RC2AZOA261TR_RTRMADP_3_CHINA-NORTHKOREA.JPG",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184005/fake-army.jpg",
       "image_caption": null,
-      "published_at": "2026-12-01T23:02:50+00:00",
+      "published_at": "2026-12-02T01:00:57.821510+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.3627,
+      "rank_score": 2.4994,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/north-koreas-primary-strategic-task-is-boosting-ties-with-china-kim-tells-xi/article71766959.ece",
-          "title": "North Korea's primary strategic task is boosting ties with China: Kim tells Xi",
-          "snippet": "North Korea's primary strategic task is boosting ties with China: Kim tells Xi"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/army-warns-of-ai-generated-disinformation-spreading-across-social-media",
+          "title": "Army warns of AI-generated disinformation spreading across social media",
+          "snippet": "Army warns of AI-generated disinformation spreading across social media"
         }
       ],
       "daily_buzz": {
-        "title_bn": "উত্তর কোরিয়ার প্রধান কৌশলগত কাজ চীনের সঙ্গে সম্পর্ক বাড়ানো",
-        "title_en": "North Koreas primary strategic task is boosting ties with China",
-        "summary_bn": "উত্তর কোরিয়ার নেতা কিম জং উন বেইজিংয়ে চীনা প্রেসিডেন্ট সি চিনপিংয়ের সঙ্গে বৈঠকে দুই দেশের সম্পর্ক উন্নয়নে গুরুত্ব দেন।",
-        "summary_en": "North Korean leader Kim Jong Un told Chinese President Xi Jinping it is North Koreas primary strategic task to develop bilateral ties.",
+        "title_bn": "সেনাবাহিনী নিয়ে কৃত্রিম বুদ্ধিমত্তার ভুয়া অপপ্রচার রোধে সতর্কবার্তা আইএসপিআর-এর",
+        "title_en": "ISPR warns against AI-generated disinformation campaigns targeting the Bangladesh Army",
+        "summary_bn": "সামাজিক যোগাযোগ মাধ্যমে বাংলাদেশ সেনাবাহিনীর বিরুদ্ধে কৃত্রিম বুদ্ধিমত্তা প্রযুক্তির অপব্যবহার করে ভুয়া তথ্য ছড়ানোর বিষয়ে সতর্ক করেছে আন্তঃবাহিনী জনসংযোগ পরিদপ্তর।",
+        "summary_en": "The Inter-Services Public Relations warned the public against AI-generated false content targeting the Bangladesh Army circulating on social media.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "economy_business",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T01:00:57.821510+00:00",
+        "lead_bn": "সামাজিক যোগাযোগ মাধ্যমে বাংলাদেশ সেনাবাহিনীর বিরুদ্ধে কৃত্রিম বুদ্ধিমত্তা প্রযুক্তির অপব্যবহার করে ভুয়া তথ্য ছড়ানোর বিষয়ে সতর্ক করেছে আন্তঃবাহিনী জনসংযোগ পরিদপ্তর।",
+        "lead_en": "The Inter-Services Public Relations warned the public against AI-generated false content targeting the Bangladesh Army circulating on social media.",
+        "bullets_bn": [
+          "আইএসপিআর জানিয়েছে যে তারা এই অপপ্রচারের পেছনে থাকা ব্যক্তিদের শনাক্ত করার কাজ করছে।",
+          "সেনাবাহিনীর মিডিয়া উইং জনসাধারণকে সত্যতা যাচাই না করে এই ধরনের উপকরণ ছড়াতে বা শেয়ার করতে নিষেধ করেছে।",
+          "সন্দেহজনক ভিডিওর দৃশ্য ও শব্দে অসংগতি খুঁজতে এবং নির্ভরযোগ্য ফ্যাক্ট-চেকিং সেবা ব্যবহার করতে বলা হয়েছে।"
+        ],
+        "bullets_en": [
+          "The ISPR stated that it was working to identify those behind the disinformation campaign.",
+          "The military's media wing asked people not to circulate or share such material without checking authenticity.",
+          "Users were advised to look for visual and audio inconsistencies and use reliable fact-checking services."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সামাজিক যোগাযোগ মাধ্যমের বিভিন্ন প্ল্যাটফর্মে কৃত্রিম বুদ্ধিমত্তা প্রযুক্তি ব্যবহার করে বাংলাদেশ সেনাবাহিনীর বিরুদ্ধে মিথ্যা ও বিভ্রান্তিকর তথ্য তৈরি ও প্রচারের মাধ্যমে জনমনে বিভ্রান্তি সৃষ্টির দূরভিসন্ধিমূলক অপচেষ্টা লক্ষ করা গেছে বলে জানিয়েছে আইএসপিআর। নির্ভরযোগ্য তথ্যের জন্য সেনাবাহিনীর এবং সশস্ত্র বাহিনীর নিজস্ব অফিসিয়াল ফেসবুক পেজ অনুসরণ করতে বলা হয়েছে।",
+        "details_en": "The ISPR stated that malicious attempts to create public confusion by generating and circulating false and misleading content against the Bangladesh Army using AI technology on various social media platforms have been observed. The public was urged to follow the official Facebook page of the army and armed forces for reliable information.",
+        "hook_bn": "সেনাবাহিনী নিয়ে ভুয়া অপপ্রচারে বিভ্রান্ত না হওয়ার আহ্বান",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "সামাজিক যোগাযোগ মাধ্যমে ভুয়া ও বিভ্রান্তিকর তথ্য রোধে সাধারণ মানুষ কীভাবে আরও সতর্ক হতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T01:01:57.663722+00:00"
+      }
+    },
+    {
+      "story_id": "912981cd-c718-5ba7-bf0b-8c026382e5b1",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#WarrenBuffett",
+        "#BerkshireHathaway"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/zgoblg/article71766971.ece/alternates/LANDSCAPE_1200/US_Philanthropy_Warren_Buffett_23753.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-01T23:33:58+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.75,
+      "rank_score": 4.1891,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+          "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+          "snippet": "Warren Buffett, investing titan who appealed to the masses, dies at 96"
+        },
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+          "title": "Warren Buffett: Oracle of Omaha dies",
+          "snippet": "Warren Buffett: Oracle of Omaha dies"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/obituary/news/warren-buffett-dies-96-4338251",
+          "title": "Warren Buffett dies at 96",
+          "snippet": "Warren Buffett dies at 96"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+          "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+          "snippet": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "৯৬ বছর বয়সে মারা গেছেন বিনিয়োগকারী ওয়ারেন বাফেট",
+        "title_en": "Investor Warren Buffett dies at the age of 96",
+        "summary_bn": "মার্কিন বিনিয়োগকারী ও বার্কশায়ার হাথওয়ের প্রধান ওয়ারেন বাফেট ৯৬ বছর বয়সে মারা গেছেন বলে কোম্পানিটি জানিয়েছে।",
+        "summary_en": "US investor and Berkshire Hathaway chief Warren Buffett has died at the age of 96, the company said.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "climate_environment"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-01T23:02:50+00:00",
-        "lead_bn": "উত্তর কোরিয়ার নেতা কিম জং উন বেইজিংয়ে চীনা প্রেসিডেন্ট সি চিনপিংয়ের সঙ্গে বৈঠকে দুই দেশের সম্পর্ক উন্নয়নে গুরুত্ব দেন।",
-        "lead_en": "North Korean leader Kim Jong Un told Chinese President Xi Jinping it is North Koreas primary strategic task to develop bilateral ties.",
+        "published_at": "2026-12-01T23:33:58+00:00",
+        "lead_bn": "মার্কিন বিনিয়োগকারী ও বার্কশায়ার হাথওয়ের প্রধান ওয়ারেন বাফেট ৯৬ বছর বয়সে মারা গেছেন বলে কোম্পানিটি জানিয়েছে।",
+        "lead_en": "US investor and Berkshire Hathaway chief Warren Buffett has died at the age of 96, the company said.",
         "bullets_bn": [
-          "সি চিনপিং বলেন, পরিবর্তনশীল বহিরাগত পরিবেশের অনিশ্চয়তা মোকাবিলায় চীন ও উত্তর কোরিয়ার দ্বিপক্ষীয় সম্পর্কের স্থিতিশীলতা ব্যবহার করা উচিত।",
-          "কেসিএনএ জানায়, কিম জং উন উত্তর কোরিয়া-চীন সম্পর্ককে সবচেয়ে অনন্য, আন্তরিক এবং দৃঢ় কৌশলগত অংশীদারিত্বে উন্নত করার কথা বলেছেন।",
-          "কিম জং উন সাঁজোয়া ট্রেনে বেইজিংয়ে পৌঁছান এবং সি চিনপিং ও তাঁর স্ত্রীর কাছ থেকে সংবর্ধনা পান।"
+          "কোম্পানিটি এই মৃত্যুর খবর জানিয়েছে।",
+          "তিনি ২০২৫ সালের শেষ দিকে বার্কশায়ার হাথওয়ের প্রধান নির্বাহী কর্মকর্তার পদ থেকে অবসর নেন।",
+          "তিনি ওমাহার ওরাকল নামে পরিচিত ছিলেন এবং মূল্যভিত্তিক বিনিয়োগের জন্য বিখ্যাত ছিলেন।"
         ],
         "bullets_en": [
-          "Xi Jinping said China and North Korea should use bilateral stability to counter uncertainties of a changing external environment.",
-          "KCNA quoted Kim Jong Un as saying it is his countrys primary task to build a unique and solid strategic partnership.",
-          "Kim Jong Un arrived in Beijing in his armored train and received a welcoming ceremony from Xi Jinping and his wife."
+          "The company announced the death on Tuesday.",
+          "He retired as Berkshire Hathaway chief executive officer at the end of 2025.",
+          "He was known as the Oracle of Omaha and exemplified value investing."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "কোভিড-১৯ মহামারীর সময় উত্তর কোরিয়া কঠোর লকডাউন আরোপ করায় দুই দেশের মধ্যে যোগাযোগ কমে গিয়েছিল। পরবর্তীতে কিম জং উন চীনের সঙ্গে আদান-প্রদান বাড়িয়েছেন এবং সব ক্ষেত্রে সহযোগিতার আহ্বান জানিয়েছেন। বিশ্লেষকদের মতে, মার্কিন যুক্তরাষ্ট্রের সঙ্গে সম্ভাব্য নতুন কূটনীতির আগে এটি তাঁর দরকষাকষির ক্ষমতা বাড়ানোর প্রচেষ্টা হতে পারে।",
-        "details_en": "Following a lull in exchanges after the COVID-19 pandemic when North Korea imposed strict lockdowns, Kim Jong Un has stepped up courting China. Analysts said this visit could be an attempt to bolster leverage before any potential renewed diplomacy with the United States.",
-        "hook_bn": "চীনের সঙ্গে সম্পর্ক বাড়ানোই প্রধান কৌশলগত কাজ",
+        "details_bn": "ওয়ারেন বাফেট বার্কশায়ারকে একটি ব্যর্থ নিউ ইংল্যান্ড টেক্সটাইল কোম্পানি থেকে ১ দশমিক ১ ট্রিলিয়ন ডলারের কংলোমারেটে রূপান্তর করেছিলেন। তিনি ছয় দশক ধরে বার্কশায়ারের দায়িত্বে ছিলেন এবং এর প্রধান নির্বাহী কর্মকর্তা পদ ছাড়ার পর চেয়ারম্যান হিসেবে সাড়ে আট মাস দায়িত্ব পালন করে চেয়ারম্যান এমিরিটাস হন। তিনি প্রায় ২০০টি ব্যবসা পরিচালনা করতেন।",
+        "details_en": "Warren Buffett transformed Berkshire from a failing New England textile company into a $1.1 trillion conglomerate. He was at the helm of Berkshire for six decades and stayed on as chairman another 8-1/2 months before becoming chairman emeritus, owning close to 200 businesses.",
+        "hook_bn": "মারা গেছেন বিনিয়োগকারী ওয়ারেন বাফেট",
         "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 5,
+      "trending": true,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T01:01:57.663722+00:00"
+      }
+    },
+    {
+      "story_id": "4fabdb70-3ccd-5eea-8310-868b92ee4ffc",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#MarkCarney",
+        "#Canada",
+        "#CyberSecurity"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/ajbln2/article71767634.ece/alternates/LANDSCAPE_1200/Canada_Carney_747_9.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-02T00:23:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4097,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/hackers-breached-some-canadian-government-data-pm-carney/article71767572.ece",
+          "title": "Hackers breached some Canadian government data: PM Carney",
+          "snippet": "Hackers breached some Canadian government data: PM Carney"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এআই সরঞ্জামের সাহায্যে কানাডার সরকারি তথ্য হ্যাক হয়েছে",
+        "title_en": "Hackers breached some Canadian government data using AI tools",
+        "summary_bn": "কৃত্রিম বুদ্ধিমত্তা সম্পন্ন সরঞ্জাম ব্যবহার করে হ্যাকাররা কানাডার কিছু সরকারি তথ্য হাতিয়ে নিয়েছে বলে প্রধানমন্ত্রী মার্ক কার্নি জানিয়েছেন।",
+        "summary_en": "Hackers using AI-enabled tools compromised some Canadian government data, Prime Minister Mark Carney said.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-02T00:23:00+00:00",
+        "lead_bn": "কৃত্রিম বুদ্ধিমত্তা সম্পন্ন সরঞ্জাম ব্যবহার করে হ্যাকাররা কানাডার কিছু সরকারি তথ্য হাতিয়ে নিয়েছে বলে প্রধানমন্ত্রী মার্ক কার্নি জানিয়েছেন।",
+        "lead_en": "Hackers using AI-enabled tools compromised some Canadian government data, Prime Minister Mark Carney said.",
+        "bullets_bn": [
+          "কর্তৃপক্ষ সরকারি ডিজিটাল নেটওয়ার্কে হ্যাকারদের অননুমোদিত কার্যকলাপ শনাক্ত করে কিছু পাবলিক পেজ সাময়িকভাবে অফলাইন করে দেয়।",
+          "প্রতিরক্ষা মন্ত্রী ডেভিড ম্যাকগুইন্টি জানান যে একাধিক সরকারি মন্ত্রণালয় প্রভাবিত হয়েছে এবং সাইট বন্ধ রাখা হয়েছে।",
+          "বৈদেশিক বিষয়কমন্ত্রী আনিতা আনন্দ জানান যে রপ্তানি নিয়ন্ত্রণ ব্যবস্থা থেকে অন্তত এক লাখ পঁচিশ হাজার ফাইল চুরি হয়েছে।"
+        ],
+        "bullets_en": [
+          "Authorities detected unauthorised activity by hackers on digital networks and took several public-facing pages offline temporarily.",
+          "Defence Minister David McGuinty said numerous government ministries had been affected and had shut down websites.",
+          "Foreign Affairs Minister Anita Anand said at least 125,000 files were stolen from the government export control system."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কানাডার কর্তৃপক্ষ ডিজিটাল নেটওয়ার্কে অননুমোদিত কার্যকলাপ শনাক্ত করার পর সরকার প্রতিকারমূলক পদক্ষেপ নিচ্ছে এবং প্রভাবিত পক্ষগুলোর সাথে যোগাযোগ করা হবে। প্রতিরক্ষা মন্ত্রীর মতে সাইবার নিরাপত্তা সংস্থা দেশীয় ও আন্তর্জাতিক অংশীদারদের সাথে কাজ করছে। বৈদেশিক বিষয়কমন্ত্রী জানান যে সামরিক পণ্য ও বাণিজ্যিক তথ্য সংবলিত ফাইল চুরি হলেও গত সপ্তাহে সব সেবা পুনরুদ্ধার করা হয়েছে।",
+        "details_en": "Canadian authorities detected unauthorised activity on digital networks, and the government is now taking remedial actions to contact affected parties. Defence Minister David McGuinty said the cybersecurity agency is working with domestic and international partners to apply patches. Foreign Affairs Minister Anita Anand noted that while export and import permit application services were suspended, all services were restored last week.",
+        "hook_bn": "কানাডার সরকারি তথ্য হ্যাক করেছে হ্যাকাররা",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 3.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-02T00:01:48.817432+00:00"
+        "checked_at": "2026-12-02T01:01:57.663722+00:00"
+      }
+    },
+    {
+      "story_id": "0e60a94c-a900-523a-ad1a-2c4298985faf",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Fk4sal5j4%2FQatar-Saudi-Arabia.png?rect=0%2C27%2C565%2C297&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-01T23:04:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.2332,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/middle-east/5kwulemtga",
+          "title": "কাতারের সঙ্গে প্রতিরক্ষা চুক্তি সই করেছে সৌদি আরব",
+          "snippet": "কাতারের সঙ্গে প্রতিরক্ষা চুক্তি সই করেছে সৌদি আরব"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+          "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+          "snippet": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কাতারের সঙ্গে প্রতিরক্ষা চুক্তি করেছে সৌদি আরব",
+        "title_en": "Saudi Arabia signs defence pact with Qatar",
+        "summary_bn": "উপসাগরীয় অঞ্চলে উত্তেজনা বাড়তে থাকার প্রেক্ষাপটে প্রতিবেশী দেশ কাতারের সঙ্গে একটি প্রতিরক্ষা সহযোগিতা চুক্তি সই করেছে সৌদি আরব।",
+        "summary_en": "Saudi Arabia has signed a defence cooperation pact with neighbouring Qatar amid escalating tensions in the Gulf region.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-01T23:04:00+00:00",
+        "lead_bn": "উপসাগরীয় অঞ্চলে উত্তেজনা বাড়তে থাকার প্রেক্ষাপটে প্রতিবেশী দেশ কাতারের সঙ্গে একটি প্রতিরক্ষা সহযোগিতা চুক্তি সই করেছে সৌদি আরব।",
+        "lead_en": "Saudi Arabia has signed a defence cooperation pact with neighbouring Qatar amid escalating tensions in the Gulf region.",
+        "bullets_bn": [
+          "সৌদি আরবের প্রতিরক্ষামন্ত্রী খালিদ বিন সালমান আল সৌদ সামাজিক যোগাযোগমাধ্যম এক্সে দ্বিপক্ষীয় এ চুক্তির কথা জানান।",
+          "কাতারের প্রতিরক্ষামন্ত্রী সৌদ বিন আবদুল রহমান বিন হাসান আল থানির সৌদি আরব সফরের সময় এ চুক্তি হয়।",
+          "রিয়াদ ও দোহার মধ্যে হওয়া এ চুক্তির বিস্তারিত কিছু জানানো হয়নি।"
+        ],
+        "bullets_en": [
+          "Saudi Defence Minister Khalid bin Salman Al Saud announced the bilateral agreement in a post on social media platform X.",
+          "The agreement was signed during the visit of Qatari Defence Minister Saud bin Abdulrahman bin Hasan Al Thani to Saudi Arabia.",
+          "No details of the agreement signed between Riyadh and Doha were disclosed."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ইয়েমেনের ইরানপন্থী হুতিরা সৌদি আরবে একের পর এক হামলা চালিয়ে যাওয়ার প্রেক্ষাপটে এ চুক্তি সই হলো। সম্প্রতি সৌদি আরব, তুরস্ক আর পাকিস্তানের মধ্যে সই হওয়া মক্কা যৌথ প্রতিরক্ষা চুক্তি আনুষ্ঠানিকভাবে কার্যকর হওয়ার পরপরই কাতারের সঙ্গে নতুন এ প্রতিরক্ষা চুক্তি সই হলো।",
+        "details_en": "The signing comes as Iran-backed Houthis in Yemen continue to launch attacks on Saudi Arabia. The new defence agreement with Qatar follows the recent official implementation of the Mecca Joint Defence Agreement signed between Saudi Arabia, Turkey and Pakistan.",
+        "hook_bn": "কাতারের সঙ্গে সৌদি আরবের প্রতিরক্ষা চুক্তি সই",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-02T01:01:57.663722+00:00"
       }
     }
   ]
