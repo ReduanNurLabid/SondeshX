@@ -1,283 +1,371 @@
 {
-  "updated_at": "2026-12-03T02:00:55.088907",
-  "total_stories": 5,
+  "updated_at": "2026-12-03T03:00:48.788762",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "09e8480f-c797-5070-a40d-ad35af70791d",
+      "story_id": "e8cab9bc-ac5e-58f9-a3bf-7cde4d56190e",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#BankingSector",
+        "#DefaultLoans"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1616803140344-6682afb13cda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFua2luZyUyMHNlY3RvciUyMGJ1cmRlbmVkJTIwZ3Jvd2luZyUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTYyNjY5MTV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-03T02:30:06+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.2077,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/banks/426463/tk47-of-every-tk100-default-loan-at-risk",
+          "title": "Tk47 of every Tk100 default loan at risk",
+          "snippet": "Tk47 of every Tk100 default loan at risk"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "খেলাপি ঋণের চাপে দেশের ব্যাংকিং খাত",
+        "title_en": "Banking sector burdened by growing default loans",
+        "summary_bn": "দেশের ব্যাংকিং খাতে খেলাপি ঋণের বোঝা ক্রমান্বয়ে ভারী হচ্ছে এবং প্রতি ১০০ টাকায় ৪৭ টাকা খেলাপি ঋণ ঝুঁকিতে রয়েছে।",
+        "summary_en": "The burden of default loans in the country's banking sector is steadily growing heavier with Tk47 of every Tk100 at risk.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T02:30:06+00:00",
+        "lead_bn": "দেশের ব্যাংকিং খাতে খেলাপি ঋণের বোঝা ক্রমান্বয়ে ভারী হচ্ছে এবং প্রতি ১০০ টাকায় ৪৭ টাকা খেলাপি ঋণ ঝুঁকিতে রয়েছে।",
+        "lead_en": "The burden of default loans in the country's banking sector is steadily growing heavier with Tk47 of every Tk100 at risk.",
+        "bullets_bn": [
+          "রাষ্ট্রীয় মালিকানাধীন বাণিজ্যিক ব্যাংকগুলোর অবস্থা সবচেয়ে খারাপ এবং তাদের বিতরণ করা ঋণের প্রায় অর্ধেকই খেলাপি।",
+          "বেসরকারি বাণিজ্যিক ব্যাংকগুলোতে খেলাপি ঋণের হার ৩২ শতাংশ ছাড়িয়ে গেছে।",
+          "বিশেষায়িত ব্যাংকগুলোর অবস্থাও বেশ উদ্বেগের কারণ হয়ে দাঁড়িয়েছে।"
+        ],
+        "bullets_en": [
+          "State-owned commercial banks are in the worst condition with nearly half of their disbursed loans in default.",
+          "In private commercial banks, the default rate has also exceeded 32 percent.",
+          "The condition of specialized banks is concerning as well."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "দেশের ব্যাংকিং খাতের খেলাপি ঋণের বর্তমান পরিস্থিতি নিয়ে ঢাকা ট্রিবিউনের প্রতিবেদনে বলা হয়েছে যে রাষ্ট্রীয় মালিকানাধীন ব্যাংকগুলোর অবস্থা সবচেয়ে খারাপ। এছাড়া বেসরকারি বাণিজ্যিক ব্যাংক ও বিশেষায়িত ব্যাংকগুলোর অবস্থাও আশঙ্কাজনক, তবে বিদেশি ব্যাংকগুলোর খেলাপি ঋণের হার তুলনামূলকভাবে কম রয়েছে।",
+        "details_en": "According to the Dhaka Tribune report on the country's banking sector, state-owned commercial banks are in the worst condition. While private commercial banks and specialized banks also face concerning default rates, foreign banks maintain a relatively low rate of default.",
+        "hook_bn": "খেলাপি ঋণের ঝুঁকিতে ব্যাংকিং খাত",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": "ব্যাংকিং খাতের এই খেলাপি ঋণ বৃদ্ধি রোধে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T03:02:17.345728+00:00"
+      }
+    },
+    {
+      "story_id": "d1a30ddb-5cbf-5b78-842b-30afec053642",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2023-01%2F288bdd73-4bbf-47de-84be-b335663ac88b%2FWHATSAPP_IMAGE_2023_01_09_AT_64812_PM101835.JPG?rect=0%2C15%2C450%2C236&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-03T02:29:13+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.094,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/education/admission/rks4z7qb71",
+          "title": "স্কুলে ভর্তিতে আবেদন শুরু, দেখুন ভর্তি নির্দেশিকা, যেভাবে বয়স নির্ধারণ",
+          "snippet": "স্কুলে ভর্তিতে আবেদন শুরু, দেখুন ভর্তি নির্দেশিকা, যেভাবে বয়স নির্ধারণ"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824202/%E0%A6%86%E0%A6%9C-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%85%E0%A6%A8%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%9A%E0%A6%B2%E0%A6%AC%E0%A7%87-%E0%A7%A7%E0%A7%A7",
+          "title": "আজ থেকে স্কুলে ভর্তির অনলাইন আবেদন শুরু, চলবে ১১ ডিসেম্বর পর্যন্ত",
+          "snippet": "আজ থেকে স্কুলে ভর্তির অনলাইন আবেদন শুরু, চলবে ১১ ডিসেম্বর পর্যন্ত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মাধ্যমিকে ভর্তির অনলাইন আবেদন শুরু হয়েছে",
+        "title_en": "Online admission applications for secondary schools begin",
+        "summary_bn": "দেশের সরকারি ও বেসরকারি মাধ্যমিক বিদ্যালয়ে ২০২৭ শিক্ষাবর্ষে ভর্তির অনলাইন আবেদন শুরু হয়েছে এবং তা ১১ ডিসেম্বর ২০২৬ পর্যন্ত চলবে।",
+        "summary_en": "Online applications for admission to government and private secondary schools for the 2027 academic year have started and run until 11 December 2026.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T02:29:13+00:00",
+        "lead_bn": "দেশের সরকারি ও বেসরকারি মাধ্যমিক বিদ্যালয়ে ২০২৭ শিক্ষাবর্ষে ভর্তির অনলাইন আবেদন শুরু হয়েছে এবং তা ১১ ডিসেম্বর ২০২৬ পর্যন্ত চলবে।",
+        "lead_en": "Online applications for admission to government and private secondary schools for the 2027 academic year have started and run until 11 December 2026.",
+        "bullets_bn": [
+          "প্রথম শ্রেণিতে ভর্তির ডিজিটাল লটারি ১৫ ডিসেম্বর ২০২৬ বেলা ১১টায় অনুষ্ঠিত হবে।",
+          "একজন শিক্ষার্থী অনলাইনে আবেদনে পছন্দের ক্রমানুসারে সর্বোচ্চ পাঁচটি বিদ্যালয় নির্বাচন করতে পারবে।",
+          "দ্বিতীয় থেকে নবম শ্রেণিতে ভর্তির ক্ষেত্রে সংশ্লিষ্ট শিক্ষাপ্রতিষ্ঠান নিজস্ব ব্যবস্থাপনায় লিখিত পরীক্ষা নেবে।"
+        ],
+        "bullets_en": [
+          "The digital lottery for class one admission will be held on 15 December 2026 at 11 am.",
+          "A student can select a maximum of five schools in order of preference during online application.",
+          "For admission from class two to class nine, respective educational institutions will conduct written examinations under their own management."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর জানিয়েছে, মাউশির নীতিমালায় শুধু প্রথম শ্রেণিতে বয়স নির্ধারণ করা হলেও কিছু শিক্ষাপ্রতিষ্ঠান দ্বিতীয় থেকে নবম শ্রেণিতে বয়স নির্ধারণ করায় জটিলতা তৈরি হয়েছিল। ফলে শিক্ষা মন্ত্রণালয়ের নির্দেশনায় সিদ্ধান্ত হয়েছে যে আগের শ্রেণিতে ভর্তির সময় বয়স ঠিক থাকলে শিক্ষার্থীরা পরবর্তী শ্রেণিতে আবেদন করতে পারবে এবং শিক্ষাপ্রতিষ্ঠানগুলো নতুন করে বয়স নির্ধারণ করতে পারবে না।",
+        "details_en": "The Directorate of Secondary and Higher Education stated that although age was stipulated only for class one in the policy, complications arose as some institutions set ages for classes two to nine. Consequently, following the education ministry's directive, it was decided that if a student's age was correct during previous admission, they can apply for the next class and institutions cannot newly determine age.",
+        "hook_bn": "স্কুলে ভর্তির অনলাইন আবেদন শুরু",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার স্কুলটিতে ভর্তির আবেদন করতে কোন বিষয়ে সমস্যা হচ্ছে কি?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T03:02:17.345728+00:00"
+      }
+    },
+    {
+      "story_id": "28c894cc-f881-56bc-81cb-f56b6aab4253",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#CabinetCommittee",
-        "#CommerceMinistry",
-        "#AmirKhosruMahmudChowdhury"
+        "#ForeignExchange",
+        "#DollarCrunch",
+        "#CommercialBanks"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_28ff31222f7ee26b3fb7e78c6598db94.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_4c7659869330bf0839b8199db79f2200.jpg",
       "image_caption": null,
-      "published_at": "2026-12-03T02:01:05.907758+00:00",
+      "published_at": "2026-12-03T03:01:18.351981+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5992,
+      "importance_score": 7.0,
+      "rank_score": 4.8977,
       "sources": [
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/govt-to-procure-6200-tonnes-of-dates-10000-tonnes-of-lentil",
-          "title": "Govt to procure 6,200 tonnes of dates, 10,000 tonnes of lentil",
-          "snippet": "Govt to procure 6,200 tonnes of dates, 10,000 tonnes of lentil"
+          "url": "https://thefinancialexpress.com.bd/trade/banks-worry-as-dollar-stock-falls-on-demand-supply-mismatch",
+          "title": "Banks worry as dollar stock falls on demand-supply mismatch",
+          "snippet": "Banks worry as dollar stock falls on demand-supply mismatch"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সরকারি ক্রয়ের জন্য ৬,২০০ টন খেজুর ও ১০,০০০ টন মসুর ডাল কেনার প্রস্তাব সুপারিশ।",
-        "title_en": "Government committee recommends proposals to procure 6,200 tonnes of dates and 10,000 tonnes of lentils.",
-        "summary_bn": "সরকারি ক্রয় সংক্রান্ত মন্ত্রিসভা কমিটি ১৬১.৯০ কোটি টাকা ব্যয়ে ৬,২০০ টন খেজুর ও ১০,০০০ টন মসুর ডাল কেনার দুটি প্রস্তাবের সুপারিশ করেছে।",
-        "summary_en": "The Cabinet Committee on Government Purchase recommended procuring 6,200 tonnes of dates and 10,000 tonnes of lentils at a combined cost of Tk 161.90 crore.",
+        "title_bn": "ডলারের চাহিদা ও সরবরাহের ব্যবধানে উদ্বেগ প্রকাশ করেছে বাণিজ্যিক ব্যাংকগুলো।",
+        "title_en": "Commercial banks express concern over dollar supply and demand mismatch.",
+        "summary_bn": "আমদানি পেমেন্ট ও অপর্যাপ্ত সরবরাহের কারণে বৈদেশিক মুদ্রা বাজারে ডলারের ঘাটতিতে উদ্বিগ্ন বাণিজ্যিক ব্যাংকগুলো।",
+        "summary_en": "Commercial banks are concerned over a dollar crunch on the foreign-exchange market due to rising import payments and inadequate supply.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-03T02:01:05.907758+00:00",
-        "lead_bn": "সরকারি ক্রয় সংক্রান্ত মন্ত্রিসভা কমিটি ১৬১.৯০ কোটি টাকা ব্যয়ে ৬,২০০ টন খেজুর ও ১০,০০০ টন মসুর ডাল কেনার দুটি প্রস্তাবের সুপারিশ করেছে।",
-        "lead_en": "The Cabinet Committee on Government Purchase recommended procuring 6,200 tonnes of dates and 10,000 tonnes of lentils at a combined cost of Tk 161.90 crore.",
+        "published_at": "2026-12-03T03:01:18.351981+00:00",
+        "lead_bn": "আমদানি পেমেন্ট ও অপর্যাপ্ত সরবরাহের কারণে বৈদেশিক মুদ্রা বাজারে ডলারের ঘাটতিতে উদ্বিগ্ন বাণিজ্যিক ব্যাংকগুলো।",
+        "lead_en": "Commercial banks are concerned over a dollar crunch on the foreign-exchange market due to rising import payments and inadequate supply.",
         "bullets_bn": [
-          "বাণিজ্য মন্ত্রণালয় ই-জিপি সিস্টেমের মাধ্যমে আন্তর্জাতিক উন্মুক্ত দরপত্রের মাধ্যমে ৬,২০০ টন খেজুর কেনার প্রস্তাব পেশ করে।",
-          "তুরস্কভিত্তিক আরবেল বাকলিয়াত হুবুহাত সানায়ী ভি তিজারেত এ.এস. প্রস্তাবিত খেজুরের সরবরাহকারী হিসেবে মনোনীত হয়েছে।",
-          "ঢাকার টি কে ভবনের শাবনম ভেজিটেবল অয়েল ইন্ডাস্ট্রিজ লিমিটেড ১০,০০০ টন মসুর ডালের সরবরাহকারী হিসেবে মনোনীত হয়েছে।"
+          "ব্যাংকগুলোর বৈদেশিক মুদ্রার নিট ওপেন পজিশন বা এনওপি কমে ১০০ মিলিয়ন ডলারে নেমেছে।",
+          "গত ৩০ নভেম্বর পর্যন্ত ২৭টি ব্যাংক ঋণাত্মক এনওপি বজায় রেখেছে।",
+          "সংবাদমাধ্যমকে ব্যাংককাররা জানিয়েছেন যে সাপ্লাই ঘাটতি এবং পেমেন্টের চাপ এনওপির ওপর চাপ বাড়িয়েছে।"
         ],
         "bullets_en": [
-          "The ministry proposed purchasing 6,200 tonnes of dates through an international open tender under the e-GP system.",
-          "Turkey-based Arbel Bakliyat Hububat Sanayi VE Ticaret A.S. was named as the recommended supplier for dates.",
-          "Shabnam Vegetable Oil Industries Ltd., based in Dhaka, was named as the recommended supplier for lentils."
+          "The aggregate net open position of banks has squeezed to US$100 million.",
+          "As of November 30 last, 27 banks are maintaining negative net open positions.",
+          "Bankers said supply inadequacies and rising import-payment obligations put their net open positions under pressure."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "অর্থ ও পরিকল্পনা মন্ত্রী আমির খসরু মাহমুদ চৌধুরীর সভাপতিত্বে অনুষ্ঠিত কমিটির ৫৫তম সভায় বাণিজ্য মন্ত্রণালয় এই দুটি প্রস্তাব পেশ করে। খেজুরের প্রস্তাবিত ক্রয় খরচ ৮৪.৯১ কোটি টাকা এবং মসুর ডালের ক্রয় খরচ ৭৬.৯৯ কোটি টাকা।",
-        "details_en": "The Ministry of Commerce placed both proposals at the 55th meeting of the committee with Finance and Planning Minister Amir Khosru Mahmud Chowdhury in the chair. The proposed cost stands at Tk 84.91 crore for dates and Tk 76.99 crore for lentils.",
-        "hook_bn": "১৬১ কোটি টাকায় খেজুর ও ডাল কেনার সুপারিশ",
-        "kicker_bn": "দাম বাড়ছে",
-        "share_value": true,
-        "question_bn": "বাজারে নিত্যপণ্যের বর্তমান দাম আপনার এলাকায় কেমন ঠেকছে?"
+        "details_bn": "কয়েক মাস আগেও ব্যাংকগুলোর এনওপি ছিল প্রায় ১ বিলিয়ন মার্কিন ডলার। ঋণাত্মক এনওপির কারণে আন্তর্জাতিক বাণিজ্য নিষ্পত্তি এবং আন্তঃসীমান্ত লেনদেন ব্যাহত হতে পারে বলে ব্যাংকগুলো আশঙ্কা প্রকাশ করেছে।",
+        "details_en": "The aggregate NOP of banks was close to US$1.0 billion a few months ago before squeezing to US$100 million. Banks having short NOP positions worry that correspondent banks might cut counterparty limits, disrupting international trade settlements.",
+        "hook_bn": "ডলারের ঘাটতিতে উদ্বিগ্ন বাণিজ্যিক ব্যাংকগুলো",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T02:01:47.202262+00:00"
+        "checked_at": "2026-12-03T03:02:17.345728+00:00"
       }
     },
     {
-      "story_id": "970d7a7b-cd68-55a1-b78d-48cc14b03486",
-      "primary_category": "economy_business",
+      "story_id": "568dc4c7-2070-5432-a905-bbc7a67dfbe8",
+      "primary_category": "society_education",
       "interest_categories": [
-        "economy_business"
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#BGMEA",
-        "#GarmentWorkers",
-        "#BangladeshEconomy"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_df5695421c38ecefd2e91ea5066d3507.jpg",
+      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/03/og_1796266241_6b10d901c4695.jpeg",
       "image_caption": null,
-      "published_at": "2026-12-03T02:01:05.907758+00:00",
+      "published_at": "2026-12-03T02:35:42+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5992,
+      "importance_score": 7.0,
+      "rank_score": 4.7784,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/bgmea-urges-garment-factories-to-exercise-caution-over-worker-layoffs",
-          "title": "BGMEA urges garment factories to exercise caution over worker layoffs",
-          "snippet": "BGMEA urges garment factories to exercise caution over worker layoffs"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1186334",
+          "title": "মেডিকেল-ডেন্টালে ভর্তির আবেদনের শেষ সময় আজ",
+          "snippet": "মেডিকেল-ডেন্টালে ভর্তির আবেদনের শেষ সময় আজ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পোশাক কারখানায় বড় ধরনের শ্রমিক ছাঁটাইয়ের বিরুদ্ধে বিজিএমইএ-র সতর্কবার্তা।",
-        "title_en": "BGMEA cautions garment factories against large-scale worker layoffs.",
-        "summary_bn": "বিজিএমইএ সদস্য কারখানাগুলোকে বড় ধরনের শ্রমিক ছাঁটাই থেকে বিরত থাকার আহ্বান জানিয়েছে।",
-        "summary_en": "BGMEA has urged its member factories to exercise caution over carrying out large-scale worker layoffs.",
+        "title_bn": "মেডিকেল ও ডেন্টাল কলেজে ভর্তির আবেদন প্রক্রিয়া শেষ হচ্ছে ৩ ডিসেম্বর",
+        "title_en": "Application process for medical and dental college admissions ends on 3 December",
+        "summary_bn": "দেশের মেডিকেল ও ডেন্টাল কলেজে ২০২৬-২৭ শিক্ষাবর্ষে ভর্তির অনলাইন আবেদন প্রক্রিয়া ৩ ডিসেম্বর শেষ হচ্ছে।",
+        "summary_en": "The online application process for admission to medical and dental colleges for the 2026-27 academic year ends on 3 December.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-03T02:01:05.907758+00:00",
-        "lead_bn": "বিজিএমইএ সদস্য কারখানাগুলোকে বড় ধরনের শ্রমিক ছাঁটাই থেকে বিরত থাকার আহ্বান জানিয়েছে।",
-        "lead_en": "BGMEA has urged its member factories to exercise caution over carrying out large-scale worker layoffs.",
+        "published_at": "2026-12-03T02:35:42+00:00",
+        "lead_bn": "দেশের মেডিকেল ও ডেন্টাল কলেজে ২০২৬-২৭ শিক্ষাবর্ষে ভর্তির অনলাইন আবেদন প্রক্রিয়া ৩ ডিসেম্বর শেষ হচ্ছে।",
+        "lead_en": "The online application process for admission to medical and dental colleges for the 2026-27 academic year ends on 3 December.",
         "bullets_bn": [
-          "শ্রমিক ছাঁটাই ও বরখাস্তের মতো পদক্ষেপ খাতের আইনশৃঙ্খলা পরিস্থিতির অবনতি ঘটাতে পারে বলে জানিয়েছে বাণিজ্য সংগঠনটি।",
-          "ফ্যাক্টরিগুলোকে কোনো সিদ্ধান্ত নেওয়ার অন্তত তিন দিন আগে আইনশৃঙ্খলা বাহিনীকে জানাতে বলা হয়েছে।",
-          "কারখানা মালিকদের ডিপার্টমেন্ট অব ইন্সপেকশন ফর ফ্যাক্টরিজ অ্যান্ড এস্টাবলিশমেন্টস এবং বিজিএমইএ-কেও বিষয়টি অবহিত করতে বলা হয়েছে।"
+          "পর্যন্ত মেডিকেল ও ডেন্টাল কলেজে ভর্তির জন্য প্রায় সাড়ে ৮২ হাজার আবেদন জমা পড়েছে।",
+          "গত ২৫ নভেম্বর সন্ধ্যা সাড়ে ৬টা থেকে মেডিকেল ও ডেন্টাল কলেজে ভর্তির অনলাইন আবেদন শুরু হয়।",
+          "স্বাস্থ্য শিক্ষা অধিদপ্তরের বিজ্ঞপ্তিতে জানানো হয়েছে বিএমডিসি প্রণীত জাতীয় নীতিমালা অনুযায়ী অনলাইনে আবেদন করতে হবে।"
         ],
         "bullets_en": [
-          "The trade body warned that actions such as dismissals and terminations could trigger a deterioration in law and order.",
-          "Factories were asked to notify law-enforcing agencies at least three days before taking any decision.",
-          "Owners were also instructed to inform the Department of Inspection for Factories and Establishments and the association."
+          "Nearly 82,500 applications have been submitted for medical and dental college admissions until Wednesday.",
+          "Online applications for admission to medical and dental colleges started on 25 November at 6:30 PM.",
+          "The Directorate General of Medical Education notified that online applications must be submitted according to the BMDC national policy."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সরকার, বিজিএমইএ এবং আইনশৃঙ্খলা রক্ষাকারী বাহিনীর যৌথ প্রচেষ্টার পর ন্যূনতম মজুরি আন্দোলন পরবর্তী সময়ে শ্রম পরিস্থিতি স্থিতিশীল হয়েছিল। এর মধ্যে কিছু কারখানা সম্প্রতি শ্রমিক ও কর্মচারীদের কারণ দর্শানোর নোটিশ দেওয়া, বরখাস্ত ও ছাঁটাইয়ের প্রক্রিয়া শুরু করে। এর আগে মধ্য অক্টোবর থেকে শ্রমিকদের ন্যূনতম মাসিক ৩০ হাজার টাকা মজুরির দাবিতে সাভার, আশুলিয়া, গাজীপুর, নারায়ণগঞ্জ ও মিরপুরে বিক্ষোভের জেরে কারখানা বন্ধ ও সংঘর্ষের ঘটনা ঘটেছিল।",
-        "details_en": "Labour conditions had stabilised after recent minimum-wage unrest following joint efforts by the government, BGMEA and law-enforcing agencies. However, some factories had recently been issuing show-cause notices, suspending, dismissing or terminating workers and employees. The garment sector was previously rocked by protests from mid-October when workers demanded a minimum monthly wage of Tk 30,000, spreading across Savar, Ashulia, Gazipur, Narayanganj and Mirpur.",
-        "hook_bn": "শ্রমিক ছাঁটাইয়ের বিরুদ্ধে বিজিএমইএ-র সতর্কবার্তা",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "স্বাস্থ্য শিক্ষা অধিদপ্তরের বিজ্ঞপ্তিতে জানানো হয়, বাংলাদেশ মেডিকেল অ্যান্ড ডেন্টাল কাউন্সিলের প্রণীত ২০২৬-২০২৭ শিক্ষাবর্ষে এমবিবিএস এবং বিডিএস কোর্সে শিক্ষার্থী ভর্তির জাতীয় নীতিমালা অনুযায়ী নির্ধারিত ছকে অনলাইনে আবেদন করতে হবে। গত ২৫ নভেম্বর সন্ধ্যা সাড়ে ৬টা থেকে এই অনলাইন আবেদন শুরু হয়েছিল।",
+        "details_en": "The Directorate General of Medical Education notification stated that online applications must be submitted in the prescribed format according to the national policy for student admission in MBBS and BDS courses for the 2026-2027 academic year formulated by the Bangladesh Medical and Dental Council. This online application started from 6:30 PM on 25 November.",
+        "hook_bn": "মেডিকেল ও ডেন্টাল কলেজে ভর্তির আবেদন শেষ",
+        "kicker_bn": "নতুন তারিখ",
         "share_value": true,
-        "question_bn": "পোশাক খাতের স্থিতিশীলতা বজায় রাখতে মালিক ও শ্রমিকদের মধ্যে সুসম্পর্ক রক্ষায় কী করা উচিত বলে আপনি মনে করেন?"
+        "question_bn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষার প্রস্তুতি কেমন চলছে আপনার?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T02:01:47.202262+00:00"
+        "checked_at": "2026-12-03T03:02:17.345728+00:00"
       }
     },
     {
-      "story_id": "9ae0c611-1b2e-58ed-a256-e9401e80791f",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#TariqueRahman",
-        "#PrimeMinistersOffice",
-        "#CabinetDivision"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184131/tarique-rahman-021226-01.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-03T02:01:05.907758+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4994,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/pm-advises-ministers-advisors-to-avoid-overseas-treatment",
-          "title": "PM advises ministers, advisors to avoid overseas treatment",
-          "snippet": "PM advises ministers, advisors to avoid overseas treatment"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মন্ত্রীদের বিদেশে চিকিৎসা না নেওয়ার পরামর্শ প্রধানমন্ত্রী তারিকের",
-        "title_en": "PM Tarique advises ministers to avoid medical treatment abroad",
-        "summary_bn": "প্রধানমন্ত্রী তারিক রহমান মন্ত্রিপরিষদের সদস্য ও উপদেষ্টাদের বিদেশে চিকিৎসা না নিয়ে দেশে চিকিৎসা নেওয়ার পরামর্শ দিয়েছেন।",
-        "summary_en": "Prime Minister Tarique Rahman has advised members of the cabinet and advisors to seek medical treatment in Bangladesh rather than travelling abroad.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-03T02:01:05.907758+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারিক রহমান মন্ত্রিপরিষদের সদস্য ও উপদেষ্টাদের বিদেশে চিকিৎসা না নিয়ে দেশে চিকিৎসা নেওয়ার পরামর্শ দিয়েছেন।",
-        "lead_en": "Prime Minister Tarique Rahman has advised members of the cabinet and advisors to seek medical treatment in Bangladesh rather than travelling abroad.",
-        "bullets_bn": [
-          "প্রধানমন্ত্রী সরকারি কোষাগার থেকে বিদেশে চিকিৎসার জন্য তহবিল বরাদ্দ না দেওয়ার মৌখিক নির্দেশনা দিয়েছেন।",
-          "একজন সিনিয়র কর্মকর্তার তথ্য অনুযায়ী, বিদেশ যাওয়া প্রয়োজন হলে ব্যক্তিদের নিজেদের খরচ বহন করতে হবে।",
-          "অসুস্থতার জন্য বিদেশ যেতে চাওয়া এক মন্ত্রী স্থানীয়ভাবে চিকিৎসা নিয়ে ইতোমধ্যে সুস্থ হয়েছেন।"
-        ],
-        "bullets_en": [
-          "He issued a verbal directive against allocating funds from the state exchequer for overseas medical care.",
-          "A senior official stated that individuals must bear the costs themselves if treatment abroad is deemed necessary.",
-          "A minister who applied for overseas treatment received local treatment instead and has since recovered."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "দায়িত্ব গ্রহণের পরপরই প্রধানমন্ত্রী তারিক সরকার পরিচালনা ব্যয় কমাতে কৃচ্ছ্রসাধনমূলক নানা পদক্ষেপ নেন। তিনি মন্ত্রিসভার সদস্য, প্রতিমন্ত্রী ও উপদেষ্টাদের দেশীয় স্বাস্থ্যসেবার ওপর নির্ভর করতে এবং সরকারি অর্থে বিদেশে চিকিৎসা ভ্রমণের ব্যয় সীমিত করার তাগিদ দেন।",
-        "details_en": "Shortly after assuming office, Tarique took austerity measures to curb government expenditure. He urged cabinet members, state ministers, and advisors to rely on domestic healthcare and exercise restraint in spending public funds on foreign medical trips.",
-        "hook_bn": "বিদেশে নয়, দেশেই চিকিৎসা নেওয়ার পরামর্শ প্রধানমন্ত্রীর",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": "দেশের চিকিৎসাব্যবস্থার ওপর আস্থা বাড়াতে এই সিদ্ধান্ত কতটা কার্যকর হবে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-03T02:01:47.202262+00:00"
-      }
-    },
-    {
-      "story_id": "2d4b33f2-6ea0-579e-9a25-ac08b96632f3",
+      "story_id": "8ab1069f-a50b-53dc-816e-561dc51b415f",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy"
+        "world_diplomacy",
+        "economy_business",
+        "governance_law"
       ],
       "region": "international",
       "tags": [
-        "#Houthi",
-        "#Riyadh",
-        "#SaudiCoalition"
+        "#DAWN",
+        "#ICC",
+        "#DonaldTrump",
+        "#MarcoRubio"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230416__33DB3QE__v5__HighRes__SaudiAramcoEnergy-1796260712.jpg?resize=1920%2C1440",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/11/23/united_nations_international_criminal_court.jpg",
       "image_caption": null,
-      "published_at": "2026-12-03T00:00:00+00:00",
+      "published_at": "2026-12-03T02:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2031,
+      "importance_score": 5.25,
+      "rank_score": 2.6732,
       "sources": [
         {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/rights-group-dawn-files-icc-referrals-seeking-investigation-trump-rubio-over-gaza-war",
+          "title": "Rights group DAWN files ICC referrals seeking investigation of Trump, Rubio over Gaza war",
+          "snippet": "Rights group DAWN files ICC referrals seeking investigation of Trump, Rubio over Gaza war"
+        },
+        {
           "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-          "title": "Iran war live: Houthi missile debris hits Riyadh office tower, four injured",
-          "snippet": "Iran war live: Houthi missile debris hits Riyadh office tower, four injured"
+          "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+          "title": "BBC launches independent review of its coverage of Israel and Palestine",
+          "snippet": "BBC launches independent review of its coverage of Israel and Palestine"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/onnoalo/others/5vmp7z2gkn",
+          "title": "গাজা যুদ্ধ নিয়ে বিরোধ: পেন আমেরিকা ছেড়ে নতুন সংগঠন",
+          "snippet": "গাজা যুদ্ধ নিয়ে বিরোধ: পেন আমেরিকা ছেড়ে নতুন সংগঠন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সৌদির রিয়াদে অফিস টাওয়ারে হুথি ক্ষেপণাস্ত্রের ধ্বংসাবশেষ পড়ে চারজন আহত",
-        "title_en": "Houthi missile debris hits Riyadh office tower, four injured",
-        "summary_bn": "সৌদি নেতৃত্বাধীন জোট জানিয়েছে, রিয়াদে একটি অফিস টাওয়ারে হুথিদের আটকে দেওয়া ক্রুজ ক্ষেপণাস্ত্রের ধ্বংসাবশেষ পড়ার ঘটনায় চারজন আহত হয়েছেন।",
-        "summary_en": "The Saudi-led coalition says four people are injured after intercepted Houthi cruise missile debris hit a Riyadh office tower.",
+        "title_bn": "ডনাল্ড ট্রাম্প ও মার্ক রুবিওর বিরুদ্ধে আইসিসিতে অভিযোগ দিয়েছে মানবাধিকার গোষ্ঠী ডন।",
+        "title_en": "Rights group DAWN files ICC referrals against Donald Trump and Marco Rubio.",
+        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডনাল্ড ট্রাম্প ও পররাষ্ট্রমন্ত্রী মার্ক রুবিওর বিরুদ্ধে আন্তর্জাতিক অপরাধ আদালতে যুদ্ধাপরাধে জড়িত থাকার অভিযোগে দুটি ফৌজদারি রেফারেল জমা দিয়েছে মানবাধিকার গোষ্ঠী ডন।",
+        "summary_en": "Rights advocacy group DAWN has submitted two criminal referrals to the ICC seeking investigations of Donald Trump and Marco Rubio over Gaza war crimes.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "world_diplomacy",
+          "economy_business",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "lead_bn": "সৌদি নেতৃত্বাধীন জোট জানিয়েছে, রিয়াদে একটি অফিস টাওয়ারে হুথিদের আটকে দেওয়া ক্রুজ ক্ষেপণাস্ত্রের ধ্বংসাবশেষ পড়ার ঘটনায় চারজন আহত হয়েছেন।",
-        "lead_en": "The Saudi-led coalition says four people are injured after intercepted Houthi cruise missile debris hit a Riyadh office tower.",
+        "published_at": "2026-12-03T02:30:00+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডনাল্ড ট্রাম্প ও পররাষ্ট্রমন্ত্রী মার্ক রুবিওর বিরুদ্ধে আন্তর্জাতিক অপরাধ আদালতে যুদ্ধাপরাধে জড়িত থাকার অভিযোগে দুটি ফৌজদারি রেফারেল জমা দিয়েছে মানবাধিকার গোষ্ঠী ডন।",
+        "lead_en": "Rights advocacy group DAWN has submitted two criminal referrals to the ICC seeking investigations of Donald Trump and Marco Rubio over Gaza war crimes.",
         "bullets_bn": [
-          "হুথিদের ছোড়া ক্রুজ ক্ষেপণাস্ত্রটি সৌদি নেতৃত্বাধীন জোটের মাধ্যমে প্রতিহত বা আটকে দেওয়া হয়।",
-          "আটকে দেওয়া ওই ক্ষেপণাস্ত্রের ধ্বংসাবশেষ রিয়াদের একটি অফিস টাওয়ারে আঘাত হানে।",
-          "এই হামলায় মোট চারজন আহত হয়েছেন বলে জানিয়েছে সৌদি নেতৃত্বাধীন জোট।"
+          "প্রথম রেফারেলে অভিযোগ করা হয়েছে ট্রাম্প প্রশাসনের সামরিক সহায়তা ও জরুরি ক্ষমতা ব্যবহারের মাধ্যমে গাজায় যুদ্ধাপরাধ ও গণহত্যায় সহায়তা করা হয়েছে।",
+          "দ্বিতীয় রেফারেলে আন্তর্জাতিক অপরাধ আদালত, এর বিচারক ও প্রসিকিউটরদের ওপর মার্কিন নিষেধাজ্ঞা এবং বিভিন্ন পদক্ষেপের বিষয় তুলে ধরা হয়েছে।",
+          "সংস্থাটির নির্বাহী পরিচালক ওমর শাকির জানান, আদালত ও মানবাধিকার কর্মীদের বিরুদ্ধে মার্কিন পদক্ষেপের বিষয়ও এই রেফারেলগুলোতে রয়েছে।"
         ],
         "bullets_en": [
-          "The Houthi cruise missile was intercepted by the Saudi-led coalition.",
-          "Debris from the intercepted missile hit an office tower located in Riyadh.",
-          "The Saudi-led coalition stated that a total of four people were injured in the incident."
+          "The first referral alleges the Trump administration aided war crimes in Gaza through military support and emergency powers.",
+          "The second referral focuses on US sanctions and measures targeting the ICC, its judges, and prosecutors.",
+          "Executive Director Omar Shakir said the filings also address US actions against ICC officials and human rights defenders."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "রিয়াদে অফিস টাওয়ারে ক্ষেপণাস্ত্রের ধ্বংসাবশেষ, আহত চার",
+        "details_bn": "ওয়াশিংটনভিত্তিক মানবাধিকার advocacy গোষ্ঠী ডেমোক্রেসি ফর দ্য আরব ওয়ার্ল্ড নাও এই filings দাখিল করে। এর আগে গোষ্ঠীটি ২০২৫ সালে জো বাইডেন ও অ্যান্টনি ব্লিঙ্কেনের বিরুদ্ধে একটি রেফারেল জমা দিয়েছিল। এছাড়া ডন মার্কিন প্রতিরক্ষামন্ত্রী পিট হেগসেথ এবং জাতিসংঘে মার্কিন রাষ্ট্রদূত মাইকেল ওয়াল্টজকেও তদন্তের আহ্বান জানিয়েছে।",
+        "details_en": "The filings build on a referral submitted by DAWN in 2025 against former US President Joe Biden and then Secretary of State Antony Blinken. The group also called for investigations of Pete Hegseth and Michael Waltz.",
+        "hook_bn": "ট্রাম্প ও রুবিওর বিরুদ্ধে আইসিসিতে অভিযোগ",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 5.0,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T02:01:47.202262+00:00"
+        "checked_at": "2026-12-03T03:02:17.345728+00:00"
       }
     },
     {
-      "story_id": "c349017d-87af-5e17-b743-1ca2e5918ba2",
+      "story_id": "00a78b4d-a630-59e3-888b-8fd924f33ab4",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
@@ -285,34 +373,29 @@
       ],
       "region": "international",
       "tags": [
-        "#USSupremeCourt",
-        "#AssaultRifles"
+        "#NidalHasan",
+        "#USAppealsCourt",
+        "#FortHood"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20101115__Was3545141__v1001__HighRes__FilesUsShootingCrime-1791281952.jpg?resize=1200%2C675",
       "image_caption": null,
-      "published_at": "2026-12-02T23:01:50+00:00",
+      "published_at": "2026-12-03T01:45:39+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.5449,
+      "importance_score": 5.0,
+      "rank_score": 2.3233,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-          "snippet": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings"
-        },
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
-          "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
-          "snippet": "U.S. appeals court allows execution of Fort Hood shooter to proceed"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+          "title": "US appeals court clears the way for Nidal Hasan’s execution",
+          "snippet": "US appeals court clears the way for Nidal Hasan’s execution"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের সুপ্রিম কোর্ট সেমি-অটোমেটিক রাইফেলের ওপর নিষেধাজ্ঞা নিয়ে শুনানি করেছে।",
-        "title_en": "US Supreme Court heard arguments on bans regarding assault-style rifles.",
-        "summary_bn": "যুক্তরাষ্ট্রের সুপ্রিম কোর্ট অঙ্গরাজ্য ও স্থানীয় স্তরে অ্যাসল্ট-স্টাইলের রাইফেল নিষিদ্ধ করার সাংবিধানিক বৈধতা নিয়ে মৌখিক শুনানি গ্রহণ করেছে।",
-        "summary_en": "The US Supreme Court heard oral arguments challenging the constitutionality of state and local bans on assault-style rifles.",
+        "title_bn": "নিদাল হাসানের মৃত্যুদণ্ড কার্যকরে মার্কিন আদালতের অনুমতি",
+        "title_en": "US appeals court clears way for Nidal Hasan's execution",
+        "summary_bn": "যুক্তরাষ্ট্রের একটি ফেডারেল আপিল আদালত নিদাল হাসানের মৃত্যুদণ্ড কার্যকরের পরিকল্পনা এগিয়ে নেওয়ার অনুমতি দিয়েছে।",
+        "summary_en": "A US federal appeals court has allowed the military to proceed with plans to execute Nidal Hasan.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -320,35 +403,35 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-02T23:01:50+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের সুপ্রিম কোর্ট অঙ্গরাজ্য ও স্থানীয় স্তরে অ্যাসল্ট-স্টাইলের রাইফেল নিষিদ্ধ করার সাংবিধানিক বৈধতা নিয়ে মৌখিক শুনানি গ্রহণ করেছে।",
-        "lead_en": "The US Supreme Court heard oral arguments challenging the constitutionality of state and local bans on assault-style rifles.",
+        "published_at": "2026-12-03T01:45:39+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের একটি ফেডারেল আপিল আদালত নিদাল হাসানের মৃত্যুদণ্ড কার্যকরের পরিকল্পনা এগিয়ে নেওয়ার অনুমতি দিয়েছে।",
+        "lead_en": "A US federal appeals court has allowed the military to proceed with plans to execute Nidal Hasan.",
         "bullets_bn": [
-          "নয়জন বিচারপতি দুই ঘণ্টা ধরে উভয় পক্ষের আইনজীবীদের সঙ্গে বিভিন্ন বিষয়ে প্রশ্নোত্তরে অংশ নেন।",
-          "ট্রাম্প প্রশাসনের শীর্ষ আইনজীবী জন সাউয়ার এই আইনগুলো বাতিল করার পক্ষে যুক্তি উপস্থাপন করেন।",
-          "আইনজীবী পিটার প্যাটারসন জানান যে লক্ষ লক্ষ মার্কিন নাগরিক এ ধরনের রাইফেল ব্যবহার করেন।"
+          "আপিল আদালত রায় দিয়েছে যে মৃত্যুদণ্ডের অস্থায়ী স্থগিতাদেশটি ত্রুটিপূর্ণ যুক্তির ওপর ভিত্তি করে দেওয়া হয়েছিল।",
+          "বিচারক অ্যান্টনি মাটিভি এর আগে বলেছিলেন হাসান একটি হেবিয়াস করপাস আবেদন করার পরিকল্পনা করছেন।",
+          "হাসানের আইনজীবীরা যুক্তি দিয়েছিলেন যে হেবিয়াস করপাস মামলা প্রস্তুত করতে কয়েক মাস সময় লাগতে পারে।"
         ],
         "bullets_en": [
-          "The nine justices peppered lawyers for over two hours about legal precedent, regulation, and firearm details.",
-          "US Solicitor General John Sauer argued in favour of striking down the laws.",
-          "Peter Patterson noted that tens of millions of Americans own AR-15 rifles."
+          "The appeals court said the temporary pause of the execution was based on flawed logic.",
+          "Judge Anthony Mattivi previously granted a stay on the basis that Hasan planned to file a habeas corpus petition.",
+          "Lawyers for Hasan argued that a habeas corpus case could take months to prepare."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "আইনজীবীদের শুনানিতে সুপ্রিম কোর্ট",
-        "kicker_bn": "রায় ঘোষণা",
+        "details_bn": "টেক্সাসের ফোর্ট হুড ঘাঁটিতে ২০০৯ সালে ১৩ জনকে হত্যার দায়ে দোষী সাব্যস্ত হন সাবেক মার্কিন সেনা মেজর নিদাল হাসান। আমেরিকান সিভিল লিবার্টিজ ইউনিয়নের আইনজীবীরা হাসানের প্রতিনিধিত্ব করছেন এবং তারা ইঙ্গিত দিয়েছেন যে প্রেসিডেন্ট ডোনাল্ড ট্রাম্প এবং প্রতিরক্ষামন্ত্রী পিট হেগসেথ হাসানের মৃত্যুদণ্ডের ব্যবস্থা করার ক্ষেত্রে বেআইনি কমান্ডের প্রভাব খাটিয়েছেন।",
+        "details_en": "Nidal Hasan is a former US army major convicted of killing 13 people in 2009 at the Fort Hood base in Texas. He is represented by lawyers from the American Civil Liberties Union, who suggested that President Donald Trump and Defense Secretary Pete Hegseth exercised unlawful command influence in arranging his execution.",
+        "hook_bn": "নিদাল হাসানের মৃত্যুদণ্ড কার্যকরের অনুমতি",
+        "kicker_bn": "রায় ঘোষণা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 4.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T02:01:47.202262+00:00"
+        "checked_at": "2026-12-03T03:02:17.345728+00:00"
       }
     }
   ]
