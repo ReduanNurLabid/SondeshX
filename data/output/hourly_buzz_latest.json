@@ -1,158 +1,477 @@
 {
-  "updated_at": "2026-12-03T09:00:49.851634",
-  "total_stories": 2,
+  "updated_at": "2026-12-03T10:00:51.992385",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "0a770add-3fde-5bd5-8278-e0a6098c2366",
+      "story_id": "70b1c125-e7ce-56dd-a653-9f96bd7334be",
       "primary_category": "economy_business",
       "interest_categories": [
-        "economy_business"
+        "economy_business",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#ADB",
-        "#Bangladesh",
-        "#Agriculture",
-        "#Agribusiness"
+        "#Economy",
+        "#Finance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/26/adb_16x9.png",
+      "image_url": "https://images.unsplash.com/photo-1644217209694-5ca176114adb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cHJpY2UlMjBscGclMjBjeWxpbmRlciUyMGluY3JlYXNlcyUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTYyOTIwOTl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-03T08:00:00+00:00",
+      "published_at": "2026-12-03T09:38:27+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.6821,
+      "importance_score": 10.0,
+      "rank_score": 9.7804,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/adb-approves-100m-boost-high-value-crops-and-agribusiness-bangladesh-1622011",
-          "title": "ADB approves $100m to boost high-value crops and agribusiness in Bangladesh",
-          "snippet": "ADB approves $100m to boost high-value crops and agribusiness in Bangladesh"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824285/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%A8-%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF-%E0%A6%8F%E0%A6%B2%E0%A6%AA%E0%A6%BF%E0%A6%9C%E0%A6%BF-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE",
+          "title": "আবারও বাড়লো ১২ কেজি এলপিজি সিলিন্ডারের দাম",
+          "snippet": "আবারও বাড়লো ১২ কেজি এলপিজি সিলিন্ডারের দাম"
         },
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/adb-approves-100m-loan-boost-high-value-agriculture-agribusiness-bangladesh-4339291",
-          "title": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh",
-          "snippet": "ADB approves $100m loan to boost high-value agriculture, agribusiness in Bangladesh"
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/lpg-cylinder-price-increases-75-taka/",
+          "title": "আবারও বাড়ল এলপিজি সিলিন্ডারের দাম",
+          "snippet": "আবারও বাড়ল এলপিজি সিলিন্ডারের দাম"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/502754",
+          "title": "ফের বাড়লো ১২ কেজি সিলিন্ডার গ্যাসের দাম",
+          "snippet": "ফের বাড়লো ১২ কেজি সিলিন্ডার গ্যাসের দাম"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশে উচ্চমূল্যের ফসল ও কৃষি ব্যবসায় ১০০ মিলিয়ন ডলার ঋণ অনুমোদন এডিবির",
-        "title_en": "ADB approves $100m to boost high-value crops and agribusiness in Bangladesh",
-        "summary_bn": "এশীয় উন্নয়ন ব্যাংক বাংলাদেশের উচ্চমূল্যের ফসল খাত জোরদার করতে এবং ১৯০,০০০ এর বেশি কৃষকের উপকারে ১০০ মিলিয়ন ডলারের ঋণ অনুমোদন করেছে।",
-        "summary_en": "The Asian Development Bank approved a $100 million concessional loan to strengthen Bangladesh's high-value crop sector, benefiting more than 190,000 farmers.",
+        "title_bn": "আবারও বাড়ল ১২ কেজি এলপিজি সিলিন্ডারের দাম",
+        "title_en": "Price of 12 kg LPG cylinder increases again",
+        "summary_bn": "ভোক্তা পর্যায়ে তরলীকৃত পেট্রোলিয়াম গ্যাসের দাম বাড়িয়ে ১২ কেজি সিলিন্ডারের নতুন দাম ২ হাজার ১৩৫ টাকা নির্ধারণ করেছে সরকার।",
+        "summary_en": "The government has set the new price of 12 kg LPG cylinder at 2,135 Taka by increasing the price at the consumer level.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "economy_business",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-03T08:00:00+00:00",
-        "lead_bn": "এশীয় উন্নয়ন ব্যাংক বাংলাদেশের উচ্চমূল্যের ফসল খাত জোরদার করতে এবং ১৯০,০০০ এর বেশি কৃষকের উপকারে ১০০ মিলিয়ন ডলারের ঋণ অনুমোদন করেছে।",
-        "lead_en": "The Asian Development Bank approved a $100 million concessional loan to strengthen Bangladesh's high-value crop sector, benefiting more than 190,000 farmers.",
+        "published_at": "2026-12-03T09:38:27+00:00",
+        "lead_bn": "ভোক্তা পর্যায়ে তরলীকৃত পেট্রোলিয়াম গ্যাসের দাম বাড়িয়ে ১২ কেজি সিলিন্ডারের নতুন দাম ২ হাজার ১৩৫ টাকা নির্ধারণ করেছে সরকার।",
+        "lead_en": "The government has set the new price of 12 kg LPG cylinder at 2,135 Taka by increasing the price at the consumer level.",
         "bullets_bn": [
-          "প্রকল্পটি অন্তত ৮০০ ছোট ও মাঝারি কৃষি enterprise-কে সহায়তা দিতে ৬০ মিলিয়ন ডলারের ক্রেডিট লাইন স্থাপন করবে।",
-          "এডিবির কান্ট্রি ডিরেক্টর কিউংফেং ঝাং বলেছেন যে একটি প্রতিযোগিতামূলক কৃষি খাত বাংলাদেশের অর্থনৈতিক রূপান্তরের চালিকাশক্তি হতে পারে।",
-          "এই উদ্যোগটি জলবায়ু-সহনশীল কোল্ড স্টোরেজ, প্রক্রিয়াজাতকরণ ও বিপণন সুবিধার মাধ্যমে ফসলের ক্ষতি কমাতে সাহায্য করবে।"
+          "বাংলাদেশ এনার্জি রেগুলেটরি কমিশন ৩ ডিসেম্বর নতুন দাম ঘোষণা করেছে।",
+          "গৃহস্থালিতে বহুল ব্যবহৃত ১২ কেজি এলপিজি সিলিন্ডারের দাম ৭৫ টাকা বাড়ানো হয়েছে।",
+          "সবশেষ গণশুনানির পর নভেম্বরে ১২ কেজি সিলিন্ডারের দাম ২২৩ টাকা বাড়িয়ে ২ হাজার ৬০ টাকা করা হয়েছিল।"
         ],
         "bullets_en": [
-          "The project will establish a $60 million credit line to support at least 800 small and medium-sized agricultural enterprises.",
-          "ADB Country Director for Bangladesh Qingfeng Zhang said a competitive agriculture sector can drive the country's economic transformation.",
-          "The initiative will help reduce post-harvest losses and improve product quality through climate-resilient cold storage and processing facilities."
+          "Bangladesh Energy Regulatory Commission announced the new prices on December 3.",
+          "The price of the widely used 12 kg household LPG cylinder has been increased by 75 Taka.",
+          "Following the last public hearing in November, the 12 kg cylinder price was increased by 223 Taka to 2,060 Taka."
         ],
-        "impact_bn": "এই প্রকল্পের ফলে ১৯০,০০০ এর বেশি কৃষক উপকৃত হবেন এবং অন্তত ১৪,০০০ নারী গৃহভিত্তিক কৃষি প্রক্রিয়াজাতকরণ ও মূল্য সংযোজনের ওপর প্রশিক্ষণ পাবেন।",
-        "impact_en": "The project will benefit more than 190,000 farmers and provide training in home-based agricultural processing to at least 14,000 women.",
-        "details_bn": "উচ্চ-মূল্যের ফসল বাণিজ্যিকীকরণ এবং উৎপাদনশীলতা উন্নয়ন প্রকল্পের অধীনে এই অর্থায়ন করা হচ্ছে। এটি ক্ষুদ্র কৃষকদের অর্থায়ন, প্রযুক্তি এবং বাজারের সাথে সংযুক্ত করার পাশাপাশি নারীর অংশগ্রহণকে অগ্রাধিকার দেবে।",
-        "details_en": "The financing is provided under the High-Value Crop Commercialisation and Productivity Improvement Project. It aims to connect smallholders with finance, technology, and markets while prioritizing women's participation.",
-        "hook_bn": "কৃষি খাতে ১০০ মিলিয়ন ডলার ঋণ এডিবির",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "কৃষি খাতে এই ধরনের বিনিয়োগ বাংলাদেশের গ্রামীণ অর্থনীতি ও কৃষকদের উন্নয়নে কতটা ভূমিকা রাখবে বলে আপনার মনে হয়?"
+        "impact_bn": "গৃহস্থালিতে বহুল ব্যবহৃত ১২ কেজি এলপিজি সিলিন্ডারের দাম বৃদ্ধিতে সাধারণ ভোক্তাদের খরচ বাড়াবে।",
+        "impact_en": "The price hike of the widely used 12 kg household LPG cylinder will increase expenses for ordinary consumers.",
+        "details_bn": "ভোক্তা পর্যায়ে তরলীকৃত পেট্রোলিয়াম গ্যাসের দাম আবার বাড়ানো হয়েছে। সবশেষ গণশুনানির পর উৎপাদক ও পরিবেশকদের চার্জ বাড়িয়ে নভেম্বরে ১২ কেজি সিলিন্ডারের দাম ২২৩ টাকা বাড়িয়ে ২ হাজার ৬০ টাকা করা হয়েছিল। এরই ধারাবাহিকতায় বাংলাদেশ এনার্জি রেগুলেটরি কমিশন ৭৫ টাকা বাড়িয়ে ১২ কেজি সিলিন্ডারের দাম ২ হাজার ১৩৫ টাকা নির্ধারণ করেছে।",
+        "details_en": "The price of liquefied petroleum gas has been increased again at the consumer level. Following the last public hearing and an increase in producer and distributor charges in November, the 12 kg cylinder price was raised by 223 Taka to 2,060 Taka. Subsequently, the Bangladesh Energy Regulatory Commission increased the price by 75 Taka to set the 12 kg cylinder at 2,135 Taka.",
+        "hook_bn": "এলপিজি সিলিন্ডারের দাম বেড়ে ২ হাজার ১৩৫ টাকা",
+        "kicker_bn": "দাম বাড়ছে",
+        "share_value": true,
+        "question_bn": "এলপিজি সিলিন্ডারের দাম বাড়ায় আপনাদের রান্নার খরচে কেমন প্রভাব পড়ছে?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 5.0,
+      "desk_importance": 9.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 10.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T09:02:06.972300+00:00"
+        "checked_at": "2026-12-03T10:02:08.403801+00:00"
       }
     },
     {
-      "story_id": "6c6b100f-cce1-528e-b3d9-881a798f7cf7",
-      "primary_category": "society_education",
+      "story_id": "93f4ca36-3261-5d34-a697-658f8d84e675",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "society_education",
+        "climate_environment",
         "governance_law",
-        "sports_fitness"
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Habiganj",
-        "#Baniachong",
-        "#BangladeshPolice"
+        "#Climate",
+        "#Environment"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/03/940301167_1031126852616820_3173571224662492571_n.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-03%2Fz11832qc%2FWhatsApp-Image-2026-12-03-at-3.20.56-PM.jpeg?rect=0%2C0%2C640%2C336&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-03T07:05:00+00:00",
+      "published_at": "2026-12-03T09:38:51+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.4641,
+      "importance_score": 7.5,
+      "rank_score": 5.5036,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/crime/clash-between-2-groups-habiganj-leaves-least-50-injured-1621941",
-          "title": "Clash between 2 groups in Habiganj leaves at least 50 injured",
-          "snippet": "Clash between 2 groups in Habiganj leaves at least 50 injured"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/yhdlhlicvv",
+          "title": "গাজীপুরে পোশাক কারখানায় গ্যাস সিলিন্ডার থেকে অগ্নিকাণ্ডে ৯ শ্রমিক দগ্ধ",
+          "snippet": "গাজীপুরে পোশাক কারখানায় গ্যাস সিলিন্ডার থেকে অগ্নিকাণ্ডে ৯ শ্রমিক দগ্ধ"
         },
         {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/over-50-injured-clash-among-people-three-villages-habiganj-4339231",
-          "title": "Over 50 injured in clash among people of three villages in Habiganj",
-          "snippet": "Over 50 injured in clash among people of three villages in Habiganj"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426501/nine-injured-in-gas-cylinder-explosion-at-gazipur",
+          "title": "Nine injured in gas cylinder explosion at Gazipur garment factory",
+          "snippet": "Nine injured in gas cylinder explosion at Gazipur garment factory"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/9-garment-workers-burnt-gas-explosion-gazipur-rmg-factory-4-critical-condition-1622066",
+          "title": "9 garment workers burnt in gas explosion at Gazipur RMG factory, 4 in critical condition",
+          "snippet": "9 garment workers burnt in gas explosion at Gazipur RMG factory, 4 in critical condition"
         }
       ],
       "daily_buzz": {
-        "title_bn": "হবিগঞ্জের বানিয়াচংয়ে দুই পক্ষের সংঘর্ষে আহত অন্তত ৫০",
-        "title_en": "At least 50 injured in Habiganj clash between two groups",
-        "summary_bn": "হবিগঞ্জের বানিয়াচং উপজেলায় দুই এলাকার বাসিন্দাদের মধ্যে সংঘর্ষে অন্তত ৫০ জন আহত হয়েছেন।",
-        "summary_en": "At least 50 people were injured in a clash between residents of two areas in Baniachong upazila of Habiganj.",
+        "title_bn": "গাজীপুরে পোশাক কারখানায় গ্যাস সিলিন্ডার বিস্ফোরণে ৯ শ্রমিক দগ্ধ",
+        "title_en": "Nine workers burnt in gas cylinder explosion at Gazipur garment factory",
+        "summary_bn": "গাজীপুর নগরের বড়বাড়ি এলাকায় আলী ফ্যাশন কারখানায় গ্যাসের সিলিন্ডার থেকে অগ্নিকাণ্ডে নয় শ্রমিক দগ্ধ হয়েছেন।",
+        "summary_en": "Nine workers were burnt in a gas cylinder fire at Ali Fashion garment factory in Gazipur's Borobari area.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
+          "climate_environment",
           "governance_law",
-          "sports_fitness"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-03T07:05:00+00:00",
-        "lead_bn": "হবিগঞ্জের বানিয়াচং উপজেলায় দুই এলাকার বাসিন্দাদের মধ্যে সংঘর্ষে অন্তত ৫০ জন আহত হয়েছেন।",
-        "lead_en": "At least 50 people were injured in a clash between residents of two areas in Baniachong upazila of Habiganj.",
+        "published_at": "2026-12-03T09:38:51+00:00",
+        "lead_bn": "গাজীপুর নগরের বড়বাড়ি এলাকায় আলী ফ্যাশন কারখানায় গ্যাসের সিলিন্ডার থেকে অগ্নিকাণ্ডে নয় শ্রমিক দগ্ধ হয়েছেন।",
+        "lead_en": "Nine workers were burnt in a gas cylinder fire at Ali Fashion garment factory in Gazipur's Borobari area.",
         "bullets_bn": [
-          "সংঘর্ষটি ২ নভেম্বর রাত আটটার দিকে উপজেলার নতুন বাজার এলাকায় শুরু হয়ে প্রায় দুই ঘণ্টা ধরে চলে।",
-          "আহত ব্যক্তিদের অনেকে বানিয়াচং উপজেলা স্বাস্থ্য কমপ্লেক্স ও হবিগঞ্জ ২৫০ শয্যা জেলা হাসপাতালে চিকিৎসা নেন।",
-          "পরিস্থিতি স্বাভাবিক রয়েছে এবং এলাকায় পুলিশ টহল অব্যাহত রয়েছে বলে বানিয়াচং থানার ভারপ্রাপ্ত কর্মকর্তা শেখ নাজমুল হক জানিয়েছেন।"
+          "দগ্ধ শ্রমিকদের রাজধানীর জাতীয় বার্ন ও প্লাস্টিক সার্জারি ইনস্টিটিউটে নেওয়া হয়েছে।",
+          "চিকিৎসকের বরাতে চারজনের শারীরিক অবস্থা আশঙ্কাজনক বলে জানানো হয়েছে।",
+          "ভোগড়া মডার্ণ ফায়ার সার্ভিসের তিনটি ও টঙ্গী ফায়ার সার্ভিসের দুটি ইউনিট আগুন নিয়ন্ত্রণে আনে।"
         ],
         "bullets_en": [
-          "The clash broke out around 8pm on 2 November in the Notun Bazar area and continued for nearly two hours.",
-          "Many of the injured received treatment at Baniachong Upazila Health Complex and Habiganj 250-bed District Hospital.",
-          "Baniachong Police Station Officer-in-Charge Sheikh Nazmul Haque said the situation was normal and police patrols were continuing."
+          "The injured workers were taken to the National Institute of Burn and Plastic Surgery in Dhaka.",
+          "Four of them are in critical condition, according to a doctor.",
+          "Three units from Bogra Modern Fire Service and two from Tongi Fire Service brought the fire under control."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সাগড়দিঘী পশ্চিম তীর এবং প্রথমরেখা এলাকার দুই যুবকের মধ্যে বাকবিতণ্ডার জেরে এই সংঘর্ষের সূত্রপাত হয়। এর দুই দিন আগে দুই এলাকার বেশ কয়েকজন যুবকের মধ্যে মারামারির ঘটনা ঘটেছিল। সংঘর্ষের সময় উভয় পক্ষের লোকজন দেশীয় অস্ত্র, মশাল ও লাঠিসোটা নিয়ে ইটপাটকেল নিক্ষেপ করে এবং ধাওয়া-পাল্টা ধাওয়া চালায়। সহিংসতার মধ্যে নতুন বাজারের ব্যবসায়ীরা তাদের দোকানপাট বন্ধ রাখেন।",
-        "details_en": "The violence erupted following an argument between two youths from Sagardighi West Bank and Prothomrekha, leading people to gather with locally made weapons, torches, and sticks to throw bricks and stones. A fight involving youths from the two areas had also taken place two days earlier. Business owners shut their shops during the clashes.",
-        "hook_bn": "হবিগঞ্জে সংঘর্ষে আহত অন্তত ৫০",
+        "details_bn": "কারখানাটির ছয়তলা ভবনের দ্বিতীয় তলায় গ্যাস সিলিন্ডার থেকে অগ্নিকাণ্ডের এ ঘটনা ঘটে। তবে কী কারণে এই বিস্ফোরণ ও অগ্নিকাণ্ড ঘটেছে, তা তাৎক্ষণিকভাবে জানা যায়নি। ফায়ার সার্ভিস সদস্যরা ঘটনাস্থলে পৌঁছানোর আগেই হতাহতদের হাসপাতালে নেওয়া হয়। জাতীয় বার্ন ও প্লাস্টিক সার্জারি ইনস্টিটিউটে মোট নয়জন শ্রমিক চিকিৎসার জন্য গেছেন, যার মধ্যে ছয়জনকে ভর্তি করা হয়েছে এবং তিনজনকে পর্যবেক্ষণে রাখা হয়েছে।",
+        "details_en": "The fire originating from a gas cylinder occurred on the second floor of the six-storey factory building. The exact cause of the explosion and fire could not be known immediately. The victims were taken to the hospital before fire service members reached the spot. A total of nine workers went to the National Institute of Burn and Plastic Surgery for treatment, of whom six were admitted and three were kept under observation.",
+        "hook_bn": "গাজীপুরে পোশাক কারখানায় সিলিন্ডার বিস্ফোরণে দগ্ধ ৯",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T10:02:08.403801+00:00"
+      }
+    },
+    {
+      "story_id": "12f81e86-2167-55e7-9a4e-77fc12908c70",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-03%2F35qzy4jp%2FWhatsApp-Image-2026-12-03-at-3.12.38-PM.jpeg?rect=0%2C100%2C1536%2C806&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-03T08:52:14+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.5838,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/crime/s000sinsoq",
+          "title": "শীর্ষ সন্ত্রাসীদের আধিপত্যের লড়াই, রাজধানীতে ১২ খুন",
+          "snippet": "শীর্ষ সন্ত্রাসীদের আধিপত্যের লড়াই, রাজধানীতে ১২ খুন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজধানীতে আধিপত্যের লড়াইয়ে ১২ খুন",
+        "title_en": "Twelve killed in turf wars in the capital",
+        "summary_bn": "গণ-অভ্যুত্থানের পর জামিনে মুক্তি পাওয়া শীর্ষ সন্ত্রাসীদের আধিপত্যের লড়াইয়ে রাজধানীতে অন্তত ১২ জন খুন হয়েছেন।",
+        "summary_en": "At least 12 people were killed in turf wars involving top criminals freed on bail after the mass uprising.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T08:52:14+00:00",
+        "lead_bn": "গণ-অভ্যুত্থানের পর জামিনে মুক্তি পাওয়া শীর্ষ সন্ত্রাসীদের আধিপত্যের লড়াইয়ে রাজধানীতে অন্তত ১২ জন খুন হয়েছেন।",
+        "lead_en": "At least 12 people were killed in turf wars involving top criminals freed on bail after the mass uprising.",
+        "bullets_bn": [
+          "হত্যাকাণ্ডের ঘটনায় করা ১১টি মামলায় ২৩ জনকে গ্রেপ্তার করা হলেও অনেক নির্দেশদাতা ধরাছোঁয়ার বাইরে রয়েছেন।",
+          "ঢাকা মহানগর পুলিশের গোয়েন্দা বিভাগ আটটি হত্যাকাণ্ডের রহস্য উদ্‌ঘাটন করেছে এবং ছয়টি মামলার নির্দেশদাতা দেশের বাইরে রয়েছেন।",
+          "হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দর থেকে তালিকাভুক্ত শীর্ষ সন্ত্রাসী শেখ মোহাম্মদ আসলাম ওরফে সুইডেন আসলামকে গ্রেপ্তার করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "Twenty-three people were arrested in 11 murder cases, while many masterminds remain out of reach.",
+          "The Detective Branch of Dhaka Metropolitan Police uncovered the mystery of eight murders, with six masterminds abroad.",
+          "Listed top criminal Sheikh Mohammad Aslam, known as Sweden Aslam, was arrested from Hazrat Shahjalal International Airport."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "দীর্ঘদিন কারাগারে থাকার পর রাজনৈতিক পটপরিবর্তনের সুযোগে জামিনে বের হন ঢাকার অপরাধজগতের একাধিক শীর্ষ সন্ত্রাসী। এরপর ব্যবসা দখল, চাঁদাবাজি ও অপরাধজগতের নিয়ন্ত্রণ নিয়ে শুরু হয় খুনোখুনি। এসব ঘটনায় করা ১১টি হত্যা মামলার মধ্যে ৯টির তদন্ত করছে ঢাকা মহানগর পুলিশের গোয়েন্দা বিভাগ এবং দুটি মামলার তদন্ত করছে পল্লবী ও মোহাম্মদপুর থানার পুলিশ। সাড়ে ২৭ বছর কারাগারে কাটিয়ে ২০২৪ সালের ৩ সেপ্টেম্বর জামিনে মুক্তি পেয়েছিলেন সুইডেন আসলাম। গত ২২ নভেম্বর রাতে হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দর থেকে তাঁকে গ্রেপ্তার করা হয়।",
+        "details_en": "After long imprisonment, multiple top criminals of Dhaka's underworld were released on bail taking advantage of the political change. They then started bloodshed to regain control of businesses, extortion, and the underworld. Among the 11 murder cases, nine are being investigated by the Detective Branch of Dhaka Metropolitan Police and two by Pallabi and Mohammadpur police stations. Sweden Aslam was released on bail on September 3, 2024, after spending 27 and a half years in prison. He was arrested from Hazrat Shahjalal International Airport on the night of November 22.",
+        "hook_bn": "রাজধানীতে আধিপত্যের লড়াইয়ে ১২ খুন",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T10:02:08.403801+00:00"
+      }
+    },
+    {
+      "story_id": "4be13439-befe-5aeb-b3be-3e29a2b64903",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Italy",
+        "#Migration"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1770308144171-77831cf9130a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMGl0YWx5JTIwcGxlZGdlJTIwcHJvbW90ZSUyMGRpcGxvbWFjeXxlbnwxfDB8fHwxNzk2MjkyMTE5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-03T09:40:11+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.1391,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426505/bangladesh-italy-pledge-to-promote-safe-regular",
+          "title": "Bangladesh, Italy pledge to promote safe, regular migration",
+          "snippet": "Bangladesh, Italy pledge to promote safe, regular migration"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bangladesh-italy-pledge-to-promote-safe-regular-migration",
+          "title": "Bangladesh, Italy pledge to promote safe, regular migration",
+          "snippet": "Bangladesh, Italy pledge to promote safe, regular migration"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1186488",
+          "title": "ইতালির সঙ্গে কৌশলগত অংশীদারত্ব জোরদারে গুরুত্ব বাংলাদেশের",
+          "snippet": "ইতালির সঙ্গে কৌশলগত অংশীদারত্ব জোরদারে গুরুত্ব বাংলাদেশের"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশ ও ইতালি নিরাপদ অভিবাসন প্রসারে অঙ্গীকারবদ্ধ।",
+        "title_en": "Bangladesh and Italy pledge to promote safe migration.",
+        "summary_bn": "বাংলাদেশ ও ইতালি নিরাপদ ও নিয়মিত অভিবাসন প্রসারে এবং দ্বিপক্ষীয় সম্পর্ক ও কৌশলগত অংশীদারত্ব আরও জোরদার করতে অঙ্গীকার প্রকাশ করেছে।",
+        "summary_en": "Bangladesh and Italy have pledged to promote safe and regular migration while strengthening bilateral relations and strategic partnership.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T09:40:11+00:00",
+        "lead_bn": "বাংলাদেশ ও ইতালি নিরাপদ ও নিয়মিত অভিবাসন প্রসারে এবং দ্বিপক্ষীয় সম্পর্ক ও কৌশলগত অংশীদারত্ব আরও জোরদার করতে অঙ্গীকার প্রকাশ করেছে।",
+        "lead_en": "Bangladesh and Italy have pledged to promote safe and regular migration while strengthening bilateral relations and strategic partnership.",
+        "bullets_bn": [
+          "বাংলাদেশ ও ইতালির মধ্যে দ্বিপক্ষীয় সম্পর্ক আরও জোরদার করার ওপর গুরুত্ব দেওয়া হয়েছে।",
+          "দুই দেশের মধ্যে কৌশলগত অংশীদারত্ব সম্প্রসারণের বিষয়টি আলোচিত হয়েছে।",
+          "ইতালির রাষ্ট্রদূত অর্জিত অগ্রগতিতে সন্তোষ প্রকাশ করেছেন।"
+        ],
+        "bullets_en": [
+          "Emphasis was placed on further strengthening bilateral relations between Bangladesh and Italy.",
+          "The expansion of strategic partnership between the two countries was discussed.",
+          "The Italian ambassador expressed satisfaction with the progress achieved."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাংলাদেশ ও ইতালির মধ্যে দ্বিপক্ষীয় সম্পর্ক জোরদার এবং কৌশলগত অংশীদারত্ব সম্প্রসারণের বিষয়ে এই অঙ্গীকার ব্যক্ত করা হয়। এ সময় ইতালির রাষ্ট্রদূত অর্জিত অগ্রগতিতে সন্তোষ প্রকাশ করেন।",
+        "details_en": "The commitment was made to strengthen bilateral relations and expand strategic partnership between Bangladesh and Italy. During this, the Italian ambassador expressed satisfaction with the progress achieved.",
+        "hook_bn": "নিরাপদ ও নিয়মিত অভিবাসনে বাংলাদেশ ও ইতালির অঙ্গীকার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "নিরাপদ ও নিয়মিত অভিবাসন বাড়াতে বাংলাদেশ ও ইতালির এই অংশীদারত্ব প্রবাসীদের জন্য কতটা সুফল বয়ে আনতে পারে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T10:02:08.403801+00:00"
+      }
+    },
+    {
+      "story_id": "ce17a1dd-0ecf-5408-b1cc-7b8c8aea7081",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#RajyaSabha",
+        "#NarendraModi",
+        "#India"
+      ],
+      "image_url": "https://static.dw.com/image/80125020_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-03T06:57:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 3.5373,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/india-rajya-sabha-approves-delimitation-bill-after-fiery-debate/live-80125171?maca=en-rss-en-all-1573-rdf",
+          "title": "India: Rajya Sabha approves delimitation bill after fiery debate",
+          "snippet": "India: Rajya Sabha approves delimitation bill after fiery debate"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/india/saicb2p52w",
+          "title": "বিজেপিকে সমর্থন করার জের, শারদ পাওয়ারের দলে ভাঙন শুরু",
+          "snippet": "বিজেপিকে সমর্থন করার জের, শারদ পাওয়ারের দলে ভাঙন শুরু"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারতের রাজ্যসভায় ডিলিমিটেশন বিল পাস হয়েছে",
+        "title_en": "India Rajya Sabha approves delimitation bill",
+        "summary_bn": "ভারতের রাজ্যসভা সংসদ ও রাজ্য বিধানসভাগুলো বড় করার একটি যুগান্তকারী আইন পাস করেছে।",
+        "summary_en": "The Rajya Sabha passed a landmark legislation to supersize the Indian parliament and state assemblies.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T06:57:00+00:00",
+        "lead_bn": "ভারতের রাজ্যসভা সংসদ ও রাজ্য বিধানসভাগুলো বড় করার একটি যুগান্তকারী আইন পাস করেছে।",
+        "lead_en": "The Rajya Sabha passed a landmark legislation to supersize the Indian parliament and state assemblies.",
+        "bullets_bn": [
+          "বিলটির পক্ষে ১৭৭টি ভোট এবং বিপক্ষে ৬৫ জন উচ্চকক্ষ সংসদ সদস্য ভোট দিয়েছেন।",
+          "প্রধানমন্ত্রী নরেন্দ্র মোদি উচ্চকক্ষের ফ্লোরে ভাষণ দিয়ে সমস্ত রাজনৈতিক দলকে মতপার্থক্যের ঊর্ধ্বে ওঠার আহ্বান জানান।",
+          "প্রথম আলো জানিয়েছে, বিজেপিকে সমর্থন করার জের ধরে শারদ পাওয়ারের দলে ভাঙন শুরু হয়েছে।"
+        ],
+        "bullets_en": [
+          "A total of 177 votes were in favour of the bill, while 65 upper house MPs cast their vote against it.",
+          "Prime Minister Narendra Modi addressed the upper chamber and appealed to all political parties to set aside bipartisan differences.",
+          "Prothom Alo reported that a split began in Sharad Pawar's party following support for the BJP."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ডিসেম্বর মাসের ৩ তারিখে অনুষ্ঠিত সংসদের একটি বিশেষ অধিবেশনে বিলটি নিয়ে আলোচনা হয়। লোকসভায় অনুরূপ একটি আইন পাসের সরকারের ব্যর্থ চেষ্টার পর প্রধানমন্ত্রী নরেন্দ্র মোদি উল্লেখ করেন যে তার দল প্রতিটি এমপির মন জয় করতে কাজ করেছে। মোদি কংগ্রেসের বিরুদ্ধে নারী অধিকার নিয়ে সংসদ ও জাতিকে বিভ্রান্ত করার অভিযোগ আনেন।",
+        "details_en": "The bill was considered during a special sitting of the parliament on December 3. Following the government's failed April attempt in the Lok Sabha, Prime Minister Narendra Modi said his ruling National Democratic Alliance worked to win over the hearts of every MP. Modi also accused Congress of misleading the parliament and the nation on women's rights.",
+        "hook_bn": "'স্বচ্ছ ২৪ ক্যারেট সোনার মতো'",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
       "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T10:02:08.403801+00:00"
+      }
+    },
+    {
+      "story_id": "c80bcc40-b510-56ce-b2a5-c78cc08f7815",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#ElNino",
+        "#UnitedNations",
+        "#AntonioGuterres",
+        "#WMO"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/wlufej/article71772236.ece/alternates/LANDSCAPE_1200/2026-12-01T143524Z_2086441773_RC22ZOAJKVKT_RTRMADP_3_REUTERS-NEXT.JPG",
+      "image_caption": null,
+      "published_at": "2026-12-03T07:29:10+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.1089,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+          "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+          "snippet": "Strongest El Nino ever recorded set to peak December-January: UN"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/north-america/426506/un-strongest-el-nino-ever-recorded-set-to-peak",
+          "title": "UN: Strongest El Nino ever recorded set to peak Dec-Jan",
+          "snippet": "UN: Strongest El Nino ever recorded set to peak Dec-Jan"
+        },
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "title": "Record-breaking El Niño pushes global temperatures to new heights",
+          "snippet": "Record-breaking El Niño pushes global temperatures to new heights"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রেকর্ড ভাঙা এল নিনো ডিসেম্বরে চরমে পৌঁছাবে",
+        "title_en": "Strongest El Nino ever recorded set to peak December-January",
+        "summary_bn": "জাতিসংঘ জানিয়েছে, বর্তমানের রেকর্ড ভাঙা সবচেয়ে শক্তিশালী এল নিনো ডিসেম্বর-জানুয়ারিতে চরমে পৌঁছাবে এবং এটি ২০২৭ সাল পর্যন্ত স্থায়ী হবে।",
+        "summary_en": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T07:29:10+00:00",
+        "lead_bn": "জাতিসংঘ জানিয়েছে, বর্তমানের রেকর্ড ভাঙা সবচেয়ে শক্তিশালী এল নিনো ডিসেম্বর-জানুয়ারিতে চরমে পৌঁছাবে এবং এটি ২০২৭ সাল পর্যন্ত স্থায়ী হবে।",
+        "lead_en": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027.",
+        "bullets_bn": [
+          "জাতিসংঘের আবহাওয়া ও জলবায়ু সংস্থা জানিয়েছে, আবহাওয়ার এই প্রাকৃতিক ঘটনার প্রভাব তাপমাত্রা, বৃষ্টিপাত ও সামুদ্রিক বাস্তুতন্ত্রে দীর্ঘস্থায়ী হবে।",
+          "জাতিসংঘের প্রধান আন্তোনিও গুতেরেস বলেছেন, এই শক্তিশালী এল নিনো একটি অতিরিক্ত উত্তপ্ত বিশ্বকে গ্রহের প্রেশার কুকারে পরিণত করছে।",
+          "সংস্থাটি আরও জানিয়েছে, মার্চ পর্যন্ত এল নিনো পরিস্থিতি বজায় থাকার সম্ভাবনা প্রায় ১০০ শতাংশ, এপ্রিলে ৯০ শতাংশ এবং মে মাসে ৮০ শতাংশ।"
+        ],
+        "bullets_en": [
+          "The UN weather and climate agency said the weather phenomenon's impact on temperatures, rainfall and marine ecosystems will be felt long afterwards.",
+          "UN chief Antonio Guterres said the strongest El Nino on record is turning an already overheated world into a planetary pressure cooker.",
+          "The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ডিসেম্বরে চরমে পৌঁছাবে রেকর্ড ভাঙা এল নিনো",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকায় কি তাপমাত্রার পরিবর্তন বা চরম গরমের প্রভাব অনুভূত হচ্ছে?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T09:02:06.972300+00:00"
+        "checked_at": "2026-12-03T10:02:08.403801+00:00"
       }
     }
   ]
