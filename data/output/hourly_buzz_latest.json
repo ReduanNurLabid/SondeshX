@@ -1,76 +1,317 @@
 {
-  "updated_at": "2026-12-03T07:01:00.057503",
+  "updated_at": "2026-12-03T08:00:57.925264",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "7a1b64b9-1351-5b0b-9187-be7f8becb337",
-      "primary_category": "world_diplomacy",
+      "story_id": "963dbd37-b475-5f63-a1b5-b801b3348cf8",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/5626/live/67b973f0-eee3-11f1-bee9-df9e47157d3e.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-03T07:41:27+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.2758,
+      "sources": [
+        {
+          "name": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cmz9dvp9lyn2o?at_medium=RSS&at_campaign=rss",
+          "title": "১৬ তারিখ 'বিমান নেই' দাবি করে ডিসেম্বরের মধ্যেই ফেরার কথা বলছেন শেখ হাসিনা",
+          "snippet": "১৬ তারিখ 'বিমান নেই' দাবি করে ডিসেম্বরের মধ্যেই ফেরার কথা বলছেন শেখ হাসিনা"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-ex-pm-hasina-defers-planned-homecoming-local-media-and-party-leader-say",
+          "title": "Hasina defers planned 16 Dec homecoming, says couldn't get flight tickets",
+          "snippet": "Hasina defers planned 16 Dec homecoming, says couldn't get flight tickets"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/hasina-postpones-dec-16-return-to-bangladesh-over-ticket-woes-ndtv",
+          "title": "Hasina ‘postpones’ Dec 16 return to Bangladesh over ticket woes: NDTV",
+          "snippet": "Hasina ‘postpones’ Dec 16 return to Bangladesh over ticket woes: NDTV"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/politics/bnp/984877/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%AA-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E2%80%98%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%87",
+          "title": "দেশের ৪ বিভাগে বিজয় কনসার্ট করবে ‘সবার আগে বাংলাদেশ’ ফউন্ডেশন",
+          "snippet": "দেশের ৪ বিভাগে বিজয় কনসার্ট করবে ‘সবার আগে বাংলাদেশ’ ফউন্ডেশন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শেখ হাসিনা ১৬ ডিসেম্বরের পরিবর্তে ৩১ ডিসেম্বরের মধ্যে ফেরার কথা বলেছেন",
+        "title_en": "Sheikh Hasina defers 16 Dec return, plans to come by 31 Dec",
+        "summary_bn": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা ১৬ ডিসেম্বরের পরিবর্তে ৩১ ডিসেম্বরের মধ্যে বাংলাদেশে ফেরার কথা বলেছেন।",
+        "summary_en": "Ousted former prime minister Sheikh Hasina said she would return to Bangladesh by 31 December instead of 16 December.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T07:41:27+00:00",
+        "lead_bn": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা ১৬ ডিসেম্বরের পরিবর্তে ৩১ ডিসেম্বরের মধ্যে বাংলাদেশে ফেরার কথা বলেছেন।",
+        "lead_en": "Ousted former prime minister Sheikh Hasina said she would return to Bangladesh by 31 December instead of 16 December.",
+        "bullets_bn": [
+          "অফিশিয়াল ফেসবুক পাতায় শেয়ার করা একটি অডিও বার্তায় এই দাবি করা হয়েছে।",
+          "শেখ হাসিনা অডিওতে বলেছেন যে তিনি ১৬ তারিখের জন্য বিমানের টিকিট কিনতে গেলেও দেখেন ওই তারিখে বিমান নাই।",
+          "এর আগে বার্তা সংস্থা রয়টার্স জানায়, তিনি প্রয়োজনে মৃত্যুঝুঁকি নিয়ে স্থলপথে হলেও ভারত থেকে দেশে ফিরতে প্রস্তুত।"
+        ],
+        "bullets_en": [
+          "This claim was made in an audio message shared on the official Facebook page.",
+          "Sheikh Hasina said in the audio that she went to buy flight tickets for 16 date but found no flights on that date.",
+          "Earlier, Reuters reported that she was ready to return from India by land even risking death if necessary."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "২০২৪ সালের আগস্ট মাস থেকে ভারতে নির্বাসনে থাকা ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনা এর আগে লিখিত উত্তরে দাবি করেছিলেন যে তিনি স্থলপথ বা অন্য কোনো কার্যকর পথ ব্যবহারের সম্ভাবনা উড়িয়ে দিচ্ছেন না এবং পরিস্থিতির আলোকে পদক্ষেপ নেবেন। তবে সবশেষ অডিও বার্তায় তিনি বিমান না থাকার বিষয়টি উল্লেখ করেছেন।",
+        "details_en": "Ousted former prime minister Sheikh Hasina, who has been living in exile in India since August 2024, had previously stated in a written reply that she was not ruling out using land routes or other effective paths and would act based on the situation. However, in her latest audio message, she mentioned the unavailability of flights.",
+        "hook_bn": "৩১ ডিসেম্বরের মধ্যে দেশে ফিরবেন শেখ হাসিনা",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T08:02:19.143283+00:00"
+      }
+    },
+    {
+      "story_id": "4755f27d-e17b-5c44-aba1-5d0dea98e443",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2025-01-25%2Fem01sqeh%2FWhatsApp-Image-2025-01-25-at-3.28.01-PM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-03T06:35:12+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.508,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/education/examination/p975oc0ovv",
+          "title": "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তি পরীক্ষা: আসনপ্রতি পরীক্ষার্থী ৬৯, কোন ইউনিটে বেশি",
+          "snippet": "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তি পরীক্ষা: আসনপ্রতি পরীক্ষার্থী ৬৯, কোন ইউনিটে বেশি"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তি পরীক্ষায় আসনপ্রতি ৬৯ জন পরীক্ষার্থী প্রতিদ্বন্দ্বিতা করবেন।",
+        "title_en": "Sixty-nine candidates will compete per seat in Rajshahi University admission tests.",
+        "summary_bn": "রাজশাহী বিশ্ববিদ্যালয়ে ২০২৬-২৭ শিক্ষাবর্ষে স্নাতক প্রথম বর্ষের ভর্তি পরীক্ষার জন্য ২ লাখ ৭১ হাজার ৪৭৪টি আবেদন জমা পড়েছে।",
+        "summary_en": "A total of 2,71,474 applications have been submitted for undergraduate first-year admission tests at Rajshahi University for the 2026-27 academic year.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T06:35:12+00:00",
+        "lead_bn": "রাজশাহী বিশ্ববিদ্যালয়ে ২০২৬-২৭ শিক্ষাবর্ষে স্নাতক প্রথম বর্ষের ভর্তি পরীক্ষার জন্য ২ লাখ ৭১ হাজার ৪৭৪টি আবেদন জমা পড়েছে।",
+        "lead_en": "A total of 2,71,474 applications have been submitted for undergraduate first-year admission tests at Rajshahi University for the 2026-27 academic year.",
+        "bullets_bn": [
+          "বিশ্ববিদ্যালয়ের জনসংযোগ দপ্তরের প্রশাসক অধ্যাপক এস এম কামরুজ্জামান এসব তথ্য জানিয়েছেন।",
+          "কোটা বাদে মোট ৩ হাজার ৯৫৬টি আসনের বিপরীতে গড়ে ৬৯ জন পরীক্ষার্থী প্রতিদ্বন্দ্বিতা করবেন।",
+          "তিনটি ইউনিটের মধ্যে 'এ' ইউনিটে সবচেয়ে বেশি ১ লাখ ২২ হাজার ৯৫২টি আবেদন জমা পড়েছে।"
+        ],
+        "bullets_en": [
+          "Professor S M Kamruzzaman, administrator of the public relations office, provided this information.",
+          "An average of 69 candidates will compete against a total of 3,956 seats excluding quotas.",
+          "Among the three units, the 'A' unit received the highest number of 1,22,952 applications."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "তিনটি ইউনিটের মধ্যে 'বি' ইউনিটে ৩২ হাজার ১৬৬টি এবং 'সি' ইউনিটে ১ লাখ ১৬ হাজার ৩৫৬টি আবেদন জমা পড়েছে। আগামী ১২ ফেব্রুয়ারি 'বি' ইউনিটের, ১৩ ফেব্রুয়ারি 'সি' ইউনিটের এবং ২০ ফেব্রুয়ারি 'এ' ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত হবে। রাজশাহী, ঢাকা, চট্টগ্রাম, খুলনা, রংপুর, সিলেট, ময়মনসিংহ ও বরিশাল—এই আটটি আঞ্চলিক কেন্দ্রে ভর্তি পরীক্ষা অনুষ্ঠিত হবে। প্রতিটি ইউনিটে ১০০ নম্বরের এমসিকিউ পদ্ধতিতে পরীক্ষা নেওয়া হবে।",
+        "details_en": "Among the three units, 32,166 applications were submitted for the 'B' unit and 1,16,356 for the 'C' unit. The admission tests will be held on 12 February for the 'B' unit, 13 February for the 'C' unit, and 20 February for the 'A' unit. The tests will take place in eight regional centers: Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh, and Barishal. Each unit will hold a 100-mark MCQ test.",
+        "hook_bn": "রাজশাহী বিশ্ববিদ্যালয়ে আসনপ্রতি ৬৯ পরীক্ষার্থী",
+        "kicker_bn": "ভর্তি পরীক্ষা",
+        "share_value": true,
+        "question_bn": "রাজশাহী বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার এই আসন প্রতি প্রতিযোগিতাকে আপনি কীভাবে দেখছেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T08:02:19.143283+00:00"
+      }
+    },
+    {
+      "story_id": "bff6c0a1-a8a0-5a29-9d08-c3ceb5dae4f7",
+      "primary_category": "economy_business",
+      "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#G20Summit",
-        "#IMF",
-        "#WorldBank",
-        "#DonaldTrump"
+        "#DairyExports",
+        "#MeatExports",
+        "#LivestockServices"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/10/05/image-431372-1791180302.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_1ba1f94a61e93f9b5cd76e5d33c76b91.jpg",
       "image_caption": null,
-      "published_at": "2026-12-03T06:00:00+00:00",
+      "published_at": "2026-12-03T08:01:07.844182+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.4,
-      "rank_score": 6.6267,
+      "importance_score": 6.25,
+      "rank_score": 3.9037,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/usa/us-not-inviting-imf-world-bank-heads-g20-summit-bloomberg-news-reports-1621841",
-          "title": "US is not inviting IMF, World Bank heads to G20 summit: Bloomberg",
-          "snippet": "US is not inviting IMF, World Bank heads to G20 summit: Bloomberg"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/bangladeshs-dairy-meat-egg-exports-surge-217pc-in-six-months",
+          "title": "Dairy, meat and egg exports surge 217pc",
+          "snippet": "Dairy, meat and egg exports surge 217pc"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/milk-meat-egg-export-increases-217-percent/",
+          "title": "ছয় মাসে দুধ-মাংস-ডিম রপ্তানি বেড়েছে ২১৭ শতাংশ",
+          "snippet": "ছয় মাসে দুধ-মাংস-ডিম রপ্তানি বেড়েছে ২১৭ শতাংশ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জি২০ সম্মেলনে আইএমএফ ও বিশ্বব্যাংকের প্রধানদের আমন্ত্রণ জানাচ্ছে না যুক্তরাষ্ট্র",
-        "title_en": "US is not inviting IMF and World Bank heads to G20 summit",
-        "summary_bn": "যুক্তরাষ্ট্র সাউথ ফ্লোরিডায় অনুষ্ঠিত হতে যাওয়া আসন্ন জি২০ সম্মেলনে আন্তর্জাতিক মুদ্রা তহবিল ও বিশ্বব্যাংকের প্রধানদের আমন্ত্রণ জানাচ্ছে না।",
-        "summary_en": "The US is not inviting the heads of the International Monetary Fund and World Bank to an upcoming G20 summit in South Florida.",
+        "title_bn": "দুধ, মাংস ও ডিমের রপ্তানি আয় ২১৭ শতাংশ বেড়েছে",
+        "title_en": "Dairy, meat and egg export earnings surge 217 percent",
+        "summary_bn": "মার্চ-আগস্ট ২০২৬ সময়ে বাংলাদেশের দুধ, মাংস ও ডিমের রপ্তানি আয় ২১৭.২০ শতাংশ বেড়ে ১০.৪৬ মিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "summary_en": "Bangladesh saw export earnings from dairy, meat and egg products surge 217.20 per cent to $10.46 million in March-August 2026.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-03T08:01:07.844182+00:00",
+        "lead_bn": "মার্চ-আগস্ট ২০২৬ সময়ে বাংলাদেশের দুধ, মাংস ও ডিমের রপ্তানি আয় ২১৭.২০ শতাংশ বেড়ে ১০.৪৬ মিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "lead_en": "Bangladesh saw export earnings from dairy, meat and egg products surge 217.20 per cent to $10.46 million in March-August 2026.",
+        "bullets_bn": [
+          "প্রাণিসম্পদ অধিদপ্তর জানিয়েছে, আগের ছয় মাসে এই খাতের রপ্তানি আয় ছিল ৩.২৯ মিলিয়ন ডলার।",
+          "অধিদপ্তরের তথ্য অনুযায়ী, কেবল আগস্ট মাসেই আগের ছয় মাসের মোট আয়ের চেয়ে বেশি রপ্তানি আয় হয়েছে।",
+          "সরকার দেশের অভ্যন্তরীণ চাহিদা মিটিয়ে উদ্বৃত্ত উৎপাদন বিদেশে রপ্তানির নীতিগত লক্ষ্য নির্ধারণ করেছে।"
+        ],
+        "bullets_en": [
+          "The Department of Livestock Services reported that export earnings were $3.29 million in the previous six-month period.",
+          "Data shows August alone generated more export earnings than the entire preceding six-month period.",
+          "The government has set a policy objective of meeting domestic demand and exporting surplus production."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রাণিসম্পদ অধিদপ্তরের তথ্য অনুযায়ী, সেপ্টেম্বর ২০২৫ থেকে ফেব্রুয়ারি ২০২৬ পর্যন্ত ছয় মাসে মোট রপ্তানি আয় ছিল ৩,২৯৮,৬৬২ ডলার। পরবর্তী ছয় মাসের মার্চ থেকে আগস্ট সময়ে আয় উল্লেখযোগ্যভাবে বৃদ্ধি পায়, যার মধ্যে জুলাই ও আগস্ট মাসে বড় অংশের রপ্তানি আয় আসে। উৎপাদন মান বাড়াতে এবং রপ্তানি সক্ষমতা জোরদার করতে প্রাণিসম্পদ অধিদপ্তর কাজ করে যাচ্ছে।",
+        "details_en": "According to DLS data, export earnings stood at $3,298,662 in the September 2025–February 2026 period. Earnings rose significantly in the following six months, with July and August accounting for a substantial share. The Department of Livestock Services has been working to raise production standards and strengthen export capacity.",
+        "hook_bn": "ডিম ও মাংস রপ্তানি আয় বেড়েছে ২১৭ শতাংশ",
+        "kicker_bn": "রপ্তানি বৃদ্ধি",
+        "share_value": false,
+        "question_bn": "প্রাণিসম্পদ খাতের এই রপ্তানি বৃদ্ধিতে আপনার এলাকায় উৎপাদনে কোনো প্রভাব পড়েছে কি?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-03T08:02:19.143283+00:00"
+      }
+    },
+    {
+      "story_id": "eb1678d4-ae04-5eb7-8e1d-69a9940446b3",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Malaysia",
+        "#Bangladesh",
+        "#DatukSeriRRamanan"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1549154425-7b519f2b92d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bWFsYXlzaWElMjBkaXNtaXNzZXMlMjBjbGFpbSUyMHdvcmtlcnMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NjI4NDkyNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-03T07:58:54+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.8953,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426494/malaysia-dismisses-claim-10-000-bangladeshis-to",
+          "title": "Malaysia dismisses claim 10,000 Bangladeshis to enter under zero-cost scheme",
+          "snippet": "Malaysia dismisses claim 10,000 Bangladeshis to enter under zero-cost scheme"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824257/%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%96%E0%A6%B0%E0%A6%9A%E0%A7%87-%E0%A7%A7%E0%A7%A6-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-%E0%A6%A8%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%96%E0%A6%AC%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A6%9A",
+          "title": "বিনা খরচে ১০ হাজার বাংলাদেশি কর্মী নেওয়ার খবর নাকচ করল মালয়েশিয়া",
+          "snippet": "বিনা খরচে ১০ হাজার বাংলাদেশি কর্মী নেওয়ার খবর নাকচ করল মালয়েশিয়া"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "১০ হাজার বাংলাদেশি কর্মী নেওয়ার খবর নাকচ করল মালয়েশিয়া",
+        "title_en": "Malaysia dismisses claim of 10,000 workers entering under zero-cost scheme",
+        "summary_bn": "বিনা খরচে মালয়েসীমায় ১০ হাজার বাংলাদেশি কর্মী পাঠানোর খবর সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়ার পর তা সরাসরি নাকচ করেছে দেশটির সরকার।",
+        "summary_en": "The Malaysian government has directly rejected social media claims that 10,000 Bangladeshi workers will be sent to Malaysia under a zero-cost scheme.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "economy_business"
+          "economy_business",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-03T06:00:00+00:00",
-        "lead_bn": "যুক্তরাষ্ট্র সাউথ ফ্লোরিডায় অনুষ্ঠিত হতে যাওয়া আসন্ন জি২০ সম্মেলনে আন্তর্জাতিক মুদ্রা তহবিল ও বিশ্বব্যাংকের প্রধানদের আমন্ত্রণ জানাচ্ছে না।",
-        "lead_en": "The US is not inviting the heads of the International Monetary Fund and World Bank to an upcoming G20 summit in South Florida.",
+        "published_at": "2026-12-03T07:58:54+00:00",
+        "lead_bn": "বিনা খরচে মালয়েসীমায় ১০ হাজার বাংলাদেশি কর্মী পাঠানোর খবর সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়ার পর তা সরাসরি নাকচ করেছে দেশটির সরকার।",
+        "lead_en": "The Malaysian government has directly rejected social media claims that 10,000 Bangladeshi workers will be sent to Malaysia under a zero-cost scheme.",
         "bullets_bn": [
-          "ব্লুমবার্গ নিউজের প্রতিবেদনে বিষয়টি জানানো হয়েছে এবং এই তথ্যের সাথে পরিচিত ব্যক্তিদের উদ্ধৃতি দেওয়া হয়েছে।",
-          "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প মিয়ামিতে ১৪-১৫ ডিসেম্বর এই শীর্ষ সম্মেলন আয়োজন করবেন।",
-          "রয়টার্স এই প্রতিবেদনটি তাৎক্ষণিকভাবে যাচাই করতে পারেনি এবং আইএমএফ, বিশ্বব্যাংক ও হোয়াইট হাউস কোনো মন্তব্য করেনি।"
+          "মালয়েশিয়ার মানবসম্পদমন্ত্রী দাতুক সেরি আর রামানান এ তথ্য সম্পূর্ণ ভুল ও ভিত্তিহীন বলে জানিয়েছেন।",
+          "বিদেশি কর্মী নিয়োগের জন্য আট লাখের বেশি আবেদন জমা পড়েছে বলে জানানো হয়েছে।",
+          "কঠোর যাচাই-বাছাই ছাড়া কোনো আবেদন অনুমোদন দেওয়া হয় না বলে স্পষ্ট করেছে দেশটির সরকার।"
         ],
         "bullets_en": [
-          "Bloomberg News reported the matter citing people familiar with the matter.",
-          "President Donald Trump will host the summit in Miami on December 14-15.",
-          "Reuters could not immediately verify the report and the IMF, World Bank and White House did not respond."
+          "Human Resources Minister Datuk Seri R Ramanan stated that the claims were entirely inaccurate.",
+          "More than 800,000 applications have been submitted for foreign worker recruitment.",
+          "The government clarified that no application is approved without strict screening."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এর আগে অক্টোবরে ব্যাংককে আইএমএফ ও বিশ্বব্যাংকের বার্ষিক বৈঠক এড়িয়ে যান মার্কিন ট্রেজারি সেক্রেটারি স্কট বেসেন্ট। ট্রাম্প প্রশাসন আইএমএফ ও বিশ্বব্যাংককে সামষ্টিক অর্থনৈতিক স্থিতিশীলতা ও উন্নয়নের মূল মিশনে ফিরে আসার আহ্বান জানিয়েছে। প্রশাসনের যুক্তি, প্রতিষ্ঠানগুলো জলবায়ু পরিবর্তনের মতো প্রকল্পে বেশি জড়িয়ে পড়েছে যা তাদের কার্যকারিতা কমিয়েছে। যুক্তরাষ্ট্র বর্তমানে ১৯টি সদস্য দেশ, ইউরোপীয় ইউনিয়ন এবং আফ্রিকান ইউনিয়ন নিয়ে গঠিত জি২০-এর বর্তমান চেয়ার।",
-        "details_en": "In October, US Treasury Secretary Scott Bessent skipped the annual meetings of the IMF and World Bank in Bangkok due to domestic engagements. The Trump administration has called on the IMF and World Bank to refocus on macroeconomic stability and development, arguing that climate change projects reduced their effectiveness. The US is the current chair of the G20 comprising 19 member countries, the European Union and the African Union.",
-        "hook_bn": "ফ্লোরিডায় জি২০ সম্মেলনে বাদ আইএমএফ প্রধান",
-        "kicker_bn": "জি২০ সম্মেলন",
+        "details_bn": "বিনা খরচে মালয়েশিয়ায় ১০ হাজার বাংলাদেশি কর্মী পাঠানোর যে খবর সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছিল, মালয়েশীয় সংবাদমাধ্যম সূত্রে তা সম্পূর্ণ ভুল ও ভিত্তিহীন বলে জানানো হয়েছে। বিদেশি কর্মী নিয়োগের ক্ষেত্রে আট লাখের বেশি আবেদন জমা পড়ার পরও কড়াকড়ি বজায় রাখা হয়।",
+        "details_en": "Following the spread of social media claims regarding the entry of 10,000 Bangladeshi workers under a zero-cost scheme, Malaysian media reported that the claims were entirely inaccurate. Over 800,000 applications have been submitted for foreign worker recruitment, with stringent screening maintained.",
+        "hook_bn": "সম্পূর্ণ ভুল ও ভিত্তিহীন খবর",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T07:09:01.828931+00:00"
+        "checked_at": "2026-12-03T08:02:19.143283+00:00"
       }
     },
     {
-      "story_id": "ea356c7f-6c87-5dbf-b10f-1c9ae3359301",
+      "story_id": "6ace660b-3d79-5c37-a97d-ef7fd7b3e7d7",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
@@ -78,28 +319,34 @@
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#GrameenBank",
+        "#Gopalganj"
       ],
-      "image_url": "https://images.unsplash.com/photo-1697650230856-e5b0f9949feb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8d3JpdCUyMHBldGl0aW9uJTIwZmlsZWQlMjBoaWdoJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk2MjgxNzI0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1692599338360-2ed390c060d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk2Mjg0OTM5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-03T06:26:17+00:00",
+      "published_at": "2026-12-03T07:14:16+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.6,
-      "rank_score": 4.1958,
+      "importance_score": 6.25,
+      "rank_score": 3.7315,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/824243/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE-%E0%A7%A8%E0%A7%AA-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87",
-          "title": "গোপালগঞ্জে মোবাইল ব্যাংকিং সেবা ২৪ ঘণ্টার মধ্যে সচলের নির্দেশনা চেয়ে হাইকোর্টে রিট",
-          "snippet": "গোপালগঞ্জে মোবাইল ব্যাংকিং সেবা ২৪ ঘণ্টার মধ্যে সচলের নির্দেশনা চেয়ে হাইকোর্টে রিট"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426489/grameen-bank-office-vandalized-in-gopalganj",
+          "title": "Grameen Bank office vandalized in Gopalganj",
+          "snippet": "Grameen Bank office vandalized in Gopalganj"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1186431",
+          "title": "ব্রাহ্মণবাড়িয়ায় গ্রামীণ ব্যাংকের ফটকে অগ্নিসংযোগ",
+          "snippet": "ব্রাহ্মণবাড়িয়ায় গ্রামীণ ব্যাংকের ফটকে অগ্নিসংযোগ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গোপালগঞ্জে মোবাইল ব্যাংকিং সেবা চালুর দাবিতে হাইকোর্টে রিট",
-        "title_en": "Writ petition filed in High Court to restore mobile banking in Gopalganj",
-        "summary_bn": "গোপালগঞ্জ জেলায় মোবাইল ব্যাংকিং সেবা স্থগিত ও বন্ধ করার বৈধতা চ্যালেঞ্জ করে হাইকোর্টে রিট দায়ের করা হয়েছে।",
-        "summary_en": "A writ petition has been filed in the High Court challenging the suspension of mobile banking services in Gopalganj district.",
+        "title_bn": "গোপালগঞ্জ ও ব্রাহ্মণবাড়িয়ায় গ্রামীণ ব্যাংকের কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগ",
+        "title_en": "Grameen Bank offices vandalized and set on fire in Gopalganj and Brahmanbaria",
+        "summary_bn": "গোপালগঞ্জের কাশিয়ানী উপজেলায় এবং ব্রাহ্মণবাড়িয়ার নাসিরনগরে গ্রামীণ ব্যাংকের কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে।",
+        "summary_en": "Grameen Bank branch offices were vandalized and set on fire in Kashiani upazila of Gopalganj and Nasirnagar upazila of Brahmanbaria.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -107,229 +354,35 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-03T06:26:17+00:00",
-        "lead_bn": "গোপালগঞ্জ জেলায় মোবাইল ব্যাংকিং সেবা স্থগিত ও বন্ধ করার বৈধতা চ্যালেঞ্জ করে হাইকোর্টে রিট দায়ের করা হয়েছে।",
-        "lead_en": "A writ petition has been filed in the High Court challenging the suspension of mobile banking services in Gopalganj district.",
+        "published_at": "2026-12-03T07:14:16+00:00",
+        "lead_bn": "গোপালগঞ্জের কাশিয়ানী উপজেলায় এবং ব্রাহ্মণবাড়িয়ার নাসিরনগরে গ্রামীণ ব্যাংকের কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে।",
+        "lead_en": "Grameen Bank branch offices were vandalized and set on fire in Kashiani upazila of Gopalganj and Nasirnagar upazila of Brahmanbaria.",
         "bullets_bn": [
-          "রিটে ২৪ ঘণ্টার মধ্যে সাধারণ গ্রাহকদের বন্ধ থাকা হিসাব ও লেনদেন পূর্ণাঙ্গভাবে সচল করার নির্দেশনা চাওয়া হয়েছে।",
-          "কোনো ধরনের পূর্ব ঘোষণা বা আইনি ব্যাখ্যা ছাড়াই ১০ লাখেরও বেশি নাগরিকের মোবাইল ব্যাংকিং সেবা স্থগিত করা হয়েছে।",
-          "সুপ্রিম কোর্টের হাইকোর্ট বিভাগের সংশ্লিষ্ট শাখায় এই রিট দায়ের করা হয়।"
+          "গোপালগঞ্জের কাশিয়ানীর রাজপাট বাজার শাখায় আসবাবপত্র ভাঙচুর করা হয় এবং গুরুত্বপূর্ণ নথিপত্র বাইরে এনে আগুন দেওয়া হয়।",
+          "স্থানীয় সূত্র জানায়, গোপালগঞ্জের ওই ঘটনায় নিষিদ্ধ ঘোষিত আওয়ামী লীগ ও এর সহযোগী সংগঠনের ৭০-৮০ জন নেতাকর্মী অংশ নেন।",
+          "ব্রাহ্মণবাড়িয়ার নাসিরনগরে গ্রামীণ ব্যাংকের কার্যালয়ের ফটকে অগ্নিসংযোগ করা হয়।"
         ],
         "bullets_en": [
-          "The writ seeks directives to fully restore suspended accounts and transactions of general customers within twenty four hours.",
-          "Mobile banking services of more than ten lakh citizens were suspended without any prior announcement or legal explanation.",
-          "The writ was filed in the relevant branch of the High Court division of the Supreme Court on Thursday."
+          "Furniture was damaged and important documents were taken outside and set on fire at the Rajpat Bazar branch in Kashiani, Gopalganj.",
+          "According to local sources, 70-80 leaders and activists of the banned Awami League and its affiliated organisations were involved in the Gopalganj incident.",
+          "The gate of the Grameen Bank office was set on fire in Nasirnagar, Brahmanbaria."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গোপালগঞ্জ জেলায় কোনো ধরনের পূর্ব ঘোষণা বা আইনি ব্যাখ্যা ছাড়াই ১০ লাখেরও বেশি নাগরিকের মোবাইল ব্যাংকিং সেবা গণহারে স্থগিত ও বন্ধ করে দেওয়ার ঘটনা ঘটে। এর বৈধতা চ্যালেঞ্জ করে এবং ২৪ ঘণ্টার মধ্যে সেবা সচলের নির্দেশনা চেয়ে হাইকোর্টের সংশ্লিষ্ট শাখায় রিটটি দায়ের করা হয়।",
-        "details_en": "Mobile banking services for more than ten lakh citizens in Gopalganj district were suspended en masse without any prior announcement or legal explanation. Challenging its legality, the writ was filed in the relevant branch of the High Court seeking directives to restore the services within twenty four hours.",
-        "hook_bn": "গোপালগঞ্জে বন্ধ মোবাইল ব্যাংকিং চালুর রিট",
-        "kicker_bn": "হাইকোর্ট",
-        "share_value": false,
-        "question_bn": null
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-03T07:09:01.828931+00:00"
-      }
-    },
-    {
-      "story_id": "43558613-aaf3-589b-872e-b5250278c08e",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/03/og_1796280542_6b1110de42eda.jpeg",
-      "image_caption": null,
-      "published_at": "2026-12-03T06:49:02+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 4.8,
-      "rank_score": 2.2684,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1186415",
-          "title": "যুক্তরাষ্ট্রের হামলার জবাব ‘ব্যাপকভাবে’ দেওয়া হবে, হুঁশিয়ারি ইরানের",
-          "snippet": "যুক্তরাষ্ট্রের হামলার জবাব ‘ব্যাপকভাবে’ দেওয়া হবে, হুঁশিয়ারি ইরানের"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের যেকোনো সামরিক হামলার কঠোর জবাব দেওয়ার হুঁশিয়ারি ইরানের",
-        "title_en": "Iran warns of a comprehensive response to US military attacks",
-        "summary_bn": "ইরানের ওপর যুক্তরাষ্ট্রের যেকোনো সামরিক হামলার তাৎক্ষণিক, ব্যাপক ও কার্যকর জবাব দেওয়া হবে বলে হুঁশিয়ারি দিয়েছেন দেশটির সেনাবাহিনীর মুখপাত্র মোহাম্মদ আকরামিনিয়া।",
-        "summary_en": "Iran military spokesperson Mohammad Akraminia warned that any US military attack on Iran will receive an immediate, comprehensive and effective response.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-03T06:49:02+00:00",
-        "lead_bn": "ইরানের ওপর যুক্তরাষ্ট্রের যেকোনো সামরিক হামলার তাৎক্ষণিক, ব্যাপক ও কার্যকর জবাব দেওয়া হবে বলে হুঁশিয়ারি দিয়েছেন দেশটির সেনাবাহিনীর মুখপাত্র মোহাম্মদ আকরামিনিয়া।",
-        "lead_en": "Iran military spokesperson Mohammad Akraminia warned that any US military attack on Iran will receive an immediate, comprehensive and effective response.",
-        "bullets_bn": [
-          "ইরানের সামরিক বাহিনী যেকোনো সামরিক পদক্ষেপ মোকাবিলায় প্রস্তুত রয়েছে বলে জানিয়েছেন মোহাম্মদ আকরামিনিয়া।",
-          "ইরানের জ্বালানি অবকাঠামোতে হামলা হলে মধ্যপ্রাচ্যজুড়ে পাল্টা হামলা চালানোর হুঁশিয়ারি দিয়েছেন এক জ্যেষ্ঠ সামরিক কর্মকর্তা।",
-          "তেল শোধনাগারে হামলা হলে ওই অঞ্চলের তেল টার্মিনালগুলো ধ্বংস করে দেওয়া হবে বলে জানিয়েছেন মেজর জেনারেল আবদুল্লাহি।"
-        ],
-        "bullets_en": [
-          "Mohammad Akraminia stated that the Iranian military is prepared to counter any military action.",
-          "A senior military official warned of retaliatory attacks across the Middle East if Iran energy infrastructure is attacked.",
-          "Major General Abdullahi stated that if Iran oil refineries are attacked, the region's oil terminals will be destroyed."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ইরানি রাষ্ট্রীয় সংবাদ সংস্থা ইরনার বরাته দিয়ে জানানো হয়েছে, শত্রুপক্ষের সম্ভাব্য আগ্রাসনের বিষয়ে এই সতর্কবার্তা দেওয়া হয়েছে। এছাড়া ফার্স বার্তা সংস্থার প্রতিবেদনে বলা হয়েছে, সেনাবাহিনীর আকাশ প্রতিরক্ষাব্যবস্থা পরিদর্শনের সময় মেজর জেনারেল আবদুল্লাহি বলেন যে জ্বালানি অবকাঠামোতে হামলা হলে পুরো অঞ্চলের সব অবকাঠামো ধ্বংস করে দেওয়া হবে এবং এতে হরমুজ প্রণালি বন্ধ করার প্রয়োজন হবে না।",
-        "details_en": "Citing Iranian state news agency IRNA, it was reported that this warning was given regarding potential enemy aggression. Additionally, Fars news agency reported that during an inspection of the air defense system, Major General Abdullahi stated that an attack on energy infrastructure will destroy all infrastructure in the entire region, and closing the Strait of Hormuz will not be necessary.",
-        "hook_bn": "শত্রুপক্ষের আগ্রাসনের ব্যাপক জবাব দেওয়া হবে",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-03T07:09:01.828931+00:00"
-      }
-    },
-    {
-      "story_id": "f875a6d7-a853-5b86-b055-85cdc9cbf030",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1708502785318-36ba742baf7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8eW91dGglMjBzZWxmJTIwbWFkZSUyMGFpcnBsYW5lJTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTYyODE3Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-03T06:43:56+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 4.8,
-      "rank_score": 2.2573,
-      "sources": [
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/824245/%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A7%88%E0%A6%B0%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%AC%E0%A7%88%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%9F%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4",
-          "title": "নিজের তৈরি বিমান বৈদ্যুতিক তারে আটকে বিধ্বস্ত, প্রাণে বাঁচলেন ফরিদপুরের যুবক",
-          "snippet": "নিজের তৈরি বিমান বৈদ্যুতিক তারে আটকে বিধ্বস্ত, প্রাণে বাঁচলেন ফরিদপুরের যুবক"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ফরিদপুরে যুবকের তৈরি বিমান বৈদ্যুতিক তারে আটকে বিধ্বস্ত",
-        "title_en": "Youth's self-made airplane crashes after getting stuck in electric wires in Faridpur",
-        "summary_bn": "ফরিদপুরের সদরপুর উপজেলার তরুণ উদ্ভাবক মারুফ মোল্যা নিজ হাতে তৈরি বিমান ওড়াতে গিয়ে অবতরণের সময় দুর্ঘটনার মুখে পড়ে প্রাণে বেঁচে গেছেন।",
-        "summary_en": "Young innovator Maruf Mollah of Sadarpur upazila in Faridpur narrowly escaped death after his self-made airplane met an accident during landing.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-03T06:43:56+00:00",
-        "lead_bn": "ফরিদপুরের সদরপুর উপজেলার তরুণ উদ্ভাবক মারুফ মোল্যা নিজ হাতে তৈরি বিমান ওড়াতে গিয়ে অবতরণের সময় দুর্ঘটনার মুখে পড়ে প্রাণে বেঁচে গেছেন।",
-        "lead_en": "Young innovator Maruf Mollah of Sadarpur upazila in Faridpur narrowly escaped death after his self-made airplane met an accident during landing.",
-        "bullets_bn": [
-          "অবতরণের সময় বিমানটি ৬ হাজার ৩৫০ ভোল্টের বিদ্যুৎ লাইনের তারে আটকে যায়।",
-          "বিমানের সঙ্গে সিটবেল্টের ফিতায় ঝুলে থাকেন ২৫ বছর বয়সী মারুফ।",
-          "স্থানীয় লোকজনের সহায়তায় মারুফ অক্ষত অবস্থায় নিচে নেমে আসেন।"
-        ],
-        "bullets_en": [
-          "During landing, the airplane got stuck in a 6,350-volt electric power line.",
-          "The 25-year-old Maruf remained hanging from the seatbelt strap attached to the plane.",
-          "Maruf managed to come down unharmed with the assistance of local people."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মারুফ মোল্যা তার দীর্ঘদিনের পরিশ্রম ও জমানো টাকায় নিজ হাতে বিমানটি তৈরি করেছিলেন। ওড়ানোর সময় দুর্ঘটনায় তার এই বিমানটি পুরোপুরি অকেজো হয়ে গেছে।",
-        "details_en": "Maruf Mollah built the airplane with his long-term hard work and saved money. The airplane built by him has been completely rendered unusable due to the accident during flight.",
-        "hook_bn": "ফরিদপুরে বিদ্যুৎ তারে আটকে গেল যুবকের বিমান",
+        "details_bn": "ঘটনাটি ঘটেছে গোপালগঞ্জের কাশিয়ানী উপজেলার রাজপাট বাজার শাখায় এবং ব্রাহ্মণবাড়িয়ার নাসিরনগরে। গোপালগঞ্জের ঘটনায় নিষিদ্ধ ঘোষিত রাজনৈতিক দলের নেতাকর্মীদের অংশগ্রহণের কথা স্থানীয় সূত্রে জানা গেছে।",
+        "details_en": "The incidents took place at the Rajpat Bazar branch in Kashiani upazila of Gopalganj and in Nasirnagar of Brahmanbaria. Local sources reported the involvement of activists from a banned political organisation in the Gopalganj incident.",
+        "hook_bn": "গ্রামীণ ব্যাংকের কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগ",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-03T07:09:01.828931+00:00"
-      }
-    },
-    {
-      "story_id": "a4a0d86a-7321-5d69-9b83-fb9aaf672e5b",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Savar",
-        "#GasExplosion",
-        "#DhakaBurnInstitute"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/28/fire_1.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-03T06:40:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 3.0,
-      "rank_score": 0.8784,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/3-family-burnt-savar-gas-explosion-1621906",
-          "title": "3 of a family burnt in Savar gas explosion",
-          "snippet": "3 of a family burnt in Savar gas explosion"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426487/3-of-a-family-burnt-in-savar-gas-leak-fire",
-          "title": "3 of a family burnt in Savar gas leak fire",
-          "snippet": "3 of a family burnt in Savar gas leak fire"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সাভারে গ্যাস বিস্ফোরণে এক পরিবারের তিনজন দগ্ধ",
-        "title_en": "Three of a family burnt in Savar gas explosion",
-        "summary_bn": "সাভারে গ্যাস লিকেজ থেকে হওয়া বিস্ফোরণে একই পরিবারের তিনজন দগ্ধ হয়ে ঢাকার জাতীয় বার্ন ও প্লাস্টিক সার্জারি ইনস্টিটিউটে চিকিৎসাধীন রয়েছেন।",
-        "summary_en": "Three members of a family sustained burn injuries in a gas leak-induced explosion in Savar and are receiving treatment in Dhaka.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-03T06:40:00+00:00",
-        "lead_bn": "সাভারে গ্যাস লিকেজ থেকে হওয়া বিস্ফোরণে একই পরিবারের তিনজন দগ্ধ হয়ে ঢাকার জাতীয় বার্ন ও প্লাস্টিক সার্জারি ইনস্টিটিউটে চিকিৎসাধীন রয়েছেন।",
-        "lead_en": "Three members of a family sustained burn injuries in a gas leak-induced explosion in Savar and are receiving treatment in Dhaka.",
-        "bullets_bn": [
-          "ঘটনাটি ঘটেছে ৩ ডিসেম্বর সকাল সাতটায় সাভারের তারাপুর মসজিদের পূর্ব পাশের একটি টিনশেড বাড়িতে।",
-          "দগ্ধ ব্যক্তিরা হলেন কাকলি আক্তার, তাঁর স্বামী জসিম দেওয়ান এবং তাদের তেরো বছর বয়সী ছেলে কাওসার দেওয়ান।",
-          "রান্নাঘরে জমে থাকা গ্যাস থেকে এই বিস্ফোরণ ঘটেছে বলে পরিবারটি সন্দেহ করছে।"
-        ],
-        "bullets_en": [
-          "The explosion occurred at around 7am on 3 December at a tin-shed house east of Tarapur Mosque in Savar.",
-          "The injured are Kakoli Akter, her husband Jasim Dewan, and their 13-year-old son Kawsar Dewan.",
-          "The family suspected that accumulated gas in the kitchen had caused the explosion."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সাভারের তারাপুর এলাকার ওই ভাড়া বাসায় পরিবারের সবাই ঘুমাচ্ছিলেন। সকালে কাকলি আক্তার রান্নাঘরে গিয়ে চুলা জ্বালাতে গেলে বিস্ফোরণ ঘটে এবং তাঁর শরীরে আগুন ধরে যায়। স্বামী ও ছেলে আগুন নেভাতে গেলে তাদের হাতও দগ্ধ হয়। জসিমের মামা মতিন শেখ জানান, তাদের বাড়ি মুন্গঞ্জ সদরে। কাকলি গৃহিণী এবং জসিম পাইকারি সবজি বাজারে কাজ করেন।",
-        "details_en": "Family members were asleep in the rented house in Tarapur when Kakoli went to the kitchen in the morning. As she tried to light the stove, an explosion occurred and her body caught fire, while her husband and son sustained burns to their hands trying to put out the flames. Matin Sheikh, Jasim's maternal uncle, said the family originally hailed from Sadar upazila of Munshiganj, where Kakoli is a homemaker and Jasim works at a wholesale vegetable market.",
-        "hook_bn": "সাভারে গ্যাস বিস্ফোরণে দগ্ধ একই পরিবারের তিনজন",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-03T07:09:01.828931+00:00"
+        "checked_at": "2026-12-03T08:02:19.143283+00:00"
       }
     }
   ]
