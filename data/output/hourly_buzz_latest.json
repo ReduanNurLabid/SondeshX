@@ -1,89 +1,238 @@
 {
-  "updated_at": "2026-12-04T07:00:47.294839",
+  "updated_at": "2026-12-04T08:00:47.576719",
   "total_stories": 6,
   "stories": [
     {
-      "story_id": "30033985-ecfe-5cbe-8bbb-be8a3c3db079",
-      "primary_category": "economy_business",
+      "story_id": "c0d354f5-f4bb-5560-a689-d7d621c7c6b4",
+      "primary_category": "governance_law",
       "interest_categories": [
+        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#VegetablePrices",
-        "#DhakaMarkets",
-        "#WinterVegetables"
+        "#Bandarban",
+        "#BGB",
+        "#KNF",
+        "#ISPR"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2021/03/09/vegetable.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184374/uj.jpg",
       "image_caption": null,
-      "published_at": "2026-12-04T06:10:00+00:00",
+      "published_at": "2026-12-04T08:01:05.890662+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.25,
-      "rank_score": 6.4781,
+      "importance_score": 8.5,
+      "rank_score": 7.2205,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/winter-vegetables-arrive-markets-prices-remain-high-1622896",
-          "title": "Winter vegetables arrive in markets, but prices remain high",
-          "snippet": "Winter vegetables arrive in markets, but prices remain high"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/financial-development/post-1229212/",
-          "title": "সবজি কিনতেই পকেট ফাঁকা, চাপে নিম্ন ও মধ্যবিত্ত পরিবার",
-          "snippet": "সবজি কিনতেই পকেট ফাঁকা, চাপে নিম্ন ও মধ্যবিত্ত পরিবার"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/business/985087/%E0%A6%B8%E0%A6%AC%E0%A6%9C%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%9B-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%B6%E0%A7%80%E0%A6%B2",
-          "title": "বেগুনের কেজি ১২০, কমার সময়ে সবজির দাম কেন বাড়ছে?",
-          "snippet": "বেগুনের কেজি ১২০, কমার সময়ে সবজির দাম কেন বাড়ছে?"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/three-of-four-missing-bgb-members-found-dead-after-knf-clash",
+          "title": "Three of four missing BGB members found dead after KNF clash",
+          "snippet": "Three of four missing BGB members found dead after KNF clash"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শীতের সবজি বাজারে এলেও দাম চড়া",
-        "title_en": "Winter vegetables arrive in markets but prices remain high",
-        "summary_bn": "শীতের নতুন সবজি বাজারে আসার পরও ঢাকার বাজারে অধিকাংশ সবজির দাম চড়া রয়েছে এবং বেশিরভাগ সবজি কেজিতে ৮০ টাকার বেশি দামে বিক্রি হচ্ছে।",
-        "summary_en": "Vegetable prices remain high in Dhaka markets despite the arrival of seasonal winter produce, with most varieties selling for more than Tk80 per kg.",
+        "title_bn": "বান্দরবানে কেএনএফের সাথে সংঘর্ষের পর তিন বিজিবি সদস্যের মৃতদেহ উদ্ধার",
+        "title_en": "Three of four missing BGB members found dead after KNF clash",
+        "summary_bn": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে কেএনএফের সাথে বন্দুকযুদ্ধের পর নিখোঁজ থাকা চার বিজিবি সদস্যের মধ্যে তিনজনের মৃতদেহ উদ্ধার করা হয়েছে।",
+        "summary_en": "The bodies of three out of four Border Guard Bangladesh personnel who went missing after a gunfight with the Kuki-Chin National Front at Bandarban's Hatichhara Para border have been recovered.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-04T06:10:00+00:00",
-        "lead_bn": "শীতের নতুন সবজি বাজারে আসার পরও ঢাকার বাজারে অধিকাংশ সবজির দাম চড়া রয়েছে এবং বেশিরভাগ সবজি কেজিতে ৮০ টাকার বেশি দামে বিক্রি হচ্ছে।",
-        "lead_en": "Vegetable prices remain high in Dhaka markets despite the arrival of seasonal winter produce, with most varieties selling for more than Tk80 per kg.",
+        "published_at": "2026-12-04T08:01:05.890662+00:00",
+        "lead_bn": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে কেএনএফের সাথে বন্দুকযুদ্ধের পর নিখোঁজ থাকা চার বিজিবি সদস্যের মধ্যে তিনজনের মৃতদেহ উদ্ধার করা হয়েছে।",
+        "lead_en": "The bodies of three out of four Border Guard Bangladesh personnel who went missing after a gunfight with the Kuki-Chin National Front at Bandarban's Hatichhara Para border have been recovered.",
         "bullets_bn": [
-          "শিম ১০ থেকে ১৪০ টাকা কেজি এবং ফুলকপি ও বাঁধাকপি ৫০ থেকে ৬০ টাকায় বিক্রি হচ্ছে।",
-          "বেগুন ৭০ থেকে ১২০ টাকা এবং করলা ১০০ থেকে ১২০ টাকা কেজি দরে বিক্রি হচ্ছে।",
-          "উৎপাদন এলাকা থেকে ঢাকায় সবজি পরিবহনে বিঘ্ন, বৃষ্টির প্রভাব ও সরবরাহ সংকটের কারণে দাম বাড়ছে।"
+          "বিজিবি সদর দপ্তর মৃতদেহ উদ্ধারের বিষয়টি নিশ্চিত করেছে।",
+          "আইএসপিআর জানায়, সংঘর্ষে একজন সেনা সদস্য নিহত হয়েছেন এবং চার বিজিবি সদস্য ও দুজন স্থানীয় লোক নিখোঁজ রয়েছেন।",
+          "নিখোঁজ থাকা বাকি এক সেনা সদস্য এবং দুই বেসামরিক নাগরিককে উদ্ধারে অভিযান চলছে।"
         ],
         "bullets_en": [
-          "Beans are selling for Tk100 to Tk140 per kg, while cauliflower and cabbage cost Tk50 to Tk60.",
-          "Eggplant prices have climbed to Tk70 to Tk120 per kg, and bitter gourd is selling for Tk100 to Tk120.",
-          "Sellers cite transport disruptions from production areas, rain effects, and supply shortages for the price hike."
+          "BGB Headquarters confirmed the recovery in a statement on Friday morning.",
+          "ISPR reported that an army soldier was killed in the exchange of fire, while four BGB members and two locals were missing.",
+          "Search operations continue for the remaining missing trooper and two civilians."
         ],
-        "impact_bn": "শীতের এই সবজির দামে নিম্ন ও মধ্যবিত্ত পরিবারগুলো চাপে পড়ছে এবং চাহিদার তুলনায় কম পণ্য নিয়ে বাড়ি ফিরছে।",
-        "impact_en": "Low and middle-income families are facing pressure and returning home with fewer goods than needed due to the high vegetable prices.",
-        "details_bn": "৪ ডিসেম্বর ঢাকার নিউ মার্কেট, লালবাগ ও আজিমপুর কাঁচাবাজার ঘুরে দেখা গেছে, শীতের পর্যাপ্ত সরবরাহ সত্ত্বেও ক্রেতাদের চড়া দামে সবজি কিনতে হচ্ছে। গত ১৫ দিনে শিমের দাম এবং দুই সপ্তাহের ব্যবধানে ফুলকপি, বাঁধাকপি ও অন্যান্য সবজির দাম বেড়েছে। এছাড়া পেঁয়াজ, রসুন ও কয়েকটি মসলার দামও গত দুই দিনে বেড়েছে, তবে মাছ, মুরগি ও ডিমের দাম অপরিবর্তিত রয়েছে।",
-        "details_en": "A visit to fresh markets in New Market, Lalbagh and Azimpur on 4 December found that consumers were paying high prices for vegetables despite growing seasonal supplies. Over the past fifteen days, prices of items like beans, cauliflower, cabbage, and gourds have increased. Prices of onions, garlic, and several spices have also risen over the past two days, while fish, chicken, and egg prices remained largely unchanged.",
-        "hook_bn": "সবজির বাজারে শীতের সবজির চড়া দাম",
-        "kicker_bn": "দাম বাড়ছে",
-        "share_value": true,
-        "question_bn": "আপনার এলাকার বাজারে শীতের সবজির দাম কেমন যাচ্ছে?"
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "২৬ ইসিবি-র একটি দল বেসামরিক পিকআপ ও ডাম্পার ট্রাক সঙ্গে নিয়ে হাতিছড়া পাড়ার ত্রিদেশীয় সীমান্ত পিলারের কাছে নির্মাণ সাইটের দিকে যাচ্ছিল। দলটিতে ২৬ ইসিবি-র একজন সেনা সদস্য, চার বিজিবি সদস্য এবং দুজন বেসামরিক চালক ছিলেন। তারা খুঁটিবাহী একটি গাড়ি পাহারা দিচ্ছিলেন। পথিমধ্যে সশস্ত্র কেএনএফ সদস্যদের সাথে তাদের গুলি বিনিময় হয় এবং বেলা ৩টার পর তাদের সাথে যোগাযোগ বিচ্ছিন্ন হয়ে যায়। এরপর সুংসাং পাড়া ক্যাম্প থেকে একটি সেনা দল দুটি পিকআপে করে উদ্ধার অভিযানে গিয়ে সৈনিক ফিরোজের মৃতদেহ উদ্ধার করে, যার মাথায় গুলির আঘাত ছিল।",
+        "details_en": "A team from the 26 ECB was heading on Thursday afternoon to a construction site near the tri-nation border pillar at Hatichhara Para, with a civilian pickup and a dumper truck in tow. The group comprised one army soldier from the 26 ECB, four BGB members and two civilian drivers, and was escorting a vehicle carrying poles. The team exchanged fire with armed KNF members along the way, and contact with them was lost after 3pm. An army unit then left Sungsang Para camp in two pickups on a rescue mission and recovered the body of a soldier known only as Firoz. He had a bullet wound to the head.",
+        "hook_bn": "বান্দরবানে কেএনএফের সাথে সংঘর্ষে নিহত তিন",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 8.0,
-      "outlet_count": 3,
-      "trending": false,
+      "outlet_count": 1,
+      "trending": true,
       "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-04T07:01:52.791051+00:00"
+        "checked_at": "2026-12-04T08:02:28.055084+00:00"
       }
     },
     {
-      "story_id": "a8e747f4-cdff-5f2d-b3c7-ac02a9b35682",
+      "story_id": "f332c4b6-7365-57e2-80ff-4dea8bb7f00b",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Ym9kaWVzJTIwYmdiJTIwbWVtYmVycyUyMHJlY292ZXJlZCUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NjM3MTMyMXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-04T06:01:46+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 9.0,
+      "rank_score": 7.2166,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/opinion/op-ed/426584/when-justice-meets-geopolitics",
+          "title": "When justice meets geopolitics",
+          "snippet": "When justice meets geopolitics"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/bodies-3-bgb-men-who-went-missing-following-gunfight-knf-recovered-bandarban-4340001",
+          "title": "Bodies of 3 BGB men, who went missing following gunfight with KNF, recovered in Bandarban",
+          "snippet": "Bodies of 3 BGB men, who went missing following gunfight with KNF, recovered in Bandarban"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/bandarban-incident-proper-investigation-demanded/",
+          "title": "বান্দরবানের ঘটনায় সুষ্ঠু তদন্ত ও সীমান্তে নিরাপত্তা জোরদারের দাবি জামায়াত আমিরের",
+          "snippet": "বান্দরবানের ঘটনায় সুষ্ঠু তদন্ত ও সীমান্তে নিরাপত্তা জোরদারের দাবি জামায়াত আমিরের"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1186746",
+          "title": "কেএনএফ রেডলাইন অতিক্রম করেছে, সমূলে উপড়ে ফেলাই একমাত্র সমাধান",
+          "snippet": "কেএনএফ রেডলাইন অতিক্রম করেছে, সমূলে উপড়ে ফেলাই একমাত্র সমাধান"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বান্দরবানে সংঘর্ষের পর তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
+        "title_en": "Bodies of three BGB members recovered after Bandarban clash",
+        "summary_bn": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় নিরাপত্তা বাহিনী ও কেএনএফের সংঘর্ষের পর নিখোঁজ তিন বিজিবি সদস্যের মরদেহ উদ্ধার করা হয়েছে।",
+        "summary_en": "The bodies of three missing BGB members have been recovered following a clash between security forces and the KNF near the Bandarban border.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-04T06:01:46+00:00",
+        "lead_bn": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় নিরাপত্তা বাহিনী ও কেএনএফের সংঘর্ষের পর নিখোঁজ তিন বিজিবি সদস্যের মরদেহ উদ্ধার করা হয়েছে।",
+        "lead_en": "The bodies of three missing BGB members have been recovered following a clash between security forces and the KNF near the Bandarban border.",
+        "bullets_bn": [
+          "বিজিবি মহাপরিচালক মেজর জেনারেল মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী পরিস্থিতি পরিদর্শনের জন্য ঘটনাস্থলে যাচ্ছেন।",
+          "বিজিবি সদর দপ্তর এই তথ্য নিশ্চিত করেছে এবং সংঘর্ষের পর থেকে চার বিজিবি সদস্য নিখোঁজ ছিলেন।",
+          "আরেকজন নিখোঁজ বিজিবি সদস্য এবং দুই জন বেসামরিক ব্যক্তিকে খুঁজে পেতে উদ্ধার অভিযান চলছে।"
+        ],
+        "bullets_en": [
+          "BGB Director General Maj Gen Mohammad Ashrafuzzaman Siddiqui is heading to the scene to assess the situation.",
+          "The BGB headquarters confirmed the information after four BGB members went missing following the clash.",
+          "Search operations are continuing to trace another missing BGB member and two civilians."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বান্দরবানের রুমায় সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের সঙ্গে গোলাগুলিতে সেনাবাহিনী ও বিজিবি সদস্যদের প্রাণহানির ঘটনায় বিরোধীদলীয় নেতা ও বাংলাদেশ জামায়াতে ইসলামীর আমির ডা. শফিকুর রহমান গভীর শোক প্রকাশ করেছেন। তিনি ঘটনার সুষ্ঠু তদন্ত, দায়ীদের বিরুদ্ধে আইনি ব্যবস্থা গ্রহণ এবং সীমান্ত এলাকায় নিরাপত্তা জোরদারের দাবি জানিয়েছেন। এছাড়া ইসলামী আন্দোলন বাংলাদেশের মহাসচিব মাওলানা গাজী আতাউর রহমান বলেছেন, কেএনএফ রেডলাইন অতিক্রম করেছে এবং তাদের সমূলে উপড়ে ফেলাই একমাত্র সমাধান।",
+        "details_en": "In the wake of the casualties among army and BGB members during the shootout with the armed group Kuki-Chin National Front in Ruma, Bandarban, opposition leader and Bangladesh Jamaat-e-Islami Ameer Dr Shafiqur Rahman expressed deep condolences. He demanded a proper investigation, legal action against those responsible, and strengthened security in border areas. Additionally, Islami Andolan Bangladesh Secretary General Maulana Gazi Ataur Rahman stated that the KNF has crossed a red line and uprooting them entirely is the only solution.",
+        "hook_bn": "বান্দরবানে সংঘর্ষের পর তিন বিজিবি সদস্যের মরদেহ উদ্ধার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-04T08:02:28.055084+00:00"
+      }
+    },
+    {
+      "story_id": "a8da32a0-681c-52e2-8aec-a8da93d2654b",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2025-08-30%2F4vox01tn%2F.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-04T07:00:13+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.3016,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/fx9selpkd4",
+          "title": "মেহেরপুরে মাদ্রাসার সেই দুই শিক্ষকের বিরুদ্ধে মামলা, চাকরির আশ্বাস দিয়ে ধর্ষণের অভিযোগ",
+          "snippet": "মেহেরপুরে মাদ্রাসার সেই দুই শিক্ষকের বিরুদ্ধে মামলা, চাকরির আশ্বাস দিয়ে ধর্ষণের অভিযোগ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মেহেরপুরে চাকরির প্রলোভনে ধর্ষণের অভিযোগে মাদ্রাসার দুই শিক্ষকের বিরুদ্ধে মামলা",
+        "title_en": "Two madrasa teachers sued in Meherpur for rape over job promise",
+        "summary_bn": "মেহেরপুরের গাংনীতে চাকরির প্রলোভন দেখিয়ে মাদ্রাসার একটি কক্ষে এক নারীকে ধর্ষণের অভিযোগে দুই শিক্ষকের বিরুদ্ধে মামলা হয়েছে।",
+        "summary_en": "A woman filed a case against two madrasa teachers in Gangni, Meherpur, accusing them of rape inside a madrasa room.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-04T07:00:13+00:00",
+        "lead_bn": "মেহেরপুরের গাংনীতে চাকরির প্রলোভন দেখিয়ে মাদ্রাসার একটি কক্ষে এক নারীকে ধর্ষণের অভিযোগে দুই শিক্ষকের বিরুদ্ধে মামলা হয়েছে।",
+        "lead_en": "A woman filed a case against two madrasa teachers in Gangni, Meherpur, accusing them of rape inside a madrasa room.",
+        "bullets_bn": [
+          "ওই নারী বাদী হয়ে গাংনী থানায় মামলাটি করেন।",
+          "ঘটনার সূত্রপাত হিসেবে ২০২৪ সালের ১৫ আগস্ট মাদ্রাসার সুপারের কক্ষে ধর্ষণের অভিযোগ আনা হয়েছে।",
+          "অভিযুক্ত দুই শিক্ষককে আদালতের মাধ্যমে কারাগারে পাঠানোর প্রক্রিয়া চলছে।"
+        ],
+        "bullets_en": [
+          "The woman filed the case as the plaintiff at Gangni police station.",
+          "The incident was alleged to have taken place inside the madrasa super's room on August 15, 2024.",
+          "Steps are underway to send the two accused teachers to jail through the court."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মাদ্রাসার দুই শিক্ষক ও এক নারীর একটি ভিডিও সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়ার পর গত ৩০ নভেম্বর মাদ্রাসা পরিচালনা কমিটির সভায় সুপার ইসরাফিল হোসেনকে আজীবনের জন্য বহিষ্কারের সিদ্ধান্ত নেওয়া হয়। পরে ঢাকার মিরপুরের সেনপাড়া এলাকা থেকে সাবেক সুপার ইসরাফিল হোসেন ও শিক্ষক নাজমুল হোসেনকে আটক করে জেলা গোয়েন্দা পুলিশ।",
+        "details_en": "After a video of the two madrasa teachers and a woman spread on social media, a madrasa managing committee meeting on November 30 decided to expel super Israfil Hossain for life. Later, the district detective police detained former super Israfil Hossain and teacher Nazmul Hossain from the Senpara area of Mirpur in Dhaka.",
+        "hook_bn": "গাংনীতে মাদ্রাসার দুই শিক্ষকের বিরুদ্ধে মামলা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-04T08:02:28.055084+00:00"
+      }
+    },
+    {
+      "story_id": "c7ba89fd-b5e4-5fd3-89d5-736ee53404fb",
       "primary_category": "society_education",
       "interest_categories": [
         "society_education",
@@ -94,43 +243,25 @@
         "#Bangladesh",
         "#NationalAffairs"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-09-10%2Fkrratxn3%2FFire.jpg?rect=0%2C15%2C599%2C314&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/Book-photo.png",
       "image_caption": null,
-      "published_at": "2026-12-04T05:50:50+00:00",
+      "published_at": "2026-12-04T06:45:02+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.6121,
+      "importance_score": 7.0,
+      "rank_score": 4.5512,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/pm83kjjs3e",
-          "title": "ঢাকায় ফ্রিজের কম্প্রেসর বিস্ফোরণ থেকে আগুন, দগ্ধ দুই নারীর মৃত্যু",
-          "snippet": "ঢাকায় ফ্রিজের কম্প্রেসর বিস্ফোরণ থেকে আগুন, দগ্ধ দুই নারীর মৃত্যু"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/two-women-die-after-fridge-compressor-explosion-mugda-1622861",
-          "title": "Two women die after fridge compressor explosion in Mugda",
-          "snippet": "Two women die after fridge compressor explosion in Mugda"
-        },
-        {
           "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1229235/",
-          "title": "মুগদায় ফ্রিজের কম্প্রেসার বিস্ফোরণ: দগ্ধ ৪ নারীর মধ্যে ১ জনের মৃত্যু",
-          "snippet": "মুগদায় ফ্রিজের কম্প্রেসার বিস্ফোরণ: দগ্ধ ৪ নারীর মধ্যে ১ জনের মৃত্যু"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/824450/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7",
-          "title": "ঢাকায় ফ্রিজের কম্প্রেসর বিস্ফোরণ থেকে আগুন, দগ্ধ দুই নারীর মৃত্যু",
-          "snippet": "ঢাকায় ফ্রিজের কম্প্রেসর বিস্ফোরণ থেকে আগুন, দগ্ধ দুই নারীর মৃত্যু"
+          "url": "https://sarabangla.net/education/post-1229230/",
+          "title": "ডিসেম্বরেই শিশুরা পাচ্ছে নতুন বই",
+          "snippet": "ডিসেম্বরেই শিশুরা পাচ্ছে নতুন বই"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকার মুগদায় ফ্রিজের কম্প্রেসর বিস্ফোরণে দগ্ধ দুই নারীর মৃত্যু হয়েছে।",
-        "title_en": "Two women have died from burns following a fridge compressor explosion in Mugda.",
-        "summary_bn": "রাজধানীর মুগদার মান্ডা এলাকায় একটি বাসায় ফ্রিজের কম্প্রেসর বিস্ফোরণের ঘটনায় দগ্ধ চার নারীর মধ্যে দুজন মারা গেছেন।",
-        "summary_en": "Two of the four women burned in a fridge compressor explosion at a Mugda home in the capital have died.",
+        "title_bn": "ডিসেম্বরেই শিক্ষার্থীরা নতুন শিক্ষাবর্ষের বিনামূল্যের পাঠ্যবই পাচ্ছে",
+        "title_en": "Students will receive free new textbooks in December",
+        "summary_bn": "নতুন শিক্ষাবर्ष শুরুর আগে চলতি ডিসেম্বরে শিক্ষার্থীদের হাতে বিনামূল্যের নতুন পাঠ্যবই তুলে দেওয়া হচ্ছে।",
+        "summary_en": "Free new textbooks are being handed over to students this December before the new academic year begins.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -138,231 +269,182 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-04T05:50:50+00:00",
-        "lead_bn": "রাজধানীর মুগদার মান্ডা এলাকায় একটি বাসায় ফ্রিজের কম্প্রেসর বিস্ফোরণের ঘটনায় দগ্ধ চার নারীর মধ্যে দুজন মারা গেছেন।",
-        "lead_en": "Two of the four women burned in a fridge compressor explosion at a Mugda home in the capital have died.",
+        "published_at": "2026-12-04T06:45:02+00:00",
+        "lead_bn": "নতুন শিক্ষাবर्ष শুরুর আগে চলতি ডিসেম্বরে শিক্ষার্থীদের হাতে বিনামূল্যের নতুন পাঠ্যবই তুলে দেওয়া হচ্ছে।",
+        "lead_en": "Free new textbooks are being handed over to students this December before the new academic year begins.",
         "bullets_bn": [
-          "পারুলি বেগম ও শিখা বেগম নামে দুই নারী চিকিৎসাধীন অবস্থায় মারা গেছেন।",
-          "ঢাকা মেডিকেল কলেজ হাসপাতালের বার্ন ইউনিটের আবাসিক চিকিৎসক হারুনুর রশিদ এবং জাতীয় বার্ন ও প্লাস্টিক সার্জারি ইনস্টিটিউটের আবাসিক চিকিৎসক সুলতান মাহমুদ শিকদার মৃত্যুর তথ্য নিশ্চিত করেছেন।",
-          "আগুনে পারুলির শরীরের ৩৫ শতাংশ এবং শিখার শরীরের ৮৫ শতাংশ পুড়ে গিয়েছিল।"
+          "সবকিছু পরিকল্পনা অনুযায়ী এগোলে আগামী ২৪ ডিসেম্বর বার্ষিক পরীক্ষার ফল প্রকাশের দিনই প্রাথমিক বিদ্যালয়ের শিক্ষার্থীরা নতুন বই হাতে পাবে।",
+          "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ডের পরিকল্পনা অনুযায়ী ২৪ থেকে ২৭ ডিসেম্বরের মধ্যে দেশের সব শিক্ষাপ্রতি শিক্ষাপ্রতিষ্ঠানে একযোগে নতুন বই বিতরণের প্রস্তুতি চলছে।",
+          "এনসিটিবির ৩ ডিসেম্বরের অগ্রগতি প্রতিবেদন অনুযায়ী, ২০২৭ শিক্ষাবর্ষের জন্য মোট ৩০ কোটি ৯৬ লাখ ৩৬ হাজার পাঠ্যবই ছাপানো হচ্ছে।"
         ],
         "bullets_en": [
-          "Two women, identified as Paruli Begum and Shikha Begum, died while undergoing treatment.",
-          "Harunur Rashid, resident physician at the DMCH burn unit, and Sultan Mahmud Sikder, resident surgeon at the national burn institute, confirmed the deaths.",
-          "Paruli sustained 35 percent burns while Shikha suffered 85 percent burns."
+          "If everything goes according to plan, primary school students will receive new books on December 24, the day of publication of annual exam results.",
+          "According to the plan of the National Curriculum and Textbook Board, preparations are underway to distribute new books simultaneously across all educational institutions between December 24 and 27.",
+          "According to NCTB's December 3 progress report, a total of 309,636,000 textbooks are being printed for the academic year 2027."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "একটি চারতলা বাড়ির নিচতলার ভাড়া বাসায় ফ্রিজের কম্প্রেসর বিস্ফোরণ থেকে এই আগুনের ঘটনা ঘটে। এ সময় বাসায় থাকা চার নারী দগ্ধ হন, যাদের মধ্যে আয়েশা বেগম ও তাঁর মেয়ে লিমা আক্তারও ছিলেন। আয়েশাকে বাঁচাতে গিয়ে তাঁর মেয়ে সামান্য দগ্ধ হন এবং তাঁকে প্রাথমিক চিকিৎসা দেওয়া হয়।",
-        "details_en": "The fire originated from a fridge compressor explosion on the ground floor of a four-storey building, burning four women who were inside. Ayesha Begum and her daughter Lima Akhter were among the injured, with Lima sustaining minor burns while trying to rescue Ayesha.",
-        "hook_bn": "মুগদায় ফ্রিজের কম্প্রেসর বিস্ফোরণে দগ্ধ দুই নারীর মৃত্যু",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "২০১০ সাল থেকে দেশে বিনামূল্যে পাঠ্যবই বিতরণ কার্যক্রম শুরু হয়। কিন্তু প্রতিবছর মুদ্রণসংক্রান্ত জটিলতা, দরপত্র প্রক্রিয়া, কাগজের সংকট ও সরবরাহ ব্যবস্থাপনার দুর্বলতার কারণে শিক্ষাবর্ষের শুরুতে সব শিক্ষার্থীর হাতে সব বই পৌঁছানো সম্ভব হয়নি। এবার এনসিটিবির ৩ ডিসেম্বরের প্রতিবেদন অনুযায়ী প্রাক-প্রাথমিক ও প্রাথমিক স্তরের বইয়ের ছাপার কাজ শেষ হয়ে উপজেলা পর্যায়ে পৌঁছেছে।",
+        "details_en": "Free textbook distribution started in the country in 2010. However, due to printing complications, tender processes, paper crises, and supply management weaknesses, it was not possible to reach all books to all students at the beginning of the academic year every year. Now, according to NCTB's December 3 report, the printing work of pre-primary and primary level books has been completed and reached the upazila level.",
+        "hook_bn": "ডিসেম্বরেই শিক্ষার্থীদের হাতে নতুন বই",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার শিক্ষার্থীরা কি ডিসেম্বরে নতুন বই পাওয়ার প্রস্তুতি দেখছে?"
       },
       "desk_importance": 7.0,
-      "outlet_count": 4,
-      "trending": false,
-      "social_appeal": 9.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-04T07:01:52.791051+00:00"
-      }
-    },
-    {
-      "story_id": "adf94026-18ce-5519-a978-51b3bd561d0e",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#GazaStrip",
-        "#QuailFarming",
-        "#Nuseirat"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/8-1796334989.jpeg?resize=1200%2C630",
-      "image_caption": null,
-      "published_at": "2026-12-04T06:14:51+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4424,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-          "title": "Quail farming becoming a lifeline for families in Gaza Strip",
-          "snippet": "Quail farming becoming a lifeline for families in Gaza Strip"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "গাজায় পরিবারের জীবিকার মাধ্যম হয়ে উঠেছে কোয়েল পাখি পালন",
-        "title_en": "Quail farming becomes a lifeline for families in the Gaza Strip",
-        "summary_bn": "যুদ্ধের কারণে ক্ষতিগ্রস্ত গাজার বাসিন্দারা পরিবার চালাতে এবং আয় বাড়াতে কোয়েল পাখি পালন শুরু করেছেন।",
-        "summary_en": "Residents in war-affected Gaza are turning to quail farming to support their families and increase their income.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-04T06:14:51+00:00",
-        "lead_bn": "যুদ্ধের কারণে ক্ষতিগ্রস্ত গাজার বাসিন্দারা পরিবার চালাতে এবং আয় বাড়াতে কোয়েল পাখি পালন শুরু করেছেন।",
-        "lead_en": "Residents in war-affected Gaza are turning to quail farming to support their families and increase their income.",
-        "bullets_bn": [
-          "ফুয়াদ হামদান নুসিরাত শরণার্থী শিবিরের একটি ভবনের ছাদে কোয়েল পাখির ডিম ফোটানোর কাজ করছেন।",
-          "আল-জৌদ ফাউন্ডেশন ফর এগ্রিকালচারাল অ্যান্ড লাইভস্টক প্রোডাকশন এই প্রকল্পে সহায়তা দিয়েছে।",
-          "প্রকল্পের সফলতা নির্ভর করে প্রথম দশ দিন ছানা বাঁচিয়ে রাখা এবং পঁয়তাল্লিশ দিন বয়সে ডিম পাড়ার উপযোগী করার ওপর।"
-        ],
-        "bullets_en": [
-          "Fouad Hamdan is monitoring temperature and humidity to hatch quail eggs on a building roof in the Nuseirat refugee camp.",
-          "The Al-Joud Foundation for Agricultural and Livestock Production provided support for the project.",
-          "Success depends on keeping chicks alive through their first 10 days and raising them to laying age at around 45 days."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গাজায় দীর্ঘস্থায়ী সামরিক সংঘাতে স্থানীয় কৃষি ও প্রাণিসম্পদ খাত মারাত্মকভাবে ক্ষতিগ্রস্ত হয়েছে, যার ফলে বেঁচে থাকা ফিলিস্তিনিরা চরম খাদ্যসংকট ও আর্থিক কষ্টে পড়েছেন। এই পরিস্থিতি মোকাবিলায় স্থানীয় উৎপাদন পুনরুজ্জীবিত করতে উদ্যোগ নেওয়া হয়েছে। প্রজননকারীরা আশা করছেন নিয়মিত পাখি ও ডিম বিক্রি করে তারা বিদ্যুৎ, গরম ও পরিবারের খরচ মেটানোর মতো ব্যয় বহন করতে পারবেন।",
-        "details_en": "Prolonged military conflict in Gaza has severely damaged local agricultural and livestock sectors, leaving surviving Palestinians facing severe food shortages and economic hardship. Efforts have been initiated to revive local production to address this situation. Breeders hope that regular sales of birds and eggs will cover expenses such as electricity, heating, and family provisions.",
-        "hook_bn": "গাজায় জীবিকার মাধ্যম কোয়েল পাখি পালন",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-04T07:01:52.791051+00:00"
+        "checked_at": "2026-12-04T08:02:28.055084+00:00"
       }
     },
     {
-      "story_id": "60ffe5a5-58f8-578b-9b3a-800af3334566",
-      "primary_category": "world_diplomacy",
+      "story_id": "5ce143a8-d019-55c7-81ed-8cc97a3829df",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#India",
-        "#GangaWaterTreaty",
-        "#HumayunKobir"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/gfhjwd/article71774784.ece/alternates/LANDSCAPE_1200/iStock-1435404243.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-04T04:43:49+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.1536,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
-          "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
-          "snippet": "Bangladesh urges India to begin talks on Ganga Water Treaty"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "গঙ্গা পানি চুক্তির জন্য ভারতের সঙ্গে আলোচনা শুরু করতে বলছে বাংলাদেশ",
-        "title_en": "Bangladesh urges India to begin talks on Ganga Water Treaty",
-        "summary_bn": "বাংলাদেশ গত ৩ ডিসেম্বর ২০২৬ তারিখে ভারতের কাছে গঙ্গা পানি চুক্তির বিষয়ে আনুষ্ঠানিক আলোচনা শুরু করার আহ্বান জানিয়েছে।",
-        "summary_en": "Bangladesh on December 3, 2026, urged India to begin formal negotiations on the sharing of Ganges waters.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-04T04:43:49+00:00",
-        "lead_bn": "বাংলাদেশ গত ৩ ডিসেম্বর ২০২৬ তারিখে ভারতের কাছে গঙ্গা পানি চুক্তির বিষয়ে আনুষ্ঠানিক আলোচনা শুরু করার আহ্বান জানিয়েছে।",
-        "lead_en": "Bangladesh on December 3, 2026, urged India to begin formal negotiations on the sharing of Ganges waters.",
-        "bullets_bn": [
-          "বাংলাদেশের পররাষ্ট্র মন্ত্রণালয়ের স্টেট মিনিস্টার হুমায়ুন কবির বলেছেন যে তাদের আলোচনার টেবিল খোলা রয়েছে।",
-          "ঢাকা কূটনৈতিক চ্যানেলের মাধ্যমে বারবার যোগাযোগ করলেও এখনও কোনো জবাব পায়নি বলে জানানো হয়েছে।",
-          "পানি সম্পদ মন্ত্রণালয়ের মন্ত্রী Shahid Uddin Chowdhury Anee জানিয়েছেন যে ঢাকা আলোচনার জন্য তিনটি চিঠি পাঠিয়েছে।"
-        ],
-        "bullets_en": [
-          "Bangladesh's State Minister for Foreign Affairs Humayun Kobir stated that their negotiating table is open.",
-          "Dhaka repeatedly approached New Delhi through diplomatic channels but is yet to receive a response.",
-          "Water Resources Minister Shahid Uddin Chowdhury Anee stated that Dhaka had sent three letters seeking talks."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "১৯৯৬ সালে স্বাক্ষরিত এই চুক্তিটি ভারতের পশ্চিমবঙ্গের ফারাক্কা ব্যারেজে জানুয়ারি থেকে মে মাস পর্যন্ত শুষ্ক মৌসুমে গঙ্গার পানি বণ্টন পরিচালনা করে। ৩০ বছরের এই চুক্তিটি ১২ ডিসেম্বর মেয়াদ শেষ হতে চলেছে।",
-        "details_en": "Signed in 1996, the treaty governs the sharing of the Ganges waters at the Farakka Barrage in West Bengal during the lean season from January to May, ahead of its expiry on December 12.",
-        "hook_bn": "ভারতের সঙ্গে গঙ্গা পানি চুক্তি নিয়ে আলোচনা চাচ্ছে বাংলাদেশ",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-04T07:01:52.791051+00:00"
-      }
-    },
-    {
-      "story_id": "2188a480-90f3-56cb-bb40-532c09053131",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
+        "tech_innovation",
+        "governance_law",
         "world_diplomacy",
-        "society_education"
+        "economy_business"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#Nvidia",
+        "#JensenHuang",
+        "#USSenate",
+        "#ArtificialIntelligence"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-30%2F59mgbzft%2F1.avif?rect=0%2C30%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://th-i.thgim.com/public/incoming/3dq6hv/article71776142.ece/alternates/LANDSCAPE_1200/AP12_04_2026_000016A.jpg",
       "image_caption": null,
-      "published_at": "2026-12-04T06:30:00+00:00",
+      "published_at": "2026-12-04T07:35:59+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.4257,
+      "rank_score": 2.4388,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/india/hs82datjsy",
-          "title": "ভারতে ‘ভেজাল’ মদপানে অন্তত ১৫ জনের মৃত্যু",
-          "snippet": "ভারতে ‘ভেজাল’ মদপানে অন্তত ১৫ জনের মৃত্যু"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+          "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+          "snippet": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing"
+        },
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "snippet": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
+          "title": "The Gambia’s Barrow seeks re-election on a broken promise",
+          "snippet": "The Gambia’s Barrow seeks re-election on a broken promise"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ভারতের ওডিশায় সন্দেহজনক ভেজাল মদপানে ১৫ জনের মৃত্যু হয়েছে",
-        "title_en": "At least 15 people died in suspected toxic liquor consumption in India.",
-        "summary_bn": "ভারতের পূর্বাঞ্চলীয় রাজ্য ওডিশায় সন্দেহজনক ভেজাল মদপানে অন্তত ১৫ জনের মৃত্যু হয়েছে এবং ২১ জনকে হাসপাতালে ভর্তি করা হয়েছে।",
-        "summary_en": "At least 15 people died and 21 were hospitalized after consuming suspected toxic liquor in India's eastern state of Odisha.",
+        "title_bn": "মার্কিন সেনেটের শুনানিতে জেরার মুখে এনভিডিয়া প্রধান জেনসেন হুয়াং",
+        "title_en": "Nvidia CEO Jensen Huang faces grilling in US Senate hearing",
+        "summary_bn": "বিশ্বের অন্যতম শীর্ষ ধনী ও এনভিডিয়ার প্রধান নির্বাহী জেনসেন হুয়াং মার্কিন সেনেটে তিন ঘণ্টারও বেশি সময় ধরে তীব্র জেরার মুখোমুখি হয়েছেন।",
+        "summary_en": "Nvidia CEO Jensen Huang endured more than three hours of hostile questioning by US senators on December 3, 2026.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "governance_law",
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-04T07:35:59+00:00",
+        "lead_bn": "বিশ্বের অন্যতম শীর্ষ ধনী ও এনভিডিয়ার প্রধান নির্বাহী জেনসেন হুয়াং মার্কিন সেনেটে তিন ঘণ্টারও বেশি সময় ধরে তীব্র জেরার মুখোমুখি হয়েছেন।",
+        "lead_en": "Nvidia CEO Jensen Huang endured more than three hours of hostile questioning by US senators on December 3, 2026.",
+        "bullets_bn": [
+          "সেনেট কমিটির সদস্যরা এনভিডিয়া প্রধানকে চীন এবং জাতীয় নিরাপত্তা নিয়ে কঠোর প্রশ্ন করেন।",
+          "অ্যালিস হুয়াং নামের এক চীনা ব্যবসায়ীর সঙ্গে তাঁর সম্পর্ক নিয়ে সেনেট সদস্যরা প্রশ্ন তোলেন।",
+          "রিপাবলিকান সেনেটর জিম ব্যাংকস চীন ও ইরানের সামরিক কার্যক্রমে এনভিডিয়ার চিপ ব্যবহারের বিষয়ে জানতে চান।"
+        ],
+        "bullets_en": [
+          "Banking Committee senators repeatedly portrayed Huang as dishonest and naive about Chinese espionage threats.",
+          "Lawmakers pressed Huang for details on his affair with Alice Huang, a suspected Chinese spy.",
+          "Republican Senator Jim Banks asked about Nvidia chips being used in a Chinese satellite's AI used by Iran."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আলিস হুয়াং সিঙ্গাপুরভিত্তিক তথ্য কেন্দ্র মেগাস্পিডের সঙ্গে যুক্ত ছিলেন। এই প্রতিষ্ঠানটি রপ্তানি বিধি লঙ্ঘন করে এনভিডিয়ার উন্নত চিপ চীনে পাচার করার অভিযোগে অভিযুক্ত। জেরার মুখে জেনসেন হুয়াং জানান যে পুরোনো প্রযুক্তি স্যাটেলাইটে ব্যবহার হয়ে থাকতে পারে।",
+        "details_en": "Alice Huang formerly worked at Megaspeed, a Singapore-based data centre accused of diverting Nvidia's advanced chips to China. Mr. Huang noted that Nvidia has made chips for a long time and old technology may have found its way into the satellite used by Iran.",
+        "hook_bn": "চিপ পাচার ও গুপ্তচরবৃত্তি নিয়ে সেনেটে জেরা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-04T08:02:28.055084+00:00"
+      }
+    },
+    {
+      "story_id": "8a536321-ca18-590e-8e07-f8a6f69fcde7",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#CITU",
+        "#Delhi",
+        "#LabourProtest"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/delhi_citu.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-04T07:05:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3671,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-asia/over-1-lakh-workers-march-delhi-demand-rs42000-minimum-monthly-wage-1622941",
+          "title": "Over 1 lakh workers march in Delhi, demand Rs42,000 minimum monthly wage",
+          "snippet": "Over 1 lakh workers march in Delhi, demand Rs42,000 minimum monthly wage"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দিল্লিতে ১ লাখ শ্রমিকের মার্চ, ন্যূনতম মজুরি দাবি",
+        "title_en": "One lakh workers march in Delhi demanding minimum wage",
+        "summary_bn": "ভারতের বিভিন্ন প্রান্ত থেকে আসা এক লাখের বেশি শ্রমিক ১ ডিসেম্বর দিল্লির কেন্দ্রীয় অংশে মার্চ করে ৪২ হাজার রুপি ন্যূনতম মাসিক মজুরি দাবি করেছেন।",
+        "summary_en": "More than one lakh workers from across India marched through central Delhi on 1 December demanding a monthly minimum wage of Rs42,000.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "society_education"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-04T06:30:00+00:00",
-        "lead_bn": "ভারতের পূর্বাঞ্চলীয় রাজ্য ওডিশায় সন্দেহজনক ভেজাল মদপানে অন্তত ১৫ জনের মৃত্যু হয়েছে এবং ২১ জনকে হাসপাতালে ভর্তি করা হয়েছে।",
-        "lead_en": "At least 15 people died and 21 were hospitalized after consuming suspected toxic liquor in India's eastern state of Odisha.",
+        "published_at": "2026-12-04T07:05:00+00:00",
+        "lead_bn": "ভারতের বিভিন্ন প্রান্ত থেকে আসা এক লাখের বেশি শ্রমিক ১ ডিসেম্বর দিল্লির কেন্দ্রীয় অংশে মার্চ করে ৪২ হাজার রুপি ন্যূনতম মাসিক মজুরি দাবি করেছেন।",
+        "lead_en": "More than one lakh workers from across India marched through central Delhi on 1 December demanding a monthly minimum wage of Rs42,000.",
         "bullets_bn": [
-          "স্থানীয় সংবাদমাধ্যমের খবরে মৃতের সংখ্যা ২৪ বলে জানানো হয়েছে।",
-          "বালেশ্বর জেলার জ্যেষ্ঠ সরকারি কর্মকর্তা সূর্যবংশী ময়ূর বিকাশ জানান, এসব মানুষ নিয়মিত মদ পানের পাশাপাশি স্থানীয়ভাবে তৈরি খাবারও খেয়েছিলেন।",
-          "ঘটনাটি তদন্তে নিয়োজিত চিকিৎসক দল দুটি বিষয়ই খতিয়ে দেখছে এবং এ ঘটনায় সাতজনকে আটক করা হয়েছে।"
+          "সিটুর ডাকে তিন দিনব্যাপী এই কর্মসূচিতে শিল্প, খনি, নির্মাণ ও গিগ অর্থনীতির শ্রমিকেরা অংশ নেন।",
+          "সিটু অল-ইন্ডিয়া সভাপতি সুদীপ দত্ত এই আন্দোলনকে ঐতিহাসিক আখ্যা দিয়ে শ্রমিকদের সম্মিলিত শক্তির প্রদর্শন বলে উল্লেখ করেছেন।",
+          "শ্রমিকেরা চার শ্রম কোড বাতিল, ২১ হাজার রুপি মাসিক পেনশন এবং চুক্তিভিত্তিক শ্রমিকদের স্থায়ীকরণ দাবি করেছেন।"
         ],
         "bullets_en": [
-          "Local media reports put the death toll at 24.",
-          "Baleswar district senior government official Suryawanshi Mayur Vikash stated that these people regularly consumed liquor and also ate locally made food.",
-          "A medical team investigating the incident is examining both aspects, and seven people have been detained over the incident."
+          "Workers from industries, mining, construction and the gig economy joined the three-day mobilisation called by CITU.",
+          "CITU All-India President Sudip Dutta called the mobilisation historic, saying workers demonstrated their collective strength.",
+          "Protesters demanded the repeal of four labour codes, a monthly pension of Rs21,000 and regularisation of contractual workers."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ভারতে অবৈধভাবে তৈরি মদ পান করে মৃত্যুর ঘটনা প্রায়ই ঘটে, বিশেষ করে শহরের বাইরের এলাকায় যেখানে অনেক ভোক্তার পক্ষে নামী ব্র্যান্ডের মদ কেনা সম্ভব হয় না। এর পাশাপাশি ভারতে খাদ্য ও পানীয় সরবরাহকারী বড় প্রতিষ্ঠানগুলোর ওপর নজরদারি বাড়িয়েছে দেশটির কর্তৃপক্ষ এবং সঠিক তথ্য না দেওয়ার অভিযোগে অভিযান চালানো হচ্ছে।",
-        "details_en": "Deaths from consuming illegally made liquor frequently occur in India, especially in outer urban areas where many consumers cannot afford branded liquor. Meanwhile, authorities in India have increased monitoring of major food and beverage suppliers and are conducting raids over failing to provide correct information.",
-        "hook_bn": "ভারতে ভেজাল মদপানে ১৫ জনের মৃত্যু",
-        "kicker_bn": null,
+        "details_bn": "রামলীলা ময়দান থেকে রঞ্জিত সিং ফ্লাইওভার পর্যন্ত প্রায় দুই কিলোমিটার পথ পাড়ি দিয়ে এই মার্চ অনুষ্ঠিত হয়। পুলিশের সঙ্গে আলোচনার পর বিক্ষোভকারীরা ফ্লাইওভারে অবস্থান কর্মসূচি শেষে রামলীলা ময়দানে ফিরে যান। দিল্লি পুলিশ, সেন্ট্রাল রিজার্ভ পুলিশ ফোর্স এবং র্যাপিড অ্যাকশন ফোর্স এই রুটে মোতায়েন ছিল। ট্রেড ইউনিয়নগুলোর দাবি চার শ্রম কোড শ্রমিকদের অধিকার দুর্বল করে, তবে সরকারের মতে এগুলো নিয়ম সরল করে এবং সামাজিক সুরক্ষা বাড়ায়।",
+        "details_en": "The march covered around two kilometres from Ramlila Maidan towards Ranjit Singh Flyover. Protesters staged a sit-in at the flyover and returned to Ramlila Maidan after discussions with police, who were deployed along the route alongside paramilitary forces. Trade unions argue that four labour codes weaken workers rights, while the government says they simplify regulations.",
+        "hook_bn": "দিল্লিতে ১ লাখ শ্রমিকের বিশাল মার্চ",
+        "kicker_bn": "শ্রমিক আন্দোলন",
         "share_value": false,
         "question_bn": null
       },
@@ -372,77 +454,7 @@
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-04T07:01:52.791051+00:00"
-      }
-    },
-    {
-      "story_id": "008906dc-6ae6-5942-b880-32122ea83c6c",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#AbbyChoi",
-        "#HongKong",
-        "#Court"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-04T04:38:48+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.1794,
-      "sources": [
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-          "snippet": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "হংকংয়ে ইনফ্লুয়েন্সার অ্যাবি চোই হত্যা মামলায় সাবেক স্বামী ও শ্বশুরবাড়ির লোকজন দণ্ডিত",
-        "title_en": "Hong Kong influencer Abby Choi murder trial convicts ex-husband and in-laws",
-        "summary_bn": "হংকংয়ের একটি আদালত মডেল ও ইনফ্লুয়েন্সার অ্যাবি চোইকে হত্যার দায়ে তার সাবেক স্বামী ও পরিবারের তিন সদস্যকে দোষী সাব্যস্ত করেছে।",
-        "summary_en": "A Hong Kong court found the ex-husband and former in-laws of influencer Abby Choi guilty of murdering her.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-04T04:38:48+00:00",
-        "lead_bn": "হংকংয়ের একটি আদালত মডেল ও ইনফ্লুয়েন্সার অ্যাবি চোইকে হত্যার দায়ে তার সাবেক স্বামী ও পরিবারের তিন সদস্যকে দোষী সাব্যস্ত করেছে।",
-        "lead_en": "A Hong Kong court found the ex-husband and former in-laws of influencer Abby Choi guilty of murdering her.",
-        "bullets_bn": [
-          "আট সদস্যের একটি জুরি বোর্ড মামলার রায় ঘোষণা করেছে।",
-          "উপযুক্ত বিচারক ব্রায়ান কিথ এই হত্যাকাণ্ডকে নিষ্ঠুর ও জঘন্য বলে বর্ণনা করেছেন।",
-          "দোষী সাব্যস্ত ব্যক্তিরা এখন যাবজ্জীবন কারাদণ্ডের মুখোমুখি হয়েছেন।"
-        ],
-        "bullets_en": [
-          "An eight-member jury found the accused guilty of murder.",
-          "Deputy Judge Brian Keith described the desecration of the body as abominable.",
-          "The convicted men now face life imprisonment."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশ নিখোঁজ হওয়ার খবর পাওয়ার পর একটি ভাড়া ফ্ল্যাট থেকে ২৮ বছর বয়সি অ্যাবি চোইয়ের খণ্ডিত দেহাবশেষ উদ্ধার করে। চোইয়ের সঙ্গে আলেক কোংয়ের দুটি সন্তান ছিল এবং ২০১৬ সাল থেকে তিনি ক্রিস ট্যামের সঙ্গে বসবাস করছিলেন। এই ঘটনার নৃশংসতা হংকংজুড়ে ব্যাপক চাঞ্চল্যের সৃষ্টি করে।",
-        "details_en": "Police found 28-year-old Abby Choi's dismembered remains in a rented flat after she was reported missing. Choi shared two children with Alex Kwong and two with her partner Chris Tam. The grisly nature of the death sent shockwaves through Hong Kong.",
-        "hook_bn": "'এটি কেবল হত্যা নয়, এটি পশুবৃত্তি'",
-        "kicker_bn": "রায় ঘোষণা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-04T07:01:52.791051+00:00"
+        "checked_at": "2026-12-04T08:02:28.055084+00:00"
       }
     }
   ]
