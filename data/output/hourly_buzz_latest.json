@@ -1,85 +1,189 @@
 {
-  "updated_at": "2026-12-04T12:00:49.594359",
-  "total_stories": 5,
+  "updated_at": "2026-12-04T13:00:49.469227",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "b1dd245d-befb-5b39-a5bc-9d6c78339cf5",
-      "primary_category": "society_education",
+      "story_id": "9e7084f4-0cfd-51c0-91ce-4d79e6fb21c1",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "society_education",
-        "governance_law"
+        "world_diplomacy",
+        "economy_business",
+        "governance_law",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Dengue",
+        "#India",
         "#Bangladesh",
-        "#NationalAffairs"
+        "#RandhirJaiswal",
+        "#MinistryOfExternalAffairs"
       ],
-      "image_url": "https://images.unsplash.com/photo-1627056503679-34051c0122c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGVuZ3VlJTIwZGVhdGhzJTIwcmVwb3J0ZWQlMjB0aGlyZCUyMGVkdWNhdGlvbnxlbnwxfDB8fHwxNzk2Mzg1NzA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/07/24/randhir_jaiswal.jpg",
       "image_caption": null,
-      "published_at": "2026-12-04T10:56:35+00:00",
+      "published_at": "2026-12-04T10:55:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.6694,
+      "importance_score": 8.0,
+      "rank_score": 5.6627,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/health/426615/no-dengue-deaths-reported-for-third-consecutive",
-          "title": "No dengue deaths reported for third consecutive day",
-          "snippet": "No dengue deaths reported for third consecutive day"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/india-rejects-bangladeshi-leaders-remarks-unrest-says-it-stems-internal-issues",
+          "title": "India rejects Bangladeshi leaders' remarks on unrest, says it stems from internal issues",
+          "snippet": "India rejects Bangladeshi leaders' remarks on unrest, says it stems from internal issues"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824511/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BE-%E0%A6%93-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0",
+          "title": "শেখ হাসিনার ফেরা ও বাংলাদেশের শীর্ষ কর্মকর্তাদের ‘ভারতবিরোধী’ মন্তব্যে অবস্থান স্পষ্ট করল ভারত",
+          "snippet": "শেখ হাসিনার ফেরা ও বাংলাদেশের শীর্ষ কর্মকর্তাদের ‘ভারতবিরোধী’ মন্তব্যে অবস্থান স্পষ্ট করল ভারত"
         },
         {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/health/news/1186838",
-          "title": "২৪ ঘণ্টায় ডেঙ্গুতে হাসপাতালে ভর্তি ৫৩০ জন",
-          "snippet": "২৪ ঘণ্টায় ডেঙ্গুতে হাসপাতালে ভর্তি ৫৩০ জন"
+          "url": "https://www.jagonews24.com/international/news/1186855",
+          "title": "বাংলাদেশের চলমান অস্থিরতার সঙ্গে ভারতের কোনো সম্পর্ক নেই: জয়সোয়াল",
+          "snippet": "বাংলাদেশের চলমান অস্থিরতার সঙ্গে ভারতের কোনো সম্পর্ক নেই: জয়সোয়াল"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/foreign/india/985175/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8-%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%A4-%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%B0",
+          "title": "শেখ হাসিনা ইস্যুতে অবস্থান অপরিবর্তিত, আমির হামজাকে নিয়ে যা বললো ভারত",
+          "snippet": "শেখ হাসিনা ইস্যুতে অবস্থান অপরিবর্তিত, আমির হামজাকে নিয়ে যা বললো ভারত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দেশে টানা তিন দিন ডেঙ্গুতে কোনো মৃত্যু হয়নি",
-        "title_en": "No dengue deaths reported for third consecutive day",
-        "summary_bn": "দেশে গত ২৪ ঘণ্টায় ডেঙ্গুতে কেউ মারা যায়নি এবং এ সময়ে ৫৩০ জন রোগী হাসপাতালে ভর্তি হয়েছে।",
-        "summary_en": "No dengue deaths were reported in the country in 24 hours, while 530 patients were hospitalised.",
+        "title_bn": "বাংলাদেশের অস্থিরতা অভ্যন্তরীণ কারণে হয়েছে বলে জানাল ভারত",
+        "title_en": "India says Bangladesh unrest stems from internal issues",
+        "summary_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় বাংলাদেশের অভ্যন্তরীণ বিষয়ে দেশটির শীর্ষ কর্মকর্তাদের মন্তব্য এবং হস্তক্ষেপের অভিযোগ প্রত্যাখ্যান করেছে।",
+        "summary_en": "India's Ministry of External Affairs has rejected remarks and allegations of interference by Bangladeshi functionaries regarding internal issues.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law"
+          "world_diplomacy",
+          "economy_business",
+          "governance_law",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-04T10:56:35+00:00",
-        "lead_bn": "দেশে গত ২৪ ঘণ্টায় ডেঙ্গুতে কেউ মারা যায়নি এবং এ সময়ে ৫৩০ জন রোগী হাসপাতালে ভর্তি হয়েছে।",
-        "lead_en": "No dengue deaths were reported in the country in 24 hours, while 530 patients were hospitalised.",
+        "published_at": "2026-12-04T10:55:00+00:00",
+        "lead_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় বাংলাদেশের অভ্যন্তরীণ বিষয়ে দেশটির শীর্ষ কর্মকর্তাদের মন্তব্য এবং হস্তক্ষেপের অভিযোগ প্রত্যাখ্যান করেছে।",
+        "lead_en": "India's Ministry of External Affairs has rejected remarks and allegations of interference by Bangladeshi functionaries regarding internal issues.",
         "bullets_bn": [
-          "গত ২৪ ঘণ্টায় সারা দেশে নতুন করে ৫৩০ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছে।",
-          "এ নিয়ে এ বছর মোট ডেঙ্গু আক্রান্ত রোগীর সংখ্যা দাঁড়িয়েছে ১৮৪,৭২৪ জনে।",
-          "দেশে ডেঙ্গুতে মোট fatalities বা মৃত্যুর সংখ্যা ৫৩৫ জনে পৌঁছেছে।"
+          "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সওয়াল বাংলাদেশের সাম্প্রতিক মন্তব্য প্রত্যাখ্যান করেছেন।",
+          "বাংলাদেশে সংখ্যালঘুদের ওপর সহিংসতার ঘটনায় ভারত গভীর উদ্বেগ প্রকাশ করেছে।",
+          "অভিন্ন নদীর বিষয়গুলো যৌথ নদী কমিশনের মাধ্যমে দেখার কথা জানিয়েছে ভারত।"
         ],
         "bullets_en": [
-          "530 new dengue patients were hospitalised across the country in 24 hours.",
-          "This takes this year's total dengue cases to 184,724.",
-          "Total fatalities from dengue in the country have reached 535."
+          "Ministry of External Affairs spokesperson Randhir Jaiswal rejected recent remarks from Bangladesh.",
+          "India expressed deep concern over violence against minorities in Bangladesh.",
+          "India stated that shared river issues are handled through the Joint Rivers Commission."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "২৪ ঘণ্টায় ডেঙ্গুতে হাসপাতালে ভর্তি ৫৩০ জন",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "নয়াদিল্লিতে অনুষ্ঠিত সাপ্তাহিক ব্রিফিংয়ে ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সওয়াল বাংলাদেশের বিভিন্ন বিষয় নিয়ে কথা বলেন। মানবতাবিরোধী অপরাধে মৃত্যুদণ্ডপ্রাপ্ত শেখ হাসিনার ফেরা প্রসঙ্গে ভারত আগেই নিজেদের অবস্থান স্পষ্ট করেছে বলে তিনি জানান। এছাড়া জামায়াতে ইসলামীর সংসদ সদস্য আমির হামজার বিরুদ্ধে এক ব্যক্তিকে ধর্মান্তরিত করার চেষ্টার অভিযোগ প্রসঙ্গেও মন্তব্য করে ভারত।",
+        "details_en": "Speaking at a weekly briefing in New Delhi, Ministry of External Affairs spokesperson Randhir Jaiswal addressed several issues concerning Bangladesh. He stated that India had already clarified its stance on the return of Sheikh Hasina, who was sentenced to death for crimes against humanity. India also commented on allegations regarding Jamaat-e-Islami lawmaker Amir Hamza attempting to convert a person.",
+        "hook_bn": "সংখ্যালঘুদের ওপর সহিংসতা নিয়ে ভারতের উদ্বেগ",
+        "kicker_bn": "পররাষ্ট্র মন্ত্রণালয়",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-04T13:03:07.673800+00:00"
+      }
+    },
+    {
+      "story_id": "b7c02e5b-b017-5334-9aa4-39085ee6a14c",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#SuhrawardyUdyan",
+        "#DhakaPolice"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1561314858-65c3c7b6ea6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8eW91dGglMjBpbmp1cmVkJTIwY3J1ZGUlMjBib21iJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk2Mzg5MzM5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-04T12:22:38+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.75,
+      "rank_score": 4.3862,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/426628/man-injured-in-crude-bomb-blast-at-suhrawardy",
+          "title": "Man injured in crude bomb blast at Suhrawardy Udyan",
+          "snippet": "Man injured in crude bomb blast at Suhrawardy Udyan"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/crime/youth-injured-crude-bomb-blast-inside-suhrawardy-udyan-1623116",
+          "title": "Youth injured in crude bomb blast inside Suhrawardy Udyan",
+          "snippet": "Youth injured in crude bomb blast inside Suhrawardy Udyan"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/man-injured-crude-bomb-goes-during-alleged-attempt-target-police-vehicle-4352681",
+          "title": "Man injured as crude bomb goes off during alleged attempt to target police vehicle",
+          "snippet": "Man injured as crude bomb goes off during alleged attempt to target police vehicle"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/capital/post-1229342/",
+          "title": "রাজধানীতে ককটেল বিস্ফোরণ ঘটাতে গিয়ে যুবক আহত",
+          "snippet": "রাজধানীতে ককটেল বিস্ফোরণ ঘটাতে গিয়ে যুবক আহত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সোহরাওয়ার্দী উদ্যানে ককটেল বিস্ফোরণে যুবক আহত",
+        "title_en": "Youth injured in crude bomb blast at Suhrawardy Udyan",
+        "summary_bn": "রাজধানীর সোহরাওয়ার্দী উদ্যানে ককটেল বিস্ফোরণে মো. জুনায়েদ নামের এক যুবক আহত হয়েছেন।",
+        "summary_en": "A 20-year-old man was injured in a crude bomb explosion at Suhrawardy Udyan in the capital.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-04T12:22:38+00:00",
+        "lead_bn": "রাজধানীর সোহরাওয়ার্দী উদ্যানে ককটেল বিস্ফোরণে মো. জুনায়েদ নামের এক যুবক আহত হয়েছেন।",
+        "lead_en": "A 20-year-old man was injured in a crude bomb explosion at Suhrawardy Udyan in the capital.",
+        "bullets_bn": [
+          "রমনা কালী মন্দির সংলগ্ন ভেতরে পলিথিনে মোড়ানো বস্তু হাতে নেওয়ার পর এ বিস্ফোরণ ঘটে।",
+          "আহত মো. জুনায়েদের বয়স ২০ বছর এবং তার বাড়ি বরিশাল জেলার মুলাদী উপজেলায়।",
+          "শাহবাগ থানা পুলিশ তাকে আটক করেছে এবং তিনি ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন।"
+        ],
+        "bullets_en": [
+          "The explosion occurred after the 20-year-old picked up a polythene-wrapped object inside the park near Ramna Kali Temple.",
+          "The injured youth, named Md Junaed, is a resident of Muladi upazila in Barishal district.",
+          "Police detained him and he is currently undergoing treatment at Dhaka Medical College Hospital."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "৪ ডিসেম্বর বিকেল ৪টার দিকে সোহরাওয়ার্দী উদ্যানের ভেতরে রমনা কালী মন্দির সংলগ্ন এলাকায় এই বিস্ফোরণের ঘটনা ঘটে। পুলিশ ঘটনার পর মো. জুনায়েদকে আটক করে এবং তাকে ঢাকা মেডিকেল কলেজ হাসপাতালের জরুরি বিভাগে ভর্তি করা হয়।",
+        "details_en": "The explosion took place on December 4 at around 4:00 PM inside Suhrawardy Udyan near the Ramna Kali Temple area. Following the incident, police detained Md Junaed, who was subsequently admitted to the emergency department of Dhaka Medical College Hospital.",
+        "hook_bn": "সোহরাওয়ার্দী উদ্যানে ককটেল বিস্ফোরণে যুবক আহত",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 2,
+      "outlet_count": 5,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-04T12:02:27.312202+00:00"
+        "checked_at": "2026-12-04T13:03:07.673800+00:00"
       }
     },
     {
-      "story_id": "12fc8ae4-a7a9-56b4-b25b-00143a379b7f",
+      "story_id": "f9365da4-3ba9-524f-8be2-beed89088cf9",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -89,299 +193,271 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/04/og_1796385198_6b12a9ae7a493.jpeg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-04%2F2thm6p79%2FThammmm.jpg?rect=0%2C56%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-04T11:53:18+00:00",
+      "published_at": "2026-12-04T11:04:40+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.75,
-      "rank_score": 3.2801,
+      "importance_score": 6.0,
+      "rank_score": 3.215,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/politics/news/1186836",
-          "title": "১৩ ডিসেম্বর চট্টগ্রামের জনসভা গণজোয়ারে পরিণত হবে: শামীম",
-          "snippet": "১৩ ডিসেম্বর চট্টগ্রামের জনসভা গণজোয়ারে পরিণত হবে: শামীম"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/politics/502976",
-          "title": "চট্টগ্রামে ১৩ ডিসেম্বর বিএনপির জনসভা গণজোয়ারে পরিণত হবে : শামীম",
-          "snippet": "চট্টগ্রামে ১৩ ডিসেম্বর বিএনপির জনসভা গণজোয়ারে পরিণত হবে : শামীম"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/rc2sm8uuq4",
+          "title": "৭ ইসলামি দলের প্রস্তাবিত উপদেষ্টা কমিটির ক্ষমতা নিয়ে আপত্তি, মতৈক্য হয়নি জোট নিয়েও",
+          "snippet": "৭ ইসলামি দলের প্রস্তাবিত উপদেষ্টা কমিটির ক্ষমতা নিয়ে আপত্তি, মতৈক্য হয়নি জোট নিয়েও"
         }
       ],
       "daily_buzz": {
-        "title_bn": "১৩ ডিসেম্বর চট্টগ্রামের জনসভা গণজোয়ারে পরিণত হবে: শামীম",
-        "title_en": "Chittagong rally on December 13 will become a mass wave: Shamim",
-        "summary_bn": "আগামী ১৩ ডিসেম্বর চট্টগ্রামে বিএনপির জনসভা স্মরণকালের বৃহত্তম সমাবেশে পরিণত হবে বলে প্রত্যাশা করছেন দলটির কেন্দ্রীয় সাংগঠনিক সম্পাদক মাহবুবের রহমান শামীম।",
-        "summary_en": "BNP central organizing secretary Mahbubur Rahman Shamim expects the party rally in Chittagong on December 13 to become the largest gathering ever.",
+        "title_bn": "সাত ইসলামি দলের ঐক্যের রূপরেখায় উপদেষ্টা কমিটির ক্ষমতা নিয়ে আপত্তি উঠেছে",
+        "title_en": "Objections arise over advisory committee power in seven Islamic parties alliance",
+        "summary_bn": "হেফাজতে ইসলামের প্রস্তাবিত সাত দলের ঐক্যের রূপরেখায় উপদেষ্টা কমিটির ক্ষমতা ও গঠন নিয়ে কয়েকটি দলের আপত্তির কারণে ঐক্যের রূপরেখা এখনো চূড়ান্ত হয়নি।",
+        "summary_en": "The organizational framework of seven Islamic parties alliance remains unfinalized due to objections from some parties over the advisory committee's power.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-04T11:53:18+00:00",
-        "lead_bn": "আগামী ১৩ ডিসেম্বর চট্টগ্রামে বিএনপির জনসভা স্মরণকালের বৃহত্তম সমাবেশে পরিণত হবে বলে প্রত্যাশা করছেন দলটির কেন্দ্রীয় সাংগঠনিক সম্পাদক মাহবুবের রহমান শামীম।",
-        "lead_en": "BNP central organizing secretary Mahbubur Rahman Shamim expects the party rally in Chittagong on December 13 to become the largest gathering ever.",
+        "published_at": "2026-12-04T11:04:40+00:00",
+        "lead_bn": "হেফাজতে ইসলামের প্রস্তাবিত সাত দলের ঐক্যের রূপরেখায় উপদেষ্টা কমিটির ক্ষমতা ও গঠন নিয়ে কয়েকটি দলের আপত্তির কারণে ঐক্যের রূপরেখা এখনো চূড়ান্ত হয়নি।",
+        "lead_en": "The organizational framework of seven Islamic parties alliance remains unfinalized due to objections from some parties over the advisory committee's power.",
         "bullets_bn": [
-          "মাহবুবের রহমান শামীম জনসভা সফল করতে দলের সব পর্যায়ের নেতাকর্মীদের ঐক্যবদ্ধভাবে কাজ করার আহ্বান জানান।",
-          "পার্বত্য চট্টগ্রামে সশস্ত্র সন্ত্রাসী গোষ্ঠীগুলোর তৎপরতা দেশের সার্বভৌমত্ব ও জননিরাপত্তার জন্য গুরুতর হুমকি হয়ে দাঁড়িয়েছে।",
-          "বিগত জাতীয় নির্বাচনে ইলেকশন ইঞ্জিনিয়ারিংয়ের সঙ্গে জড়িত ব্যক্তিদের নির্বাচন কমিশন থেকে অপসারণের দাবি জানানো হয়েছে।"
+          "প্রস্তাবিত কমিটিতে হেফাজতের আমির শাহ মুহিব্বুল্লাহ বাবুনগরীসহ ১৬ জনের নাম ছিল।",
+          "হেফাজতের যুগ্ম মহাসচিব আজিজুল হক ইসলামাবাদী জানান রাজনৈতিক দলগুলোর আপত্তির কারণে উপদেষ্টা কমিটি বাদ দেওয়া হয়েছে।",
+          "আলোচনায় থাকা কয়েকটি নেতার মতে উপদেষ্টা কমিটির প্রস্তাব পুরোপুরি বাদ পড়েনি বরং সদস্যসংখ্যা কমানোর আলোচনা চলছে।"
         ],
         "bullets_en": [
-          "Mahbubur Rahman Shamim called upon party leaders and activists at all levels to work unitedly to make the rally successful.",
-          "Activities of armed terrorist groups in the Chittagong Hill Tracts have become a serious threat to the country's sovereignty and public security.",
-          "A demand has been made to remove individuals involved in election engineering during the past national election from the Election Commission."
+          "The proposed committee included sixteen members including Hefazat amir Shah Muhibbullah Babunagari.",
+          "Hefazat joint secretary general Azizul Haque Islamabadi stated the advisory committee was dropped due to political parties' objections.",
+          "Leaders of some parties in talks say the proposal is not fully dropped but reducing member count is being discussed."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "১৩ ডিসেম্বর চট্টগ্রামে বিএনপির জনসভা",
-        "kicker_bn": "নতুন তারিখ",
+        "details_bn": "কওমি ঘরানার সাতটি ইসলামি রাজনৈতিক দলের প্রস্তাবিত ঐক্যের রূপরেখায় সংসদ ও স্থানীয় সরকার নির্বাচনে প্রার্থী বাছাই এবং আসন বণ্টনে সমঝোতার কথা বলা হয়েছে। আসন নিয়ে বিরোধের মীমাংসা এবং জোটের নীতিবিরোধী কর্মকাণ্ডে সিদ্ধান্ত নেওয়ার ক্ষমতা হেফাজতে ইসলামের প্রস্তাবিত উপদেষ্টা কমিটির হাতে রাখার কথা ছিল। এ নিয়ে মতপার্থক্য থাকায় আবার বৈঠকে বসছে সাত দল।",
+        "details_en": "The proposed unity framework of seven Qawmi-oriented Islamic political parties includes consensus on candidate selection and seat distribution in parliamentary and local government elections. The power to resolve seat disputes and decide on anti-alliance activities was proposed to be held by Hefazat-e-Islam's advisory committee. Due to differences, the seven parties are meeting again on Saturday.",
+        "hook_bn": "সাত ইসলামি দলের ঐক্যের রূপরেখায় আপত্তি",
+        "kicker_bn": "রাজনৈতিক ঐক্য",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "সাত ইসলামি দলের এই ঐক্যপ্রক্রিয়া নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-04T12:02:27.312202+00:00"
-      }
-    },
-    {
-      "story_id": "1573e8bc-84a8-58de-be63-45e8da7bc787",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#UNICEF",
-        "#RedCrescent",
-        "#ClimateRisk"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1651261869702-dfef4fccfebd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dW5pY2VmJTIwcmVkJTIwY3Jlc2NlbnQlMjBwYXJ0bmVyJTIwZW52aXJvbm1lbnR8ZW58MXwwfHx8MTc5NjM4NTcyMXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-04T11:36:28+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6905,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426622/unicef-red-crescent-partner-to-protect-children",
-          "title": "UNICEF, Red Crescent partner to protect children from climate risks",
-          "snippet": "UNICEF, Red Crescent partner to protect children from climate risks"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/502970",
-          "title": "দুর্যোগের ঝুঁকি মোকাবিলায় প্রশিক্ষণ দেবে ইউনিসেফ-রেড ক্রিসেন্ট",
-          "snippet": "দুর্যোগের ঝুঁকি মোকাবিলায় প্রশিক্ষণ দেবে ইউনিসেফ-রেড ক্রিসেন্ট"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জলবায়ু ঝুঁকি থেকে শিশুদের সুরক্ষায় ইউনিসেফ ও রেড ক্রিসেন্টের অংশীদারিত্ব",
-        "title_en": "UNICEF and Red Crescent partner to protect children from climate risks.",
-        "summary_bn": "জলবায়ু ঝুঁকি থেকে শিশুদের সুরক্ষায় অংশীদারিত্ব গড়ে তুলেছে ইউনিসেফ ও রেড ক্রিসেন্ট।",
-        "summary_en": "UNICEF and the Red Crescent have formed a partnership to protect children from climate risks.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-04T11:36:28+00:00",
-        "lead_bn": "জলবায়ু ঝুঁকি থেকে শিশুদের সুরক্ষায় অংশীদারিত্ব গড়ে তুলেছে ইউনিসেফ ও রেড ক্রিসেন্ট।",
-        "lead_en": "UNICEF and the Red Crescent have formed a partnership to protect children from climate risks.",
-        "bullets_bn": [
-          "এই অংশীদারিত্বের মাধ্যমে দুর্যোগ ঝুঁকি মোকাবিলায় প্রশিক্ষণ দেওয়া হবে।",
-          "২৫টি জেলা ও ১০৪টি উপজেলায় এই কার্যক্রম পরিচালিত হবে।",
-          "মোট ৫ হাজার দুর্যোগ ব্যবস্থাপনা কমিটির সদস্য ও অংশীদারকে প্রশিক্ষণ দেওয়া হবে।"
-        ],
-        "bullets_en": [
-          "The partnership aims to provide training to tackle disaster risks.",
-          "The activities will be carried out across 25 districts and 104 upazilas.",
-          "A total of 5,000 disaster management committee members and partners will be trained."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "দুর্যোগের ঝুঁকি মোকাবিলায় প্রশিক্ষণ দেওয়ার জন্য অংশীদারিত্ব করেছে ইউনিসেফ ও রেড ক্রিসেন্ট।",
-        "details_en": "UNICEF and the Red Crescent partnered to provide training to address disaster risks.",
-        "hook_bn": "জলবায়ু ঝুঁকিতে শিশুরা, প্রশিক্ষণে ইউনিসেফ ও রেড ক্রিসেন্ট",
-        "kicker_bn": "জলবায়ু ঝুঁকি",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
+      "desk_importance": 6.0,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-04T12:02:27.312202+00:00"
-      }
-    },
-    {
-      "story_id": "097d5084-28a9-5955-a07c-80b018346dcd",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness"
-      ],
-      "region": "international",
-      "tags": [
-        "#Sports",
-        "#BangladeshCricket"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-04%2Fu7i3i53g%2F989383-01-02.jpg?rect=0%2C0%2C4380%2C2300&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-04T10:50:42+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.2542,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/cricket/81fkrkbuqw",
-          "title": "চাপে দক্ষিণ আফ্রিকা, মোস্তাফিজ উইকেট নেওয়ার পর রিভিউতে বাঁচলেন কেশিলে",
-          "snippet": "চাপে দক্ষিণ আফ্রিকা, মোস্তাফিজ উইকেট নেওয়ার পর রিভিউতে বাঁচলেন কেশিলে"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/sports/cricket/1186835",
-          "title": "লিটনের দুর্দান্ত ক্যাচে ফিরলেন জর্ডান হারম্যান",
-          "snippet": "লিটনের দুর্দান্ত ক্যাচে ফিরলেন জর্ডান হারম্যান"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/bangladesh-south-africa-one-day-match/",
-          "title": "সরাসরি সেন্ট জর্জে’স পার্ক: বাংলাদেশ-সাউথ আফ্রিকা",
-          "snippet": "সরাসরি সেন্ট জর্জে’স পার্ক: বাংলাদেশ-সাউথ আফ্রিকা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "দক্ষিণ আফ্রিকার বিপক্ষে ফিল্ডিং করছে বাংলাদেশ",
-        "title_en": "Bangladesh is fielding against South Africa",
-        "summary_bn": "টস জিতে ফিল্ডিংয়ে নামা বাংলাদেশ দল দক্ষিণ আফ্রিকার বিপক্ষে ওয়ানডে সিরিজে খেলছে।",
-        "summary_en": "Opting to field after winning the toss, the Bangladesh team is playing an ODI series against South Africa.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-04T10:50:42+00:00",
-        "lead_bn": "টস জিতে ফিল্ডিংয়ে নামা বাংলাদেশ দল দক্ষিণ আফ্রিকার বিপক্ষে ওয়ানডে সিরিজে খেলছে।",
-        "lead_en": "Opting to field after winning the toss, the Bangladesh team is playing an ODI series against South Africa.",
-        "bullets_bn": [
-          "মোস্তাফিজুর রহমানের বলে উইকেটের পেছনে ক্যাচ দিয়ে সাজঘরে ফিরেছেন দক্ষিণ আফ্রিকার ওপেনার জর্ডান হেরমান।",
-          "শরীফুল ইসলামের বলে সিনেথেম্বা কেশিলে এলবিডব্লু হলেও রিভিউ নিয়ে বেঁচে গেছেন।",
-          "বাংলাদেশ একাদশে তাসকিন আহমেদের জায়গায় খালেদ আহমেদ ঢুকেছেন এবং দক্ষিণ আফ্রিকা একাদশে তিনটি পরিবর্তন এসেছে।"
-        ],
-        "bullets_en": [
-          "South Africa opener Jordan Hermann returned to the dressing room after catching behind off Mustafizur Rahman's delivery.",
-          "Cetinhemba Tshabalala survived an LBW decision through review after being given out off Shoriful Islam's delivery.",
-          "Khaled Ahmed entered the Bangladesh XI in place of Taskin Ahmed, and South Africa made three changes to their XI."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "তিন ম্যাচের ওয়ানডে সিরিজে ১-০তে এগিয়ে রয়েছে স্বাগতিক দল দক্ষিণ আফ্রিকা। সম্প্রচারে জটিলতা দেখা দেওয়ায় টিভিতে খেলা দেখতে কিছু সমস্যা হয়েছিল এবং প্রোটিয়া অধিনায়ক কেশভ মহারাজ জানিয়েছেন স্কোয়াড রোটেশনের অংশ হিসেবে একাদশে তিনটি পরিবর্তন আনা হয়েছে।",
-        "details_en": "Hosts South Africa are leading 1-0 in the three-match ODI series. Due to broadcasting complications, there were initial issues watching the match on TV, and Proteas captain Keshav Maharaj stated that three changes were made to the XI as part of squad rotation.",
-        "hook_bn": "দক্ষিণ আফ্রিকার বিপক্ষে বাংলাদেশের ম্যাচ",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "আজকের ম্যাচে বাংলাদেশের বোলিং আক্রমণ কেমন লাগছে আপনার কাছে?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-04T12:02:27.312202+00:00"
-      }
-    },
-    {
-      "story_id": "3eca1a6f-7961-5be9-abbe-68fd1dfb35f2",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "society_education"
-      ],
-      "region": "international",
-      "tags": [
-        "#AmitShah",
-        "#IndiaParliament",
-        "#RahulGandhi"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/01/2024-10-31T090904Z_2039488751_RC2IVAABNCX1_RTRMADP_3_CANADA-INDIA-SIKH-SEPARATISTS-1768361399.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-04T10:11:57+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.7221,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss",
-          "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
-          "snippet": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/foreign/india/985150/%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6%E0%A7%87-%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A7%80-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A7%87%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%85%E0%A6%AE%E0%A6%BF%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%B9",
-          "title": "সংসদে ইসলামবিদ্বেষী মন্তব্য কেন করলেন অমিত শাহ?",
-          "snippet": "সংসদে ইসলামবিদ্বেষী মন্তব্য কেন করলেন অমিত শাহ?"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারতের পার্লামেন্টে ইসলামবিদ্বেষী slur ব্যবহার করলেন অমিত শাহ",
-        "title_en": "Indian minister Amit Shah uses Islamophobic slur in Parliament",
-        "summary_bn": "ভারতের স্বরাষ্ট্রমন্ত্রী ও নরেন্দ্র মোদির ঘনিষ্ঠ সহযোগী অমিত শাহ পার্লামেন্টে মুসলিম আলেমদের উদ্দেশে একটি ইসলামবিদ্বেষী অবমাননাকর শব্দ ব্যবহার করেছেন।",
-        "summary_en": "Indian Home Minister and Modi aide Amit Shah used an Islamophobic slur against Muslim scholars in Parliament.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-04T10:11:57+00:00",
-        "lead_bn": "ভারতের স্বরাষ্ট্রমন্ত্রী ও নরেন্দ্র মোদির ঘনিষ্ঠ সহযোগী অমিত শাহ পার্লামেন্টে মুসলিম আলেমদের উদ্দেশে একটি ইসলামবিদ্বেষী অবমাননাকর শব্দ ব্যবহার করেছেন।",
-        "lead_en": "Indian Home Minister and Modi aide Amit Shah used an Islamophobic slur against Muslim scholars in Parliament.",
-        "bullets_bn": [
-          "উচ্চকক্ষে নির্বাচনি আসনের সীমানা পুনর্নির্ধারণসংক্রান্ত বিতর্কিত একটি বিল নিয়ে আলোচনার সময় শাহ এই মন্তব্য করেন।",
-          "হিন্দিতে কাঠ অর্থ কঠোর এবং মোল্লা বলতে মুসলিম আলেম বোঝায়, যা Hindutva গোষ্ঠীগুলো অবমাননাকর শব্দ হিসেবে ব্যবহার করে।",
-          "সংসদে মুসলিমদের গালি দেওয়ার ঘটনায় দেশের বিরোধী দলীয় নেতা রাহুল গান্ধী তীব্র নিন্দা জানিয়েছেন।"
-        ],
-        "bullets_en": [
-          "Shah made the remark while speaking in the upper house during a debate on a controversial electoral constituencies bill.",
-          "The term combines kath meaning rigid in Hindi and mullah for Muslim scholar, used by Hindutva groups as a slur.",
-          "Opposition leader Rahul Gandhi strongly condemned the home minister for hurling abuse at Muslims in Parliament."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মোদির হিন্দু জাতীয়তাবাদী দল ক্ষমতায় আসার পর থেকে মুসলিম রাজনৈতিক প্রতিনিধিত্ব drastically কমে গেছে এবং সরকারের কোনো মুসলিম সংসদ সদস্য বা মন্ত্রী নেই। বিজেপি-সংযুক্ত গোষ্ঠীগুলো মুসলিমদের খাবার, বিশ্বাস ও কর্মসংস্থান নিয়ে আক্রমণ চালিয়ে আসছে, যার ফলে অনেকে নিজেদের দ্বিতীয় শ্রেণির নাগরিক মনে করেন। রাজনৈতিক বিশ্লেষক অসীম আলী বলেন, শাহর এসব কথা দেশের জনপরিসরে ইসলামবিদ্বেষী আলোচনার স্বাভাবিকীকরণকে ফুটিয়ে তোলে।",
-        "details_en": "Since Modi's Hindu nationalist party came to power, Muslim political representation has drastically decreased with no Muslim MPs or ministers. Groups linked to the BJP have attacked Muslims over food choices, faith and employment, making many feel like second-class citizens. Political analyst Asim Ali stated that Shah's words speak to the normalisation of Islamophobic discourse in the country's public sphere.",
-        "hook_bn": "'দেশটার স্বরাষ্ট্রমন্ত্রী সংসদে দাঁড়িয়ে মুসলিমদের গালি দিয়েছেন'",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-04T12:02:27.312202+00:00"
+        "checked_at": "2026-12-04T13:03:07.673800+00:00"
+      }
+    },
+    {
+      "story_id": "d2227aee-6b41-50ad-a8a4-cd2952e5d6f5",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#DhakaMawaExpressway",
+        "#Munshiganj",
+        "#FireService"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_92ea52617f905eec55b7a32bb66a2ed4.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-04T13:00:58.025711+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.7531,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/several-people-injured-as-4-vehicles-crash-on-dhaka-mawa-expressway",
+          "title": "Several injured as 4 vehicles crash on Dhaka-Mawa Expressway",
+          "snippet": "Several injured as 4 vehicles crash on Dhaka-Mawa Expressway"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824509/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%93%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%AD%E0%A7%87%E0%A6%9F%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%B8%E0%A6%B9-%E0%A6%9A%E0%A6%BE%E0%A6%B0",
+          "title": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে বাস-প্রাইভেটকারসহ চার গাড়ির সংঘর্ষ",
+          "snippet": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে বাস-প্রাইভেটকারসহ চার গাড়ির সংঘর্ষ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে চার গাড়ির সংঘর্ষে বেশ কয়েকজন সামান্য আহত হয়েছেন।",
+        "title_en": "Several injured as four vehicles crash on Dhaka-Mawa Expressway.",
+        "summary_bn": "মুন্সীগঞ্জের শ্রীনগরে ঢাকা-মাওয়া এক্সপ্রেসওয়েতে তিনটি বাস ও একটি প্রাইভেটকারের সংঘর্ষে বেশ কয়েকজন সামান্য আহত হয়েছেন।",
+        "summary_en": "Three buses and a private car have crashed on the Dhaka-Mawa Expressway in Srinagar, Munshiganj, leaving several people slightly injured.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-04T13:00:58.025711+00:00",
+        "lead_bn": "মুন্সীগঞ্জের শ্রীনগরে ঢাকা-মাওয়া এক্সপ্রেসওয়েতে তিনটি বাস ও একটি প্রাইভেটকারের সংঘর্ষে বেশ কয়েকজন সামান্য আহত হয়েছেন।",
+        "lead_en": "Three buses and a private car have crashed on the Dhaka-Mawa Expressway in Srinagar, Munshiganj, leaving several people slightly injured.",
+        "bullets_bn": [
+          "দুর্ঘটনাটি ঘটে মাওয়ামুখী লেনে ছনবাড়ী ব্রিজের ঢালের কাছে।",
+          "মুন্সীগঞ্জ ফায়ার সার্ভিস ও সিভিল ডিফেন্সের উপসহকারী পরিচালক মুহাম্মদ সফিকুল ইসলাম দুর্ঘটনার তথ্য নিশ্চিত করেন।",
+          "ফায়ার সার্ভিসের দুটি ইউনিট ঘটনাস্থলে পৌঁছে উদ্ধারকাজ পরিচালনা করে।"
+        ],
+        "bullets_en": [
+          "The accident occurred on the Mawa-bound lane near the slope of Chhanbari Bridge.",
+          "Muhammad Shafiqul Islam, deputy assistant director of Munshiganj Fire Service and Civil Defence, confirmed the details.",
+          "Two units of the Srinagar Fire Station rushed to the scene to carry out rescue operations."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ফায়ার সার্ভিসের ভাষ্য অনুযায়ী, একটি বাস নিয়ন্ত্রণ হারিয়ে সড়কে পার্ক করা একটি প্রাইভেটকারকে ধাক্কা দেয়। পেছন থেকে আসা আরও দুটি বাস নিয়ন্ত্রণ হারিয়ে এই যানগুলোতে ধাক্কা দিলে চার গাড়ির সংঘর্ষ ঘটে। বিএমএফ পরিবহন, সেবা গ্রীন লাইন পরিবহন ও নড়াইল এক্সপ্রেসের বাস এবং একটি প্রাইভেটকার এই দুর্ঘটনায় পড়ে। সামান্য আহত ব্যক্তিদের প্রাথমিক চিকিৎসা দিয়ে নিরাপদে সরিয়ে নেওয়া হয়। ফায়ার সার্ভিস কর্মকর্তা গতিসীমা মানা এবং ঝুঁকিপূর্ণ ওভারটেকিং এড়ানোর তাগিদ দিয়েছেন।",
+        "details_en": "According to the Fire Service, a bus lost control and rammed into a private car parked on the road. Two more buses coming from behind subsequently lost control and crashed into the vehicles, involving BMF Paribahan, Seba Green Line Paribahan, Narail Express buses, and a private car. The injured received first aid and left safely. Fire service officials urged drivers to follow speed limits and avoid risky overtaking.",
+        "hook_bn": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে চার গাড়ির সংঘর্ষ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-04T13:03:07.673800+00:00"
+      }
+    },
+    {
+      "story_id": "5d476b5f-207a-5e82-ba9c-491a9cf5a6c8",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "international",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-23%2F99cwz0az%2FAI.-Reuters1.png?rect=0%2C74%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-04T12:12:50+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3841,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/technology/artificial-intelligence/zyz0xlkgrs",
+          "title": "এআইয়ের কারণে তথ্যের নিরাপত্তাব্যবস্থা দ্রুত হালনাগাদের আহ্বান ৮ প্রযুক্তিপ্রতিষ্ঠানের",
+          "snippet": "এআইয়ের কারণে তথ্যের নিরাপত্তাব্যবস্থা দ্রুত হালনাগাদের আহ্বান ৮ প্রযুক্তিপ্রতিষ্ঠানের"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "তথ্যের নিরাপত্তাব্যবস্থা দ্রুত হালনাগাদের আহ্বান ৮ প্রযুক্তিপ্রতিষ্ঠানের",
+        "title_en": "Eight tech firms urge swift updates to data security systems",
+        "summary_bn": "কৃত্রিম বুদ্ধিমত্তার অগ্রগতির ফলে প্রচলিত এনক্রিপশন প্রযুক্তির নিরাপত্তা নিয়ে উদ্বেগ বাড়ায় তথ্যের নিরাপত্তাব্যবস্থা দ্রুত হালনাগাদের আহ্বান জানিয়েছে আটটি প্রযুক্তিপ্রতিষ্ঠান।",
+        "summary_en": "Eight tech firms urged swift updates to data security systems amid growing concerns over traditional encryption technology security from AI advancements.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-04T12:12:50+00:00",
+        "lead_bn": "কৃত্রিম বুদ্ধিমত্তার অগ্রগতির ফলে প্রচলিত এনক্রিপশন প্রযুক্তির নিরাপত্তা নিয়ে উদ্বেগ বাড়ায় তথ্যের নিরাপত্তাব্যবস্থা দ্রুত হালনাগাদের আহ্বান জানিয়েছে আটটি প্রযুক্তিপ্রতিষ্ঠান।",
+        "lead_en": "Eight tech firms urged swift updates to data security systems amid growing concerns over traditional encryption technology security from AI advancements.",
+        "bullets_bn": [
+          "ওপেনএআই, অ্যানথ্রপিক, মাইক্রোসফট, গুগল, অ্যামাজন, অ্যাপল, ওরাকল ও ক্লাউডফ্লেয়ার এই আহ্বান জানিয়েছে।",
+          "যুক্তরাষ্ট্রের জাতীয় নিরাপত্তা সংস্থার সতর্কবার্তার পর প্রতিষ্ঠানগুলো এই আহ্বান জানাল।",
+          "এনএসএর সতর্কবার্তায় বলা হয়েছে, শীর্ষস্থানীয় এআই প্রতিষ্ঠানগুলোর উদ্ভাবন প্রচলিত এনক্রিপশন ব্যবস্থার জন্য উল্লেখযোগ্য হুমকি তৈরি করতে পারে।"
+        ],
+        "bullets_en": [
+          "OpenAI, Anthropic, Microsoft, Google, Amazon, Apple, Oracle, and Cloudflare issued this call.",
+          "The firms issued this call following a warning from the United States National Security Agency.",
+          "The NSA warning stated that top AI firm innovations could pose significant threats to traditional encryption systems."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কৃত্রিম বুদ্ধিমত্তার সাম্প্রতিক অগ্রগতি প্রচলিত এনক্রিপশন পদ্ধতির দুর্বলতা শনাক্ত করার প্রক্রিয়া দ্রুত করে তুলতে পারে। কোয়ান্টাম কম্পিউটার ছাড়াও এআইয়ের অগ্রগতি বিদ্যমান নিরাপত্তাব্যবস্থাকে ঝুঁকির মুখে ফেলতে পারে। এ কারণে বিভিন্ন প্রতিষ্ঠানকে পোস্ট–কোয়ান্টাম ক্রিপ্টোগ্রাফি ব্যবস্থা ব্যবহারের পরামর্শ দিয়ে আসছে এনএসএ। অ্যানথ্রপিক জানিয়েছে, তাদের সর্বশেষ এআই মডেলগুলোর একটি বিশ্বের অত্যাধুনিক এনক্রিপশনের সম্ভাব্য দুর্বলতা শনাক্ত করতে সক্ষম হয়েছে।",
+        "details_en": "Recent artificial intelligence advances can speed up identifying vulnerabilities in traditional encryption methods. Besides quantum computers, AI progress can put existing security systems at risk. For this reason, the NSA has been advising institutions to use post-quantum cryptography systems. Anthropic stated that one of its latest AI models can identify potential vulnerabilities in some of the world's most sophisticated encryption technologies.",
+        "hook_bn": "পুরোনো নিরাপত্তা প্রটোকলগুলো আর নিরাপদ নেই",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "কৃত্রিম বুদ্ধিমত্তার যুগে ব্যক্তিগত তথ্যের নিরাপত্তা নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-04T13:03:07.673800+00:00"
+      }
+    },
+    {
+      "story_id": "09f6c738-51a5-5916-ac42-ecf7cb53c1d0",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#India",
+        "#BoundaryConference"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjM4OTM4N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-04T11:52:47+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3385,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426623/bangladesh-india-discuss-border-pillar-inspection",
+          "title": "Bangladesh, India discuss border pillar inspection and maintenance",
+          "snippet": "Bangladesh, India discuss border pillar inspection and maintenance"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশ ও ভারতের মধ্যে সীমান্ত স্তম্ভ পরিদর্শন ও রক্ষণাবেক্ষণ নিয়ে আলোচনা হয়েছে",
+        "title_en": "Bangladesh and India discuss border pillar inspection and maintenance",
+        "summary_bn": "নতুন দিল্লি অনুষ্ঠিত ষষ্ঠ যৌথ সীমান্ত সম্মেলনে বাংলাদেশ ও ভারত সীমান্ত স্তম্ভ পরিদর্শন এবং রক্ষণাবেক্ষণ নিয়ে আলোচনা করেছে।",
+        "summary_en": "Bangladesh and India discussed border pillar inspection and maintenance at the 6th Joint Boundary Conference held in New Delhi.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-04T11:52:47+00:00",
+        "lead_bn": "নতুন দিল্লি অনুষ্ঠিত ষষ্ঠ যৌথ সীমান্ত সম্মেলনে বাংলাদেশ ও ভারত সীমান্ত স্তম্ভ পরিদর্শন এবং রক্ষণাবেক্ষণ নিয়ে আলোচনা করেছে।",
+        "lead_en": "Bangladesh and India discussed border pillar inspection and maintenance at the 6th Joint Boundary Conference held in New Delhi.",
+        "bullets_bn": [
+          "সম্মেলনে নতুন সীমান্ত স্তম্ভ ও স্ট্রিপ ম্যাপ নিয়ে আলোচনা করা হয়েছে।",
+          "বৈঠকে অন্যান্য প্রযুক্তিগত বিষয় নিয়েও আলোচনা হয়েছে।",
+          "ষষ্ঠ যৌথ সীমান্ত সম্মেলনটি নতুন দিল্লিতে অনুষ্ঠিত হয়েছে।"
+        ],
+        "bullets_en": [
+          "The conference discussed new boundary pillars and strip maps.",
+          "Other technical matters were also discussed at the meeting.",
+          "The 6th Joint Boundary Conference was held in New Delhi."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নতুন দিল্লিতে অনুষ্ঠিত ষষ্ঠ যৌথ সীমান্ত সম্মেলনে সীমান্ত স্তম্ভ পরিদর্শন ও রক্ষণাবেক্ষণসহ নতুন সীমান্ত স্তম্ভ, স্ট্রিপ ম্যাপ এবং অন্যান্য প্রযুক্তিগত বিষয় নিয়ে আলোচনা করা হয়।",
+        "details_en": "The 6th Joint Boundary Conference in New Delhi discussed border pillar inspection and maintenance, new boundary pillars, strip maps, and other technical matters.",
+        "hook_bn": "সীমান্ত স্তম্ভ ও স্ট্রিপ ম্যাপ নিয়ে আলোচনা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-04T13:03:07.673800+00:00"
       }
     }
   ]
