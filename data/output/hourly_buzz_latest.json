@@ -1,173 +1,415 @@
 {
-  "updated_at": "2026-12-05T08:00:48.737047",
-  "total_stories": 2,
+  "updated_at": "2026-12-05T09:00:43.138385",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "acbe0fc9-5eb7-56bd-af01-188588174f0b",
-      "primary_category": "governance_law",
+      "story_id": "6e470ed7-27d4-59f5-91a0-db1f70d1394b",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law",
-        "economy_business"
+        "economy_business",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#DhakaMetropolitanPolice",
-        "#BangladeshPolice"
+        "#TariqueRahman",
+        "#Bangladesh",
+        "#Mokamtala"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2019/08/28/handcuffs.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/933164604_1673681301122908_7824375899831047719_n.jpg",
       "image_caption": null,
-      "published_at": "2026-12-05T07:40:00+00:00",
+      "published_at": "2026-12-05T08:15:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.1387,
+      "importance_score": 7.5,
+      "rank_score": 5.3803,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/dmp-arrests-474-24-hours-files-48-cases-1623606",
-          "title": "DMP arrests 474 in 24 hours, files 48 cases",
-          "snippet": "DMP arrests 474 in 24 hours, files 48 cases"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/crime/bxtrk4d43d",
-          "title": "ঢাকায় ২৪ ঘণ্টায় ৪৭৪ ব্যক্তি গ্রেপ্তার",
-          "snippet": "ঢাকায় ২৪ ঘণ্টায় ৪৭৪ ব্যক্তি গ্রেপ্তার"
+          "url": "https://www.tbsnews.net/bangladesh/pm-promises-cut-fuel-electricity-prices-when-economy-permits-1623646",
+          "title": "PM promises to cut fuel, electricity prices when economy permits",
+          "snippet": "PM promises to cut fuel, electricity prices when economy permits"
         },
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/dmp-arrests-474-in-24-hours-files-48-cases",
-          "title": "DMP arrests 474 in 24 hours, files 48 cases",
-          "snippet": "DMP arrests 474 in 24 hours, files 48 cases"
+          "url": "https://thefinancialexpress.com.bd/national/pm-promises-to-cut-fuel-electricity-prices-when-economy-permits",
+          "title": "PM promises to cut fuel, electricity prices when economy permits",
+          "snippet": "PM promises to cut fuel, electricity prices when economy permits"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824657/%E0%A6%A4%E0%A7%87%E0%A6%B2-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%83%E0%A6%96%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6-%E0%A6%95%E0%A6%B0%E0%A6%9B%E0%A6%BF-%E0%A6%B8%E0%A7%81%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%86%E0%A6%B8%E0%A6%B2%E0%A7%87%E0%A6%87",
+          "title": "তেল-বিদ্যুতের দাম বাড়ায় দুঃখপ্রকাশ করছি, সুযোগ আসলেই কমাবো: প্রধানমন্ত্রী",
+          "snippet": "তেল-বিদ্যুতের দাম বাড়ায় দুঃখপ্রকাশ করছি, সুযোগ আসলেই কমাবো: প্রধানমন্ত্রী"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকায় ২৪ ঘণ্টায় ৪৭৪ জন গ্রেপ্তার ও ৪৮ মামলা",
-        "title_en": "DMP arrests 474 in 24 hours, files 48 cases",
-        "summary_bn": "রাজধানীতে নিয়মিত অভিযানের অংশ হিসেবে গত ৫ ডিসেম্বর সকাল পর্যন্ত ২৪ ঘণ্টায় ৪৭৪ জনকে গ্রেপ্তার করেছে ঢাকা মেট্রোপলিটন পুলিশ।",
-        "summary_en": "Dhaka Metropolitan Police arrested 474 people during regular drives across the capital in the 24 hours to 5 December morning.",
+        "title_bn": "সুযোগ পেলে তেল ও বিদ্যুতের দাম কমানোর আশ্বাস দিয়েছেন প্রধানমন্ত্রী তারেক রহমান।",
+        "title_en": "Prime Minister Tarique Rahman promised to reduce fuel and electricity prices when possible.",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান দেশের অর্থনৈতিক পরিস্থিতি অনুকূলে এলে জ্বালানি তেল ও বিদ্যুতের দাম কমানোর প্রতিশ্রুতি দিয়েছেন।",
+        "summary_en": "Prime Minister Tarique Rahman promised to reduce fuel and electricity prices when the country's economic condition allows.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "economy_business"
+          "economy_business",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-05T07:40:00+00:00",
-        "lead_bn": "রাজধানীতে নিয়মিত অভিযানের অংশ হিসেবে গত ৫ ডিসেম্বর সকাল পর্যন্ত ২৪ ঘণ্টায় ৪৭৪ জনকে গ্রেপ্তার করেছে ঢাকা মেট্রোপলিটন পুলিশ।",
-        "lead_en": "Dhaka Metropolitan Police arrested 474 people during regular drives across the capital in the 24 hours to 5 December morning.",
+        "published_at": "2026-12-05T08:15:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান দেশের অর্থনৈতিক পরিস্থিতি অনুকূলে এলে জ্বালানি তেল ও বিদ্যুতের দাম কমানোর প্রতিশ্রুতি দিয়েছেন।",
+        "lead_en": "Prime Minister Tarique Rahman promised to reduce fuel and electricity prices when the country's economic condition allows.",
         "bullets_bn": [
-          "গ্রেপ্তার ব্যক্তিদের মধ্যে নিষিদ্ধ সংগঠনের ৪৮ জন সদস্য রয়েছে।",
-          "অভিযানে ৪৮টি মামলা দায়ের করা হয়েছে বলে জানিয়েছেন ডিএমপির মিডিয়া বিভাগের উপকমিশনার মফিদুল ইসলাম।",
-          "পুলিশ বিদেশি পিস্তল, পেট্রল, ককটেল, মাদক, অস্ত্র, নগদ টাকা ও মোবাইল ফোন উদ্ধার করেছে।"
+          "বগুড়ার মোকামতলা উচ্চ বিদ্যালয় মাঠে আয়োজিত জনসভায় এই ঘোষণা দেন প্রধানমন্ত্রী তারেক রহমান।",
+          "সরকার আগামী চার থেকে পাঁচ বছরের মধ্যে সুযোগ পেলে এই দাম কমানোর উদ্যোগ নেবে বলে জানান তিনি।",
+          "বিশ্ববাজারে জ্বালানির মূল্যবৃদ্ধি এবং আমদানির কারণে সরকার বাধ্য হয়ে দাম বাড়িয়েছিল বলে জানান প্রধানমন্ত্রী।"
         ],
         "bullets_en": [
-          "The arrested total includes 48 members of organisations whose activities are now banned.",
-          "A total of 48 cases were filed during the drives, said DMP Deputy Commissioner Media Mafijul Islam.",
-          "Police recovered a foreign-made pistol, petrol, crude bombs, drugs, weapons, cash and mobile phones."
+          "Prime Minister Tarique Rahman made the announcement while addressing a public rally at Mokamtala High School ground.",
+          "He said the government would take the initiative to reduce prices over the next four to five years whenever possible.",
+          "The prime minister stated that the government had to increase prices due to global market rates and imported fuel costs."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গ্রেপ্তার ব্যক্তিদের মধ্যে রামনা বিভাগে ২৩, লালবাগে ৪৭, ওয়ারীতে ৭৪, মতিঝিলে ৬০, তেজগাঁওয়ে ৭০, মিরপুরে ১১৮, গুলশানে ২৫, উত্তরায় ৫১ এবং গোয়েন্দা শাখায় ৬ জন রয়েছে। এছাড়া পুলিশ অভিযানে একটি গাড়ি ও একজন ভিকটিমকে উদ্ধার করেছে।",
-        "details_en": "Of the total, 23 were arrested from Ramna division, 47 from Lalbagh, 74 from Wari, 60 from Motijheel, 70 from Tejgaon, 118 from Mirpur, 25 from Gulshan, 51 from Uttara and six others by the Detective Branch. Police also rescued a victim and seized a private car.",
-        "hook_bn": "ঢাকায় ২৪ ঘণ্টায় ৪৭৪ ব্যক্তি গ্রেপ্তার",
-        "kicker_bn": null,
+        "impact_bn": "দাম কমালে সাধারণ মানুষের ওপর থেকে অর্থনৈতিক চাপ কিছুটা কমবে।",
+        "impact_en": "Price reductions would provide some relief to ease the burden on people.",
+        "details_bn": "প্রধানমন্ত্রী বলেন, সরকার বিশ্ববাজারে জ্বালানির মূল্যবৃদ্ধির কারণে দাম বাড়াতে বাধ্য হয়েছিল কারণ বাংলাদেশ বিদেশ থেকে বৈদেশিক মুদ্রা দিয়ে জ্বালানি আমদানি করে। একই সঙ্গে আন্তর্জাতিক বাজারের সঙ্গে মিলিয়ে গ্যাস ও বিদ্যুতের দামও সমন্বয় করতে হয়েছে। তিনি আরও বলেন, সরকার একটি ভঙ্গুর অর্থনীতি, স্বাস্থ্যসেবা ও শিক্ষা খাত উত্তরাধিকারসূত্রে পেয়েছে এবং দুটি যুদ্ধ বিশ্ব পরিস্থিতিতে অতিরিক্ত অর্থনৈতিক চাপ সৃষ্টি করেছে।",
+        "details_en": "The prime minister said the government had to increase fuel prices because Bangladesh imports fuel from abroad using foreign currency. Prices of gas and electricity also had to be adjusted in line with international rates. He added that the government inherited a fragile economy, healthcare system, and education sector, while global conflicts created additional economic pressures.",
+        "hook_bn": "সুযোগ আসলেই তেল ও বিদ্যুতের দাম কমাব",
+        "kicker_bn": "দাম কমবে",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "জ্বালানি ও বিদ্যুতের দাম সাধারণ মানুষের জীবনে কেমন প্রভাব ফেলছে বলে আপনি মনে করেন?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
       "outlet_count": 3,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-05T08:02:02.034146+00:00"
+        "checked_at": "2026-12-05T09:02:10.442529+00:00"
       }
     },
     {
-      "story_id": "f4d66c1f-72b9-5bb5-9916-99cb96fe5d93",
-      "primary_category": "tech_innovation",
+      "story_id": "7248304e-1a3b-5144-a5ae-5afb461783ca",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "tech_innovation",
-        "governance_law",
+        "sports_fitness",
         "world_diplomacy",
         "society_education"
       ],
       "region": "national",
       "tags": [
-        "#TariqueRahman",
-        "#Bogura",
-        "#BangladeshAirForce",
-        "#MadeInBangladesh"
+        "#MustafizurRahman",
+        "#SouthAfrica"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/drone_story_pm_.jpg",
+      "image_url": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c3RhZGl1bSUyMGZvb3RiYWxsJTIwY3JpY2tldCUyMHNwb3J0cyUyMG1hdGNofGVufDF8MHx8fDE3OTY0MTQ1NjN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-05T05:05:00+00:00",
+      "published_at": "2026-12-05T08:17:40+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.565,
+      "importance_score": 7.0,
+      "rank_score": 4.6989,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/drone-plant-symbol-confidence-promotes-made-bangladesh-identity-pm-1623441",
-          "title": "Drone plant symbol of confidence, promotes 'Made in Bangladesh' identity: PM",
-          "snippet": "Drone plant symbol of confidence, promotes 'Made in Bangladesh' identity: PM"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/qk184pj6o3",
-          "title": "বগুড়ায় ড্রোন তৈরির কারখানার ভিত্তিপ্রস্তর স্থাপন প্রধানমন্ত্রীর",
-          "snippet": "বগুড়ায় ড্রোন তৈরির কারখানার ভিত্তিপ্রস্তর স্থাপন প্রধানমন্ত্রীর"
-        },
-        {
           "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426673/pm-drone-factory-a-symbol-of-confidence-for-armed",
-          "title": "PM: Drone factory a symbol of confidence for armed forces, public",
-          "snippet": "PM: Drone factory a symbol of confidence for armed forces, public"
+          "url": "https://www.dhakatribune.com/sport/cricket/426684/mustafizur-sets-unwanted-odi-record-despite",
+          "title": "Mustafizur sets unwanted ODI record despite four-wicket haul",
+          "snippet": "Mustafizur sets unwanted ODI record despite four-wicket haul"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/sport/cricket/985340/%E0%A7%A8%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AC%E0%A7%9F%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1",
+          "title": "২০ বছর বয়সে বাংলাদেশের বিপক্ষে বিশ্বরেকর্ড প্রিটোরিয়াসের",
+          "snippet": "২০ বছর বয়সে বাংলাদেশের বিপক্ষে বিশ্বরেকর্ড প্রিটোরিয়াসের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বগুড়ায় ড্রোন তৈরির কারখানার ভিত্তিপ্রস্তর স্থাপন করলেন প্রধানমন্ত্রী",
-        "title_en": "Prime Minister lays foundation stone of drone factory in Bogura",
-        "summary_bn": "প্রধানমন্ত্রী তারিক রহমান ৫ ডিসেম্বর বগুড়ার এরুলিয়া এয়ারফিল্ডে বাংলাদেশ বিমান বাহিনীর একটি ড্রোন উৎপাদন ও সংযোজন কারখানার ভিত্তিপ্রস্তর স্থাপন করেছেন।",
-        "summary_en": "Prime Minister Tarique Rahman on 5 December laid the foundation stone of a BAF drone manufacturing and assembly plant in Bogura.",
+        "title_bn": "দক্ষিণ আফ্রিকার বিপক্ষে ওয়ানডেতে মোস্তাফিজের চার উইকেট ও প্রিটোরিয়াসের বিশ্বরেকর্ড।",
+        "title_en": "Mustafizur takes four wickets and Pretorius sets world record against Bangladesh.",
+        "summary_bn": "দক্ষিণ আফ্রিকার বিপক্ষে দ্বিতীয় ওয়ানডেতে মোস্তাফিজুর রহমান চার উইকেট পেলেও ৯৪ রান খরচ করেন এবং ২০ বছর বয়সে শতক হাঁকিয়ে বিশ্বরেকর্ড গড়েন লුවන්-ড্রে প্রিটোরিয়াস।",
+        "summary_en": "Mustafizur Rahman claimed four wickets while conceding 94 runs against South Africa, as Luan-dre Pretorius set a world record by scoring a century at age 20.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "governance_law",
+          "sports_fitness",
           "world_diplomacy",
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-05T05:05:00+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারিক রহমান ৫ ডিসেম্বর বগুড়ার এরুলিয়া এয়ারফিল্ডে বাংলাদেশ বিমান বাহিনীর একটি ড্রোন উৎপাদন ও সংযোজন কারখানার ভিত্তিপ্রস্তর স্থাপন করেছেন।",
-        "lead_en": "Prime Minister Tarique Rahman on 5 December laid the foundation stone of a BAF drone manufacturing and assembly plant in Bogura.",
+        "published_at": "2026-12-05T08:17:40+00:00",
+        "lead_bn": "দক্ষিণ আফ্রিকার বিপক্ষে দ্বিতীয় ওয়ানডেতে মোস্তাফিজুর রহমান চার উইকেট পেলেও ৯৪ রান খরচ করেন এবং ২০ বছর বয়সে শতক হাঁকিয়ে বিশ্বরেকর্ড গড়েন লුවන්-ড্রে প্রিটোরিয়াস।",
+        "lead_en": "Mustafizur Rahman claimed four wickets while conceding 94 runs against South Africa, as Luan-dre Pretorius set a world record by scoring a century at age 20.",
         "bullets_bn": [
-          "প্রধানমন্ত্রী বলেন, সামরিক ড্রোন তৈরির এই কারখানা সশস্ত্র বাহিনী ও জনগণের জন্য আত্মবিশ্বাসের প্রতীক হবে।",
-          "তিনি দেশীয় শিল্পের বিকাশ ও প্রযুক্তিগত উদ্ভাবনের মাধ্যমে দেশের আত্মনির্ভরশীলতা জোরদার করার ওপর জোর দেন।",
-          "তিনি জানান, ড্রোন প্রযুক্তি কেবল জাতীয় প্রতিরক্ষায় নয়, বরং সীমান্ত ও সমুদ্র পর্যবেক্ষণ এবং দুর্যোগ ব্যবস্থাপনায় কাজ করবে।"
+          "মোস্তাফিজুর রহমান দক্ষিণ আফ্রিকার বিপক্ষে সিরিজের দ্বিতীয় ওয়ানডেতে ১০ ওভার বোলিং করে ৯৪ রান দেন।",
+          "লুয়ান-ড্রে প্রিটোরিয়াস বাংলাদেশের বিপক্ষে ১২৪ রানের ইনিংস খেলে আন্তর্জাতিক ক্রিকেটের তিন সংস্করণে সেঞ্চুরি করা সবচেয়ে কম বয়সী ক্রিকেটার হয়েছেন।",
+          "গেবেখার সেন্ট জর্জেস পার্কে ২০ বছর ২৫২ দিন বয়সে তিন সংস্করণে শতকের এই কীর্তি গড়েন দক্ষিণ আফ্রিকার তরুণ ব্যাটার প্রিটোরিয়াস।"
         ],
         "bullets_en": [
-          "The prime minister said the military drone plant would be a symbol of confidence for the armed forces and the public.",
-          "He stressed developing domestic industries and technological innovation to strengthen the country's self-reliance.",
-          "He stated that UAV technology could contribute to border and maritime surveillance and disaster management alongside national defence."
+          "Mustafizur Rahman bowled 10 overs and conceded 94 runs in the second ODI of the series against South Africa.",
+          "Luan-dre Pretorius became the youngest player to score a century across all three formats of international cricket after hitting 124 runs against Bangladesh.",
+          "South African young batter Pretorius achieved this century milestone across three formats at the age of 20 years and 252 days at St George's Park in Gqerberha."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বগুড়ায় ড্রোন তৈরির কারখানার ভিত্তিপ্রস্তর",
+        "details_bn": "গেবেখার সেন্ট জর্জেস পার্কে তিন ম্যাচের ওয়ানডে সিরিজের দ্বিতীয় ম্যাচে মুখোমুখি হয় বাংলাদেশ ও দক্ষিণ আফ্রিকা। এই ম্যাচে স্বাগতিক দলের তরুণ ব্যাটার লুয়ান-ড্রে প্রিটোরিয়াস ২০ বছর ২৫২ দিন বয়সে আন্তর্জাতিক ক্রিকেটের তিন সংস্করণে সেঞ্চুরি করার বিশ্বরেকর্ড গড়েন। একই ম্যাচে বাংলাদেশের বোলার মোস্তাফিজুর রহমান চার উইকেট শিকার করলেও তার ১০ ওভারের স্পেলে ৯৪ রান খরচ করেন।",
+        "details_en": "Bangladesh and South Africa faced each other in the second match of the three-match ODI series at St George's Park in Gqerberha. In this match, host team's young batter Luan-dre Pretorius set a world record by scoring a century across all three formats of international cricket at 20 years and 252 days old. In the same match, Bangladesh bowler Mustafizur Rahman claimed four wickets but conceded 94 runs in his 10-over spell.",
+        "hook_bn": "প্রিটোরিয়াসের বিশ্বরেকর্ড ও মোস্তাফিজের চার উইকেট",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": "প্রতিরক্ষা খাতে প্রযুক্তিগত আত্মনির্ভরশীলতা অর্জনে এই ড্রোন কারখানা কতটা ভূমিকা রাখবে বলে আপনি মনে করেন?"
+        "question_bn": "দক্ষিণ আফ্রিকার বিপক্ষে ওয়ানডে সিরিজে দলের এই পারফরম্যান্স নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
+      "desk_importance": 7.0,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-05T08:02:02.034146+00:00"
+        "checked_at": "2026-12-05T09:02:10.442529+00:00"
+      }
+    },
+    {
+      "story_id": "7c8a7060-0d2f-5b57-b964-5e8192df720c",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#SavarHospital",
+        "#AbbasSpecializedHospital",
+        "#UpazilaHealthDepartment"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/10/21/savar_cliniq_vandalism.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-05T08:10:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.7184,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/savar-hospital-ordered-suspend-all-operations-after-childs-death-ot-1623631",
+          "title": "Savar hospital ordered to suspend all operations after child's death in OT",
+          "snippet": "Savar hospital ordered to suspend all operations after child's death in OT"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/health/426686/savar-hospital-ordered-to-suspend-all-operations",
+          "title": "Savar hospital ordered to suspend all operations after child’s death",
+          "snippet": "Savar hospital ordered to suspend all operations after child’s death"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাভারের একটি হাসপাতাল বন্ধের নির্দেশ দিয়েছে উপজেলা স্বাস্থ্য বিভাগ।",
+        "title_en": "Savar hospital ordered to suspend all operations after child's death.",
+        "summary_bn": "একটি শিশুর মৃত্যুর পর সাভারের আব্বাস স্পেশালাইজড হসপিটালের সব কার্যক্রম স্থগিতের নির্দেশ দিয়েছে উপজেলা স্বাস্থ্য বিভাগ।",
+        "summary_en": "The Upazila Health Department ordered Abbas Specialized Hospital in Savar to suspend all operations following a child's death.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-05T08:10:00+00:00",
+        "lead_bn": "একটি শিশুর মৃত্যুর পর সাভারের আব্বাস স্পেশালাইজড হসপিটালের সব কার্যক্রম স্থগিতের নির্দেশ দিয়েছে উপজেলা স্বাস্থ্য বিভাগ।",
+        "lead_en": "The Upazila Health Department ordered Abbas Specialized Hospital in Savar to suspend all operations following a child's death.",
+        "bullets_bn": [
+          "ডা. মো. ফজলুল বারী ৩ ডিসেম্বর এই নোটিশ স্বাক্ষর করেন।",
+          "হাসপাতালটির ম্যানেজারকে উদ্দেশ্য করে এই নোটিশ পাঠানো হয়েছে।",
+          "৪ ডিসেম্বর থেকে পরবর্তী নির্দেশ না দেওয়া পর্যন্ত কার্যক্রম স্থগিত রাখতে বলা হয়েছে।"
+        ],
+        "bullets_en": [
+          "Dr Md Fazle Bari signed the notice on 3 December.",
+          "The notice was addressed to the hospital's manager.",
+          "Operations were directed to be suspended from 4 December until further notice."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "১ ডিসেম্বর দ্য বিজনেস স্ট্যান্ডার্ডে প্রকাশিত প্রতিবেদনে জানানো হয়, আব্বাস স্পেশালাইজড হসপিটালের শুধু একটি পৌর ট্রেড লাইসেন্স রয়েছে। স্বাস্থ্য অধিদপ্তর বা ডিজির কাছে তাদের কোনো হালনাগাদ লাইসেন্স ছিল না এবং হাসপাতাল ও ডায়াগনস্টিক সেন্টার পরিচালনার জন্য অন্যান্য বাধ্যতামূলক অনুমোদনও ছিল না। প্রতিবেদন প্রকাশের একদিন পর এই স্থগিতাদেশ আসে। ডা. মো. ফজলুল বারী জানান, সাভারে অবৈধ বেসরকারি হাসপাতাল, ক্লিনিক ও ডায়াগনস্টিক সেন্টারের বিরুদ্ধে নিয়মিত অভিযান চালিয়ে আসছে উপজেলা স্বাস্থ্য বিভাগ এবং এই নির্দেশনা সেই চলমান কার্যক্রমেরই অংশ।",
+        "details_en": "On 1 December, reports revealed that Abbas Specialized Hospital held only a municipal trade licence without updated approvals from the Directorate General of Health Services or other mandatory clearances. The suspension order came a day after the report was published. Dr Md Fazle Bari stated that the Upazila Health Department regularly takes action against unauthorised private facilities in Savar as part of ongoing efforts.",
+        "hook_bn": "সাভারে শিশু মৃত্যুর পর হাসপাতাল বন্ধ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-05T09:02:10.442529+00:00"
+      }
+    },
+    {
+      "story_id": "e7b5d417-c842-5ef5-8582-a373413f7463",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#TariqueRahman",
+        "#Mokamtala",
+        "#Bogura"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/mokamtala_station_.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-05T06:35:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.6279,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-inaugurates-mokamtala-upazila-municipality-and-police-station-1623526",
+          "title": "PM inaugurates Mokamtala upazila, municipality and police station",
+          "snippet": "PM inaugurates Mokamtala upazila, municipality and police station"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/426680/pm-unveils-nameplates-of-new-mokamtala-upazila",
+          "title": "PM unveils nameplates of new Mokamtala upazila, municipality, police station",
+          "snippet": "PM unveils nameplates of new Mokamtala upazila, municipality, police station"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/pm-unveils-mokamtala-upazila-plaques-joins-rally",
+          "title": "PM unveils Mokamtala Upazila plaques, joins rally",
+          "snippet": "PM unveils Mokamtala Upazila plaques, joins rally"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/national/985339/%E0%A6%AE%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%A4%E0%A6%B2%E0%A6%BE-%E0%A6%89%E0%A6%AA%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8C%E0%A6%B0%E0%A6%B8%E0%A6%AD%E0%A6%BE-%E0%A6%93-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%AB%E0%A6%B2%E0%A6%95-%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%AE%E0%A7%8B%E0%A6%9A%E0%A6%A8",
+          "title": "মোকামতলা উপজেলা, পৌরসভা ও থানার নামফলক উন্মোচন প্রধানমন্ত্রীর",
+          "snippet": "মোকামতলা উপজেলা, পৌরসভা ও থানার নামফলক উন্মোচন প্রধানমন্ত্রীর"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বগুড়ায় নতুন মোকামতলা উপজেলা ও থানার নামফলক উন্মোচন করেছেন প্রধানমন্ত্রী।",
+        "title_en": "Prime Minister unveils nameplates of new Mokamtala upazila and police station in Bogura.",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান বগুড়ায় নবসৃষ্ট মোকামতলা উপজেলা, পৌরসভা ও থানার নামফলক উন্মোচন করেছেন।",
+        "summary_en": "Prime Minister Tarique Rahman unveiled the nameplates of the newly established Mokamtala Upazila, Municipality and Police Station in Bogura.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-05T06:35:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান বগুড়ায় নবসৃষ্ট মোকামতলা উপজেলা, পৌরসভা ও থানার নামফলক উন্মোচন করেছেন।",
+        "lead_en": "Prime Minister Tarique Rahman unveiled the nameplates of the newly established Mokamtala Upazila, Municipality and Police Station in Bogura.",
+        "bullets_bn": [
+          "প্রধানমন্ত্রী মোকামতলা উচ্চ বিদ্যালয়ের মাঠের পাশে এই তিন প্রতিষ্ঠানের নামফলক উন্মোচন করেন এবং একটি নিম গাছের চারা রোপন করেন।",
+          "নামফলক উন্মোচনের পর প্রধানমন্ত্রী পাশের উচ্চ বিদ্যালয় মাঠ প্রাঙ্গণে জনসভার মঞ্চে গিয়ে বক্তব্য দেন।",
+          "এই প্রশাসনিক পুনর্বিন্যাসের মাধ্যমে মোকামতলা বগুড়া জেলার ১৩তম উপজেলা হিসেবে আত্মপ্রকাশ করেছে।"
+        ],
+        "bullets_en": [
+          "The prime minister unveiled the three nameplates beside Mokamtala High School ground and planted a neem sapling there.",
+          "Following the unveiling, the prime minister went to the stage at the adjacent school ground to address a public meeting.",
+          "With the latest administrative reorganisation, Mokamtala has become the 13th upazila of Bogura district."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গত ১৬ নভেম্বর প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে জাতীয় প্রশাসনিক পুনর্বিন্যাস সংক্রান্ত জাতীয় বাস্তবায়ন কমিটির (নিকার) সভায় মোকামতলাকে আলাদা উপজেলা, পৌরসভা ও থানা করার অনুমোদন দেওয়া হয়।",
+        "details_en": "Mokamtala was approved as a separate upazila, municipality and police station at a meeting of the National Implementation Committee on Administrative Reorganisation (NICAR) on 16 November, chaired by Prime Minister Tarique Rahman.",
+        "hook_bn": "বগুড়ায় নতুন মোকামতলার নামফলক উন্মোচন",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-05T09:02:10.442529+00:00"
+      }
+    },
+    {
+      "story_id": "b3439573-96a4-5655-8d42-0659bd616d31",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-05%2Fjh0sddib%2Fjensen.jpg?rect=0%2C0%2C1400%2C735&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.8519,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/usa/kn3qk52nsr",
+          "title": "কংগ্রেসে তুলোধুনো হুয়াং: ‘মনে নেই, জানি না’-ই বললেন ২০০ বারের বেশি, জেরায় আরও কী কী বললেন",
+          "snippet": "কংগ্রেসে তুলোধুনো হুয়াং: ‘মনে নেই, জানি না’-ই বললেন ২০০ বারের বেশি, জেরায় আরও কী কী বললেন"
+        },
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "snippet": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+          "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+          "snippet": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/trump-supports-nvidia-ceo/",
+          "title": "এনভিডিয়া প্রধানের পাশে ট্রাম্প, সিনেটের শুনানি শেষ করার আহ্বান",
+          "snippet": "এনভিডিয়া প্রধানের পাশে ট্রাম্প, সিনেটের শুনানি শেষ করার আহ্বান"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মার্কিন কংগ্রেসে ২০০ বারের বেশি অজ্ঞতা প্রকাশ করেন এনভিডিয়া প্রধান",
+        "title_en": "Nvidia boss denies knowledge over 200 times in US Congress",
+        "summary_bn": "কৃত্রিম বুদ্ধিমত্তার চিপ নির্মাতা প্রতিষ্ঠান এনভিডিয়ার প্রধান জেনসেন হুয়াং মার্কিন কংগ্রেসে রুদ্ধদ্বার জেরার মুখে ২০০ বারের বেশি অজ্ঞতা প্রকাশ করেছেন।",
+        "summary_en": "Nvidia CEO Jensen Huang stated he did not know or recall things over 200 times during US congressional questioning.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-05T08:00:00+00:00",
+        "lead_bn": "কৃত্রিম বুদ্ধিমত্তার চিপ নির্মাতা প্রতিষ্ঠান এনভিডিয়ার প্রধান জেনসেন হুয়াং মার্কিন কংগ্রেসে রুদ্ধদ্বার জেরার মুখে ২০০ বারের বেশি অজ্ঞতা প্রকাশ করেছেন।",
+        "lead_en": "Nvidia CEO Jensen Huang stated he did not know or recall things over 200 times during US congressional questioning.",
+        "bullets_bn": [
+          "সাক্ষ্য দেওয়ার সময় হুয়াং ১৩৮ বার মনে করতে না পারার কথা এবং ১২২ বার না জানার কথা বলেন।",
+          "প্রতিনিধি পরিষদের দুই কমিটি এনভিডিয়ার ব্যবসায়িক কার্যক্রমে জাতীয় নিরাপত্তার ঝুঁকি ও চীনের গুপ্তচরের সঙ্গে হুয়াংয়ের সম্পর্কের অভিযোগ তদন্ত করছে।",
+          "কমিটিগুলো জানিয়েছে যে হুয়াং জাতীয় নিরাপত্তার ক্ষেত্রে নিজের ভূমিকার বিষয়ে ইচ্ছাকৃতভাবেই অন্ধ সেজে ছিলেন।"
+        ],
+        "bullets_en": [
+          "Huang said I do not recall 138 times and I do not know 122 times during testimony.",
+          "Two House committees are investigating national security risks in Nvidia business and Huangs relationship with a Chinese spy.",
+          "The committees stated that Huang acted with wilful blindness regarding his role in national security."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এআই তথ্যকেন্দ্র পরিচালনায় ব্যবহৃত উচ্চক্ষমতাসম্পন্ন চিপ নিয়ে এনভিডিয়ার ব্যবসা মার্কিন জাতীয় নিরাপত্তার জন্য হুমকির কি না, তা খতিয়ে দেখতে কংগ্রেসে যৌথ ও বিস্তৃত তদন্ত চলছে। চীনের গুপ্তচর হিসেবে সন্দেহভাজন এক নারী ব্যবসায়ীর সঙ্গে হুয়াংয়ের সম্পর্কের বিষয়টি ফাঁস হওয়ার পর এই তদন্ত জোরালো রূপ নেয়। মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প এনভিডিয়ার প্রধান নির্বাহী কর্মকর্তা জেনসেন হুয়াংয়ের পক্ষে অবস্থান নিয়েছেন।",
+        "details_en": "A joint investigation is examining whether Nvidia chip business threatens US national security. The probe intensified after reports of Huangs relationship with a woman suspected of being a Chinese spy. US President Donald Trump expressed support for Nvidia CEO Jensen Huang.",
+        "hook_bn": "আমি মনে করতে পারছি না",
+        "kicker_bn": "সংশয়",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 5,
+      "trending": false,
+      "social_appeal": 3.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-05T09:02:10.442529+00:00"
       }
     }
   ]
