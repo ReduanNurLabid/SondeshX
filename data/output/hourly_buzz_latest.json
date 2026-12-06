@@ -1,9 +1,82 @@
 {
-  "updated_at": "2026-12-06T10:00:44.597872",
+  "updated_at": "2026-12-06T11:00:44.090518",
   "total_stories": 4,
   "stories": [
     {
-      "story_id": "3bfd0a02-cbcd-5333-9e9a-8fa7831248f9",
+      "story_id": "821cd0a2-2dce-5a2d-8c72-7e7e2bccbbf7",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-04-23%2F8p49fr9x%2FUntitled-7.jpg?rect=0%2C0%2C656%2C344&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-06T10:15:41+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.0312,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/c5u691j6qz",
+          "title": "রোজা পর্যন্ত সয়াবিন তেলের দাম বাড়বে না, প্রত্যাশা বাণিজ্যমন্ত্রীর",
+          "snippet": "রোজা পর্যন্ত সয়াবিন তেলের দাম বাড়বে না, প্রত্যাশা বাণিজ্যমন্ত্রীর"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/financial-development/post-1229915/",
+          "title": "রমজানে বাড়বে না সয়াবিন তেলের দাম: বাণিজ্যমন্ত্রী",
+          "snippet": "রমজানে বাড়বে না সয়াবিন তেলের দাম: বাণিজ্যমন্ত্রী"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রমজান পর্যন্ত সয়াবিন তেলের দাম বাড়বে না বলে বাণিজ্যমন্ত্রীর আশা।",
+        "title_en": "Commerce minister expects soybean oil prices will not increase until Ramadan.",
+        "summary_bn": "বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির জানিয়েছেন, পর্যাপ্ত আমদানি ও এলসি খোলার কারণে পবিত্র রমজান মাস পর্যন্ত সয়াবিন তেলের দাম বাড়ার কারণ নেই।",
+        "summary_en": "Commerce minister Khandaker Abdul Muktadir said there is no reason for soybean oil prices to increase until Ramadan due to adequate imports and opening of LCs.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-06T10:15:41+00:00",
+        "lead_bn": "বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির জানিয়েছেন, পর্যাপ্ত আমদানি ও এলসি খোলার কারণে পবিত্র রমজান মাস পর্যন্ত সয়াবিন তেলের দাম বাড়ার কারণ নেই।",
+        "lead_en": "Commerce minister Khandaker Abdul Muktadir said there is no reason for soybean oil prices to increase until Ramadan due to adequate imports and opening of LCs.",
+        "bullets_bn": [
+          "সয়াবিন তেল, ছোলা ও ডালের সরবরাহ ভালো রয়েছে এবং পর্যাপ্ত এলসি খোলা হয়েছে।",
+          "কিছু পণ্যের পাইকারি ও খুচরা দামের ব্যবধান দৃষ্টিকটু ও অস্বাভাবিক মনে হয়েছে বলে জানান মন্ত্রী।",
+          "গত বছরের তুলনায় দেশীয় অনেক পণ্যের দাম এখন কম রয়েছে বলে সভায় জানানো হয়।"
+        ],
+        "bullets_en": [
+          "Supply of soybean oil, chickpeas and lentils is good and adequate LCs have been opened.",
+          "The minister said the gap between wholesale and retail prices of some products appeared striking and abnormal.",
+          "It was informed in the meeting that prices of many domestic goods are now lower compared to last year."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "রমজান পর্যন্ত সয়াবিন তেলের দাম বাড়বে না",
+        "kicker_bn": "দাম স্থিতিশীল",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার বাজারে নিত্যপণ্যের দাম কেমন দেখছেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-06T11:01:42.965802+00:00"
+      }
+    },
+    {
+      "story_id": "152dc858-022b-58ee-a6d3-33556a6a95bf",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
@@ -11,35 +84,28 @@
       ],
       "region": "national",
       "tags": [
-        "#BGB",
-        "#Bandarban",
+        "#HomeMinister",
         "#KNF"
       ],
-      "image_url": "https://images.unsplash.com/photo-1720497215062-1fa9bb0f2838?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmdiJTIwbWVtYmVyJTIwbWVoZWRpJTIweWFzaXIlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTY1NTEyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1760872646618-13594fc00567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aG9tZSUyMG1pbmlzdGVyJTIwdm93cyUyMGF2ZW5nZSUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NjU1NDg4NHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-06T09:42:07+00:00",
+      "published_at": "2026-12-06T09:51:52+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.25,
-      "rank_score": 6.6824,
+      "importance_score": 7.0,
+      "rank_score": 4.5839,
       "sources": [
         {
           "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/426776/bgb-member-mehedi-yasir-buried-with-state-honors",
-          "title": "BGB member Mehedi Yasir buried with state honors",
-          "snippet": "BGB member Mehedi Yasir buried with state honors"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/503391",
-          "title": "বিজিবি সদস্য মেহেদীর জানাজা ও দাফন সম্পন্ন",
-          "snippet": "বিজিবি সদস্য মেহেদীর জানাজা ও দাফন সম্পন্ন"
+          "url": "https://www.dhakatribune.com/bangladesh/426778/home-minister-vows-to-avenge-deaths-of-four",
+          "title": "Home minister vows to avenge deaths of four soldiers in KNF ambush",
+          "snippet": "Home minister vows to avenge deaths of four soldiers in KNF ambush"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাষ্ট্রীয় মর্যাদায় বিজিবি সদস্য মেহেদী ইয়াসিরের দাফন সম্পন্ন",
-        "title_en": "BGB member Mehedi Yasir buried with state honors",
-        "summary_bn": "বান্দরবানের হাতিছড়া সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে নিহত বিজিবি সদস্য মেহেদী ইয়াসিরকে রাষ্ট্রীয় মর্যাদায় দাফন করা হয়েছে।",
-        "summary_en": "BGB member Mehedi Yasir, who was killed in an exchange of gunfire with the KNF at the Hatichhara border in Bandarban, has been buried with state honors.",
+        "title_bn": "কেএনএফের অ্যাম্বুশে চার সৈন্য নিহতের বদলা নেওয়ার অঙ্গীকার স্বরাষ্ট্রমন্ত্রীর",
+        "title_en": "Home minister vows to avenge deaths of four soldiers in KNF ambush",
+        "summary_bn": "স্বরাষ্ট্রমন্ত্রী কেএনএফের অ্যাম্বুশে চার সৈন্য মৃত্যুর বদলা নেওয়ার অঙ্গীকার করেছেন এবং তিন অপহৃত ব্যক্তিকে জীবিত উদ্ধারে সর্বাত্মক প্রচেষ্টা চলছে বলে জানিয়েছেন।",
+        "summary_en": "The home minister vowed to avenge the deaths of four soldiers in a KNF ambush and said all-out efforts are underway to rescue three abducted individuals alive.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -47,39 +113,108 @@
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-06T09:42:07+00:00",
-        "lead_bn": "বান্দরবানের হাতিছড়া সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে নিহত বিজিবি সদস্য মেহেদী ইয়াসিরকে রাষ্ট্রীয় মর্যাদায় দাফন করা হয়েছে।",
-        "lead_en": "BGB member Mehedi Yasir, who was killed in an exchange of gunfire with the KNF at the Hatichhara border in Bandarban, has been buried with state honors.",
+        "published_at": "2026-12-06T09:51:52+00:00",
+        "lead_bn": "স্বরাষ্ট্রমন্ত্রী কেএনএফের অ্যাম্বুশে চার সৈন্য মৃত্যুর বদলা নেওয়ার অঙ্গীকার করেছেন এবং তিন অপহৃত ব্যক্তিকে জীবিত উদ্ধারে সর্বাত্মক প্রচেষ্টা চলছে বলে জানিয়েছেন।",
+        "lead_en": "The home minister vowed to avenge the deaths of four soldiers in a KNF ambush and said all-out efforts are underway to rescue three abducted individuals alive.",
         "bullets_bn": [
-          "বান্দরবানের হাতিছড়া সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে বিজিবি সদস্য মেহেদী ইয়াসির নিহত হন।",
-          "চার সেনাসদস্যের মৃত্যুর প্রতিশোধ নেওয়ার ঘোষণা দিয়ে স্বরাষ্ট্রমন্ত্রী বলেন, ৩ জন অপহরণকৃত ব্যক্তিকে জীবিত উদ্ধারে সর্বাত্মক চেষ্টা চলছে।",
-          "স্বরাষ্ট্রমন্ত্রী জানান, কেএনএফের অতর্কিত হামলায় নিহত সেনাসদস্যদের মৃত্যুর বদলা নেওয়া হবে।"
+          "স্বরাষ্ট্রমন্ত্রী কেএনএফের অ্যাম্বুশে চার সৈন্য নিহতের বদলা নেওয়ার অঙ্গীকার করেছেন।",
+          "তিনি জানিয়েছেন, তিন অপহৃত ব্যক্তিকে জীবিত উদ্ধার করতে সর্বাত্মক প্রচেষ্টা চলছে।",
+          "প্রতিবেদনে কেএনএফের অ্যাম্বুশ এবং অপহরণের এই ঘটনাগুলোর বিস্তারিত উল্লেখ রয়েছে।"
         ],
         "bullets_en": [
-          "BGB member Mehedi Yasir was killed in an exchange of gunfire with the KNF at the Hatichhara border in Bandarban.",
-          "Vowing to avenge the deaths of four soldiers, the home minister said all-out efforts are underway to rescue 3 abducted individuals alive.",
-          "The home minister stated that efforts are being made to avenge the deaths of the soldiers killed in the KNF ambush."
+          "The home minister vowed to avenge the deaths of four soldiers in a KNF ambush.",
+          "He stated that all-out efforts are underway to rescue three abducted individuals alive.",
+          "The report details the KNF ambush and the related abduction incidents."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বান্দরবানের হাতিছড়া সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে বিজিবি সদস্য মেহেদী ইয়াসিরের মৃত্যুর ঘটনা ঘটে। এর আগে কেএনএফের অতর্কিত হামলায় চার সেনাসদস্য নিহত হন এবং তিনজন ব্যক্তি অপহৃত হন। এই ঘটনার পর স্বরাষ্ট্রমন্ত্রী সেনাসদস্যদের মৃত্যুর প্রতিশোধ নেওয়ার কথা জানান এবং অপহৃতদের উদ্ধারে সর্বাত্মক চেষ্টা চলছে বলে উল্লেখ করেন।",
-        "details_en": "BGB member Mehedi Yasir was killed in an exchange of gunfire with the KNF at the Hatichhara border in Bandarban. Prior to this, four soldiers were killed in a KNF ambush and three individuals were abducted. Following these events, the home minister vowed to avenge the deaths of the soldiers and stated that all-out efforts are underway to rescue the abducted individuals.",
-        "hook_bn": "বান্দরবানে নিহত বিজিবি সদস্যের দাফন সম্পন্ন",
-        "kicker_bn": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "চার সৈন্য নিহতের বদলা নেওয়ার অঙ্গীকার স্বরাষ্ট্রমন্ত্রীর",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 8.0,
-      "outlet_count": 2,
+      "desk_importance": 7.0,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-06T10:01:45.824445+00:00"
+        "checked_at": "2026-12-06T11:01:42.965802+00:00"
       }
     },
     {
-      "story_id": "290b3a56-946a-5492-8340-e360f8812d0b",
+      "story_id": "72d6c8a6-7bf3-5cb2-931a-74c1fe960a64",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshAutoIndustries",
+        "#ElectricVehicle",
+        "#Mirsharai",
+        "#DongfengMotorGroup"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184697/ev-plant.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-06T11:00:52.164786+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.599,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/countrys-first-ev-plant-to-begin-trial-production-this-week",
+          "title": "Country’s first EV plant to begin trial production this week",
+          "snippet": "Country’s first EV plant to begin trial production this week"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দেশের প্রথম ইভি কারখানায় পরীক্ষামূলক উৎপাদন শুরু হচ্ছে এই সপ্তাহে",
+        "title_en": "Country's first EV plant to begin trial production this week",
+        "summary_bn": "বাংলাদেশ অটো ইন্ডাস্ট্রিজ লিমিটেড চট্টগ্রামের মিরসরাইয়ে দেশের প্রথম বৈদ্যুতিক যানবাহনের কারখানায় এই সপ্তাহে পরীক্ষামূলক উৎপাদন শুরু করতে যাচ্ছে।",
+        "summary_en": "Bangladesh Auto Industries Ltd. is set to begin trial production of electric vehicles at its factory in Chattogram this week.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-06T11:00:52.164786+00:00",
+        "lead_bn": "বাংলাদেশ অটো ইন্ডাস্ট্রিজ লিমিটেড চট্টগ্রামের মিরসরাইয়ে দেশের প্রথম বৈদ্যুতিক যানবাহনের কারখানায় এই সপ্তাহে পরীক্ষামূলক উৎপাদন শুরু করতে যাচ্ছে।",
+        "lead_en": "Bangladesh Auto Industries Ltd. is set to begin trial production of electric vehicles at its factory in Chattogram this week.",
+        "bullets_bn": [
+          "গ্যাস লাইনের পরীক্ষামূলক কাজ সফলভাবে শেষ হওয়ার পর সব প্রস্তুতি সম্পন্ন হয়েছে।",
+          "চীনের ডংফেং মোটর গ্রুপ এই প্রকল্পের একটি অংশীদার হিসেবে কাজ করছে।",
+          "প্রাথমিকভাবে পাঁচ আসনের এমইভি সার্জ জেড স্পোর্টস ইউটিলিটি ভেহিকল তৈরি করা হবে।"
+        ],
+        "bullets_en": [
+          "All preparations have been completed following the successful completion of the gas line trial.",
+          "China's Dongfeng Motor Group is a partner in the project.",
+          "The company will initially manufacture the five-seater MEV Surge Z electric sports utility vehicle."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মিরসরাইয়ে জাতীয় বিশেষ অর্থনৈতিক অঞ্চলে ১০০ একর জমির ওপর প্রায় ১,০০০ কোটি টাকা বিনিয়োগে কারখানাটি তৈরি করা হয়েছে। প্রায় ১২ লক্ষ বর্গফুট এলাকাজুড়ে চারটি বড় উৎপাদন শেড রয়েছে। এতে বডি তৈরি, ওয়েল্ডিং, পেইন্টিং এবং মোটর ও ব্যাটারি সংযোজনের ব্যবস্থা রয়েছে। প্রাথমিক গাড়িটির দাম প্রায় ৪০ লাখ টাকা হতে পারে।",
+        "details_en": "The factory, built on 100 acres of land in the National Special Economic Zone, has been developed with an investment of around Tk 1,000 crore. The facility has four large production sheds covering approximately 12 lakh square feet. It includes body manufacturing, welding, painting, and motor and battery assembly.",
+        "hook_bn": "মিরসরাইয়ে দেশের প্রথম ইভি কারখানায় উৎপাদন শুরু",
+        "kicker_bn": "নতুন উদ্যোগ",
+        "share_value": true,
+        "question_bn": "দেশে বৈদ্যুতিক যানবাহনের ব্যবহার শুরু হলে তা বাজারে কেমন প্রভাব ফেলবে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-06T11:01:42.965802+00:00"
+      }
+    },
+    {
+      "story_id": "698dd9c1-d2c1-547d-a89f-0a0fbed7c010",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -89,209 +224,60 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-06%2Fc2foelbr%2FEC.jpeg?rect=0%2C0%2C862%2C453&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1509062522246-3755977927d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bXBvJTIwZW5yb2xsZWQlMjB0ZWFjaGVycyUyMGNhbiUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NjU1NDg5MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-06T08:32:11+00:00",
+      "published_at": "2026-12-06T10:55:24+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.1631,
+      "importance_score": 6.0,
+      "rank_score": 3.5801,
       "sources": [
         {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/politics/yebztfo4om",
-          "title": "ইসির সঙ্গে মতবিনিময়ে অতিরিক্ত সচিব শামসুলের উপস্থিতি, বিব্রত জামায়াত জোট",
-          "snippet": "ইসির সঙ্গে মতবিনিময়ে অতিরিক্ত সচিব শামসুলের উপস্থিতি, বিব্রত জামায়াত জোট"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/national/post-1229820/",
-          "title": "ইসির ভারপ্রাপ্ত সচিব হলেন জিয়াউদ্দিন আহমেদ",
-          "snippet": "ইসির ভারপ্রাপ্ত সচিব হলেন জিয়াউদ্দিন আহমেদ"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/503394",
-          "title": "বিএনপির উপকমিটির সদস্যকে ইসিতে নিয়োগ, সংলাপে জামায়াতের তীব্র আপত্তি",
-          "snippet": "বিএনপির উপকমিটির সদস্যকে ইসিতে নিয়োগ, সংলাপে জামায়াতের তীব্র আপত্তি"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824857/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%93%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0",
+          "title": "স্থানীয় সরকার নির্বাচনে এমপিওভুক্ত শিক্ষকদের প্রার্থী হতে বাধা নেই: ইসি",
+          "snippet": "স্থানীয় সরকার নির্বাচনে এমপিওভুক্ত শিক্ষকদের প্রার্থী হতে বাধা নেই: ইসি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসির সঙ্গে বৈঠকে অতিরিক্ত সচিব শামসুল আলমের উপস্থিতিতে জামায়াত জোটের বিব্রতবোধ",
-        "title_en": "Jamaat-led alliance expresses embarrassment over Additional Secretary Shamsul Alam presence at EC meeting",
-        "summary_bn": "নির্বাচন কমিশনের সঙ্গে ১১–দলীয় ঐক্যের মতবিনিময়ে অতিরিক্ত সচিব শামসুল আলম উপস্থিত থাকায় বিব্রতবোধ করার কথা জানিয়েছে বাংলাদেশ জামায়াতে ইসলামী।",
-        "summary_en": "Bangladesh Jamaat-e-Islami stated it felt embarrassed due to the presence of Additional Secretary Shamsul Alam at the Election Commission meeting with the 11-party alliance.",
+        "title_bn": "স্থানীয় সরকার নির্বাচনে এমপিওভুক্ত শিক্ষকদের প্রার্থী হতে বাধা নেই",
+        "title_en": "MPO-enrolled teachers can run in local government elections",
+        "summary_bn": "আসন্ন স্থানীয় সরকার নির্বাচনে এমপিওভুক্ত শিক্ষকরা প্রার্থী হতে পারবেন বলে জানিয়েছে নির্বাচন কমিশন।",
+        "summary_en": "The Election Commission stated that MPO-enrolled teachers can run in upcoming local government elections.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-06T08:32:11+00:00",
-        "lead_bn": "নির্বাচন কমিশনের সঙ্গে ১১–দলীয় ঐক্যের মতবিনিময়ে অতিরিক্ত সচিব শামসুল আলম উপস্থিত থাকায় বিব্রতবোধ করার কথা জানিয়েছে বাংলাদেশ জামায়াতে ইসলামী।",
-        "lead_en": "Bangladesh Jamaat-e-Islami stated it felt embarrassed due to the presence of Additional Secretary Shamsul Alam at the Election Commission meeting with the 11-party alliance.",
+        "published_at": "2026-12-06T10:55:24+00:00",
+        "lead_bn": "আসন্ন স্থানীয় সরকার নির্বাচনে এমপিওভুক্ত শিক্ষকরা প্রার্থী হতে পারবেন বলে জানিয়েছে নির্বাচন কমিশন।",
+        "lead_en": "The Election Commission stated that MPO-enrolled teachers can run in upcoming local government elections.",
         "bullets_bn": [
-          "জামায়াতের সেক্রেটারি জেনারেল মিয়া গোলাম পরওয়ার সভার শুরুতে এই উপস্থিতির নিন্দা জানান এবং এটিকে বিব্রতকর বলে উল্লেখ করেন।",
-          "শামসুল আলম বিএনপির স্থায়ী কমিটির সদস্য নজরুল ইসলাম খানের নেতৃত্বাধীন নির্বাচন পরিচালনাসংক্রান্ত একটি সাব-কমিটির সদস্য ছিলেন বলে জানান মিয়া গোলাম পরওয়ার।",
-          "ইউপি নির্বাচন সুষ্ঠু করতে ১১–দলীয় ঐক্যের পক্ষ থেকে পেশ করা ২৯ দফা দাবির প্রথমটি হলো শামসুল আলমের নিয়োগ বাতিল করা।"
+          "নির্বাচন কমিশনে রাজনৈতিক দলগুলোর সঙ্গে সংলাপের শুরুতে এ তথ্য জানানো হয়।",
+          "নির্বাচন কমিশনার ব্রিগেডিয়ার জেনারেল (অব.) আবুল ফজল মো. সানাউল্লাহ এই তথ্য জানান।",
+          "কমিশনের পক্ষ থেকে বাংলাদেশ জামায়াতে ইসলামীর দেওয়া ১০টি প্রস্তাবের অগ্রগতি ও নির্বাচন কমিশনের অবস্থান তুলে ধরতে গিয়ে তিনি এ কথা বলেন।"
         ],
         "bullets_en": [
-          "Jamaat Secretary General Mia Golam Porwar condemned the presence at the start of the meeting and called it embarrassing.",
-          "Mia Golam Porwar stated that Shamsul Alam was a member of an election management sub-committee led by BNP Standing Committee member Nazrul Islam Khan.",
-          "The first of the 29 demands submitted by the 11-party alliance to ensure a fair UP election is the cancellation of Shamsul Alam appointment."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বিএনপি সরকার অতিরিক্ত সচিব শামসুল আলমকে চুক্তিতে ইসি সচিবালয়ে নিয়োগ দেয়। জামায়াত এই নিয়োগকে রাজনৈতিক আখ্যা দিয়ে বাতিলের দাবি জানিয়েছিল। ড. জিয়াউদ্দিন আহমেদ নির্বাচন কমিশন সচিবালয়ের ভারপ্রাপ্ত সচিব হিসেবে নিয়োগ পেয়েছেন।",
-        "details_en": "The BNP government appointed Additional Secretary Shamsul Alam to the EC secretariat on a contractual basis. Jamaat termed this appointment political and demanded its cancellation. Dr. Ziauddin Ahmed has been appointed as the acting secretary of the Election Commission Secretariat.",
-        "hook_bn": "শামসুল আলমের উপস্থিতি বৈঠকের জন্য বিব্রতকর",
-        "kicker_bn": "ইসি বৈঠক",
-        "share_value": false,
-        "question_bn": "নির্বাচন কমিশনের মতো সাংবিধানিক প্রতিষ্ঠানে চুক্তিতে রাজনৈতিক পরিচয়যুক্ত ব্যক্তি নিয়োগ নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-06T10:01:45.824445+00:00"
-      }
-    },
-    {
-      "story_id": "d73a0ce3-0e8f-54db-97e8-14f71d06ba04",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1693139062697-f5f8663217fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aXJhbiUyMHNlaXplcyUyMG5hdnklMjB1bm1hbm5lZCUyMGRpcGxvbWFjeXxlbnwxfDB8fHwxNzk2NTUxMzAzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-06T09:57:24+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5869,
-      "sources": [
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/824844/%E0%A6%A6%E0%A7%81%E0%A6%83%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%B8%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A7%8C%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0",
-          "title": "দুঃসাহসিক অভিযান চালিয়ে মার্কিন নৌবাহিনীর অত্যাধুনিক জলযান জব্দ করলো ইরান",
-          "snippet": "দুঃসাহসিক অভিযান চালিয়ে মার্কিন নৌবাহিনীর অত্যাধুনিক জলযান জব্দ করলো ইরান"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মার্কিন নৌবাহিনীর চালকবিহীন জলযান জব্দ করল ইরান",
-        "title_en": "Iran seizes US Navy unmanned vessel",
-        "summary_bn": "মার্কিন নৌবাহিনীর একটি চালকবিহীন সামরিক জলযান নিজেদের নিয়ন্ত্রণে নেওয়ার দাবি করেছে ইরানের ইসলামি বিপ্লবী গার্ড বাহিনী বা আইআরজিসি।",
-        "summary_en": "Iran's Islamic Revolutionary Guard Corps claims to have taken control of a US Navy unmanned military vessel.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-06T09:57:24+00:00",
-        "lead_bn": "মার্কিন নৌবাহিনীর একটি চালকবিহীন সামরিক জলযান নিজেদের নিয়ন্ত্রণে নেওয়ার দাবি করেছে ইরানের ইসলামি বিপ্লবী গার্ড বাহিনী বা আইআরজিসি।",
-        "lead_en": "Iran's Islamic Revolutionary Guard Corps claims to have taken control of a US Navy unmanned military vessel.",
-        "bullets_bn": [
-          "ইরানি সংবাদমাধ্যমে প্রকাশিত এক বিবৃতিতে এই তথ্য জানানো হয়।",
-          "হরমুজ প্রণালিতে বিশেষ গোয়েন্দা তৎপরতা ও সামরিক অভিযানের মাধ্যমে জলযানটি নিজেদের নিয়ন্ত্রণে নেয় ইরানি বাহিনী।",
-          "তবে কীভাবে জলযানটি জব্দ করা হয়েছে, সে বিষয়ে বিবৃতিতে বিস্তারিত কিছু জানানো হয়নি।"
-        ],
-        "bullets_en": [
-          "This information was released in a statement published in Iranian media on Saturday.",
-          "The Iranian forces took control of the vessel through special intelligence operations and a military operation in the Strait of Hormuz.",
-          "However, the statement did not provide details on how the vessel was seized."
+          "This information was shared at the start of a dialogue with political parties at the Election Commission.",
+          "Election Commissioner Brigadier General (Retd) Abul Fazal Md Sanaullah provided this information.",
+          "He stated this while highlighting the progress of 10 proposals given by Bangladesh Jamaat-e-Islami and the commission's position."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "হরমুজ প্রণালিতে মার্কিন জলযান জব্দ করল ইরান",
-        "kicker_bn": "আন্তর্জাতিক",
-        "share_value": false,
-        "question_bn": null
+        "hook_bn": "স্থানীয় সরকার নির্বাচনে এমপিওভুক্ত শিক্ষকদের প্রার্থী হতে বাধা নেই",
+        "kicker_bn": "নির্বাচন কমিশন",
+        "share_value": true,
+        "question_bn": "স্থানীয় সরকার নির্বাচনে শিক্ষকদের প্রার্থী হওয়ার এই সিদ্ধান্তকে আপনি কীভাবে দেখছেন?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-06T10:01:45.824445+00:00"
-      }
-    },
-    {
-      "story_id": "fa9b7de6-4928-5ada-b512-b762992c0490",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#SriLanka",
-        "#Cricket",
-        "#Parliament"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1776335711525-b85475d75c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c3JpJTIwbGFua2ElMjBwYXNzZXMlMjBsYXclMjBzcG9ydHN8ZW58MXwwfHx8MTc5NjU1MTMwNXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-06T07:04:11+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.1083,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/sport/cricket/426769/sri-lanka-passes-law-to-revamp-crisis-hit-cricket",
-          "title": "Sri Lanka passes law to revamp crisis-hit cricket board",
-          "snippet": "Sri Lanka passes law to revamp crisis-hit cricket board"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "শ্রীলঙ্কার সংসদে ক্রিকেট বোর্ড পুনর্গঠনের আইন পাস হয়েছে।",
-        "title_en": "Sri Lanka passes law to revamp cricket board.",
-        "summary_bn": "শ্রীলঙ্কার সংসদ একটি নতুন ক্রিকেট প্রশাসন নির্বাচনের পথ সুগম করতে নতুন আইন অনুমোদন করেছে।",
-        "summary_en": "Sri Lanka's parliament has approved a law that paves the way for a new cricket administration to be elected.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-06T07:04:11+00:00",
-        "lead_bn": "শ্রীলঙ্কার সংসদ একটি নতুন ক্রিকেট প্রশাসন নির্বাচনের পথ সুগম করতে নতুন আইন অনুমোদন করেছে।",
-        "lead_en": "Sri Lanka's parliament has approved a law that paves the way for a new cricket administration to be elected.",
-        "bullets_bn": [
-          "শ্রীলঙ্কার সংসদ একটি নতুন ক্রিকেট প্রশাসন নির্বাচনের পথ প্রশস্ত করতে আইন পাস করেছে।",
-          "দুর্নীতি ও অব্যবস্থাপনার অভিযোগের কারণে এই আইনটি পাস করা হয়েছে।",
-          "আইনটি পাস হওয়ার ফলে নতুন ক্রিকেট প্রশাসন নির্বাচিত হবে।"
-        ],
-        "bullets_en": [
-          "Sri Lanka's parliament approved a law to pave the way for a new cricket administration.",
-          "The law follows corruption and mismanagement allegations.",
-          "The legislation allows a new cricket administration to be elected."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "শ্রীলঙ্কার ক্রিকেট বোর্ডে দুর্নীতি ও অব্যবস্থাপনার নানা অভিযোগ ওঠার পর এই নতুন আইন পাস করা হয়েছে। এর মাধ্যমে দেশটিতে নতুন ক্রিকেট প্রশাসন নির্বাচনের ব্যবস্থা করা হবে।",
-        "details_en": "Sri Lanka's parliament has approved a law that paves the way for a new cricket administration to be elected after corruption and mismanagement allegations.",
-        "hook_bn": "শ্রীলঙ্কায় ক্রিকেট বোর্ড পুনর্গঠনের নতুন আইন পাস",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "ক্রিকেট বোর্ডের দুর্নীতি রোধে এমন আইন কতটা কার্যকর হতে পারে বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-06T10:01:45.824445+00:00"
+        "checked_at": "2026-12-06T11:01:42.965802+00:00"
       }
     }
   ]
