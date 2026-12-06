@@ -1,233 +1,380 @@
 {
-  "updated_at": "2026-12-06T16:00:50.233296",
-  "total_stories": 5,
+  "updated_at": "2026-12-06T17:00:44.415997",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "b0f33d08-26eb-51c4-9811-d37e6ca57f16",
+      "story_id": "c7772469-52a9-5fd9-80c6-ffe43dc6f9b3",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "economy_business"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Gopalganj",
-        "#AwamiLeague",
-        "#BGB"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/19/untitled-1.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-06%2Fbp98v2v8%2F00-1.jpg?rect=0%2C64%2C910%2C478&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-06T15:10:00+00:00",
+      "published_at": "2026-12-06T15:44:14+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.0025,
+      "importance_score": 6.75,
+      "rank_score": 4.2306,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/crime/400-sued-attack-joint-forces-gopalganj-1625306",
-          "title": "400 sued in attack on joint forces in Gopalganj",
-          "snippet": "400 sued in attack on joint forces in Gopalganj"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/bangladesh/district/wmrutg3hme",
+          "title": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচন: বিএনপিসহ চারটি দলের প্রার্থীর মনোনয়নপত্র জমা",
+          "snippet": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচন: বিএনপিসহ চারটি দলের প্রার্থীর মনোনয়নপত্র জমা"
         },
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/joint-forces-attack-case-against-leaders/",
-          "title": "গোপালগঞ্জে যৌথ বাহিনীর ওপর হামলা, বিজিবির মামলায় আসামি ৪ শতাধিক",
-          "snippet": "গোপালগঞ্জে যৌথ বাহিনীর ওপর হামলা, বিজিবির মামলায় আসামি ৪ শতাধিক"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/crime/kuo3msfyw6",
+          "title": "রাজধানীতে কার্যক্রম নিষিদ্ধ আ.লীগ ও সহযোগী সংগঠনের ৩ নেতা গ্রেপ্তার",
+          "snippet": "রাজধানীতে কার্যক্রম নিষিদ্ধ আ.লীগ ও সহযোগী সংগঠনের ৩ নেতা গ্রেপ্তার"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/503506",
+          "title": "বিয়ের প্রলোভনে যৌন সম্পর্ককে অপরাধ হিসেবে গণ্যের দাবি মহিলা পরিষদের",
+          "snippet": "বিয়ের প্রলোভনে যৌন সম্পর্ককে অপরাধ হিসেবে গণ্যের দাবি মহিলা পরিষদের"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/law-and-crime/985658/%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%86%E0%A6%9F%E0%A6%95",
+          "title": "তুরাগে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা আটক",
+          "snippet": "তুরাগে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা আটক"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গোপালগঞ্জে যৌথ বাহিনীর ওপর হামলা, মামলা ৪ শতাধিক মানুষের বিরুদ্ধে",
-        "title_en": "Over 400 sued over attack on joint forces in Gopalganj",
-        "summary_bn": "গোপালগঞ্জের কাশিয়ানীতে যৌথ বাহিনীর টহল দলের ওপর হামলা ও গাড়ি ভাঙচুরের ঘটনায় চার শতাধিক মানুষের বিরুদ্ধে মামলা হয়েছে।",
-        "summary_en": "Over 400 people have been sued over an alleged attack on a joint forces patrol team in Gopalganj.",
+        "title_bn": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচনে চার প্রার্থীর মনোনয়নপত্র জমা",
+        "title_en": "Four candidates submit nomination papers for Kishoreganj-3 by-election.",
+        "summary_bn": "কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে বিএনপির মনোনীত প্রার্থীসহ চারটি দলের প্রার্থীরা মনোনয়নপত্র জমা দিয়েছেন।",
+        "summary_en": "Candidates from four parties, including the BNP nominee, submitted nomination papers for the Kishoreganj-3 by-election.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-06T15:10:00+00:00",
-        "lead_bn": "গোপালগঞ্জের কাশিয়ানীতে যৌথ বাহিনীর টহল দলের ওপর হামলা ও গাড়ি ভাঙচুরের ঘটনায় চার শতাধিক মানুষের বিরুদ্ধে মামলা হয়েছে।",
-        "lead_en": "Over 400 people have been sued over an alleged attack on a joint forces patrol team in Gopalganj.",
+        "published_at": "2026-12-06T15:44:14+00:00",
+        "lead_bn": "কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে বিএনপির মনোনীত প্রার্থীসহ চারটি দলের প্রার্থীরা মনোনয়নপত্র জমা দিয়েছেন।",
+        "lead_en": "Candidates from four parties, including the BNP nominee, submitted nomination papers for the Kishoreganj-3 by-election.",
         "bullets_bn": [
-          "বিজিবির ৫৫ ব্যাটালিয়নের নায়েব সুবেদার টিকেন্দ্র কুমার সিংহ কাশিয়ানী থানায় এই মামলাটি দায়ের করেন।",
-          "মামলায় ২৯ জন নামীয় এবং তিন শতাধিক অজ্ঞাতনামা ব্যক্তিকে আসামি করা হয়েছে।",
-          "হামলায় নির্বাহী ম্যাজিস্ট্রেট, বিজিবি এবং এসআরবির চারটি গাড়ি ক্ষতিগ্রস্ত হয়।"
+          "মনোনয়নপত্র জমা দেওয়া প্রার্থীরা হলেন বিএনপি মনোনীত সাইফুল ইসলাম, জামায়াতে ইসলামীর কর্নেল (অব.) জেহাদ খান, ইসলামী আন্দোলনের মাওলানা আলমগীর হোসাইন তালুকদার ও খেলাফত মজলিসের মাওলানা ফজলুর রহমান।",
+          "ত্রয়োদশ জাতীয় সংসদ নির্বাচনে এই আসন থেকে বিজয়ী ওসমান ফারুক শারীরিক অসুস্থতার কারণে স্পিকার বরাবর পদত্যাগপত্র পাঠান।",
+          "এই উপনির্বাচনে ৭ ডিসেম্বর মনোনয়নপত্র বাছাই, ১৭ ডিসেম্বর প্রত্যাহারের শেষ তারিখ এবং ১০ জানুয়ারি নির্বাচন অনুষ্ঠিত হবে।"
         ],
         "bullets_en": [
-          "BGB Naib Subedar Tikendra Kumar Singha filed the case with Kashiani Police Station.",
-          "The case accuses 29 named people and 371 unnamed people.",
-          "Four vehicles belonging to an executive magistrate, the BGB and the SRB were damaged."
+          "The candidates who submitted papers are Saiful Islam of BNP, Colonel (Retd) Jehad Khan of Jamaat-e-Islami, Maulana Alamgir Hossain Talukdar of Islamic Movement, and Maulana Fazlur Rahman of Khilafat Majlish.",
+          "Osman Farooq, who won this seat in the 13th national parliament election, sent a resignation letter to the speaker due to physical illness.",
+          "Nomination papers for this by-election will be scrutinized on 7 December, the final date for withdrawal is 17 December, and the election is on 10 January."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মামলার এজাহার অনুযায়ী, ৩০ নভেম্বর কাশিয়ানী উপজেলার হিরণকান্দি এলাকায় রাস্তার ওপর ফেলা একটি গাছ অপসারণের সময় যৌথ বাহিনীর ওপর হামলা চালানো হয়। এ সময় বেশ কয়েকটি হাতবোমা বিস্ফোরিত হয় এবং মসজিদের মাইক থেকে বিভ্রান্তিকর ঘোষণা দেওয়া হলে যৌথ বাহিনী এলাকা ছাড়তে বাধ্য হয়। আসামিদের মধ্যে আওয়ামী লীগ ও এর সহযোগী সংগঠনের বেশ কয়েকজন স্থানীয় নেতার নাম রয়েছে।",
-        "details_en": "According to the case statement, the attack took place in the Hiranyakandi area on 30 November while joint forces were removing a tree placed across a road. Several crude bombs were exploded, and misleading announcements over a mosque loudspeaker forced the forces to withdraw. Named accused include several local leaders of the Awami League and its associate organisations.",
-        "hook_bn": "গোপালগঞ্জে যৌথ বাহিনীর ওপর হামলা, মামলা চার শতাধিক",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-06T16:02:05.124571+00:00"
-      }
-    },
-    {
-      "story_id": "9cea1890-48cc-5e44-bb43-9c5ee1ac0d16",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#BIDS",
-        "#BangladeshEconomy",
-        "#MiddleIncomeTrap"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/BIDS%20conference.jpeg",
-      "image_caption": null,
-      "published_at": "2026-12-06T14:35:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.8367,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/bangladesh-risks-falling-middle-income-trap-bids-study-4354196",
-          "title": "Bangladesh risks falling into middle-income trap: BIDS study",
-          "snippet": "Bangladesh risks falling into middle-income trap: BIDS study"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/graduate-unemployment-doubles-135-11-years-bids-study-1625356",
-          "title": "Graduate unemployment doubles to 13.5% in 11 years: BIDS study",
-          "snippet": "Graduate unemployment doubles to 13.5% in 11 years: BIDS study"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলাদেশ মধ্যম আয়ের ফাঁদে পড়ার ঝুঁকিতে রয়েছে বলে বিআইডিএস গবেষণায় বলা হয়েছে।",
-        "title_en": "Bangladesh risks falling into middle-income trap, says BIDS study.",
-        "summary_bn": "দুর্বল নিয়ন্ত্রণমূলক মান এবং দুর্নীতির নিয়ন্ত্রণের অভাবের কারণে বাংলাদেশ মধ্যম আয়ের ফাঁদে পড়ার ঝুঁকিতে রয়েছে বলে এক গবেষণায় উঠে এসেছে।",
-        "summary_en": "Bangladesh risks falling into a middle-income trap due to weak regulatory quality and control of corruption, a study found.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-06T14:35:00+00:00",
-        "lead_bn": "দুর্বল নিয়ন্ত্রণমূলক মান এবং দুর্নীতির নিয়ন্ত্রণের অভাবের কারণে বাংলাদেশ মধ্যম আয়ের ফাঁদে পড়ার ঝুঁকিতে রয়েছে বলে এক গবেষণায় উঠে এসেছে।",
-        "lead_en": "Bangladesh risks falling into a middle-income trap due to weak regulatory quality and control of corruption, a study found.",
-        "bullets_bn": [
-          "বাংলাদেশ ইনস্টিটিউট অব ডেভেলপমেন্ট স্টাডিজ এই গবেষণাটি পরিচালনা করেছে।",
-          "কম শিক্ষা ব্যয় এবং খারাপ শিখন ফলও এই উত্তরণের ক্ষেত্রে বাধা হিসেবে চিহ্নিত করা হয়েছে।",
-          "ঢাকা সেনানিবাসের বাংলাদেশ মিলিটারি জাদুঘরে বার্ষিক বিআইডিএস উন্নয়ন সম্মেলন ২০২৬-এ গবেষণাটি উপস্থাপন করা হয়।"
-        ],
-        "bullets_en": [
-          "The research was conducted by the Bangladesh Institute of Development Studies.",
-          "Low public spending on education and poor learning outcomes were also identified as obstacles.",
-          "The paper was presented at the Annual BIDS Conference on Development 2026 at the Bangladesh Military Museum in Dhaka."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "স্বল্পোন্নত দেশের ক্যাটাগরি থেকে বাংলাদেশের উত্তরণের প্রেক্ষাপটে এই গবেষণাটি সামনে এসেছে। নিম্ন আয়ের ক্যাটাগরি থেকে উত্তরণ ঘটিয়েছে এমন ৫০টি অর্থনীতির অর্থনৈতিক প্রবৃদ্ধি নিয়ে গবেষণাটি চালানো হয়েছে। গবেষণা অনুসারে, উত্তরণের পর প্রবৃদ্ধি সাধারণত বেশি হলেও এর প্রবণতা নিম্নমুখী হয় এবং প্রতি বছর প্রায় শূন্য দশমিক দুই শতাংশ হারে কমে যায়।",
-        "details_en": "The issue comes ahead of Bangladesh's graduation from the least developed country category. BIDS conducted the study on the economic growth of 50 economies that graduated from the low-income category, covering the 18 years before and after their transition. It found that growth is higher on average after the transition, but its trend turns down by about 0.2 percentage points a year.",
-        "hook_bn": "মধ্যম আয়ের ফাঁদে পড়ার ঝুঁকিতে বাংলাদেশ",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-06T16:02:05.124571+00:00"
-      }
-    },
-    {
-      "story_id": "2eafa2af-99f7-5eac-827b-d1cc4bcf347b",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#HSBC",
-        "#ExportAwards",
-        "#Bangladesh"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Image%20winners.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-06T15:14:33+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.734,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/four-exporters-win-hsbc-excellence-awards-4354226",
-          "title": "Four exporters win HSBC excellence awards",
-          "snippet": "Four exporters win HSBC excellence awards"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/four-bangladeshi-firms-win-hsbc-export-excellence-awards-2026-1625326",
-          "title": "Four Bangladeshi firms win HSBC Export Excellence Awards 2026",
-          "snippet": "Four Bangladeshi firms win HSBC Export Excellence Awards 2026"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চারটি প্রতিষ্ঠানকে এইচএসসি এক্সপোর্ট এক্সিলেন্স অ্যাওয়ার্ড দেওয়া হয়েছে।",
-        "title_en": "Four companies win HSBC Export Excellence Awards.",
-        "summary_bn": "রপ্তানি প্রবৃদ্ধিতে অবদান এবং বৈশ্বিক বাজারে দেশের অবস্থান শক্তিশালী করার জন্য চারটি স্থানীয় কোম্পানিকে সম্মাননা জানিয়েছে এইচএসবিসি বাংলাদেশ।",
-        "summary_en": "HSBC in Bangladesh has honoured four local companies for their contributions to export growth and efforts to strengthen the country's position in global markets.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-06T15:14:33+00:00",
-        "lead_bn": "রপ্তানি প্রবৃদ্ধিতে অবদান এবং বৈশ্বিক বাজারে দেশের অবস্থান শক্তিশালী করার জন্য চারটি স্থানীয় কোম্পানিকে সম্মাননা জানিয়েছে এইচএসবিসি বাংলাদেশ।",
-        "lead_en": "HSBC in Bangladesh has honoured four local companies for their contributions to export growth and efforts to strengthen the country's position in global markets.",
-        "bullets_bn": [
-          "পুরস্কারপ্রাপ্ত প্রতিষ্ঠানগুলো হলো আয়েশা ক্লথিং কোম্পানি, এনভয় টেক্সটাইলস, কারুপণ্য রংপুর এবং কমিউর বাংলাদেশ।",
-          "বাণিজ্য, শিল্প, বস্ত্র ও পাটমন্ত্রী খন্দকার আব্দুল মুক্তাদির প্রধান অতিথি হিসেবে উপস্থিত থেকে পুরস্কার তুলে দেন।",
-          "অনুষ্ঠানটি বাণিজ্য মন্ত্রণালয় এবং ঢাকায় ব্রিটিশ হাইকমিশনের অংশীদারিত্বে আয়োজিত হয়।"
-        ],
-        "bullets_en": [
-          "The winners are Ayesha Clothing Company Ltd, Envoy Textiles PLC, Karupannya Rangpur Ltd and Commure Bangladesh.",
-          "Khandakar Abdul Muktadir, minister for commerce, industries, textiles and jute, attended as the chief guest and handed over the awards.",
-          "The event was organised in partnership with the Ministry of Commerce and the British High Commission in Dhaka."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "শেডিট ঢাকার বনানীতে আয়োজিত এই অনুষ্ঠানে বিজয়ী প্রতিষ্ঠানগুলো তৈরি পোশাক, টেক্সটাইল ব্যাকওয়ার্ড লিংকেজ, উৎপাদন এবং উদীয়মান সেবা খাতের প্রতিনিধিত্ব করে। ইওয়াই এই আয়োজনের টেকনিক্যাল অংশীদার হিসেবে অডিট পরিচালনা করেছে।",
-        "details_en": "The winners represented four categories covering ready-made garments, textile backward linkages, manufacturing and emerging service sectors. EY served as the technical partner and conducted the audit at the ceremony in Sheraton Dhaka, Banani.",
-        "hook_bn": "চারটি রপ্তানিকারক প্রতিষ্ঠান পেল এইচএসসি পুরস্কার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "দেশের রপ্তানি বাজার সম্প্রসারণে কোন খাতগুলোর আরও বেশি ভূমিকা রাখা উচিত বলে আপনি মনে করেন?"
+        "impact_bn": "বর্তমানে দ্রব্যমূল্যের চাপে সংসার চালাতে হিমশিম খাওয়া ভোটারদের কাছে ভোটের চেয়ে চাল, ডাল ও তেল কেনার চিন্তাই বড় হয়ে উঠেছে।",
+        "impact_en": "For voters struggling to run households under the pressure of commodity prices, thinking about buying rice, lentils, and oil has become greater than voting.",
+        "details_bn": "কিশোরগঞ্জ-৩ আসনটি করিমগঞ্জ ও তাড়াইল উপজেলা নিয়ে গঠিত এবং আসনটিতে মোট ভোটার সংখ্যা ৪ লাখ ১২ হাজার ৬৬৩ জন। ত্রয়োদশ জাতীয় সংসদ নির্বাচনে বিএনপির প্রার্থী হিসেবে বিজয়ী ওসমান ফারুকের পদত্যাগের পর ১৫ নভেম্বর থেকে আসনটি শূন্য ঘোষণা করা হয়।",
+        "details_en": "The Kishoreganj-3 constituency consists of Karimganj and Tarail upazilas with a total of 412,663 voters. The seat was declared vacant from 15 November following the resignation of Osman Farooq, who won as the BNP candidate in the 13th national parliament election.",
+        "hook_bn": "কিশোরগঞ্জ-৩ আসনে চার প্রার্থীর মনোনয়নপত্র জমা",
+        "kicker_bn": "উপনির্বাচন",
+        "share_value": true,
+        "question_bn": "কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে ভোটারদের প্রত্যাশা পূরণে প্রার্থীদের কী করা উচিত বলে আপনি মনে করেন?"
       },
       "desk_importance": 6.0,
-      "outlet_count": 2,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-06T17:02:01.563191+00:00"
+      }
+    },
+    {
+      "story_id": "6448ce37-8ce5-57d7-891e-036d4e30d953",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/06/hum.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-06T14:06:19+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.1405,
+      "sources": [
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/health/post-1230061/",
+          "title": "হাম ও হামের উপসর্গে আরও ৮ শিশুর মৃত্যু",
+          "snippet": "হাম ও হামের উপসর্গে আরও ৮ শিশুর মৃত্যু"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দেশে ২৪ ঘণ্টায় হাম ও এর উপসর্গে ৮ শিশুর মৃত্যু",
+        "title_en": "Eight children die from measles and symptoms in 24 hours in country",
+        "summary_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী, দেশে গত ২৪ ঘণ্টায় হাম ও হামের উপসর্গে আট শিশুর মৃত্যু হয়েছে এবং এক হাজার ২৫৩ শিশু আক্রান্ত হয়েছে।",
+        "summary_en": "According to health department data, eight children died and 1,253 children were infected with measles and symptoms in 24 hours in the country.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-06T14:06:19+00:00",
+        "lead_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী, দেশে গত ২৪ ঘণ্টায় হাম ও হামের উপসর্গে আট শিশুর মৃত্যু হয়েছে এবং এক হাজার ২৫৩ শিশু আক্রান্ত হয়েছে।",
+        "lead_en": "According to health department data, eight children died and 1,253 children were infected with measles and symptoms in 24 hours in the country.",
+        "bullets_bn": [
+          "২৪ ঘণ্টায় মৃত আট শিশুর মধ্যে নিশ্চিত হামে একজন এবং সন্দেহজনক হামে সাত শিশুর মৃত্যু হয়েছে।",
+          "এই সময়ে আক্রান্ত এক হাজার ২৫৩ শিশুর মধ্যে নিশ্চিত হামে ৭৫ জন এবং সন্দেহজনক হামে এক হাজার ১৭৮ জন শনাক্ত হয়েছে।",
+          "দেশে হামে মৃত্যু ও শনাক্তে সবচেয়ে বেশি এগিয়ে আছে ঢাকা বিভাগ এবং এরপরে রয়েছে অন্য বিভাগগুলো।"
+        ],
+        "bullets_en": [
+          "Among the eight children who died in 24 hours, one died of confirmed measles and seven of suspected measles.",
+          "During this time, among the 1,253 infected children, 75 were identified with confirmed measles and 1,178 with suspected measles.",
+          "Dhaka division is ahead in measles deaths and identifications in the country, followed by other divisions."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গত ১৫ মার্চ থেকে ৬ ডিসেম্বর পর্যন্ত সারাদেশে হাম সন্দেহে শনাক্ত রোগীর সংখ্যা দুই লাখ ৭৩ হাজার ২৮৬ এবং নিশ্চিত শনাক্ত হাম রোগীর সংখ্যা ২৭ হাজার ২০৩ শিশু। এই সময়ে হাসপাতালে ভর্তি হয়েছে দুই লাখ ৪৫ হাজার ৩৮৯ রোগী এবং ছাড়পত্র পেয়েছে দুই লাখ ৩৬ হাজার ২৪২ রোগী। এ ছাড়া মোট মৃত এক হাজার ৪২২ শিশুর মধ্যে সন্দেহজনক হামে এক হাজার ১৩১৫ জন এবং নিশ্চিত হামে ১০৭ জনের মৃত্যু হয়েছে।",
+        "details_en": "From March 15 to December 6, the number of patients identified with suspected measles across the country is 273,286 and confirmed measles patients is 27,203 children. During this time, 245,389 patients were admitted to hospitals and 236,242 patients received clearance. Also, among the total 1,422 dead children, 1,315 died of suspected measles and 107 of confirmed measles.",
+        "hook_bn": "হাম ও উপসর্গে ২৪ ঘণ্টায় আট শিশুর মৃত্যু",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-06T17:02:01.563191+00:00"
+      }
+    },
+    {
+      "story_id": "605f0df1-0095-562a-b47c-d4ca6a11658a",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#PrivateSector",
+        "#CreditGrowth",
+        "#BangladeshEconomy"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/07/06/private_sector_credit_growth.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-06T15:30:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.2972,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/private-sector-credit-growth-remains-below-5-businesses-hold-back-borrowing-1625336",
+          "title": "Private sector credit growth remains below 5% as businesses hold back on borrowing",
+          "snippet": "Private sector credit growth remains below 5% as businesses hold back on borrowing"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "অক্টোবরে বেসরকারি খাতের ঋণপ্রবাহ ৫ শতাংশের নিচে রয়েছে",
+        "title_en": "Private sector credit growth remains below 5 percent in October",
+        "summary_bn": "অক্টোবরে বাংলাদেশে বেসরকারি খাতের ঋণপ্রবাহ ৪.৪৮ শতাংশে দাঁড়িয়েছে, যা দুর্বল বিনিয়োগ চাহিদা ও অর্থনৈতিক অনিশ্চয়তার কারণে পাঁচ শতাংশের নিচে রয়েছে।",
+        "summary_en": "Private sector credit growth in Bangladesh stood at 4.48% in October, remaining below 5% amid weak investment demand and economic uncertainty.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-06T15:30:00+00:00",
+        "lead_bn": "অক্টোবরে বাংলাদেশে বেসরকারি খাতের ঋণপ্রবাহ ৪.৪৮ শতাংশে দাঁড়িয়েছে, যা দুর্বল বিনিয়োগ চাহিদা ও অর্থনৈতিক অনিশ্চয়তার কারণে পাঁচ শতাংশের নিচে রয়েছে।",
+        "lead_en": "Private sector credit growth in Bangladesh stood at 4.48% in October, remaining below 5% amid weak investment demand and economic uncertainty.",
+        "bullets_bn": [
+          "সেপ্টেম্বর মাসে এই ঋণপ্রবাহের হার ছিল ৪.০৯ শতাংশ।",
+          "এই সামান্য উন্নতি মুদ্রাস্ফীতির চেয়ে প্রায় চার শতাংশ কম।",
+          "বিশেষজ্ঞরা দুর্বল বিনিয়োগ চাহিদা ও উচ্চ সুদের হারকে এর জন্য দায়ী করেছেন।"
+        ],
+        "bullets_en": [
+          "The growth rate edged up from 4.09% in September.",
+          "This modest improvement leaves it around 4 percentage points below inflation.",
+          "Experts attribute the sluggish growth mainly to weak investment demand and high interest rates."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বেসরকারি খাতের ঋণপ্রবাহ হলো বিনিয়োগ কার্যক্রম ও অর্থনৈতিক গতিশীলতার একটি প্রধান সূচক। এই ঋণপ্রবাহ কম থাকায় বোঝা যায় যে ব্যবসা প্রতিষ্ঠানগুলো নতুন ঋণ নিতে সতর্ক রয়েছে এবং নতুন প্রকল্প ও সম্প্রসারণের জন্য অর্থায়ন করছে না।",
+        "details_en": "Private sector credit growth is a key indicator of investment activity, reflecting the extent to which businesses borrow to finance operations, expansion and new projects. Persistently low growth suggests that firms remain cautious about taking on new debt.",
+        "hook_bn": "ঋণপ্রবাহ কমেছে বেসরকারি খাতে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "বেসরকারি খাতের ঋণপ্রবাহ কমে যাওয়ার পেছনে আপনার কী মনে হয় প্রধান কারণ কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-06T16:02:05.124571+00:00"
+        "checked_at": "2026-12-06T17:02:01.563191+00:00"
       }
     },
     {
-      "story_id": "90f4347d-72fd-5722-95ba-49c5e1927b2f",
+      "story_id": "6020b36d-543c-50fe-8b89-e799640483be",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BSEC",
+        "#BeximcoGroup",
+        "#ShareMarket"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/07/09/bsec.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-06T14:50:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.1727,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/stocks/bsec-moves-conditionally-unfreeze-20-beximco-linked-bo-accounts-1625271",
+          "title": "BSEC moves to conditionally unfreeze 20 Beximco-linked BO accounts",
+          "snippet": "BSEC moves to conditionally unfreeze 20 Beximco-linked BO accounts"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বেক্সিমকোর সঙ্গে যুক্ত ২০টি বিও অ্যাকাউন্ট অবমুক্ত করার চিন্তা বিএসইসির",
+        "title_en": "BSEC moves to unfreeze 20 Beximco-linked BO accounts conditionally",
+        "summary_bn": "পুঁজিবাজার নিয়ন্ত্রক সংস্থা বিএসইসি বেক্সিমকো গ্রুপের সঙ্গে যুক্ত প্রায় ২০টি বিও অ্যাকাউন্ট থেকে শর্ত সাপেক্ষে লেনদেনের বাধা তুলে নেওয়ার কথা বিবেচনা করছে।",
+        "summary_en": "The BSEC is considering conditionally lifting trading restrictions on around 20 beneficiary owner accounts linked to the Beximco Group.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-06T14:50:00+00:00",
+        "lead_bn": "পুঁজিবাজার নিয়ন্ত্রক সংস্থা বিএসইসি বেক্সিমকো গ্রুপের সঙ্গে যুক্ত প্রায় ২০টি বিও অ্যাকাউন্ট থেকে শর্ত সাপেক্ষে লেনদেনের বাধা তুলে নেওয়ার কথা বিবেচনা করছে।",
+        "lead_en": "The BSEC is considering conditionally lifting trading restrictions on around 20 beneficiary owner accounts linked to the Beximco Group.",
+        "bullets_bn": [
+          "এই প্রস্তাবটি কমিশনের আগামী বৈঠকে উপস্থাপিত হতে পারে বলে বিএসইসি সূত্র জানিয়েছে।",
+          "অ্যাকাউন্টগুলো শেয়ার কারসাজির দায়ে পূর্বে দণ্ডিত পাঁচটি কোম্পানি এবং চারজন ব্যক্তির মালিকানাধীন।",
+          "প্রস্তাবিত শিথিলতার ফলে নিয়ন্ত্রক সংস্থার নজরদারিতে অ্যাকাউন্টগুলোতে নিয়মিত শেয়ার লেনদেন করা যাবে।"
+        ],
+        "bullets_en": [
+          "The proposal may be placed before the commission at its next meeting, according to BSEC sources.",
+          "The accounts belong to five companies and four individuals previously penalised for manipulating shares.",
+          "The proposed relaxation would allow regular share transactions within the accounts under regulatory oversight."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এর আগে বিএসইসি বিতর্কিত বিনিয়োগকারী আবুল খায়ের হিরু ও তার পরিবারের সদস্যসহ সাত ব্যক্তির ৯৩টি বিও অ্যাকাউন্টের ওপর থেকে শর্ত সাপেক্ষে নিষেধাজ্ঞা প্রত্যাহার করেছিল। ২০২২ সালে জুপিটার বিজনেস এবং ট্রেডনেক্সট ইন্টারন্যাশনাল শেয়ার কিনে এবং জ্যেষ্ঠ বেক্সিমকো কর্মকর্তাদের মনোনীত করে ফারইস্ট ইসলামী লাইফ ইন্স্যুরেন্স কোম্পানি লিমিটেডের পর্ষদে আসন লাভ করেছিল। এই অ্যাকাউন্টগুলোর বিপরীতে ৪২৮ কোটি ৫২ লাখ টাকার জরিমানা বকেয়া রয়েছে।",
+        "details_en": "The move follows the BSEC conditional lifting of restrictions on 93 BO accounts belonging to seven individuals. In 2022, Jupiter Business and TradeNext International secured board seats at Fareast Islami Life Insurance Company Limited after purchasing shares and nominating senior Beximco Group executives. Meanwhile, Tk428.52cr fines remain unpaid.",
+        "hook_bn": "বেক্সিমকোর ২০ বিও অ্যাকাউন্ট অবমুক্ত করার চিন্তা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "শেয়ারবাজারের বর্তমান পরিস্থিতি নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-06T17:02:01.563191+00:00"
+      }
+    },
+    {
+      "story_id": "2aaf66c1-a219-5899-b918-07d37512b5e3",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#VolodymyrZelenskyy",
+        "#Ukraine",
+        "#UnitedKingdom",
+        "#Russia"
+      ],
+      "image_url": "https://static.dw.com/image/79664002_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-06T16:28:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.7831,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
+          "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+          "snippet": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/ukraines-zelenskiy-urges-us-change-tactics-russia-1625281",
+          "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
+          "snippet": "Ukraine's Zelenskiy urges US to change tactics on Russia"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/503507",
+          "title": "অস্বাস্থ্যকর পরিবেশে বেকারি পণ্য উৎপাদন, লাখ টাকা জরিমানা",
+          "snippet": "অস্বাস্থ্যকর পরিবেশে বেকারি পণ্য উৎপাদন, লাখ টাকা জরিমানা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাজ্যে সহযোগিতা জোরদারের লক্ষ্যে ইউক্রেনের প্রেসিডেন্ট জেলেনস্কি",
+        "title_en": "Ukrainian President Volodymyr Zelenskyy visits UK to strengthen cooperation",
+        "summary_bn": "যুক্তরাজ্যে পৌঁছে দেশটির সঙ্গে সহযোগিতা বৃদ্ধি এবং গুরুত্বপূর্ণ সিদ্ধান্ত নেওয়ার কথা জানিয়েছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি।",
+        "summary_en": "Ukrainian President Volodymyr Zelenskyy arrived in the United Kingdom to boost cooperation and prepare very important decisions.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-06T16:28:00+00:00",
+        "lead_bn": "যুক্তরাজ্যে পৌঁছে দেশটির সঙ্গে সহযোগিতা বৃদ্ধি এবং গুরুত্বপূর্ণ সিদ্ধান্ত নেওয়ার কথা জানিয়েছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি।",
+        "lead_en": "Ukrainian President Volodymyr Zelenskyy arrived in the United Kingdom to boost cooperation and prepare very important decisions.",
+        "bullets_bn": [
+          "ইউক্রেনের দক্ষিণ-পূর্বাঞ্চলের শহর জাপোরিঝিয়ায় রুশ বিমান হামলায় অন্তত ২৪ জন আহত হয়েছেন বলে ইউক্রেনীয় কর্তৃপক্ষ জানিয়েছে।",
+          "রাশিয়ার হামলায় বেশ কয়েকটি আবাসিক ভবন ক্ষতিগ্রস্ত হয়েছে এবং একটি অ্যাপার্টমেন্ট ব্লক পুরোপুরি ধ্বংস হয়ে গেছে।",
+          "লুহানস্ক অঞ্চলে জ্বালানি অবকাঠামোতে হামলার কারণে অন্তত ৮০,০০০ মানুষ বিদ্যুৎহীন হয়ে পড়েছে বলে মস্কো-নিয়ন্ত্রিত কর্তৃপক্ষ জানিয়েছে।"
+        ],
+        "bullets_en": [
+          "Russian airstrikes on the city of Zaporizhzhia wounded at least 24 people, according to Ukrainian authorities.",
+          "The attacks damaged several residential buildings and completely destroyed one apartment block, the State Emergency Service said.",
+          "A strike on energy infrastructure left at least 80,000 people without power in Luhansk, Moscow-installed authorities said."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাশিয়ার ইউক্রেন আক্রমণের প্রেক্ষাপটে এই ঘটনাগুলো ঘটছে। এর আগে ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি রাশিয়ার বিরুদ্ধে কৌশল পরিবর্তনের জন্য মার্কিন যুক্তরাষ্ট্রকে আহ্বান জানিয়েছিলেন। মস্কো বেসামরিক নাগরিকদের ওপর ইচ্ছাকৃতভাবে হামলার কথা অস্বীকার করেছে।",
+        "details_en": "These events follow Russia's invasion of Ukraine. Previously, Ukrainian President Volodymyr Zelenskiy urged the US to change tactics on Russia. Moscow denies deliberately targeting civilians.",
+        "hook_bn": "যুক্তরাজ্যে সহযোগিতা বাড়াতে গেলেন ইউক্রেনের প্রেসিডেন্ট",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-06T17:02:01.563191+00:00"
+      }
+    },
+    {
+      "story_id": "a2973942-e1d8-540d-be95-4286ebcf8155",
       "primary_category": "society_education",
       "interest_categories": [
         "society_education",
@@ -235,36 +382,40 @@
       ],
       "region": "national",
       "tags": [
-        "#RabeyaKhatun",
-        "#TariqueRahman",
-        "#Bagerhat",
-        "#NationalInstituteOfBurnAndPlasticSurgery"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/bagerhat_teen_surgery.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-06%2Fpuntaa1q%2F00-3.jpg?rect=0%2C75%2C1049%2C551&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-06T15:05:00+00:00",
+      "published_at": "2026-12-06T16:23:26+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.6998,
+      "importance_score": 5.5,
+      "rank_score": 2.9168,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/teen-gets-surgery-support-pm-and-his-wife-1625296",
-          "title": "Teen gets surgery with support from PM and his wife",
-          "snippet": "Teen gets surgery with support from PM and his wife"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/p4lhjasthn",
+          "title": "পাঁচ লাখ টাকা খরচ করে যান কম্বোডিয়া, কাজ না পেয়ে অনাহারে–অর্ধাহারে ৮ মাসের মাথায় মৃত্যু",
+          "snippet": "পাঁচ লাখ টাকা খরচ করে যান কম্বোডিয়া, কাজ না পেয়ে অনাহারে–অর্ধাহারে ৮ মাসের মাথায় মৃত্যু"
         },
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1230050/",
-          "title": "রক্তনালির টিউমারে আক্রান্ত রাবেয়ার অস্ত্রোপচারের প্রথম ধাপ সফল",
-          "snippet": "রক্তনালির টিউমারে আক্রান্ত রাবেয়ার অস্ত্রোপচারের প্রথম ধাপ সফল"
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/yaser-return-rehabilitation-after-series/",
+          "title": "শরিফুলের পর সাউথ আফ্রিকা সিরিজ শেষ ইয়াসিরের, ফিরতে লাগবে পুনর্বাসন",
+          "snippet": "শরিফুলের পর সাউথ আফ্রিকা সিরিজ শেষ ইয়াসিরের, ফিরতে লাগবে পুনর্বাসন"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1187591",
+          "title": "তিন বছর কারাভোগ শেষে দেশে ফিরলেন ৩ বাংলাদেশি",
+          "snippet": "তিন বছর কারাভোগ শেষে দেশে ফিরলেন ৩ বাংলাদেশি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "প্রধানমন্ত্রীর উদ্যোগে রাবেয়ার রক্তনালির টিউমার অপসারণের অস্ত্রোপচার হয়েছে",
-        "title_en": "Teen gets surgery for vascular tumour with PM support",
-        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান ও তাঁর স্ত্রীর উদ্যোগে বিরল রক্তনালির টিউমারে আক্রান্ত কিশোরী রাবেয়া খাতুনের অস্ত্রোপচার হয়েছে।",
-        "summary_en": "A teenager suffering from a rare vascular tumour has undergone surgery following an initiative by Prime Minister Tarique Rahman and his wife.",
+        "title_bn": "কম্বোডিয়ায় যুবকের মৃত্যু, মরদেহ মর্গে",
+        "title_en": "Youth dies in Cambodia, body in morgue",
+        "summary_bn": "দালালের মাধ্যমে কম্বোডিয়ায় গিয়ে কাজ না পেয়ে অনাহারে ও অসুস্থতায় মৌলভীবাজারের কুলাউড়ার নাঈম আহমদের মৃত্যু হয়েছে।",
+        "summary_en": "Naim Ahmed from Kulaura, Moulvibazar, died in Cambodia from illness and starvation after failing to find work.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -272,110 +423,35 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-06T15:05:00+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান ও তাঁর স্ত্রীর উদ্যোগে বিরল রক্তনালির টিউমারে আক্রান্ত কিশোরী রাবেয়া খাতুনের অস্ত্রোপচার হয়েছে।",
-        "lead_en": "A teenager suffering from a rare vascular tumour has undergone surgery following an initiative by Prime Minister Tarique Rahman and his wife.",
+        "published_at": "2026-12-06T16:23:26+00:00",
+        "lead_bn": "দালালের মাধ্যমে কম্বোডিয়ায় গিয়ে কাজ না পেয়ে অনাহারে ও অসুস্থতায় মৌলভীবাজারের কুলাউড়ার নাঈম আহমদের মৃত্যু হয়েছে।",
+        "lead_en": "Naim Ahmed from Kulaura, Moulvibazar, died in Cambodia from illness and starvation after failing to find work.",
         "bullets_bn": [
-          "জাতীয় বার্ন ও প্লাস্টিক সার্জারি ইনস্টিটিউটে ৬ ডিসেম্বর অস্ত্রোপচারের প্রথম ধাপ সম্পন্ন হয়।",
-          "প্রধানমন্ত্রীর উপ-প্রেস সচিব জাহিদউল ইসলাম রনি এই তথ্য জানান।",
-          "রাবেয়া বাগেরহাটের ফকিরহাট উপজেলার বনফুল মাধ্যমিক বিদ্যালয়ের দশম শ্রেণির শিক্ষার্থী।"
+          "চলতি বছরের ১৬ ফেব্রুয়ারি কম্বোডিয়া যান ২৪ বছর বয়সী নাঈম।",
+          "কম্বোডিয়ার একটি হাসপাতালে চিকিৎসাধীন অবস্থায় গত ৩ নভেম্বর মারা যান তিনি।",
+          "মরদেহ দেশে ফিরিয়ে আনতে প্রবাসীকল্যাণ মন্ত্রণালয়ে আবেদন করেছে নাঈমের পরিবার।"
         ],
         "bullets_en": [
-          "The first phase of the surgery was performed on 6 December at the National Institute of Burn and Plastic Surgery.",
-          "Prime Minister's Deputy Press Secretary Zahidul Islam Rony provided this information.",
-          "Rabeya is a Class-10 student at Bonful Secondary School in Fakirhat Upazila of Bagerhat."
+          "Twenty-four-year-old Naim went to Cambodia on February 16 of this year.",
+          "He died on November 3 while undergoing treatment at a hospital in Cambodia.",
+          "Naim's family has applied to the Ministry of Expatriates' Welfare to bring the body back."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "জন্ম থেকেই মুখমণ্ডলে রক্তনালির টিউমার নিয়ে বেড়ে ওঠা রাবেয়ার টিউমারটি বয়স বাড়ার সঙ্গে সঙ্গে মুখমণ্ডল, কপাল ও চোখের দিকে ছড়িয়ে পড়ে। তার বাবা দিনমজুর হওয়ায় ব্যয়বহুল এই চিকিৎসা করানো অসম্ভব হয়ে পড়েছিল। ত্রয়োদশ দিনে একটি বেসরকারি টেলিভিশনে প্রতিবেদন প্রচারের পর বিষয়টি প্রধানমন্ত্রীর নজরে আসে এবং তাঁর চিকিৎসালয় গ্রহণের সিদ্ধান্ত হয়।",
-        "details_en": "Born with a rare vascular tumour on her face, Rabeya suffered as it spread to her forehead and right eye. Her day-labourer father could not afford the treatment, but the family found hope after a private television channel aired a report that caught the attention of Prime Minister Tarique Rahman and Zubaida Rahman.",
-        "hook_bn": "বাগেরহাটের রাবেয়ার সফল অস্ত্রোপচার সম্পন্ন",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-06T16:02:05.124571+00:00"
-      }
-    },
-    {
-      "story_id": "87bbf053-ee10-5331-8018-f4e8e0960c58",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#ChuckSchumer",
-        "#USSenate",
-        "#NewYork",
-        "#Democrats"
-      ],
-      "image_url": "https://static.dw.com/image/78000055_6.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-06T15:55:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 3.0064,
-      "sources": [
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
-          "title": "Chuck Schumer to retire from US Senate in 2029",
-          "snippet": "Chuck Schumer to retire from US Senate in 2029"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/chuck-schumer-retire-2028/",
-          "title": "২০২৮ সালের নির্বাচনে লড়বেন না মার্কিন সিনেটর চাক শুমার",
-          "snippet": "২০২৮ সালের নির্বাচনে লড়বেন না মার্কিন সিনেটর চাক শুমার"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের সিনেটে ২০২৮ সালের নির্বাচনে লড়বেন না চাক শুমার",
-        "title_en": "Chuck Schumer will not seek reelection to US Senate in 2028",
-        "summary_bn": "যুক্তরাষ্ট্রের সিনেটর চাক শুমার ২০২৮ সালের নির্বাচনে প্রতিদ্বন্দ্বিতা না করে বর্তমান মেয়াদ শেষে অবসর নেওয়ার ঘোষণা দিয়েছেন।",
-        "summary_en": "US Senator Chuck Schumer confirmed he will not seek reelection in 2028, ending his Senate career after his current term.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-06T15:55:00+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের সিনেটর চাক শুমার ২০২৮ সালের নির্বাচনে প্রতিদ্বন্দ্বিতা না করে বর্তমান মেয়াদ শেষে অবসর নেওয়ার ঘোষণা দিয়েছেন।",
-        "lead_en": "US Senator Chuck Schumer confirmed he will not seek reelection in 2028, ending his Senate career after his current term.",
-        "bullets_bn": [
-          "শুমার নিউইয়র্ক টাইমসকে জানিয়েছেন যে নতুন প্রজন্মের হাতে নেতৃত্ব তুলে দেওয়ার এটিই সঠিক সময়।",
-          "৭৬ বছর বয়সী চাক শুমার ১৯৯৯ সাল থেকে নিউইয়র্কের এই সিনেট আসন ধরে রেখেছেন।",
-          "তার এই সিদ্ধান্ত ডেমোক্র্যাটিক পার্টির শীর্ষ নেতার পদ নিয়ে নতুন প্রতিযোগিতার জন্ম দিয়েছে।"
-        ],
-        "bullets_en": [
-          "Schumer told The New York Times that it is time to pass the torch to new leadership.",
-          "The 76-year-old politician has held the New York Senate seat since 1999.",
-          "The decision sets up a contest to succeed him as the chamber's top Democrat."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সিনেট ডেমোক্র্যাটরা পরবর্তী কংগ্রেসে তাদের নেতৃত্ব দেওয়ার জন্য শুমারকে নির্বাচন করেছিলেন। শুমার ২০২৫ সালে সরকারকে সচল রাখতে রিপাবলিকানদের পক্ষে ভোট দেওয়ায় প্রগতিশীলদের সমালোচনার মুখে পড়েছিলেন। এছাড়া গাজায় ইসরায়েলের যুদ্ধের বিষয়ে আরও জোরালো বিরোধিতার দাবি জানানো ডেমোক্র্যাটদের চাপেও ছিলেন তিনি। ডেমোক্র্যাটরা মধ্যবর্তী নির্বাচনে ৫৬-৪৪ ব্যবধানে ১০০ সদস্যের কক্ষের নিয়ন্ত্রণ নেওয়ার পর শুমার জানুয়ারিতে সিনেট সংখ্যাগরিষ্ঠ নেতা হিসেবে ফিরবেন এবং তার সিনেটের মেয়াদ শেষ হবে ২০২৯ সালের ৩ জানুয়ারি।",
-        "details_en": "Senate Democrats chose Schumer to lead them in the next Congress after he faced pressure from progressives and other Democrats over a government funding vote and the war in Gaza. He will return as Senate majority leader in January with a 56-44 majority, and his term ends on January 3, 2029.",
-        "hook_bn": "'নতুন প্রজন্মের হাতে নেতৃত্ব তুলে দেওয়ার সময়'",
-        "kicker_bn": null,
+        "details_bn": "পরিবারের তথ্য অনুযায়ী, প্রায় পাঁচ লাখ টাকা খরচ করে জুনেদ আহমদের মাধ্যমে কম্বোডিয়ায় যান নাঈম। সেখানে যাওয়ার পর কাজের সুযোগ না পেয়ে তিনি বেকার ও অনাহারে ছিলেন। গুরুতর অসুস্থ হয়ে পড়লে তাঁকে সিহানুকভিল শহরের একটি হাসপাতালে ভর্তি করা হয়, যেখানে তাঁর মৃত্যু হয়। ঘটনার পর জুনেদ কম্বোডিয়ায় এবং তাঁর ভাই কাওসার কাতারে চলে যান।",
+        "details_en": "According to the family, Naim went to Cambodia through Juned Ahmed at a cost of about five lakh taka. After going there, he remained unemployed and starving due to a lack of work opportunities. When he fell seriously ill, he was admitted to a hospital in Sihanoukville, where he died. Following the incident, Juned went into hiding in Cambodia and his brother Kawsar left for Qatar.",
+        "hook_bn": "কম্বোডিয়ায় যুবকের মৃত্যু, মরদেহ মর্গে",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 4.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-06T16:02:05.124571+00:00"
+        "checked_at": "2026-12-06T17:02:01.563191+00:00"
       }
     }
   ]
