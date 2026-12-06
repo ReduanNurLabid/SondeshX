@@ -1,222 +1,219 @@
 {
-  "updated_at": "2026-12-06T00:00:44.996204",
+  "updated_at": "2026-12-06T01:00:47.265461",
   "total_stories": 3,
   "stories": [
     {
-      "story_id": "a94b9465-8f1b-5b9f-838f-dbbd937e5eee",
-      "primary_category": "governance_law",
+      "story_id": "eba0c80a-f48f-57f1-a9e9-09ed75cf483c",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "governance_law",
+        "world_diplomacy",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#BorderGuardBangladesh",
-        "#Sylhet",
-        "#Gowainghat"
+        "#MirzaFakhrulIslamAlamgir",
+        "#Jordan",
+        "#Rohingya",
+        "#Bangladesh"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184607/18143.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184608/18145.jpg",
       "image_caption": null,
-      "published_at": "2026-12-06T00:00:55.236200+00:00",
+      "published_at": "2026-12-06T01:00:59.385766+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4994,
+      "importance_score": 6.25,
+      "rank_score": 3.9014,
       "sources": [
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/explosives-detonators-liquor-seized-in-sylhet-border-area",
-          "title": "Explosives, detonators, liquor seized in Sylhet border area",
-          "snippet": "Explosives, detonators, liquor seized in Sylhet border area"
+          "url": "https://thefinancialexpress.com.bd/national/president-leaves-for-jordan-on-maiden-foreign-visit",
+          "title": "President leaves for Jordan on maiden foreign visit",
+          "snippet": "President leaves for Jordan on maiden foreign visit"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/president-visits-jordan-first-foreign-tour/",
+          "title": "প্রথম বিদেশ সফরে জর্ডান গেলেন রাষ্ট্রপতি",
+          "snippet": "প্রথম বিদেশ সফরে জর্ডান গেলেন রাষ্ট্রপতি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সিলেট সীমান্তে বিস্ফোরক ও ভারতীয় মদ জব্দ করেছে বিজিবি",
-        "title_en": "BGB seizes explosives and Indian liquor along Sylhet border",
-        "summary_bn": "সিলেটের গোয়াইনঘাট উপজেলায় অভিযান চালিয়ে বিস্ফোরক জেল, ডেটোনেটর, ভারতীয় মদ ও কম্বল জব্দ করেছে বর্ডার গার্ড বাংলাদেশ।",
-        "summary_en": "Border Guard Bangladesh seized explosive gel, detonators, Indian liquor, and blankets during a drive in Gowainghat upazila of Sylhet.",
+        "title_bn": "প্রথম বিদেশ সফরে জর্ডান গেলেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর",
+        "title_en": "President Mirza Fakhrul Islam Alamgir leaves for Jordan on maiden foreign visit",
+        "summary_bn": "রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর মানবিক বিষয়ে উচ্চপর্যায়ের সম্মেলনে যোগ দিতে প্রথম বিদেশ সফরে জর্ডানের উদ্দেশে ঢাকা ছেড়েছেন।",
+        "summary_en": "President Mirza Fakhrul Islam Alamgir has left for Jordan on his first overseas trip to attend a summit on humanitarian issues.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
+          "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-06T00:00:55.236200+00:00",
-        "lead_bn": "সিলেটের গোয়াইনঘাট উপজেলায় অভিযান চালিয়ে বিস্ফোরক জেল, ডেটোনেটর, ভারতীয় মদ ও কম্বল জব্দ করেছে বর্ডার গার্ড বাংলাদেশ।",
-        "lead_en": "Border Guard Bangladesh seized explosive gel, detonators, Indian liquor, and blankets during a drive in Gowainghat upazila of Sylhet.",
+        "published_at": "2026-12-06T01:00:59.385766+00:00",
+        "lead_bn": "রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর মানবিক বিষয়ে উচ্চপর্যায়ের সম্মেলনে যোগ দিতে প্রথম বিদেশ সফরে জর্ডানের উদ্দেশে ঢাকা ছেড়েছেন।",
+        "lead_en": "President Mirza Fakhrul Islam Alamgir has left for Jordan on his first overseas trip to attend a summit on humanitarian issues.",
         "bullets_bn": [
-          "সিলেট ব্যাটালিয়নের একটি বিশেষ দল এবং তাদের প্রশিক্ষিত কুকুর মিকি গোয়াইনঘাটের রানারঘাট সীমান্ত এলাকায় এই অভিযান চালায়।",
-          "সীমান্তের জিরো লাইন থেকে প্রায় ৫০০ গজ অভ্যন্তরে বাংলাদেশের সীমানার ভেতর থেকে এসব সামগ্রী জব্দ করা হয়।",
-          "বিজিবি টহল দলের উপস্থিতি টের পেয়ে চোরাকারবারিরা জিনিসপত্র ফেলে পালিয়ে যায় এবং তাদের শনাক্ত করার চেষ্টা চলছে।"
+          "কাতার এয়ারওয়েজের একটি ফ্লাইট রাত ৯টায় হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর থেকে দোহার হয়ে জর্ডানের উদ্দেশে যাত্রা করে।",
+          "সফরে রাষ্ট্রপতির সহধর্মিণী রাহাত আরা বেগম তার সঙ্গে রয়েছেন এবং স্থানীয় মন্ত্রী ও কর্মকর্তারা তাকে বিমানবন্দরে বিদায় জানান।",
+          "রাষ্ট্রপতি সম্মেলনে বিশ্ব শান্তি, মানবিকতা এবং আন্তর্জাতিক মানবিক আইনের সার্বজনীন প্রয়োগের ওপর গুরুত্বারোপ করবেন।"
         ],
         "bullets_en": [
-          "A special team of the Sylhet Battalion and its trained dog Micky conducted the drive at the Ranirghat border area in Gowainghat.",
-          "The items were seized from a spot about 500 yards inside Bangladesh territory from the border zero line.",
-          "Smugglers fled the scene after sensing the presence of the BGB patrol team, and efforts are underway to identify them."
+          "A Qatar Airways flight took off from Shahjalal International Airport at 9:00 pm on Saturday with a stopover in Doha.",
+          "The president is accompanied by his wife Rahat Ara Begum, and was seen off at the airport by ministers and officials.",
+          "Fakhrul will stress international solidarity, peace, and the universal application of humanitarian law during the summit."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বিজিবির সিলেট সদর দপ্তরের সংবাদ সম্মেলনে জানানো হয়, গত এক মাসে ৪৮ বিজিবি দেশে বিস্ফোরক চোরাচালানের তিনটি consecutive প্রচেষ্টা ব্যর্থ করেছে। সাম্প্রতিক অভিযানে ব্যাটালিয়নটি অবৈধ অস্ত্র, গোলাবারুদ, পাওয়ার-জেল বিস্ফোরক, ডেটোনেটর ও ডেটোনেটিং কর্ড জব্দ করেছে। এ ছাড়া চোরাচালান, অবৈধ সীমান্ত পারাপার এবং অনুপ্রবেশ চেষ্টার অভিযোগে বেশ কয়েকজনকে আটক করা হয়েছে। অপরাধ দমনে বিজিবি সীমান্ত এলাকায় সিসিটিভি ক্যামেরা, ফ্লাডলাইট, থার্মাল ড্রোন ও প্রশিক্ষিত কুকুর দল মোতায়েন করেছে।",
-        "details_en": "According to a BGB press briefing at its Sylhet headquarters, 48 BGB has foiled three consecutive attempts to smuggle explosives into the country over the past month. During recent drives, the battalion seized illegal firearms, ammunition, power-gel explosives, detonators, and detonating cord, while detaining individuals for smuggling and illegal border crossings. The BGB has intensified surveillance in vulnerable areas by deploying CCTV cameras, floodlights, thermal drones, and trained dog squads.",
-        "hook_bn": "সিলেট সীমান্তে বিস্ফোরক ও মদ জব্দ",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "প্রথম বিদেশ সফরে জর্ডান গেলেন রাষ্ট্রপতি",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
+      "desk_importance": 6.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-06T00:01:35.713906+00:00"
+        "checked_at": "2026-12-06T01:02:54.617037+00:00"
       }
     },
     {
-      "story_id": "a845a90f-a280-5934-a8e7-31357c08790f",
-      "primary_category": "world_diplomacy",
+      "story_id": "f58aa92c-40c9-53ad-80ca-dedfda5a8eb3",
+      "primary_category": "society_education",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "society_education"
+        "society_education",
+        "sports_fitness"
       ],
       "region": "national",
       "tags": [
-        "#FortHood",
-        "#NidalHasan",
-        "#USMilitary"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "image_url": "https://images.unsplash.com/photo-1648201158624-7141d2bb44e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGhha2ElMjBtZWRpY2FsJTIwY29sbGVnZSUyMHJlc2VhcmNoJTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTY1MTg5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-05T21:48:29+00:00",
+      "published_at": "2026-12-06T00:40:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2002,
+      "importance_score": 6.0,
+      "rank_score": 3.5236,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "snippet": "US military executes Fort Hood attacker by firing squad"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/politics/news/1187243",
-          "title": "কোনো ডিসেম্বরেই স্বৈরাচারী শক্তি ফিরে আসতে পারবে না: নাহিদ ইসলাম",
-          "snippet": "কোনো ডিসেম্বরেই স্বৈরাচারী শক্তি ফিরে আসতে পারবে না: নাহিদ ইসলাম"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/824764/%E0%A7%AC%E0%A7%A8-%E0%A6%B6%E0%A6%A4%E0%A6%BE%E0%A6%82%E0%A6%B6-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80-%E0%A6%A1%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%9F%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%87",
+          "title": "৬২ শতাংশ শিক্ষার্থী ডায়াবেটিসের মুখে!",
+          "snippet": "৬২ শতাংশ শিক্ষার্থী ডায়াবেটিসের মুখে!"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ফায়ারিং স্কোয়াডের মাধ্যমে নিদাল হাসানকে মৃত্যুদণ্ড কার্যকর করেছে।",
-        "title_en": "US military executes Fort Hood attacker Nidal Hasan by firing squad.",
-        "summary_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ফায়ারিং স্কোয়াডের মাধ্যমে নিদাল হাসানকে মৃত্যুদণ্ড কার্যকর করেছে, যিনি ২০০৯ সালে টেক্সাসের ফোর্ট হুড সেনা ঘাঁটিতে ১৩ জনকে হত্যা করেছিলেন।",
-        "summary_en": "A US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in 2009.",
+        "title_bn": "ঢাকা মেডিকেল কলেজের গবেষণায় শিশুদের দীর্ঘমেয়াদি অসংক্রামক রোগের তথ্য উঠে এসেছে।",
+        "title_en": "Dhaka Medical College research reveals chronic non-communicable diseases in children.",
+        "summary_bn": "ঢাকা মেডিকেল কলেজের সাম্প্রতিক গবেষণায় দেখা গেছে, শৈশবেই শিশুদের শরীরে ডায়াবেটিস, উচ্চ রক্তচাপ ও স্থূলতার মতো দীর্ঘমেয়াদি রোগ বাসা বাঁধছে।",
+        "summary_en": "Recent research by Dhaka Medical College shows chronic diseases like diabetes, high blood pressure and obesity develop in childhood.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "society_education"
+          "society_education",
+          "sports_fitness"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-05T21:48:29+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ফায়ারিং স্কোয়াডের মাধ্যমে নিদাল হাসানকে মৃত্যুদণ্ড কার্যকর করেছে, যিনি ২০০৯ সালে টেক্সাসের ফোর্ট হুড সেনা ঘাঁটিতে ১৩ জনকে হত্যা করেছিলেন।",
-        "lead_en": "A US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in 2009.",
+        "published_at": "2026-12-06T00:40:00+00:00",
+        "lead_bn": "ঢাকা মেডিকেল কলেজের সাম্প্রতিক গবেষণায় দেখা গেছে, শৈশবেই শিশুদের শরীরে ডায়াবেটিস, উচ্চ রক্তচাপ ও স্থূলতার মতো দীর্ঘমেয়াদি রোগ বাসা বাঁধছে।",
+        "lead_en": "Recent research by Dhaka Medical College shows chronic diseases like diabetes, high blood pressure and obesity develop in childhood.",
         "bullets_bn": [
-          "সেনাবাহিনীর তথ্য অনুযায়ী, নিদাল হাসানকে স্থানীয় সময় ১৩টা ১৭ মিনিটে মৃত ঘোষণা করা হয়।",
-          "ফায়ারিং স্কোয়াডে ১৪ জন সেনা সদস্য ছিলেন, যার মধ্যে চারজন গুলি চালানোর দায়িত্বে ছিলেন।",
-          "যুক্তরাষ্ট্রে ১৯৬১ সালের পর এই প্রথম সামরিক বাহিনী কাউকে মৃত্যুদণ্ড কার্যকর করল।"
+          "ঢাকার তিনটি বিদ্যালয়ের দেড় হাজারের বেশি শিক্ষার্থীর উপর এই গবেষণা চালানো হইয়াছে।",
+          "৬২ শতাংশ শিক্ষার্থীর ডায়াবেটিসের মুখে পড়ার তথ্য জানা গেছে।",
+          "পত্রিকান্তরে প্রকাশিত গবেষণার এই ফলাফল গভীর উদ্বেগের বার্তা দিয়াছে।"
         ],
         "bullets_en": [
-          "Hasan was pronounced dead at 13:17 local time according to an Army news release.",
-          "The firing squad consisted of 14 Soldiers, including four live firing squad members.",
-          "He is the first person to be executed by the US military since 1961."
+          "The research was conducted on more than fifteen hundred students from three schools in Dhaka.",
+          "Data indicates sixty-two percent of students face the risk of diabetes.",
+          "These research findings published in newspapers have delivered a message of deep concern."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ফোর্ট হুড ঘাঁটিতে হামলাকারীর মৃত্যুদণ্ড কার্যকর",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "শৈশব অর্থ দুরন্তপনা, মাঠে ছুটাছুটি, খেলাধুলা ও প্রাণপ্রাচুর্যে ভরা জীবন। অথচ সেই শৈশবেই অনেক শিশুর শরীরে ডায়াবেটিস, উচ্চ রক্তচাপ ও স্থূলতার মতো দীর্ঘমেয়াদি অসংক্রামক রোগ বাসা বাঁধিতেছে। ঢাকা মেডিক্যাল কলেজের সাম্প্রতিক গবেষণার এই ফলাফল গভীর উদ্বেগের বার্তা দিয়াছে।",
+        "details_en": "Childhood means a life full of mischief, running in fields, sports and vitality. Yet in that very childhood, chronic non-communicable diseases like diabetes, high blood pressure and obesity are taking root in many children's bodies. These recent research results from Dhaka Medical College have sent a message of deep concern.",
+        "hook_bn": "৬২ শতাংশ শিক্ষার্থীর ডায়াবেটিসের মুখে পড়ার শঙ্কা",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার শিশুদের খেলাধুলার পর্যাপ্ত সুযোগ কি রয়েছে?"
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
+      "desk_importance": 6.0,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-06T00:01:35.713906+00:00"
+        "checked_at": "2026-12-06T01:02:54.617037+00:00"
       }
     },
     {
-      "story_id": "1672e2d3-f104-5892-b8d3-3ff90f58867e",
-      "primary_category": "world_diplomacy",
+      "story_id": "ce9f583f-655c-553f-9cb7-7a9f42e1a268",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#AnnualDevelopmentProgramme",
+        "#PlanningCommission",
+        "#EconomicRelationsDivision"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-05%2Fv2va2g7s%2F%E0%A7%AA.avif?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184617/p1-lead.jpg",
       "image_caption": null,
-      "published_at": "2026-12-05T21:08:52+00:00",
+      "published_at": "2026-12-06T01:00:59.385766+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.1179,
+      "rank_score": 2.4969,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/usa/6quhevxptj",
-          "title": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে কার্যকর হলো নিদাল হাসানের মৃত্যুদণ্ড",
-          "snippet": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে কার্যকর হলো নিদাল হাসানের মৃত্যুদণ্ড"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/economy/higher-adp-trimming-likely-this-fy-on-severe-institutional-inertia",
+          "title": "Higher ADP trimming likely this FY on severe institutional inertia",
+          "snippet": "Higher ADP trimming likely this FY on severe institutional inertia"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে নিদাল হাসানের মৃত্যুদণ্ড কার্যকর",
-        "title_en": "Nidal Hasan executed by firing squad in the United States",
-        "summary_bn": "যুক্তরাষ্ট্রের টেক্সাস অঙ্গরাজ্যের ফোর্ট হুড সেনাঘাঁটিতে ২০০৯ সালে ১৩ জনকে হত্যার দায়ে সেনা কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করা হয়েছে।",
-        "summary_en": "Army officer Nidal Hasan was executed for killing 13 people at Fort Hood in Texas in 2009.",
+        "title_bn": "স্বল্প বাস্তবায়ন গতির কারণে চলতি অর্থবছরে এডিপি কমানোর সম্ভাবনা রয়েছে",
+        "title_en": "Higher ADP trimming likely this FY on severe institutional inertia",
+        "summary_bn": "চলতি অর্থবছরের পরিবর্তিত বার্ষিক উন্নয়ন কর্মসূচি বা এডিপিতে তহবিল বরাদ্দ কমাতে চেয়েছেন বিভিন্ন মন্ত্রণালয় ও প্রকল্প বাস্তবায়নকারী সংস্থাগুলো।",
+        "summary_en": "Ministries and project-execution agencies have sought lower funds than their allocations in the current ADP as the government goes for revising its Tk 3.09-trillion development budget.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-05T21:08:52+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের টেক্সাস অঙ্গরাজ্যের ফোর্ট হুড সেনাঘাঁটিতে ২০০৯ সালে ১৩ জনকে হত্যার দায়ে সেনা কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করা হয়েছে।",
-        "lead_en": "Army officer Nidal Hasan was executed for killing 13 people at Fort Hood in Texas in 2009.",
+        "published_at": "2026-12-06T01:00:59.385766+00:00",
+        "lead_bn": "চলতি অর্থবছরের পরিবর্তিত বার্ষিক উন্নয়ন কর্মসূচি বা এডিপিতে তহবিল বরাদ্দ কমাতে চেয়েছেন বিভিন্ন মন্ত্রণালয় ও প্রকল্প বাস্তবায়নকারী সংস্থাগুলো।",
+        "lead_en": "Ministries and project-execution agencies have sought lower funds than their allocations in the current ADP as the government goes for revising its Tk 3.09-trillion development budget.",
         "bullets_bn": [
-          "যুক্তরাষ্ট্রের সামরিক বাহিনী ৬৫ বছর পর এই প্রথম কোনো সেনার মৃত্যুদণ্ড কার্যকর করল।",
-          "যুক্তরাষ্ট্রের কেন্দ্রীয় সময় দুপুর ১টা ১৭ মিনিটে তাঁকে মৃত ঘোষণা করা হয়।",
-          "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ফায়ারিং স্কোয়াডে নিদাল হাসানের মৃত্যুদণ্ড কার্যকরের অনুমোদন দেন।"
+          "পরিকল্পনা কমিশন এবং অর্থনৈতিক সম্পর্ক বিভাগ বা ইআরডি ইতিমধ্যে মন্ত্রণালয় ও বিভাগগুলোর কাছ থেকে সংশোধিত তহবিলের চাহিদা জমা নিয়েছে।",
+          "জুলাই-অক্টোবর সময়ে উন্নয়ন ব্যয় নেমে এসেছে মাত্র ২০১.৬০ বিলিয়ন টাকায়, যা বার্ষিক বরাवाতের ৬.৫৩ শতাংশ।",
+          "তহবিল ছাঁটাইয়ের এই পদক্ষেপে প্রকল্পের বাস্তবায়ন সক্ষমতা এবং বাস্তবসম্মত ব্যয়ের পরিমাণ পুনর্মূল্যায়ন করা হয়েছে বলে জানিয়েছেন কর্মকর্তারা।"
         ],
         "bullets_en": [
-          "The US military executed a soldier's death sentence for the first time in 65 years.",
-          "He was pronounced dead at 1:17 PM US Central Time on Saturday.",
-          "President Donald Trump approved the execution of Nidal Hasan by firing squad."
+          "The Planning Commission and the Economic Relations Division have already placed revised fund requirements from ministries, divisions and implementing agencies.",
+          "Development spending counts down to a new low of only Tk 201.60 billion during July-October, representing 6.53 per cent of the annual allocation.",
+          "Officials said the lower funding requirements reflect the authorities' reassessment of project-implementation capacity and the amount of money that can realistically be spent."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "ফায়ারিং স্কোয়াডে নিদাল হাসানের মৃত্যুদণ্ড কার্যকর",
-        "kicker_bn": null,
+        "hook_bn": "এডিপিতে তহবিল বরাদ্দ কমাল মন্ত্রণালয়গুলো",
+        "kicker_bn": "বাজেট সংশোধন",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "উন্নয়ন প্রকল্পগুলোর বাস্তবায়ন গতি বাড়াতে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-06T00:01:35.713906+00:00"
+        "checked_at": "2026-12-06T01:02:54.617037+00:00"
       }
     }
   ]
