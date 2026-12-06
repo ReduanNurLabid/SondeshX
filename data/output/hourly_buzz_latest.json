@@ -1,234 +1,157 @@
 {
-  "updated_at": "2026-12-05T23:00:46.426979",
-  "total_stories": 4,
+  "updated_at": "2026-12-06T00:00:44.996204",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "4dc16276-d231-5421-be9f-f6a2d05b39ef",
+      "story_id": "a94b9465-8f1b-5b9f-838f-dbbd937e5eee",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Dhaka",
-        "#Dhanmondi",
-        "#Mirpur",
-        "#DhakaTribune"
+        "#BorderGuardBangladesh",
+        "#Sylhet",
+        "#Gowainghat"
       ],
-      "image_url": "https://images.unsplash.com/photo-1716388611346-b4858944f346?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGhha2ElMjByZXNpZGVudHMlMjBzdWZmZXIlMjBkdWUlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTY1MTE2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184607/18143.jpg",
       "image_caption": null,
-      "published_at": "2026-12-05T21:02:54+00:00",
+      "published_at": "2026-12-06T00:00:55.236200+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.2311,
+      "rank_score": 2.4994,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/opinion/op-ed/426754/why-dhaka-keeps-digging-up-the-same-roads",
-          "title": "Why Dhaka keeps digging up the same roads",
-          "snippet": "Why Dhaka keeps digging up the same roads"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/explosives-detonators-liquor-seized-in-sylhet-border-area",
+          "title": "Explosives, detonators, liquor seized in Sylhet border area",
+          "snippet": "Explosives, detonators, liquor seized in Sylhet border area"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকার একই সড়কে বারবার খোঁড়াখুঁড়ির কারণে দুর্ভোগ পোহাচ্ছেন নগরবাসী",
-        "title_en": "Dhaka residents suffer due to repeated digging on same roads",
-        "summary_bn": "ঢাকার ধানমন্ডি ও মিরপুর এলাকায় বারবার সড়ক খোঁড়ায় দীর্ঘমেয়াদি দুর্ভোগের শিকার হচ্ছেন স্থানীয় বাসিন্দারা।",
-        "summary_en": "Local residents in Dhanmondi and Mirpur areas of Dhaka suffer prolonged disruption due to repeated road digging.",
+        "title_bn": "সিলেট সীমান্তে বিস্ফোরক ও ভারতীয় মদ জব্দ করেছে বিজিবি",
+        "title_en": "BGB seizes explosives and Indian liquor along Sylhet border",
+        "summary_bn": "সিলেটের গোয়াইনঘাট উপজেলায় অভিযান চালিয়ে বিস্ফোরক জেল, ডেটোনেটর, ভারতীয় মদ ও কম্বল জব্দ করেছে বর্ডার গার্ড বাংলাদেশ।",
+        "summary_en": "Border Guard Bangladesh seized explosive gel, detonators, Indian liquor, and blankets during a drive in Gowainghat upazila of Sylhet.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-05T21:02:54+00:00",
-        "lead_bn": "ঢাকার ধানমন্ডি ও মিরপুর এলাকায় বারবার সড়ক খোঁড়ায় দীর্ঘমেয়াদি দুর্ভোগের শিকার হচ্ছেন স্থানীয় বাসিন্দারা।",
-        "lead_en": "Local residents in Dhanmondi and Mirpur areas of Dhaka suffer prolonged disruption due to repeated road digging.",
+        "published_at": "2026-12-06T00:00:55.236200+00:00",
+        "lead_bn": "সিলেটের গোয়াইনঘাট উপজেলায় অভিযান চালিয়ে বিস্ফোরক জেল, ডেটোনেটর, ভারতীয় মদ ও কম্বল জব্দ করেছে বর্ডার গার্ড বাংলাদেশ।",
+        "lead_en": "Border Guard Bangladesh seized explosive gel, detonators, Indian liquor, and blankets during a drive in Gowainghat upazila of Sylhet.",
         "bullets_bn": [
-          "ধানমন্ডির বাসিন্দারা বিদ্যুৎ লাইন, পানি সরবরাহ এবং সড়ক ও ড্রেনেজ কাজের কারণে মাসের পর মাস খোঁড়াখুঁড়ি সহ্য করেছেন।",
-          "নভেম্বর ২০২৬ নাগাদ ধানমন্ডিতে এই সড়কে খোঁড়াখুঁড়ির দুর্ভোগ সাত থেকে আট মাস পর্যন্ত স্থায়ী হয়।",
-          "মিরপুরের প্যারিস রোড এলাকার আশপাশে অন্তত ১৫টি সড়কে নির্মাণকাজ অসমাপ্ত অবস্থায় পড়ে রয়েছে।"
+          "সিলেট ব্যাটালিয়নের একটি বিশেষ দল এবং তাদের প্রশিক্ষিত কুকুর মিকি গোয়াইনঘাটের রানারঘাট সীমান্ত এলাকায় এই অভিযান চালায়।",
+          "সীমান্তের জিরো লাইন থেকে প্রায় ৫০০ গজ অভ্যন্তরে বাংলাদেশের সীমানার ভেতর থেকে এসব সামগ্রী জব্দ করা হয়।",
+          "বিজিবি টহল দলের উপস্থিতি টের পেয়ে চোরাকারবারিরা জিনিসপত্র ফেলে পালিয়ে যায় এবং তাদের শনাক্ত করার চেষ্টা চলছে।"
         ],
         "bullets_en": [
-          "Dhanmondi residents endured months of work following electricity lines, water supply improvements, and road and drainage works.",
-          "By November 2026, the disruption from roadworks in Dhanmondi had lasted seven to eight months.",
-          "Construction remained unfinished on at least 15 roads around the Paris Road area in Mirpur."
+          "A special team of the Sylhet Battalion and its trained dog Micky conducted the drive at the Ranirghat border area in Gowainghat.",
+          "The items were seized from a spot about 500 yards inside Bangladesh territory from the border zero line.",
+          "Smugglers fled the scene after sensing the presence of the BGB patrol team, and efforts are underway to identify them."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঢাকা ট্রিবিউনের প্রতিবেদন অনুযায়ী, ধানমন্ডি এলাকার বাসিন্দারা বর্ণনা করেছেন কীভাবে বিদ্যুৎ লাইনের কাজ শেষ হওয়ার পর পানি সরবরাহ এবং পরবর্তীতে সড়ক ও ড্রেনেজ উন্নয়ন কাজ চালানো হয়েছে। এর ফলে নভেম্বর ২০২৬ সালের মধ্যে এই ভোগান্তি সাত থেকে আট মাস পর্যন্ত স্থায়ী রূপ নেয়। পাশাপাশি মিরপুরে প্যারিস রোডের আশপাশের এলাকায় ভালো নিষ্কাশন ব্যবস্থা ও নির্ভরযোগ্য পানি সরবরাহের উদ্যোগের অংশ হিসেবে অন্তত ১৫টি সড়কে নির্মাণকাজ অসমাপ্ত অবস্থায় রয়েছে।",
-        "details_en": "According to the Dhaka Tribune report, Dhanmondi residents described how work on electricity lines was followed by water supply improvements and, later, road and drainage works, which caused disruption lasting seven to eight months by November 2026. Meanwhile, in Mirpur, construction remained unfinished on at least 15 roads around Paris Road as part of efforts toward better drainage and reliable water supplies.",
-        "hook_bn": "ঢাকার একই সড়কে বারবার খোঁড়াখুঁড়ি",
-        "kicker_bn": "দুর্ভোগ",
-        "share_value": false,
-        "question_bn": "আপনার এলাকায় কি এভাবে বারবার রাস্তা খোঁড়াখুঁড়ি করা হয়? জানাতে পারেন কমেন্টে।"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-05T23:01:27.556683+00:00"
-      }
-    },
-    {
-      "story_id": "013d7c22-82c2-5598-bfea-8979e610f4cf",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#BograRally",
-        "#Police"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1533234944761-2f5337579079?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y29tcGxhaW50cyUyMGZpbGVkJTIwcGhvbmUlMjB3YWxsZXQlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTY1MTE2NzR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-05T20:02:53+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.1058,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/nation/426750/21-complaints-filed-over-phone-wallet-thefts-at",
-          "title": "21 complaints filed over phone, wallet thefts at PM’s Bogra rally",
-          "snippet": "21 complaints filed over phone, wallet thefts at PM’s Bogra rally"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "প্রধানমন্ত্রীর বগুড়ার সমাবেশে মোবাইল ও মানিব্যাগ চুরির ঘটনায় ২১টি অভিযোগ দায়ের",
-        "title_en": "21 complaints filed over phone and wallet thefts at PM’s Bogra rally",
-        "summary_bn": "প্রধানমন্ত্রীর বগুড়ার সমাবেশে ভারী ভিড়ের মধ্যে মোবাইল ফোন ও নগদ টাকা চুরির ঘটনায় ২১টি অভিযোগ দায়ের করা হয়েছে।",
-        "summary_en": "Twenty-one complaints have been filed over the theft of mobile phones and cash amid heavy crowds at the prime minister’s Bogra rally.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-05T20:02:53+00:00",
-        "lead_bn": "প্রধানমন্ত্রীর বগুড়ার সমাবেশে ভারী ভিড়ের মধ্যে মোবাইল ফোন ও নগদ টাকা চুরির ঘটনায় ২১টি অভিযোগ দায়ের করা হয়েছে।",
-        "lead_en": "Twenty-one complaints have been filed over the theft of mobile phones and cash amid heavy crowds at the prime minister’s Bogra rally.",
-        "bullets_bn": [
-          "সমাবেশস্থলে উপস্থিত বিএনপি কর্মী ও সাংবাদিকরাও এই চুরির শিকার হয়েছেন।",
-          "পুলিশ এখন পর্যন্ত মোট ২১টি সাধারণ ডায়েরি রেকর্ড করেছে।",
-          "মোকামতলা সমাবেশে ভারী ভিড়ের সুযোগ নিয়ে এসব চুরির ঘটনা ঘটে।"
-        ],
-        "bullets_en": [
-          "Attendees including BNP activists and journalists reported losing their belongings.",
-          "Police have recorded a total of 21 general diaries so far.",
-          "The thefts took place amid heavy crowds at the Mokamtala rally."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বগুড়ার সমাবেশে মোবাইল ও মানিব্যাগ চুরি",
-        "kicker_bn": null,
+        "details_bn": "বিজিবির সিলেট সদর দপ্তরের সংবাদ সম্মেলনে জানানো হয়, গত এক মাসে ৪৮ বিজিবি দেশে বিস্ফোরক চোরাচালানের তিনটি consecutive প্রচেষ্টা ব্যর্থ করেছে। সাম্প্রতিক অভিযানে ব্যাটালিয়নটি অবৈধ অস্ত্র, গোলাবারুদ, পাওয়ার-জেল বিস্ফোরক, ডেটোনেটর ও ডেটোনেটিং কর্ড জব্দ করেছে। এ ছাড়া চোরাচালান, অবৈধ সীমান্ত পারাপার এবং অনুপ্রবেশ চেষ্টার অভিযোগে বেশ কয়েকজনকে আটক করা হয়েছে। অপরাধ দমনে বিজিবি সীমান্ত এলাকায় সিসিটিভি ক্যামেরা, ফ্লাডলাইট, থার্মাল ড্রোন ও প্রশিক্ষিত কুকুর দল মোতায়েন করেছে।",
+        "details_en": "According to a BGB press briefing at its Sylhet headquarters, 48 BGB has foiled three consecutive attempts to smuggle explosives into the country over the past month. During recent drives, the battalion seized illegal firearms, ammunition, power-gel explosives, detonators, and detonating cord, while detaining individuals for smuggling and illegal border crossings. The BGB has intensified surveillance in vulnerable areas by deploying CCTV cameras, floodlights, thermal drones, and trained dog squads.",
+        "hook_bn": "সিলেট সীমান্তে বিস্ফোরক ও মদ জব্দ",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-05T23:01:27.556683+00:00"
+        "checked_at": "2026-12-06T00:01:35.713906+00:00"
       }
     },
     {
-      "story_id": "5b751779-f856-5815-beea-8845aab7194f",
+      "story_id": "a845a90f-a280-5934-a8e7-31357c08790f",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law"
+        "governance_law",
+        "society_education"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Pakistan",
-        "#Balochistan",
-        "#RekoDiq",
-        "#TethyanCopperCompany"
+        "#FortHood",
+        "#NidalHasan",
+        "#USMilitary"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/o7s32w/article71781938.ece/alternates/LANDSCAPE_1200/2026-12-05T110406Z_933968642_RC2M1PA81SUZ_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
       "image_caption": null,
-      "published_at": "2026-12-05T18:37:50+00:00",
+      "published_at": "2026-12-05T21:48:29+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 2.794,
+      "importance_score": 5.0,
+      "rank_score": 2.2002,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
-          "title": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
-          "snippet": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed"
-        },
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
-          "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-          "snippet": "Pakistan: 3 foreign nationals among 8 killed in mine attack"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/south-asia/pakistan-reko-diq-mine-attack-all-attackers-dead-3-foreigners-among-8-hostages",
-          "title": "Pakistan Reko Diq mine attack: All attackers dead, 3 foreigners among 8 hostages killed",
-          "snippet": "Pakistan Reko Diq mine attack: All attackers dead, 3 foreigners among 8 hostages killed"
-        },
-        {
           "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "snippet": "Three foreigners among eight killed in militant attack on Pakistan mine"
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "snippet": "US military executes Fort Hood attacker by firing squad"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1187243",
+          "title": "কোনো ডিসেম্বরেই স্বৈরাচারী শক্তি ফিরে আসতে পারবে না: নাহিদ ইসলাম",
+          "snippet": "কোনো ডিসেম্বরেই স্বৈরাচারী শক্তি ফিরে আসতে পারবে না: নাহিদ ইসলাম"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পাকিস্তানের বেলুচিস্তানের খনি প্রকল্পে হামলায় আট জন নিহত হয়েছে।",
-        "title_en": "Eight people killed in a mining camp attack in Pakistan.",
-        "summary_bn": "পাকিস্তানের বেলুচিস্তান প্রদেশে একটি খনি প্রকল্পে বন্দুকধারীদের হামলায় তিন জন বিদেশি ও পাঁচ জন পাকিস্তানি নাগরিক নিহত হয়েছেন।",
-        "summary_en": "Gunmen attacked a mining project in Pakistan's Balochistan province, killing three foreign employees and five Pakistani civilians.",
+        "title_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ফায়ারিং স্কোয়াডের মাধ্যমে নিদাল হাসানকে মৃত্যুদণ্ড কার্যকর করেছে।",
+        "title_en": "US military executes Fort Hood attacker Nidal Hasan by firing squad.",
+        "summary_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ফায়ারিং স্কোয়াডের মাধ্যমে নিদাল হাসানকে মৃত্যুদণ্ড কার্যকর করেছে, যিনি ২০০৯ সালে টেক্সাসের ফোর্ট হুড সেনা ঘাঁটিতে ১৩ জনকে হত্যা করেছিলেন।",
+        "summary_en": "A US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in 2009.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law"
+          "governance_law",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-05T18:37:50+00:00",
-        "lead_bn": "পাকিস্তানের বেলুচিস্তান প্রদেশে একটি খনি প্রকল্পে বন্দুকধারীদের হামলায় তিন জন বিদেশি ও পাঁচ জন পাকিস্তানি নাগরিক নিহত হয়েছেন।",
-        "lead_en": "Gunmen attacked a mining project in Pakistan's Balochistan province, killing three foreign employees and five Pakistani civilians.",
+        "published_at": "2026-12-05T21:48:29+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ফায়ারিং স্কোয়াডের মাধ্যমে নিদাল হাসানকে মৃত্যুদণ্ড কার্যকর করেছে, যিনি ২০০৯ সালে টেক্সাসের ফোর্ট হুড সেনা ঘাঁটিতে ১৩ জনকে হত্যা করেছিলেন।",
+        "lead_en": "A US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in 2009.",
         "bullets_bn": [
-          "নিহত বিদেশিদের মধ্যে দুই জন অস্ট্রেলীয় এবং এক জন দক্ষিণ আফ্রিকান নাগরিক রয়েছেন।",
-          "হামলার পর দুই ডজনের বেশি মানুষকে বন্দি করা হয়েছিল এবং পরে আট জন জিম্মি নিহত হন।",
-          "নিরাপত্তা বাহিনীর অভিযানে সাত জন হামলাকারী নিহত হয়েছেন এবং একজন পাকিস্তানি সেনা প্রাণ হারিয়েছেন।"
+          "সেনাবাহিনীর তথ্য অনুযায়ী, নিদাল হাসানকে স্থানীয় সময় ১৩টা ১৭ মিনিটে মৃত ঘোষণা করা হয়।",
+          "ফায়ারিং স্কোয়াডে ১৪ জন সেনা সদস্য ছিলেন, যার মধ্যে চারজন গুলি চালানোর দায়িত্বে ছিলেন।",
+          "যুক্তরাষ্ট্রে ১৯৬১ সালের পর এই প্রথম সামরিক বাহিনী কাউকে মৃত্যুদণ্ড কার্যকর করল।"
         ],
         "bullets_en": [
-          "The killed foreigners include two Australian citizens and one South African citizen.",
-          "Over two dozen people were taken hostage following the attack, and eight hostages were killed.",
-          "Security forces killed seven attackers during the operation, while one Pakistani soldier died."
+          "Hasan was pronounced dead at 13:17 local time according to an Army news release.",
+          "The firing squad consisted of 14 Soldiers, including four live firing squad members.",
+          "He is the first person to be executed by the US military since 1961."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "বেলুচিস্তানের খনি প্রকল্পে হামলায় আট জিম্মি নিহত",
+        "hook_bn": "ফোর্ট হুড ঘাঁটিতে হামলাকারীর মৃত্যুদণ্ড কার্যকর",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 4,
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-05T23:01:27.556683+00:00"
+        "checked_at": "2026-12-06T00:01:35.713906+00:00"
       }
     },
     {
-      "story_id": "a246b493-2fdf-5138-8f5c-5120a4104789",
+      "story_id": "1672e2d3-f104-5892-b8d3-3ff90f58867e",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
@@ -239,31 +162,25 @@
         "#Geopolitics",
         "#Diplomacy"
       ],
-      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjUwMDg3NHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-05%2Fv2va2g7s%2F%E0%A7%AA.avif?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-05T21:50:00+00:00",
+      "published_at": "2026-12-05T21:08:52+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.5738,
+      "importance_score": 5.0,
+      "rank_score": 2.1179,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/824757/%E0%A6%86%E0%A6%9C%E0%A6%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%A0%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A6%9F-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87",
-          "title": "আজই সরকার গঠনের ঘোষণা দিতে পারেন আইজেনকট, ঠেকাতে মরিয়া নেতানিয়াহু",
-          "snippet": "আজই সরকার গঠনের ঘোষণা দিতে পারেন আইজেনকট, ঠেকাতে মরিয়া নেতানিয়াহু"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/netanyahu-last-attempt-stop-government-formation/",
-          "title": "সরকার গঠন ঠেকাতে নেতানিয়াহুর ‘শেষ চেষ্টা’",
-          "snippet": "সরকার গঠন ঠেকাতে নেতানিয়াহুর ‘শেষ চেষ্টা’"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/usa/6quhevxptj",
+          "title": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে কার্যকর হলো নিদাল হাসানের মৃত্যুদণ্ড",
+          "snippet": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে কার্যকর হলো নিদাল হাসানের মৃত্যুদণ্ড"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলে সরকার গঠনের ঘোষণা দিতে পারেন আইজেনকট",
-        "title_en": "Eisenkot may announce new government formation in Israel",
-        "summary_bn": "ইসরায়েলের বিরোধী জোটের নেতা গাদি আইজেনকট নতুন সরকার গঠনের ঘোষণা দিতে পারেন।",
-        "summary_en": "Israeli opposition coalition leader Gadi Eisenkot may announce the formation of a new government.",
+        "title_bn": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে নিদাল হাসানের মৃত্যুদণ্ড কার্যকর",
+        "title_en": "Nidal Hasan executed by firing squad in the United States",
+        "summary_bn": "যুক্তরাষ্ট্রের টেক্সাস অঙ্গরাজ্যের ফোর্ট হুড সেনাঘাঁটিতে ২০০৯ সালে ১৩ জনকে হত্যার দায়ে সেনা কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করা হয়েছে।",
+        "summary_en": "Army officer Nidal Hasan was executed for killing 13 people at Fort Hood in Texas in 2009.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -271,35 +188,35 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-05T21:50:00+00:00",
-        "lead_bn": "ইসরায়েলের বিরোধী জোটের নেতা গাদি আইজেনকট নতুন সরকার গঠনের ঘোষণা দিতে পারেন।",
-        "lead_en": "Israeli opposition coalition leader Gadi Eisenkot may announce the formation of a new government.",
+        "published_at": "2026-12-05T21:08:52+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের টেক্সাস অঙ্গরাজ্যের ফোর্ট হুড সেনাঘাঁটিতে ২০০৯ সালে ১৩ জনকে হত্যার দায়ে সেনা কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করা হয়েছে।",
+        "lead_en": "Army officer Nidal Hasan was executed for killing 13 people at Fort Hood in Texas in 2009.",
         "bullets_bn": [
-          "সরকার গঠনের জন্য নির্ধারিত সময়ের শেষ দিন ৬ ডিসেম্বর।",
-          "আইজেনকট অতিরিক্ত সময় না নিয়ে নির্ধারিত সময়ের মধ্যেই সরকার গঠনের ঘোষণা দিতে চান।",
-          "আইজেনকটের সরকার গঠনের উদ্যোগ ঠেকাতে শেষ মুহূর্তে তৎপরতা চালাচ্ছেন প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু।"
+          "যুক্তরাষ্ট্রের সামরিক বাহিনী ৬৫ বছর পর এই প্রথম কোনো সেনার মৃত্যুদণ্ড কার্যকর করল।",
+          "যুক্তরাষ্ট্রের কেন্দ্রীয় সময় দুপুর ১টা ১৭ মিনিটে তাঁকে মৃত ঘোষণা করা হয়।",
+          "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ফায়ারিং স্কোয়াডে নিদাল হাসানের মৃত্যুদণ্ড কার্যকরের অনুমোদন দেন।"
         ],
         "bullets_en": [
-          "December 6 is the final day scheduled for forming the government.",
-          "Eisenkot wants to declare the government formation within the allotted time without taking extra time.",
-          "Prime Minister Benjamin Netanyahu is making last-minute efforts to thwart Eisenkot's government formation initiative."
+          "The US military executed a soldier's death sentence for the first time in 65 years.",
+          "He was pronounced dead at 1:17 PM US Central Time on Saturday.",
+          "President Donald Trump approved the execution of Nidal Hasan by firing squad."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইসরায়েলের বিরোধী জোটের নেতা গাদি আইজেনকটের সরকার গঠনের উদ্যোগ ঠেকাতে প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু আইজেনকটকে ঐক্যের সরকার গঠনের প্রস্তাব দিয়েছিলেন, যা সফল হয়নি। বর্তমানে নেতানিয়াহু বিরোধী জোটের আইনপ্রণেতাদের ওপর চাপ সৃষ্টি এবং বিভিন্ন রাজনৈতিক সমীকরণ কাজে লাগিয়ে এই উদ্যোগ ব্যর্থ করার চেষ্টা করছেন। প্রয়োজন হলে আইজেনকটের প্রেসিডেন্টের কাছে আবেদন করে আরও ১৪ দিন সময় নেওয়ার সুযোগ রয়েছে।",
-        "details_en": "To prevent Israeli opposition coalition leader Gadi Eisenkot's initiative, Prime Minister Benjamin Netanyahu offered him a unity government, which was unsuccessful. Currently, Netanyahu is trying to foil the initiative by pressuring opposition lawmakers and utilizing political equations. If needed, Eisenkot has the opportunity to apply to the president for an additional 14 days.",
-        "hook_bn": "ইসরায়েলে নতুন সরকার গঠনের ঘোষণা",
-        "kicker_bn": "নতুন সরকার",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ফায়ারিং স্কোয়াডে নিদাল হাসানের মৃত্যুদণ্ড কার্যকর",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": "ইসরায়েলের এই রাজনৈতিক পরিস্থিতি নিয়ে আপনার মতামত কী?"
+        "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-05T23:01:27.556683+00:00"
+        "checked_at": "2026-12-06T00:01:35.713906+00:00"
       }
     }
   ]
