@@ -1,343 +1,436 @@
 {
-  "updated_at": "2026-12-07T17:00:46.171421",
-  "total_stories": 5,
+  "updated_at": "2026-12-07T18:00:49.077067",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "efedcf99-2e69-5e2e-b065-59f444f55f65",
-      "primary_category": "governance_law",
+      "story_id": "2bf717da-db8c-5a74-9a0f-59e2208fec6f",
+      "primary_category": "society_education",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy"
+        "society_education",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshAirForce",
-        "#ISPR",
-        "#AirspaceViolation"
+        "#BRAC",
+        "#SaudiArabia",
+        "#MigrantWorkers"
       ],
-      "image_url": "https://images.unsplash.com/photo-1479152471347-3f2e62a2b2a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmluZSUyMHN1c3BlY3RlZCUyMGluZGlhbiUyMGRyb25lcyUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NjY2MjkwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmVtYWxlJTIwbWlncmFudCUyMHdvcmtlcnMlMjByZXR1cm4lMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NjY2NjUwOHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-07T15:16:29+00:00",
+      "published_at": "2026-12-07T18:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.2,
-      "rank_score": 4.6848,
+      "importance_score": 6.0,
+      "rank_score": 3.5952,
       "sources": [
         {
           "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/armed-forces/news/9-suspected-indian-drones-entered-bangladesh-airspace-prompting-air-force-response-ispr-4355031",
-          "title": "9 suspected Indian drones entered Bangladesh airspace, prompting Air Force response: ISPR",
-          "snippet": "9 suspected Indian drones entered Bangladesh airspace, prompting Air Force response: ISPR"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/delhis-letter-ganges-treaty-dhaka-not-satisfied-response-1626411",
-          "title": "Delhi's letter on Ganges treaty: Dhaka not satisfied with response",
-          "snippet": "Delhi's letter on Ganges treaty: Dhaka not satisfied with response"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/426936/ispr-nine-suspected-indian-drones-violate",
-          "title": "ISPR: Nine suspected Indian drones violate Bangladesh airspace",
-          "snippet": "ISPR: Nine suspected Indian drones violate Bangladesh airspace"
+          "url": "https://www.thedailystar.net/news/bangladesh/news/they-left-dreams-returned-coffins-4355201",
+          "title": "They left with dreams, returned in coffins",
+          "snippet": "They left with dreams, returned in coffins"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশ আকাশসীমায় ৯টি সন্দেহভাজন ভারতীয় ড্রোন প্রবেশ করেছে",
-        "title_en": "Nine suspected Indian drones entered Bangladesh airspace",
-        "summary_bn": "আন্তঃবাহিনী জনসংযোগ পরিদপ্তর জানিয়েছে, বাংলাদেশ আকাশসীমায় নয়টি সন্দেহভাজন ভারতীয় চালকহীন বিমান প্রবেশ করার পর বিমান বাহিনী যথাযথ প্রতিরোধমূলক ব্যবস্থা নিয়েছে।",
-        "summary_en": "The Inter-Services Public Relations stated that nine suspected Indian unmanned aerial vehicles entered Bangladesh airspace, prompting the Air Force to take preventive measures.",
+        "title_bn": "১৫৫২ জন নারী অভিবাসী শ্রমিকের মরদেহ দেশে ফিরেছে",
+        "title_en": "1552 female migrant workers return home dead",
+        "summary_bn": "২০১৭ থেকে ২০২৫ সালের মধ্যে অন্তত ১,৫৫২ জন বাংলাদেশি নারী অভিবাসী শ্রমিক কফিনে করে দেশে ফিরেছেন।",
+        "summary_en": "At least 1,552 Bangladeshi women migrant workers returned home in coffins between 2017 and 2025.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy"
+          "society_education",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T15:16:29+00:00",
-        "lead_bn": "আন্তঃবাহিনী জনসংযোগ পরিদপ্তর জানিয়েছে, বাংলাদেশ আকাশসীমায় নয়টি সন্দেহভাজন ভারতীয় চালকহীন বিমান প্রবেশ করার পর বিমান বাহিনী যথাযথ প্রতিরোধমূলক ব্যবস্থা নিয়েছে।",
-        "lead_en": "The Inter-Services Public Relations stated that nine suspected Indian unmanned aerial vehicles entered Bangladesh airspace, prompting the Air Force to take preventive measures.",
+        "published_at": "2026-12-07T18:00:00+00:00",
+        "lead_bn": "২০১৭ থেকে ২০২৫ সালের মধ্যে অন্তত ১,৫৫২ জন বাংলাদেশি নারী অভিবাসী শ্রমিক কফিনে করে দেশে ফিরেছেন।",
+        "lead_en": "At least 1,552 Bangladeshi women migrant workers returned home in coffins between 2017 and 2025.",
         "bullets_bn": [
-          "ডিসেম্বর মাসের ৭ তারিখে সকাল থেকে দুপুরের মধ্যে বাংলাদেশ বিমান বাহিনীর রাডারে বস্তুগুলো ধরা পড়ে।",
-          "গতি, উচ্চতা, উৎস এবং উড্ডয়ন পথ বিশ্লেষণ করে বিমান বাহিনী বস্তুগুলো ভারতীয় চালকহীন বিমান হিসেবে মূল্যায়ন করেছে।",
-          "আন্তঃবাহিনী জনসংযোগ পরিদপ্তর জানিয়েছে, পূর্বানুমতি ছাড়া আকাশসীমা লঙ্ঘন অনভিপ্রেত ও অগ্রহণযোগ্য।"
+          "সৌদি আরব থেকেই এককভাবে ৪৭৭টি মরদেহ দেশে আনা হয়েছে এবং কোনো ময়নাতদন্ত করা হয়নি।",
+          "বিআরএর আয়োজনে মহাখালী কেন্দ্রে আয়োজিত জাতীয় পরামর্শসভায় এই তথ্যগুলো উপস্থাপন করা হয়।",
+          "ব্র্যাকের মাইগ্রেশন প্রোগ্রামের সহযোগী পরিচালক মো. শরিফুল ইসলাম হাসান বলেছেন ঘটনাগুলো কেবল সংখ্যা দিয়ে বিচার করা উচিত নয়।"
         ],
         "bullets_en": [
-          "The objects were detected by Bangladesh Air Force radars between morning and noon on December 7.",
-          "After analysing speed, altitude, origin and flight paths, the air force assessed the objects were Indian UAVs.",
-          "ISPR stated that violating airspace without prior permission is undesirable and unacceptable."
+          "A total of 487 bodies were brought back from Saudi Arabia alone, with no post-mortem examinations conducted.",
+          "The figures were presented at a national consultation organised by BRAC at its Mohakhali centre.",
+          "Md Shariful Islam Hasan of BRAC said these incidents should not be judged merely by numbers."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "আন্তঃবাহিনী জনসংযোগ পরিদপ্তর জানিয়েছে, দেশের পশ্চিমা ও উত্তরপশ্চিমা সীমান্ত অঞ্চল দিয়ে এই চালকহীন বিমানগুলো প্রবেশ করে। উপযুক্ত প্রতিরোধমূলক ব্যবস্থা নেওয়ার পর বিমানগুলো বাংলাদেশের আকাশসীমা ত্যাগ করে এবং পরবর্তীতে আর কোনো লংঘন ধরা পড়েনি।",
-        "details_en": "According to the Inter-Services Public Relations, the unmanned aerial vehicles entered along the western and northwestern stretches of the border. Following preventive measures, the UAVs left the airspace and no further violations were detected.",
-        "hook_bn": "আকাশসীমা লঙ্ঘন অগ্রহণযোগ্য",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "২০২১ সালে স্বামী মারা যাওয়ার পর কৃষিজমি বিক্রি করে ১ লাখ ৬০ হাজার টাকা খরচ করে কাতার যান কারিমা আক্তার, কিন্তু তার পরিকল্পনা ব্যর্থ হয়। সৌদি আরবে হাসপাতালের চাকরির কথা বলে তাকে পাঠানো হলেও সেখানে তিনি গৃহকর্মী হিসেবে কাজ করতে বাধ্য হন এবং পর্যাপ্ত খাবার না পেয়ে অসুস্থ হয়ে পড়েন।",
+        "details_en": "After losing her husband in 2021, Karima Akter sold farmland and spent Tk 1.60 lakh to migrate to Qatar, but her plan fell through. Promised a hospital job in Saudi Arabia, she went there in 2022, only to work as a domestic worker, where she fell ill from lack of food.",
+        "hook_bn": "সৌদি আরব থেকে ফিরল ৪৮৭ মরদেহ",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T17:03:25.994903+00:00"
+        "checked_at": "2026-12-07T18:03:11.976266+00:00"
       }
     },
     {
-      "story_id": "ae6562bf-3789-512e-ba96-7d9893c26b89",
+      "story_id": "a423f5bb-1bba-5eef-a422-829afc6d0ef3",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshJatriKalyanSamity",
+        "#MotorcycleAccidents",
+        "#RoadSafety"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1577896851231-70ef18881754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmVhcmx5JTIwZWlnaHQlMjBwZW9wbGUlMjBkaWUlMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NjY2NjUyOHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5952,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/motorcycle-crashes-claim-nearly-8-lives-day-4355196",
+          "title": "Motorcycle crashes claim nearly 8 lives a day",
+          "snippet": "Motorcycle crashes claim nearly 8 lives a day"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নভেম্বরে মোটরসাইকেল দুর্ঘটনায় প্রতিদিন গড়ে প্রায় আটজনের মৃত্যু",
+        "title_en": "Nearly eight people die a day in November motorcycle crashes",
+        "summary_bn": "নভেম্বর মাসে দেশে ২০১টি মোটরসাইকেল দুর্ঘটনায় ২৩১ জন নিহত ও ১৩০ জন আহত হয়েছেন বলে জানিয়েছে বাংলাদেশ যাত্রী কল্যাণ সমিতি।",
+        "summary_en": "Bangladesh Jatri Kalyan Samity reported 231 people were killed and 130 injured in 201 motorcycle crashes across the country in November.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-07T18:00:00+00:00",
+        "lead_bn": "নভেম্বর মাসে দেশে ২০১টি মোটরসাইকেল দুর্ঘটনায় ২৩১ জন নিহত ও ১৩০ জন আহত হয়েছেন বলে জানিয়েছে বাংলাদেশ যাত্রী কল্যাণ সমিতি।",
+        "lead_en": "Bangladesh Jatri Kalyan Samity reported 231 people were killed and 130 injured in 201 motorcycle crashes across the country in November.",
+        "bullets_bn": [
+          "বাংলাদেশ যাত্রী কল্যাণ সমিতির মহাসচিব মোজাম্মেল হক চৌধুরীর সই করা মাসিক প্রতিবেদনে এই তথ্য জানানো হয়।",
+          "গত মাসে মোট ৫০৫টি সড়ক দুর্ঘটনায় ৫১৩ জন নিহত এবং ১,১০৩ জন আহত হয়েছেন।",
+          "সড়ক দুর্ঘটনায় মোট মৃত্যুর প্রায় ৪৫ শতাংশই ঘটেছে মোটরসাইকেল দুর্ঘটনার কারণে।"
+        ],
+        "bullets_en": [
+          "The figures were revealed in a monthly report signed by Bangladesh Jatri Kalyan Samity Secretary General Md Mozammel Hoque Chowdhury.",
+          "Last month, 513 people were killed and 1,103 injured in a total of 505 road crashes.",
+          "Motorcycle crashes accounted for around 45 percent of the total deaths in road accidents."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ঢাকার পোস্তগোলায় স্ক্র্যাপের দোকানে কাজ করা আরিফুর রহমান ও মো. ফালু গত ৫ নভেম্বর টঙ্গীতে যাওয়ার পথে বিমানবন্দরের কাছে একটি কাভার্ড ভ্যানের ধাক্কায় নিহত হন। এর মাত্র আট দিন পর বিমানবন্দর সড়কে অনুরূপ মোটরসাইকেল দুর্ঘটনায় দুই নির্মাণ শ্রমিক মোবারক হোসেন রাজু ও ফরিদুল ইসলাম সর্দার নিহত হন।",
+        "details_en": "Arifur Rahman and Md Falu, who worked at scrap shops in Dhaka's Postogola, were killed on November 5 when a covered van hit their motorcycle near the airport. Just eight days later, two construction workers, Mobarak Hossain Raju and Faridul Islam Sardar, were killed in a similar motorcycle crash on Airport Road.",
+        "hook_bn": "নভেম্বরে মোটরসাইকেল দুর্ঘটনায় ২৩১ জন নিহত",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-07T18:03:11.976266+00:00"
+      }
+    },
+    {
+      "story_id": "ea30b06b-f29b-5b6c-8bcf-b1bcf17ddf8b",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy",
-        "climate_environment"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y2FiaW5ldCUyMGFwcHJvdmVzJTIwcHJvcG9zYWxzJTIwaW5jbHVkaW5nJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk2NjYyOTE4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/07/og_1796663473_6b16e8b162d25.jpeg",
       "image_caption": null,
-      "published_at": "2026-12-07T16:56:56+00:00",
+      "published_at": "2026-12-07T17:11:13+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.6,
-      "rank_score": 4.3362,
+      "importance_score": 6.0,
+      "rank_score": 3.4302,
       "sources": [
         {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/national/985882/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%B8%E0%A6%B9-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%AC",
-          "title": "কার্বন মার্কেট ফ্রেমওয়ার্কসহ তিন প্রস্তাব মন্ত্রিসভায় অনুমোদন",
-          "snippet": "কার্বন মার্কেট ফ্রেমওয়ার্কসহ তিন প্রস্তাব মন্ত্রিসভায় অনুমোদন"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1187953",
+          "title": "মাদকাসক্ত ছেলের হাতে জিম্মি মা, উদ্ধারে গিয়ে ছুরিকাহত পুলিশ কর্মকর্তা",
+          "snippet": "মাদকাসক্ত ছেলের হাতে জিম্মি মা, উদ্ধারে গিয়ে ছুরিকাহত পুলিশ কর্মকর্তা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মন্ত্রিসভা কার্বন মার্কেট ফ্রেমওয়ার্কসহ তিন প্রস্তাব অনুমোদন করেছে।",
-        "title_en": "Cabinet approves three proposals including carbon market framework.",
-        "summary_bn": "বাংলাদেশের কার্বন মার্কেট ফ্রেমওয়ার্কের খসড়ায় নীতিগত অনুমোদন দিয়েছে মন্ত্রিসভা।",
-        "summary_en": "The cabinet has given in-principle approval to the draft of Bangladesh's carbon market framework.",
+        "title_bn": "যাত্রাবাড়ীতে মাকে জিম্মি থেকে উদ্ধার করতে গিয়ে পুলিশ কর্মকর্তা ছুরিকাঘাতের শিকার।",
+        "title_en": "Police officer stabbed while rescuing hostage mother in Jatrabari.",
+        "summary_bn": "রাজধানীর যাত্রাবাড়ীতে মাদকাসক্ত ছেলের হাতে জিম্মি মাকে উদ্ধার করতে গিয়ে ছুরির আঘাতে গুরুতর আহত হয়েছেন এক পুলিশ কর্মকর্তা।",
+        "summary_en": "A police officer was seriously injured by knife stabs while rescuing a mother held hostage by her drug-addicted son in Jatrabari.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy",
-          "climate_environment"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T16:56:56+00:00",
-        "lead_bn": "বাংলাদেশের কার্বন মার্কেট ফ্রেমওয়ার্কের খসড়ায় নীতিগত অনুমোদন দিয়েছে মন্ত্রিসভা।",
-        "lead_en": "The cabinet has given in-principle approval to the draft of Bangladesh's carbon market framework.",
+        "published_at": "2026-12-07T17:11:13+00:00",
+        "lead_bn": "রাজধানীর যাত্রাবাড়ীতে মাদকাসক্ত ছেলের হাতে জিম্মি মাকে উদ্ধার করতে গিয়ে ছুরির আঘাতে গুরুতর আহত হয়েছেন এক পুলিশ কর্মকর্তা।",
+        "lead_en": "A police officer was seriously injured by knife stabs while rescuing a mother held hostage by her drug-addicted son in Jatrabari.",
         "bullets_bn": [
-          "হাইতিতে শান্তি প্রতিষ্ঠায় নিয়োজিত গ্যাং সাপ্রেশন ফোর্সে (জিএসএফ) বাংলাদেশের সশস্ত্র বাহিনী ও পুলিশের সদস্যদের অংশগ্রহণের বিষয়ে প্রস্তাব অনুমোদন করা হয়েছে।",
-          "দুটি আন্তর্জাতিক চুক্তি ও সমঝোতা স্মারক স্বাক্ষরের প্রস্তাব অনুমোদন করা হয়েছে।",
-          "বিকালে সচিবালয়ে মন্ত্রিপরিষদ বিভাগের কার্যালয়ে বৈঠকটি অনুষ্ঠিত হয়।"
+          "ঘটনার পর অভিযুক্ত ছেলেকে গ্রেফতার করা হয়েছে।",
+          "ঢাকা মেট্রোপলিটন পুলিশের মিডিয়া অ্যান্ড পাবলিক রিলেশনস বিভাগের উপ-পুলিশ কমিশনার মো. মফিজুল ইসলাম এ তথ্য জানান।",
+          "ঘটনাটি ৭ ডিসেম্বর ২০২৬ তারিখে সংঘটিত হয়।"
         ],
         "bullets_en": [
-          "A proposal was approved regarding the participation of members of the Bangladesh armed forces and police in the Gang Suppression Force (GSF) engaged in establishing peace in Haiti.",
-          "Proposals for signing two international treaties and memorandums of understanding were approved.",
-          "The meeting was held on Monday afternoon at the Cabinet Division office in the Secretariat."
+          "The accused son has been arrested following the incident.",
+          "Deputy Police Commissioner Md. Mofizul Islam of the DMP Media and Public Relations Division provided this information.",
+          "The incident took place on December 7, 2026."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বিকালে সচিবালয়ে মন্ত্রিপরিষদ বিভাগের কার্যালয়ে প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে এই বৈঠকে কার্বন মার্কেট ফ্রেমওয়ার্কের খসড়াসহ তিন প্রস্তাব অনুমোদন করা হয়।",
-        "details_en": "The meeting, presided over by Prime Minister Tarique Rahman, approved the three proposals including the carbon market framework draft at the Cabinet Division office in the Secretariat on Monday afternoon.",
-        "hook_bn": "কার্বন মার্কেট ফ্রেমওয়ার্কের খসড়ায় নীতিগত অনুমোদন",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "যাত্রাবাড়ীতে মাকে জিম্মি, উদ্ধারে গিয়ে পুলিশ কর্মকর্তা আহত",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": "কার্বন মার্কেট ফ্রেমওয়ার্কের খসড়া অনুমোদন দেশের অর্থনীতিতে কেমন প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
+        "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T17:03:25.994903+00:00"
+        "checked_at": "2026-12-07T18:03:11.976266+00:00"
       }
     },
     {
-      "story_id": "ec493357-66a8-55f1-9118-1d1c5edbb91d",
-      "primary_category": "economy_business",
+      "story_id": "5289fe6e-cabb-5cb8-9133-de11143f2ee3",
+      "primary_category": "climate_environment",
       "interest_categories": [
+        "climate_environment",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshInflation",
-        "#BBS"
+        "#Sylhet",
+        "#ForestDepartment",
+        "#GreaterAdjutant"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/184856/inflation-that-defies-reason-900x600.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/07/untitled-2-recovered.jpg",
       "image_caption": null,
-      "published_at": "2026-12-07T17:00:54.696968+00:00",
+      "published_at": "2026-12-07T16:05:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5974,
+      "importance_score": 5.0,
+      "rank_score": 2.235,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/economy/easing-non-food-prices-pull-november-inflation-below-8pc",
-          "title": "Easing non-food prices pull November inflation below 8pc",
-          "snippet": "Easing non-food prices pull November inflation below 8pc"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/rare-greater-adjutant-bird-sold-tk6500-slaughtered-eaten-sylhet-1626421",
+          "title": "Rare Greater Adjutant bird sold for Tk6,500; slaughtered, eaten in Sylhet",
+          "snippet": "Rare Greater Adjutant bird sold for Tk6,500; slaughtered, eaten in Sylhet"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নভেম্বরে বাংলাদেশের পয়েন্ট-টু-পয়েন্ট পয়েন্টে সার্বিক মূল্যস্ফীতি কমে ৭.৯৭ শতাংশ হয়েছে",
-        "title_en": "Point-to-point inflation in Bangladesh eases to 7.97 percent in November",
-        "summary_bn": "নভেম্বরে বাংলাদেশের পয়েন্ট-টু-পয়েন্ট মূল্যস্ফীতি কমে ৭.৯৭ শতাংশে নেমেছে, যা অক্টোবরে ছিল ৮.২৭ শতাংশ।",
-        "summary_en": "Bangladesh point-to-point inflation eased to 7.97 percent in November from 8.27 percent in October.",
+        "title_bn": "সিলেটে বিরল হাড়গিলা পাখি বিক্রি করে জবাই ও খাওয়া হয়েছে।",
+        "title_en": "Rare Greater Adjutant bird sold, slaughtered and eaten in Sylhet.",
+        "summary_bn": "সিলেটের কানাইঘাটে একটি বিরল হাড়গিলা পাখি প্রকাশ্যে বিক্রি, জবাই ও খাওয়ার ঘটনায় বন বিভাগ মামলা করেছে।",
+        "summary_en": "The Forest Department filed a complaint after a rare Greater Adjutant bird was publicly sold, slaughtered and eaten in Sylhet's Kanaighat.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "climate_environment",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T17:00:54.696968+00:00",
-        "lead_bn": "নভেম্বরে বাংলাদেশের পয়েন্ট-টু-পয়েন্ট মূল্যস্ফীতি কমে ৭.৯৭ শতাংশে নেমেছে, যা অক্টোবরে ছিল ৮.২৭ শতাংশ।",
-        "lead_en": "Bangladesh point-to-point inflation eased to 7.97 percent in November from 8.27 percent in October.",
+        "published_at": "2026-12-07T16:05:00+00:00",
+        "lead_bn": "সিলেটের কানাইঘাটে একটি বিরল হাড়গিলা পাখি প্রকাশ্যে বিক্রি, জবাই ও খাওয়ার ঘটনায় বন বিভাগ মামলা করেছে।",
+        "lead_en": "The Forest Department filed a complaint after a rare Greater Adjutant bird was publicly sold, slaughtered and eaten in Sylhet's Kanaighat.",
         "bullets_bn": [
-          "খাদ্য মূল্যস্ফীতি বেড়ে ৬.৪৪০ শতাংশ হয়েছে এবং অখাদ্য মূল্যস্ফীতি কমে ৯.২৬ শতাংশে দাঁড়িয়েছে।",
-          "গ্রামাঞ্চলে সার্বিক মূল্যস্ফীতি ৮.০৯ শতাংশ এবং শহরে ৭.৮১ শতাংশ রেকর্ড করা হয়েছে।",
-          "নভেম্বরে মজুরি প্রবৃদ্ধি বেড়ে ৭.৭১ শতাংশ হয়েছে কিন্তু তা মূল্যস্ফীতির নিচে রয়েছে।"
+          "বন বিভাগের পক্ষ থেকে ৭ ডিসেম্বর কানাইঘাট থানায় বিক্রেতা বাবুল আহমেদ ও ক্রেতা কবির উদ্দিনের বিরুদ্ধে অভিযোগ দায়ের করা হয়।",
+          "গাছবাড়ী বাজারে ৪ ডিসেম্বর ৬,৫০০ টাকায় পাখিটি বিক্রি করা হয় এবং এর ছবি ও ভিডিও সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়ে।",
+          "কানাইঘাট থানার ভারপ্রাপ্ত কর্মকর্তা মোহাম্মদ হযরত আলী জানান, পুলিশ অভিযোগ তদন্ত করে জড়িতদের শনাক্তের চেষ্টা করছে।"
         ],
         "bullets_en": [
-          "Food inflation edged up to 6.44 percent while non-food inflation dropped to 9.26 percent.",
-          "Overall inflation stood at 8.09 percent in villages and 7.81 percent in urban areas.",
-          "Wage growth rose to 7.71 percent in November but remained below the inflation rate."
+          "A complaint was lodged by the Forest Department on 7 December at Kanaighat Police Station against seller Babul Ahmed and buyer Kabir Uddin.",
+          "The bird was sold for Tk6,500 at Gachhbari Bazar on 4 December, and photographs and videos of the sale circulated on social media.",
+          "Kanaighat Police Station Officer-in-Charge Mohammad Hazrat Ali stated that police were investigating the complaint and trying to identify those involved."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরোর তথ্য অনুযায়ী, অক্টোবরের ৮.২৭ শতাংশ থেকে কমে নভেম্বরে সার্বিক মূল্যস্ফীতি ৭.৯৭ শতাংশ হয়েছে। খাদ্য মূল্যস্ফীতি সামান্য বেড়ে ৬.৪৪ শতাংশ হলেও অখাদ্য মূল্যস্ফীতি ৯.৮৯ শতাংশ থেকে কমে ৯.২৬ শতাংশে নেমেছে। সাধারণ মূল্যসূচক মাসওয়ারি ভিত্তিতে ০.৬৬ শতাংশ কমেছে। এছাড়া ১২ মাসের গড় মূল্যস্ফীতি দাঁড়িয়েছে ৮.৬৩ শতাংশ।",
-        "details_en": "According to Bangladesh Bureau of Statistics data, overall inflation dropped from 8.27 percent in October to 7.97 percent in November. Food inflation edged up to 6.44 percent while non-food inflation fell from 9.89 percent to 9.26 percent. On a month-on-month basis, the general price index fell by 0.66 percent. The 12-month average inflation rate stood at 8.63 percent.",
-        "hook_bn": "নভেম্বরে মূল্যস্ফীতি কমে ৭.৯৭ শতাংশ",
-        "kicker_bn": "মূল্যস্ফীতি",
-        "share_value": true,
-        "question_bn": "আপনার এলাকায় কি নিত্যপ্রয়োজনীয় পণ্যের দাম কমেছে বলে মনে হয়?"
+        "details_bn": "সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়া ফুটেজে দেখা যায়, পাখিটির লম্বা ঠোঁট প্লাস্টিকের রশি দিয়ে শক্ত করে বাঁধা, ডান পা নাইলনের রসি দিয়ে বাঁধা এবং ডান ডানা নিচের দিকে ঝুলছে। পাখিটি বিক্রির সময় বাজারে মানুষের ভিড় জমেছিল। বেসরকারি ব্যাংকের কর্মকর্তা বিলাল আহমেদ রুবেলসহ বেশ কয়েকজন প্রকাশ্যে বিক্রির প্রতিবাদ করেন এবং বিক্রেতাকে পাখিটি বিক্রি না করার অনুরোধ জানান। পরে রুবেল জানতে পারেন পাখিটি ৬,৫০০ টাকায় বিক্রি করা হয়েছে।",
+        "details_en": "Footage circulated on social media shows the bird's long beak tightly bound with plastic rope, its right leg tied with nylon rope and its right wing hanging downwards, while a crowd gathered at the market. Several people, including private bank official Bilal Ahmed Rubel, protested against the public sale and urged the seller not to sell it, later learning it was sold for Tk6,500.",
+        "hook_bn": "সিলেটে বিরল হাড়গিলা পাখি বিক্রি ও জবাই",
+        "kicker_bn": "বন্যপ্রাণী",
+        "share_value": false,
+        "question_bn": null
       },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T17:03:25.994903+00:00"
+        "checked_at": "2026-12-07T18:03:11.976266+00:00"
       }
     },
     {
-      "story_id": "e1b9b4ff-a464-530b-aa16-c2d7fbcf80b6",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#BangladeshBank",
-        "#InternationalCard"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Foreign%20Card%20Payment%20Rules%20Infographic%20%281%29.png",
-      "image_caption": null,
-      "published_at": "2026-12-07T14:12:21+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.0585,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/300-card-limit-applies-only-general-online-purchases-bangladesh-bank-4354996",
-          "title": "$300 card limit applies only to general online purchases: Bangladesh Bank",
-          "snippet": "$300 card limit applies only to general online purchases: Bangladesh Bank"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলাদেশ ব্যাংক আন্তর্জাতিক কার্ডে ৩০০ ডলারের সীমা পরিষ্কার করেছে।",
-        "title_en": "Bangladesh Bank clarifies the three hundred dollar international card limit.",
-        "summary_bn": "বাংলাদেশ ব্যাংক জানিয়েছে যে আন্তর্জাতিক কার্ড পেমেন্টের ওপর ৩০০ ডলারের প্রতি ট্রানজাকশন সীমা কেবল সাধারণ অনলাইন কেনাকাটার ক্ষেত্রে প্রযোজ্য।",
-        "summary_en": "Bangladesh Bank stated that the three hundred dollar per-transaction limit on international card payments applies only to general online purchases.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-07T14:12:21+00:00",
-        "lead_bn": "বাংলাদেশ ব্যাংক জানিয়েছে যে আন্তর্জাতিক কার্ড পেমেন্টের ওপর ৩০০ ডলারের প্রতি ট্রানজাকশন সীমা কেবল সাধারণ অনলাইন কেনাকাটার ক্ষেত্রে প্রযোজ্য।",
-        "lead_en": "Bangladesh Bank stated that the three hundred dollar per-transaction limit on international card payments applies only to general online purchases.",
-        "bullets_bn": [
-          "কেন্দ্রীয় ব্যাংক জানিয়েছে যে এই ক্যাপ কেবল বিদেশ থেকে অনলাইন মাধ্যমে পণ্য ও সেবা কেনাকাটার ক্ষেত্রে প্রযোজ্য।",
-          "ব্যাংকগুলো এই সীমাকে আলাদাভাবে অনুমোদিত পেমেন্টসহ সব অনলাইন কার্ড পেমেন্টের সাধারণ ছাদ হিসেবে গণ্য করছিল।",
-          "নিয়ন্ত্রক সংস্থার নিয়ম মেনে ব্যাংকগুলো এখন প্রকৃত প্রয়োজন অনুযায়ী বিভিন্ন খাতের পেমেন্ট অনুমোদনের সুযোগ দিতে পারবে।"
-        ],
-        "bullets_en": [
-          "The central bank stated that the cap covers only online purchases of goods and services from reputable sources abroad.",
-          "Banks had been interpreting the limit as a general ceiling on all online card payments, including separately permitted payments.",
-          "Banks may now allow card payments based on actual requirements for a range of categories, subject to regulatory compliance."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "নিয়ন্ত্রক সংস্থা লক্ষ্য করেছে যে ব্যাংকগুলো এই সীমাকে সব অনলাইন কার্ড পেমেন্টের ওপর সাধারণ একটি সীমা হিসেবে ব্যাখ্যা করে আসছিল। এই পরিস্থিতিতে কেন্দ্রীয় ব্যাংক একটি সার্কুলার জারি করে বিষয়টি স্পষ্ট করেছে এবং জানিয়েছে যে অন্যান্য অনুমোদিত খাতের পেমেন্টের ক্ষেত্রে এই বাধা প্রযোজ্য নয়।",
-        "details_en": "The regulator noted that banks had been interpreting the limit as a general ceiling on all online card payments, including those separately permitted under foreign exchange rules. In this context, the central bank issued a circular to clarify that payments for other permitted purposes remain unrestricted.",
-        "hook_bn": "অনলাইন কেনাকাটায় ৩০০ ডলার সীমা পরিষ্কার করল ব্যাংক",
-        "kicker_bn": "নতুন নিয়ম",
-        "share_value": true,
-        "question_bn": "আন্তর্জাতিক কার্ডে অনলাইন কেনাকাটায় এই সীমা পরিবর্তনের ফলে আপনাদের বৈদেশিক পেমেন্টে কী ধরনের সুবিধা হবে বলে মনে করেন?"
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-07T17:03:25.994903+00:00"
-      }
-    },
-    {
-      "story_id": "357bb5d0-86c2-599c-9bc1-ec5878e4fca3",
+      "story_id": "bdbb7754-ae85-5298-a39a-2673aaa628f1",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy"
+        "world_diplomacy",
+        "governance_law"
       ],
       "region": "international",
       "tags": [
-        "#GadiEisenkot",
-        "#BenjaminNetanyahu",
-        "#IsraelPolitics",
-        "#Knesset"
+        "#LiangJieCai",
+        "#NewYork",
+        "#China",
+        "#Brooklyn"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+      "image_url": "https://static.dw.com/image/80152330_6.jpg",
       "image_caption": null,
-      "published_at": "2026-12-07T15:21:07+00:00",
+      "published_at": "2026-12-07T17:27:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 1.7,
-      "rank_score": 0.2623,
+      "importance_score": 6.5,
+      "rank_score": 4.0874,
       "sources": [
         {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+          "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+          "snippet": "China condemns killing of immigrant chef Liang Jie Cai in New York"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
+          "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
+          "snippet": "Subway killing of Chinese chef sparks anger in New York and Beijing"
+        },
+        {
           "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-          "snippet": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "snippet": "What we know about New York subway killing of chef Liang Jie Cai"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলের বিরোধী নেতা গাদি আইজেনকোট নেতানিয়াহুকে সরাতে জোট গঠনের ঘোষণা দিয়েছেন",
-        "title_en": "Israeli opposition leader Gadi Eisenkot formed a coalition to unseat Prime Minister Netanyahu",
-        "summary_bn": "ইসরায়েলে বেনিয়ামিন নেতানিয়াহুর শাসনের অবসান ঘটাতে বিরোধী নেতা গাদি আইজেনকোট একটি জরুরি সংখ্যালঘু সরকার গঠনের ঘোষণা দিয়েছেন।",
-        "summary_en": "Israeli opposition leader Gadi Eisenkot announced an emergency minority government ahead of a parliamentary vote to end Benjamin Netanyahu's rule as prime minister.",
+        "title_bn": "নিউইয়র্কে অভিবাসী শেফ লিয়াং জিয়ে কাই নিহত, চীনের নিন্দা",
+        "title_en": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+        "summary_bn": "নিউইয়র্কে সাবওয়েতে চীনা অভিবাসী শেফ লিয়াং জিয়ে কাইয়ের প্রাণঘাতী হামলার ঘটনার নিন্দা জানিয়েছে চীন।",
+        "summary_en": "China condemned the killing of immigrant chef Liang Jie Cai in New York City.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "world_diplomacy",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T15:21:07+00:00",
-        "lead_bn": "ইসরায়েলে বেনিয়ামিন নেতানিয়াহুর শাসনের অবসান ঘটাতে বিরোধী নেতা গাদি আইজেনকোট একটি জরুরি সংখ্যালঘু সরকার গঠনের ঘোষণা দিয়েছেন।",
-        "lead_en": "Israeli opposition leader Gadi Eisenkot announced an emergency minority government ahead of a parliamentary vote to end Benjamin Netanyahu's rule as prime minister.",
+        "published_at": "2026-12-07T17:27:00+00:00",
+        "lead_bn": "নিউইয়র্কে সাবওয়েতে চীনা অভিবাসী শেফ লিয়াং জিয়ে কাইয়ের প্রাণঘাতী হামলার ঘটনার নিন্দা জানিয়েছে চীন।",
+        "lead_en": "China condemned the killing of immigrant chef Liang Jie Cai in New York City.",
         "bullets_bn": [
-          "পার্লামেন্টে সংখ্যাগরিষ্ঠতার জন্য ইয়াশার দলের নেতা আইজেনকোটের আরব বা কট্টর ডানপন্থী দলগুলোর সমর্থন প্রয়োজন।",
-          "আইজেনকোটের জোট ১২০টি আসনের মধ্যে ৪৭টি নিয়ন্ত্রণ করছে এবং আরব দলগুলোর ১৯টি আসনের সমর্থনের ওপর নির্ভরশীল।",
-          "ইসরায়েলি আইন অনুযায়ী, আগামী ১৪ ডিসেম্বরের মধ্যে নতুন এই সরকারের ওপর পার্লামেন্টে আস্থা ভোট হতে হবে।"
+          "নভেম্বর ২৫ তারিখে ব্রুকলিনে সাবওয়েতে তিন যুবকের হাতে আক্রান্ত হন লিয়াং জিয়ে কাই।",
+          "হামলার ঘটনায় দুই কিশোর ও ১২ বছর বয়সী এক শিশুকে অভিযুক্ত করা হয়েছে।",
+          "যুক্তরাষ্ট্রের পক্ষ থেকে বৈষম্যমূলক সহিংসতা রোধে কার্যকর ব্যবস্থা নেওয়ার আহ্বান জানিয়েছে চীনের পররাষ্ট্র মন্ত্রণালয়।"
         ],
         "bullets_en": [
-          "The Yashar party leader needs support from Arab, far-right, or ultra-Orthodox parties to secure a parliamentary majority.",
-          "Eisenkot's bloc controls 47 of 120 seats, relying on Arab-led parties that offered their 19 seats.",
-          "Under Israeli law, a parliamentary confidence vote on the proposed cabinet must take place by 14 December."
+          "Liang Jie Cai was allegedly assaulted by three youths in the subway in Brooklyn on November 25.",
+          "Two teenagers and a 12-year-old have been charged over the attack.",
+          "The Chinese Ministry of Foreign Affairs hopes the US will adopt effective measures to prevent discriminatory violence."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গত অক্টোবরের নির্বাচনের পর দুটি আরব দল আইজেনকোটকে প্রধানমন্ত্রী করার জন্য প্রেসিডেন্টের কাছে সুপারিশ করেছিল। জয়েন্ট লিস্ট দলের পার্লামেন্ট সদস্য ডক্টর মহা কারকাবি বলেন, নেতানিয়াহুর অত্যন্ত বিপজ্জনক সরকার অপসারণ করাই তাদের প্রধান অগ্রাধিকার। অন্যদিকে, নেতানিয়াহুর ক্ষমতাসীন লিকুদ পার্টি নতুন এই মন্ত্রিসভাকে অনুমোদন না দিতে পার্লামেন্ট সদস্যদের প্রতি আহ্বান জানিয়েছে।",
-        "details_en": "Following the October election, two Arab-led parties recommended Eisenkot as prime minister to the president. Dr Maha Karkabi, a Knesset member from the Joint List party, stated their main priority was removing Netanyahu's very, very, very dangerous government. Meanwhile, Netanyahu's right-wing Likud party urged lawmakers not to approve the rival cabinet.",
-        "hook_bn": "'নেতানিয়াহুর সরকার খুবই, খুবই বিপজ্জনক'",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "নিউইয়র্কে সাবওয়েতে চীনা শেফ নিহত",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": "ইসরায়েলের এই রাজনৈতিক পরিবর্তন নিয়ে আপনার মতামত কী?"
+        "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T17:03:25.994903+00:00"
+        "checked_at": "2026-12-07T18:03:11.976266+00:00"
+      }
+    },
+    {
+      "story_id": "54aa7340-9139-5472-a650-6c630f9c77e9",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#AndyBurnham",
+        "#VolodymyrZelenskyy",
+        "#UnitedKingdom",
+        "#Ukraine"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/qqm8rr/article71788701.ece/alternates/LANDSCAPE_1200/Britain_Ukraine_56778.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-07T17:22:08+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.0683,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
+          "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
+          "snippet": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইউক্রেনকে দীর্ঘপাল্লার মিসাইল দেবে ব্রিটেন",
+        "title_en": "Britain to supply Ukraine with more long-range missiles",
+        "summary_bn": "আগামী মাসে ইউক্রেনকে দীর্ঘপাল্লার ক্রুজ মিসাইলের একটি বড় চালান দেওয়ার ঘোষণা দিয়েছেন ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম।",
+        "summary_en": "British Prime Minister Andy Burnham announced that the UK will supply Kyiv with a significant package of long-range cruise missiles next month.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-07T17:22:08+00:00",
+        "lead_bn": "আগামী মাসে ইউক্রেনকে দীর্ঘপাল্লার ক্রুজ মিসাইলের একটি বড় চালান দেওয়ার ঘোষণা দিয়েছেন ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম।",
+        "lead_en": "British Prime Minister Andy Burnham announced that the UK will supply Kyiv with a significant package of long-range cruise missiles next month.",
+        "bullets_bn": [
+          "যুক্তরাজ্যের প্রধানমন্ত্রী অ্যান্ডি বার্নহামের সঙ্গে লন্ডনে বৈঠক করেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি।",
+          "রাশিয়া যুক্তরাজ্যকে ঘৃণা করে এবং এটি ইউরোপীয় কেন্দ্রে হাইব্রিড হামলা বাড়ানোর পরিকল্পনা করছে বলে জানান জেলেনস্কি।",
+          "দক্ষিণ ইংল্যান্ডের একটি ঘাঁটিতে রয়্যাল এয়ার ফোর্সের প্রশিক্ষণরত ইউক্রেনীয় পাইলটদের সঙ্গে দেখা করেছেন জেলেনস্কি।"
+        ],
+        "bullets_en": [
+          "Ukrainian President Volodymyr Zelenskyy held talks with British Prime Minister Andy Burnham in London to strengthen ties.",
+          "Zelenskyy stated that Russia hates the United Kingdom and plans to increase hybrid attacks on European financial centres.",
+          "Zelenskyy met with Ukrainian pilots being trained by the Royal Air Force at a base in southern England."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাশিয়ার পূর্ণাঙ্গ আগ্রাসনের শুরু থেকেই ইউক্রেনকে অস্ত্র ও সহায়তা দিয়ে আসছে যুক্তরাজ্য। এরই মধ্যে ব্রিটিশ নিরাপত্তা কর্মকর্তারা ইউক্রেনের সামরিক বাহিনীকে সহায়তাকারী ব্রিটিশ কোম্পানিগুলোকে সম্ভাব্য রুশ সাবোটাজের বিরুদ্ধে সতর্ক করেছেন।",
+        "details_en": "The United Kingdom has been one of Ukraine's biggest supporters, providing weapons and help during the nearly 5-year-old invasion. Last month, British security officials warned U.K. companies supporting Ukraine's military to brace for potential sabotage attempts by Russia.",
+        "hook_bn": "রাশিয়া আমাদের ঘৃণা করে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-07T18:03:11.976266+00:00"
       }
     }
   ]
