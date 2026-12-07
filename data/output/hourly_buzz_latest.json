@@ -1,436 +1,462 @@
 {
-  "updated_at": "2026-12-07T18:00:49.077067",
+  "updated_at": "2026-12-07T19:00:48.939744",
   "total_stories": 6,
   "stories": [
     {
-      "story_id": "2bf717da-db8c-5a74-9a0f-59e2208fec6f",
-      "primary_category": "society_education",
+      "story_id": "ee6ea6d1-5e57-583b-abe9-97959956f8f0",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "society_education",
-        "governance_law"
+        "economy_business",
+        "climate_environment"
       ],
       "region": "national",
       "tags": [
-        "#BRAC",
-        "#SaudiArabia",
-        "#MigrantWorkers"
+        "#BangladeshBanks",
+        "#BankingSector"
       ],
-      "image_url": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmVtYWxlJTIwbWlncmFudCUyMHdvcmtlcnMlMjByZXR1cm4lMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NjY2NjUwOHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Bangladeshs-banks.jpg",
       "image_caption": null,
       "published_at": "2026-12-07T18:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5952,
+      "importance_score": 8.25,
+      "rank_score": 6.4094,
       "sources": [
         {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/news/they-left-dreams-returned-coffins-4355201",
-          "title": "They left with dreams, returned in coffins",
-          "snippet": "They left with dreams, returned in coffins"
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/economy/news/moodys-warns-bangladeshs-banks-very-weak-shape-4355141",
+          "title": "Moody’s warns Bangladesh’s banks in ‘very weak’ shape",
+          "snippet": "Moody’s warns Bangladesh’s banks in ‘very weak’ shape"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/moodys-slaps-very-weak-macro-rating-bangladesh-economic-woes-weigh-banks-1626496",
+          "title": "Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks",
+          "snippet": "Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks"
         }
       ],
       "daily_buzz": {
-        "title_bn": "১৫৫২ জন নারী অভিবাসী শ্রমিকের মরদেহ দেশে ফিরেছে",
-        "title_en": "1552 female migrant workers return home dead",
-        "summary_bn": "২০১৭ থেকে ২০২৫ সালের মধ্যে অন্তত ১,৫৫২ জন বাংলাদেশি নারী অভিবাসী শ্রমিক কফিনে করে দেশে ফিরেছেন।",
-        "summary_en": "At least 1,552 Bangladeshi women migrant workers returned home in coffins between 2017 and 2025.",
+        "title_bn": "বাংলাদেশের ব্যাংক খাতের অবস্থা অত্যন্ত দুর্বল জানিয়েছে মুডিস।",
+        "title_en": "Moody’s states Bangladesh banking sector is in very weak shape.",
+        "summary_bn": "খারাপ ঋণ, নেতিবাচক মূলধন এবং দুর্বল ঋণদাতার ভীড়ের কারণে বাংলাদেশের ব্যাংকগুলো অত্যন্ত দুর্বল পরিবেশে পরিচালিত হচ্ছে বলে জানিয়েছে মুডিস রেটিংস।",
+        "summary_en": "Moody’s Ratings said Bangladesh’s banks operate in a very weak environment marked by bad loans, negative capital and weak lenders.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law"
+          "economy_business",
+          "climate_environment"
         ],
         "read_time_seconds": 60,
         "published_at": "2026-12-07T18:00:00+00:00",
-        "lead_bn": "২০১৭ থেকে ২০২৫ সালের মধ্যে অন্তত ১,৫৫২ জন বাংলাদেশি নারী অভিবাসী শ্রমিক কফিনে করে দেশে ফিরেছেন।",
-        "lead_en": "At least 1,552 Bangladeshi women migrant workers returned home in coffins between 2017 and 2025.",
+        "lead_bn": "খারাপ ঋণ, নেতিবাচক মূলধন এবং দুর্বল ঋণদাতার ভীড়ের কারণে বাংলাদেশের ব্যাংকগুলো অত্যন্ত দুর্বল পরিবেশে পরিচালিত হচ্ছে বলে জানিয়েছে মুডিস রেটিংস।",
+        "lead_en": "Moody’s Ratings said Bangladesh’s banks operate in a very weak environment marked by bad loans, negative capital and weak lenders.",
         "bullets_bn": [
-          "সৌদি আরব থেকেই এককভাবে ৪৭৭টি মরদেহ দেশে আনা হয়েছে এবং কোনো ময়নাতদন্ত করা হয়নি।",
-          "বিআরএর আয়োজনে মহাখালী কেন্দ্রে আয়োজিত জাতীয় পরামর্শসভায় এই তথ্যগুলো উপস্থাপন করা হয়।",
-          "ব্র্যাকের মাইগ্রেশন প্রোগ্রামের সহযোগী পরিচালক মো. শরিফুল ইসলাম হাসান বলেছেন ঘটনাগুলো কেবল সংখ্যা দিয়ে বিচার করা উচিত নয়।"
+          "মুডিসের ১৫ পয়েন্টের স্কেলে এই স্কোরটি নিচের দিক থেকে তৃতীয় অবস্থানে রয়েছে।",
+          "বাংলাদেশের অর্থনৈতিক শক্তি দুই ধাপ কমিয়ে বাএ ওয়ান করেছে মুডিস।",
+          "বিশ্ব ব্যাংক চলতি অর্থবছরে বাংলাদেশের অর্থনৈতিক প্রবৃদ্ধি ৩ দশমিক ৪ শতাংশ অনুমান করেছে।"
         ],
         "bullets_en": [
-          "A total of 487 bodies were brought back from Saudi Arabia alone, with no post-mortem examinations conducted.",
-          "The figures were presented at a national consultation organised by BRAC at its Mohakhali centre.",
-          "Md Shariful Islam Hasan of BRAC said these incidents should not be judged merely by numbers."
+          "This score sits third from the bottom of Moody’s 15-point scale.",
+          "Moody’s also downgraded Bangladesh’s economic strength by two notches to Ba1.",
+          "The World Bank projected Bangladesh’s economic growth at 3.4 percent in the current fiscal year."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "২০২১ সালে স্বামী মারা যাওয়ার পর কৃষিজমি বিক্রি করে ১ লাখ ৬০ হাজার টাকা খরচ করে কাতার যান কারিমা আক্তার, কিন্তু তার পরিকল্পনা ব্যর্থ হয়। সৌদি আরবে হাসপাতালের চাকরির কথা বলে তাকে পাঠানো হলেও সেখানে তিনি গৃহকর্মী হিসেবে কাজ করতে বাধ্য হন এবং পর্যাপ্ত খাবার না পেয়ে অসুস্থ হয়ে পড়েন।",
-        "details_en": "After losing her husband in 2021, Karima Akter sold farmland and spent Tk 1.60 lakh to migrate to Qatar, but her plan fell through. Promised a hospital job in Saudi Arabia, she went there in 2022, only to work as a domestic worker, where she fell ill from lack of food.",
-        "hook_bn": "সৌদি আরব থেকে ফিরল ৪৮৭ মরদেহ",
-        "kicker_bn": null,
+        "details_bn": "মুডিসের এই নতুন স্কোরটি কোনো রেটিং পদক্ষেপ ঘোষণা করে না এবং এটি দেশের সার্বিক ঋণ পরিশোধের যোগ্যতার রায় নয়। তবে এটি মূলায়ন করে ব্যাংকগুলোর ব্যর্থ হওয়ার সম্ভাবনা কতটা। এই মূল্যায়নের পেছনে রয়েছে দুর্বল ঋণদান মান, বড় কোম্পানির মধ্যে ঋণ কেন্দ্রীভূত হওয়া এবং শাসনতান্ত্রিক উদ্বেগ। এছাড়া বৈশ্বিক অনিশ্চয়তা ও জ্বালানি খাতের সংকটের প্রভাব দেশের অর্থনীতির ওপর পড়ছে।",
+        "details_en": "The new score announces no rating action and is not a verdict on the country’s overall creditworthiness. Instead, it gauges how likely banks are to fail. The assessment follows weak lending standards, loan concentration among large companies, and governance concerns. Global uncertainties and energy sector constraints also weigh on the economy.",
+        "hook_bn": "বাংলাদেশের ব্যাংক খাতের অবস্থা অত্যন্ত দুর্বল",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 8.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T18:03:11.976266+00:00"
+        "checked_at": "2026-12-07T19:04:11.859477+00:00"
       }
     },
     {
-      "story_id": "a423f5bb-1bba-5eef-a422-829afc6d0ef3",
-      "primary_category": "society_education",
+      "story_id": "e3421f66-3cab-5991-aba7-8c110ae5cef6",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "society_education",
+        "climate_environment",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshJatriKalyanSamity",
-        "#MotorcycleAccidents",
-        "#RoadSafety"
+        "#Climate",
+        "#Environment"
       ],
-      "image_url": "https://images.unsplash.com/photo-1577896851231-70ef18881754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmVhcmx5JTIwZWlnaHQlMjBwZW9wbGUlMjBkaWUlMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NjY2NjUyOHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1692364221415-654b20e6d1d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bWFzc2l2ZSUyMGZpcmUlMjBicm9rZSUyMG91dCUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTY2NzAxNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-07T18:00:00+00:00",
+      "published_at": "2026-12-07T18:41:11+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5952,
+      "importance_score": 7.5,
+      "rank_score": 5.5112,
       "sources": [
         {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/news/motorcycle-crashes-claim-nearly-8-lives-day-4355196",
-          "title": "Motorcycle crashes claim nearly 8 lives a day",
-          "snippet": "Motorcycle crashes claim nearly 8 lives a day"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825135/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A6%B0%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%95-%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%8F%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+          "title": "চট্টগ্রামে কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ আগুন",
+          "snippet": "চট্টগ্রামে কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ আগুন"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1187962",
+          "title": "কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ অগ্নিকাণ্ড",
+          "snippet": "কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ অগ্নিকাণ্ড"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/503749",
+          "title": "চট্টগ্রামে কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ আগুন",
+          "snippet": "চট্টগ্রামে কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ আগুন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নভেম্বরে মোটরসাইকেল দুর্ঘটনায় প্রতিদিন গড়ে প্রায় আটজনের মৃত্যু",
-        "title_en": "Nearly eight people die a day in November motorcycle crashes",
-        "summary_bn": "নভেম্বর মাসে দেশে ২০১টি মোটরসাইকেল দুর্ঘটনায় ২৩১ জন নিহত ও ১৩০ জন আহত হয়েছেন বলে জানিয়েছে বাংলাদেশ যাত্রী কল্যাণ সমিতি।",
-        "summary_en": "Bangladesh Jatri Kalyan Samity reported 231 people were killed and 130 injured in 201 motorcycle crashes across the country in November.",
+        "title_bn": "চট্টগ্রামের কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ আগুন লেগেছে",
+        "title_en": "A massive fire broke out in Chattogram Kalurghat BSCIC industrial area",
+        "summary_bn": "চট্টগ্রামের কালুরঘাট বিসিক শিল্প এলাকায় একটি ভয়াবহ অগ্নিকাণ্ডের ঘটনা ঘটেছে।",
+        "summary_en": "A massive fire incident has taken place in Chattogram Kalurghat BSCIC industrial area.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
+          "climate_environment",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T18:00:00+00:00",
-        "lead_bn": "নভেম্বর মাসে দেশে ২০১টি মোটরসাইকেল দুর্ঘটনায় ২৩১ জন নিহত ও ১৩০ জন আহত হয়েছেন বলে জানিয়েছে বাংলাদেশ যাত্রী কল্যাণ সমিতি।",
-        "lead_en": "Bangladesh Jatri Kalyan Samity reported 231 people were killed and 130 injured in 201 motorcycle crashes across the country in November.",
+        "published_at": "2026-12-07T18:41:11+00:00",
+        "lead_bn": "চট্টগ্রামের কালুরঘাট বিসিক শিল্প এলাকায় একটি ভয়াবহ অগ্নিকাণ্ডের ঘটনা ঘটেছে।",
+        "lead_en": "A massive fire incident has taken place in Chattogram Kalurghat BSCIC industrial area.",
         "bullets_bn": [
-          "বাংলাদেশ যাত্রী কল্যাণ সমিতির মহাসচিব মোজাম্মেল হক চৌধুরীর সই করা মাসিক প্রতিবেদনে এই তথ্য জানানো হয়।",
-          "গত মাসে মোট ৫০৫টি সড়ক দুর্ঘটনায় ৫১৩ জন নিহত এবং ১,১০৩ জন আহত হয়েছেন।",
-          "সড়ক দুর্ঘটনায় মোট মৃত্যুর প্রায় ৪৫ শতাংশই ঘটেছে মোটরসাইকেল দুর্ঘটনার কারণে।"
+          "রাত ১১টা ২০ মিনিটের দিকে বাহির সিগন্যাল এলাকার পাশে এই আগুনের সূত্রপাত হয়।",
+          "আগ্রাবাদ ফায়ার সার্ভিসের নিয়ন্ত্রণকক্ষ অগ্নিকাণ্ডের খবর পায়।",
+          "ফায়ার সার্ভিসের একাধিক ইউনিট দ্রুত ঘটনাস্থলে পৌঁছে আগুন নেভানোর কাজ শুরু করে।"
         ],
         "bullets_en": [
-          "The figures were revealed in a monthly report signed by Bangladesh Jatri Kalyan Samity Secretary General Md Mozammel Hoque Chowdhury.",
-          "Last month, 513 people were killed and 1,103 injured in a total of 505 road crashes.",
-          "Motorcycle crashes accounted for around 45 percent of the total deaths in road accidents."
+          "The fire originated near the Bahir Signal area at around 11:20 pm.",
+          "The control room of Agrabad Fire Service received news of the fire.",
+          "Multiple units of the fire service quickly rushed to the spot and started fire-fighting work."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঢাকার পোস্তগোলায় স্ক্র্যাপের দোকানে কাজ করা আরিফুর রহমান ও মো. ফালু গত ৫ নভেম্বর টঙ্গীতে যাওয়ার পথে বিমানবন্দরের কাছে একটি কাভার্ড ভ্যানের ধাক্কায় নিহত হন। এর মাত্র আট দিন পর বিমানবন্দর সড়কে অনুরূপ মোটরসাইকেল দুর্ঘটনায় দুই নির্মাণ শ্রমিক মোবারক হোসেন রাজু ও ফরিদুল ইসলাম সর্দার নিহত হন।",
-        "details_en": "Arifur Rahman and Md Falu, who worked at scrap shops in Dhaka's Postogola, were killed on November 5 when a covered van hit their motorcycle near the airport. Just eight days later, two construction workers, Mobarak Hossain Raju and Faridul Islam Sardar, were killed in a similar motorcycle crash on Airport Road.",
-        "hook_bn": "নভেম্বরে মোটরসাইকেল দুর্ঘটনায় ২৩১ জন নিহত",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "কালুরঘাট বিসিক শিল্প এলাকায় ভয়াবহ আগুন",
+        "kicker_bn": "ব্রেকিং",
+        "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-07T19:04:11.859477+00:00"
+      }
+    },
+    {
+      "story_id": "f4a71bc6-5985-5d77-a6f6-39e13de7acdc",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/08/og_1796667059_6b16f6b3e9be9.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-07T18:11:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.6634,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1187959",
+          "title": "জুনিয়র বৃত্তি পরীক্ষা শুরু মঙ্গলবার, অংশ নিচ্ছে পৌনে ৪ লাখ শিক্ষার্থী",
+          "snippet": "জুনিয়র বৃত্তি পরীক্ষা শুরু মঙ্গলবার, অংশ নিচ্ছে পৌনে ৪ লাখ শিক্ষার্থী"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "থেকে শুরু হচ্ছে অষ্টম শ্রেণির জুনিয়র বৃত্তি পরীক্ষা",
+        "title_en": "Junior scholarship exam for eighth graders begins Tuesday",
+        "summary_bn": "দেশের ৯টি সাধারণ শিক্ষা বোর্ডের অধীনে ৬২০টি কেন্দ্রে একযোগে শুরু হচ্ছে অষ্টম শ্রেণির জুনিয়র বৃত্তি পরীক্ষা।",
+        "summary_en": "The junior scholarship examination for eighth-grade students begins simultaneously across six hundred twenty centers under nine general education boards of the country.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-07T18:11:00+00:00",
+        "lead_bn": "দেশের ৯টি সাধারণ শিক্ষা বোর্ডের অধীনে ৬২০টি কেন্দ্রে একযোগে শুরু হচ্ছে অষ্টম শ্রেণির জুনিয়র বৃত্তি পরীক্ষা।",
+        "lead_en": "The junior scholarship examination for eighth-grade students begins simultaneously across six hundred twenty centers under nine general education boards of the country.",
+        "bullets_bn": [
+          "এ পরীক্ষায় অংশ নেবে তিন লাখ ৮১ হাজার ৮০২ জন শিক্ষার্থী।",
+          "পরীক্ষাটি শুরু হচ্ছে আট ডিসেম্বর তারিখে।",
+          "প্রকাশিত প্রতিবেদনে সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষকদের শ্রান্তি ও বিনোদন ভাতা এবং বেসরকারি শিক্ষকদের ফেসবুক পর্যবেক্ষণ সম্পর্কিত তথ্যও জানানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "Three lakh eighty-one thousand eight hundred two students will participate in this examination.",
+          "The examination is scheduled to begin December 8.",
+          "The published report also mentions information regarding recreation allowances for government primary school teachers and Facebook monitoring for private teachers."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "পৌনে চার লাখ শিক্ষার্থীর বৃত্তি পরীক্ষা শুরু",
+        "kicker_bn": "বৃত্তি পরীক্ষা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার কেন্দ্রে বৃত্তি পরীক্ষার প্রস্তুতি কেমন দেখছেন?"
+      },
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T18:03:11.976266+00:00"
+        "checked_at": "2026-12-07T19:04:11.859477+00:00"
       }
     },
     {
-      "story_id": "ea30b06b-f29b-5b6c-8bcf-b1bcf17ddf8b",
+      "story_id": "621ed509-4648-5eaf-a53a-876442600695",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "society_education"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/07/og_1796663473_6b16e8b162d25.jpeg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-03%2Frwat5ip1%2FHospital.jpg?rect=0%2C27%2C1211%2C636&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-07T17:11:13+00:00",
+      "published_at": "2026-12-07T17:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4302,
+      "importance_score": 7.0,
+      "rank_score": 4.4829,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1187953",
-          "title": "মাদকাসক্ত ছেলের হাতে জিম্মি মা, উদ্ধারে গিয়ে ছুরিকাহত পুলিশ কর্মকর্তা",
-          "snippet": "মাদকাসক্ত ছেলের হাতে জিম্মি মা, উদ্ধারে গিয়ে ছুরিকাহত পুলিশ কর্মকর্তা"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/mjp4hm11ym",
+          "title": "উপজেলা স্বাস্থ্য কমপ্লেক্সে থাকবে আইসিইউ, আসছে ৪৫ হাজার কোটি টাকার প্রকল্প",
+          "snippet": "উপজেলা স্বাস্থ্য কমপ্লেক্সে থাকবে আইসিইউ, আসছে ৪৫ হাজার কোটি টাকার প্রকল্প"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যাত্রাবাড়ীতে মাকে জিম্মি থেকে উদ্ধার করতে গিয়ে পুলিশ কর্মকর্তা ছুরিকাঘাতের শিকার।",
-        "title_en": "Police officer stabbed while rescuing hostage mother in Jatrabari.",
-        "summary_bn": "রাজধানীর যাত্রাবাড়ীতে মাদকাসক্ত ছেলের হাতে জিম্মি মাকে উদ্ধার করতে গিয়ে ছুরির আঘাতে গুরুতর আহত হয়েছেন এক পুলিশ কর্মকর্তা।",
-        "summary_en": "A police officer was seriously injured by knife stabs while rescuing a mother held hostage by her drug-addicted son in Jatrabari.",
+        "title_bn": "উপজেলা স্বাস্থ্য কমপ্লেক্সে আইসিইউ ও ১৫১ শয্যা চালুর মেগা প্রকল্প",
+        "title_en": "Megaproject to add ICU and 151 beds in Upazila health complexes",
+        "summary_bn": "দেশের ৪৪৫টি উপজেলা স্বাস্থ্য কমপ্লেক্সের অবকাঠামো উন্নয়ন এবং আইসিইউ ও ডায়ালাইসিসসহ বিভিন্ন সেবা চালুর জন্য ৪৫ হাজার কোটি টাকার প্রকল্প নেওয়া হয়েছে।",
+        "summary_en": "A 45,000 crore taka project has been undertaken to develop infrastructure and introduce ICU, dialysis and other services in 445 Upazila health complexes.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "governance_law",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T17:11:13+00:00",
-        "lead_bn": "রাজধানীর যাত্রাবাড়ীতে মাদকাসক্ত ছেলের হাতে জিম্মি মাকে উদ্ধার করতে গিয়ে ছুরির আঘাতে গুরুতর আহত হয়েছেন এক পুলিশ কর্মকর্তা।",
-        "lead_en": "A police officer was seriously injured by knife stabs while rescuing a mother held hostage by her drug-addicted son in Jatrabari.",
+        "published_at": "2026-12-07T17:30:00+00:00",
+        "lead_bn": "দেশের ৪৪৫টি উপজেলা স্বাস্থ্য কমপ্লেক্সের অবকাঠামো উন্নয়ন এবং আইসিইউ ও ডায়ালাইসিসসহ বিভিন্ন সেবা চালুর জন্য ৪৫ হাজার কোটি টাকার প্রকল্প নেওয়া হয়েছে।",
+        "lead_en": "A 45,000 crore taka project has been undertaken to develop infrastructure and introduce ICU, dialysis and other services in 445 Upazila health complexes.",
         "bullets_bn": [
-          "ঘটনার পর অভিযুক্ত ছেলেকে গ্রেফতার করা হয়েছে।",
-          "ঢাকা মেট্রোপলিটন পুলিশের মিডিয়া অ্যান্ড পাবলিক রিলেশনস বিভাগের উপ-পুলিশ কমিশনার মো. মফিজুল ইসলাম এ তথ্য জানান।",
-          "ঘটনাটি ৭ ডিসেম্বর ২০২৬ তারিখে সংঘটিত হয়।"
+          "প্রস্তাবিত ৪৪ হাজার ৭১২ কোটি টাকার এই প্রকল্পের অর্থ সরকারের নিজস্ব তহবিল থেকে জোগান দেওয়া হবে।",
+          "স্বাস্থ্যসেবা বিভাগের নেওয়া এই প্রকল্পটি বাস্তবায়ন করবে স্বাস্থ্য অধিদপ্তর।",
+          "প্রকল্পের আওতায় উপজেলা স্বাস্থ্য কমপ্লেক্সকে পর্যায়ক্রমে ১৫১ শয্যায় উন্নীত করা হবে।"
         ],
         "bullets_en": [
-          "The accused son has been arrested following the incident.",
-          "Deputy Police Commissioner Md. Mofizul Islam of the DMP Media and Public Relations Division provided this information.",
-          "The incident took place on December 7, 2026."
+          "The proposed project cost of 44,712 crore taka will be funded from the government's own funds.",
+          "The project, taken by the Health Services Division, will be implemented by the Directorate General of Health Services.",
+          "Under the project, Upazila health complexes will be upgraded to 151 beds in phases."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "যাত্রাবাড়ীতে মাকে জিম্মি, উদ্ধারে গিয়ে পুলিশ কর্মকর্তা আহত",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "impact_bn": "উপজেলা স্বাস্থ্য কমপ্লেক্সে আইসিইউ, সিসিইউ, কিডনি ডায়ালাইসিস, ক্যানসার স্ক্রিনিং ও চক্ষুচিকিৎসাসেবা চালুর পরিকল্পনা রয়েছে।",
+        "impact_en": "Plans include introducing ICU, CCU, kidney dialysis, cancer screening and eye treatment services at Upazila health complexes.",
+        "details_bn": "পরিকল্পনা কমিশনের তথ্য অনুযায়ী, দেশের ৬৪টি জেলার সদর উপজেলা ছাড়া বাকি সব উপজেলার স্বাস্থ্য কমপ্লেক্স এই প্রকল্পের আওতায় আসবে। বর্তমানে ৪৪৫টি উপজেলা স্বাস্থ্য কমপ্লেক্সের মধ্যে ৩০৮টি ৫০ শয্যাবিশিষ্ট ও ১২৩টি ৩১ শয্যাবিশিষ্ট। এই প্রকল্পের মেয়াদ নির্ধারণ করা হয়েছে চলতি মাস থেকে ২০৩০ সালের মার্চ পর্যন্ত। ৮ ডিসেম্বর সচিবালয়ে অনুষ্ঠেয় জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির সভায় প্রকল্পটি উপস্থাপনের কথা রয়েছে।",
+        "details_en": "According to Planning Commission data, health complexes of all upazilas except the district headquarters of 64 districts will come under this project. Currently, among 445 upazila health complexes, 308 have 50 beds and 123 have 31 beds. The project duration is set from the current month to March 2030. The project is scheduled to be presented at the meeting of the Executive Committee of the National Economic Council to be held at the Secretariat on December 8.",
+        "hook_bn": "উপজেলা স্বাস্থ্য কমপ্লেক্সে থাকবে আইসিইউ",
+        "kicker_bn": "নতুন প্রকল্প",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসাসেবার মান উন্নয়নে আর কী কী সেবা যুক্ত করা প্রয়োজন বলে আপনি মনে করেন?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T18:03:11.976266+00:00"
+        "checked_at": "2026-12-07T19:04:11.859477+00:00"
       }
     },
     {
-      "story_id": "5289fe6e-cabb-5cb8-9133-de11143f2ee3",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Sylhet",
-        "#ForestDepartment",
-        "#GreaterAdjutant"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/07/untitled-2-recovered.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-07T16:05:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.235,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/rare-greater-adjutant-bird-sold-tk6500-slaughtered-eaten-sylhet-1626421",
-          "title": "Rare Greater Adjutant bird sold for Tk6,500; slaughtered, eaten in Sylhet",
-          "snippet": "Rare Greater Adjutant bird sold for Tk6,500; slaughtered, eaten in Sylhet"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সিলেটে বিরল হাড়গিলা পাখি বিক্রি করে জবাই ও খাওয়া হয়েছে।",
-        "title_en": "Rare Greater Adjutant bird sold, slaughtered and eaten in Sylhet.",
-        "summary_bn": "সিলেটের কানাইঘাটে একটি বিরল হাড়গিলা পাখি প্রকাশ্যে বিক্রি, জবাই ও খাওয়ার ঘটনায় বন বিভাগ মামলা করেছে।",
-        "summary_en": "The Forest Department filed a complaint after a rare Greater Adjutant bird was publicly sold, slaughtered and eaten in Sylhet's Kanaighat.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-07T16:05:00+00:00",
-        "lead_bn": "সিলেটের কানাইঘাটে একটি বিরল হাড়গিলা পাখি প্রকাশ্যে বিক্রি, জবাই ও খাওয়ার ঘটনায় বন বিভাগ মামলা করেছে।",
-        "lead_en": "The Forest Department filed a complaint after a rare Greater Adjutant bird was publicly sold, slaughtered and eaten in Sylhet's Kanaighat.",
-        "bullets_bn": [
-          "বন বিভাগের পক্ষ থেকে ৭ ডিসেম্বর কানাইঘাট থানায় বিক্রেতা বাবুল আহমেদ ও ক্রেতা কবির উদ্দিনের বিরুদ্ধে অভিযোগ দায়ের করা হয়।",
-          "গাছবাড়ী বাজারে ৪ ডিসেম্বর ৬,৫০০ টাকায় পাখিটি বিক্রি করা হয় এবং এর ছবি ও ভিডিও সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়ে।",
-          "কানাইঘাট থানার ভারপ্রাপ্ত কর্মকর্তা মোহাম্মদ হযরত আলী জানান, পুলিশ অভিযোগ তদন্ত করে জড়িতদের শনাক্তের চেষ্টা করছে।"
-        ],
-        "bullets_en": [
-          "A complaint was lodged by the Forest Department on 7 December at Kanaighat Police Station against seller Babul Ahmed and buyer Kabir Uddin.",
-          "The bird was sold for Tk6,500 at Gachhbari Bazar on 4 December, and photographs and videos of the sale circulated on social media.",
-          "Kanaighat Police Station Officer-in-Charge Mohammad Hazrat Ali stated that police were investigating the complaint and trying to identify those involved."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়া ফুটেজে দেখা যায়, পাখিটির লম্বা ঠোঁট প্লাস্টিকের রশি দিয়ে শক্ত করে বাঁধা, ডান পা নাইলনের রসি দিয়ে বাঁধা এবং ডান ডানা নিচের দিকে ঝুলছে। পাখিটি বিক্রির সময় বাজারে মানুষের ভিড় জমেছিল। বেসরকারি ব্যাংকের কর্মকর্তা বিলাল আহমেদ রুবেলসহ বেশ কয়েকজন প্রকাশ্যে বিক্রির প্রতিবাদ করেন এবং বিক্রেতাকে পাখিটি বিক্রি না করার অনুরোধ জানান। পরে রুবেল জানতে পারেন পাখিটি ৬,৫০০ টাকায় বিক্রি করা হয়েছে।",
-        "details_en": "Footage circulated on social media shows the bird's long beak tightly bound with plastic rope, its right leg tied with nylon rope and its right wing hanging downwards, while a crowd gathered at the market. Several people, including private bank official Bilal Ahmed Rubel, protested against the public sale and urged the seller not to sell it, later learning it was sold for Tk6,500.",
-        "hook_bn": "সিলেটে বিরল হাড়গিলা পাখি বিক্রি ও জবাই",
-        "kicker_bn": "বন্যপ্রাণী",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-07T18:03:11.976266+00:00"
-      }
-    },
-    {
-      "story_id": "bdbb7754-ae85-5298-a39a-2673aaa628f1",
+      "story_id": "81b0855b-07ee-5218-8d30-45f8bef061bf",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law"
+        "governance_law",
+        "society_education"
       ],
       "region": "international",
       "tags": [
-        "#LiangJieCai",
-        "#NewYork",
-        "#China",
-        "#Brooklyn"
+        "#Rohingya",
+        "#Myanmar",
+        "#ICJ"
       ],
-      "image_url": "https://static.dw.com/image/80152330_6.jpg",
+      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjY3MDE5OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-07T17:27:00+00:00",
+      "published_at": "2026-12-07T18:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0874,
+      "importance_score": 7.5,
+      "rank_score": 5.297,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
-          "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
-          "snippet": "China condemns killing of immigrant chef Liang Jie Cai in New York"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-comply-fully-icj-ruling-4355336",
+          "title": "Rohingya Genocide: Comply fully with ICJ ruling",
+          "snippet": "Rohingya Genocide: Comply fully with ICJ ruling"
         },
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
-          "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
-          "snippet": "Subway killing of Chinese chef sparks anger in New York and Beijing"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/top-un-rights-body-adopts-first-resolution-following-icj-judgment-rohingya-genocide",
+          "title": "Top UN rights body adopts first resolution following ICJ judgment on Rohingya genocide",
+          "snippet": "Top UN rights body adopts first resolution following ICJ judgment on Rohingya genocide"
         },
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-          "title": "What we know about New York subway killing of chef Liang Jie Cai",
-          "snippet": "What we know about New York subway killing of chef Liang Jie Cai"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/503750",
+          "title": "জাতিসংঘ মানবাধিকার পরিষদে রোহিঙ্গা গণহত্যা সংক্রান্ত প্রস্তাব গৃহীত",
+          "snippet": "জাতিসংঘ মানবাধিকার পরিষদে রোহিঙ্গা গণহত্যা সংক্রান্ত প্রস্তাব গৃহীত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নিউইয়র্কে অভিবাসী শেফ লিয়াং জিয়ে কাই নিহত, চীনের নিন্দা",
-        "title_en": "China condemns killing of immigrant chef Liang Jie Cai in New York",
-        "summary_bn": "নিউইয়র্কে সাবওয়েতে চীনা অভিবাসী শেফ লিয়াং জিয়ে কাইয়ের প্রাণঘাতী হামলার ঘটনার নিন্দা জানিয়েছে চীন।",
-        "summary_en": "China condemned the killing of immigrant chef Liang Jie Cai in New York City.",
+        "title_bn": "মিয়ানমারকে জাতিসংঘের মানবাধিকার কাউন্সিলের রোহিঙ্গা গণহত্যা রোধে আইসিজে রায় মানার আহ্বান",
+        "title_en": "UN rights council calls on Myanmar to comply fully with ICJ ruling on Rohingya",
+        "summary_bn": "জাতিসংঘের মানবাধিকার পরিষদ মিয়ানমারকে আন্তর্জাতিক বিচার আদালতের রায় মেনে চলার আহ্বান জানিয়েছে।",
+        "summary_en": "The United Nations Human Rights Council adopted a resolution calling on Myanmar to comply fully with the ICJ ruling.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law"
+          "governance_law",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T17:27:00+00:00",
-        "lead_bn": "নিউইয়র্কে সাবওয়েতে চীনা অভিবাসী শেফ লিয়াং জিয়ে কাইয়ের প্রাণঘাতী হামলার ঘটনার নিন্দা জানিয়েছে চীন।",
-        "lead_en": "China condemned the killing of immigrant chef Liang Jie Cai in New York City.",
+        "published_at": "2026-12-07T18:00:00+00:00",
+        "lead_bn": "জাতিসংঘের মানবাধিকার পরিষদ মিয়ানমারকে আন্তর্জাতিক বিচার আদালতের রায় মেনে চলার আহ্বান জানিয়েছে।",
+        "lead_en": "The United Nations Human Rights Council adopted a resolution calling on Myanmar to comply fully with the ICJ ruling.",
         "bullets_bn": [
-          "নভেম্বর ২৫ তারিখে ব্রুকলিনে সাবওয়েতে তিন যুবকের হাতে আক্রান্ত হন লিয়াং জিয়ে কাই।",
-          "হামলার ঘটনায় দুই কিশোর ও ১২ বছর বয়সী এক শিশুকে অভিযুক্ত করা হয়েছে।",
-          "যুক্তরাষ্ট্রের পক্ষ থেকে বৈষম্যমূলক সহিংসতা রোধে কার্যকর ব্যবস্থা নেওয়ার আহ্বান জানিয়েছে চীনের পররাষ্ট্র মন্ত্রণালয়।"
+          "প্রস্তাবে মূল কারণ চিহ্নিতকরণ এবং বৈষম্য দূর করার ওপর জোর দেওয়া হয়েছে।",
+          "বাংলাদেশি প্রতিনিধি এম রিয়াজ হামিদউল্লাহ বিচার ও ক্ষতিপূরণকে আইনি বাধ্যবাধকতা বলেছেন।",
+          "জাতিসংঘের অধিকার প্রধান ভলকার তুর্ক দায়মুক্তির চক্র ভাঙার দাবি জানিয়েছেন।"
         ],
         "bullets_en": [
-          "Liang Jie Cai was allegedly assaulted by three youths in the subway in Brooklyn on November 25.",
-          "Two teenagers and a 12-year-old have been charged over the attack.",
-          "The Chinese Ministry of Foreign Affairs hopes the US will adopt effective measures to prevent discriminatory violence."
+          "The resolution underscored addressing root causes and eliminating discrimination against Rohingyas.",
+          "Bangladesh permanent representative M Riaz Hamidullah stressed accountability and reparations as legal obligations.",
+          "UN rights chief Volker Turk demanded that Myanmar break the cycle of impunity."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "নিউইয়র্কে সাবওয়েতে চীনা শেফ নিহত",
-        "kicker_bn": null,
+        "details_bn": "আন্তর্জাতিক বিচার আদালত গত ১৯ নভেম্বর রায় দিয়েছিল যে মিয়ানমার রাখাইন রাজ্যে দমনপীড়নের সময় রোহিঙ্গা সংখ্যালঘু সম্প্রদায়ের ওপর গণহত্যা চালিয়েছে। এরপর বিশেষ অধিবেশন ডেকে এই প্রস্তাব গ্রহণ করা হয়। এই সংঘাতে সাত লাখের বেশি মানুষ পালিয়ে বাংলাদেশে আশ্রয় নিয়েছে।",
+        "details_en": "The special session followed the ICJ ruling determining that Myanmar committed genocide against Rohingyas during a 2017 crackdown in Rakhine state, after which more than 700,000 refugees fled to Bangladesh.",
+        "hook_bn": "মিয়ানমারে রোহিঙ্গা গণহত্যা রোধে আইসিজে রায় মানার আহ্বান",
+        "kicker_bn": "রায় ঘোষণা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-07T19:04:11.859477+00:00"
+      }
+    },
+    {
+      "story_id": "236ba9e8-d450-5ba3-8759-6a7a91d624c9",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "international",
+      "tags": [
+        "#Tesla",
+        "#SpaceX",
+        "#ElonMusk",
+        "#TechMerger"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b16c9dac439-1796655578.jpg?resize=1920%2C1416",
+      "image_caption": null,
+      "published_at": "2026-12-07T17:02:49+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.696,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss",
+          "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+          "snippet": "Tesla-SpaceX merger fails to take off amid valuation roadblock"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+          "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
+          "snippet": "SpaceX, Tesla ‘terminated discussions’ on merger"
+        },
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "snippet": "Elon Musk's Tesla and SpaceX call off talks over mega-merger"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মূল্যায়নসংক্রান্ত বিরোধে বাতিল হলো টেসলা ও স্পেসএক্সের সংযোজন আলোচনা",
+        "title_en": "Tesla and SpaceX call off merger talks over valuation differences",
+        "summary_bn": "কোম্পানির মূল্যায়ন নিয়ে বিরোধের জেরে বৈদ্যুতিক গাড়ি নির্মাতা টেসলা এবং রকেট নির্মাতা স্পেসএক্স তাদের ঐতিহাসিক সংযোজন আলোচনা বাতিল করেছে।",
+        "summary_en": "Electric carmaker Tesla and rocketmaker SpaceX have abandoned historic merger talks following disagreements over their respective company valuations.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-07T17:02:49+00:00",
+        "lead_bn": "কোম্পানির মূল্যায়ন নিয়ে বিরোধের জেরে বৈদ্যুতিক গাড়ি নির্মাতা টেসলা এবং রকেট নির্মাতা স্পেসএক্স তাদের ঐতিহাসিক সংযোজন আলোচনা বাতিল করেছে।",
+        "lead_en": "Electric carmaker Tesla and rocketmaker SpaceX have abandoned historic merger talks following disagreements over their respective company valuations.",
+        "bullets_bn": [
+          "ইলন মাস্কের ব্যবসায়িক সাম্রাজ্য একীভূত করতে গত অক্টোবরে গঠিত বিশেষ কমিটি দুটি বিলুপ্ত করা হয়েছে।",
+          "এই ঘোষণার পর স্পেসএক্সের শেয়ার দর ৩.৮ শতাংশ এবং টেসলার শেয়ার দর ১২ শতাংশ কমেছে।",
+          "ইয়র্কভিল আইভসের বিশ্লেষক ড্যান আইভস জানান, মূল্যের কারণেই চুক্তিটি বাতিল হয়েছে, তবে ভবিষ্যতে তা হতে পারে।"
+        ],
+        "bullets_en": [
+          "The two companies disbanded special committees created in October to explore combining Elon Musk's business empire.",
+          "SpaceX shares dropped 3.8 percent and Tesla stock plunged 12 percent after the announcement.",
+          "Yorkville Ives analyst Dan Ives stated price was the issue, though a deal could still potentially happen later."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আলোচনা বাতিলের আগে দুটি কোম্পানির যৌথ বাজারমূল্য ছিল ৩.৪ ট্রিলিয়ন ডলার, যার মধ্যে স্পেসএক্সের ১.৮ ট্রিলিয়ন এবং টেসলার ১.৬ ট্রিলিয়ন ডলার। ইলন মাস্ক উভয় কোম্পানির প্রধান নির্বাহী। তিনি স্পেসএক্সের ৮০ শতাংশ ভোটিং ক্ষমতার অধিকারী হলেও টেসলার প্রায় পাঁচ ভাগের এক ভাগ শেয়ারের মালিক। মার্জার বাতিল হলেও তারা মধ্য টেক্সাসে যৌথ সেমিকন্ডাক্টর কারখানার মাধ্যমে সম্পর্ক জোরদার করছে, যা মাস্কের কৃত্রিম বুদ্ধিমত্তা লক্ষ্যের জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+        "details_en": "Prior to abandoning talks, the two companies commanded a combined market value of $3.4 trillion, with SpaceX valued at $1.8 trillion and Tesla at $1.6 trillion. Elon Musk serves as chief executive of both companies, commanding 80 percent of voting power at SpaceX but holding only about a fifth of Tesla's stock. Despite calling off the merger, the companies continue deepening ties through a joint semiconductor factory in central Texas to support Musk's artificial intelligence ambitions.",
+        "hook_bn": "বাতিল হলো টেসলা ও স্পেসএক্সের সংযোজন আলোচনা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "টেসলা ও স্পেসএক্সের একীভূত না হওয়ার সিদ্ধান্তকে আপনি কীভাবে দেখছেন?"
+      },
+      "desk_importance": 5.0,
       "outlet_count": 3,
       "trending": true,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T18:03:11.976266+00:00"
-      }
-    },
-    {
-      "story_id": "54aa7340-9139-5472-a650-6c630f9c77e9",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#AndyBurnham",
-        "#VolodymyrZelenskyy",
-        "#UnitedKingdom",
-        "#Ukraine"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/qqm8rr/article71788701.ece/alternates/LANDSCAPE_1200/Britain_Ukraine_56778.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-07T17:22:08+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0683,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
-          "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-          "snippet": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইউক্রেনকে দীর্ঘপাল্লার মিসাইল দেবে ব্রিটেন",
-        "title_en": "Britain to supply Ukraine with more long-range missiles",
-        "summary_bn": "আগামী মাসে ইউক্রেনকে দীর্ঘপাল্লার ক্রুজ মিসাইলের একটি বড় চালান দেওয়ার ঘোষণা দিয়েছেন ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম।",
-        "summary_en": "British Prime Minister Andy Burnham announced that the UK will supply Kyiv with a significant package of long-range cruise missiles next month.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-07T17:22:08+00:00",
-        "lead_bn": "আগামী মাসে ইউক্রেনকে দীর্ঘপাল্লার ক্রুজ মিসাইলের একটি বড় চালান দেওয়ার ঘোষণা দিয়েছেন ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম।",
-        "lead_en": "British Prime Minister Andy Burnham announced that the UK will supply Kyiv with a significant package of long-range cruise missiles next month.",
-        "bullets_bn": [
-          "যুক্তরাজ্যের প্রধানমন্ত্রী অ্যান্ডি বার্নহামের সঙ্গে লন্ডনে বৈঠক করেছেন ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি।",
-          "রাশিয়া যুক্তরাজ্যকে ঘৃণা করে এবং এটি ইউরোপীয় কেন্দ্রে হাইব্রিড হামলা বাড়ানোর পরিকল্পনা করছে বলে জানান জেলেনস্কি।",
-          "দক্ষিণ ইংল্যান্ডের একটি ঘাঁটিতে রয়্যাল এয়ার ফোর্সের প্রশিক্ষণরত ইউক্রেনীয় পাইলটদের সঙ্গে দেখা করেছেন জেলেনস্কি।"
-        ],
-        "bullets_en": [
-          "Ukrainian President Volodymyr Zelenskyy held talks with British Prime Minister Andy Burnham in London to strengthen ties.",
-          "Zelenskyy stated that Russia hates the United Kingdom and plans to increase hybrid attacks on European financial centres.",
-          "Zelenskyy met with Ukrainian pilots being trained by the Royal Air Force at a base in southern England."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "রাশিয়ার পূর্ণাঙ্গ আগ্রাসনের শুরু থেকেই ইউক্রেনকে অস্ত্র ও সহায়তা দিয়ে আসছে যুক্তরাজ্য। এরই মধ্যে ব্রিটিশ নিরাপত্তা কর্মকর্তারা ইউক্রেনের সামরিক বাহিনীকে সহায়তাকারী ব্রিটিশ কোম্পানিগুলোকে সম্ভাব্য রুশ সাবোটাজের বিরুদ্ধে সতর্ক করেছেন।",
-        "details_en": "The United Kingdom has been one of Ukraine's biggest supporters, providing weapons and help during the nearly 5-year-old invasion. Last month, British security officials warned U.K. companies supporting Ukraine's military to brace for potential sabotage attempts by Russia.",
-        "hook_bn": "রাশিয়া আমাদের ঘৃণা করে",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-07T18:03:11.976266+00:00"
+        "checked_at": "2026-12-07T19:04:11.859477+00:00"
       }
     }
   ]
