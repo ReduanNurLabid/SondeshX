@@ -1,67 +1,419 @@
 {
-  "updated_at": "2026-12-07T23:00:46.336607",
-  "total_stories": 3,
+  "updated_at": "2026-12-08T00:00:45.966130",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "12f61007-3cd7-5143-ade1-eaca97b9759f",
-      "primary_category": "society_education",
+      "story_id": "5f8d0905-d469-5f65-a6b6-fd76dbe5859a",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "society_education",
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#GangesTreaty",
+        "#BangladeshIndia",
+        "#WaterShare"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NjYzNzcxMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.75,
+      "rank_score": 7.6476,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/426950/ganges-treaty-expiry-leaves-bangladesh-s",
+          "title": "Ganges treaty expiry leaves Bangladesh's dry-season water share uncertain",
+          "snippet": "Ganges treaty expiry leaves Bangladesh's dry-season water share uncertain"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/india-responds-to-bd-letter-remains-silent-on-ganges-water-treaty-renewal",
+          "title": "India responds to BD letter, remains silent on Ganges water treaty renewal",
+          "snippet": "India responds to BD letter, remains silent on Ganges water treaty renewal"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারতের চিঠির জবাবে গঙ্গা চুক্তি নবায়ন নিয়ে কোনো মন্তব্য করেনি ভারত।",
+        "title_en": "India responds to Bangladesh letter but remains silent on Ganges water treaty renewal.",
+        "summary_bn": "ভারতের সঙ্গে গঙ্গা চুক্তির মেয়াদ শেষ হওয়ায় বাংলাদেশের শুষ্ক মৌসুমের পানির হিস্যা অনিশ্চিত হয়ে পড়েছে এবং বিশেষজ্ঞরা অন্তর্বর্তীকালীন চুক্তির তাগিদ দিয়েছেন।",
+        "summary_en": "Bangladesh faces uncertain dry-season water share as the Ganges treaty with India ends, prompting expert calls for an interim pact.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T00:00:00+00:00",
+        "lead_bn": "ভারতের সঙ্গে গঙ্গা চুক্তির মেয়াদ শেষ হওয়ায় বাংলাদেশের শুষ্ক মৌসুমের পানির হিস্যা অনিশ্চিত হয়ে পড়েছে এবং বিশেষজ্ঞরা অন্তর্বর্তীকালীন চুক্তির তাগিদ দিয়েছেন।",
+        "lead_en": "Bangladesh faces uncertain dry-season water share as the Ganges treaty with India ends, prompting expert calls for an interim pact.",
+        "bullets_bn": [
+          "ভারতের সঙ্গে গঙ্গা চুক্তির মেয়াদ শেষ হচ্ছে আগামী ১২ ডিসেম্বর।",
+          "বাংলাদেশ চিঠি পাঠানোর পর ভারত তার জবাব দিয়েছে।",
+          "ভারতের পক্ষ থেকে গঙ্গা চুক্তি নবায়ন বিষয়ে কোনো মন্তব্য করা হয়নি।"
+        ],
+        "bullets_en": [
+          "The treaty with India ends on Dec 12.",
+          "India responded after Bangladesh sent a letter.",
+          "India remained silent on the renewal of the Ganges water treaty."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ভারতের সঙ্গে গঙ্গা চুক্তির মেয়াদ শেষ হওয়ার পথে থাকায় বাংলাদেশের শুষ্ক মৌসুমের পানির হিস্যা নিয়ে অনিশ্চয়তা তৈরি হয়েছে। বিশেষজ্ঞরা ন্যূনতম প্রবাহের গ্যারান্টিসহ একটি অন্তর্বর্তীকালীন চুক্তি করার আহ্বান জানিয়েছেন। এর মধ্যে বাংলাদেশ একটি চিঠি পাঠালেও ভারত তার জবাবে চুক্তি নবায়ন বিষয়ে কিছু জানায়নি।",
+        "details_en": "The impending expiry of the Ganges treaty leaves Bangladesh's dry-season water share uncertain. Experts have urged for an interim pact and a minimum-flow guarantee before the treaty ends on Dec 12. Meanwhile, India responded to a letter from Bangladesh but remained silent on the renewal of the Ganges water treaty.",
+        "hook_bn": "গঙ্গা চুক্তির মেয়াদ শেষ হচ্ছে ডিসেম্বরে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "গঙ্গার পানির ন্যায্য হিস্যা নিশ্চিত করতে বাংলাদেশের কী পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T00:02:58.380858+00:00"
+      }
+    },
+    {
+      "story_id": "c6b02dd4-f142-5bf6-abff-1b7ed873b42a",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/08/og_1796685525_6b173ed524420.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-07T21:33:22+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 4.8789,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1187974",
+          "title": "আ’লীগ নেতাদের গ্রেফতারের খবরে মাইকিং করে লোক জড়ো, পুলিশের সঙ্গে সংঘর্ষ",
+          "snippet": "আ’লীগ নেতাদের গ্রেফতারের খবরে মাইকিং করে লোক জড়ো, পুলিশের সঙ্গে সংঘর্ষ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "জামালপুরে পুলিশের সঙ্গে সংঘর্ষে জড়াল আওয়ামী লীগ নেতাকর্মীদের সমর্থকরা",
+        "title_en": "Awami League supporters clash with police in Jamalpur",
+        "summary_bn": "জামালপুর শহরের পাথালিয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের গ্রেফতারের জেরে মাইকিং করে লোকজন জড়ো করে পুলিশের সঙ্গে সংঘর্ষে জড়িয়েছেন সমর্থকরা।",
+        "summary_en": "Supporters gathered people through microphones and clashed with police following the arrest of activists of the banned Awami League in Jamalpur.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-07T21:33:22+00:00",
+        "lead_bn": "জামালপুর শহরের পাথালিয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের গ্রেফতারের জেরে মাইকিং করে লোকজন জড়ো করে পুলিশের সঙ্গে সংঘর্ষে জড়িয়েছেন সমর্থকরা।",
+        "lead_en": "Supporters gathered people through microphones and clashed with police following the arrest of activists of the banned Awami League in Jamalpur.",
+        "bullets_bn": [
+          "জামালপুর শহরের পাথালিয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের গ্রেফতারের ঘটনা ঘটে।",
+          "গ্রেফতারের জেরে মাইকিং করে লোক জড়ো করা হয়।",
+          "সমর্থকরা পুলিশের সঙ্গে দফায় দফায় সংঘর্ষ ও পাল্টাপাল্টি ধাওয়ায় জড়ান।"
+        ],
+        "bullets_en": [
+          "Activists of the banned Awami League were arrested in Pathalia, Jamalpur town.",
+          "People were gathered using microphones following the arrests.",
+          "Supporters engaged in repeated clashes and chases with the police."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "জামালপুরে পুলিশের সঙ্গে সংঘর্ষে জড়াল সমর্থকরা",
+        "kicker_bn": "সংঘর্ষ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T00:02:58.380858+00:00"
+      }
+    },
+    {
+      "story_id": "157d95ea-6050-5235-acbd-819025e619d6",
+      "primary_category": "economy_business",
+      "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#CUET",
-        "#SheikhSharifulAlam",
-        "#UniversityGrantsCommission"
+        "#Economy",
+        "#Finance"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_717a0eb7a38bd46b4e3d854a2a2819a5.jpg",
+      "image_url": "https://images.unsplash.com/photo-1635929114944-8bab23b98e74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cG92ZXJ0eSUyMGV4cGFuc2lvbiUyMGxvYW4lMjBjcmlzaXMlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk2Njg4MDgxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-07T23:00:53.365024+00:00",
+      "published_at": "2026-12-07T21:32:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5984,
+      "importance_score": 7.25,
+      "rank_score": 4.5531,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/students-accept-new-cuet-vc-but-teachers-refuse-to-end-strike",
-          "title": "Students accept new CUET VC, but teachers refuse to end strike",
-          "snippet": "Students accept new CUET VC, but teachers refuse to end strike"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825149/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87%E0%A6%9B%E0%A7%87",
+          "title": "প্রবৃদ্ধির আড়ালে কী করিয়া বিস্তার ঘটিতেছে দারিদ্র্যের?",
+          "snippet": "প্রবৃদ্ধির আড়ালে কী করিয়া বিস্তার ঘটিতেছে দারিদ্র্যের?"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1187978",
+          "title": "ঋণ নিয়ে পরিশোধ না করা ব্যবসায়িক মডেলে পরিণত হয়েছে",
+          "snippet": "ঋণ নিয়ে পরিশোধ না করা ব্যবসায়িক মডেলে পরিণত হয়েছে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কুয়েট উপাচার্যকে শিক্ষার্থীরা মেনে নিলেও শিক্ষকদের ধর্মঘট অব্যাহত রয়েছে।",
-        "title_en": "Students accept new CUET VC, but teachers refuse to end strike.",
-        "summary_bn": "শিক্ষার্থীরা শর্ত সাপেক্ষে নতুন উপাচার্যকে মেনে নিলেও কুয়েটে শিক্ষকদের ধর্মঘট ও ক্লাস বর্জন কর্মসূচি অব্যাহত রয়েছে।",
-        "summary_en": "Teachers continue their strike at CUET despite students conditionally accepting the new vice-chancellor and withdrawing their protest.",
+        "title_bn": "অর্থনৈতিক সংকটের প্রেক্ষাপটে দারিদ্র্য বিস্তার ও ঋণ সংকট বাড়ছে।",
+        "title_en": "Poverty expansion and loan crisis are rising amid economic challenges.",
+        "summary_bn": "বাংলাদেশের সাম্প্রতিক অর্থনৈতিক পরিস্থিতিতে সংসারের আয় ব্যয়ের সাথে তাল মেলাতে না পারায় দারিদ্র্য বিস্তার লাভ করিতেছে।",
+        "summary_en": "Poverty is expanding in Bangladesh's recent economic situation as family incomes fail to keep pace with expenses.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-07T23:00:53.365024+00:00",
-        "lead_bn": "শিক্ষার্থীরা শর্ত সাপেক্ষে নতুন উপাচার্যকে মেনে নিলেও কুয়েটে শিক্ষকদের ধর্মঘট ও ক্লাস বর্জন কর্মসূচি অব্যাহত রয়েছে।",
-        "lead_en": "Teachers continue their strike at CUET despite students conditionally accepting the new vice-chancellor and withdrawing their protest.",
+        "published_at": "2026-12-07T21:32:00+00:00",
+        "lead_bn": "বাংলাদেশের সাম্প্রতিক অর্থনৈতিক পরিস্থিতিতে সংসারের আয় ব্যয়ের সাথে তাল মেলাতে না পারায় দারিদ্র্য বিস্তার লাভ করিতেছে।",
+        "lead_en": "Poverty is expanding in Bangladesh's recent economic situation as family incomes fail to keep pace with expenses.",
         "bullets_bn": [
-          "প্রকৌশল খাতের জ্যেষ্ঠ শিক্ষককে উপাচার্য হিসেবে নিয়োগ না দেওয়া পর্যন্ত শিক্ষকেরা নতুন প্রশাসন বর্জনের ঘোষণা দিয়েছেন।",
-          "বিশ্ববিদ্যালয় মঞ্জুরি কমিশনের উপদেষ্টা কমিটির আলোচনা বর্জন করবে শিক্ষক সমিতি।",
-          "শিক্ষক, কর্মকর্তা ও কর্মচারী সমিতি প্রশাসনিক ভবনের সামনে অবস্থান কর্মসূচি পালন করবে।"
+          "সংসারের আয় নিত্যপ্রয়োজনীয় ব্যয়ের সহিত তাল রাখিতে না পারায় ধীরে ধীরে জীবনের স্বাভাবিক ছন্দ ভাঙিয়া পড়ে।",
+          "দেশে ঋণ লইয়া পরিশোধ না করা একটি ব্যবসায়িক মডেলে পরিণত হইয়াছে বলে জানানো হইয়াছে।",
+          "খেলাপি ঋণ সমস্যার মূল কারণ সমাধান না করায় সংকট দীর্ঘস্থায়ী হইতেছে।"
         ],
         "bullets_en": [
-          "The teachers association decided to continue a shutdown and boycott the new administration until a senior engineering academic is appointed.",
-          "The teachers association will stay away from discussions called by a University Grants Commission advisory committee.",
-          "The three bodies plan a sit-in outside the administrative building."
+          "Normal life rhythm breaks down gradually when family income cannot keep pace with essential expenses.",
+          "Not repaying loans after borrowing has reportedly become a business model in the country.",
+          "The crisis is prolonging because the root causes of the defaulted loan problem have not been resolved."
+        ],
+        "impact_bn": "সংসারের আয় নিত্যপ্রয়োজনীয় ব্যয়ের সহিত তাল রাখিতে না পারিলে পরিবারগুলোর পক্ষে দারিদ্র্যসীমার উপরে টিকিয়া থাকা সম্ভব হয় না।",
+        "impact_en": "Families cannot manage to stay above the poverty line when household income fails to keep up with daily expenses.",
+        "details_bn": "রিসার্চ অ্যান্ড পলিসি সূত্রে জানা যায় যে দারিদ্র্য মানুষের জীবনে হঠাৎ করিয়া আসে না। ঋণের বোঝা পরবর্তী বড় অর্থনৈতিক ঝুঁকি হিসেবে আবির্ভূত হইতেছে এবং ঋণ পরিশোধের বাধ্যবাধকতা, বৈদেশিক ঋণ প্রবাহ কমে যাওয়া ও ক্রমেই অভ্যন্তরীণ ঋণের ওপর নির্ভরশীলতার কারণে অর্থনীতি এক বড় সংকটের মুখোমুখি হচ্ছে।",
+        "details_en": "According to Research and Policy sources, poverty does not come into people's lives suddenly. The debt burden is emerging as the next big economic risk, and the economy is facing a major crisis due to debt repayment obligations, a decline in foreign loan flows, and increasing reliance on domestic borrowing.",
+        "hook_bn": "ঋণ নিয়ে পরিশোধ না করা ব্যবসায়িক মডেল",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": "নিত্যপ্রয়োজনীয় ব্যয়ের সাথে সংসারের আয় সামলানো কি আপনার জন্য কঠিন হয়ে পড়ছে?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T00:02:58.380858+00:00"
+      }
+    },
+    {
+      "story_id": "8b6962ee-7529-5dc0-9a77-4ec82c9d6f62",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#PrimeBank",
+        "#PrimeNOW",
+        "#DigitalBanking"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_791f5d26e50ecee5591448cacfa5a92b.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-08T00:00:53.351653+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4993,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/prime-now-brings-a-new-dimension-to-personalised-digital-banking",
+          "title": "Prime NOW brings a new dimension to personalised digital banking",
+          "snippet": "Prime NOW brings a new dimension to personalised digital banking"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "প্রাইম নাও নিয়ে এলো পার্সোনালাইজড ডিজিটাল ব্যাংকিং সেবা",
+        "title_en": "Prime NOW brings a new dimension to personalised digital banking.",
+        "summary_bn": "প্রাইম ব্যাংক পিএলসির ডিজিটাল ব্যাংকিং সেবা প্রাইম নাও গ্রাহকদের জন্য তাদের অ্যাপের রূপ ও কাজ নিজের মতো সাজানোর সুযোগ এনে দিয়েছে।",
+        "summary_en": "Prime Bank PLC's digital banking service Prime NOW introduced a redesigned interface giving customers control over their app layout.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T00:00:53.351653+00:00",
+        "lead_bn": "প্রাইম ব্যাংক পিএলসির ডিজিটাল ব্যাংকিং সেবা প্রাইম নাও গ্রাহকদের জন্য তাদের অ্যাপের রূপ ও কাজ নিজের মতো সাজানোর সুযোগ এনে দিয়েছে।",
+        "lead_en": "Prime Bank PLC's digital banking service Prime NOW introduced a redesigned interface giving customers control over their app layout.",
+        "bullets_bn": [
+          "গ্রাহকেরা নিজেদের পছন্দমতো ব্যাকগ্রাউন্ড কালার, অ্যাপ আইকন এবং উইজেট বাছাই করতে পারেন।",
+          "অ্যাপনাও লাইব্রেরি থেকে গ্রাহকেরা দরকারি ব্যাংকিং ফিচার হোম স্ক্রিনে যোগ বা বাদ দিতে পারেন।",
+          "মাই বেনিস ফিচারের মাধ্যমে গ্রাহকেরা আরও সহজে কনট্যাক্ট বা যোগাযোগ মাধ্যম পরিচালনা করতে পারেন।"
+        ],
+        "bullets_en": [
+          "Customers can choose background colours, transparent or coloured app icons, and customise widgets.",
+          "AppNow gives customers a dedicated library to add or remove banking features from their home screen.",
+          "My Bennys offers customers a smarter way to manage contacts."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সরকার আবু সাঘাত মোহাম্মদ সায়েমকে সরিয়ে শেখ শরিফুল আলমকে উপাচার্য হিসেবে নিয়োগ দেওয়ার পর ২১ সেপ্টেম্বর থেকে বিরোধ শুরু হয়। শিক্ষার্থীরা উপাচার্যকে ক্যাম্পাসে অবরুদ্ধ করার পর তিনি পুলিশ ও জেলা প্রশাসকের সহায়তায় ক্যাম্পাস ছাড়েন।",
-        "details_en": "The dispute began when the government replaced VC Abu Sadaat Muhammad Sayem with Shariful Alam, leading to student protests and Shariful being confined on campus before leaving with police assistance.",
-        "hook_bn": "কুয়েটে শিক্ষকদের ধর্মঘট ও বর্জন অব্যাহত",
+        "details_bn": "স্মার্টফোনের হোম স্ক্রিনের আদলে তৈরি নতুন এই ইন্টারফেসে ব্যবহারকারীরা তাদের সবচেয়ে বেশি ব্যবহৃত ফিচারগুলো ডকে রাখতে পারেন। প্রাইম ব্যাংকের এই ডিজিটাল ব্যাংকিং সেবাটি অ্যাপের সাথে গ্রাহকদের মানিয়ে চলার ধারণাকে বদলে দিয়ে অ্যাপটিকে গ্রাহকের উপযোগী করে তৈরি করেছে।",
+        "details_en": "Modelled on a smartphone home screen, the upgraded interface allows users to place most-used features in a dedicated dock. The mobile-only service changes the dynamic by making the app adapt to customers rather than customers adapting to the app.",
+        "hook_bn": "নিজের মতো সাজান ব্যাংকিং অ্যাপ",
+        "kicker_bn": "নতুন সেবা",
+        "share_value": false,
+        "question_bn": "আপনার ব্যাংকিং অ্যাপে কী ধরনের পরিবর্তন দেখতে চান?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T00:02:58.380858+00:00"
+      }
+    },
+    {
+      "story_id": "d0c0d9a0-e644-5398-b266-caa7a74e8cac",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#ChuckSchumer",
+        "#USSenate",
+        "#DemocraticParty",
+        "#AlexandriaOcasioCortez"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b171b90a8d5-1796676496.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-07T22:33:06+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.7791,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
+          "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
+          "snippet": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্রের সিনেটে ডেমোক্রেটিক নেতা চাক শুমার ২০২৮ সালে নির্বাচন করবেন না।",
+        "title_en": "US Senate Democratic leader Chuck Schumer will not run for re-election in 2028.",
+        "summary_bn": "যুক্তরাষ্ট্রের সিনেটের ডেমোক্রেটিক নেতা চাক শুমার ঘোষণা দিয়েছেন যে তিনি ২০২৮ সালে আর পুনর্নির্বাচনের প্রতিদ্বন্দ্বিতা করবেন না।",
+        "summary_en": "United States Senate Democratic leader Chuck Schumer has announced he will not seek re-election in 2028.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-07T22:33:06+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের সিনেটের ডেমোক্রেটিক নেতা চাক শুমার ঘোষণা দিয়েছেন যে তিনি ২০২৮ সালে আর পুনর্নির্বাচনের প্রতিদ্বন্দ্বিতা করবেন না।",
+        "lead_en": "United States Senate Democratic leader Chuck Schumer has announced he will not seek re-election in 2028.",
+        "bullets_bn": [
+          "এই সিদ্ধান্তের ফলে ডেমোক্রেটিক দলের সদস্যরা তাঁর আসনে প্রতিদ্বন্দ্বিতা করার সুযোগ পাবেন।",
+          "প্রগতিশীল অংশের সমর্থিত সিনেটর ক্রিস ভন হোলেন তাঁর বিরুদ্ধে সংক্ষিপ্ত প্রচার চালিয়েছিলেন।",
+          "ডিসেম্বর ১ তারিখে ডেমোক্রেটিক সিনেটররা তাঁকে দলের নেতা হিসেবে পুনরায় নির্বাচিত করেছেন।"
+        ],
+        "bullets_en": [
+          "The move opens the door for party members to run for his seat.",
+          "Senator Chris Van Hollen launched a brief campaign backed by the progressive wing of the party.",
+          "Democratic senators re-elected him as their Senate leader on December 1."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "২০২৮ সালে নির্বাচন করবেন না চাক শুমার",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": "শিক্ষক ও শিক্ষার্থীদের এই বিরোধ নিরসনে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 3.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T00:02:58.380858+00:00"
+      }
+    },
+    {
+      "story_id": "949be20f-770f-5064-8059-f688aa89f3c5",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/08/og_1796681717_6b172ff56fdef.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-07T22:15:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.2511,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1187976",
+          "title": "চট্টগ্রামে প্রধানমন্ত্রীর জনসমাবেশ জনসমুদ্রে পরিণত হবে: শাহাদাত হোসেন",
+          "snippet": "চট্টগ্রামে প্রধানমন্ত্রীর জনসমাবেশ জনসমুদ্রে পরিণত হবে: শাহাদাত হোসেন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চট্টগ্রামে প্রধানমন্ত্রীর ১৩ ডিসেম্বরের সমাবেশ জনসমুদ্রে পরিণত হবে বলে আশাবাদী ডা. শাহাদাত",
+        "title_en": "Prime Minister's December 13 Chittagong rally will turn into human sea, says Shahadat",
+        "summary_bn": "চট্টগ্রামের আউটার স্টেডিয়ামে আগামী ১৩ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমানের জনসমাবেশ জনসমুদ্রে পরিণত হবে বলে আশা প্রকাশ করেছেন চসিক প্রশাসক ডা. শাহাদাত হোসেন।",
+        "summary_en": "Chittagong City Corporation Administrator Dr. Shahadat Hossain expressed hope that Prime Minister Tarique Rahman's December 13 rally will turn into a human sea.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-07T22:15:17+00:00",
+        "lead_bn": "চট্টগ্রামের আউটার স্টেডিয়ামে আগামী ১৩ ডিসেম্বর প্রধানমন্ত্রী তারেক রহমানের জনসমাবেশ জনসমুদ্রে পরিণত হবে বলে আশা প্রকাশ করেছেন চসিক প্রশাসক ডা. শাহাদাত হোসেন।",
+        "lead_en": "Chittagong City Corporation Administrator Dr. Shahadat Hossain expressed hope that Prime Minister Tarique Rahman's December 13 rally will turn into a human sea.",
+        "bullets_bn": [
+          "সমাবেশটি আগামী ১৩ ডিসেম্বর চট্টগ্রামের আউটার স্টেডিয়ামে অনুষ্ঠিত হতে যাচ্ছে।",
+          "চট্টগ্রাম সিটি করপোরেশনের প্রশাসক ডা. শাহাদাত হোসেন এই আশাবাদ ব্যক্ত করেছেন।",
+          "পৃথক অভিযানে চসিক নিউমার্কেট মোড় থেকে নতুন রেলস্টেশন এলাকা পর্যন্ত শতাধিক অবৈধ স্থাপনা উচ্ছেদ করেছে।"
+        ],
+        "bullets_en": [
+          "The public rally is scheduled to be held on December 13 at the Outer Stadium in Chittagong.",
+          "Chittagong City Corporation Administrator Dr. Shahadat Hossain expressed this expectation regarding the event.",
+          "In a separate drive, the city corporation evicted over a hundred illegal structures from New Market to New Railway Station."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "চট্টগ্রামের আউটার স্টেডিয়ামে প্রধানমন্ত্রীর জনসমাবেশ ১৩ ডিসেম্বর",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "চট্টগ্রামের জনসমাবেশ নিয়ে আপনার প্রত্যাশা কী?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
@@ -69,158 +421,7 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-07T23:01:57.804529+00:00"
-      }
-    },
-    {
-      "story_id": "0cf94e4a-c228-52d0-bb08-13474880923b",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "tech_innovation"
-      ],
-      "region": "international",
-      "tags": [
-        "#Brazil",
-        "#BigTech",
-        "#BrunoMoretti",
-        "#LuizInacioLuladaSilva"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/dn52b7/article71789046.ece/alternates/LANDSCAPE_1200/2026-12-07T204130Z_1358928060_RC273PAF56YQ_RTRMADP_3_BRAZIL-ECONOMY.JPG",
-      "image_caption": null,
-      "published_at": "2026-12-07T21:54:56+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3451,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/brazil-proposes-tax-on-big-tech-companies/article71789045.ece",
-          "title": "Brazil proposes tax on big tech companies",
-          "snippet": "Brazil proposes tax on big tech companies"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ব্রাজিল বড় প্রযুক্তি কোম্পানিগুলোর ওপর নতুন কর প্রস্তাব করেছে",
-        "title_en": "Brazil proposes tax on big tech companies",
-        "summary_bn": "ব্রাজিল সরকার দেশটিতে কার্যক্রম পরিচালনাকারী বড় প্রযুক্তি কোম্পানিগুলোর ওপর একটি নতুন কর আরোপের উদ্যোগ নিয়েছে।",
-        "summary_en": "Brazil's government said it was seeking to introduce a new levy on large technology companies operating in the country.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-07T21:54:56+00:00",
-        "lead_bn": "ব্রাজিল সরকার দেশটিতে কার্যক্রম পরিচালনাকারী বড় প্রযুক্তি কোম্পানিগুলোর ওপর একটি নতুন কর আরোপের উদ্যোগ নিয়েছে।",
-        "lead_en": "Brazil's government said it was seeking to introduce a new levy on large technology companies operating in the country.",
-        "bullets_bn": [
-          "করটি রাষ্ট্রপতি লুইজ ইনাসিও লুলা দা সিলভা সরকারের একটি আর্থিক সংস্কার প্যাকেজের অন্তর্ভুক্ত।",
-          "ইউরোপীয় ইউনিয়ন বিষয়টি নিয়ে আলোচনা করছে বলে জানান পরিকল্পনা ও বাজেট মন্ত্রী ব্রুনো মোরেত্তি।",
-          "করটির নির্দিষ্ট নিয়মগুলো বিশেষ বিধানের মাধ্যমে প্রণয়ন করা হবে বলে একটি সরকারি বিবৃতিতে জানানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "The tax is one of several proposals in a fiscal reform package presented by President Luiz Inacio Lula da Silva's government.",
-          "Planning and Budget Minister Bruno Moretti said the European Union is currently debating the topic.",
-          "A government statement said the specific rules for this levy will be established through dedicated legislation."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ব্রাজিলে বড় প্রযুক্তি প্রতিষ্ঠানে নতুন কর",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-07T23:01:57.804529+00:00"
-      }
-    },
-    {
-      "story_id": "2ea52403-d3a4-5664-a7bb-3a3738bc3e25",
-      "primary_category": "tech_innovation",
-      "interest_categories": [
-        "tech_innovation",
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Nvidia",
-        "#JensenHuang",
-        "#AliceHuang"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-07T21:16:30+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.26,
-      "sources": [
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "snippet": "Nvidia shares fall further as Huang's affair delays financial filing"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
-          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-          "snippet": "Nvidia investor sues board for damage caused by rehiring Huang"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "প্রধান নির্বাহী জেনসেন হুয়াংয়ের কেলেঙ্কারিতে এনভিডার শেয়ারের পতন",
-        "title_en": "Nvidia shares fall further as Huang affair delays financial filing",
-        "summary_bn": "প্রধান নির্বাহী জেনসেন হুয়াংয়ের কেলেঙ্কারির জেরে কোয়ার্টারলি আর্থিক প্রতিবেদন প্রকাশে দেরি হওয়ায় এনভিডার শেয়ারের দর পতন ঘটেছে।",
-        "summary_en": "Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following the scandal surrounding chief executive Jensen Huang.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation",
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-07T21:16:30+00:00",
-        "lead_bn": "প্রধান নির্বাহী জেনসেন হুয়াংয়ের কেলেঙ্কারির জেরে কোয়ার্টারলি আর্থিক প্রতিবেদন প্রকাশে দেরি হওয়ায় এনভিডার শেয়ারের দর পতন ঘটেছে।",
-        "lead_en": "Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following the scandal surrounding chief executive Jensen Huang.",
-        "bullets_bn": [
-          "আভ্যন্তরীণ নিয়ন্ত্রণে বস্তুগত দুর্বলতার কারণে ১০-কিউ প্রতিবেদন দাখিল করা সম্ভব হয়নি বলে এসইসি নোটিশে জানিয়েছে এনভিডা।",
-          "জেনসেন হুয়াংয়ের পরকীয়া এবং অন্যান্য নীতি লঙ্ঘনের সঙ্গে দুর্বলতাগুলোর সম্পর্ক রয়েছে বলে জানিয়েছে চিপ প্রস্তুতকারক প্রতিষ্ঠানটি।",
-          "হুয়াংয়ের আচরণ ও চিপ চীন পাচারের বিষয়ে কংগ্রেসম্যানদের করা কঠিন প্রশ্নের মুখোমুখি হতে হয়েছে।"
-        ],
-        "bullets_en": [
-          "Nvidia said its quarterly 10-Q report could not be filed due to material weaknesses found in its internal controls over financial reporting.",
-          "The chipmaker said those weaknesses related to Huang affair and other policy violations.",
-          "Huang faced hours of bruising questions from congressional committees over his affair and what he knew about Nvidia chips being smuggled into China."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "চিপ প্রস্তুতকারক প্রতিষ্ঠান এনভিডার প্রধান নির্বাহী জেনসেন হুয়াংয়ের সঙ্গে অ্যালিস হুয়াং এবং কোম্পানির এক সিনিয়র সদস্যের সম্পর্ক নিয়ে বিতর্ক তৈরি হয়। এসইসি নোটিশে অভ্যন্তরীণ নিয়ন্ত্রণে ত্রুটির কথা বলা হয় এবং তাইওয়ানে নিয়ন্ত্রিত পণ্যের চালান মার্কিন প্রবিধান অনুযায়ী পুনর্বিবেচনা করা হচ্ছে। এর জেরে এনভিডা বিনিয়োগকারী বোর্ডের বিরুদ্ধে মামলা করেছেন এবং হুয়াংয়ের বিশ্বস্ততা লঙ্ঘনের অভিযোগ উঠেছে।",
-        "details_en": "Nvidia chief executive Jensen Huang faced congressional questioning over his affair with Alice Huang, a former executive at Megaspeed, and a senior member of Nvidia team. Nvidia delayed its financial filing due to material weaknesses in internal controls and re-evaluated controlled product shipments in Taiwan. An Nvidia investor sued the board for damage caused by rehiring Huang and alleged breach of fiduciary duties.",
-        "hook_bn": "হুয়াংয়ের কেলেঙ্কারিতে এনভিডার শেয়ারের পতন",
-        "kicker_bn": "শেয়ার পতন",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-07T23:01:57.804529+00:00"
+        "checked_at": "2026-12-08T00:02:58.380858+00:00"
       }
     }
   ]
