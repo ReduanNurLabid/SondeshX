@@ -1,343 +1,123 @@
 {
-  "updated_at": "2026-12-08T14:00:52.449311",
+  "updated_at": "2026-12-08T15:00:53.028952",
   "total_stories": 6,
   "stories": [
     {
-      "story_id": "d58ddfb4-02b1-55a2-a1cd-3d95f43254d9",
+      "story_id": "824b9f3b-66f1-5d59-847a-07fe0f2352c7",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#FoodWaste",
-        "#BBS",
-        "#Bangladesh"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/08/bbs_report_food_waste.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-08T12:35:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.1739,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/each-person-wastes-8293kg-food-year-home-bbs-1627276",
-          "title": "Each person wastes 83kg of food at home annually, BBS survey finds",
-          "snippet": "Each person wastes 83kg of food at home annually, BBS survey finds"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/427024/bangladesh-food-waste-131kg-per-capita-annually",
-          "title": "Bangladesh wastes 131kg of food per capita annually",
-          "snippet": "Bangladesh wastes 131kg of food per capita annually"
-        },
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/households-bangladesh-waste-83kg-food-person-annually-bbs-4355756",
-          "title": "Households in Bangladesh waste 83kg of food per person annually: BBS",
-          "snippet": "Households in Bangladesh waste 83kg of food per person annually: BBS"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "দেশে বাড়িতে প্রতি বছর গড়ে ৮৩ কেজি খাবার অপচয় হয়",
-        "title_en": "Each person wastes 83kg of food at home annually, BBS survey finds",
-        "summary_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরোর প্রথম জাতীয় খাদ্য অপচয় সমীক্ষা অনুযায়ী, দেশের একজন গড় মানুষ প্রতি বছর বাড়িতে ৮২.৯৩ কেজি খাবার অপচয় করেন।",
-        "summary_en": "An average person in Bangladesh wastes 82.93kg of food at home every year, according to the Bangladesh Bureau of Statistics survey.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-08T12:35:00+00:00",
-        "lead_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরোর প্রথম জাতীয় খাদ্য অপচয় সমীক্ষা অনুযায়ী, দেশের একজন গড় মানুষ প্রতি বছর বাড়িতে ৮২.৯৩ কেজি খাবার অপচয় করেন।",
-        "lead_en": "An average person in Bangladesh wastes 82.93kg of food at home every year, according to the Bangladesh Bureau of Statistics survey.",
-        "bullets_bn": [
-          "সমীক্ষাটি গত ৮ ডিসেম্বর প্রকাশিত হয় এবং এতে দেখা যায় পরিবারগুলো মোট খাদ্য অপচয়ের বৃহত্তম অংশ বহন করে।",
-          "রেস্তোরাঁ ও অন্যান্য খাদ্য পরিষেবা প্রতিষ্ঠানে মাথাপিছু বার্ষিক খাদ্য অপচয় ২৭.২২ কেজি এবং খুচরা প্রতিষ্ঠানে ২০.৫৪ কেজি।",
-          "বাড়িতে অপচয় হওয়া খাবারের মধ্যে ৩০.৭০ কেজি রান্নার আগে এবং ৫২.২৩ কেজি রান্নার পরে অপচয় হয়।"
-        ],
-        "bullets_en": [
-          "The survey published on 8 December shows households account for the largest share of food waste.",
-          "Annual food waste per person stands at 27.22kg in food-service establishments and 20.54kg in retail outlets.",
-          "Of the food wasted at home, 30.70kg per person is discarded before cooking and 52.23kg after cooking."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "তিনটি খাত জুড়ে মাথাপিছু মোট ১৩০.৬৯ কেজি বার্ষিক খাদ্য অপচয়ের প্রায় ৬৩% আসে গৃহস্থালি থেকে। অতিরিক্ত খাবার প্রস্তুত করা এবং বড় পরিবেশন এই অপচয়ের প্রধান কারণ। রান্নার পরে চাল ও অন্যান্য শস্যজাত খাবার সবচেয়ে বেশি অপচয় হয়। পাইকারি ও খুচরা সরবরাহ শৃঙ্খলে পেঁয়াজের সর্বোচ্চ ২২.২৯% ক্ষতি হয়।",
-        "details_en": "Households account for nearly two-thirds of Bangladesh's annual food waste across the three sectors. Preparing too much food and oversized portions drive major waste. Rice and other grain-based dishes account for the highest post-cooking waste. Onions suffer the highest supply-chain losses at 22.29%.",
-        "hook_bn": "মাথাপিছু বার্ষিক খাদ্য অপচয় ১৩১ কেজি",
-        "kicker_bn": "নতুন সমীক্ষা",
-        "share_value": true,
-        "question_bn": "খাবারের অপচয় কমাতে পরিবারে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-08T14:03:16.153623+00:00"
-      }
-    },
-    {
-      "story_id": "e5ed3733-9f49-53a7-88fb-53a1feaa1460",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "governance_law"
+        "tech_innovation"
       ],
       "region": "national",
       "tags": [
         "#BangladeshBank",
-        "#BankLockers"
+        "#BankDeposits",
+        "#Economy"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/09/bangladesh_bank_1.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/08/bb_crore_account.jpeg",
       "image_caption": null,
-      "published_at": "2026-12-08T13:30:00+00:00",
+      "published_at": "2026-12-08T14:10:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7883,
+      "importance_score": 9.0,
+      "rank_score": 7.6988,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/banking/banks-cannot-keep-cash-dollars-firearms-lockers-bb-1627316",
-          "title": "Banks cannot keep cash, dollars, firearms in lockers: Bangladesh Bank",
-          "snippet": "Banks cannot keep cash, dollars, firearms in lockers: Bangladesh Bank"
+          "url": "https://www.tbsnews.net/economy/banking/bank-accounts-holding-over-tk1cr-rise-3918-three-months-1627421",
+          "title": "Bank accounts holding over Tk1cr rise by 3,918 in three months",
+          "snippet": "Bank accounts holding over Tk1cr rise by 3,918 in three months"
         },
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/bank/atuexwb4zh",
-          "title": "ব্যাংকের লকারে রাখা স্বর্ণালংকার নষ্ট হলে সঙ্গে সঙ্গে ক্ষতিপূরণ পাবেন গ্রাহকেরা",
-          "snippet": "ব্যাংকের লকারে রাখা স্বর্ণালংকার নষ্ট হলে সঙ্গে সঙ্গে ক্ষতিপূরণ পাবেন গ্রাহকেরা"
+          "name": "The Business Standard Economy",
+          "url": "https://www.tbsnews.net/economy/stocks/bsec-unfreezes-20-beximco-linked-bo-accounts-holding-over-tk200cr-1627326",
+          "title": "BSEC unfreezes 20 Beximco-linked BO accounts holding over Tk200cr",
+          "snippet": "BSEC unfreezes 20 Beximco-linked BO accounts holding over Tk200cr"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ব্যাংকের লকারে নগদ টাকা ও অস্ত্র রাখা নিষিদ্ধ করেছে বাংলাদেশ ব্যাংক।",
-        "title_en": "Bangladesh Bank bars cash and firearms in bank lockers.",
-        "summary_bn": "বাংলাদেশ ব্যাংক জানিয়েছে, ব্যাংক লকারে নগদ অর্থ, বৈদেশিক মুদ্রা, অস্ত্র ও বিস্ফোরক রাখা যাবে না।",
-        "summary_en": "Bangladesh Bank stated that cash, foreign currencies, firearms, and explosives cannot be kept in bank lockers.",
+        "title_bn": "কোটি টাকার ব্যাংক হিসাব বেড়েছে ৩,৯১৮টি",
+        "title_en": "Bank accounts holding over Tk1cr rise by 3,918",
+        "summary_bn": "বাংলাদেশ ব্যাংকের তথ্য অনুযায়ী, উচ্চ মূল্যস্ফীতি ও অর্থনৈতিক স্থবিরতার মধ্যেও সেপ্টেম্বর প্রান্তিকে এক কোটি টাকার বেশি জমা থাকা ব্যাংক হিসাবের সংখ্যা ৩,৯১৮টি বেড়েছে।",
+        "summary_en": "The number of bank accounts holding deposits of over Tk1 crore increased by 3,918 in the September quarter, according to Bangladesh Bank data.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business",
-          "governance_law"
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-08T13:30:00+00:00",
-        "lead_bn": "বাংলাদেশ ব্যাংক জানিয়েছে, ব্যাংক লকারে নগদ অর্থ, বৈদেশিক মুদ্রা, অস্ত্র ও বিস্ফোরক রাখা যাবে না।",
-        "lead_en": "Bangladesh Bank stated that cash, foreign currencies, firearms, and explosives cannot be kept in bank lockers.",
+        "published_at": "2026-12-08T14:10:00+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংকের তথ্য অনুযায়ী, উচ্চ মূল্যস্ফীতি ও অর্থনৈতিক স্থবিরতার মধ্যেও সেপ্টেম্বর প্রান্তিকে এক কোটি টাকার বেশি জমা থাকা ব্যাংক হিসাবের সংখ্যা ৩,৯১৮টি বেড়েছে।",
+        "lead_en": "The number of bank accounts holding deposits of over Tk1 crore increased by 3,918 in the September quarter, according to Bangladesh Bank data.",
         "bullets_bn": [
-          "স্বর্ণালংকার, জমির দলিল এবং গুরুত্বপূর্ণ মূল্যবান নথিপত্র লকারে রাখা যাবে।",
-          "কেন্দ্রীয় ব্যাংকের নির্দেশনা অনুযায়ী নতুন এই নীতিমালা কার্যকর হবে ২০২৭ সালের ১ জানুয়ারি।",
-          "নিষিদ্ধ কোনো বস্তু পাওয়া গেলে সংশ্লিষ্ট ব্যাংক আইনি ব্যবস্থা নিতে পারবে।"
+          "সেপ্টেম্বর শেষে এক কোটি টাকার বেশি জমা থাকা ব্যাংক হিসাবের সংখ্যা দাঁড়িয়েছে ১,৪৫,৪৮০টিতে।",
+          "এই হিসাবগুলোতে জমা অর্থের পরিমাণ ৮.৭৫ লাখ কোটি টাকা থেকে বেড়ে হয়েছে ৯.০৪ লাখ কোটি টাকা।",
+          "ব্যাংকাররা জানান, এই হিসাবগুলোর প্রায় ৩০ শতাংশ ব্যক্তির এবং বাকিগুলোর বেশিরভাগ প্রতিষ্ঠানের।"
         ],
         "bullets_en": [
-          "Gold ornaments, land deeds, and important valuable documents can be kept in lockers.",
-          "The new guidelines will come into effect on 1 January 2027, according to the central bank.",
-          "If any prohibited item is found, the concerned bank may take legal action."
+          "At the end of September, the number of such accounts stood at 1,45,480, up from 1,41,562 at the end of June.",
+          "Total deposits in these accounts increased from Tk8.75 lakh crore to Tk9.04 lakh crore in three months.",
+          "Bankers estimate around 30% of these accounts belong to individuals, while institutions hold the rest."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বাংলাদেশ ব্যাংক ৮ ডিসেম্বর জারি করা এক সার্কুলারে ব্যাংক লকার সেবার জন্য এই অভিন্ন নীতিমালা প্রকাশ করেছে। নীতিমালা অনুযায়ী, লকারের চাবি হারিয়ে গেলে গ্রাহককে থানায় সাধারণ ডায়েরি করতে হবে এবং ব্যাংকে আবেদন করতে হবে। ব্যাংকের নির্ধারিত কার্যদিবস ও অফিস সময়ের বাইরে লকার ব্যবহার করা যাবে না। যৌথ লকার থাকলে সকল গ্রাহককে চুক্তিতে স্বাক্ষর করতে হবে এবং তিনজনের বেশি যৌথ ধারক হলে লকার রুমে একসঙ্গে সর্বোচ্চ তিনজন প্রবেশ করতে পারবেন।",
-        "details_en": "Bangladesh Bank issued the uniform policy for bank locker services in a circular on 8 December. According to the guidelines, customers who lose their locker keys must file a general diary with the police and apply to the bank. Lockers cannot be accessed outside banks' working days and prescribed office hours. For jointly owned lockers, all customers must sign the agreement, and a maximum of three people from a joint holding of more than three will be allowed in the room at a time.",
-        "hook_bn": "ব্যাংকের লকারে নগদ টাকা ও অস্ত্র রাখা নিষিদ্ধ",
-        "kicker_bn": "নতুন নীতিমালা",
-        "share_value": true,
-        "question_bn": "আপনার কি ব্যাংকে লকার সুবিধা রয়েছে এবং নতুন এই নিয়ম আপনার জন্য কতটা গুরুত্বপূর্ণ?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-08T14:03:16.153623+00:00"
-      }
-    },
-    {
-      "story_id": "7eab7fff-d25f-504c-bf83-073979037be4",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#WorldBank",
-        "#CitizenID"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z292dCUyMGFwcHJvdmVzJTIwdW5pZmllZCUyMGNpdGl6ZW4lMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTY3Mzg1NTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-08T12:44:25+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3414,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/government-affairs/427019/govt-approves-tk9-193c-unified-citizen-id-project",
-          "title": "Govt approves Tk9,193C unified citizen ID project",
-          "snippet": "Govt approves Tk9,193C unified citizen ID project"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সরকার ৯,১৯৩ কোটি টাকার সমন্বিত নাগরিক আইডি প্রকল্প অনুমোদন করেছে।",
-        "title_en": "Govt approves Tk9,193C unified citizen ID project.",
-        "summary_bn": "বিশ্বব্যাংকের সহায়তায় জাতীয় পরিচয়পত্র, জন্ম নিবন্ধন এবং পাসপোর্ট ডেটাবেজ একত্র করার একটি উদ্যোগ অনুমোদিত হয়েছে।",
-        "summary_en": "A World Bank-backed initiative has been approved to integrate national ID, birth registration and passport databases.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-08T12:44:25+00:00",
-        "lead_bn": "বিশ্বব্যাংকের সহায়তায় জাতীয় পরিচয়পত্র, জন্ম নিবন্ধন এবং পাসপোর্ট ডেটাবেজ একত্র করার একটি উদ্যোগ অনুমোদিত হয়েছে।",
-        "lead_en": "A World Bank-backed initiative has been approved to integrate national ID, birth registration and passport databases.",
-        "bullets_bn": [
-          "সরকার ৯,১৯৩ কোটি টাকার সমন্বিত নাগরিক আইডি প্রকল্প অনুমোদন করেছে।",
-          "বিশ্বব্যাংক এই উদ্যোগে সহায়তা প্রদান করছে।",
-          "এই প্রকল্পটির মাধ্যমে জনসেবা উন্নত করা হবে।"
-        ],
-        "bullets_en": [
-          "The government approved the Tk9,193C unified citizen ID project.",
-          "The World Bank is backing the initiative.",
-          "The project will improve public services."
-        ],
-        "impact_bn": "নাগরিক আইডি, জন্ম নিবন্ধন এবং পাসপোর্ট ডেটাবেজ একত্র হওয়ায় সাধারণ মানুষের জনসেবা উন্নত হবে।",
-        "impact_en": "Integrating the NID, birth registration and passport databases will improve public services for citizens.",
-        "details_bn": "বিশ্বব্যাংকের সহায়তায় বাস্তবায়িত হতে যাওয়া এই উদ্যোগে জাতীয় পরিচয়পত্র, জন্ম নিবন্ধন এবং পাসপোর্ট ডেটাবেজ একত্র করা হবে, যার ফলে জনসেবা উন্নত হওয়ার কথা রয়েছে।",
-        "details_en": "The World Bank-backed initiative will integrate the NID, birth registration and passport databases in order to improve public services.",
-        "hook_bn": "অনুমোদিত হলো ৯,১৯৩ কোটি টাকার আইডি প্রকল্প",
-        "kicker_bn": "নতুন প্রকল্প",
-        "share_value": true,
-        "question_bn": "এই সমন্বিত নাগরিক আইডি প্রকল্পের মাধ্যমে জনসেবা কতটা সহজ হবে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-08T14:03:16.153623+00:00"
-      }
-    },
-    {
-      "story_id": "a3be04be-540e-5730-86bd-b47591312898",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#FirdausiQadri",
-        "#RotarySeedAward",
-        "#Bangladesh"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Rotary%20Seed%20Award%20.jpeg",
-      "image_caption": null,
-      "published_at": "2026-12-08T12:44:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3401,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/firdausi-qadri-wins-rotary-seed-award-2026-4355806",
-          "title": "Firdausi Qadri wins ‘Rotary SEED Award 2026’",
-          "snippet": "Firdausi Qadri wins ‘Rotary SEED Award 2026’"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/health/986095/%E0%A6%A1%E0%A6%BE%E0%A7%9F%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%85%E0%A6%AA%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9C%E0%A6%A8%E0%A6%BF%E0%A6%A4-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%8F%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%93",
-          "title": "ডায়রিয়া-অপুষ্টিজনিত শিশুমৃত্যু কমাতে ঢাকায় এশিয়া ও আফ্রিকার গবেষকেরা",
-          "snippet": "ডায়রিয়া-অপুষ্টিজনিত শিশুমৃত্যু কমাতে ঢাকায় এশিয়া ও আফ্রিকার গবেষকেরা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ফিরদৌসী কাদরী পেলেন রোটারি সিড অ্যাওয়ার্ড ২০২৬",
-        "title_en": "Firdausi Qadri wins Rotary SEED Award 2026",
-        "summary_bn": "সংক্রামক রোগ গবেষণায় অসামান্য অবদানের জন্য বিজ্ঞানী ফিরদৌসী কাদরীকে রোটারি সিড অ্যাওয়ার্ড ২০২৬ প্রদান করা হয়েছে।",
-        "summary_en": "Scientist Firdausi Qadri has won the Rotary SEED Award 2026 for her outstanding contributions to infectious disease research.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-08T12:44:00+00:00",
-        "lead_bn": "সংক্রামক রোগ গবেষণায় অসামান্য অবদানের জন্য বিজ্ঞানী ফিরদৌসী কাদরীকে রোটারি সিড অ্যাওয়ার্ড ২০২৬ প্রদান করা হয়েছে।",
-        "lead_en": "Scientist Firdausi Qadri has won the Rotary SEED Award 2026 for her outstanding contributions to infectious disease research.",
-        "bullets_bn": [
-          "জাতীয় অধ্যাপক এ কে আজাদ খান প্রধান অতিথি হিসেবে উপস্থিত থেকে বিজয়ী বিজ্ঞানীর হাতে এই পুরস্কার তুলে দেন।",
-          "এই পুরস্কারের আওতায় বিজয়ীকে ৩ লাখ টাকা নগদ অর্থ ও একটি সম্মাননাপত্র দেওয়া হয়।",
-          "ঢাকা শহরের একটি হোটেলে আয়োজিত অনুষ্ঠানে রোটারি ক্লাব অব মেট্রোপলিটন ঢাকা এই পুরস্কার প্রদান করে।"
-        ],
-        "bullets_en": [
-          "National Prof AK Azad Khan attended the ceremony as the chief guest and presented the award to the winner.",
-          "The award comprises a cash prize of Tk 3 lakh and a citation.",
-          "The Rotary Club of Metropolitan Dhaka conferred the award on Qadri at a city hotel during an installation ceremony."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "১৯৯৫ সালে প্রবর্তিত রোটারি সিড অ্যাওয়ার্ড বিজ্ঞান, শিক্ষা ও অর্থনৈতিক উন্নয়নে অসামান্য অবদান রাখা জীবিত বাংলাদেশি নাগরিকদের প্রতি বছর দেওয়া হয়। ফিরদৌসী কাদরী আইসিডিডিআর, বি-এর সংক্রামক রোগ বিভাগে ইমেরিটাস বিজ্ঞানী হিসেবে কর্মরত আছেন এবং আইডিইএসএইচআই পরিচালনা করেন।",
-        "details_en": "Introduced in 1995, the annual Rotary SEED Award honors living Bangladeshi citizens for contributions to science, education and economic development. Qadri serves as an emeritus scientist at icddr,b and leads ideSHi.",
-        "hook_bn": "ফিরদৌসী কাদরী পেলেন রোটারি সিড অ্যাওয়ার্ড",
-        "kicker_bn": null,
+        "details_bn": "বাংলাদেশ ব্যাংক জানিয়েছে, জুন শেষে এক কোটি টাকার বেশি জমার হিসাব ছিল ১,৪১৫৬২টি। তিন মাসে এসব হিসাবে প্রায় ২৯,০০০ কোটি টাকা যুক্ত হয়েছে। ব্যাংকগুলোর মতে, প্রাতিষ্ঠানিক হিসাব বেশি থাকায় এটিকে সরাসরি ধনী ব্যক্তির সংখ্যা বাড়ার প্রমাণ হিসেবে দেখা যাবে না। মেখনা ব্যাংকের একজন জ্যেষ্ঠ কর্মকর্তা জানান, দেশের অর্থনীতির আকারের তুলনায় অতি ধনী ব্যক্তিদের ব্যাংকে জমা রাখা অর্থের পরিমাণ খুবই কম।",
+        "details_en": "Bangladesh Bank data shows accounts holding more than Tk1 crore rose from 1,41,562 at the end of June to 1,45,480 at the end of September. Nearly Tk29,000 crore was added during this three-month period. Bankers cautioned that institutional accounts make up the larger share, meaning the rise does not directly evidence an increase in wealthy individuals. A Meghna Bank official noted that ultra-rich deposits are very small compared to Bangladesh's $475 billion economy.",
+        "hook_bn": "কোটি টাকার ব্যাংক হিসাব বাড়ল ৩৯১৮টি",
+        "kicker_bn": "ব্যাংক তথ্য",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "দেশের অর্থনীতিতে এই বিপুল পরিমাণ আমানতের প্রবৃদ্ধি নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 5.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-08T14:03:16.153623+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-08T15:03:52.825242+00:00"
       }
     },
     {
-      "story_id": "20c2299d-ea70-50a6-b9fb-2e9376fe58e6",
+      "story_id": "5f964d3e-0840-54d1-8be2-b92ed0b00622",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
         "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Nepal",
-        "#Bangladesh",
-        "#Immigration"
+        "#IndiaBangladeshBorder",
+        "#DroneIncursion",
+        "#RandhirJaiswal"
       ],
-      "image_url": "https://images.unsplash.com/photo-1772375970029-fcf138db927a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmVwYWwlMjBwb2xpY2UlMjBhcnJlc3QlMjBiYW5nbGFkZXNoaXMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NjczODU2NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1607867992871-34951585c280?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aW5kaWElMjBkZW5pZXMlMjBkcm9uZSUyMGZsaWdodHMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5Njc0MjIwN3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-08T12:45:01+00:00",
+      "published_at": "2026-12-08T13:48:28+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3218,
+      "importance_score": 7.2,
+      "rank_score": 4.8262,
       "sources": [
         {
           "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427020/nepal-police-arrest-39-bangladeshis-over-illegal",
-          "title": "Nepal police arrest 39 Bangladeshis over illegal stay",
-          "snippet": "Nepal police arrest 39 Bangladeshis over illegal stay"
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427025/india-denies-drone-flights-along-bangladesh-border",
+          "title": "India denies drone flights along Bangladesh border",
+          "snippet": "India denies drone flights along Bangladesh border"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/hasina-key-factor-in-tensions-over-ganges-water-treaty-with-india-bangladesh/article71791848.ece",
+          "title": "Hasina ‘key factor’ in tensions over Ganges water treaty with India: Bangladesh",
+          "snippet": "Hasina ‘key factor’ in tensions over Ganges water treaty with India: Bangladesh"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/india-denies-drone-intrusion-points-to-migratory-birds",
+          "title": "India denies drone intrusion, points to migratory birds",
+          "snippet": "India denies drone intrusion, points to migratory birds"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নেপালে অবৈধ অবস্থানের দায়ে ৩৯ বাংলাদেশি গ্রেপ্তার",
-        "title_en": "Nepal police arrest 39 Bangladeshis over illegal stay",
-        "summary_bn": "অবৈধভাবে অবস্থানের অভিযোগে নেপালে ৩৯ জন বাংলাদেশিকে গ্রেপ্তার করেছে সে দেশের পুলিশ।",
-        "summary_en": "Police in Nepal arrested 39 Bangladeshis over allegations of illegal stay.",
+        "title_bn": "বাংলাদেশ সীমান্তে ড্রোন ওড়ানোর অভিযোগ প্রত্যাখ্যান করেছে ভারত",
+        "title_en": "India denies drone flights along Bangladesh border following Dhaka probe request",
+        "summary_bn": "আকাশসীমা লঙ্ঘনের তদন্তে ঢাকা আহ্বান জানানোর পর বাংলাদেশ সীমান্তে ড্রোন ওড়ানোর খবর প্রত্যাখ্যান করেছে ভারত।",
+        "summary_en": "India denied operating drones along the Bangladesh border after Dhaka asked New Delhi to investigate reported airspace incursions.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -345,119 +125,292 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-08T12:45:01+00:00",
-        "lead_bn": "অবৈধভাবে অবস্থানের অভিযোগে নেপালে ৩৯ জন বাংলাদেশিকে গ্রেপ্তার করেছে সে দেশের পুলিশ।",
-        "lead_en": "Police in Nepal arrested 39 Bangladeshis over allegations of illegal stay.",
+        "published_at": "2026-12-08T13:48:28+00:00",
+        "lead_bn": "আকাশসীমা লঙ্ঘনের তদন্তে ঢাকা আহ্বান জানানোর পর বাংলাদেশ সীমান্তে ড্রোন ওড়ানোর খবর প্রত্যাখ্যান করেছে ভারত।",
+        "lead_en": "India denied operating drones along the Bangladesh border after Dhaka asked New Delhi to investigate reported airspace incursions.",
         "bullets_bn": [
-          "গ্রেপ্তারকৃতরা সবাই বাংলাদেশি নাগরিক বলে পুলিশ জানিয়েছে।",
-          "অবৈধভাবে অবস্থানের অভিযোগে তাদের আটক করা হয়।",
-          "আইনানুগ ব্যবস্থা ও অধিকতর তদন্তের জন্য তাদের নেপালের ইমিগ্রেশন বিভাগে হস্তান্তর করা হয়েছে।"
+          "ভারতীয় পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রনধীর জয়সওয়াল বলেন, ভারতীয় বিমানবাহিনী বা সেনাবাহিনী সীমান্তে কোনো ইউএভি বা ড্রোন পরিচালনা করেনি।",
+          "হুমায়ুন জানান, ড্রোন অনুপ্রবেশের ঘটনার তদন্ত চায় ঢাকা, অন্যদিকে ভারত নির্দেশ করেছে পরিযায়ী পাখির দিকে।",
+          "নয়াদিল্লি জানিয়েছে, কোনো ভারতীয় ড্রোন বাংলাদেশের আকাশসীমা লঙ্ঘন করেনি।"
         ],
         "bullets_en": [
-          "The detainees are all Bangladeshi citizens, police said.",
-          "They were detained over allegations of illegal stay.",
-          "They were handed over to Nepal's Department of Immigration for further investigation and legal action."
+          "Indian MEA spokesperson Randhir Jaiswal said neither the Indian Air Force nor Army operated any UAV along the border.",
+          "Dhaka requested Delhi to probe reported drone incursions, according to Humaiun, while India pointed to migratory birds instead.",
+          "New Delhi stated that no Indian drone violated Bangladesh airspace along the border between the two countries."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এদিকে, ভারতের সঙ্গে গঙ্গার পানি বণ্টন চুক্তি নিয়ে উত্তেজনার প্রধান কারণ হিসেবে শেখ হাসিনাকে চিহ্নিত করেছে বাংলাদেশ। ১৯৯৬ সালের ডিসেম্বরে শেখ হাসিনার প্রথম প্রধানমন্ত্রীত্বকালে স্বাক্ষরিত ৩০ বছর মেয়াদী চুক্তিটি দুই দেশের মধ্যে গঙ্গার পানি বণ্টনের রূপরেখা নির্ধারণ করে।",
+        "details_en": "Separately, Bangladesh stated Sheikh Hasina is a key factor in tensions over the Ganges water treaty. The 30-year pact signed in December 1996 during Sheikh Hasina's first tenure as Prime Minister provides a framework for sharing the river's waters between India and Bangladesh.",
+        "hook_bn": "সীমান্তে ড্রোন ওড়ানোর দাবি প্রত্যাখ্যান ভারতের",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "সীমান্ত সুরক্ষা ও বাংলাদেশ-ভারত কূটনৈতিক সম্পর্ক নিয়ে আপনার মতামত কী?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T15:03:52.825242+00:00"
+      }
+    },
+    {
+      "story_id": "749e246a-c890-598b-a269-0cdc11a091ec",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#SalahuddinAhmed",
+        "#MayerDaak",
+        "#BangladeshGovernment",
+        "#HumanRights"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/08/948554396_1846296246646693_8615630309477024347_n.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-08T14:45:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.6,
+      "rank_score": 4.2821,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/constitutional-amendments-planned-prevent-authoritarian-rule-salahuddin-1627471",
+          "title": "Constitutional amendments planned to prevent authoritarian rule: Home minister",
+          "snippet": "Constitutional amendments planned to prevent authoritarian rule: Home minister"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "স্বৈরশাসন রোধে সাংবিধানিক সংশোধন আনবে সরকার",
+        "title_en": "Constitutional amendments planned to prevent authoritarian rule",
+        "summary_bn": "ফ্যাসিবাদ ও একদলীয় শাসন রোধে স্থায়ী আইনি সুরক্ষা এবং সাংবিধানিক সংশোধনী আনার ঘোষণা দিয়েছেন স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ।",
+        "summary_en": "Home Minister Salahuddin Ahmed has announced plans for permanent legal safeguards and constitutional amendments to prevent fascism and one-party rule.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T14:45:00+00:00",
+        "lead_bn": "ফ্যাসিবাদ ও একদলীয় শাসন রোধে স্থায়ী আইনি সুরক্ষা এবং সাংবিধানিক সংশোধনী আনার ঘোষণা দিয়েছেন স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ।",
+        "lead_en": "Home Minister Salahuddin Ahmed has announced plans for permanent legal safeguards and constitutional amendments to prevent fascism and one-party rule.",
+        "bullets_bn": [
+          "অনুষ্ঠানে জানানো হয়, ২০০৯ থেকে ২০২৪ সালের মধ্যে ৭০৯ জন গুমের শিকার হয়েছেন যাদের মধ্যে ১৫৫ জন ফেরেননি।",
+          "গুম কমিশনের প্রায় ১,৮০০ অভিযোগের মধ্যে ৩০০টিরও বেশি পুরোপুরি তদন্ত বা যাচাই করা হয়নি বলে জানানো হয়।",
+          "সরকার গুম কমিশনের প্রতিবেদন এবং ২০০৯-২০২৩ সালের অর্থনৈতিক শ্বেতপত্র বাংলা ও ইংরেজিতে প্রকাশের পরিকল্পনা করেছে।"
+        ],
+        "bullets_en": [
+          "The event was informed that 709 people faced enforced disappearance between 2009 and 2024, with 155 yet to return.",
+          "The Commission of Inquiry on Enforced Disappearances received around 1,800 complaints, with over 300 potentially unverified.",
+          "The government plans to publish the disappearance commission report and the 2009-2023 economic white paper in Bangla and English."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "৮ ডিসেম্বর ২০২৬ তারিখে ঢাকার মানিক মিয়া এভিউতে মানবাধিকার দিবস উপলক্ষে মায়ের ডাক ফাউন্ডেশন আয়োজিত মানবাধিকার অনুষ্ঠানে এই তথ্য জানানো হয়। অনুষ্ঠানে জানানো হয়, এই সময়ে ৩,০০০ এর বেশি মানুষ বিচারবহির্ভূত হত্যা এবং প্রায় ৭,১৮৮টি হেফাজতে মৃত্যু ও রাজনৈতিক নির্যাতনের ঘটনা রেকর্ড করা হয়েছে। গুমের শিকার ব্যক্তিদের একজন সালাহউদ্দিন আহমেদ বলেন, জুলাই অভ্যুত্থানের পর দেশের মানুষ সিদ্ধান্ত নিয়েছে যে শেখ হাসিনা ও আওয়ামী লীগের রাজনীতি আর থাকবে না।",
+        "details_en": "The information was shared on 8 December 2026 at a human rights event organized by Mayer Daak Foundation on Manik Mia Avenue in Dhaka to mark International Human Rights Day. The event noted that over 3,000 people were victims of extrajudicial killings and nearly 7,188 cases of custodial deaths and political persecution were recorded during the period. Salahuddin Ahmed, himself a victim of disappearance, stated that after the July uprising, the people decided there would be no politics of Sheikh Hasina and the Awami League.",
+        "hook_bn": "ফ্যাসিবাদ ঠেকাতে সাংবিধানিক সংশোধন আনবে সরকার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "গুম ও বিচারবহির্ভূত হত্যার বিচার নিশ্চিত করতে সরকারের এই পদক্ষেপে আপনার মতামত কী?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T15:03:52.825242+00:00"
+      }
+    },
+    {
+      "story_id": "35b7e265-37cf-5ec6-9715-8824b97dd7e4",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-08%2F6qe96gte%2FHighcourt.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-08T14:22:54+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.6,
+      "rank_score": 4.192,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/4g085ams9u",
+          "title": "সুপ্রিম কোর্টের ফুল কোর্ট সভা আগামীকাল, আলোচ্যসূচিতে বিচারকদের পদোন্নতি",
+          "snippet": "সুপ্রিম কোর্টের ফুল কোর্ট সভা আগামীকাল, আলোচ্যসূচিতে বিচারকদের পদোন্নতি"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সুপ্রিমের ফুল কোর্ট সভা",
+        "title_en": "Supreme Court full court meeting on Wednesday evening",
+        "summary_bn": "সুপ্রিম কোর্টের উভয় বিভাগের বিচারপতিদের অংশগ্রহণে ফুল কোর্ট সভা অনুষ্ঠিত হবে।",
+        "summary_en": "A full court meeting with judges from both divisions of the Supreme Court will be held on Wednesday evening.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T14:22:54+00:00",
+        "lead_bn": "সুপ্রিম কোর্টের উভয় বিভাগের বিচারপতিদের অংশগ্রহণে ফুল কোর্ট সভা অনুষ্ঠিত হবে।",
+        "lead_en": "A full court meeting with judges from both divisions of the Supreme Court will be held on Wednesday evening.",
+        "bullets_bn": [
+          "নথি অনুযায়ী, সুপ্রিম কোর্টের প্রশাসন ভবন-৪-এর দ্বিতীয় তলার কনফারেন্স রুমে সভাটি অনুষ্ঠিত হবে।",
+          "হাইকোর্ট বিভাগের ভারপ্রাপ্ত ডেপুটি রেজিস্ট্রার (প্রশাসন ও বিচার) খোকন হোসেন ওই নথিতে সই করেছেন।",
+          "সভা শুরুর সময় নির্ধারণ করা হয়েছে সন্ধ্যা পৌনে ছয়টায়।"
+        ],
+        "bullets_en": [
+          "According to the document, the meeting will be held in the conference room on the second floor of Supreme Court Administration Building-4.",
+          "Khokon Hossain, acting deputy registrar (administration and judicial) of the High Court Division, signed the document.",
+          "The start time for the meeting has been set at 5:45 pm."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সুপ্রিম কোর্ট প্রশাসনের একাধিক সূত্র জানিয়েছে, অধস্তন আদালতের শতাধিক বিচারকের পদোন্নতির প্যানেলভুক্তি, অধস্তন আদালতের একাধিক বিচারকের বিরুদ্ধে বিভাগীয় মামলা এবং সুপ্রিম কোর্টের আগামী বছরের বা ২০২৭ সালের বর্ষপঞ্জির বিষয়টি ফুল কোর্ট সভার আলোচ্যসূচিতে রয়েছে।",
+        "details_en": "According to multiple sources from the Supreme Court administration, the agenda of the full court meeting includes panel inclusion for the promotion of over a hundred subordinate court judges, departmental cases against multiple subordinate court judges, and the Supreme Court calendar for the coming year, 2027.",
+        "hook_bn": "সুপ্রিম কোর্টের ফুল কোর্ট সভা",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T15:03:52.825242+00:00"
+      }
+    },
+    {
+      "story_id": "051ab0e0-dca4-5a23-ab16-836f9c8337f3",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Iran",
+        "#AbbasAraghchi",
+        "#NuclearProgramme"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
+      "image_caption": null,
+      "published_at": "2026-12-08T14:33:38+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 1.7,
+      "rank_score": 0.281,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+          "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+          "snippet": "Iran reaffirms nuclear red lines amid calls for diplomacy"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইরান তার পরমাণু কর্মসূচি পুনর্নিশ্চিত করেছে এবং কূটনীতির আহ্বান জানিয়েছে।",
+        "title_en": "Iran reaffirms nuclear red lines amid calls for diplomacy.",
+        "summary_bn": "ইরানি কর্মকর্তারা দেশটির পরমাণু কর্মসূচি সম্পর্কিত লাল রেখাগুলো পুনর্ব্যক্ত করেছেন এবং শান্তির জন্য ইউরেনিয়াম সমৃদ্ধ করার অধিকার ত্যাগ না করার কথা জানিয়েছেন।",
+        "summary_en": "Iranian officials have reiterated the country's red lines about its nuclear programme, insisting Tehran will not surrender its right to enrich uranium.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T14:33:38+00:00",
+        "lead_bn": "ইরানি কর্মকর্তারা দেশটির পরমাণু কর্মসূচি সম্পর্কিত লাল রেখাগুলো পুনর্ব্যক্ত করেছেন এবং শান্তির জন্য ইউরেনিয়াম সমৃদ্ধ করার অধিকার ত্যাগ না করার কথা জানিয়েছেন।",
+        "lead_en": "Iranian officials have reiterated the country's red lines about its nuclear programme, insisting Tehran will not surrender its right to enrich uranium.",
+        "bullets_bn": [
+          "পররাষ্ট্রমন্ত্রী আব্বাস আরাগচি মার্কিন সাংবাদিক টাকার কার্লসনকে বলেন যে একটি কূটনৈতিক চুক্তির মাধ্যমে বেসামরিক পরমাণু কর্মসূচি নিশ্চিত করা সম্ভব।",
+          "আরাগচি জানান যে যুদ্ধ নয় বরং কূটনীতিই তাদের পছন্দ।",
+          "তেহরান পরমাণু অস্ত্র অসংরক্ষণ চুক্তি থেকে সরে আসার কথা বিবেচনা করছে না।"
+        ],
+        "bullets_en": [
+          "Foreign Minister Abbas Araghchi told US journalist Tucker Carlson that a diplomatic agreement guaranteeing the civilian nature of the programme is achievable.",
+          "Araghchi stated that Tehran does not want war and prefers diplomacy.",
+          "Tehran is not considering withdrawing from the Treaty on the Non-Proliferation of Nuclear Weapons."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মার্কিন-ইসরায়েলি হামলায় সর্বোচ্চ নেতা আলি খামেনির নিহত হওয়ার পর পরমাণু অস্ত্র তৈরির নিষেধাজ্ঞা সম্পর্কিত ফতোয়াটি আর কার্যকর নেই বলে আরাগচি উল্লেখ করেন। তবে বিশ্লেষকরা বলছেন যে তেহরানের এই বক্তব্য তাদের পুরনো বেসামরিক পরমাণু কর্মসূচি চালিয়ে যাওয়ার নীতিকেই মূলত পুনর্ব্যক্ত করে।",
+        "details_en": "Araghchi defended Iran's capabilities, telling a US journalist that there was no longer a fatwa prohibiting nuclear weapons following the US-Israeli assassination of Supreme Leader Ali Khamenei. Analysts say the latest remarks largely reaffirm its longstanding policy of pursuing a civilian programme rather than a shift in negotiating position.",
+        "hook_bn": "আমরা যুদ্ধ চাই না, আমাদের পছন্দ কূটনীতি",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T15:03:52.825242+00:00"
+      }
+    },
+    {
+      "story_id": "4adcbe8e-000e-5154-94bc-30baddddb554",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#AndyBurnham",
+        "#SamAltman",
+        "#OpenAI",
+        "#ArtificialIntelligence"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/w97shs/article71792098.ece/alternates/LANDSCAPE_1200/2026-12-07T125828Z_812200085_RC203PASHOHO_RTRMADP_3_UKRAINE-CRISIS-BRITAIN.JPG",
+      "image_caption": null,
+      "published_at": "2026-12-08T14:15:54+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 1.7,
+      "rank_score": 0.2763,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/uk-pm-andy-burnham-openai-ceo-sam-altman-meeting/article71792066.ece",
+          "title": "U.K. PM Burnham and OpenAI’s Altman discuss international AI safeguards",
+          "snippet": "U.K. PM Burnham and OpenAI’s Altman discuss international AI safeguards"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম ও ওপেনএআই প্রধান স্যাম অল্টম্যানের এআই নিরাপত্তা নিয়ে আলোচনা",
+        "title_en": "UK PM Burnham and OpenAI CEO Altman discuss AI safeguards",
+        "summary_bn": "যুক্তরাজ্যের প্রধানমন্ত্রী অ্যান্ডি বার্নহাম ওপেনএআই প্রধান স্যাম অল্টম্যানের সঙ্গে কৃত্রিম বুদ্ধিমত্তার ঝুঁকি সামলাতে আন্তর্জাতিক চুক্তির প্রয়োজনীয়তা নিয়ে কথা বলেছেন।",
+        "summary_en": "UK Prime Minister Andy Burnham spoke to OpenAI CEO Sam Altman about the need for international agreement on AI safeguards.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T14:15:54+00:00",
+        "lead_bn": "যুক্তরাজ্যের প্রধানমন্ত্রী অ্যান্ডি বার্নহাম ওপেনএআই প্রধান স্যাম অল্টম্যানের সঙ্গে কৃত্রিম বুদ্ধিমত্তার ঝুঁকি সামলাতে আন্তর্জাতিক চুক্তির প্রয়োজনীয়তা নিয়ে কথা বলেছেন।",
+        "lead_en": "UK Prime Minister Andy Burnham spoke to OpenAI CEO Sam Altman about the need for international agreement on AI safeguards.",
+        "bullets_bn": [
+          "উভয় পক্ষ এআই-এর ঝুঁকি মোকাবিলায় এবং এর বিপুল সম্ভাবনা কাজে লাগাতে ঘনিষ্ঠ সমন্বয়ের বিষয়ে একমত হয়েছে।",
+          "ওপেনএআই জানিয়েছে, অল্টম্যান বলেছেন যে নিরাপত্তা সর্বদা এআই উন্নয়নের গতি নির্ধারণ করবে এবং মানুষের নিয়ন্ত্রণ থাকতে হবে।",
+          "অল্টম্যান এআই নিরাপত্তায় ব্রিটিশ প্রধানমন্ত্রীর নেতৃত্বের প্রশংসা করেছেন এবং আগামী বছরের জি২০ presid-এর জন্য সমর্থন জানিয়েছেন।"
+        ],
+        "bullets_en": [
+          "They agreed on the importance of close alignment to manage risks while unlocking growth and public services.",
+          "OpenAI said Altman reiterated that safety should set the pace of AI development and humans must remain in control.",
+          "Altman welcomed Burnham's leadership on AI safety and offered support for Britain's G20 presidency next year."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "নেপালে অবৈধভাবে অবস্থান করায় ৩৯ বাংলাদেশি গ্রেপ্তার",
-        "kicker_bn": null,
+        "hook_bn": "নিরাপত্তাই নির্ধারণ করবে কৃত্রিম বুদ্ধিমত্তার গতি",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-08T14:03:16.153623+00:00"
-      }
-    },
-    {
-      "story_id": "c8761b58-7e96-5ba3-a5c0-208d632de944",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#MirzaFakhrulIslamAlamgir",
-        "#AntiCorruptionDay",
-        "#TransparencyInternationalBangladesh"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/03/screenshot_2026-12-03_153857.png",
-      "image_caption": null,
-      "published_at": "2026-12-08T12:45:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.8093,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/president-waging-broader-social-movement-against-graft-1627271",
-          "title": "President for waging broader social movement against graft",
-          "snippet": "President for waging broader social movement against graft"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/event/427026/tib-honours-winners-of-21st-anti-corruption",
-          "title": "TIB honours winners of 21st anti-corruption cartoon contest",
-          "snippet": "TIB honours winners of 21st anti-corruption cartoon contest"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/503956",
-          "title": "রাজনীতিতে স্বচ্ছতা না থাকলে দুর্নীতি কমবে না : টিআইবি",
-          "snippet": "রাজনীতিতে স্বচ্ছতা না থাকলে দুর্নীতি কমবে না : টিআইবি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "দুনীতির বিরুদ্ধে বৃহত্তর সামাজিক আন্দোলন গড়ে তোলার আহ্বান রাষ্ট্রপতির",
-        "title_en": "President calls for building broader social movement against corruption",
-        "summary_bn": "আন্তর্জাতিক দুর্নীতিবিরোধী দিবস উপলক্ষে পাঠানো এক বাণীতে রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর দুর্নীতিকে সামাজিকভাবে অগ্রহণযোগ্য করে তুলতে সুশীল সমাজকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন।",
-        "summary_en": "President Mirza Fakhrul Islam Alamgir has called on civil society to unite to make graft socially unacceptable in a message for International Anti-Corruption Day.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-08T12:45:00+00:00",
-        "lead_bn": "আন্তর্জাতিক দুর্নীতিবিরোধী দিবস উপলক্ষে পাঠানো এক বাণীতে রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর দুর্নীতিকে সামাজিকভাবে অগ্রহণযোগ্য করে তুলতে সুশীল সমাজকে ঐক্যবদ্ধ হওয়ার আহ্বান জানিয়েছেন।",
-        "lead_en": "President Mirza Fakhrul Islam Alamgir has called on civil society to unite to make graft socially unacceptable in a message for International Anti-Corruption Day.",
-        "bullets_bn": [
-          "রাষ্ট্রপতি বলেন, বাংলাদেশর মতো উন্নয়নশীল দেশের অগ্রগতির সবচেয়ে বড় বাধা হলো দুর্নীতি।",
-          "তিনি উল্লেখ করেন, দুর্নীতি ও অপরাধ একে অপরের সঙ্গে জড়িত এবং এটি অর্থ পাচার ও মানবপাচারের মতো অপরাধ বাড়ায়।",
-          "টিআইবি একুশতম দুর্নীতিবিরোধী কার্টুন প্রতিযোগিতার বিজয়ীদের সম্মানিত করেছে এবং এ নিয়ে একটি প্রদর্শনী চলছে।"
-        ],
-        "bullets_en": [
-          "The president stated that corruption is the single greatest obstacle to progress in developing countries like Bangladesh.",
-          "He noted that corruption and crime are interlinked, fueling offenses like money laundering and human trafficking.",
-          "TIB has honoured winners of the 21st anti-corruption cartoon contest and launched an exhibition."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আগামী ৯ ডিসেম্বর আন্তর্জাতিক দুর্নীতিবিরোধী দিবস ২০২৫ পালিত হবে এবং এই উপলক্ষ্যে ৮ ডিসেম্বর এই বার্তা দেওয়া হয়। এবারের দিবসের প্রতিপাদ্য হলো দুর্নীতি ও অপরাধের মধ্যকার সংযোগ চিহ্নিত করা। এছাড়া টিআইবি রাজনীতিতে স্বচ্ছতার ওপর গুরুত্ব দিয়ে ৬২টি কার্টুন নিয়ে একটি প্রদর্শনী আয়োজন করেছে।",
-        "details_en": "International Anti-Corruption Day is observed on 9 December, with the message issued on 8 December. This year's theme focuses on connecting the links between corruption and crime. Additionally, TIB organized an exhibition featuring 62 cartoons highlighting corruption.",
-        "hook_bn": "দুর্নীতি দেশের অগ্রগতির সবচেয়ে বড় বাধা",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": "দুর্নীতি রোধে সামাজিক আন্দোলন কতটা কার্যকর ভূমিকা রাখতে পারে বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-08T14:03:16.153623+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-08T15:03:52.825242+00:00"
       }
     }
   ]
