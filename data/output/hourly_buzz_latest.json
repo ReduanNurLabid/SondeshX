@@ -1,9 +1,102 @@
 {
-  "updated_at": "2026-12-08T16:00:47.354429",
-  "total_stories": 5,
+  "updated_at": "2026-12-08T17:00:43.570668",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "ee795077-9100-52ed-856e-09f137528b4a",
+      "story_id": "740b15ab-2578-512e-897b-c9a30b942bcb",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business",
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Mpox",
+        "#IEDCR",
+        "#SaudiArabia"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/08/18/mpox.png",
+      "image_caption": null,
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.75,
+      "rank_score": 5.6567,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/health/bangladesh-records-2nd-mpox-case-another-saudi-returnee-tests-positive-1627596",
+          "title": "Bangladesh records 2nd mpox case as another Saudi returnee tests positive",
+          "snippet": "Bangladesh records 2nd mpox case as another Saudi returnee tests positive"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/q37c983zaj",
+          "title": "দেশে আরও একজনের এমপক্স শনাক্ত, হাসপাতালে ভর্তি",
+          "snippet": "দেশে আরও একজনের এমপক্স শনাক্ত, হাসপাতালে ভর্তি"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825318/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B8-%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4",
+          "title": "দেশে আরও একজনের এমপক্স শনাক্ত",
+          "snippet": "দেশে আরও একজনের এমপক্স শনাক্ত"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/health/504012",
+          "title": "সৌদিফেরত আরেক বাংলাদেশির শরীরে এমপক্স শনাক্ত, হাসপাতালে ভর্তি",
+          "snippet": "সৌদিফেরত আরেক বাংলাদেশির শরীরে এমপক্স শনাক্ত, হাসপাতালে ভর্তি"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সৌদিফেরত এক ব্যক্তির শরীরে দেশের দ্বিতীয় এমপক্স রোগী শনাক্ত হয়েছে।",
+        "title_en": "Bangladesh records second mpox case in a man returning from Saudi Arabia.",
+        "summary_bn": "সৌদি আরব থেকে ফেরা এক ব্যক্তির শরীরে বাংলাদেশের দ্বিতীয় এমপক্স শনাক্ত হয়েছে এবং তাকে মহাখালীর সংক্রামক ব্যাধি হাসপাতালে রাখা হয়েছে।",
+        "summary_en": "Bangladesh has detected its second mpox case in a man who returned from Saudi Arabia, and he is kept at the Infectious Diseases Hospital.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business",
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T16:00:00+00:00",
+        "lead_bn": "সৌদি আরব থেকে ফেরা এক ব্যক্তির শরীরে বাংলাদেশের দ্বিতীয় এমপক্স শনাক্ত হয়েছে এবং তাকে মহাখালীর সংক্রামক ব্যাধি হাসপাতালে রাখা হয়েছে।",
+        "lead_en": "Bangladesh has detected its second mpox case in a man who returned from Saudi Arabia, and he is kept at the Infectious Diseases Hospital.",
+        "bullets_bn": [
+          "আক্রান্ত ব্যক্তি ৬ ডিসেম্বর জেদ্দা থেকে দেশে ফেরেন এবং ৭ ডিসেম্বর ধানমন্ডির ইবনে সিনা হাসপাতালে চিকিৎসা নিতে যান।",
+          "আইইডিসিআরের পরিচালক পরীক্ষার পর ফলাফল পজিটিভ বলে নিশ্চিত করেছেন বলে জানিয়েছেন হাসপাতালের সুপারিনটেনডেন্ট ডা. আসমা খান।",
+          "রোগীর সৌদি আরবে এমপক্স আক্রান্ত অন্য এক নারীর সংস্পর্শে আসার ইতিহাস রয়েছে।"
+        ],
+        "bullets_en": [
+          "The patient returned from Jeddah on 6 December and sought treatment at Ibn Sina Hospital on 7 December.",
+          "The test result came back positive, as confirmed by the IEDCR director, according to hospital Superintendent Dr Asma Khan.",
+          "The patient had a history of exposure in Saudi Arabia to another woman who had mpox."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মহাখালীর সংক্রামক ব্যাধি হাসপাতালের সুপারিনটেনডেন্ট ডা. আসমা খান জানান, রোগীর লক্ষণ দেখে এমপক্স সন্দেহে তাকে হাসপাতালে ভর্তি করা হয় এবং আইইডিসিআরের একটি দল নমুনা সংগ্রহ করে। আইইডিসিআর ৬ ডিসেম্বর দেশের প্রথম এমপক্স রোগী শনাক্তের ঘোষণা দিয়েছিল। তবে সর্বশেষ এই রোগী প্রথম রোগীর সংস্পর্শে সংক্রমিত হননি এবং এটি একটি পৃথক শনাক্তকরণ।",
+        "details_en": "Hospital Superintendent Dr Asma Khan said that after examining symptoms, doctors admitted him on suspicion of mpox, and an IEDCR team collected samples. The IEDCR announced the first mpox case on 6 December. However, the latest patient was not infected through contact with the first patient, making this a separate detection.",
+        "hook_bn": "দেশে দ্বিতীয় এমপক্স রোগী শনাক্ত",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T17:06:39.139540+00:00"
+      }
+    },
+    {
+      "story_id": "6607207a-697e-5ea5-8897-bc8d24b63e45",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -13,326 +106,363 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://media.channelionline.com/2026/12/Capture1230.png?w=1200&quality=80",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2020-08%2F2d98af5b-3962-4020-8b43-47e8a2437690%2Fdf467c24-f8c6-492a-8540-7e7cd61785f6.png?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-08T15:22:33+00:00",
+      "published_at": "2026-12-08T16:45:38+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.2,
-      "rank_score": 4.9743,
+      "importance_score": 6.5,
+      "rank_score": 4.1578,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/hill-attack-kidnapping-emergency-meeting-saturday/",
-          "title": "পাহাড়ে হামলা ও অপহরণ: সংসদীয় কমিটির জরুরি বৈঠক শনিবার",
-          "snippet": "পাহাড়ে হামলা ও অপহরণ: সংসদীয় কমিটির জরুরি বৈঠক শনিবার"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/ulyiaamr9e",
+          "title": "রাজশাহী-ময়মনসিংহসহ তিন জেলায় নতুন জেলা প্রশাসক নিয়োগ",
+          "snippet": "রাজশাহী-ময়মনসিংহসহ তিন জেলায় নতুন জেলা প্রশাসক নিয়োগ"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/new-dcs-appointed-in-rajshahi-mymensingh-panchagarh",
+          "title": "New DCs appointed in Rajshahi, Mymensingh, Panchagarh",
+          "snippet": "New DCs appointed in Rajshahi, Mymensingh, Panchagarh"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/504007",
+          "title": "রাজশাহী, ময়মনসিংহ ও পঞ্চগড়ে নতুন ডিসি",
+          "snippet": "রাজশাহী, ময়মনসিংহ ও পঞ্চগড়ে নতুন ডিসি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পাহাড়ে হামলা ও অপহরণের ঘটনায় সংসদীয় কমিটির জরুরি বৈঠক আগামী",
-        "title_en": "Parliamentary committee calls emergency meeting on hill attacks and kidnappings.",
-        "summary_bn": "পাহাড়ে কেএনএফের হামলায় সেনা ও বিজিবি সদস্য নিহত এবং অপহরণের ঘটনা পর্যালোচনায় জরুরি বৈঠক ডেকেছে সংসদীয় কমিটি।",
-        "summary_en": "Parliamentary committee calls emergency meeting to review KNF attacks and kidnappings of security personnel.",
+        "title_bn": "রাজশাহী, ময়মনসিংহ ও পঞ্চগড়ে নতুন জেলা প্রশাসক নিয়োগ দিয়েছে সরকার",
+        "title_en": "Government appoints new deputy commissioners in Rajshahi, Mymensingh and Panchagarh",
+        "summary_bn": "বদলি ও নতুন পদায়নের মাধ্যমে রাজশাহী, ময়মনসিংহ ও পঞ্চগড় জেলায় নতুন জেলা প্রশাসক নিয়োগ দিয়েছে সরকার।",
+        "summary_en": "The government has appointed new deputy commissioners in Rajshahi, Mymensingh and Panchagarh districts through transfers and new postings.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-08T15:22:33+00:00",
-        "lead_bn": "পাহাড়ে কেএনএফের হামলায় সেনা ও বিজিবি সদস্য নিহত এবং অপহরণের ঘটনা পর্যালোচনায় জরুরি বৈঠক ডেকেছে সংসদীয় কমিটি।",
-        "lead_en": "Parliamentary committee calls emergency meeting to review KNF attacks and kidnappings of security personnel.",
+        "published_at": "2026-12-08T16:45:38+00:00",
+        "lead_bn": "বদলি ও নতুন পদায়নের মাধ্যমে রাজশাহী, ময়মনসিংহ ও পঞ্চগড় জেলায় নতুন জেলা প্রশাসক নিয়োগ দিয়েছে সরকার।",
+        "lead_en": "The government has appointed new deputy commissioners in Rajshahi, Mymensingh and Panchagarh districts through transfers and new postings.",
         "bullets_bn": [
-          "জাতীয় সংসদ ভবনে আগামী বেলা ১১টায় বৈঠকটি অনুষ্ঠিত হবে।",
-          "কমিটির সভাপতি আব্দুল ওয়াদুদ ভুইয়া জানান, হামলার পেছনে দেশের বাইরের কারও হাত থাকতে পারে।",
-          "বৈঠকে সংশ্লিষ্ট তিন মন্ত্রণালয়, সেনাবাহিনী ও বিজিবির প্রতিনিধিদের উপস্থিত থাকতে অনুরোধ করা হয়েছে।"
+          "ময়মনসিংহের বর্তমান জেলা প্রশাসক মো. সাইফুর রহমানকে বদলি করে রাজশাহীর জেলা প্রশাসক করা হয়েছে।",
+          "পানিসম্পদমন্ত্রীর একান্ত সচিব মো. মাসুম রেজাকে ময়মনসিংহের নতুন জেলা প্রশাসক হিসেবে পদায়ন করা হয়েছে।",
+          "ঢাকা জেলা পরিষদের প্রধান নির্বাহী কর্মকর্তা মো. বদরুদ্দোজা শুভকে পঞ্চগড়ের জেলা প্রশাসক হিসেবে নিয়োগ দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "The meeting will be held at the Jatiya Sangsad Bhaban next Saturday at 11 am.",
-          "Committee chairman Abdul Wadud Bhuiyan stated that someone from outside the country might be involved.",
-          "Representatives from three relevant ministries, the army, and the BGB have been asked to attend."
+          "Current Mymensingh Deputy Commissioner Md. Saifur Rahman has been transferred to serve as the Rajshahi Deputy Commissioner.",
+          "Water Resources Minister's Private Secretary Md. Masum Reza has been appointed as the new Mymensingh Deputy Commissioner.",
+          "Dhaka Zilla Parishad Chief Executive Officer Md. Badruddoza Shuvo has been appointed as the Panchagarh Deputy Commissioner."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গত ৩ ডিসেম্বর রাঙামাটির বিলাইছড়ি উপজেলার হাতিছড়া পাড়া সীমান্ত এলাকায় কেএনএফের হামলায় সেনাবাহিনীর একজন ও বিজিবির ৩ সদস্য নিহত হন। বিজিবির আরেক সদস্য ও দুই বেসামরিক গাড়িচালককে অপহরণ করে সশস্ত্র গোষ্ঠীটি। পরদিন অপহৃত তিনজনের একটি ভিডিও ফেইসবুকে প্রকাশ করা হয় এবং স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ দাবি করেন কয়েকটি সংগঠন ও দুটি দেশ কেএনএফকে সহযোগিতা করছে।",
-        "details_en": "On December 3, a soldier and three BGB members were killed in a KNF attack in the Hatichhara Para border area of Bilaichhari upazila in Rangamati, and another BGB member and two civilian drivers were abducted. The next day, a video of the three abductees was published on Facebook, and Home Minister Salahuddin Ahmed claimed that several organizations and two countries are supporting the KNF.",
-        "hook_bn": "হামলার পেছনে দেশের বাইরের কারও হাত থাকতে পারে",
-        "kicker_bn": "জরুরি বৈঠক",
+        "details_bn": "জনপ্রশাসন মন্ত্রণালয়ের একটি প্রজ্ঞাপনে এসব সিদ্ধান্তের কথা জানানো হয়েছে। শিগগিরই আরও বেশ কিছু জেলায় জেলা প্রশাসক পদে পরিবর্তন আসতে পারে বলে আলোচনা রয়েছে।",
+        "details_en": "The Ministry of Public Administration announced the decision in a notification. Discussions indicate that deputy commissioner posts in several more districts may see changes soon.",
+        "hook_bn": "রাজশাহী, ময়মনসিংহ ও পঞ্চগড়ে নতুন ডিসি নিয়োগ",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": null
+        "question_bn": "নতুন জেলা প্রশাসকদের কাছ থেকে আপনার এলাকার মানুষের প্রধান প্রত্যাশা কী?"
       },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-08T16:06:11.709041+00:00"
+        "checked_at": "2026-12-08T17:06:39.139540+00:00"
       }
     },
     {
-      "story_id": "3c7ad505-4096-5752-89af-5006213d99d9",
+      "story_id": "49dd4f46-984a-5cc5-bcad-00f9b1bf416b",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "economy_business"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://media.channelionline.com/2026/12/PM-2-3.jpg?w=1200",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-03-12%2Fyqzqu7qx%2F2.avif?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-08T15:30:38+00:00",
+      "published_at": "2026-12-08T15:48:34+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.6,
-      "rank_score": 4.2125,
+      "importance_score": 6.0,
+      "rank_score": 3.3534,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/government-working-women-empowerment/",
-          "title": "নারীর ক্ষমতায়ন ও স্বাবলম্বিতা নিশ্চিত করতে কাজ করছে সরকার: প্রধানমন্ত্রী",
-          "snippet": "নারীর ক্ষমতায়ন ও স্বাবলম্বিতা নিশ্চিত করতে কাজ করছে সরকার: প্রধানমন্ত্রী"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/bangladesh/capital/plmjfwa5ov",
+          "title": "সাবেক উপজেলা চেয়ারম্যানসহ কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ৪৭ নেতা–কর্মী গ্রেপ্তার",
+          "snippet": "সাবেক উপজেলা চেয়ারম্যানসহ কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ৪৭ নেতা–কর্মী গ্রেপ্তার"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/law-and-crime/986136/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF",
+          "title": "কার্যক্রম নিষিদ্ধ আ.লীগের নোয়াখালী জেলা সভাপতি গ্রেফতার",
+          "snippet": "কার্যক্রম নিষিদ্ধ আ.লীগের নোয়াখালী জেলা সভাপতি গ্রেফতার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নারীর অর্থনৈতিক ক্ষমতায়ন নিশ্চিত করতে ফ্যামিলি কার্ড চালু করেছে সরকার।",
-        "title_en": "The government launched family cards to ensure women's economic empowerment.",
-        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান জানিয়েছেন, নারীর অর্থনৈতিক ক্ষমতায়ন ও স্বাবলম্বিতা নিশ্চিত করতে ফ্যামিলি কার্ড চালু করা হয়েছে।",
-        "summary_en": "Prime Minister Tarique Rahman stated that family cards have been launched to ensure women's economic empowerment and self-reliance.",
+        "title_bn": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ৪৭ নেতা-কর্মী গ্রেপ্তার",
+        "title_en": "DMP arrests 47 leaders and activists of banned Awami League in Dhaka",
+        "summary_bn": "ঢাকা মহানগর পুলিশ রাজধানীর বিভিন্ন এলাকায় ২৪ ঘণ্টার অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের ৪৭ জন নেতা-কর্মীকে গ্রেপ্তার করেছে।",
+        "summary_en": "Dhaka Metropolitan Police arrested 47 leaders and activists of the banned Awami League and associate organizations during 24-hour drives across the capital.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-08T15:30:38+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান জানিয়েছেন, নারীর অর্থনৈতিক ক্ষমতায়ন ও স্বাবলম্বিতা নিশ্চিত করতে ফ্যামিলি কার্ড চালু করা হয়েছে।",
-        "lead_en": "Prime Minister Tarique Rahman stated that family cards have been launched to ensure women's economic empowerment and self-reliance.",
+        "published_at": "2026-12-08T15:48:34+00:00",
+        "lead_bn": "ঢাকা মহানগর পুলিশ রাজধানীর বিভিন্ন এলাকায় ২৪ ঘণ্টার অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের ৪৭ জন নেতা-কর্মীকে গ্রেপ্তার করেছে।",
+        "lead_en": "Dhaka Metropolitan Police arrested 47 leaders and activists of the banned Awami League and associate organizations during 24-hour drives across the capital.",
         "bullets_bn": [
-          "অর্থনৈতিকভাবে পিছিয়ে থাকা প্রতিটি পরিবারের নারীপ্রধান সরকার থেকে নির্ধারিত হারে আর্থিক ভাতা পাবেন।",
-          "সরকার ফ্যামিলি কার্ডকে নারীর অর্থনৈতিক ক্ষমতায়নের প্রতীক হিসেবে বিবেচনা করে।",
-          "বেগম রোকেয়া দিবস উপলক্ষ্যে দেওয়া এক বাণীতে এই কথাগুলো জানানো হয়।"
+          "ডিবি পুলিশ নয়াপল্টন থেকে সাবেক উপজেলা চেয়ারম্যান বিএইচএম কবির আহমেদকে এবং তুরাগ থানা-পুলিশ রনি দত্তকে গ্রেপ্তার করেছে।",
+          "রনি দত্ত রাজধানীর বিভিন্ন এলাকায় সরকারবিরোধী স্লোগান, দেয়াললিখন ও নাশকতামূলক কর্মকাণ্ডে সম্পৃক্ত ছিলেন বলে জানিয়েছে পুলিশ।",
+          "ডিএমপির স্পেশাল রেসপন্স ইউনিট ৮ ডিসেম্বর মোহাম্মদপুর থেকে নোয়াখালী জেলা আওয়ামী লীগের সভাপতি অধ্যক্ষ এ এইচ এম খায়রুল আনম চৌধুরী সেলিমকে আটক করেছে।"
         ],
         "bullets_en": [
-          "Female heads of economically disadvantaged families will receive financial allowances at a fixed rate from the government.",
-          "The government considers the family card as a symbol of women's economic empowerment.",
-          "These statements were made in a message given on the occasion of Begum Rokeya Day."
+          "Detective Branch arrested former Matlab South Upazila chairman BHM Kabir Ahmed from Naya Paltan, while Turag police arrested Roni Datta.",
+          "Police said Roni Datta was involved in anti-government slogans, wall writings, and sabotage activities in various areas of Dhaka.",
+          "Separately, the Special Response Unit detained Noakhali district Awami League president AHM Khairul Anam Chowdhury Selim from Mohammadpur on 8 December."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বেগম রোকেয়া ১৮৮০ সালের ৯ ডিসেম্বর রংপুরের মিঠাপুকুর উপজেলার পায়রাবন্দ গ্রামে জন্মগ্রহণ করেন। তিনি ছিলেন নারী জাগরণ, শিক্ষা বিস্তার ও সমাজ সংস্কারের অগ্রদূত। নারীদের আর্থিক ও সামাজিক নিরাপত্তা নিশ্চিত করতে বর্তমান সরকার বিধবা ভাতা, মাতৃত্বকালীন সহায়তা এবং ভিডিডব্লিউবি কর্মসূচিসহ বিভিন্ন সামাজিক সুরক্ষা কর্মসূচি পরিচালনা করছে।",
-        "details_en": "Begum Rokeya was born on 9 December 1880 in Pairaband village of Mithapukur upazila in Rangpur. She was a pioneer of women's awakening, spread of education, and social reform. To ensure women's financial and social security, the current government operates various social safety net programs including widow allowance, maternity support, and the VWB program.",
-        "hook_bn": "নারীদের পেছনে রেখে সমাজ এগিয়ে যেতে পারে না",
+        "details_bn": "মোহাম্মদপুর থানা-পুলিশ জানায়, গ্রেপ্তার নেতা সিরাজ সরদার দলের কেন্দ্রীয় নেতাদের সঙ্গে যোগাযোগ রেখে মোহাম্মদপুরে অস্থিতিশীল পরিস্থিতি সৃষ্টির উদ্দেশ্যে অবস্থান করছিলেন। এ ছাড়া যাত্রাবাড়ী থানা-পুলিশ কোনাপাড়া থেকে শফিকুল আলম খানকে গ্রেপ্তার করে। পুলিশ জানিয়েছে, আটক অধ্যক্ষ এ এইচ এম খায়রুল আনম চৌধুরী সেলিমের বিরুদ্ধে নাশকতার পরিকল্পনায় সম্পৃক্ততার তথ্য রয়েছে।",
+        "details_en": "Mohammadpur police reported that arrested leader Siraj Sardar maintained contact with central party leaders to create an unstable situation in Mohammadpur. Meanwhile, Jatrabari police arrested Shafiqul Alam Khan from Konapara. Police sources also stated that detained leader AHM Khairul Anam Chowdhury Selim has alleged involvement in various sabotage plans.",
+        "hook_bn": "রাজধানীতে আওয়ামী লীগের ৪৭ নেতা-কর্মী গ্রেপ্তার",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": "নারীর অর্থনৈতিক স্বাবলম্বিতা বাড়াতে আর কী কী পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+        "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-08T16:06:11.709041+00:00"
+        "checked_at": "2026-12-08T17:06:39.139540+00:00"
       }
     },
     {
-      "story_id": "19488083-8688-5bc6-abe1-0907c1baa1f5",
-      "primary_category": "world_diplomacy",
+      "story_id": "00a4ee75-f6b8-5958-89ca-6792ca41710a",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "world_diplomacy",
+        "climate_environment",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#WorldBank",
-        "#Myanmar",
-        "#Inflation",
-        "#Conflict"
+        "#WasteToEnergy",
+        "#LocalGovernmentDivision",
+        "#BangladeshGovt"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/08/airstrike_damaged_area_myanmar.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/185053/govt.jfif",
       "image_caption": null,
-      "published_at": "2026-12-08T15:00:00+00:00",
+      "published_at": "2026-12-08T17:00:50.414716+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3802,
+      "importance_score": 5.0,
+      "rank_score": 2.4965,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/asia/world-bank-cuts-myanmar-growth-forecast-1-amid-conflict-inflation-1627486",
-          "title": "World Bank cuts Myanmar growth forecast to 1% amid conflict, inflation",
-          "snippet": "World Bank cuts Myanmar growth forecast to 1% amid conflict, inflation"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/govt-forms-national-committee-to-fast-track-waste-to-energy-projects",
+          "title": "Govt forms national committee to fast-track waste-to-energy projects",
+          "snippet": "Govt forms national committee to fast-track waste-to-energy projects"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সংঘর্ষ ও মূল্যস্ফীতির কারণে মিয়ানমারের প্রবৃদ্ধির পূর্বাভাস কমাল বিশ্বব্যাংক",
-        "title_en": "World Bank cuts Myanmar growth forecast to 1% amid conflict and inflation",
-        "summary_bn": "চলমান সংঘাত, মূল্যস্ফীতি এবং আমদানি নিষেধাজ্ঞার কারণে মিয়ানমারের অর্থনৈতিক প্রবৃদ্ধির পূর্বাভাস কমিয়ে ১ শতাংশ করেছে বিশ্বব্যাংক।",
-        "summary_en": "The World Bank has cut Myanmar's economic growth forecast to 1% citing persistent inflation, civil conflict and import restrictions.",
+        "title_bn": "বর্জ্য থেকে বিদ্যুৎ উৎপাদনে জাতীয় কমিটি গঠন করেছে সরকার",
+        "title_en": "Govt forms national committee to fast-track waste-to-energy projects",
+        "summary_bn": "পৌর বর্জ্য থেকে বিদ্যুৎ উৎপাদন এবং নগর বর্জ্য ব্যবস্থাপনা সমস্যা সমাধানে একটি উচ্চক্ষমতাসম্পন্ন জাতীয় কমিটি গঠন করেছে সরকার।",
+        "summary_en": "The government has formed a high-powered national committee to evaluate, approve and oversee waste-to-energy projects across Bangladesh.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-08T17:00:50.414716+00:00",
+        "lead_bn": "পৌর বর্জ্য থেকে বিদ্যুৎ উৎপাদন এবং নগর বর্জ্য ব্যবস্থাপনা সমস্যা সমাধানে একটি উচ্চক্ষমতাসম্পন্ন জাতীয় কমিটি গঠন করেছে সরকার।",
+        "lead_en": "The government has formed a high-powered national committee to evaluate, approve and oversee waste-to-energy projects across Bangladesh.",
+        "bullets_bn": [
+          "স্থানীয় সরকার বিভাগের অধীনে গঠিত ১০ সদস্যের এই কমিটির সভাপতি স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের প্রতিমন্ত্রী।",
+          "কমিটি সিটি করপোরেশন, পৌরসভা এবং জেলা পর্যায়ের শহরাঞ্চলের প্রস্তাব পর্যালোচনা করবে এবং চূড়ান্ত সিদ্ধান্ত নেবে।",
+          "কমিটি স্বল্প, মধ্য ও দীর্ঘমেয়াদী রোডম্যাপ তৈরি এবং জাতীয় নীতি ও কৌশলগত অ্যাকশন প্ল্যান প্রণয়ন করবে।"
+        ],
+        "bullets_en": [
+          "The 10-member committee is chaired by the state minister to the Ministry of Local Government, Rural Development and Cooperatives.",
+          "The body will review proposals from city corporations, municipalities and district-level urban areas and make final decisions.",
+          "The committee will prepare short-, medium- and long-term roadmaps and develop national policy and strategic action plans."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রণালয়ের স্থানীয় সরকার বিভাগ এ সংক্রান্ত গেজেট প্রজ্ঞাপন জারি করেছে। বড় শহরগুলোতে বর্জ্য উৎপাদন দ্রুত বাড়ায় ল্যান্ডফিলের ওপর নির্ভরতা কমানোর পরিকল্পনা হিসেবে এই উদ্যোগ নেওয়া হয়েছে।",
+        "details_en": "The Local Government Division under the Ministry of Local Government, Rural Development and Cooperatives issued a gazette notification in this regard. The move comes as Bangladesh pushes ahead with plans to generate electricity from municipal solid waste and reduce dependence on landfills in large urban centers.",
+        "hook_bn": "বর্জ্য থেকে বিদ্যুৎ উৎপাদনে জাতীয় কমিটি গঠিত",
+        "kicker_bn": "নতুন কমিটি",
+        "share_value": false,
+        "question_bn": "শহরের বর্জ্য ব্যবস্থাপনার উন্নয়নে বিদ্যুৎ উৎপাদন প্রকল্পগুলো কতটা কার্যকর ভূমিকা রাখতে পারে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-08T17:06:39.139540+00:00"
+      }
+    },
+    {
+      "story_id": "1ce152e0-d6cf-515a-b8db-56a8c77f19d4",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#UNSecurityCouncil",
+        "#HealthcareProtection",
+        "#Resolution2840",
+        "#UN"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26316341967033-1796745472.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-08T15:00:12+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.2008,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
+          "title": "UN Security Council demands end to attacks on hospitals in war",
+          "snippet": "UN Security Council demands end to attacks on hospitals in war"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুদ্ধক্ষেত্রে হাসপাতালে হামলা বন্ধের দাবিতে জাতিসংঘ নিরাপত্তা পরিষদে প্রস্তাব গৃহীত",
+        "title_en": "UN Security Council adopts resolution demanding end to attacks on healthcare in war",
+        "summary_bn": "যুদ্ধক্ষেত্রে হাসপাতাল, অ্যাম্বুলেন্স ও স্বাস্থ্যকর্মীদের ওপর হামলা বন্ধ এবং আহতদের নিরাপদে চিকিৎসার সুযোগ নিশ্চিত করতে একটি প্রস্তাব গ্রহণ করেছে জাতিসংঘ নিরাপত্তা পরিষদ।",
+        "summary_en": "The UN Security Council has adopted a resolution demanding that warring parties stop attacking hospitals, ambulances and medical workers and allow the wounded safe access to care.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "economy_business"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-08T15:00:00+00:00",
-        "lead_bn": "চলমান সংঘাত, মূল্যস্ফীতি এবং আমদানি নিষেধাজ্ঞার কারণে মিয়ানমারের অর্থনৈতিক প্রবৃদ্ধির পূর্বাভাস কমিয়ে ১ শতাংশ করেছে বিশ্বব্যাংক।",
-        "lead_en": "The World Bank has cut Myanmar's economic growth forecast to 1% citing persistent inflation, civil conflict and import restrictions.",
+        "published_at": "2026-12-08T15:00:12+00:00",
+        "lead_bn": "যুদ্ধক্ষেত্রে হাসপাতাল, অ্যাম্বুলেন্স ও স্বাস্থ্যকর্মীদের ওপর হামলা বন্ধ এবং আহতদের নিরাপদে চিকিৎসার সুযোগ নিশ্চিত করতে একটি প্রস্তাব গ্রহণ করেছে জাতিসংঘ নিরাপত্তা পরিষদ।",
+        "lead_en": "The UN Security Council has adopted a resolution demanding that warring parties stop attacking hospitals, ambulances and medical workers and allow the wounded safe access to care.",
         "bullets_bn": [
-          "ব্যবসায়িক কার্যক্রমে ব্যাঘাত ঘটায় কারখানাগুলো তাদের ক্ষমতার প্রায় ৭৫ শতাংশ ব্যবহার করে চালু রয়েছে।",
-          "জাতিসংঘ উন্নয়ন কর্মসূচির তথ্য অনুযায়ী, জনসংখ্যার দুই-থাভাগের বেশি মানুষ দরিদ্র অথবা দরিদ্র হয়ে পড়ার ঝুঁকিতে আছে।",
-          "যুক্তরাষ্ট্র ও ইসরায়েলের পক্ষ থেকে ইরানে আক্রমণের পর থেকে জ্বালানি তেলের দাম ৫৭ শতাংশ বৃদ্ধি পেয়েছে।"
+          "২৮৪০ নম্বর প্রস্তাবে আহতদের চিকিৎসায় আসা চিকিৎসকদের ওপর হামলা প্রতিরোধ এবং হাসপাতালে বিদ্যুৎ ও পানি সরবরাহ বজায় রাখার আহ্বান জানানো হয়।",
+          "ডেনমার্কের দেয়া তথ্যমতে, ২০১৬ সালের পর থেকে সংঘাতপূর্ণ এলাকায় ১৭ হাজারের বেশি হামলা এবং ৩,৬০০ জনের বেশি স্বাস্থ্যকর্মী নিহত হয়েছেন।",
+          "প্রস্তাবে সম্ভাব্য লঙ্ঘন অনুসন্ধানের জন্য রাষ্ট্রগুলোর প্রতি আহ্বান জানানো হয়েছে এবং জাতিসংঘ মহাসচিবকে হামলার বিষয়ে প্রতিবেদন দিতে বলা হয়েছে।"
         ],
         "bullets_en": [
-          "Factories are operating at around 75% of their capacity as disruptions affect business activities.",
-          "More than two-thirds of the population are either living in poverty or at risk of falling into it, according to a UN Development Programme report.",
-          "Fuel prices have increased 57% since the United States and Israel attacked Iran."
+          "Resolution 2840 singles out attacks on medics treating the wounded and demands hospitals maintain essential services like power and water.",
+          "Denmark cited over 17,000 attacks on healthcare and more than 3,600 health workers killed in conflicts since 2016.",
+          "The resolution calls on states to investigate suspected violations and asks the UN secretary-general to report on attacks."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মিয়ানমারের বার্ষিক মূল্যস্ফীতি গত চার বছর ধরে ২০ শতাংশের ওপরে রয়েছে। যুদ্ধ ও সংঘর্ষের কারণে পরিবহন, কর্মসংস্থান ও বাজারে প্রবেশাধিকার ব্যাহত হওয়ায় জুন নাগাদ প্রায় ৩৮ লাখ মানুষ দেশের ভেতরে বাস্তুচ্যুত হয়েছে। বিশ্ব খাদ্য কর্মসূচির প্রাক্কলন অনুযায়ী, দেশটিতে ১ কোটি ২৪ লাখ মানুষ তীব্র ক্ষুধার মুখোমুখি রয়েছে। মার্কিন শুল্ক বাড়ার কারণে যুক্তরাষ্ট্রের সাথে দেশটির রপ্তানি প্রায় ৪৪ শতাংশ হ্রাস পেয়েছে।",
-        "details_en": "Myanmar's annual inflation has remained above 20% for four years. Fighting has disrupted transport and employment, leaving nearly 3.8 million people internally displaced by June. The World Food Programme estimates that 12.4 million people face acute hunger. Exports to the United States fell nearly 44% amid higher US tariffs.",
-        "hook_bn": "মিয়ানমারে ১ কোটি ২৪ লাখ মানুষের তীব্র ক্ষুধা",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "নিরাপত্তা পরিষদের ১৫ সদস্যের মধ্যে ১৩টি দেশ ডেনমার্কের আনা এই প্রস্তাবের পক্ষে ভোট দেয়, আর যুক্তরাষ্ট্র ও রাশিয়া ভোটদানে বিরত ছিল। এক দশক আগে পরিষদ সর্বসম্মতভাবে চিকিৎসাসেবা সুরক্ষার আহ্বান জানালেও তারপর থেকে হামলা আরও বেড়েছে। ডেনমার্কের রাষ্ট্রদূত ক্রিস্টিনা মার্কাস লাসেন জানান, গাজা, ইউক্রেন, সুদান ও লেবাননে সাম্প্রতিক হামলার কারণেই তারা এই উদ্যোগ নিয়েছেন। প্রস্তাবটিতে সাইবার হামলা, ড্রোন ও কৃত্রিম বুদ্ধিমত্তাসম্পন্ন অস্ত্রের মতো আধুনিক হুমকি অন্তর্ভুক্ত রয়েছে।",
+        "details_en": "Thirteen of the 15 Security Council members voted for the Danish-drafted text, while the United States and Russia abstained. The vote comes a decade after the council unanimously called for protecting medical care, though attacks have increased since. Danish Ambassador Christina Markus Lassen noted that recent attacks in Gaza, Ukraine, Sudan and Lebanon prompted the resolution. The text also covers modern threats like cyberattacks, drones and artificial intelligence-equipped weapons.",
+        "hook_bn": "'রোগীরা যেন অন্ধকারে মারা না যান'",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-08T16:06:11.709041+00:00"
+        "checked_at": "2026-12-08T17:06:39.139540+00:00"
       }
     },
     {
-      "story_id": "8b493561-2296-5dc0-bfb4-8b1dd468b587",
-      "primary_category": "world_diplomacy",
+      "story_id": "392e66d1-7aa5-5534-b977-07128f10657c",
+      "primary_category": "society_education",
       "interest_categories": [
+        "society_education",
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#NorthKorea",
-        "#Russia",
-        "#Ukraine",
-        "#KimJongUn"
+        "#Ebola",
+        "#WHO",
+        "#Congo",
+        "#Ituri"
       ],
-      "image_url": "https://static.dw.com/image/74278892_6.jpg",
+      "image_url": "https://th-i.thgim.com/public/incoming/61qpgx/article71792900.ece/alternates/LANDSCAPE_1200/2026-12-08T163139Z_716880124_RC2BQOATZTQA_RTRMADP_3_HEALTH-EBOLA-CONGO-USA.JPG",
       "image_caption": null,
-      "published_at": "2026-12-08T15:31:00+00:00",
+      "published_at": "2026-12-08T16:53:02+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 1.7,
-      "rank_score": 0.2796,
+      "importance_score": 5.0,
+      "rank_score": 2.4778,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf",
-          "title": "Is the North Korea-Russia alliance on the rocks?",
-          "snippet": "Is the North Korea-Russia alliance on the rocks?"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/who-warns-of-ebola-flare-up-in-parts-of-eastern-congo-after-fighting/article71792837.ece",
+          "title": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting",
+          "snippet": "WHO warns of Ebola flare-up in parts of eastern Congo after fighting"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+          "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+          "snippet": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns"
         }
       ],
       "daily_buzz": {
-        "title_bn": "উত্তর কোরিয়া ও রাশিয়ার জোটে ভাঙনের গুঞ্জন উঠেছে।",
-        "title_en": "Reports emerge of a rift in the North Korea-Russia alliance.",
-        "summary_bn": "ইউক্রেনীয় গোয়েন্দা সংস্থা জানিয়েছে, রাশিয়ার সঙ্গে সামরিক সহায়তা স্থগিত করেছে উত্তর কোরিয়া।",
-        "summary_en": "Ukrainian intelligence reports that North Korea has suspended military support for Russia.",
+        "title_bn": "পূর্ব কঙ্গোয় সশস্ত্র সংঘাতে ইবোলা সংক্রমণ বৃদ্ধির আশঙ্কা ডব্লিউএইচও-র",
+        "title_en": "WHO warns of Ebola flare-up in eastern Congo due to armed conflict",
+        "summary_bn": "পূর্ব কঙ্গোয় সশস্ত্র গোষ্ঠীগুলোর সংঘাতের কারণে ইবোলা সংক্রমণ বাড়ার আশঙ্কা করছে বিশ্ব স্বাস্থ্য সংস্থা।",
+        "summary_en": "An outbreak of fighting between armed groups is set to trigger a surge in Ebola cases in parts of eastern Congo.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-08T15:31:00+00:00",
-        "lead_bn": "ইউক্রেনীয় গোয়েন্দা সংস্থা জানিয়েছে, রাশিয়ার সঙ্গে সামরিক সহায়তা স্থগিত করেছে উত্তর কোরিয়া।",
-        "lead_en": "Ukrainian intelligence reports that North Korea has suspended military support for Russia.",
+        "published_at": "2026-12-08T16:53:02+00:00",
+        "lead_bn": "পূর্ব কঙ্গোয় সশস্ত্র গোষ্ঠীগুলোর সংঘাতের কারণে ইবোলা সংক্রমণ বাড়ার আশঙ্কা করছে বিশ্ব স্বাস্থ্য সংস্থা।",
+        "lead_en": "An outbreak of fighting between armed groups is set to trigger a surge in Ebola cases in parts of eastern Congo.",
         "bullets_bn": [
-          "রাশিয়ার পক্ষ থেকে দক্ষিণ কোরিয়ার সঙ্গে সম্পর্ক পুনরুদ্ধারের পরামর্শ দেওয়ায় এই সিদ্ধান্ত নেওয়া হয়।",
-          "দক্ষিণ কোরিয়ার গোয়েন্দা তথ্য অনুযায়ী, উত্তর কোরিয়া রাশিয়ার যুদ্ধে ২২,০০০ সেনা পাঠিয়েছে।",
-          "রাশিয়া এই প্রতিবেদনের সত্যতা অস্বীকার করেছে।"
+          "বুনিয়া ও ইতুরি প্রদেশের সংযোগ সড়কে লড়াইয়ের কারণে চিকিৎসকরা পালিয়ে গেছেন।",
+          "প্রায় দুই সপ্তাহ ধরে সাতটি স্বাস্থ্য অঞ্চলে কোনো চিকিৎসা সামগ্রী বা বাইরের সাহায্য পৌঁছায়নি।",
+          "ইতুরি প্রদেশের একটি চিকিৎসা কেন্দ্রের ১০ জন স্বাস্থ্যকর্মী হাসপাতালের আঙিনায় মৃত রোগীদের দাফন করতে বাধ্য হয়েছেন।"
         ],
         "bullets_en": [
-          "The decision followed a suggestion by Russia to restore relations with South Korea.",
-          "South Korean intelligence states that North Korea has dispatched 22,000 troops to support Russia.",
-          "Russia has denied the veracity of the report."
+          "Fighting along a key road linking Bunia and Ituri Province caused medical officials to flee.",
+          "No supplies or outside help reached seven health zones for about two weeks.",
+          "Ten healthcare workers at a treatment centre were compelled to bury dead patients in the hospital yard."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "উত্তর কোরিয়া ও রাশিয়ার জোটে ভাঙন",
+        "details_bn": "মে মাসে প্রাদুর্ভাব ঘোষণার পর থেকে ইতুরি প্রদেশটি এই মহামারীর কেন্দ্রস্থল ছিল। গত কয়েকমাসে সেখানে সংক্রমণ কমছিল এবং স্বাস্থ্য কর্মকর্তারা নিয়ন্ত্রণের প্রচেষ্টায় ইতিবাচক লক্ষণ দেখেছিলেন।",
+        "details_en": "Ituri Province was the epicentre of the outbreak after it was declared in May. Cases had been falling there in the past few months, prompting officials to hail encouraging signs.",
+        "hook_bn": "কঙ্গোয় ইবোলা সংক্রমণ বাড়ার আশঙ্কা ডব্লিউএইচও-র",
         "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-08T16:06:11.709041+00:00"
-      }
-    },
-    {
-      "story_id": "5c4d6585-eac3-59f3-ba64-a0bad8d9b6b2",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#FoodMinister",
-        "#FoodSafety",
-        "#BFSA",
-        "#Bangladesh"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Food%20minister.jpeg",
-      "image_caption": null,
-      "published_at": "2026-12-08T14:57:34+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 3.0,
-      "rank_score": 0.8431,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/food-minister-calls-5-year-master-plan-ensure-food-safety-4355911",
-          "title": "Food minister calls for 5-year master plan to ensure food safety",
-          "snippet": "Food minister calls for 5-year master plan to ensure food safety"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/health/427030/food-minister-calls-for-five-year-master-plan-to",
-          "title": "Food minister calls for five-year master plan to ensure food safety",
-          "snippet": "Food minister calls for five-year master plan to ensure food safety"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "খাদ্যনিরাপত্তা নিশ্চিত করতে পাঁচ বছরের মাস্টারপ্ল্যানের আহ্বান খাদ্যমন্ত্রীর",
-        "title_en": "Food minister calls for five-year master plan to ensure food safety",
-        "summary_bn": "জনস্বাস্থ্য রক্ষা ও আন্তর্জাতিক বাজারে পণ্যের প্রতিযোগিতা বাড়াতে পাঁচ বছরের মাস্টারপ্ল্যান চেয়েছেন খাদ্যমন্ত্রী আফরোজা খানম।",
-        "summary_en": "Food Minister Afroza Khanam called for a five-year master plan to ensure food safety and protect public health.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-08T14:57:34+00:00",
-        "lead_bn": "জনস্বাস্থ্য রক্ষা ও আন্তর্জাতিক বাজারে পণ্যের প্রতিযোগিতা বাড়াতে পাঁচ বছরের মাস্টারপ্ল্যান চেয়েছেন খাদ্যমন্ত্রী আফরোজা খানম।",
-        "lead_en": "Food Minister Afroza Khanam called for a five-year master plan to ensure food safety and protect public health.",
-        "bullets_bn": [
-          "খাদ্যমন্ত্রী বলেন, খাদ্যনিরাপত্তা শুধু কারিগরি বিষয় নয়, এটি জনস্বাস্থ্য রক্ষা ও কনফিডেন্স অর্জনের গুরুত্বপূর্ণ অংশ।",
-          "অনুষ্ঠানে জানানো হয়, প্রধানমন্ত্রী তারিক রহমান খাদ্য নিরাপত্তাকে সরকারের শীর্ষ অগ্রাধিকার দিয়েছেন।",
-          "সরকার প্রতিটি জেলায় একটি করে ৬৪টি মোবাইল ল্যাবরেটরি চালুর পরিকল্পনা বিবেচনা করছে।"
-        ],
-        "bullets_en": [
-          "The minister said food safety is important for protecting public health and earning consumer confidence.",
-          "Prime Minister Tarique Rahman placed food safety among the government top priorities, according to the meeting.",
-          "Plans are being considered to introduce 64 mobile laboratories, one in each district."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "খাদ্য মন্ত্রণালয়ের এক প্রেস বিজ্ঞপ্তিতে জানানো হয়, বাংলাদেশ ফুড সেফটি অথরিটির প্রকল্প সমাপনী সেমিনারে এই বক্তব্য দেওয়া হয়। জাইকার সহায়তায় প্রকল্পটি বাস্তবায়ন করা হয়েছে। সরকার নিজস্ব কার্যালয় ও জেলা ল্যাবরেটরি প্রতিষ্ঠার কাজ করছে।",
-        "details_en": "According to a press release issued by the Ministry of Food, the remarks were made at a seminar of the Bangladesh Food Safety Authority implemented with support from JICA. The government is working to establish its own offices and district-level laboratories.",
-        "hook_bn": "খাদ্যনিরাপত্তায় পাঁচ বছরের মাস্টারপ্ল্যান চান মন্ত্রী",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": "খাদ্যদ্রব্যে ভেজাল রোধে আর কী কী পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-08T16:06:11.709041+00:00"
+        "checked_at": "2026-12-08T17:06:39.139540+00:00"
       }
     }
   ]
