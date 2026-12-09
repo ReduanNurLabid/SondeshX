@@ -1,78 +1,87 @@
 {
-  "updated_at": "2026-12-09T06:00:52.231126",
+  "updated_at": "2026-12-09T07:00:46.406033",
   "total_stories": 1,
   "stories": [
     {
-      "story_id": "9550fa51-db44-5acd-b520-c73c6e47e5e4",
-      "primary_category": "world_diplomacy",
+      "story_id": "c2cad885-5945-59b7-bd7e-d9f69873a852",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "governance_law"
+        "governance_law",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#CanadaProtests",
-        "#BillC39",
-        "#IndigenousRights",
-        "#MarkCarney"
+        "#DhakaPolice",
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=1920%2C1440",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/12/04/dmp.jpg",
       "image_caption": null,
-      "published_at": "2026-12-09T04:25:18+00:00",
+      "published_at": "2026-12-09T06:35:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2793,
+      "importance_score": 7.5,
+      "rank_score": 5.4841,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
-          "title": "Protests hit Canada over bill to speed major projects",
-          "snippet": "Protests hit Canada over bill to speed major projects"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/39-members-activities-banned-organization-among-472-arrested-dhaka-1627911",
+          "title": "39 members of activities-banned organization among 472 arrested in Dhaka",
+          "snippet": "39 members of activities-banned organization among 472 arrested in Dhaka"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/dhaka-police-arrest-472-file-52-cases-in-a-day",
+          "title": "Dhaka police arrest 472, file 52 cases in a day",
+          "snippet": "Dhaka police arrest 472, file 52 cases in a day"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/crime/post-1231137/",
+          "title": "রাজধানীতে ২৪ ঘণ্টায় গ্রেফতার ৪৭২, মামলা ৫২",
+          "snippet": "রাজধানীতে ২৪ ঘণ্টায় গ্রেফতার ৪৭২, মামলা ৫২"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কানাডায় বিল সি-৩৯ এর বিরুদ্ধে হাজারো মানুষের বিক্ষোভ",
-        "title_en": "Thousands protest in Canada against Bill C-39",
-        "summary_bn": "কানাডায় নতুন অবকাঠামো বিলের বিরোধিতায় রাজধানীসহ বিভিন্ন শহরে হাজার হাজার মানুষ বিক্ষোভ করেছেন।",
-        "summary_en": "Thousands of people have protested in Canada against a proposed law to streamline major projects.",
+        "title_bn": "ঢাকায় নিয়মিত অভিযানে ৪৭২ জন গ্রেফতার",
+        "title_en": "Dhaka police arrest 472 people in regular drives",
+        "summary_bn": "ঢাকা মেট্রোপলিটন পুলিশ রাজধানীজুড়ে নিয়মিত অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ মোট ৪৭২ জনকে গ্রেফতার করেছে।",
+        "summary_en": "Dhaka Metropolitan Police arrested 472 people, including 39 members of a banned organisation, during regular drives across the capital.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "governance_law"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-09T04:25:18+00:00",
-        "lead_bn": "কানাডায় নতুন অবকাঠামো বিলের বিরোধিতায় রাজধানীসহ বিভিন্ন শহরে হাজার হাজার মানুষ বিক্ষোভ করেছেন।",
-        "lead_en": "Thousands of people have protested in Canada against a proposed law to streamline major projects.",
+        "published_at": "2026-12-09T06:35:00+00:00",
+        "lead_bn": "ঢাকা মেট্রোপলিটন পুলিশ রাজধানীজুড়ে নিয়মিত অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ মোট ৪৭২ জনকে গ্রেফতার করেছে।",
+        "lead_en": "Dhaka Metropolitan Police arrested 472 people, including 39 members of a banned organisation, during regular drives across the capital.",
         "bullets_bn": [
-          "প্রথম জাতিসমূহের নেতৃত্বে আয়োজিত এই বিক্ষোভ সমাবেশটি অটোয়া, টরন্টো, ভ্যাংকুভার এবং হ্যালিফ্যাক্সে অনুষ্ঠিত হয়।",
-          "আন্দোলনকারীদের মতে, বিল সি-৩৯ পরিবেশগত মূল্যায়ন এবং আদিবাসী পরামর্শের মান ও পরিধি কমিয়ে দেবে।",
-          "প্রধানমন্ত্রী মার্ক কার্নির উদারপন্থী সরকারের পাস করা এই বিলটি এখন সেনেটে পর্যালোচনার অপেক্ষায় রয়েছে।"
+          "পুলিশ এই অভিযানে মোট ৫২টি মামলা দায়ের করেছে এবং বিভিন্ন অবৈধ সামগ্রী ও মাদকদ্রব্য জব্দ করেছে।",
+          "জব্দ করা মাদকের মধ্যে ১০,৮৬০ পিস ইয়াবা এবং ১০১ প্যাকেট গাঁজা রয়েছে।",
+          "গ্রেফতারকৃতদের বিরুদ্ধে পরবর্তী আইনি কার্যক্রম প্রক্রিয়াধীন রয়েছে।"
         ],
         "bullets_en": [
-          "The First Nations-led protests took place in Ottawa, Toronto, Vancouver and Halifax.",
-          "Demonstrators said Bill C-39 will reduce the quality and scope of environmental impact assessments and Indigenous consultation.",
-          "The bill, passed by Prime Minister Mark Carney's Liberals, is now awaiting review in the Senate."
+          "Police filed 52 cases and seized various illegal items and drugs during the operations.",
+          "The seized drugs included 10,860 yaba pills and 101 packets of cannabis.",
+          "Further legal proceedings against the arrestees are under way."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রস্তাবিত বিল্ডিং কানাডা স্ট্রং অ্যাক্ট বা বিল সি-৩৯ নির্দিষ্ট প্রধান প্রকল্পগুলোর জন্য এক বছরের সময়সীমা নির্ধারণ করবে। সরকার মনে করছে এই বিলের মাধ্যমে গুরুত্বপূর্ণ অবকাঠামো এবং পরিচ্ছন্ন শক্তি প্রকল্পগুলোর কাজ দ্রুত শেষ করা সম্ভব হবে। তবে ট্রেড ইউনিয়নগুলোর আশঙ্কা এটি শ্রমিকদের ধর্মঘটের অধিকার কমিয়ে দেবে এবং পরিবেশবাদী গোষ্ঠীগুলো বন্যপ্রাণী ও সম্প্রদায়ের সুরক্ষা দুর্বল হওয়ার আশঙ্কা করছে।",
-        "details_en": "The proposed Building Canada Strong Act would set a one-year timeline for federal reviews of certain major projects. The government says it will get major infrastructure and clean energy projects built faster. However, unions say it diminishes workers' right to strike, while environmental groups fear weakened protections.",
-        "hook_bn": "পরিবেশ সুরক্ষা ও আদিবাসীর অধিকার রক্ষার দাবি",
-        "kicker_bn": "বিক্ষোভ",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ঢাকায় ২৪ ঘণ্টায় গ্রেফতার ৪৭২",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
+      "desk_importance": 7.0,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-09T06:01:51.200775+00:00"
+        "checked_at": "2026-12-09T07:02:15.692770+00:00"
       }
     }
   ]
