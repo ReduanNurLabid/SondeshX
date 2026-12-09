@@ -1,308 +1,152 @@
 {
-  "updated_at": "2026-12-09T18:00:44.781335",
-  "total_stories": 4,
+  "updated_at": "2026-12-09T19:00:52.943490",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "7cfa328b-90e2-57c8-bc37-4e78de1b7a7c",
-      "primary_category": "tech_innovation",
+      "story_id": "11fb61af-6e0d-5995-8dfc-740331d9b4c6",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "tech_innovation"
-      ],
-      "region": "national",
-      "tags": [
-        "#Technology",
-        "#Innovation"
-      ],
-      "image_url": "https://media.channelionline.com/2026/12/Cyber-Attack-1.jpg?w=1200",
-      "image_caption": null,
-      "published_at": "2026-12-09T17:19:37+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.0503,
-      "sources": [
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/cyber-attack-government-server-high-alert-issued/",
-          "title": "সরকারি সার্ভারে সাইবার হামলা, সর্বোচ্চ সতর্কতা জারি",
-          "snippet": "সরকারি সার্ভারে সাইবার হামলা, সর্বোচ্চ সতর্কতা জারি"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825500/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%B9%E0%A7%81%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%80-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%A8-%E0%A6%AA%E0%A6%A5-%E0%A6%A4%E0%A7%88%E0%A6%B0%E0%A6%BF",
-          "title": "সরকারি সার্ভারে বহুমুখী সাইবার হানা, গোপন পথ তৈরি করে ভেতরে ঢুকছে হামলাকারীরা",
-          "snippet": "সরকারি সার্ভারে বহুমুখী সাইবার হানা, গোপন পথ তৈরি করে ভেতরে ঢুকছে হামলাকারীরা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সরকারি সার্ভারে সাইবার হামলা, সর্বোচ্চ সতর্কতা জারি করেছে বিজিডি ই-গভ সার্ট",
-        "title_en": "Cyber attack on government servers, BGD e-GOV CIRT issues highest alert",
-        "summary_bn": "বাংলাদেশ কম্পিউটার কাউন্সিল এবং বিজিডি ই-গভ সার্ট দেশের একাধিক সরকারি প্রতিষ্ঠানের সার্ভারে বহুমুখী সাইবার অনুপ্রবেশ শনাক্ত করেছে।",
-        "summary_en": "Bangladesh Computer Council and BGD e-GOV CIRT detected multi-stage cyber intrusions into servers of multiple government institutions.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-09T17:19:37+00:00",
-        "lead_bn": "বাংলাদেশ কম্পিউটার কাউন্সিল এবং বিজিডি ই-গভ সার্ট দেশের একাধিক সরকারি প্রতিষ্ঠানের সার্ভারে বহুমুখী সাইবার অনুপ্রবেশ শনাক্ত করেছে।",
-        "lead_en": "Bangladesh Computer Council and BGD e-GOV CIRT detected multi-stage cyber intrusions into servers of multiple government institutions.",
-        "bullets_bn": [
-          "হ্যাকাররা ওয়েব অ্যাপ্লিকেশনের নিরাপত্তা দুর্বলতা ও ফাঁস হওয়া পাসওয়ার্ড ব্যবহার করে সিস্টেমে প্রবেশ করছে।",
-          "সার্ভারে ওয়েবশেল স্থাপন করে দূরবর্তী অবস্থান থেকে পুরো সিস্টেমের নিয়ন্ত্রণ নিয়ে নিচ্ছে হামলাকারীরা।",
-          "সরকারি প্রতিষ্ঠানের আইটি ও নিরাপত্তা বিভাগকে তাদের সার্ভারগুলো নিবিড়ভাবে পর্যবেক্ষণের পরামর্শ দেওয়া হয়েছে।"
-        ],
-        "bullets_en": [
-          "Hackers are entering systems by exploiting web application security vulnerabilities and leaked passwords.",
-          "Intruders are taking full control of systems remotely by installing webshells on servers.",
-          "IT and security departments of all government institutions have been advised to closely monitor their servers."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সাম্প্রতিক ফরেনসিক তদন্তে দেখা গেছে, হ্যাকাররা উন্মুক্ত সার্ভার স্ক্যান করে নিরাপত্তা ত্রুটি খুঁজে বের করে এবং ক্ষতিকর পিএইচপি ও জেএইচপি ওয়েবশেল আপলোড করে। একটি সার্ভারের নিয়ন্ত্রণ নেওয়ার পর তারা অভ্যন্তরীণ নেটওয়ার্কের অন্যান্য সার্ভার এবং ডেটাবেজে প্রবেশের চেষ্টা চালায়। কিছু ক্ষেত্রে ওয়েব সার্ভারের কনফিগারেশন পরিবর্তন করে সরকারি ওয়েবসাইটের মাধ্যমে জুয়া সংক্রান্ত কনটেন্ট প্রচারের প্রমাণও পাওয়া গেছে।",
-        "details_en": "Recent forensic investigations show hackers scan open servers to find security flaws and upload malicious PHP and JHP webshells. After taking control of one server, they attempt to access other servers and databases in the internal network. In some cases, web server configurations were changed to promote gambling content through government websites.",
-        "hook_bn": "সরকারি সার্ভারে বড় ধরনের সাইবার হামলা",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার প্রতিষ্ঠানের অনলাইন সিস্টেমে সাইবার নিরাপত্তা নিশ্চিত করতে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-09T18:03:15.279151+00:00"
-      }
-    },
-    {
-      "story_id": "585ecf4f-e741-516e-b670-cb4a03e00a7a",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
         "economy_business",
-        "governance_law"
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#Measles",
-        "#DGHS",
-        "#Bangladesh"
+        "#Bangladesh",
+        "#EuropeanUnion",
+        "#FTA",
+        "#KhandakarAbdulMuktadir"
       ],
-      "image_url": "https://images.unsplash.com/photo-1632053001332-2268cc09f738?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bW9yZSUyMGRpZSUyMG1lYXNsZXMlMjBsaWtlJTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTY4MzkyODN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2024/10/01/eu_flag.jpg",
       "image_caption": null,
       "published_at": "2026-12-09T18:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.902,
+      "importance_score": 6.0,
+      "rank_score": 3.393,
       "sources": [
         {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/news/4-more-die-measles-symptoms-4357111",
-          "title": "4 more die with measles-like symptoms",
-          "snippet": "4 more die with measles-like symptoms"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/education/427134/when-marriage-ends-education",
-          "title": "When marriage ends education",
-          "snippet": "When marriage ends education"
-        },
-        {
           "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/economy/news/bangladesh-faces-s-asias-second-lowest-growth-highest-inflation-4357106",
-          "title": "Bangladesh faces S Asia’s second lowest growth, highest inflation",
-          "snippet": "Bangladesh faces S Asia’s second lowest growth, highest inflation"
+          "url": "https://www.thedailystar.net/business/economy/news/fta-talks-eu-begin-dec-15-4357101",
+          "title": "FTA talks with EU begin on Dec 15",
+          "snippet": "FTA talks with EU begin on Dec 15"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মেসোসদৃশ উপসর্গে চারজনের মৃত্যু, মোট মৃত্যু বেড়ে হয়েছে ১,৪৩৬",
-        "title_en": "Four more die with measles-like symptoms, total deaths reach 1,436",
-        "summary_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী, মেসোসদৃশ উপসর্গ নিয়ে চব্বিশ ঘণ্টায় চারজন মারা গেছেন এবং দেশে মোট মৃত্যু ১,৪৩৬ জনে দাঁড়িয়েছে।",
-        "summary_en": "Four patients died with measles-like symptoms in twenty-four hours, bringing Bangladesh’s combined tally of confirmed and suspected measles-related deaths to 1,436.",
+        "title_bn": "বাংলাদেশ ও ইইউর মধ্যে প্রথম এফটিএ বৈঠক ১৫ ডিসেম্বর",
+        "title_en": "First FTA meeting between Bangladesh and EU on Dec 15",
+        "summary_bn": "বাংলাদেশ ও ইউরোপীয় ইউনিয়ন মুক্ত বাণিজ্য চুক্তির বিষয়ে তাদের প্রথম প্রাথমিক বৈঠক ১৫ ডিসেম্বর ঢাকায় অনুষ্ঠিত হবে বলে জানিয়েছেন বাণিজ্যমন্ত্রী খন্দকার আবদুল মুক্তাদির।",
+        "summary_en": "Bangladesh and the European Union will hold their first exploratory meeting on a free trade agreement in Dhaka on December 15, Commerce Minister Khandakar Abdul Muktadir said.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
           "economy_business",
-          "governance_law"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
         "published_at": "2026-12-09T18:00:00+00:00",
-        "lead_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী, মেসোসদৃশ উপসর্গ নিয়ে চব্বিশ ঘণ্টায় চারজন মারা গেছেন এবং দেশে মোট মৃত্যু ১,৪৩৬ জনে দাঁড়িয়েছে।",
-        "lead_en": "Four patients died with measles-like symptoms in twenty-four hours, bringing Bangladesh’s combined tally of confirmed and suspected measles-related deaths to 1,436.",
+        "lead_bn": "বাংলাদেশ ও ইউরোপীয় ইউনিয়ন মুক্ত বাণিজ্য চুক্তির বিষয়ে তাদের প্রথম প্রাথমিক বৈঠক ১৫ ডিসেম্বর ঢাকায় অনুষ্ঠিত হবে বলে জানিয়েছেন বাণিজ্যমন্ত্রী খন্দকার আবদুল মুক্তাদির।",
+        "lead_en": "Bangladesh and the European Union will hold their first exploratory meeting on a free trade agreement in Dhaka on December 15, Commerce Minister Khandakar Abdul Muktadir said.",
         "bullets_bn": [
-          "স্বাস্থ্য অধিদপ্তর সর্বশেষ সব মৃত্যুকে সংগৃহীত তথ্যে সন্দেহভাজন মেসোসদৃশ মৃত্যু হিসেবে শ্রেণিবদ্ধ করেছে।",
-          "এই সময়ে ১,০৯২টি নতুন সন্দেহভাজন মেসোসের রোগী শনাক্ত হয়েছে এবং জাতীয়ভাবে মোট সন্দেহভাজন রোগীর সংখ্যা দাঁড়িয়েছে ২,৭৬,৭০৬ জনে।",
-          "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী, গত মার্চ থেকে দেশজুড়ে ২,৪৮,৬২১ জন সন্দেহভাজন মেসোস রোগী হাসপাতালে ভর্তি হয়েছেন।"
+          "উভয় পক্ষ এফটিএ স্বাক্ষরের ইচ্ছা প্রকাশ করে চিঠি বিনিময় করেছে।",
+          "বৈঠকে বিনিয়োগ, শুল্ক, উৎপত্তির নিয়ম এবং প্রয়োগের বিধান নিয়ে আলোচনা হবে।",
+          "আলোচনা চূড়ান্ত পর্যায়ে নিতে মোট ১৬ দফা বৈঠকের পরিকল্পনা রয়েছে।"
         ],
         "bullets_en": [
-          "The Directorate General of Health Services classified all the latest fatalities as suspected measles deaths.",
-          "During the period, 1,092 new suspected measles cases were reported, bringing the cumulative number to 2,76,706.",
-          "Since March, 2,48,621 patients with suspected measles have been hospitalised across the country according to data."
+          "Both sides have exchanged letters expressing their intention to sign an FTA.",
+          "The meeting will discuss investment, tariffs, rules of origin, and enforcement provisions.",
+          "A total of 16 rounds of meetings are planned to take negotiations to their final stage."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "মেসোসদৃশ উপসর্গে চারজনের মৃত্যু",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "স্বল্পোন্নত দেশের তালিকা থেকে উত্তরণের পর শুল্কমুক্ত সুবিধা ধরে রাখতে বাংলাদেশের বিভিন্ন দেশের সঙ্গে বাণিজ্য চুক্তি করার প্রচেষ্টার অংশ এটি। এর আগে জাপান ও দক্ষিণ কোরিয়ার সঙ্গে চুক্তি হয়েছে এবং মালয়েশিয়ার সঙ্গে এফটিএ নিয়ে আলোচনা চলছে। জাতিসংঘ বাংলাদেশের প্রস্তুতির সময়সীমা তিন বছর বাড়িয়ে ২০২৯ সালের ২৪ নভেম্বর পর্যন্ত নির্ধারণ করেছে।",
+        "details_en": "This is part of Bangladesh's broader efforts to secure preferential market access after LDC graduation. Earlier, Bangladesh signed agreements with Japan and South Korea, and talks with Malaysia are ongoing. The UN extended the preparatory period until November 24, 2029.",
+        "hook_bn": "১৫ ডিসেম্বর বসছে বাংলাদেশ-ইইউ এফটিএ বৈঠক",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "ইউরোপীয় ইউনিয়নের সঙ্গে মুক্ত বাণিজ্য চুক্তি বাংলাদেশের অর্থনীতিতে কেমন প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
       },
       "desk_importance": 6.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-09T18:03:15.279151+00:00"
+        "checked_at": "2026-12-09T19:02:10.006890+00:00"
       }
     },
     {
-      "story_id": "919a00e5-fc9c-57c2-9fb1-5a81fcb84300",
-      "primary_category": "world_diplomacy",
+      "story_id": "570e934e-3398-51ec-bc8d-879979a5c24b",
+      "primary_category": "climate_environment",
       "interest_categories": [
+        "climate_environment",
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#Paraguay",
+        "#Asuncion",
+        "#PedroAlliana"
       ],
-      "image_url": "https://images.unsplash.com/photo-1693139062697-f5f8663217fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aXJhbiUyMGRlY2xhcmVzJTIwd2lsbCUyMHBlcm1hbmVudGx5JTIwZGlwbG9tYWN5fGVufDF8MHx8fDE3OTY4MzkzNjh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1978c0f38d8-1796831425.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-09T17:50:18+00:00",
+      "published_at": "2026-12-09T17:57:24+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8657,
+      "importance_score": 5.0,
+      "rank_score": 2.3503,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825503/%E0%A6%B9%E0%A6%B0%E0%A6%AE%E0%A7%81%E0%A6%9C-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A6%96%E0%A6%A8%E0%A7%8B-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8",
-          "title": "হরমুজ প্রণালির নিয়ন্ত্রণ কখনো ছাড়বে না ইরান: আইআরজিসি",
-          "snippet": "হরমুজ প্রণালির নিয়ন্ত্রণ কখনো ছাড়বে না ইরান: আইআরজিসি"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
+          "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+          "snippet": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1188730",
-          "title": "হরমুজ প্রণালির নিয়ন্ত্রণ ‘চিরকাল’ নিজেদের হাতে রাখার ঘোষণা ইরানের",
-          "snippet": "হরমুজ প্রণালির নিয়ন্ত্রণ ‘চিরকাল’ নিজেদের হাতে রাখার ঘোষণা ইরানের"
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/paraguay-storm-deaths-asuncion-power-outages/",
+          "title": "প্যারাগুয়েতে ঝড়ে অন্তত ১১ জন নিহত, রাজধানীতে বিদ্যুৎ বিভ্রাট",
+          "snippet": "প্যারাগুয়েতে ঝড়ে অন্তত ১১ জন নিহত, রাজধানীতে বিদ্যুৎ বিভ্রাট"
         }
       ],
       "daily_buzz": {
-        "title_bn": "হরমুজ প্রণালির নিয়ন্ত্রণ স্থায়ীভাবে নিজেদের হাতে রাখার ঘোষণা দিল ইরান",
-        "title_en": "Iran declares it will permanently retain control of the Strait of Hormuz",
-        "summary_bn": "কৌশলগতভাবে গুরুত্বপূর্ণ হরমুজ প্রণালির নিয়ন্ত্রণ চিরকাল নিজেদের হাতে রাখার ঘোষণা দিয়েছে ইরানের ইসলামিক রেভল্যুশনারি গার্ড কর্পস (আইআরজিসি)।",
-        "summary_en": "Iran's Islamic Revolutionary Guard Corps declared that control of the strategically important Strait of Hormuz will permanently remain in Iranian hands.",
+        "title_bn": "প্যারাগুয়েতে ঝড়ে ১১ জনের মৃত্যু ও আট লাখ মানুষের পানি সংকট",
+        "title_en": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+        "summary_bn": "প্যারাগুয়েতে প্রবল ঝড়ে অন্তত ১১ জনের মৃত্যু হয়েছে এবং রাজধানী আসুনসিয়ন ও আশপাশের এলাকায় আট লাখ মানুষের সুপেয় পানির সরবরাহ বন্ধ রয়েছে।",
+        "summary_en": "A thunderstorm has left at least 11 dead in Paraguay and knocked out drinking water for 800,000 people.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "climate_environment",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-09T17:50:18+00:00",
-        "lead_bn": "কৌশলগতভাবে গুরুত্বপূর্ণ হরমুজ প্রণালির নিয়ন্ত্রণ চিরকাল নিজেদের হাতে রাখার ঘোষণা দিয়েছে ইরানের ইসলামিক রেভল্যুশনারি গার্ড কর্পস (আইআরজিসি)।",
-        "lead_en": "Iran's Islamic Revolutionary Guard Corps declared that control of the strategically important Strait of Hormuz will permanently remain in Iranian hands.",
+        "published_at": "2026-12-09T17:57:24+00:00",
+        "lead_bn": "প্যারাগুয়েতে প্রবল ঝড়ে অন্তত ১১ জনের মৃত্যু হয়েছে এবং রাজধানী আসুনসিয়ন ও আশপাশের এলাকায় আট লাখ মানুষের সুপেয় পানির সরবরাহ বন্ধ রয়েছে।",
+        "lead_en": "A thunderstorm has left at least 11 dead in Paraguay and knocked out drinking water for 800,000 people.",
         "bullets_bn": [
-          "আইআরজিসি জানিয়েছে, কৌশলগত এই জলপথের ওপর নিজেদের কর্তৃত্ব ইরান স্থায়ীভাবে বজায় রাখবে।",
-          "সংস্থাটির মতে, জলপথটির নিয়ন্ত্রণ চিরকাল ইরানের হাতেই থাকবে।",
-          "ইরানি বাহিনী শত্রুপক্ষের গতিবিধির ওপর নজর রাখছে এবং যেকোনো পরিস্থিতি মোকাবিলায় প্রস্তুত রয়েছে।"
+          "প্রেসিডেন্ট পেদ্রো আলিয়ানা আসুনসিয়ন ও পাঁচ প্রদেশে ত্রিশ দিনের জন্য জরুরি অবস্থা ঘোষণা করেছেন।",
+          "স্বেচ্ছাসেবী ফায়ার সার্ভিসের কমান্ডার মার্কো আলমাদা জানান, ধসে পড়া বাড়িঘর, উল্টে যাওয়া গাড়ি ও বিদ্যুৎস্পৃষ্ট হয়ে এই হতাহতের ঘটনা ঘটে।",
+          "ঝড়ের কারণে রাজধানী আসুনসিয়নের মূল এলাকার আশির শতাংশ এলাকায় বিদ্যুৎ সংযোগ বিচ্ছিন্ন হয়ে পড়েছে।"
         ],
         "bullets_en": [
-          "The IRGC stated that Iran will permanently maintain its authority over the strategic waterway.",
-          "According to the organization, control of the waterway will remain in Iran's hands forever.",
-          "Iranian forces are monitoring enemy movements and are prepared to deal with any situation."
+          "President Pedro Alliana declared a 30-day state of emergency in Asuncion and five provinces.",
+          "Volunteer Fire Department Commander Marco Almada stated that victims died from collapsing homes, overturning vehicles, and electrocution.",
+          "The storm knocked out power to 80 percent of the metropolitan area around the capital of Asuncion."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "'চিরকাল' ইরানের হাতে থাকবে হরমুজ প্রণালি",
-        "kicker_bn": null,
+        "hook_bn": "প্যারাগুয়েতে ঝড়ে ১১ জনের মৃত্যু",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
-        "question_bn": "ইরানের এই স্থায়ী নিয়ন্ত্রণ প্রতিষ্ঠার ঘোষণাকে আপনি কীভাবে দেখছেন?"
+        "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 2,
       "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-09T18:03:15.279151+00:00"
-      }
-    },
-    {
-      "story_id": "0985426d-feeb-5b2d-8453-cce2136c2899",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness"
-      ],
-      "region": "international",
-      "tags": [
-        "#Sports",
-        "#BangladeshCricket"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-09%2Fi96wjqkp%2FHZFNua3bgAAteja.jpg?rect=0%2C0%2C2000%2C1050&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-09T16:32:33+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.5869,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/cricket/6osavyyl4m",
-          "title": "১,০২৪ বারে ঘটে মাত্র একবার, অবিশ্বাস্য কীর্তি গড়লেন কামিন্স",
-          "snippet": "১,০২৪ বারে ঘটে মাত্র একবার, অবিশ্বাস্য কীর্তি গড়লেন কামিন্স"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825499/%E0%A7%AC%E0%A7%AB-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AD%E0%A7%87%E0%A6%99%E0%A7%87-%E0%A6%87%E0%A6%A4%E0%A6%BF%E0%A6%B9%E0%A6%BE%E0%A6%B8-%E0%A6%97%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F-%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%B8",
-          "title": "৬৫ বছরের রেকর্ড ভেঙে ইতিহাস গড়লেন প্যাট কামিন্স",
-          "snippet": "৬৫ বছরের রেকর্ড ভেঙে ইতিহাস গড়লেন প্যাট কামিন্স"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "টানা ১০ টেস্টে টস জিতে বিশ্ব রেকর্ড গড়লেন প্যাট কামিন্স",
-        "title_en": "Pat Cummins sets world record by winning toss in ten consecutive Tests",
-        "summary_bn": "অস্ট্রেলিয়ার অধিনায়ক প্যাট কামিন্স নিউজিল্যান্ডের বিপক্ষে পার্থ টেস্টে টস জিতে টেস্ট ইতিহাসে টানা ১০ বার টস জেতা প্রথম অধিনায়ক হয়েছেন।",
-        "summary_en": "Australia captain Pat Cummins became the first captain in Test history to win the toss 10 consecutive times.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-09T16:32:33+00:00",
-        "lead_bn": "অস্ট্রেলিয়ার অধিনায়ক প্যাট কামিন্স নিউজিল্যান্ডের বিপক্ষে পার্থ টেস্টে টস জিতে টেস্ট ইতিহাসে টানা ১০ বার টস জেতা প্রথম অধিনায়ক হয়েছেন।",
-        "lead_en": "Australia captain Pat Cummins became the first captain in Test history to win the toss 10 consecutive times.",
-        "bullets_bn": [
-          "নিউজিল্যান্ডের বিপক্ষে পার্থ টেস্টে টস জিতে ব্যাটিংয়ের সিদ্ধান্ত নিয়েছেন কামিন্স।",
-          "কামিন্সের আগের রেকর্ডটি ছিল ইংল্যান্ডের কলিন কাউড্রের, যিনি ১৯৬০ থেকে ১৯৬১ সালের মধ্যে টানা ৯ টেস্টে টস জিতেছিলেন।",
-          "একটি কয়েনের টানা ১০ বার একই পিঠ ওঠার সম্ভাবনা ১ হাজার ২৪ ভাগের মাত্র এক ভাগ।"
-        ],
-        "bullets_en": [
-          "Cummins elected to bat after winning the toss in the Perth Test against New Zealand.",
-          "The previous record was held by England's Colin Cowdrey, who won the toss in nine consecutive Tests between 1960 and 1961.",
-          "The probability of a coin landing the same way 10 consecutive times is one in 1,024."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গত বছরের জুনে বার্বাডোজে ওয়েস্ট ইন্ডিজের বিপক্ষে টেস্ট দিয়ে কামিন্সের এই সৌভাগ্যের যাত্রা শুরু হয়। ৩৩ বছর বয়সী এই পেসারের নেতৃত্বে ২০২১ সালের ডিসেম্বরে অস্ট্রেলিয়ার অধিনায়ক হওয়ার পর ৪৪টি টেস্টের মধ্যে ২৬ বার টস জিতেছেন তিনি। ২০২৩ সালের অ্যাশেজে প্রথম চার টেস্টে টস হারলেও পঞ্চম টেস্টে জিতে বিব্রতকর পরিস্থিতি এড়ান তিনি।",
-        "details_en": "Cummins' run of good fortune began in June of last year with a Test against West Indies in Barbados. Since becoming Australia captain in December 2021, the 33-year-old fast bowler has won the toss 26 times in 44 Tests. During the 2023 Ashes, he lost the toss in the first four Tests before winning in the fifth.",
-        "hook_bn": "টানা ১০ বার টস জিতে বিশ্ব রেকর্ড",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "ক্রিকেট খেলায় টস কি ম্যাচের ফলাফলে বড় কোনো প্রভাব ফেলে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-09T18:03:15.279151+00:00"
+        "checked_at": "2026-12-09T19:02:10.006890+00:00"
       }
     }
   ]
