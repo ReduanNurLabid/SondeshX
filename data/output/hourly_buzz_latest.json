@@ -1,5 +1,75 @@
 {
-  "updated_at": "2026-12-09T00:00:52.026319",
-  "total_stories": 0,
-  "stories": []
+  "updated_at": "2026-12-09T01:00:59.728531",
+  "total_stories": 1,
+  "stories": [
+    {
+      "story_id": "f5a0a7b5-b6ec-5cd7-a6f1-b2eb4130202c",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Iran",
+        "#US",
+        "#Houthis",
+        "#Riyadh"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261124__D8GC663__v4__HighRes__SaudiUrbanismRiyadh-1796275484.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3935,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+          "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+          "snippet": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্র নতুন নিষেধাজ্ঞা দিল এবং রিয়াদে হুথির ক্ষেপণাস্ত্র হামলা হয়েছে",
+        "title_en": "US tightens sanctions as Houthi missile hits tower in Riyadh",
+        "summary_bn": "যুক্তরাষ্ট্র ইরানের ওপর নতুন নিষেধাজ্ঞা আরোপ করেছে এবং হুথিরা সৌদি আরবে ক্ষেপণাস্ত্র হামলা চালিয়ে রিয়াদের একটি টাওয়ারে আঘাত হেনেছে।",
+        "summary_en": "The US has slapped new sanctions on Iran as Houthis fired missiles at Saudi Arabia, hitting a tower in Riyadh.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-09T00:00:00+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ইরানের ওপর নতুন নিষেধাজ্ঞা আরোপ করেছে এবং হুথিরা সৌদি আরবে ক্ষেপণাস্ত্র হামলা চালিয়ে রিয়াদের একটি টাওয়ারে আঘাত হেনেছে।",
+        "lead_en": "The US has slapped new sanctions on Iran as Houthis fired missiles at Saudi Arabia, hitting a tower in Riyadh.",
+        "bullets_bn": [
+          "যুক্তরাষ্ট্র ইরানের ওপর নতুন নিষেধাজ্ঞা আরোপ করেছে।",
+          "হুথিরা সৌদি আরবের দিকে ব্যালিস্টিক ও ক্রুজ ক্ষেপণাস্ত্র নিক্ষেপ করেছে।",
+          "ক্ষেপণাস্ত্রটি রিয়াদের একটি টাওয়ারে গিয়ে আঘাত হেনেছে।"
+        ],
+        "bullets_en": [
+          "The US has slapped new sanctions on Iran.",
+          "Houthis fired ballistic and cruise missiles at Saudi Arabia.",
+          "A missile hit a tower in Riyadh."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "রিয়াদে টাওয়ারে হুথির ক্ষেপণাস্ত্র হামলা",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-09T01:01:38.796352+00:00"
+      }
+    }
+  ]
 }
