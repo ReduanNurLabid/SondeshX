@@ -1,321 +1,86 @@
 {
-  "updated_at": "2026-12-09T02:00:44.825958",
-  "total_stories": 4,
+  "updated_at": "2026-12-09T03:00:54.268854",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "c72fbaa1-6607-5492-9040-3acaa20b513b",
-      "primary_category": "society_education",
+      "story_id": "1cbb92c2-b27a-5577-99c4-a7774a31e489",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
-        "economy_business",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#TariqueRahman",
-        "#ECNEC",
-        "#HealthSector"
+        "#NuhAlamLenin",
+        "#AwamiLeague",
+        "#Kalabagan",
+        "#DhakaPolice"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/185067/p1-lead-outline.jpg",
+      "image_url": "https://images.unsplash.com/photo-1700616270314-684a2fbf542b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Zm9ybWVyJTIwYXdhbWklMjBsZWFndWUlMjBsZWFkZXIlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTY3ODUyODZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-09T02:00:52.856838+00:00",
+      "published_at": "2026-12-09T02:33:19+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.2549,
+      "importance_score": 7.0,
+      "rank_score": 4.7696,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/economy/big-projects-grassroots-service-upgrade-okayed-for-health-sector",
-          "title": "Big projects, grassroots service upgrade okayed for health sector",
-          "snippet": "Big projects, grassroots service upgrade okayed for health sector"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427053/former-awami-league-leader-nuh-alam-lenin-detained",
+          "title": "Former Awami League leader Nuh Alam Lenin detained",
+          "snippet": "Former Awami League leader Nuh Alam Lenin detained"
         },
         {
           "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825341/%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%89%E0%A6%AA%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%85%E0%A6%AC%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BE%E0%A6%AE%E0%A7%8B%E0%A6%B0-%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A7%9F%E0%A6%A8%E0%A7%87",
-          "title": "ইউনিয়ন থেকে উপজেলা স্বাস্থ্য অবকাঠামোর উন্নয়নে একনেকে প্রকল্প অনুমোদন",
-          "snippet": "ইউনিয়ন থেকে উপজেলা স্বাস্থ্য অবকাঠামোর উন্নয়নে একনেকে প্রকল্প অনুমোদন"
+          "url": "https://www.ittefaq.com.bd/825348/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE",
+          "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক প্রেসিডিয়াম সদস্য আটক",
+          "snippet": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক প্রেসিডিয়াম সদস্য আটক"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/awami-league-leader-nuh-ul-alam-lenin-whose/",
+          "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা নূহ-উল-আলম লেনিন আটক",
+          "snippet": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা নূহ-উল-আলম লেনিন আটক"
         }
       ],
       "daily_buzz": {
-        "title_bn": "স্বাস্থ্য খাতে ৬১৬ দশমিক ৭১ বিলিয়ন টাকার তিনটি বড় প্রকল্প অনুমোদিত হয়েছে।",
-        "title_en": "Three big health sector projects worth Tk 616.71 billion approved.",
-        "summary_bn": "সরকার ৬১৬ দশমিক ৭১ বিলিয়ন টাকা ব্যয়ে স্বাস্থ্য খাতের তিনটি বড় প্রকল্প এবং বিশাল জনবল নিয়োগের পরিকল্পনা অনুমোদন করেছে।",
-        "summary_en": "The government approved three big-budget health-sector projects costing Tk 616.71 billion along with a plan for huge manpower recruitment.",
+        "title_bn": "পুলিশের হাতে আটক হলেন সাবেক আওয়ামী লীগ নেতা নূহ-উল-আলম লেনিন।",
+        "title_en": "Former Awami League leader Nuh Alam Lenin detained by police.",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক প্রেসিডিয়াম ও উপদেষ্টা পরিষদের সদস্য নূহ-উল-আলম লেনিনকে রাজধানীর কলাবাগান থেকে আটক করেছে পুলিশ।",
+        "summary_en": "Police have detained former Awami League presidium and advisory council member Nuh Alam Lenin from Kalabagan in Dhaka.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "economy_business",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-09T02:00:52.856838+00:00",
-        "lead_bn": "সরকার ৬১৬ দশমিক ৭১ বিলিয়ন টাকা ব্যয়ে স্বাস্থ্য খাতের তিনটি বড় প্রকল্প এবং বিশাল জনবল নিয়োগের পরিকল্পনা অনুমোদন করেছে।",
-        "lead_en": "The government approved three big-budget health-sector projects costing Tk 616.71 billion along with a plan for huge manpower recruitment.",
+        "published_at": "2026-12-09T02:33:19+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক প্রেসিডিয়াম ও উপদেষ্টা পরিষদের সদস্য নূহ-উল-আলম লেনিনকে রাজধানীর কলাবাগান থেকে আটক করেছে পুলিশ।",
+        "lead_en": "Police have detained former Awami League presidium and advisory council member Nuh Alam Lenin from Kalabagan in Dhaka.",
         "bullets_bn": [
-          "একনেক সভায় মোট আটটি প্রকল্পের অনুমোদন দেওয়া হয়েছে যার মোট ব্যয় ৭২৭ দশমিক ৪৫ বিলিয়ন টাকা।",
-          "প্রধানমন্ত্রী তারেক রহমান প্রাথমিক স্বাস্থ্যসেবা শক্তিশালী করার এবং দেশব্যাপী শহরমুখী না হয়ে স্থানীয়ভাবে চিকিৎসা পাওয়ার নির্দেশ দিয়েছেন।",
-          "সরকার ধাপে ধাপে ১ লাখ স্বাস্থ্যকর্মী নিয়োগের নির্বাচনী প্রতিশ্রুতি পূরণের কথা পুনর্ব্যক্ত করেছে।"
+          "পুলিশের একটি দল লেক সার্কাস রোডের বাসায় অভিযান চালিয়ে তাকে হেফাজতে নেয়।",
+          "স্থানীয় বাসিন্দাদের দেওয়া তথ্যের ভিত্তিতে পুলিশ তার বাসায় যায় বলে কলাবাগান থানার ভারপ্রাপ্ত কর্মকর্তা মো. ফজলে আশিক জানান।",
+          "তাকে আটকের পর পুলিশ হেফাজতে নেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "The ECNEC endorsed a total of eight projects with an aggregate cost of Tk 727.45 billion.",
-          "Prime Minister Tarique Rahman directed officials to strengthen primary healthcare so people get treatment locally without traveling to cities.",
-          "The government reiterated its election pledge to recruit 100,000 health workers in phases."
-        ],
-        "impact_bn": "এর মাধ্যমে সাধারণ মানুষ স্থানীয়ভাবে প্রাথমিক স্বাস্থ্যসেবা পাবে এবং শহরমুখী হওয়ার প্রয়োজন কমবে।",
-        "impact_en": "People will be able to get necessary treatment locally without having to travel to cities.",
-        "details_bn": "ঢাকাতে প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে অনুষ্ঠিত একনেক সভায় মোট আটটি প্রকল্প অনুমোদিত হয়। এই আটটি প্রকল্পের ব্যয়ের প্রায় ৮৫ শতাংশই তিনটি স্বাস্থ্য প্রকল্প বহন করছে। এর বাইরে সরকার ইউনিয়ন ও উপজেলা পর্যায়ে স্বাস্থ্যসেবার অবকাঠামো উন্নয়নে ৫৮ হাজার ৩০৮ কোটি টাকা ব্যয় করবে, যার মধ্যে ১ হাজার ৬৮১টি ইউনিয়নে প্রাথমিক স্বাস্থ্যকেন্দ্র নির্মাণ ও সংস্কার এবং ৪৪৫টি উপজেলা স্বাস্থ্য কমপ্লেক্সের অবকাঠামো উন্নয়ন অন্তর্ভুক্ত রয়েছে।",
-        "details_en": "The projects were endorsed at a meeting of the ECNEC in Dhaka with Prime Minister Tarique Rahman presiding. The three health projects account for nearly 85 per cent of the total expenditures estimated for the eight projects. Meanwhile, the government will spend Tk 58.308 billion to build and renovate primary health centers in 1,681 unions and develop infrastructure in 445 upazila health complexes.",
-        "hook_bn": "গ্রামে বসেই মিলবে স্বাস্থ্যসেবা",
-        "kicker_bn": "স্বাস্থ্য খাত",
-        "share_value": true,
-        "question_bn": "আপনার এলাকার ইউনিয়ন বা উপজেলা স্বাস্থ্যকেন্দ্রে চিকিৎসাসেবার মান কেমন মনে হয়?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-09T02:01:42.976075+00:00"
-      }
-    },
-    {
-      "story_id": "c1de8f14-f6fc-5963-8ffb-04075a555bc0",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#GasConsumption",
-        "#LNG",
-        "#EnergyCrisis",
-        "#IEEFA"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/28/lng_bangladesh.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-09T01:10:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.427,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/energy/gas-consumption-falls-11-year-low-domestic-production-drops-9-1627681",
-          "title": "Gas consumption falls to 11-year low as domestic production drops 9%",
-          "snippet": "Gas consumption falls to 11-year low as domestic production drops 9%"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "দেশে গ্যাসের ব্যবহার ১১ বছরের সর্বনিম্নে নেমেছে",
-        "title_en": "Gas consumption in Bangladesh falls to an 11-year low",
-        "summary_bn": "রেকর্ড পরিমাণ এলএনজি আমদানির পরও দেশে গ্যাসের মোট ব্যবহার ১১ বছরের মধ্যে সর্বনিম্নে নেমেছে।",
-        "summary_en": "Domestic gas consumption fell to an 11-year low despite a record volume of imported liquefied natural gas.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-09T01:10:00+00:00",
-        "lead_bn": "রেকর্ড পরিমাণ এলএনজি আমদানির পরও দেশে গ্যাসের মোট ব্যবহার ১১ বছরের মধ্যে সর্বনিম্নে নেমেছে।",
-        "lead_en": "Domestic gas consumption fell to an 11-year low despite a record volume of imported liquefied natural gas.",
-        "bullets_bn": [
-          "হাইড্রোকার্বন ইউনিটের প্রতিবেদন অনুযায়ী, গ্যাসের ব্যবহার ১.৫ শতাংশ কমে ৮৮৭ বিলিয়ন ঘনফুট হয়েছে।",
-          "বয়স্ক গ্যাসফিল্ড থেকে উৎপাদন কমে যাওয়ায় দেশীয় উৎপাদন ৬৭.৬৪ বিলিয়ন ঘনফুট কমে ৬২৮ বিলিয়ন ঘনফুটে দাঁড়িয়েছে।",
-          "আইইইএফএ-এর জ্বালানি বিশ্লেষক শফিকুল আলম জানান, সঞ্চালন ও বিতরণ ক্ষতি কমালে বছরে প্রায় ৬০ বিলিয়ন ঘনফুট গ্যাস বাঁচানো সম্ভব।"
-        ],
-        "bullets_en": [
-          "Consumption dropped 1.5% to 887 billion cubic feet, according to a Hydrocarbon Unit report.",
-          "Domestic output fell by 67.64 Bcf to 628 Bcf as ageing fields lost production.",
-          "Shafiqul Alam of IEEFA stated that reducing transmission and distribution losses could save up to 60 Bcf annually."
+          "A police team took him into custody during a raid at his Lake Circus Road residence on Tuesday night.",
+          "Kalabagan police station Officer-in-Charge Md Fazle Ashik said police were sent to the residence following information from local residents.",
+          "He has been taken into police custody following his detention."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "হাইড্রোকার্বন ইউনিটের তথ্য অনুযায়ী, গ্যাসের এই ব্যবহার ২০১৯-১৯ অর্থবছরের সর্বোচ্চ পর্যায় থেকে প্রায় ১৫ শতাংশ কম। আমদানিকৃত ৩৩৮ বিলিয়ন ঘনফুট এলএনজি দিয়েও দেশীয় উৎপাদনের পতন ঠেকানো যায়নি। মোট উপলব্ধ ৯৬৭ বিলিয়ন ঘনফুট গ্যাসের মধ্যে প্রায় ৭৯ বিলিয়ন ঘনফুট বা ৮.২৩ শতাংশ অপচয় হয়েছে। বিশ্লেষকদের মতে, ১০ ডলার প্রতি মিলিয়ন ব্রিটিশ থার্মাল ইউনিট দরে এই অপচয়ের বাৎসরিক আর্থিক ক্ষতি প্রায় ৮০ কোটি ডলার।",
-        "details_en": "According to the Hydrocarbon Unit, consumption is nearly 15% below the FY2018-19 peak. LNG imports of 338 Bcf failed to offset falling domestic output. More than 79 Bcf, or 8.23%, of the nearly 967 Bcf total available gas was lost before reaching consumers. Analysts note annual losses would be around $800 million at $10 per MMBtu, while LNG currently costs $18-19 per MMBtu.",
-        "hook_bn": "গ্যাসের ব্যবহার ১১ বছরের সর্বনিম্নে",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "কলাবাগানের বাসা থেকে নূহ-উল-আলম লেনিন আটক",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
+      "outlet_count": 3,
+      "trending": true,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-09T02:01:42.976075+00:00"
-      }
-    },
-    {
-      "story_id": "c5993938-fc23-543a-97da-10db80acf406",
-      "primary_category": "tech_innovation",
-      "interest_categories": [
-        "tech_innovation",
-        "world_diplomacy",
-        "economy_business",
-        "sports_fitness"
-      ],
-      "region": "international",
-      "tags": [
-        "#Nvidia",
-        "#Megaspeed",
-        "#USJusticeDepartment"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/09/xpqtrupgo5pdrk6hxcide5gdsq.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-09T01:40:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.75,
-      "rank_score": 3.2396,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/usa/us-alleges-chinese-ceo-worked-megaspeed-divert-nvidia-technology-china-1627691",
-          "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-          "snippet": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/barca-beat-manchester-city-bayern-make-history/",
-          "title": "ম্যানসিটির বিপক্ষে জিতে শীর্ষে বার্সা, বায়ার্নের হারে গড়ল ইতিহাস",
-          "snippet": "ম্যানসিটির বিপক্ষে জিতে শীর্ষে বার্সা, বায়ার্নের হারে গড়ল ইতিহাস"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মার্কিন প্রযুক্তি চীনে পাচারের অভিযোগে চীনা ব্যবসায়ী অভিযুক্ত",
-        "title_en": "Chinese businessman accused of diverting US technology to China",
-        "summary_bn": "যুক্তরাষ্ট্রের বিচার বিভাগ এক চীনা ব্যবসায়ীকে সিঙ্গাপুরের ক্লাউড প্রতিষ্ঠান মেগাসপিডের সাথে মিলে এনভিডিয়া প্রযুক্তি চীনে পাচারের দায়ে অভিযুক্ত করেছে।",
-        "summary_en": "The US Justice Department accused a Chinese businessman of working with Singaporean firm Megaspeed to divert Nvidia technology to China.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation",
-          "world_diplomacy",
-          "economy_business",
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-09T01:40:00+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের বিচার বিভাগ এক চীনা ব্যবসায়ীকে সিঙ্গাপুরের ক্লাউড প্রতিষ্ঠান মেগাসপিডের সাথে মিলে এনভিডিয়া প্রযুক্তি চীনে পাচারের দায়ে অভিযুক্ত করেছে।",
-        "lead_en": "The US Justice Department accused a Chinese businessman of working with Singaporean firm Megaspeed to divert Nvidia technology to China.",
-        "bullets_bn": [
-          "অভিযোগপত্রে বলা হয়েছে, মেগাস্পিড চীনে সংবেদনশীল কৃত্রিম বুদ্ধিমত্তা প্রযুক্তি পাচারে সহায়তা করেছে।",
-          "চীনা ব্যবসায়ী শুওয়েই শাও মেগাস্পিড ও এর গ্রাহকদের জন্য কম্পিউটার সার্ভার কেনায় অর্থায়ন এবং চীনে চালানে সহায়তা করেছেন।",
-          "এনভিডিয়া জানিয়েছে যে তারা মার্কিন সরকারের সাথে সহযোগিতা করছে।"
-        ],
-        "bullets_en": [
-          "The federal indictment alleges Megaspeed facilitated the diversion of sensitive artificial intelligence technology to China.",
-          "Chinese businessman Shuwei Shao financed computer servers for Megaspeed and co-ordinated their shipment to China.",
-          "Nvidia stated that it was co-operating with the US government."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "চীনে এনভিডিয়া প্রযুক্তি পাচারের অভিযোগ",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 3.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-09T02:01:42.976075+00:00"
-      }
-    },
-    {
-      "story_id": "ef0ea41c-f803-527a-ba39-d54bae854eb9",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#FrankMiller",
-        "#Batman",
-        "#Daredevil",
-        "#SinCity"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-08T19:15:56+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 1.8659,
-      "sources": [
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-          "snippet": "Batman and Daredevil comic book author Frank Miller dies at 69"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/batman-daredevil-comic-book-writer-frank-miller-dies-69-1627666",
-          "title": "Batman, Daredevil comic book writer Frank Miller dies at 69",
-          "snippet": "Batman, Daredevil comic book writer Frank Miller dies at 69"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/culture/news/legendary-comic-book-writer-frank-miller-dies-69-4356211",
-          "title": "Legendary comic book writer Frank Miller dies at 69",
-          "snippet": "Legendary comic book writer Frank Miller dies at 69"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-          "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-          "snippet": "Batman and Sin City comic book writer Frank Miller dies at 69"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ব্যাটম্যান ও ডেয়ারডেভিলের কমিক বইয়ের লেখক ফ্রাঙ্ক মিলার মারা গেছেন",
-        "title_en": "Batman and Daredevil comic book author Frank Miller dies",
-        "summary_bn": "ব্যাটম্যান ও ডেয়ারডেভিল সিরিজের গল্পকার এবং খ্যাতিমান কার্টুনিস্ট ফ্রাঙ্ক মিলার মারা গেছেন, যার বয়স হয়েছিল ৬৯ বছর।",
-        "summary_en": "Frank Miller, the acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series, has died aged 69.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-08T19:15:56+00:00",
-        "lead_bn": "ব্যাটম্যান ও ডেয়ারডেভিল সিরিজের গল্পকার এবং খ্যাতিমান কার্টুনিস্ট ফ্রাঙ্ক মিলার মারা গেছেন, যার বয়স হয়েছিল ৬৯ বছর।",
-        "lead_en": "Frank Miller, the acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series, has died aged 69.",
-        "bullets_bn": [
-          "তার পরিবার জানিয়েছে যে তিনি হৃদরোগ এবং রক্তনালীর অবস্থা অ্যাথেরোস্ক্লেরোটিক কার্ডিওভাসকুলার রোগে মারা গেছেন।",
-          "তার ভাই স্টিভ মিলার লিখেছেন, আমার ছোট ভাই আমাকে দেখিয়েছিল কীভাবে স্বপ্ন পূরণ করতে হয়।",
-          "সোশ্যাল মিডিয়ায় শ্রদ্ধা জানিয়ে একজন সহকর্মী কমিক বই লেখক তাকে যুগের সবচেয়ে অনন্য ও প্রভাবশালী স্রষ্টা হিসেবে বর্ণনা করেছেন।"
-        ],
-        "bullets_en": [
-          "His family stated that he died from atherosclerotic cardiovascular disease, a condition affecting the heart and blood vessels.",
-          "His brother, Steve Miller, wrote that his little brother showed him how dreams are accomplished.",
-          "A fellow comic book writer described him on social media as the most singular, dynamic and influential creator of an era."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "মারা গেছেন কমিক লেখক ফ্রাঙ্ক মিলার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 4,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-09T02:01:42.976075+00:00"
+        "checked_at": "2026-12-09T03:01:50.852460+00:00"
       }
     }
   ]
