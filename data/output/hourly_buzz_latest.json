@@ -1,87 +1,487 @@
 {
-  "updated_at": "2026-12-09T07:00:46.406033",
-  "total_stories": 1,
+  "updated_at": "2026-12-09T08:00:49.389942",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "c2cad885-5945-59b7-bd7e-d9f69873a852",
+      "story_id": "50ae29f9-11a6-5be1-9bc4-1cd40e811dc2",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "economy_business"
+        "economy_business",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#DhakaPolice",
-        "#Bangladesh",
-        "#Governance"
+        "#MirzaFakhrulIslamAlamgir",
+        "#MRashiduzzamanMillat",
+        "#HazratShahjalalInternationalAirport"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/12/04/dmp.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/09/28/dhaka-airport-third-terminal1.jpg",
       "image_caption": null,
-      "published_at": "2026-12-09T06:35:00+00:00",
+      "published_at": "2026-12-09T07:35:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.4841,
+      "importance_score": 8.25,
+      "rank_score": 6.6351,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/39-members-activities-banned-organization-among-472-arrested-dhaka-1627911",
-          "title": "39 members of activities-banned organization among 472 arrested in Dhaka",
-          "snippet": "39 members of activities-banned organization among 472 arrested in Dhaka"
+          "url": "https://www.tbsnews.net/economy/aviation/president-fakhrul-inaugurate-dhaka-airport-third-terminal-16-december-1627971",
+          "title": "President Fakhrul to inaugurate Dhaka airport third terminal on 16 December",
+          "snippet": "President Fakhrul to inaugurate Dhaka airport third terminal on 16 December"
         },
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/dhaka-police-arrest-472-file-52-cases-in-a-day",
-          "title": "Dhaka police arrest 472, file 52 cases in a day",
-          "snippet": "Dhaka police arrest 472, file 52 cases in a day"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/crime/post-1231137/",
-          "title": "রাজধানীতে ২৪ ঘণ্টায় গ্রেফতার ৪৭২, মামলা ৫২",
-          "snippet": "রাজধানীতে ২৪ ঘণ্টায় গ্রেফতার ৪৭২, মামলা ৫২"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825393/%E0%A6%86%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A7%A7%E0%A7%AC-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A5%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1",
+          "title": "আগামী ১৬ ডিসেম্বর শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি",
+          "snippet": "আগামী ১৬ ডিসেম্বর শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকায় নিয়মিত অভিযানে ৪৭২ জন গ্রেফতার",
-        "title_en": "Dhaka police arrest 472 people in regular drives",
-        "summary_bn": "ঢাকা মেট্রোপলিটন পুলিশ রাজধানীজুড়ে নিয়মিত অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ মোট ৪৭২ জনকে গ্রেফতার করেছে।",
-        "summary_en": "Dhaka Metropolitan Police arrested 472 people, including 39 members of a banned organisation, during regular drives across the capital.",
+        "title_bn": "১৬ ডিসেম্বর শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি",
+        "title_en": "President to inaugurate Dhaka airport third terminal on 16 December",
+        "summary_bn": "আগামী ১৬ ডিসেম্বর হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর।",
+        "summary_en": "President Mirza Fakhrul Islam Alamgir will inaugurate the third terminal of Hazrat Shahjalal International Airport on 16 December.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "economy_business"
+          "economy_business",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-09T06:35:00+00:00",
-        "lead_bn": "ঢাকা মেট্রোপলিটন পুলিশ রাজধানীজুড়ে নিয়মিত অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ সংগঠনের ৩৯ জনসহ মোট ৪৭২ জনকে গ্রেফতার করেছে।",
-        "lead_en": "Dhaka Metropolitan Police arrested 472 people, including 39 members of a banned organisation, during regular drives across the capital.",
+        "published_at": "2026-12-09T07:35:00+00:00",
+        "lead_bn": "আগামী ১৬ ডিসেম্বর হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল উদ্বোধন করবেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর।",
+        "lead_en": "President Mirza Fakhrul Islam Alamgir will inaugurate the third terminal of Hazrat Shahjalal International Airport on 16 December.",
         "bullets_bn": [
-          "পুলিশ এই অভিযানে মোট ৫২টি মামলা দায়ের করেছে এবং বিভিন্ন অবৈধ সামগ্রী ও মাদকদ্রব্য জব্দ করেছে।",
-          "জব্দ করা মাদকের মধ্যে ১০,৮৬০ পিস ইয়াবা এবং ১০১ প্যাকেট গাঁজা রয়েছে।",
-          "গ্রেফতারকৃতদের বিরুদ্ধে পরবর্তী আইনি কার্যক্রম প্রক্রিয়াধীন রয়েছে।"
+          "বেসামরিক বিমান পরিবহন ও পর্যটনমন্ত্রী এম রশিদুজ্জামান মিল্লাত ৯ ডিসেম্বর এই তথ্য জানিয়েছেন।",
+          "টার্মিনালটি ২২.৫ লাখ বর্গফুট এলাক জুড়ে বিস্তৃত রয়েছে।",
+          "এটি চালু হলে বার্ষিক যাত্রীবাহী ও কার্গো হ্যান্ডলিং ক্ষমতা বৃদ্ধি পাবে।"
         ],
         "bullets_en": [
-          "Police filed 52 cases and seized various illegal items and drugs during the operations.",
-          "The seized drugs included 10,860 yaba pills and 101 packets of cannabis.",
-          "Further legal proceedings against the arrestees are under way."
+          "Civil Aviation and Tourism Minister M Rashiduzzaman Millat disclosed the information on 9 December.",
+          "The terminal spans 22.5 lakh square feet of area.",
+          "Operation will increase annual passenger and cargo handling capacity."
         ],
         "impact_bn": null,
         "impact_en": null,
+        "details_bn": "বাংলাদেশ গত ৩০ নভেম্বর থার্ড টার্মিনাল পরিচালনা ও রক্ষণাবেক্ষণের জন্য একটি জাপানি কনসোর্টিয়ামের সাথে ১৫ বছরের দীর্ঘ প্রতীক্ষিত কনসেশন চুক্তি স্বাক্ষর করেছে। এই টার্মিনালটি দেশের অন্যতম বড় বিমান চালনা অবকাঠামো প্রকল্প। এটি পুরোপুরি চালু হলে বিমানবন্দরের বার্ষিক যাত্রী হ্যান্ডলিং ক্ষমতা বর্তমানের ৮০ লাখ থেকে প্রায় দুই কোটিতে এবং কার্গো ক্ষমতা ২ লাখ টন থেকে ৫ লাখ টনে উন্নীত হবে বলে আশা করা হচ্ছে।",
+        "details_en": "Bangladesh on 30 November signed a 15-year concession agreement with a Japanese consortium to operate and maintain the third terminal. The terminal is one of the country's largest aviation infrastructure projects. Once fully operational, it is set to increase passenger handling capacity from eight million to approximately 20 million and cargo capacity from 2 lakh tonnes to 5 lakh tonnes.",
+        "hook_bn": "১৬ ডিসেম্বর বিমানবন্দর টার্মিনাল উদ্বোধন",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "নতুন টার্মিনাল চালু হলে সেবার মান কতটা উন্নত হতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-09T08:02:06.068804+00:00"
+      }
+    },
+    {
+      "story_id": "5e0163cf-0762-5c08-bb9a-ce7f16d6488a",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Naogaon",
+        "#Weather"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/09/naogaon_winter.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-09T07:20:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.1496,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/naogaon-temperature-drops-115degc-lowest-winter-1627961",
+          "title": "Naogaon temperature drops to 11.5°C, lowest this winter",
+          "snippet": "Naogaon temperature drops to 11.5°C, lowest this winter"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1231118/",
+          "title": "সন্ধ্যায় ঘন কুয়াশা, ভোরে শিশিরে ভেজা পঞ্চগড়",
+          "snippet": "সন্ধ্যায় ঘন কুয়াশা, ভোরে শিশিরে ভেজা পঞ্চগড়"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1188493",
+          "title": "দিনাজপুরে বাড়ছে শীতের তীব্রতা, বিপাকে শ্রমজীবী মানুষেরা",
+          "snippet": "দিনাজপুরে বাড়ছে শীতের তীব্রতা, বিপাকে শ্রমজীবী মানুষেরা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নওগাঁয় তাপমাত্রা কমে ১১.৫ ডিগ্রি সেলসিয়াসে নেমেছে",
+        "title_en": "Naogaon temperature drops to 11.5 degrees Celsius",
+        "summary_bn": "নওগাঁয় এই শীতের সর্বনিম্ন ১১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা রেকর্ড করা হয়েছে এবং শীতের তীব্রতা ক্রমান্বয়ে বাড়ছে।",
+        "summary_en": "The temperature in Naogaon dropped to 11.5 degrees Celsius, the lowest recorded in the district this winter.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-09T07:20:00+00:00",
+        "lead_bn": "নওগাঁয় এই শীতের সর্বনিম্ন ১১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা রেকর্ড করা হয়েছে এবং শীতের তীব্রতা ক্রমান্বয়ে বাড়ছে।",
+        "lead_en": "The temperature in Naogaon dropped to 11.5 degrees Celsius, the lowest recorded in the district this winter.",
+        "bullets_bn": [
+          "বাদলগাছি আবহাওয়া পর্যবেক্ষণ কেন্দ্র ৯ ডিসেম্বর সকাল ৯টায় এই সর্বনিম্ন তাপমাত্রা রেকর্ড করে এবং বাতাসে আর্দ্রতা ছিল ৯৯ শতাংশ।",
+          "দিনের বেলায় রোদের ওম থাকলেও সূর্যাস্তের পর ঠান্ডা বাতাস ফিরে আসে এবং সকালে হালকা কুয়াশা দেখা যায়।",
+          "বাদলগাছি আবহাওয়া পর্যবেক্ষণ কেন্দ্রের ইনচার্জ মিজানুর রহমান জানান যে উত্তর দিক থেকে বয়ে যাওয়া বাতাসের কারণে রাতের তাপমাত্রা কমছে।"
+        ],
+        "bullets_en": [
+          "The Badalgachhi Weather Observatory recorded the minimum temperature at 9am with relative humidity at 99%.",
+          "Sunshine brings warmth during the day while cold winds return after sunset and light fog appears in the morning.",
+          "Mizanur Rahman, in-charge of the Badalgachhi Weather Observatory, said northerly winds were causing nighttime temperatures to drop."
+        ],
+        "impact_bn": "দিনমজুর, ভ্যানচালক ও কৃষকেরা কাজের জন্য সকালে বাইরে যাওয়ার সময় ঠান্ডার হাত থেকে রক্ষা পেতে গরম কাপড় পরছেন।",
+        "impact_en": "Day labourers, van drivers and farmers heading out early for work have been wearing warm clothes to protect themselves from the cold.",
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "ঢাকায় ২৪ ঘণ্টায় গ্রেফতার ৪৭২",
-        "kicker_bn": null,
+        "hook_bn": "নওগাঁয় তাপমাত্রা কমে ১১.৫ ডিগ্রি সেলসিয়াসে নেমেছে",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 7.0,
       "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-09T08:02:06.068804+00:00"
+      }
+    },
+    {
+      "story_id": "277031bf-c92f-5ac7-8cd3-0291e45c37bc",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#SagarRuni",
+        "#DhakaCourt",
+        "#JournalistMurder"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1760872646618-13594fc00567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c2FnYXIlMjBydW5pJTIwbXVyZGVyJTIwcHJvYmUlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTY4MDMzMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-09T07:37:29+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.4967,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/court/427081/sagar-runi-murder-probe-deadline-extended-for",
+          "title": "Sagar-Runi murder probe deadline extended for 132nd time",
+          "snippet": "Sagar-Runi murder probe deadline extended for 132nd time"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/court/sagar-runi-murder-probe-report-submission-deferred-132nd-time-1627941",
+          "title": "Sagar-Runi murder: Probe report submission deferred for 132nd time",
+          "snippet": "Sagar-Runi murder: Probe report submission deferred for 132nd time"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/sagar-runi-murder-probe-deadline-extended-for-132nd-time",
+          "title": "Sagar-Runi murder probe deadline extended for 132nd time",
+          "snippet": "Sagar-Runi murder probe deadline extended for 132nd time"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/law-and-crime/986236/%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A6%B0-%E0%A6%B0%E0%A7%81%E0%A6%A8%E0%A6%BF-%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8-%E0%A7%A7%E0%A7%A9%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A4%E0%A7%8B",
+          "title": "সাগর-রুনি হত্যা মামলার প্রতিবেদন ১৩২ বারের মতো পেছালো",
+          "snippet": "সাগর-রুনি হত্যা মামলার প্রতিবেদন ১৩২ বারের মতো পেছালো"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাগর-রুনি হত্যা মামলার প্রতিবেদন দাখিলের তারিখ পিছিয়ে ১৩ জানুয়ারি নির্ধারণ করা হয়েছে।",
+        "title_en": "Sagar-Runi murder probe report submission postponed to January 13.",
+        "summary_bn": "সাংবাদিক দম্পতি সাগর সরওয়ার ও মেহেরুন রুনি হত্যা মামলার তদন্ত প্রতিবেদন দাখিলের তারিখ পিছিয়ে আগামী বছরের ১৩ জানুয়ারি নির্ধারণ করা হয়েছে।",
+        "summary_en": "The deadline for submitting the investigation report into the murder of journalist couple Sagar Sarowar and Meherun Runi has been pushed back.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-09T07:37:29+00:00",
+        "lead_bn": "সাংবাদিক দম্পতি সাগর সরওয়ার ও মেহেরুন রুনি হত্যা মামলার তদন্ত প্রতিবেদন দাখিলের তারিখ পিছিয়ে আগামী বছরের ১৩ জানুয়ারি নির্ধারণ করা হয়েছে।",
+        "lead_en": "The deadline for submitting the investigation report into the murder of journalist couple Sagar Sarowar and Meherun Runi has been pushed back.",
+        "bullets_bn": [
+          "ঢাকা মেট্রোপলিটন ম্যাজিস্ট্রেট আরিফুল ইসলামের আদালত শুনানি শেষে এই তারিখ নির্ধারণ করেন।",
+          "এ নিয়ে এই দম্পতির হত্যা মামলার প্রতিবেদন দাখিলের তারিখ ১৩২ বার পেছালো।",
+          "মামলাটির তদন্ত প্রতিবেদন দাখিলের জন্য ৮ ডিসেম্বর দিন ধার্য ছিল।"
+        ],
+        "bullets_en": [
+          "The date was set by Dhaka Metropolitan Magistrate Ariful Islam's court following a hearing.",
+          "This marks the 132nd postponement in the case.",
+          "The court had scheduled the submission for December 8."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "২০১২ সালের ১১ ফেব্রুয়ারি রাজধানীর পশ্চিম রাজাবাজারের ভাড়া বাসায় সাংবাদিক দম্পতি সাগর সরওয়ার ও মেহেরুন রুনি খুন হন।",
+        "details_en": "On February 11, 2012, journalist couple Sagar Sarowar and Meherun Runi were murdered at their rented apartment in West Rajabazar in the capital.",
+        "hook_bn": "সাগর-রুনি হত্যা মামলা পিছালো ১৩২ বার",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-09T08:02:06.068804+00:00"
+      }
+    },
+    {
+      "story_id": "6f68f411-0dd5-5b30-8b56-5ef68cb8f904",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Mpox",
+        "#HealthMinistry",
+        "#AirportScreening",
+        "#SardarSakhawatHusain"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/09/health_minister.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-09T07:10:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.3531,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/health/no-need-panic-over-mpox-extra-airport-screening-place-health-minister-1627956",
+          "title": "No need to panic over mpox; extra airport screening in place: Health minister",
+          "snippet": "No need to panic over mpox; extra airport screening in place: Health minister"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825391/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95",
+          "title": "এমপক্স নিয়ে আতঙ্কিত হওয়ার কিছু নেই, সরকার সতর্ক রয়েছে: স্বাস্থ্যমন্ত্রী",
+          "snippet": "এমপক্স নিয়ে আতঙ্কিত হওয়ার কিছু নেই, সরকার সতর্ক রয়েছে: স্বাস্থ্যমন্ত্রী"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/health/news/1188486",
+          "title": "এমপক্স রোধে বিমানবন্দরে নজরদারি-সতর্কতা রয়েছে: স্বাস্থ্যমন্ত্রী",
+          "snippet": "এমপক্স রোধে বিমানবন্দরে নজরদারি-সতর্কতা রয়েছে: স্বাস্থ্যমন্ত্রী"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এমপক্স নিয়ে আতঙ্কের কিছু নেই, বিমানবন্দরে বাড়তি নজরদারি চলছে: স্বাস্থ্যমন্ত্রী",
+        "title_en": "Health minister says extra airport screening in place for mpox",
+        "summary_bn": "বিমানবন্দরে অতিরিক্ত সতর্কতা ও নজরদারি চালু থাকায় এমপক্স নিয়ে আতঙ্কিত হওয়ার কিছু নেই বলে জানিয়েছেন স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন।",
+        "summary_en": "Health Minister Sardar Md Sakhawat Husain has assured the public that there is no reason to panic over mpox as extra screening measures are active at airports.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-09T07:10:00+00:00",
+        "lead_bn": "বিমানবন্দরে অতিরিক্ত সতর্কতা ও নজরদারি চালু থাকায় এমপক্স নিয়ে আতঙ্কিত হওয়ার কিছু নেই বলে জানিয়েছেন স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন।",
+        "lead_en": "Health Minister Sardar Md Sakhawat Husain has assured the public that there is no reason to panic over mpox as extra screening measures are active at airports.",
+        "bullets_bn": [
+          "এমপক্সের প্রাদুর্ভাব থাকা দেশ ও শহর থেকে আসা যাত্রীদের বিমানবন্দরে জ্বর পরীক্ষা সহ বিশেষ নজরদারিতে রাখা হচ্ছে।",
+          "বিদেশফেরত আরেকজনের দেহে এমপক্স শনাক্ত হওয়ার পর তাকে আইসোলেশনে রেখে চিকিৎসা দেওয়া হচ্ছে বলে নিশ্চিত করেন মন্ত্রী।",
+          "একই দেশ থেকে আসা আক্রান্ত দুই রোগীর সংস্পর্শে আসা ব্যক্তিদের শনাক্ত করে পরীক্ষার উদ্যোগ নিয়েছে কর্তৃপক্ষ।"
+        ],
+        "bullets_en": [
+          "Passengers arriving from countries and cities with reported mpox cases are undergoing fever screening and health monitoring at airports.",
+          "The minister confirmed that a recently returned passenger diagnosed with mpox has been placed under isolation and treatment.",
+          "Authorities are currently tracing and testing people who came into contact with both infected patients, who arrived from the same country."
+        ],
+        "impact_bn": "এমপক্সের প্রাদুর্ভাব থাকা দেশগুলো থেকে আসা যাত্রীদের বিমানবন্দরে বিশেষ স্বাস্থ্য পরীক্ষা ও জ্বর স্ক্রিনিংয়ের মুখোমুখি হতে হবে।",
+        "impact_en": "Passengers arriving from countries with reported mpox cases will undergo special health monitoring and fever screening at airports.",
+        "details_bn": "গত ৯ ডিসেম্বর মহাখালীর জনস্বাস্থ্য ইনস্টিটিউট পরিদর্শনের পর স্বাস্থ্যমন্ত্রী জানান, আগে এমপক্স শনাক্ত হওয়া আরেকজন রোগী হাসপাতালে চিকিৎসাধীন আছেন এবং তার শারীরিক অবস্থার উন্নতি হয়েছে। আক্রান্ত দুজনই একই দেশ থেকে এসেছেন। সরকার পুরো পরিস্থিতি নিবিড়ভাবে পর্যবেক্ষণ করছে এবং দুই রোগীর সংস্পর্শে আসা ব্যক্তিদের খুঁজে বের করে পরীক্ষার পদক্ষেপ নিয়েছে।",
+        "details_en": "Speaking at the Institute of Public Health in Mohakhali on 9 December, the health minister stated that another patient diagnosed earlier with mpox is currently undergoing hospital treatment, and their physical condition has improved. Both infected individuals had recently returned from the same country. Government authorities are closely monitoring the situation while taking steps to trace and test all contact persons associated with the two cases.",
+        "hook_bn": "'এমপক্স নিয়ে আতঙ্কিত হওয়ার কিছু নেই'",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "এমপক্স মোকাবিলায় বিমানবন্দরে নেওয়া সরকারি পদক্ষেপগুলোকে আপনি কীভাবে দেখছেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-09T08:02:06.068804+00:00"
+      }
+    },
+    {
+      "story_id": "8b2fef6c-fac1-57d9-9675-6d057df7cabb",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#NipahVirus",
+        "#Telangana",
+        "#India"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/03/02/capture.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-09T07:40:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5264,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-asia/authorities-race-contain-spread-nipah-virus-southern-india-1627981",
+          "title": "Authorities race to contain spread of Nipah virus in southern India",
+          "snippet": "Authorities race to contain spread of Nipah virus in southern India"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দক্ষিণ ভারতে নিপাহ ভাইরাসের প্রাদুর্ভাবে চার জনের মৃত্যু",
+        "title_en": "Four dead as Nipah virus outbreak hits southern India",
+        "summary_bn": "দক্ষিণ ভারতে নিপাহ ভাইরাসের প্রাদুর্ভাবে চার জন মারা গেছেন এবং কর্তৃপক্ষ চার শ জনের বেশি মানুষকে কোয়ারেন্টাইনে রেখেছে।",
+        "summary_en": "Authorities in southern India have quarantined more than 400 people after a Nipah virus outbreak caused four deaths.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-09T07:40:00+00:00",
+        "lead_bn": "দক্ষিণ ভারতে নিপাহ ভাইরাসের প্রাদুর্ভাবে চার জন মারা গেছেন এবং কর্তৃপক্ষ চার শ জনের বেশি মানুষকে কোয়ারেন্টাইনে রেখেছে।",
+        "lead_en": "Authorities in southern India have quarantined more than 400 people after a Nipah virus outbreak caused four deaths.",
+        "bullets_bn": [
+          "তেলেঙ্গানার স্বাস্থ্য ও পরিবার কল্যাণ কমিশনার মুশরাফ আলী ফারুকী জানান, আক্রান্তরা গত মাসে একটি সমাবেশে পাম তড়ি পান করেছিলেন।",
+          "তেলেঙ্গানায় এটি প্রথম নিপাহ প্রাদুর্ভাব এবং রাজ্যটি এই ভাইরাসের জন্য পরিচিত ভারতের তৃতীয় রাজ্য।",
+          "কর্তৃপক্ষ বাসিন্দাদের বাদুড় বা অন্যান্য প্রাণীর কামড়ানো ফল খাওয়া থেকে বিরত থাকার সতর্কবার্তা দিয়েছে।"
+        ],
+        "bullets_en": [
+          "Telangana health and family welfare commissioner Musharraf Ali Faruqui said patients consumed palm toddy at a gathering last month.",
+          "This marks Telangana's first Nipah outbreak, making it the third Indian state with known instances of the virus.",
+          "Authorities warned residents to avoid eating fruit bitten by bats or other animals."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "তেলেঙ্গানার স্বাস্থ্য ও পরিবার কল্যাণ কমিশনার মুশরাফ আলী ফারুকী জানান, চার জনই নিপাহ আক্রান্ত হিসেবে শনাক্ত হয়ে মারা গেছেন এবং আরও দুই জন রোগী চিকিৎসাধীন রয়েছেন। ভারত নিয়মিত নিপাহ প্রাদুর্ভাবের খবর পায় এবং দেশটির দক্ষিণাঞ্চলীয় কেরালা রাজ্যকে এই ভাইরাসের জন্য বিশ্বের অন্যতম উচ্চ ঝুঁকিপূর্ণ অঞ্চল হিসেবে গণ্য করা হয়। অপর এক স্বাস্থ্য কর্মকর্তা জানান, সব নিশ্চিত রোগী গত মাসের সমাবেশের সাথে যুক্ত নন এবং কর্তৃপক্ষ সব রোগীর সংস্পর্শে আসা ব্যক্তিদের সন্ধান করছে।",
+        "details_en": "Musharraf Ali Faruqui, Telangana's health and family welfare commissioner, said four people died after testing positive for Nipah, with two more patients undergoing treatment. India regularly reports Nipah outbreaks, and the southern state of Kerala is regarded as one of the world's highest-risk regions for the virus. Another health official said not all confirmed cases were connected to the gathering, and authorities were tracing contacts linked to all patients.",
+        "hook_bn": "বাদুড়ের কামড়ানো ফল খাবেন না",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-09T07:02:15.692770+00:00"
+        "checked_at": "2026-12-09T08:02:06.068804+00:00"
+      }
+    },
+    {
+      "story_id": "e1949201-96c5-5168-bdf7-86a2abae952b",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education",
+        "climate_environment"
+      ],
+      "region": "international",
+      "tags": [
+        "#Iran",
+        "#FatemehMohajerani",
+        "#MasoudPezeshkian"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-09T07:55:55+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4867,
+      "sources": [
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "snippet": "Iran in public shutdown over flu outbreak and gas shortages"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/iran-declares-public-holiday-due-flu-gas/",
+          "title": "ফ্লুর প্রাদুর্ভাব ও গ্যাস সংকটে ইরানজুড়ে সাধারণ ছুটি ঘোষণা",
+          "snippet": "ফ্লুর প্রাদুর্ভাব ও গ্যাস সংকটে ইরানজুড়ে সাধারণ ছুটি ঘোষণা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ফ্লুর প্রাদুর্ভাব ও গ্যাস সংকটে ইরানজুড়ে সাধারণ ছুটি ঘোষণা",
+        "title_en": "Iran declares public shutdown over flu outbreak and gas shortages",
+        "summary_bn": "জ্বালানি সংকট ও ইনফ্লুয়েঞ্জার প্রাদুর্ভাবের কারণে ইরান সরকার দেশজুড়ে সরকারি অফিস ও জনপ্রতিষ্ঠানে সাধারণ ছুটি ঘোষণা করেছে।",
+        "summary_en": "The Iranian government declared an impromptu national shutdown across public institutions over fuel shortages and the spread of influenza.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-09T07:55:55+00:00",
+        "lead_bn": "জ্বালানি সংকট ও ইনফ্লুয়েঞ্জার প্রাদুর্ভাবের কারণে ইরান সরকার দেশজুড়ে সরকারি অফিস ও জনপ্রতিষ্ঠানে সাধারণ ছুটি ঘোষণা করেছে।",
+        "lead_en": "The Iranian government declared an impromptu national shutdown across public institutions over fuel shortages and the spread of influenza.",
+        "bullets_bn": [
+          "সরকারের মুখপাত্র ফাতেমেহ মোহাজেরানি জ্বালানি সংরক্ষণ এবং সংক্রামক রোগ প্রতিরোধে এই জাতীয় বন্ধের ঘোষণা দিয়েছেন।",
+          "স্কুল ও বিশ্ববিদ্যালয়গুলোকে অনলাইনে ক্লাস চালুর নির্দেশ দেওয়া হয়েছে।",
+          "সামরিক বাহিনী, পুলিশ এবং জরুরি সেবাদানকারী প্রতিষ্ঠানগুলো খোলা থাকবে।"
+        ],
+        "bullets_en": [
+          "Government spokeswoman Fatemeh Mohajerani announced the national closures citing the need to conserve fuel and stop the infectious disease.",
+          "Schools and universities have been ordered to switch to online classes.",
+          "Military, police, and essential services will continue to operate."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের সঙ্গে চলমান যুদ্ধের কারণে ইরানের জ্বালানি সংকট আরও প্রকট হয়েছে। নভেম্বরের শেষ দিক থেকে ফ্লুর সংক্রমণ বৃদ্ধির কারণে স্কুল বন্ধ রাখতে হয়েছিল এবং প্রেসিডেন্ট মাসুদ পেজেশকিয়ান গ্যাসের অবকাঠামোতে হামলার কারণে শীত আরও কঠিন হওয়ার পূর্বাভাস দিয়েছেন।",
+        "details_en": "Iran has struggled with natural gas shortages under years of international sanctions and a recent war with the US and Israel. President Masoud Pezeshkian warned the winter would worsen due to attacks on gas infrastructure following a surge in flu cases in November and December.",
+        "hook_bn": "ফ্লু ও গ্যাস সংকটে ইরানজুড়ে সাধারণ ছুটি",
+        "kicker_bn": "জরুরি ঘোষণা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-09T08:02:06.068804+00:00"
       }
     }
   ]
