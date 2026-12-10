@@ -1,219 +1,358 @@
 {
-  "updated_at": "2026-12-10T17:00:46.966406",
-  "total_stories": 5,
+  "updated_at": "2026-12-10T18:00:51.336300",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "7a37c3a7-32a1-58f8-8d3a-47a8bb8c466a",
-      "primary_category": "economy_business",
+      "story_id": "b4728686-cff9-59dd-a4df-1ee6888c0b1f",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "economy_business",
-        "governance_law",
+        "sports_fitness",
         "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#BankingSector",
-        "#FinanceMinistry",
-        "#BangladeshBank"
+        "#Sports",
+        "#BangladeshCricket"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2025/08/25/finance_ministry_1.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-10%2F5fqebf0a%2FIMG0318.JPG?rect=0%2C0%2C6000%2C3150&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-10T15:55:00+00:00",
+      "published_at": "2026-12-10T15:16:47+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.9316,
+      "importance_score": 7.75,
+      "rank_score": 5.1222,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/banking/govt-responds-moodys-banking-report-15-point-reform-agenda-1629646",
-          "title": "Govt responds to Moody's banking report with 15-point reform agenda",
-          "snippet": "Govt responds to Moody's banking report with 15-point reform agenda"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/brxlzih69m",
+          "title": "ক্যাচ ছেড়ে দিলেন লিটন, তানজিদের দুর্দান্ত সেঞ্চুরিতে বাংলাদেশের ২০৮",
+          "snippet": "ক্যাচ ছেড়ে দিলেন লিটন, তানজিদের দুর্দান্ত সেঞ্চুরিতে বাংলাদেশের ২০৮"
         },
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/govt-says-moodys-banking-sector-concerns-being-addressed-4357851",
-          "title": "Govt says Moody’s banking sector concerns being addressed",
-          "snippet": "Govt says Moody’s banking sector concerns being addressed"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825666/%E0%A6%A4%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%9F%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87",
+          "title": "তামিমের সেঞ্চুরিতে প্রোটিয়াদের বিরুদ্ধে টি-টুয়েন্টিতে বড় সংগ্রহ টাইগারদের",
+          "snippet": "তামিমের সেঞ্চুরিতে প্রোটিয়াদের বিরুদ্ধে টি-টুয়েন্টিতে বড় সংগ্রহ টাইগারদের"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/tanzid-century-records-against-proteas/",
+          "title": "তানজিদের সেঞ্চুরি, প্রোটিয়াদের বিপক্ষে রেকর্ড সংগ্রহ বাংলাদেশের",
+          "snippet": "তানজিদের সেঞ্চুরি, প্রোটিয়াদের বিপক্ষে রেকর্ড সংগ্রহ বাংলাদেশের"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1189087",
+          "title": "তামিমের সেঞ্চুরিতে বাংলাদেশের দুইশ ছাড়ানো সংগ্রহ",
+          "snippet": "তামিমের সেঞ্চুরিতে বাংলাদেশের দুইশ ছাড়ানো সংগ্রহ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ব্যাংক খাতের সংকট মোকাবেলায় ১৫ দফা সংস্কার কর্মসূচি ঘোষণা করল সরকার",
-        "title_en": "Bangladesh announces 15-point reform agenda to address banking sector troubles",
-        "summary_bn": "ব্যাংক খাতের খেলাপি ঋণ, দুর্বল মূলধন ও শাসনসংকট সমাধানে অর্থ মন্ত্রণালয় ১৫ দফা সংস্কার কর্মসূচি ঘোষণা করেছে।",
-        "summary_en": "The Ministry of Finance has announced a 15-point reform agenda to address weak capital, bad loans, and governance failures in the banking sector.",
+        "title_bn": "তানজিদের সেঞ্চুরিতে দক্ষিণ আফ্রিকার বিপক্ষে বাংলাদেশের ২০৮ রান",
+        "title_en": "Bangladesh posts 208 against South Africa on Tanzid century",
+        "summary_bn": "তানজিদ হাসান তামিমের সেঞ্চুরিতে ভর করে দক্ষিণ আফ্রিকার বিপক্ষে প্রথম টি-টোয়েন্টিতে ২০ ওভারে ৪ উইকেটে ২০৮ রান করেছে বাংলাদেশ।",
+        "summary_en": "Bangladesh scored 208 for 4 in 20 overs against South Africa in the first T20, powered by Tanzid Hasan Tamim's century.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "governance_law",
+          "sports_fitness",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-10T15:55:00+00:00",
-        "lead_bn": "ব্যাংক খাতের খেলাপি ঋণ, দুর্বল মূলধন ও শাসনসংকট সমাধানে অর্থ মন্ত্রণালয় ১৫ দফা সংস্কার কর্মসূচি ঘোষণা করেছে।",
-        "lead_en": "The Ministry of Finance has announced a 15-point reform agenda to address weak capital, bad loans, and governance failures in the banking sector.",
+        "published_at": "2026-12-10T15:16:47+00:00",
+        "lead_bn": "তানজিদ হাসান তামিমের সেঞ্চুরিতে ভর করে দক্ষিণ আফ্রিকার বিপক্ষে প্রথম টি-টোয়েন্টিতে ২০ ওভারে ৪ উইকেটে ২০৮ রান করেছে বাংলাদেশ।",
+        "lead_en": "Bangladesh scored 208 for 4 in 20 overs against South Africa in the first T20, powered by Tanzid Hasan Tamim's century.",
         "bullets_bn": [
-          "পদক্ষেপগুলোর মধ্যে রয়েছে সম্পদ পর্যালোচনা, লভ্যাংশ প্রদানে বিধিনিষেধ আরোপ এবং বাংলাদেশ ব্যাংকে মানিলন্ডারিং প্রতিরোধ বিভাগ গঠন।",
-          "মন্ত্রণালয় জানায়, ২০২৬ সালের সেপ্টেম্বর শেষে বাংলাদেশ ব্যাংকের মূল খেলাপি ঋণের হার দাঁড়ায় ৩৩.৮ শতাংশে।",
-          "২০২৭ সালের জুনের মধ্যে খেলাপি ঋণ সমাধানের কৌশল তৈরি এবং ঋণ মামলা দ্রুত নিষ্পত্তিতে বিশেষ আদালত গঠনের পরিকল্পনা রয়েছে।"
+          "তানজিদ হাসান তামিম ৫৮ বলে ৪ ছক্কা ও ৮ চারে ১০০ রান করে ক্যারিয়ারের প্রথম টি-টোয়েন্টি সেঞ্চুরি তুলে নেন।",
+          "বাংলাদেশের দ্বিতীয় ক্রিকেটার হিসেবে তিন সংস্করণেই সেঞ্চুরি পেলেন তানজিদ, যা টেস্ট খেলুড়ে দেশের বিপক্ষে প্রথম টি-টোয়েন্টি সেঞ্চুরি।",
+          "রান আউট হওয়ার আগে পারভেজ হোসেন ১৫ বল খেলে ২ চার ও সমান ছক্কায় ৩১ রান করেন।"
         ],
         "bullets_en": [
-          "Measures include asset quality reviews, dividend restrictions, risk-based supervision, and establishing an Anti-Money Laundering department at Bangladesh Bank.",
-          "The ministry stated Bangladesh Bank's headline non-performing loan ratio was 33.8% at the end of September 2026.",
-          "Remaining priorities include creating a bad loan resolution strategy by June 2027 and setting up speedy trial courts for loan cases."
+          "Tanzid Hasan Tamim scored 100 off 58 balls with 4 sixes and 8 fours to claim his maiden T20 century.",
+          "Tanzid became the second Bangladeshi cricketer to score a century across all three formats, and the first in T20s against a Test-playing nation.",
+          "Parvez Hossain was run out after scoring 31 runs off 15 balls with 2 fours and as many sixes."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "আন্তর্জাতিক রেটিং সংস্থা মুডি'স ৭ ডিসেম্বর ব্যাংকিং খাতের সমস্যাকে গুরুতর হিসেবে বর্ণনা করে প্রতিবেদন প্রকাশ করে। জবাবে অর্থ মন্ত্রণালয় স্পষ্ট করেছে, মুডি'সের মূল্যায়ন ব্যাংক খাতের জন্য, সার্বভৌম ঋণমানের অবনমন নয়। বাংলাদেশের সার্বভৌম ঋণমান বি২-তেই অপরিবর্তিত রয়েছে। মুডি'সের তথ্যানুযায়ী, ব্যাংকিং খাতের চাপ প্রধানত রাষ্ট্রায়ত্ত ও একীভূত হওয়া ইসলামী ব্যাংকগুলোতে পুঞ্জীভূত। এদিকে ২০২৬ সালের জুন শেষে ব্যাংক খাতের মূলধন অনুপাত নেমে এসেছে নেতিবাচক ৩.৮ শতাংশে।",
-        "details_en": "The announcement follows a report published on 7 December by rating agency Moody's describing banking problems as serious. The ministry clarified Moody's assessment was for the banking sector and not a sovereign rating action, with Bangladesh's sovereign credit rating remaining at B2 with a stable outlook. Moody's noted stress is concentrated in state-owned and merged Islamic banks. Meanwhile, the sector's capital ratio deteriorated to negative 3.8% in June 2026 from negative 2.6% at the end of 2025.",
-        "hook_bn": "ব্যাংক খাতে ১৫ দফা সংস্কার কর্মসূচি ঘোষণা",
+        "details_bn": "দক্ষিণ আফ্রিকার বিপক্ষে এর আগে টি-টোয়েন্টিতে বাংলাদেশের সর্বোচ্চ রান ছিল ১৭৫ রান, যা ২০১৭ সালে ব্লুমফন্টেইনে করা হয়েছিল। কিম্বার্লিতে অনুষ্ঠিত এই ম্যাচে দক্ষিণ আফ্রিকার অধিনায়ক ফরটুইন টস জিতে বাংলাদেশকে ব্যাটিংয়ে পাঠান। ইনিংসের মাঝবিরতিতে তানজিদ হাসান জানান যে তিনি সেঞ্চুরির জন্য খেলেননি এবং পাওয়ার প্লের পর যতক্ষণ সম্ভব খেলে যাওয়ার ভাবনা ছিল।",
+        "details_en": "Bangladesh's previous highest T20 total against South Africa was 175, scored in 2017 in Bloemfontein. In this match held in Kimberley, South Africa captain Fortuin won the toss and sent Bangladesh in to bat. During the innings break, Tanzid Hasan stated he did not play for a century and planned to bat as long as possible after the powerplay.",
+        "hook_bn": "তানজিদের সেঞ্চুরিতে দক্ষিণ আফ্রিকার বিপক্ষে ২০৮ রান",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": "ব্যাংক খাতের শৃঙ্খলায় সরকারের এই সংস্কার পদক্ষেপগুলো কতটুকু কার্যকর হবে বলে আপনি মনে করেন?"
+        "question_bn": "দক্ষিণ আফ্রিকার বিপক্ষে টি-টোয়েন্টিতে এই সংগ্রহ নিয়ে আপনার মতামত কী?"
       },
       "desk_importance": 7.0,
-      "outlet_count": 2,
+      "outlet_count": 5,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-10T17:04:52.585894+00:00"
+        "checked_at": "2026-12-10T18:02:58.583157+00:00"
       }
     },
     {
-      "story_id": "b93b6c7f-08b4-57f5-8414-ecb0523cad4c",
+      "story_id": "78827206-259e-5028-af48-aead7369ff46",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#HealthMinistry",
+        "#FamilyPlanning"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/05/06/health_ministry.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.3563,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/health-ministry-clears-recruitment-12297-staff-family-planning-directorate-1629651",
+          "title": "Health ministry clears recruitment of 12,297 staff for family planning directorate",
+          "snippet": "Health ministry clears recruitment of 12,297 staff for family planning directorate"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পরিবার পরিকল্পনা অধিদপ্তরে ১২,২৯৭ কর্মী নিয়োগের ছাড়পত্র দিয়েছে স্বাস্থ্য মন্ত্রণালয়",
+        "title_en": "Health ministry clears recruitment of 12,297 staff for family planning directorate",
+        "summary_bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় পরিবার পরিকল্পনা অধিদপ্তর ও এর মাঠপর্যায়ের কার্যালয়ে ১২,২৯৭ জন লোক নিয়োগের ছাড়পত্র দিয়েছে।",
+        "summary_en": "The Ministry of Health and Family Welfare has cleared the recruitment of 12,297 people at the Directorate General of Family Planning.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-10T16:00:00+00:00",
+        "lead_bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় পরিবার পরিকল্পনা অধিদপ্তর ও এর মাঠপর্যায়ের কার্যালয়ে ১২,২৯৭ জন লোক নিয়োগের ছাড়পত্র দিয়েছে।",
+        "lead_en": "The Ministry of Health and Family Welfare has cleared the recruitment of 12,297 people at the Directorate General of Family Planning.",
+        "bullets_bn": [
+          "নিয়োগটি সদর দপ্তরে ৪,৯০০ এবং জেলা পর্যায়ে ৭,৩৯৭টি সহ মোট ১৬টি ক্যাটাগরিতে করা হবে।",
+          "পরিবার পরিকল্পনা অধিদপ্তর ৮ ডিসেম্বর এ বিষয়ে একটি অফিস আদেশ জারি করেছে।",
+          "জেলা পর্যায়ের পদগুলোর জন্য নিয়োগ প্রক্রিয়া নির্দিষ্ট জেলা নির্বাচন ও নিয়োগ কমিটির মাধ্যমে সম্পন্ন করতে হবে।"
+        ],
+        "bullets_en": [
+          "The recruitment will be made in 16 categories, including 4,900 posts at the headquarters and 7,397 at the district level.",
+          "The DGFP issued an office order in this regard on 8 December.",
+          "District-level recruitment must be completed by the respective district-level selection and recruitment committees."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আদেশ অনুযায়ী, জেলা পর্যায়ে তিনটি ক্যাটাগরিতে ৭,৩৯৭টি শূন্যপদে নিয়োগ দেওয়া হবে। এর মধ্যে ১০৮টি পরিবার পরিকল্পনা সহকারী, ৪৬৮টি পরিবার পরিকল্পনা পরিদর্শক এবং ৬,৮২১টি পরিবার কল্যাণ সহকারী পদ রয়েছে। জেলাভিত্তিক শূন্যপদের বিবরণ সংশ্লিষ্ট জেলা পরিবার পরিকল্পনা কার্যালয়গুলোতে পাঠানো হয়েছে। রাজস্ব বাজেটের আওতায় সৃষ্ট অনুমোদিত শূন্যপদের বিপরীতেই কেবল নিয়োগ দেওয়া যাবে।",
+        "details_en": "According to the order, recruitment will be made to 7,397 posts in three categories at the district level: 108 Family Planning Assistants, 468 Family Planning Inspectors, and 6,821 Family Welfare Assistants. Details have been sent to respective district offices. Appointments can be made only against approved vacant posts under the revenue budget.",
+        "hook_bn": "পরিবার পরিকল্পনা অধিদপ্তরে ১২,২৯৭ কর্মী নিয়োগ",
+        "kicker_bn": "নিয়োগ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-10T18:02:58.583157+00:00"
+      }
+    },
+    {
+      "story_id": "efe36df0-ce15-51bc-904a-87cdc9073330",
+      "primary_category": "economy_business",
+      "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Keraniganj",
-        "#Sylhet",
-        "#NationalHousingAuthority",
-        "#DhakaHousing"
+        "#NBR",
+        "#ExportIncentives",
+        "#Tax"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/01/govt_0.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/185343/nbr-new-building-1.jpg",
       "image_caption": null,
-      "published_at": "2026-12-10T16:15:00+00:00",
+      "published_at": "2026-12-10T18:01:00.653622+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4433,
+      "rank_score": 3.5959,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/secondary-city-keraniganj-expatriates-township-sylhet-being-planned-1629696",
-          "title": "Secondary city in Keraniganj, expatriates' township in Sylhet being planned",
-          "snippet": "Secondary city in Keraniganj, expatriates' township in Sylhet being planned"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/nbr-brings-export-incentives-under-business-income",
+          "title": "NBR brings export incentives under business income",
+          "snippet": "NBR brings export incentives under business income"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কেরানীগঞ্জে সেকেন্ডারি সিটি ও সিলেটে প্রবাসীদের জন্য উপশহর পরিকল্পনার উদ্যোগ",
-        "title_en": "Government plans secondary city in Keraniganj and expatriates township in Sylhet",
-        "summary_bn": "ঢাকার আবাসন চাপ কমাতে কেরানীগঞ্জের প্রায় ৩,০০০ একর জমিতে একটি সেকেন্ডারি সিটি গড়ে তোলার পরিকল্পনা করছে সরকার।",
-        "summary_en": "The government is planning to develop a secondary city on 3,000 acres in Keraniganj to ease mounting housing pressure in Dhaka.",
+        "title_bn": "জাতীয় রাজস্ব বোর্ড রপ্তানি প্রণোদনাকে ব্যবসায়িক আয় হিসেবে নির্ধারণ করেছে।",
+        "title_en": "NBR brings export incentives under business income classification.",
+        "summary_bn": "জাতীয় রাজস্ব বোর্ড রায় দিয়েছে যে সরকারি রপ্তানি প্রণোদনা ব্যবসায়িক আয় হিসেবে বিবেচিত হবে।",
+        "summary_en": "Government export incentives must be treated as business income, the National Board of Revenue has ruled.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-10T16:15:00+00:00",
-        "lead_bn": "ঢাকার আবাসন চাপ কমাতে কেরানীগঞ্জের প্রায় ৩,০০০ একর জমিতে একটি সেকেন্ডারি সিটি গড়ে তোলার পরিকল্পনা করছে সরকার।",
-        "lead_en": "The government is planning to develop a secondary city on 3,000 acres in Keraniganj to ease mounting housing pressure in Dhaka.",
+        "published_at": "2026-12-10T18:01:00.653622+00:00",
+        "lead_bn": "জাতীয় রাজস্ব বোর্ড রায় দিয়েছে যে সরকারি রপ্তানি প্রণোদনা ব্যবসায়িক আয় হিসেবে বিবেচিত হবে।",
+        "lead_en": "Government export incentives must be treated as business income, the National Board of Revenue has ruled.",
         "bullets_bn": [
-          "জাতীয় গৃহায়ন কর্তৃপক্ষ সিলেটে ১,১০০ একর জমিতে প্রবাসীদের উপশহর এবং বগুড়া ও কক্সবাজারের খুরুশকুলে কনডোমিনিয়াম প্রকল্পের পরিকল্পনা করছে।",
-          "সংসদীয় স্থায়ী কমিটির সভাপতি মোঃ রেজাউল করিম বাদশা যেকোনো পরিস্থিতিতে আবাসন প্রকল্পে কৃষি জমি ব্যবহার না করার ব্যাপারে সতর্ক করেছেন।",
-          "কেরানীগঞ্জের প্রকল্পটির জন্য উপযুক্ত স্থান নির্ধারণ ও সম্ভাব্যতা যাচাইয়ের কাজ বর্তমানে চলছে।"
+          "নির্দেশনা অনুযায়ী রপ্তানি ভর্তুকি ব্যবসায়িক আয়ের অন্তর্ভুক্ত এবং তা কোম্পানির ক্ষেত্রে প্রযোজ্য করের নিয়মের অধীন।",
+          "ব্যক্তিগতভাবে ব্যবসা বা পেশার বাইরে প্রাপ্ত প্রণোদনা অন্যান্য খাতের আয় হিসেবে ঘোষণা করতে হবে।",
+          "রেমিট্যান্স আয়ের বিপরীতে প্রদত্ত প্রণোদনার ক্ষেত্রেও একই নিয়ম প্রযোজ্য হবে বলে এনবিআর জানিয়েছে।"
         ],
         "bullets_en": [
-          "The National Housing Authority is also planning an expatriate township on 1,100 acres in Sylhet and condominium projects in Bogura and Coxs Bazar.",
-          "Parliamentary standing committee chairman Md Rezaul Karim Badsha cautioned officials against using agricultural land for housing projects under any circumstances.",
-          "Initiatives are currently underway to identify a suitable location in Keraniganj and conduct a feasibility study for the project."
+          "Export subsidies fall under business income and are subject to tax rules applying to companies.",
+          "Incentives received by individuals outside a business or professional activity must be declared as income from other sources.",
+          "The same applies to incentives paid against remittance earnings, the National Board of Revenue said."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "১০ ডিসেম্বর গৃহায়ন ও গণপূর্ত মন্ত্রণালয় সম্পর্কিত সংসদীয় স্থায়ী কমিটির চতুর্থ বৈঠকে এই পরিকল্পনা প্রকাশ করা হয়। সভায় জাতীয় গৃহায়ন কর্তৃপক্ষ তাদের কার্যক্রম তুলে ধরে জানায় যে, বর্তমানে তাদের ৫৩১টি প্লট ও ৬,২১৫টি ফ্ল্যাট সংবলিত ১৫টি চলমান প্রকল্প রয়েছে।",
-        "details_en": "The plan was disclosed on 10 December at the fourth meeting of the Parliamentary Standing Committee on the Ministry of Housing and Public Works. During the meeting, the National Housing Authority presented its activities, noting that it currently has 15 ongoing projects comprising 531 plots and 6,215 flats.",
-        "hook_bn": "কেরানীগঞ্জে ৩ হাজার একরে নতুন শহর পরিকল্পনা",
-        "kicker_bn": "নতুন পরিকল্পনা",
-        "share_value": false,
-        "question_bn": "পরিকল্পিত এই আবাসন প্রকল্পগুলো ঢাকার আবাসন সংকট দূর করতে কতটা ভূমিকা রাখবে বলে মনে করেন?"
+        "details_bn": "আয়কর আইনের ধারা ৬৬ (খ) অনুযায়ী সরকারি নগদ ভর্তুকি অন্যান্য খাতের আয়ের অন্তর্ভুক্ত। এনবিআরের নির্দেশনায় বলা হয়েছে, আয়বর্ষে প্রাপ্তিসূচক কার্যক্রমের ওপর ভিত্তি করেই এই ক্যাটাগরি নির্ধারিত হবে। যদি প্রণোদনা ব্যবসা বা পেশাগত কার্যক্রমের অংশ হিসেবে আসে, তবে তা সেই খাতের আয় হিসেবে দেখাতে হবে।",
+        "details_en": "Section 66(b) of the Income Tax Act places government cash subsidies under income from other sources. NBR’s instruction says the recipient’s activity during the income year determines the category. If a subsidy or incentive is received as part of a business or professional activity, it must be reported as income from that activity.",
+        "hook_bn": "রপ্তানি প্রণোদনা এখন ব্যবসায়িক আয়",
+        "kicker_bn": "নতুন নিয়ম",
+        "share_value": true,
+        "question_bn": "রপ্তানি প্রণোদনা ব্যবসায়িক আয় হিসেবে গণ্য হওয়ার এই সিদ্ধান্ত করদাতাদের ওপর কীভাবে প্রভাব ফেলবে বলে আপনার মনে হয়?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-10T17:04:52.585894+00:00"
+        "checked_at": "2026-12-10T18:02:58.583157+00:00"
       }
     },
     {
-      "story_id": "ce97f05f-3bf9-500b-846a-0f6a39f6168b",
-      "primary_category": "society_education",
+      "story_id": "828f3bea-22e7-59a7-a768-8cf738f480b8",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "society_education",
-        "economy_business",
-        "tech_innovation"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#HSCExam",
-        "#EducationBoard",
-        "#HSCResult",
-        "#BangladeshEducation"
+        "#RAPID",
+        "#TariffPolicy",
+        "#BangladeshEconomy"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2023/11/26/img-20231126-wa0001.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/RAPID-study.jpg",
       "image_caption": null,
-      "published_at": "2026-12-10T15:55:00+00:00",
+      "published_at": "2026-12-10T18:00:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.3777,
+      "rank_score": 3.5924,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/education/hsc-supplementary-exam-results-be-published-31-december-1629636",
-          "title": "HSC supplementary exam results to be published on 31 December",
-          "snippet": "HSC supplementary exam results to be published on 31 December"
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/economy/news/deep-tariff-cuts-could-cost-24b-revenue-rapid-study-finds-4358021",
+          "title": "Deep tariff cuts could cost $2.4b in revenue, RAPID study finds",
+          "snippet": "Deep tariff cuts could cost $2.4b in revenue, RAPID study finds"
         }
       ],
       "daily_buzz": {
-        "title_bn": "এইচএসসি সম্পূরক পরীক্ষার ফলাফল ৩১ ডিসেম্বর প্রকাশ করা হবে",
-        "title_en": "HSC supplementary examination results will be published on 31 December",
-        "summary_bn": "চলতি বছরের এইচএসসি ও সমমানের সম্পূরক পরীক্ষার ফলাফল ৩১ ডিসেম্বর প্রকাশ করা হবে বলে শিক্ষা বোর্ড কর্মকর্তারা নিশ্চিত করেছেন।",
-        "summary_en": "The results of this year's HSC and equivalent supplementary examinations will be published on 31 December, education board officials confirmed.",
+        "title_bn": "বড় শুল্ক কমালে রাজস্ব কমবে ২৪০ কোটি ডলার",
+        "title_en": "Deep tariff cuts could cost $2.4b in revenue",
+        "summary_bn": "গবেষণা সংস্থা র‍্যাপিড-এর নতুন গবেষণা অনুযায়ী, বাংলাদেশ গভীর শুল্ক কমালে ২৪০ কোটি ডলার পর্যন্ত হারাতে পারে।",
+        "summary_en": "Bangladesh could lose up to $2.4 billion if it makes deep tariff cuts, according to a RAPID study.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "economy_business",
-          "tech_innovation"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-10T15:55:00+00:00",
-        "lead_bn": "চলতি বছরের এইচএসসি ও সমমানের সম্পূরক পরীক্ষার ফলাফল ৩১ ডিসেম্বর প্রকাশ করা হবে বলে শিক্ষা বোর্ড কর্মকর্তারা নিশ্চিত করেছেন।",
-        "lead_en": "The results of this year's HSC and equivalent supplementary examinations will be published on 31 December, education board officials confirmed.",
+        "published_at": "2026-12-10T18:00:00+00:00",
+        "lead_bn": "গবেষণা সংস্থা র‍্যাপিড-এর নতুন গবেষণা অনুযায়ী, বাংলাদেশ গভীর শুল্ক কমালে ২৪০ কোটি ডলার পর্যন্ত হারাতে পারে।",
+        "lead_en": "Bangladesh could lose up to $2.4 billion if it makes deep tariff cuts, according to a RAPID study.",
         "bullets_bn": [
-          "দেশে প্রথমবারের মতো ১ ডিসেম্বর সম্পূরক পরীক্ষা শুরু হয়েছে এবং এটি ১৫ ডিসেম্বর পর্যন্ত চলবে।",
-          "ইন্টার-এডুকেশন বোর্ড কোঅর্ডিনেশন কমিটির সভাপতি অধ্যাপক সৈয়দ আকতারুজ্জামান পরীক্ষার সময়সূচির সাথে ঘোষিত ফল প্রকাশের এই তারিখ নিশ্চিত করেছেন।",
-          "১০টি শিক্ষা বোর্ডের অধীনে ১,৫৮,২৬৮ জন শিক্ষার্থী ৩১টি বিষয়ে মোট ৩,৮৭,৫৯৩টি আবেদন জমা দিয়েছেন।"
+          "সবচেয়ে বেশি রাজস্ব কমবে নিয়ন্ত্রক ও সম্পূরক শুল্ক বাতিল এবং কাস্টমস ডিউটি অর্ধেক করলে।",
+          "র‍্যাপিডের চেয়ারম্যান এম এ রাজ্জাক ঢাকাতে বাংলাদেশ ট্রেড অ্যান্ড ট্যারিফ কমিশনে এই তথ্য উপস্থাপন করেন।",
+          "শুধু নিয়ন্ত্রক শুল্ক সরালে ৩৮ কোটি ডলার এবং দুটি শুল্কই তুললে ১২০ কোটি ডলার রাজস্ব কমবে।"
         ],
         "bullets_en": [
-          "The supplementary examinations began on 1 December for the first time in the country and will continue until 15 December.",
-          "Inter-Education Board Coordination Committee President Professor Syed Akhtaruzzaman confirmed the publication date, which was announced with the exam routine.",
-          "Across 10 education boards, 158,268 students submitted a total of 387,593 applications covering 31 subjects for the exams."
+          "The largest loss would come from scrapping regulatory and supplementary duties and halving customs duty.",
+          "MA Razzaque, chairman of RAPID, presented the findings at the Bangladesh Trade and Tariff Commission in Dhaka.",
+          "Removing only regulatory duty would reduce revenue by $380 million, while scrapping both duties would cost $1.2 billion."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "২০২৬ সালের এইচএসসি ও সমমানের পরীক্ষার ফলাফল ৩১ অক্টোবর প্রকাশিত হয়, যেখানে ৪,২২,৯০৫ জন শিক্ষার্থী এক বা দুটি বিষয়ে অকৃতকার্য হন। তাদের মধ্যে ২,৯৮,০৪০ জন একটি বিষয়ে এবং ১,২৪,৮৬৫ জন দুটি বিষয়ে অকৃতকার্য হন। পূর্বে এসএসসি ও এইচএসসির মতো পাবলিক পরীক্ষায় অকৃতকার্য হলে শিক্ষার্থীদের পরবর্তী বছর পর্যন্ত অপেক্ষা করতে হতো। এই অপেক্ষার সময় কমাতে শিক্ষা বোর্ড সর্বোচ্চ দুটি বিষয়ে অকৃতকার্যদের জন্য সম্পূরক পরীক্ষা ব্যবস্থা চালু করেছে।",
-        "details_en": "Results of the 2026 HSC and equivalent examinations were published on 31 October, where 422,905 students failed in one or two subjects. Of them, 298,040 failed in one subject and 124,865 in two. Previously, students failing public examinations like SSC and HSC had to wait until the following year to retake them. To reduce this waiting period, education boards introduced supplementary exams allowing students failing a maximum of two subjects to retake those exams.",
-        "hook_bn": "৩১ ডিসেম্বর এইচএসসি সম্পূরক পরীক্ষার ফল প্রকাশ",
-        "kicker_bn": "নতুন তারিখ",
+        "details_bn": "বাণিজ্য মন্ত্রণালয়ের বাংলাদেশ রিজিওনাল কানেক্টিভিটি প্রজেক্ট-১ এর অধীনে এবং বিশ্বব্যাংকের অর্থায়নে কমিশনকৃত গবেষণা উদ্যোগে সরকার বাংলাদেশের শুল্ক কাঠামো নতুন করে পর্যালোচনা করার সময় এই গবেষণাটি সামনে এসেছে।",
+        "details_en": "The study comes as the government undertakes a fresh review of Bangladesh’s tariff regime through a research initiative commissioned under the Ministry of Commerce’s Bangladesh Regional Connectivity Project-1, with financing from the World Bank.",
+        "hook_bn": "শুল্ক কমালে ২৪০ কোটি ডলার রাজস্ব কমবে",
+        "kicker_bn": "শুল্ক নীতি",
+        "share_value": false,
+        "question_bn": "শুল্ক কমানোর এই পদক্ষেপে দেশের ব্যবসা ও বাণিজ্যে কী ধরনের প্রভাব পড়তে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-10T18:02:58.583157+00:00"
+      }
+    },
+    {
+      "story_id": "470b8f3b-a8ba-565f-9744-d21378279743",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://media.channelionline.com/2026/12/uk-skilled-worker-settlement-home-office.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-10T15:51:40+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.1749,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/uk-skilled-worker-settlement-ten-years/",
+          "title": "যুক্তরাজ্যে দক্ষ কর্মীদের স্থায়ী বসবাসের অপেক্ষা বাড়ছে",
+          "snippet": "যুক্তরাজ্যে দক্ষ কর্মীদের স্থায়ী বসবাসের অপেক্ষা বাড়ছে"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাজ্যে দক্ষ কর্মীদের স্থায়ী বসবাসের যোগ্যতাকাল বাড়ছে",
+        "title_en": "UK increases qualifying period for skilled workers permanent residence",
+        "summary_bn": "যুক্তরাজ্যে স্কিলড ওয়ার্কার ভিসায় থাকা কর্মীদের স্থায়ী বসবাসের আবেদনের সাধারণ যোগ্যতাকাল ৫ বছর থেকে বাড়িয়ে ১০ বছর করা হচ্ছে।",
+        "summary_en": "The general qualifying period for permanent residence applications for skilled worker visa holders in the UK is increasing from 5 to 10 years.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-10T15:51:40+00:00",
+        "lead_bn": "যুক্তরাজ্যে স্কিলড ওয়ার্কার ভিসায় থাকা কর্মীদের স্থায়ী বসবাসের আবেদনের সাধারণ যোগ্যতাকাল ৫ বছর থেকে বাড়িয়ে ১০ বছর করা হচ্ছে।",
+        "lead_en": "The general qualifying period for permanent residence applications for skilled worker visa holders in the UK is increasing from 5 to 10 years.",
+        "bullets_bn": [
+          "এ নতুন নিয়ম ২০২৭ সালের ২৭ জানুয়ারি থেকে কার্যকর হবে।",
+          "যুক্তরাজ্যের স্বরাষ্ট্র মন্ত্রণালয় ১০ ডিসেম্বর ব্রিটিশ পার্লামেন্টে অভিবাসন বিধির পরিবর্তনগুলো উপস্থাপন করে।",
+          "নিয়োগদাতার কাছ থেকে নির্দিষ্ট পরিমাণ বেতন পাওয়া কর্মী এবং কয়েকটি নির্ধারিত পেশার কর্মীদের জন্য ৫ বছরের সুযোগ রাখা হয়েছে।"
+        ],
+        "bullets_en": [
+          "The new rule will take effect from 27 January 2027.",
+          "The UK Home Office presented the immigration rule changes in the British Parliament 10 December.",
+          "A 5-year opportunity is maintained for workers receiving a specific salary from their employer and those in certain designated professions."
+        ],
+        "impact_bn": "যুক্তরাজ্যে এই ভিসায় থাকা বাংলাদেশি কর্মীর ক্ষেত্রেও সিদ্ধান্ত হবে তার বেতন, পেশা, কাজের অনুমতি ও স্থায়ী বসবাসের অন্যান্য শর্ত অনুযায়ী।",
+        "impact_en": "For Bangladeshi workers on this visa in the UK, decisions will also be based on their salary, profession, work permit, and other conditions for permanent residence.",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "যুক্তরাজ্যে দক্ষ কর্মীদের স্থায়ী বসবাসের অপেক্ষা বাড়ছে",
+        "kicker_bn": "নতুন নিয়ম",
         "share_value": true,
-        "question_bn": "এইচএসসি সম্পূরক পরীক্ষার এই নতুন ব্যবস্থা নিয়ে আপনার মতামত কী?"
+        "question_bn": "যুক্তরাজ্যের এই নতুন অভিবাসন নিয়ম আপনার পেশাগত পরিকল্পনাকে কীভাবে প্রভাবিত করবে?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
@@ -221,144 +360,83 @@
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-10T17:04:52.585894+00:00"
+        "checked_at": "2026-12-10T18:02:58.583157+00:00"
       }
     },
     {
-      "story_id": "676dfdb4-07ad-5b31-a11e-d6948094cff5",
-      "primary_category": "governance_law",
+      "story_id": "2af923b5-1380-55b0-9465-cd1ca5216aa2",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
+        "world_diplomacy",
         "governance_law"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#DhakaAirport",
-        "#PhoneSeizure"
+        "#UK",
+        "#Eritrea",
+        "#ShabanaMahmood"
       ],
-      "image_url": "https://images.unsplash.com/photo-1772375969831-b2e8cb3fd636?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bW9iaWxlJTIwcGhvbmVzJTIwc2VpemVkJTIwYWlycG9ydCUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NjkyMjI1MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://static.dw.com/image/76719875_6.jpg",
       "image_caption": null,
-      "published_at": "2026-12-10T15:47:28+00:00",
+      "published_at": "2026-12-10T15:46:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3532,
+      "importance_score": 5.5,
+      "rank_score": 2.6533,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/427244/1-100-phones-worth-tk5c-seized-at-dhaka-airport",
-          "title": "1,100 phones worth Tk5C seized at Dhaka airport",
-          "snippet": "1,100 phones worth Tk5C seized at Dhaka airport"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf",
+          "title": "UK bans visas for Eritrean nationals over refused migrant returns",
+          "snippet": "UK bans visas for Eritrean nationals over refused migrant returns"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+          "title": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+          "snippet": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকায় বিমানবন্দর থেকে ১,১০০টি মোবাইল ফোন জব্দ করা হয়েছে।",
-        "title_en": "1,100 mobile phones were seized from the airport in Dhaka.",
-        "summary_bn": "ঢাকা বিমানবন্দর থেকে ৫ কোটি টাকা মূল্যের ১,১০০টি ফোন জব্দ করা হয়েছে।",
-        "summary_en": "1,100 phones worth Tk5C were seized from Dhaka airport.",
+        "title_bn": "যুক্তরাজ্য ইরিত্রিয়ার নাগরিকদের জন্য ভিসা নিষিদ্ধ করেছে",
+        "title_en": "UK bans visas for Eritrean nationals over refused migrant returns",
+        "summary_bn": "যুক্তরাজ্য ইরিত্রিয়ার নাগরিকদের জন্য দর্শক ভিসা প্রদান বন্ধ রাখার ঘোষণা দিয়েছে।",
+        "summary_en": "The United Kingdom announced that it would stop issuing visitor visas to Eritrean nationals.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "world_diplomacy",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-10T15:47:28+00:00",
-        "lead_bn": "ঢাকা বিমানবন্দর থেকে ৫ কোটি টাকা মূল্যের ১,১০০টি ফোন জব্দ করা হয়েছে।",
-        "lead_en": "1,100 phones worth Tk5C were seized from Dhaka airport.",
+        "published_at": "2026-12-10T15:46:00+00:00",
+        "lead_bn": "যুক্তরাজ্য ইরিত্রিয়ার নাগরিকদের জন্য দর্শক ভিসা প্রদান বন্ধ রাখার ঘোষণা দিয়েছে।",
+        "lead_en": "The United Kingdom announced that it would stop issuing visitor visas to Eritrean nationals.",
         "bullets_bn": [
-          "প্রাথমিক পরিদর্শনে স্পিকারের ভেতরে লুকিয়ে রাখা ফোনগুলো পাওয়া যায়।",
-          "জব্দকৃত ফোনের মধ্যে ৭৫০টি অনার ৬০ প্রো হ্যান্ডসেট রয়েছে।",
-          "এছাড়াও ৩৫০টি মটোরোলা মোটো জি প্লে ২০২৪ হ্যান্ডসেট রয়েছে।"
+          "ইরিত্রিয়া ফেরত পাঠানো প্রত্যাখ্যাত আশ্রয়প্রার্থী ও অপরাধীদের গ্রহণ করতে অস্বীকৃতি জানানোয় এই সিদ্ধান্ত নেওয়া হয়েছে।",
+          "যুক্তরাজ্যের স্বরাষ্ট্রমন্ত্রী শাবানা মাহমুদ জানিয়েছেন, ফেরত না নিলে দেশগুলো ভিসার প্রবেশাধিকার হারাবে।",
+          "ইরিত্রিয়া পুনর্বাসনে সহযোগিতায় টেকসই উন্নতি না দেখানো পর্যন্ত এই নিষেধাজ্ঞা বহাল থাকবে।"
         ],
         "bullets_en": [
-          "An initial inspection found the phones concealed inside the speakers.",
-          "The seized phones include 750 Honor 600 Pro handsets.",
-          "There are also 350 Motorola Moto G Play 2024 handsets."
+          "The restrictions were announced due to the East African country’s refusal to accept returned asylum seekers and convicted offenders.",
+          "British Home Secretary Shabana Mahmood stated that countries failing to take back deportees will lose visa access.",
+          "The suspension will remain in place until Eritrea demonstrates sustained improvements in returns cooperation."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বিমানবন্দরে ৫ কোটি টাকার ফোন জব্দ",
+        "details_bn": "ব্রিটিশ স্বরাষ্ট্র মন্ত্রণালয় জানিয়েছে, চলতি বছরের শুরুতে ইরিত্রিয়া হঠাৎ করে প্রত্যাবর্তনে সহযোগিতা প্রত্যাহার করে নেয় এবং মাসব্যাপী কূটনৈতিক প্রচেষ্টা ব্যর্থ হয়। ইরিত্রিয়ার নাগরিকেরা ছোট নৌকায় করে ইংলিশ চ্যানেল পাড়ি দিয়ে যুক্তরাজ্যে পৌঁছানো অভিবাসীদের মধ্যে বড় একটি অংশ গঠন করেছে। এর আগে যুক্তরাজ্য আঙোলা, নামিবিয়া এবং গণতান্ত্রিক কঙ্গো প্রজাতন্ত্রের ওপরও অনুরূপ ভিসা নিষেধাজ্ঞা আরোপ করেছিল।",
+        "details_en": "The Home Office said Eritrea had abruptly withdrawn cooperation on returns earlier this year and months of diplomatic efforts failed. Eritreans account for approximately one in six migrants arriving in Britain in small boats across the English Channel. Britain has previously used the threat of visa restrictions to secure greater cooperation from Angola, Namibia and the Democratic Republic of Congo.",
+        "hook_bn": "ভিসা না নেওয়ার সতর্কবার্তা ব্রিটিশ স্বরাষ্ট্রমন্ত্রীর",
         "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-10T17:04:52.585894+00:00"
-      }
-    },
-    {
-      "story_id": "2a54fa93-1ff0-5e1d-97a8-8583e1571635",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "climate_environment"
-      ],
-      "region": "national",
-      "tags": [
-        "#NationalTeaCompany",
-        "#DhakaStockExchange",
-        "#Dividend"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2020/07/20/national_tea_company.png",
-      "image_caption": null,
-      "published_at": "2026-12-10T15:35:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3009,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/stocks/national-tea-extends-dividend-drought-zero-payout-fy26-1629586",
-          "title": "National Tea extends dividend drought with zero payout for FY26",
-          "snippet": "National Tea extends dividend drought with zero payout for FY26"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "২০২৬ অর্থবছরে কোনো লভ্যাংশ না দেওয়ার সুপারিশ করেছে ন্যাশনাল টি",
-        "title_en": "National Tea recommends no dividend for FY26 amid financial distress",
-        "summary_bn": "আর্থিক সংকটে থাকা রাষ্ট্রায়ত্ত ন্যাশনাল টি কোম্পানি লিমিটেড ২০২৬ সালের ৩০ জুন সমাপ্ত অর্থবছরের জন্য কোনো লভ্যাংশ না দেওয়ার সুপারিশ করেছে।",
-        "summary_en": "State-backed National Tea Company Limited has recommended zero dividend for the fiscal year ended 30 June 2026 as its financial distress continues.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-10T15:35:00+00:00",
-        "lead_bn": "আর্থিক সংকটে থাকা রাষ্ট্রায়ত্ত ন্যাশনাল টি কোম্পানি লিমিটেড ২০২৬ সালের ৩০ জুন সমাপ্ত অর্থবছরের জন্য কোনো লভ্যাংশ না দেওয়ার সুপারিশ করেছে।",
-        "lead_en": "State-backed National Tea Company Limited has recommended zero dividend for the fiscal year ended 30 June 2026 as its financial distress continues.",
-        "bullets_bn": [
-          "১০ ডিসেম্বর ঢাকা স্টক এক্সচেঞ্জে এ তথ্যের পর কোম্পানির শেয়ার দর ০.৫৩ শতাংশ কমে ১৪৮.৬০ টাকায় নেমে আসে।",
-          "২০২৬ অর্থবছরে কোম্পানিটির শেয়ার প্রতি ক্ষতি হয়েছে ১৩.০২ টাকা, যা আগের বছরে ছিল ৫৮.৭২ টাকা।",
-          "৩০ ডিসেম্বর কোম্পানিটির বার্ষিক সাধারণ সভা অনুষ্ঠিত হবে এবং এর রেকর্ড ডেট নির্ধারণ করা হয়েছে ২০ ডিসেম্বর।"
-        ],
-        "bullets_en": [
-          "Following the disclosure on 10 December, the company's share price fell 0.53% to close at Tk148.60 on the DSE.",
-          "The company reported a loss per share of Tk13.02 for FY26, improving from a loss of Tk58.72 in FY25.",
-          "The annual general meeting is scheduled for 30 December, with the record date set for 20 December."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "২০২৩ অর্থবছর থেকে লভ্যাংশ না দেওয়ায় কোম্পানিটি জেড ক্যাটাগরিতে রয়েছে। কোনো এক সময় ভালো অবস্থায় থাকলেও সংস্থাটি এখন পুঞ্জীভূত লোকসান, ঋণ ও অনিয়মের কারণে মারাত্মক আর্থিক সংকটে পড়েছে। ২০২৫ সালের নিরীক্ষিত প্রতিবেদনে এর স্থায়িত্ব নিয়ে গভীর সংশয় প্রকাশ করেছিলেন অডিটররা।",
-        "details_en": "The company remains in the Z category after failing to pay dividends since FY22-23. Once a stalwart of the country's plantation sector, National Tea faces acute financial distress, staggering accumulated losses, debt, negative equity, and governance irregularities. Its FY25 audited financial report led statutory auditors to express significant doubt over its ability to continue as a going concern.",
-        "hook_bn": "২০২৬ অর্থবছরে লভ্যাংশ ঘোষণা করেনি ন্যাশনাল টি",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "শেয়ারবাজারে তালিকাভুক্ত দুর্বল বা জেড ক্যাটাগরির কোম্পানিতে বিনিয়োগ নিয়ে আপনার মতামত কী?"
+        "share_value": true,
+        "question_bn": "অভিবাসী ফেরত পাঠানোর বিষয়ে যুক্তরাজ্যের এই কঠোর পদক্ষেপ নিয়ে আপনার মতামত কী?"
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-10T17:04:52.585894+00:00"
+        "checked_at": "2026-12-10T18:02:58.583157+00:00"
       }
     }
   ]
