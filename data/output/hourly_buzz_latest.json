@@ -1,63 +1,66 @@
 {
-  "updated_at": "2026-12-10T04:00:43.580395",
-  "total_stories": 2,
+  "updated_at": "2026-12-10T05:00:42.365406",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "d3d0b322-b714-5d92-b6ae-e721f450e528",
-      "primary_category": "economy_business",
+      "story_id": "a78590ba-30ef-5f5e-88e4-15e6ce8ba967",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "economy_business"
+        "world_diplomacy",
+        "society_education",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#OQT",
-        "#Petrobangla",
-        "#LNG"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/30/image-429859-1790750550_0.jpg",
+      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaGlzJTIwcmV0dXJuZWQlMjBob21lJTIwZGV0ZW50aW9uJTIwZGlwbG9tYWN5fGVufDF8MHx8fDE3OTY4Nzg4Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-10T01:50:00+00:00",
+      "published_at": "2026-12-10T04:47:56+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.17,
+      "rank_score": 3.5544,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/energy/oqt-agrees-supply-only-14-32-contracted-lng-cargoes-2027-1628701",
-          "title": "OQT agrees to supply only 14 of 32 contracted LNG cargoes in 2027",
-          "snippet": "OQT agrees to supply only 14 of 32 contracted LNG cargoes in 2027"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1188802",
+          "title": "লিবিয়ার বিভিন্ন ডিটেনশন সেন্টার থেকে দেশে ফিরলেন ১৭১ জন",
+          "snippet": "লিবিয়ার বিভিন্ন ডিটেনশন সেন্টার থেকে দেশে ফিরলেন ১৭১ জন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "২০২৭ সালে ৩২টির মধ্যে মাত্র ১৪টি এলএনজি কার্গো সরবরাহ করতে রাজি ওকিউটি",
-        "title_en": "OQT agrees to supply only 14 of 32 LNG cargoes in 2027",
-        "summary_bn": "বাংলাদেশের দীর্ঘমেয়াদী এলএনজি সরবরাহকারী ওকিউ ট্রেডিং লিমিটেড চুক্তি অনুযায়ী ২০২৭ সালে ৩২টির মধ্যে মাত্র ১৪টি কার্গো সরবরাহে রাজি হয়েছে।",
-        "summary_en": "OQ Trading Limited has agreed to deliver only 14 of the 32 contracted LNG cargoes in 2027.",
+        "title_bn": "লিবিয়ার ডিটেনশন সেন্টার থেকে ১৭১ বাংলাদেশি দেশে ফিরেছেন",
+        "title_en": "171 Bangladeshis returned home from detention centers in Libya",
+        "summary_bn": "লিবিয়ার বিভিন্ন ডিটেনশন সেন্টারে আটক ১৭১ জন অনিয়মিত বাংলাদেশিকে স্বেচ্ছায় দেশে ফিরিয়ে আনা হয়েছে।",
+        "summary_en": "171 irregular Bangladeshis detained in various detention centers in Libya have been voluntarily repatriated home.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "world_diplomacy",
+          "society_education",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-10T01:50:00+00:00",
-        "lead_bn": "বাংলাদেশের দীর্ঘমেয়াদী এলএনজি সরবরাহকারী ওকিউ ট্রেডিং লিমিটেড চুক্তি অনুযায়ী ২০২৭ সালে ৩২টির মধ্যে মাত্র ১৪টি কার্গো সরবরাহে রাজি হয়েছে।",
-        "lead_en": "OQ Trading Limited has agreed to deliver only 14 of the 32 contracted LNG cargoes in 2027.",
+        "published_at": "2026-12-10T04:47:56+00:00",
+        "lead_bn": "লিবিয়ার বিভিন্ন ডিটেনশন সেন্টারে আটক ১৭১ জন অনিয়মিত বাংলাদেশিকে স্বেচ্ছায় দেশে ফিরিয়ে আনা হয়েছে।",
+        "lead_en": "171 irregular Bangladeshis detained in various detention centers in Libya have been voluntarily repatriated home.",
         "bullets_bn": [
-          "সংশোধিত পরিকল্পনা অনুযায়ী দুটি কার্গো আগামী ১৩ এবং ১৫ জানুয়ারি আসার কথা রয়েছে।",
-          "পেট্রোবাংলার অপারেশনস অ্যান্ড মাইনসের পরিচালক প্রকৌশলী মো. শোয়েব জানান যে দুই পক্ষ ১৪টি কার্গো নিয়ে একটি সমঝোতায় পৌঁছেছে।",
-          "জানুয়ারির কার্গোগুলো বিদ্যমান চুক্তির ফর্মুলা অনুযায়ী প্রতি মিলিয়ন ব্রিটিশ থার্মাল ইউনিট প্রায় ১৩ ডলারে দাম নির্ধারিত হবে।"
+          "লিবিয়ার বিভিন্ন ডিটেনশন সেন্টারে এসব নাগরিক আটক ছিলেন।",
+          "তাদের স্বেচ্ছায় দেশে ফিরিয়ে আনা হয়েছে।",
+          "প্রত্যাবাসন করা বাংলাদেশিদের সংখ্যা ১৭১ জন।"
         ],
         "bullets_en": [
-          "Two cargoes are tentatively scheduled for delivery on 13 and 15 January under a revised plan.",
-          "Engineer Md Shoyeb said the two sides had reached an understanding on 14 cargoes.",
-          "The January cargoes will be priced under existing contractual formulas around $13 per million British thermal units."
+          "These citizens were detained in various detention centers in Libya.",
+          "They have been voluntarily repatriated back to the country.",
+          "The number of repatriated Bangladeshis is 171."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইরান-যুক্তরাষ্ট্র যুদ্ধের জেরে হরমুজ প্রণালী দিয়ে সরবরাহ ব্যাহত হওয়ায় ওকিউটি সরবরাহ স্থগিত করেছিল। এর আগে ওকিউটি স্পট মার্কেটভিত্তিক ফর্মুলায় দাম বাড়ানোর প্রস্তাব দিলেও রূপান্তরীত প্রাকৃতির গ্যাস কোম্পানি লিমিটেড তা প্রত্যাখ্যান করে।",
-        "details_en": "OQT suspended deliveries after invoking force majeure due to the Iran-US war disrupting shipping through the Strait of Hormuz. RPGCL rejected OQT's earlier proposal to switch to a spot-linked pricing formula.",
-        "hook_bn": "৩২টির মধ্যে মাত্র ১৪ কার্গো দেবে ওকিউটি",
-        "kicker_bn": "এলএনজি সরবরাহ",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "লিবিয়া থেকে দেশে ফিরলেন ১৭১ বাংলাদেশি",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
@@ -67,66 +70,201 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-10T04:02:55.439543+00:00"
+        "checked_at": "2026-12-10T05:01:35.707406+00:00"
       }
     },
     {
-      "story_id": "ccc2a6f5-db43-580f-8b26-4ff1eafca2f3",
-      "primary_category": "governance_law",
+      "story_id": "4fd51770-bdd1-5287-9f50-2aa9187267de",
+      "primary_category": "society_education",
       "interest_categories": [
-        "governance_law",
-        "climate_environment"
+        "society_education",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshCoastGuard",
-        "#Sundarbans",
-        "#DadaBhai"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://images.unsplash.com/photo-1635150632618-b09762cf0690?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y29hc3QlMjBndWFyZCUyMHJlc2N1ZXMlMjBmaXNoZXJtZW4lMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTY4NzUzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1576063513230-e65b5ed1a3a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZG1wYSUyMHNlbGYlMjBhZG1pbmlzdGVyZWQlMjBjb250cmFjZXB0aXZlJTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTY4Nzg4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-10T02:07:31+00:00",
+      "published_at": "2026-12-10T04:39:24+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2388,
+      "importance_score": 6.0,
+      "rank_score": 3.5253,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/nation/427153/14-fishermen-rescued-from-pirates-in-sundarban",
-          "title": "14 fishermen rescued from pirates in Sundarban",
-          "snippet": "14 fishermen rescued from pirates in Sundarban"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/lifestyle/news/1188798",
+          "title": "ঘরে বসেই জন্মনিয়ন্ত্রণের ইনজেকশন, জানুন সুবিধা-অসুবিধা",
+          "snippet": "ঘরে বসেই জন্মনিয়ন্ত্রণের ইনজেকশন, জানুন সুবিধা-অসুবিধা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সুন্দরবনে জিম্মি ১৪ জেলেকে উদ্ধার করেছে কোস্ট গার্ড",
-        "title_en": "Coast Guard rescues 14 fishermen held hostage in Sundarbans",
-        "summary_bn": "মুক্তিপণের দাবিতে সুন্দরবনে জলদস্যুদের হাতে জিম্মি থাকা ১৪ জেলেকে উদ্ধার করেছে বাংলাদেশ কোস্ট গার্ড।",
-        "summary_en": "The Bangladesh Coast Guard rescued 14 fishermen held hostage by pirates for ransom in the Sundarbans.",
+        "title_bn": "বাংলাদেশে এসেছে বাড়িতে নিজে নেওয়ার জন্মনিয়ন্ত্রণ ইনজেকশন ডিএমপিএ-এসসি।",
+        "title_en": "DMPA-SC self-administered contraceptive injection has arrived in Bangladesh.",
+        "summary_bn": "বাড়িতে নিজে নেওয়ার জন্মনিয়ন্ত্রণ ইনজেকশন ডিএমপিএ-এসসি এখন বাংলাদেশে এসেছে।",
+        "summary_en": "The DMPA-SC home-use contraceptive injection has now arrived in Bangladesh.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "climate_environment"
+          "society_education",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-10T02:07:31+00:00",
-        "lead_bn": "মুক্তিপণের দাবিতে সুন্দরবনে জলদস্যুদের হাতে জিম্মি থাকা ১৪ জেলেকে উদ্ধার করেছে বাংলাদেশ কোস্ট গার্ড।",
-        "lead_en": "The Bangladesh Coast Guard rescued 14 fishermen held hostage by pirates for ransom in the Sundarbans.",
+        "published_at": "2026-12-10T04:39:24+00:00",
+        "lead_bn": "বাড়িতে নিজে নেওয়ার জন্মনিয়ন্ত্রণ ইনজেকশন ডিএমপিএ-এসসি এখন বাংলাদেশে এসেছে।",
+        "lead_en": "The DMPA-SC home-use contraceptive injection has now arrived in Bangladesh.",
         "bullets_bn": [
-          "ভোরে সুন্দরবনের অর্পসাঙ্গী নদীসংলগ্ন মেদমারী খালের কাছ থেকে এই অভিযান পরিচালনা করা হয়।",
-          "দাদা ভাই নামের একটি জলদস্যু দল জেলেদের অপহরণ করে মুক্তিপণের জন্য আটকে রেখেছিল।",
-          "বিসিজি বেস মোংলা এবং কোস্ট গার্ডের কর্মীরা এই অভিযানে অংশ নেন।"
+          "এটি বাড়িতে বসে নিজে নেওয়ার উপযোগী একটি জন্মনিয়ন্ত্রণ ইনজেকশন।",
+          "প্রতিবেদনে এটি কীভাবে কাজ করে তা জানানো হয়েছে।",
+          "এর সুবিধা ও অসুবিধাগুলো প্রতিবেদনে তুলে ধরা হয়েছে।"
         ],
         "bullets_en": [
-          "The operation was conducted near Medmari Canal along the Arpangasia River early Wednesday.",
-          "The Dada Bhai pirate group had abducted the fishermen and was holding them for ransom.",
-          "Coast Guard personnel from BCG Base Mongla and other personnel participated in the operation."
+          "It is a contraceptive injection suitable for self-administration at home.",
+          "The report explains how the injection works.",
+          "The advantages and disadvantages of using it are detailed."
+        ],
+        "impact_bn": "বাড়িতে নিজে নেওয়ার এই ইনজেকশন চালুর ফলে সাধারণ মানুষের জন্মনিয়ন্ত্রণ পদ্ধতি গ্রহণের প্রক্রিয়া আরও সহজ হতে পারে।",
+        "impact_en": "The introduction of this home-use injection may make the adoption of contraceptive methods easier for ordinary people.",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "বাড়িতে নিজে নেওয়ার জন্মনিয়ন্ত্রণ ইনজেকশন",
+        "kicker_bn": "নতুন পদ্ধতি",
+        "share_value": true,
+        "question_bn": "বাড়িতে নিজে নেওয়ার জন্মনিয়ন্ত্রণ পদ্ধতি সম্পর্কে আপনার মতামত কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-10T05:01:35.707406+00:00"
+      }
+    },
+    {
+      "story_id": "df24a610-1e55-5b47-9601-08970ca0ffe5",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2022-03%2F2e1efc53-c90c-4666-aa5c-d394fab3c3ec%2Ffed_usa.jpg?rect=0%2C136%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-10T04:31:23+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.7614,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/world-business/e7rkxi6831",
+          "title": "মূল্যস্ফীতি নিয়ন্ত্রণে সুদহার বাড়াল ফেড, উল্টো কমল বন্ডের সুদ, বাড়ল সোনার দাম",
+          "snippet": "মূল্যস্ফীতি নিয়ন্ত্রণে সুদহার বাড়াল ফেড, উল্টো কমল বন্ডের সুদ, বাড়ল সোনার দাম"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মূল্যস্ফীতি নিয়ন্ত্রণে সুদের হার বাড়িয়েছে যুক্তরাষ্ট্রের ফেডারেল রিজার্ভ",
+        "title_en": "US Federal Reserve raises interest rates to control inflation",
+        "summary_bn": "মার্কিন কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ মূল্যস্ফীতি নিয়ন্ত্রণে সুদের হার বাড়িয়ে ৪ থেকে ৪ দশমিক ২৫ শতাংশের মধ্যে নির্ধারণ করেছে।",
+        "summary_en": "The US central bank Federal Reserve raised interest rates to between 4 and 4.25 percent to control inflation.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-10T04:31:23+00:00",
+        "lead_bn": "মার্কিন কেন্দ্রীয় ব্যাংক ফেডারেল রিজার্ভ মূল্যস্ফীতি নিয়ন্ত্রণে সুদের হার বাড়িয়ে ৪ থেকে ৪ দশমিক ২৫ শতাংশের মধ্যে নির্ধারণ করেছে।",
+        "lead_en": "The US central bank Federal Reserve raised interest rates to between 4 and 4.25 percent to control inflation.",
+        "bullets_bn": [
+          "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের অবস্থান ছিল সুদের হার কমানোর পক্ষে।",
+          "ফেডের চেয়ারম্যান কেভিন ওয়ার্শ বলেছেন, মূল্যস্ফীতি কমানোর বিষয়ে কেন্দ্রীয় ব্যাংক দৃঢ়প্রতিজ্ঞ।",
+          "সুদহার বৃদ্ধির ঘোষণায় মার্কিন ট্রেজারি বন্ডের সুদহার কমেছে এবং সোনার দাম বেড়েছে।"
+        ],
+        "bullets_en": [
+          "US President Donald Trump held a position in favor of lowering interest rates.",
+          "Fed Chair Kevin Warsh said the central bank is determined to reduce inflation.",
+          "Following the rate hike announcement, US Treasury bond yields fell and gold prices increased."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যুক্তরাষ্ট্রে গত অক্টোবর মাসে বার্ষিক মূল্যস্ফীতির হার ছিল ৩ দশমিক ৮ শতাংশ। কেন্দ্রীয় ব্যাংকের কর্মকর্তাদের ধারণা, মূল্যস্ফীতি নিয়ন্ত্রণে আগামী বছর আরও দুই থেকে তিন দফা সুদ বাড়ানোর প্রয়োজন হতে পারে।",
+        "details_en": "The annual inflation rate in the US was 3.8 percent in October. Central bank officials estimate that two to three more rate hikes may be needed next year to control inflation.",
+        "hook_bn": "মূল্যস্ফীতি নিয়ন্ত্রণে সুদহার বাড়াল ফেড",
+        "kicker_bn": "দাম বাড়ছে",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-10T05:01:35.707406+00:00"
+      }
+    },
+    {
+      "story_id": "298882f9-4cfc-5759-976c-6ab8aa053705",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-10%2Fhihf7uua%2FDrone-attack.jpeg?rect=0%2C38%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-10T04:35:50+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4397,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/south-america/r3rjbwpcgk",
+          "title": "ভেনেজুয়েলা সীমান্তসংলগ্ন কলম্বিয়ায় ড্রোন হামলায় তিনজন নিহত",
+          "snippet": "ভেনেজুয়েলা সীমান্তসংলগ্ন কলম্বিয়ায় ড্রোন হামলায় তিনজন নিহত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কলম্বিয়ায় বিস্ফোরকবাহী ড্রোন হামলায় এক শিশুসহ তিনজন নিহত হয়েছেন।",
+        "title_en": "Three people including a child were killed in a drone attack in Colombia.",
+        "summary_bn": "ভেনেজুয়েলা সীমান্তসংলগ্ন কলম্বিয়ার একটি গোলযোগপূর্ণ এলাকায় বিস্ফোরকবাহী ড্রোন হামলায় এক শিশুসহ তিনজন নিহত এবং আরও ১২ জন আহত হয়েছেন।",
+        "summary_en": "Three people including a child were killed and 12 others were injured in an explosive drone attack in a troubled area near the Venezuela border in Colombia.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-10T04:35:50+00:00",
+        "lead_bn": "ভেনেজুয়েলা সীমান্তসংলগ্ন কলম্বিয়ার একটি গোলযোগপূর্ণ এলাকায় বিস্ফোরকবাহী ড্রোন হামলায় এক শিশুসহ তিনজন নিহত এবং আরও ১২ জন আহত হয়েছেন।",
+        "lead_en": "Three people including a child were killed and 12 others were injured in an explosive drone attack in a troubled area near the Venezuela border in Colombia.",
+        "bullets_bn": [
+          "কোকেন উৎপাদনকারী অঞ্চল কাতাতুম্বোর এল তারা শহরের মেয়র আইডার রোবলস সামাজিক যোগাযোগমাধ্যমে হামলার তথ্য জানান।",
+          "নিহত ব্যক্তিদের মধ্যে একজন অপ্রাপ্তবয়স্ক বলে মেয়র আইডার রোবলস ভিডিও বার্তায় উল্লেখ করেন।",
+          "মেয়র আইডার রোবলস আহত ব্যক্তিদের দ্রুত আকাশপথে সরিয়ে নেওয়ার জন্য আহ্বান জানিয়েছেন।"
+        ],
+        "bullets_en": [
+          "El Tarra mayor Ider Robles announced the attack on social media in the cocaine-producing region of Catatumbo.",
+          "Mayor Ider Robles stated in a video message that one of the deceased individuals was a minor.",
+          "Mayor Ider Robles called for the injured people to be evacuated quickly by air."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "সুন্দরবনে জিম্মি ১৪ জেলে উদ্ধার",
+        "hook_bn": "কলম্বিয়ায় ড্রোন হামলায় নিহত ৩",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
@@ -137,7 +275,88 @@
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-10T04:02:55.439543+00:00"
+        "checked_at": "2026-12-10T05:01:35.707406+00:00"
+      }
+    },
+    {
+      "story_id": "c36dce90-6c05-5354-9c98-b0ebd4ce8d0b",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law",
+        "society_education",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#MarkCarney",
+        "#NarendraModi",
+        "#Canada",
+        "#Toronto"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/7afjk8/article71798189.ece/alternates/LANDSCAPE_1200/Canada_India_Modi_Visit_3_638.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-10T02:24:45+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.1505,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/canadas-mark-carney-to-skip-pm-modis-toronto-rally-on-december-11/article71798177.ece",
+          "title": "Canada’s Mark Carney to skip PM Modi's Toronto rally on December 11",
+          "snippet": "Canada’s Mark Carney to skip PM Modi's Toronto rally on December 11"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/canada-pm-carney-skip-modis-toronto-rally-amid-sikh-community-concerns-1628756",
+          "title": "Canada PM Carney to skip Modi's Toronto rally amid Sikh community concerns",
+          "snippet": "Canada PM Carney to skip Modi's Toronto rally amid Sikh community concerns"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "টরন্টোতে নরেন্দ্র মোদির সমাবেশে যাবেন না কানাডার প্রধানমন্ত্রী মার্ক কার্নি",
+        "title_en": "Canada's Mark Carney to skip PM Modi's Toronto rally on December 11",
+        "summary_bn": "টরন্টোতে ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদির সমাবেশে যোগ দেওয়া থেকে বিরত থাকবেন কানাডার প্রধানমন্ত্রী মার্ক কার্নি।",
+        "summary_en": "Canadian Prime Minister Mark Carney will skip a rally for India's visiting Prime Minister Narendra Modi in Toronto.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law",
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-10T02:24:45+00:00",
+        "lead_bn": "টরন্টোতে ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদির সমাবেশে যোগ দেওয়া থেকে বিরত থাকবেন কানাডার প্রধানমন্ত্রী মার্ক কার্নি।",
+        "lead_en": "Canadian Prime Minister Mark Carney will skip a rally for India's visiting Prime Minister Narendra Modi in Toronto.",
+        "bullets_bn": [
+          "কার্নির অফিসের একজন জ্যেষ্ঠ কর্মকর্তা জানান যে তিনি এই সমাবেশ এড়িয়ে চলবেন।",
+          "বিশ্ব শিখ অর্গানাইজেশন অব কানাডার আইনি পরামর্শক বলপ্রীত সিং কার্নিকে এই সমাবেশে না যাওয়ার আহ্বান জানিয়েছিলেন।",
+          "কার্নি ও মোদি দুজনে ওটোয়াতে মুক্ত বাণিজ্য চুক্তি চূড়ান্ত করার লক্ষ্যে বৈঠকে মিলিত হবেন।"
+        ],
+        "bullets_en": [
+          "A senior official in Carney's office stated that he will skip the rally.",
+          "Balpreet Singh, legal counsel for the World Sikh Organisation of Canada, had urged Carney to stay away from the rally.",
+          "Carney and Modi will meet in Ottawa on Saturday to finalise a free trade agreement."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "টরন্টোর রজার্স সেন্টারে আয়োজিত এই সমাবেশে দশ হাজারেরও বেশি মানুষের সমাগম হতে পারে এবং শিখস ফর জাস্টিস বিক্ষোভের পরিকল্পনা করেছে। বিশ্ব শিখ অর্গানাইজেশন অব কানাডার আইনি পরামর্শক বলপ্রীত সিং এক সংবাদ সম্মেলনে কার্নিকে এই সমাবেশে না যাওয়ার আহ্বান জানিয়েছিলেন এবং কানাডার তদন্তে ভারতের পূর্ণ সহযোগিতা কামনা করার অনুরোধ করেছিলেন।",
+        "details_en": "Friday's rally at Toronto's Rogers Centre could draw tens of thousands of people, with Sikhs for Justice planning protests. Balpreet Singh, legal counsel for the World Sikh Organisation of Canada, urged PM Carney to stay away from the rally and press Mr. Modi for full cooperation with Canadian investigations.",
+        "hook_bn": "টরন্টোতে মোদির সমাবেশে যাবেন না কার্নি",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-10T05:01:35.707406+00:00"
       }
     }
   ]
