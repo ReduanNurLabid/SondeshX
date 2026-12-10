@@ -1,246 +1,160 @@
 {
-  "updated_at": "2026-12-10T22:00:47.568369",
-  "total_stories": 3,
+  "updated_at": "2026-12-10T23:00:49.730507",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "339e19cd-937b-5656-b19f-4be7593bc758",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-07-02%2Feexh26wa%2F20.jpeg?rect=0%2C62%2C551%2C289&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-10T20:50:17+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.362,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/wzgd3nqt19",
-          "title": "অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধা দেওয়ার নির্দেশ প্রধানমন্ত্রীর, জানালেন শিক্ষামন্ত্রী",
-          "snippet": "অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধা দেওয়ার নির্দেশ প্রধানমন্ত্রীর, জানালেন শিক্ষামন্ত্রী"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধা দেওয়ার নির্দেশ প্রধানমন্ত্রীর",
-        "title_en": "Prime Minister directs to pay arrears of retired teachers",
-        "summary_bn": "বেসরকারি শিক্ষাপ্রতিষ্ঠানের অবসরপ্রাপ্ত শিক্ষক-কর্মচারীদের প্রাপ্য অবসর ও কল্যাণ সুবিধার বকেয়া টাকা পরিশোধ করার নির্দেশ দিয়েছেন প্রধানমন্ত্রী তারেক রহমান।",
-        "summary_en": "Prime Minister Tarique Rahman has directed to pay the arrears of retirement and welfare benefits of retired teachers and employees of non-government educational institutions.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-10T20:50:17+00:00",
-        "lead_bn": "বেসরকারি শিক্ষাপ্রতিষ্ঠানের অবসরপ্রাপ্ত শিক্ষক-কর্মচারীদের প্রাপ্য অবসর ও কল্যাণ সুবিধার বকেয়া টাকা পরিশোধ করার নির্দেশ দিয়েছেন প্রধানমন্ত্রী তারেক রহমান।",
-        "lead_en": "Prime Minister Tarique Rahman has directed to pay the arrears of retirement and welfare benefits of retired teachers and employees of non-government educational institutions.",
-        "bullets_bn": [
-          "শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন ফেসবুক পোস্টে এই তথ্য জানিয়েছেন।",
-          "আগামী ৩০ ডিসেম্বর দেশমাতা বেগম খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষে এই সুবিধা প্রদানের নির্দেশ দেওয়া হয়েছে।",
-          "সংশ্লিষ্ট দুটি প্রতিষ্ঠানের কর্মকর্তাদের মতে, আবেদনকারীদের পুরো প্রাপ্য অর্থ দ্রুত পরিশোধ করতে হলে সরকারের বিশেষ বরাদ্দ প্রয়োজন।"
-        ],
-        "bullets_en": [
-          "Education Minister A N M Ehsanul Haque Milan shared this information in a Facebook post.",
-          "The directive to provide these benefits was given for the death anniversary of Deshmatha Begum Khaleda Zia on coming 30 December.",
-          "According to officials of the two related institutions, special government allocation is needed to quickly pay the full due money to applicants."
-        ],
-        "impact_bn": "বকেয়া টাকা পেলে শিক্ষকদের দীর্ঘদিনের ভোগান্তি দূর হবে এবং অবসরের পর প্রাপ্য অর্থ পাওয়ার অপেক্ষা কমবে।",
-        "impact_en": "Getting the arrears will reduce the long-standing suffering of teachers and shorten the wait for receiving due money after retirement.",
-        "details_bn": "গত আগস্টে অবসরপ্রাপ্ত বেসরকারি এমপিওভুক্ত শিক্ষক-কর্মচারীদের অনুকূলে একাংশের অর্থ ছাড় করা হয়। আবেদন ভুল থাকায় তখন কয়েক হাজার শিক্ষক টাকা পাননি এবং পরে তাঁদের সংশোধনের সুযোগ দেওয়া হয়। অন্তর্বর্তী সরকারের সময় এই অর্থ দেওয়ার প্রক্রিয়া প্রায় বন্ধ ছিল এবং ২০১৫ সালের পর দীর্ঘসূত্রতা বাড়তে থাকায় শিক্ষকদের ভোগান্তি বেড়েছিল।",
-        "details_en": "In last August, a portion of funds was released for retired non-government MPO-enrolled teachers and employees. Due to application errors, several thousand teachers did not get money then and later were given the opportunity to correct them. During the interim government, the process of giving this money was almost halted and teachers suffering increased as delays grew after 2015.",
-        "hook_bn": "অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধা প্রদানের নির্দেশ",
-        "kicker_bn": "নতুন নির্দেশ",
-        "share_value": true,
-        "question_bn": "অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধা পাওয়ার প্রক্রিয়াটি নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-10T22:01:57.982600+00:00"
-      }
-    },
-    {
-      "story_id": "3bee04c5-6982-5a3c-9679-a1b1e57ea6ac",
+      "story_id": "a45fd08e-68cc-5c9b-aced-5c0d2c83be4d",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
+        "society_education",
         "governance_law"
       ],
       "region": "international",
       "tags": [
-        "#GadiEisenkot",
-        "#BenjaminNetanyahu",
-        "#Israel",
-        "#Knesset"
+        "#CAIR",
+        "#USMosques",
+        "#NigeriaSchool"
       ],
-      "image_url": "https://static.dw.com/image/80121731_6.jpg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aeffa-1796927482.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-10T21:01:00+00:00",
+      "published_at": "2026-12-10T21:36:58+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.6235,
+      "importance_score": 5.0,
+      "rank_score": 2.305,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
-          "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
-          "snippet": "Gadi Eisenkot: A former IDF general and Israel's new prime minister"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+          "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+          "snippet": "US Muslim group demands federal probe after emailed threats sent to mosques"
         },
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
-          "title": "Israel parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
-          "snippet": "Israel parliament approves Eisenkot as Prime Minister, ousting Netanyahu"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/middle-east/yp5qi2k1t4",
-          "title": "আস্থা ভোটে জয়ী আইজেনকট, হলেন ইসরায়েলের প্রধানমন্ত্রী",
-          "snippet": "আস্থা ভোটে জয়ী আইজেনকট, হলেন ইসরায়েলের প্রধানমন্ত্রী"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/features/big-picture/netanyahus-reign-has-ended-what-happens-next-1629791",
-          "title": "Netanyahu’s reign has ended. What happens next?",
-          "snippet": "Netanyahu’s reign has ended. What happens next?"
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+          "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+          "snippet": "Gunmen kill teacher and abduct students in Nigeria school raid"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলের নতুন প্রধানমন্ত্রী হলেন গাদি আইজেনকট",
-        "title_en": "Gadi Eisenkot becomes Israel's new prime minister",
-        "summary_bn": "ইসরায়েলের পার্লামেন্টে আস্থা ভোটে জয়ী হয়ে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়েছেন সাবেক সেনাপ্রধান গাদি আইজেনকট।",
-        "summary_en": "Former army general Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister after winning a confidence vote in parliament.",
+        "title_bn": "যুক্তরাষ্ট্রের ১৪টি রাজ্যে মসজিদ ও ইসলামি প্রতিষ্ঠানে হুমকি",
+        "title_en": "US Muslim group demands federal probe after threats to mosques",
+        "summary_bn": "যুক্তরাষ্ট্রের একটি মুসলিম অধিকার গোষ্ঠী কমপক্ষে ১৪টি রাজ্যের ইসলামি প্রতিষ্ঠানে হুমকি পাঠানোর ঘটনার ফেডারেল তদন্ত দাবি করেছে।",
+        "summary_en": "A US Muslim civil rights group has urged federal authorities to investigate emailed threats sent to Islamic institutions in 14 states.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
+          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-10T21:01:00+00:00",
-        "lead_bn": "ইসরায়েলের পার্লামেন্টে আস্থা ভোটে জয়ী হয়ে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়েছেন সাবেক সেনাপ্রধান গাদি আইজেনকট।",
-        "lead_en": "Former army general Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister after winning a confidence vote in parliament.",
+        "published_at": "2026-12-10T21:36:58+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের একটি মুসলিম অধিকার গোষ্ঠী কমপক্ষে ১৪টি রাজ্যের ইসলামি প্রতিষ্ঠানে হুমকি পাঠানোর ঘটনার ফেডারেল তদন্ত দাবি করেছে।",
+        "lead_en": "A US Muslim civil rights group has urged federal authorities to investigate emailed threats sent to Islamic institutions in 14 states.",
         "bullets_bn": [
-          "আইজেনকটের সরকার ৫৮-৫০ ভোটে আস্থা ভোটে জয়ী হয়েছে এবং পার্লামেন্টের বাকি ১২ সদস্য ভোটদানে বিরত ছিলেন অথবা অনুপস্থিত ছিলেন।",
-          "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, কথোপকথনের সময় আইজেনকট ও তার মধ্যে মিল রয়েছে এবং তিনি এটিকে খুব গঠনমূলক বলে অভিহিত করেছেন।",
-          "নেতানিয়াহু এবং তার মিত্ররা ক্ষমতা ধরে রাখতে জোর চেষ্টা চালিয়েছিলেন বলে প্রতিবেদনে উল্লেখ করা হয়েছে।"
+          "সিএআইআর জানিয়েছে, এই বোমা হুমকিগুলো আমেরিকান মুসলিমদের ভীতি প্রদর্শনের উদ্দেশ্যে পাঠানো হয়েছে।",
+          "এমপিসির খুরম জামান জানান, ১৬টি রাজ্যের অন্তত ৫০টি প্রতিষ্ঠানে ৫২টি বার্তা পাঠানো হয়েছে।",
+          "পুলিশের তথ্যানুযায়ী, নাইজেরিয়ায় বন্দুকধারীদের হামলায় শিক্ষক নিহত ও শিক্ষার্থীরা অপহৃত হয়েছে।"
         ],
         "bullets_en": [
-          "Eisenkot secured Knesset backing by 58 votes to 50, with 12 lawmakers abstaining or absent.",
-          "US President Donald Trump said the pair were on the same wavelength in a conversation he labeled very constructive.",
-          "Netanyahu and his allies had tried hard to cling to power before the vote."
+          "CAIR stated that the escalating bomb threats are meant to intimidate American Muslims.",
+          "Khuram Zaman of MPAC stated that 52 messages were sent to at least 50 institutions across 16 states.",
+          "Police reported that gunmen killed a teacher and abducted students in a Nigeria school raid."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "ইসরায়েলের নতুন প্রধানমন্ত্রী হলেন গাদি আইজেনকট",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 8,
-      "trending": true,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-10T22:01:57.982600+00:00"
-      }
-    },
-    {
-      "story_id": "db9eb250-30b5-5f4f-8173-4dc0b013ddfd",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "sports_fitness"
-      ],
-      "region": "international",
-      "tags": [
-        "#VladimirPutin",
-        "#Russia",
-        "#Ukraine",
-        "#NATO"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/jm0cyk/article71801250.ece/alternates/LANDSCAPE_1200/2026-12-10T164714Z_941318952_RC2Z4PA3X3DC_RTRMADP_3_RUSSIA-PUTIN.JPG",
-      "image_caption": null,
-      "published_at": "2026-12-10T17:35:14+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 1.935,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-his-year-end-news-conference/article71801223.ece",
-          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
-          "snippet": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/europe/cmwh54mqgr",
-          "title": "পুরো দোনেৎস্ক দখল ছাড়া যুদ্ধ থামাবেন না পুতিন, মস্কো যেতে বললেন জেলেনস্কিকে",
-          "snippet": "পুরো দোনেৎস্ক দখল ছাড়া যুদ্ধ থামাবেন না পুতিন, মস্কো যেতে বললেন জেলেনস্কিকে"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
-          "title": "Putin’s year-end news conference: What are the key takeaways?",
-          "snippet": "Putin’s year-end news conference: What are the key takeaways?"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বছরশেষের সংবাদ সম্মেলনে রাশিয়ার পারমাণবিক শক্তি নিয়ে কথা বললেন পুতিন",
-        "title_en": "Putin boasts about Russia's nuclear arsenal in year-end news conference",
-        "summary_bn": "ডিসেম্বর ১০, ২০২৬ তারিখে মস্কোয় বার্ষিক সংবাদ সম্মেলনে রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিন দাবি করেন যে রাশিয়ার কৌশলগত পারমাণবিক অস্ত্র ন্যাটোর চেয়ে অনেক বেশি।",
-        "summary_en": "At a Moscow news conference on December 10, 2026, Russian President Vladimir Putin claimed Russia has far more tactical nuclear weapons than NATO.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-10T17:35:14+00:00",
-        "lead_bn": "ডিসেম্বর ১০, ২০২৬ তারিখে মস্কোয় বার্ষিক সংবাদ সম্মেলনে রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিন দাবি করেন যে রাশিয়ার কৌশলগত পারমাণবিক অস্ত্র ন্যাটোর চেয়ে অনেক বেশি।",
-        "lead_en": "At a Moscow news conference on December 10, 2026, Russian President Vladimir Putin claimed Russia has far more tactical nuclear weapons than NATO.",
-        "bullets_bn": [
-          "পুতিন দাবি করেন যে ইউক্রেনের যুদ্ধক্ষেত্রে মস্কোর বাহিনী কৌশলগত উদ্যোগে রয়েছে।",
-          "ফরাসি প্রেসিডেন্ট ইমানুয়েল ম্যাক্রোঁ এবং ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম একটি টেলিফোন কথোপকথনের রেকর্ড অস্বীকার করেছেন।",
-          "পূর্ণ নিয়ন্ত্রণ নেওয়ার লক্ষ্য হিসেবে বসন্তকাল নির্ধারণ করেছে মস্কো।"
-        ],
-        "bullets_en": [
-          "Putin claimed that Moscow forces have the strategic initiative on the battlefield in Ukraine.",
-          "French President Emmanuel Macron and U.K. Prime Minister Andy Burnham denied the existence of a recorded call.",
-          "Moscow has set spring as a target for full control of Donetsk."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "৭৪ বছর বয়সী পুতিন আড়াই দশকেরও বেশি সময় ধরে দেশটি পরিচালনা করছেন। তিনি বছরের শেষের এই বার্ষিক অনুষ্ঠানটি শক্তি প্রদর্শন এবং অভ্যন্তরীণ ও বৈশ্বিক বিষয়ে নিজের মতামত তুলে ধরতে ব্যবহার করেন। এই আয়োজনে সাংবাদিক ছাড়াও সাধারণ রুশ নাগরিকরা ফোন, ভিডিও বা ইমেলের মাধ্যমে তাদের দৈনন্দিন উদ্বেগের বিষয়ে প্রশ্ন করার সুযোগ পান।",
-        "details_en": "The 74-year-old Putin, who has led the country for more than a quarter-century, uses the annual event to project strength and air his views on affairs. Ordinary Russians across the country can also ask him questions by phone, video or email about their concerns.",
-        "hook_bn": "রাশিয়ার পারমাণবিক অস্ত্র ন্যাটোর চেয়ে বেশি",
-        "kicker_bn": null,
+        "hook_bn": "যুক্তরাষ্ট্রের মসজিদগুলোতে হুমকি, ফেডারেল তদন্তের দাবি",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 3,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-10T23:01:52.092780+00:00"
+      }
+    },
+    {
+      "story_id": "48870e8c-f607-567c-92ef-6d63c5474616",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#NaviPillay",
+        "#ICC",
+        "#NobelPeacePrize",
+        "#UnitedStates"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/fkdyon/article71799683.ece/alternates/LANDSCAPE_1200/2026-12-10T111755Z_692544728_RC2Y4PAW9SPY_RTRMADP_3_NOBEL-PRIZE-PEACE.JPG",
+      "image_caption": null,
+      "published_at": "2026-12-10T17:20:28+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 1.8007,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
+          "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
+          "snippet": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+          "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "snippet": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নোবেলজয়ী পিল্লাই আন্তর্জাতিক অপরাধ আদালতের জন্য ব্যবহারিক সহায়তার আহ্বান জানিয়েছেন।",
+        "title_en": "Nobel laureate Pillay urges practical support for the International Criminal Court.",
+        "summary_bn": "২০২৬ সালের নোবেল শান্তি পুরস্কার বিজয়ী নাভি পিল্লাই মার্কিন নিষেধাজ্ঞার মুখে আন্তর্জাতিক অপরাধ আদালতকে ব্যবহারিক সহায়তা দেওয়ার আহ্বান জানিয়েছেন।",
+        "summary_en": "Nobel Peace Prize laureate Navi Pillay urged nations supporting the International Criminal Court to give practical support amid U.S. sanctions.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-10T17:20:28+00:00",
+        "lead_bn": "২০২৬ সালের নোবেল শান্তি পুরস্কার বিজয়ী নাভি পিল্লাই মার্কিন নিষেধাজ্ঞার মুখে আন্তর্জাতিক অপরাধ আদালতকে ব্যবহারিক সহায়তা দেওয়ার আহ্বান জানিয়েছেন।",
+        "lead_en": "Nobel Peace Prize laureate Navi Pillay urged nations supporting the International Criminal Court to give practical support amid U.S. sanctions.",
+        "bullets_bn": [
+          "তিনি বলেন, মার্কিন যুক্তরাষ্ট্রের প্রশাসনের আরোপ করা ব্যবস্থা এড়াতে দেশগুলোর উচিত অর্থায়ন ও আর্থিক প্রদানে সহায়তা করা।",
+          "ওয়াশিংটন আদালতের অ-সদস্য রাষ্ট্রের নাগরিকদের ওপর এখতিয়ার নিয়ে বিরোধের জেরে এই নিষেধাজ্ঞা আরোপ করে।",
+          "এর আগে আদালতের ১২৫টি সদস্য রাষ্ট্র মার্কিন নিষেধাজ্ঞা প্রশমিত করতে কূটনৈতিক যোগাযোগের শর্ত ঠিক করে একটি প্রস্তাব পাস করে।"
+        ],
+        "bullets_en": [
+          "She said nations should provide funding and help with financial payments to circumvent measures imposed by the U.S. administration.",
+          "Washington imposed sanctions in a dispute over whether the court has jurisdiction over nationals of non-member states.",
+          "Earlier, the 125 member states unanimously approved a resolution setting out terms for diplomatic contacts with the U.S."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মার্কিন যুক্তরাষ্ট্র আন্তর্জাতিক অপরাধ আদালতের সদস্য নয়। আদালতের পক্ষ থেকে অ-সদস্য রাষ্ট্রের নাগরিকদের ওপর এখতিয়ার দাবির বিরোধ নিয়ে ওয়াশিংটন এই নিষেধাজ্ঞা দেয়। অক্টোবর মাসে আন্তর্জাতিক আইন ও শান্তি প্রসারের প্রচেষ্টার জন্য নাভি পিল্লাইকে ২০২৬ সালের বিজয়ী ঘোষণা করা হয় এবং এর পরই আদালতটির ওপর নিষেধাজ্ঞা আসে।",
+        "details_en": "The U.S., which is not an ICC member, imposed the measures in a dispute over whether the court has jurisdiction over non-member nationals. Ms. Pillay was named the 2026 laureate in October for promoting peace and international law, and sanctions were imposed hours later.",
+        "hook_bn": "আইসিসিকে ব্যবহারিক সহায়তার আহ্বান নাভি পিল্লাইয়ের",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-10T22:01:57.982600+00:00"
+        "checked_at": "2026-12-10T23:01:52.092780+00:00"
       }
     }
   ]
