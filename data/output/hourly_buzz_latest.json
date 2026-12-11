@@ -1,70 +1,76 @@
 {
-  "updated_at": "2026-12-11T08:00:46.034686",
-  "total_stories": 2,
+  "updated_at": "2026-12-11T09:00:43.618532",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "fea0c6d0-e894-5e3e-b61d-146ecd2b2e6e",
-      "primary_category": "governance_law",
+      "story_id": "a0912605-514b-594b-af1f-26724b6262e0",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
+        "world_diplomacy",
         "governance_law",
-        "world_diplomacy"
+        "society_education",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#Pakistan",
+        "#UnitedStates",
+        "#Islamabad",
+        "#AsimIftikharAhmad"
       ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/12f7/live/c6c6bca0-f509-11f1-83b2-25a4477d8f2a.jpg",
+      "image_url": "https://th-i.thgim.com/public/news/national/ucz7q2/article71803106.ece/alternates/LANDSCAPE_1200/us%20pakistan%20talks%20islamabad.jpg",
       "image_caption": null,
-      "published_at": "2026-12-11T02:48:01+00:00",
+      "published_at": "2026-12-11T07:42:51+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 2.8892,
+      "importance_score": 6.0,
+      "rank_score": 3.3384,
       "sources": [
         {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cm1dvy65ky5qo?at_medium=RSS&at_campaign=rss",
-          "title": "পত্রিকা: 'পার্বত্য চট্টগ্রাম চুক্তির পূর্ণাঙ্গ পর্যালোচনা চায় সরকার'",
-          "snippet": "পত্রিকা: 'পার্বত্য চট্টগ্রাম চুক্তির পূর্ণাঙ্গ পর্যালোচনা চায় সরকার'"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/pakistan-us-discuss-trade-security-regional-issues-in-bilateral-talks-held-after-nearly-a-decade/article71803024.ece",
+          "title": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade",
+          "snippet": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade"
         },
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825731/%E0%A6%9C%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BF-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%B2%E0%A6%AE",
-          "title": "জিম্মি উদ্ধারে কেএনএফের সঙ্গে আলোচনায় লালজার লম বম, কে এই পাহাড়ি নেতা?",
-          "snippet": "জিম্মি উদ্ধারে কেএনএফের সঙ্গে আলোচনায় লালজার লম বম, কে এই পাহাড়ি নেতা?"
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/monkeypox-bangladesh-no-panic-experts-stress-preparation/",
+          "title": "বাংলাদেশে এমপক্স: আতঙ্ক নয়, প্রস্তুতিতে জোর বিশেষজ্ঞদের",
+          "snippet": "বাংলাদেশে এমপক্স: আতঙ্ক নয়, প্রস্তুতিতে জোর বিশেষজ্ঞদের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পার্বত্য চট্টগ্রাম চুক্তির পূর্ণাঙ্গ পর্যালোচনা চায় সরকার",
-        "title_en": "Government wants full review of the Chittagong Hill Tracts Accord",
-        "summary_bn": "পার্বত্য চট্টগ্রাম চুক্তি এবং সংশ্লিষ্ট আইন পর্যালোচনা করে পাহাড়ে বসবাসরত সব জনগোষ্ঠীকে অন্তর্ভুক্ত করে সমস্যার সমাধান করতে চায় সরকার।",
-        "summary_en": "The government wants to solve problems by reviewing the Chittagong Hill Tracts Accord and related laws to include all communities.",
+        "title_bn": "পাকিস্তান ও যুক্তরাষ্ট্র প্রায় এক দশক পর দ্বিপক্ষীয় আলোচনা করেছে।",
+        "title_en": "Pakistan and the United States held bilateral talks after nearly a decade.",
+        "summary_bn": "প্রায় এক দশক পর পাকিস্তান ও যুক্তরাষ্ট্র বাণিজ্য, নিরাপত্তা এবং আঞ্চলিক বিষয় নিয়ে দ্বিপক্ষীয় আলোচনা করেছে।",
+        "summary_en": "Pakistan and the United States discussed trade, security, and regional issues in bilateral talks held after nearly a decade.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "world_diplomacy",
           "governance_law",
-          "world_diplomacy"
+          "society_education",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T02:48:01+00:00",
-        "lead_bn": "পার্বত্য চট্টগ্রাম চুক্তি এবং সংশ্লিষ্ট আইন পর্যালোচনা করে পাহাড়ে বসবাসরত সব জনগোষ্ঠীকে অন্তর্ভুক্ত করে সমস্যার সমাধান করতে চায় সরকার।",
-        "lead_en": "The government wants to solve problems by reviewing the Chittagong Hill Tracts Accord and related laws to include all communities.",
+        "published_at": "2026-12-11T07:42:51+00:00",
+        "lead_bn": "প্রায় এক দশক পর পাকিস্তান ও যুক্তরাষ্ট্র বাণিজ্য, নিরাপত্তা এবং আঞ্চলিক বিষয় নিয়ে দ্বিপক্ষীয় আলোচনা করেছে।",
+        "lead_en": "Pakistan and the United States discussed trade, security, and regional issues in bilateral talks held after nearly a decade.",
         "bullets_bn": [
-          "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ জানিয়েছেন এমন কোনো আইন প্রণয়ন করা উচিত নয় যা বাস্তবায়ন করা সম্ভব হবে না।",
-          "স্বরাষ্ট্রমন্ত্রী বলেছেন সংবিধানের প্রথম অনুচ্ছেদ অনুযায়ী বাংলাদেশ একটি একক স্বাধীন ও সার্বভৌম প্রজাতন্ত্র এবং ফেডারেল রাষ্ট্র নয়।",
-          "১৯০০ সালের হিল ট্র্যাক্টস রেগুলেশন সময়ের সঙ্গে অসংগতিপূর্ণ হয়ে পড়েছে এবং এটি বাতিল বা সংশোধনের ক্ষমতা জাতীয় সংসদের রয়েছে।"
+          "বৈঠকে বাণিজ্য, বিনিয়োগ, জ্বালানি সহযোগিতা এবং সন্ত্রাসবাদবিরোধী সম্পর্ক জোরদার করার ওপর ফোকাস করা হয়েছে।",
+          "যুক্তরাষ্ট্রের পক্ষ থেকে পশ্চিম এশিয়ায় পাকিস্তানের মধ্যস্থতাকারীর ভূমিকার প্রশংসা করা হয়েছে।",
+          "পাকিস্তান ও যুক্তরাষ্ট্রের মধ্যে শান্তিপূর্ণ সমঝোতা অর্জনে ইসলামাবাদ সমঝোতা স্মারকের গুরুত্ব তুলে ধরা হয়েছে।"
         ],
         "bullets_en": [
-          "Home Minister Salahuddin Ahmed stated that no law should be enacted that will be impossible to implement.",
-          "The Home Minister said according to the first article of the constitution Bangladesh is a unitary independent and sovereign republic and not a federal state.",
-          "The 1900 Hill Tracts Regulation has become inconsistent with time and the national parliament has the power to repeal or amend it."
+          "The consultations focused on strengthening trade, investment, energy cooperation, and counterterrorism ties.",
+          "The U.S. appreciated Pakistan's mediatory role in West Asia according to a foreign office statement.",
+          "Pakistan underscored the significance of the Islamabad Memorandum of Understanding in securing a peaceful settlement."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রাজধানীর একটি হোটেলে পার্বত্য চট্টগ্রাম চুক্তির পুনর্মূল্যায়ন ও প্রাসঙ্গিক ভাবনা শীর্ষক গোলটেবিল বৈঠকে এসব আলোচনা হয়। প্রায় ২৯ বছর আগে স্বাক্ষরিত এই চুক্তির কার্যকারিতা সাংবিধানিক বৈধতা ও বাস্তবায়ন নিয়ে নতুন করে জাতীয় পর্যায়ে বিতর্ক শুরু হয়েছে। চুক্তির পূর্ণাঙ্গ পর্যালোচনা করে পাহাড়ে বসবাসরত সব জনগোষ্ঠীর অধিকার নিরাপত্তা ভূমি বিরোধ এবং রাষ্ট্রের সার্বভৌমত্বের প্রশ্ন অন্তর্ভুক্ত করে একটি সমন্বিত সমাধানের দাবি উঠেছে।",
-        "details_en": "These discussions took place at a roundtable meeting titled Revaluation of Chittagong Hill Tracts Accord and Relevant Thoughts at a hotel in the capital. Nearly 29 years after the signing of this accord a new national debate has started regarding its effectiveness constitutional validity and implementation. Demands have risen for a comprehensive solution by fully reviewing the accord and including the rights security land disputes of all communities living in the hills and the question of state sovereignty.",
-        "hook_bn": "চুক্তির পূর্ণাঙ্গ পর্যালোচনা চায় সরকার",
-        "kicker_bn": null,
+        "details_bn": "ইসলামাবাদের পররাষ্ট্র মন্ত্রণালয়ে গত ১০ ডিসেম্বর প্রায় এক দশক পর এই দ্বিপক্ষীয় রাজনৈতিক পরামর্শ সভা অনুষ্ঠিত হয়। পাকিস্তানি প্রতিনিধি দলের নেতৃত্ব দেন পররাষ্ট্র সচিব আসিম ইফতিখার আহমেদ এবং যুক্তরাষ্ট্র পক্ষের নেতৃত্ব দেন রাজনৈতিক বিষয়ক আন্ডার সেক্রেটারি অব স্টেট অ্যালিসন হুকার। আঞ্চলিক উন্নয়ন এবং যুক্তরাষ্ট্র-ইরান যুদ্ধও এই আলোচনায় স্থান পেয়েছে।",
+        "details_en": "The Bilateral Political Consultations were held on December 10 at the Ministry of Foreign Affairs in Islamabad after nearly a decade-long gap. Foreign Secretary Asim Iftikhar Ahmad led the Pakistani delegation, while the U.S. side was headed by Under Secretary of State for Political Affairs Allison Hooker. Regional developments and the U.S.-Iran war also featured in the talks.",
+        "hook_bn": "যুক্তরাষ্ট্র ও পাকিস্তানের দ্বিপক্ষীয় আলোচনা",
+        "kicker_bn": "দ্বিপক্ষীয় বৈঠক",
         "share_value": false,
         "question_bn": null
       },
@@ -74,80 +80,7 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-11T08:01:50.358658+00:00"
-      }
-    },
-    {
-      "story_id": "a5db324c-daec-5a58-8cea-2f1d2ec64533",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "climate_environment"
-      ],
-      "region": "international",
-      "tags": [
-        "#IndiaUS",
-        "#EnergySecurity",
-        "#NarendraModi",
-        "#DonaldTrump"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/02/22/us_india_flag.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-11T05:50:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2031,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/india-us-launch-energy-security-partnership-new-critical-minerals-pillar-1629931",
-          "title": "India, US launch energy security partnership with new critical minerals pillar",
-          "snippet": "India, US launch energy security partnership with new critical minerals pillar"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারত ও যুক্তরাষ্ট্র জ্বালানি নিরাপত্তা অংশীদারিত্ব চালু করেছে।",
-        "title_en": "India and US launch energy security partnership.",
-        "summary_bn": "ভারত ও যুক্তরাষ্ট্র ১০ ডিসেম্বর একটি যৌথ জ্বালানি নিরাপত্তা অংশীদারিত্ব চালু করেছে যার মধ্যে খনিজ খাতের নতুন একটি স্তম্ভ রয়েছে।",
-        "summary_en": "India and the United States on 10 December launched a joint energy security partnership that includes a new pillar on critical minerals.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T05:50:00+00:00",
-        "lead_bn": "ভারত ও যুক্তরাষ্ট্র ১০ ডিসেম্বর একটি যৌথ জ্বালানি নিরাপত্তা অংশীদারিত্ব চালু করেছে যার মধ্যে খনিজ খাতের নতুন একটি স্তম্ভ রয়েছে।",
-        "lead_en": "India and the United States on 10 December launched a joint energy security partnership that includes a new pillar on critical minerals.",
-        "bullets_bn": [
-          "ভারতেও যুক্তরাষ্ট্রের মন্ত্রীরা তেল, গ্যাস, বিদ্যুৎ এবং উদীয়মান জ্বালানি নিয়ে কাজ করতে সম্মত হয়েছেন।",
-          "হদীপ সিং পুরী এবং ক্রিস রাইট ভার্চুয়াল বৈঠকে অংশীদারিত্বের আনুষ্ঠানিক সূচনা করেন।",
-          "দুই দেশ জ্বালানি বা বাণিজ্য এবং বৈচিত্র্যময় সরবরাহ শৃঙ্খল বাড়াতে চায়।"
-        ],
-        "bullets_en": [
-          "India and US agreed to advance cooperation across pillars focused on oil, gas, power, and emerging technologies.",
-          "India's Minister Hardeep Singh Puri and US Secretary Chris Wright formally launched the partnership during a virtual meeting.",
-          "The two nations intend to expand energy trade, investment, and diversify supply chains."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মোদি ও ট্রাম্পের বৈঠকের আগে এই অংশীদারিত্ব চালু হলো। এর আগে ১৩ ফেব্রুয়ারি ২০২৫ তারিখে দুই নেতা জ্বালানি নিরাপত্তার গুরুত্ব নিয়ে আলোচনা করেছিলেন।",
-        "details_en": "The launch comes ahead of a possible meeting between Prime Minister Narendra Modi and President Donald Trump. The two leaders previously met on 13 February 2025 to reaffirm energy security importance.",
-        "hook_bn": "ভারত ও যুক্তরাষ্ট্র নতুন জ্বালানি অংশীদারিত্ব শুরু করেছে",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T08:01:50.358658+00:00"
+        "checked_at": "2026-12-11T09:01:40.350533+00:00"
       }
     }
   ]
