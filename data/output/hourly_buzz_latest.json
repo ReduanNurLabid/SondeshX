@@ -1,226 +1,136 @@
 {
-  "updated_at": "2026-12-11T10:00:44.904478",
+  "updated_at": "2026-12-11T11:00:47.194287",
   "total_stories": 6,
   "stories": [
     {
-      "story_id": "f71a9543-b423-5937-a806-6c598de62768",
-      "primary_category": "governance_law",
+      "story_id": "24645dfc-d5ca-5715-844f-e58fae80e238",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#SheikhHasina",
-        "#CrisisGroup",
-        "#AwamiLeague"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/20/whatsapp_image_2026-11-18_at_4.25.05_pm_1.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-11T09:35:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.4845,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/hasinas-return-campaign-threatens-bangladeshs-fragile-stability-crisis-group-1630051",
-          "title": "Hasina's return campaign threatens Bangladesh's fragile stability: Crisis Group",
-          "snippet": "Hasina's return campaign threatens Bangladesh's fragile stability: Crisis Group"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/sheikh-hasina-icg-warns-awami-league-return/",
-          "title": "শেখ হাসিনার সংঘাতমুখী অবস্থানে লীগের রাজনীতিতে ফেরার পথ সংকুচিত: আইসিজি",
-          "snippet": "শেখ হাসিনার সংঘাতমুখী অবস্থানে লীগের রাজনীতিতে ফেরার পথ সংকুচিত: আইসিজি"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825748/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%B9%E0%A6%BF%E0%A6%82%E0%A6%B8%E0%A6%A4%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%AA%E0%A7%87",
-          "title": "শেখ হাসিনার ফেরার প্রচারণায় বাড়ছে সহিংসতা, চাপে ঢাকা–দিল্লি সম্পর্ক: ক্রাইসিস গ্রুপ",
-          "snippet": "শেখ হাসিনার ফেরার প্রচারণায় বাড়ছে সহিংসতা, চাপে ঢাকা–দিল্লি সম্পর্ক: ক্রাইসিস গ্রুপ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "আইসিজির মতে হাসিনার ফেরার প্রচারণা অস্থিরতা তৈরি করছে",
-        "title_en": "Hasina's return campaign fuels unrest, warns Crisis Group",
-        "summary_bn": "শেখ হাসিনার দেশে ফেরার প্রচারণা বাংলাদেশে সহিংসতা ও রাজনৈতিক অস্থিরতা বাড়াচ্ছে বলে জানিয়েছে ইন্টারন্যাশনাল ক্রাইসিস গ্রুপ।",
-        "summary_en": "International Crisis Group warns that former prime minister Sheikh Hasina's campaign to return to Bangladesh fuels unrest and violence.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T09:35:00+00:00",
-        "lead_bn": "শেখ হাসিনার দেশে ফেরার প্রচারণা বাংলাদেশে সহিংসতা ও রাজনৈতিক অস্থিরতা বাড়াচ্ছে বলে জানিয়েছে ইন্টারন্যাশনাল ক্রাইসিস গ্রুপ।",
-        "lead_en": "International Crisis Group warns that former prime minister Sheikh Hasina's campaign to return to Bangladesh fuels unrest and violence.",
-        "bullets_bn": [
-          "নভেম্বর মাসে রাজনৈতিক সহিংসতায় ১৭ জনের মৃত্যু হয়েছে এবং ১৭৯টি হাতবোমা হামলার ঘটনা ঘটেছে।",
-          "সংস্থাটি সরকারকে শান্তিপূর্ণ উপায়ে শৃঙ্খলা ফিরিয়ে আনার এবং নির্বিচারে গ্রেপ্তার না করার আহ্বান জানিয়েছে।",
-          "আওয়ামী লীগের নেতৃত্বকে প্রতিবাদ কর্মসূচি বন্ধ করার আহ্বান জানিয়েছে আইসিজি।"
-        ],
-        "bullets_en": [
-          "At least seventeen people died in political violence in November, alongside 179 crude bomb attacks.",
-          "The organisation urged the government to restore order through lawful policing and avoid indiscriminate arrests.",
-          "ICG stated that the Awami League leadership should call off its protest plans."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ছাত্র-জনতার অভ্যুত্থানে পতন হওয়ার পর গত ৫ আগস্ট ২০২৪ শেখ হাসিনা ভারতে পালিয়ে যান। বর্তমানে তিনি বাংলাদেশে মৃত্যুদণ্ডের মুখোমুখি রয়েছেন এবং ১৬ থেকে ৩১ ডিসেম্বরের মধ্যে ফেরার ঘোষণা দিয়েছেন।",
-        "details_en": "Hasina fled to India on 5 August 2024 following a student-led uprising and now faces a death sentence, announcing plans to return between 16 and 31 December.",
-        "hook_bn": "দেশে ফেরার প্রচারণায় বাড়ছে সহিংসতা",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-11T10:02:52.785572+00:00"
-      }
-    },
-    {
-      "story_id": "1ae271b0-1705-5c45-9bd2-20866a66691d",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
         "climate_environment"
       ],
       "region": "national",
       "tags": [
-        "#Dhaka",
-        "#VegetablePrices"
+        "#Climate",
+        "#Environment"
       ],
-      "image_url": "https://images.unsplash.com/photo-1597362925123-77861d3fbac7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8d2ludGVyJTIwdmVnZXRhYmxlJTIwc3VwcGx5JTIwcmlzZXMlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk2OTgzMjkzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMHdhbnRzJTIwcmV2aXZlJTIwZWNvbm9teSUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTY5ODY4OTd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-11T08:36:37+00:00",
+      "published_at": "2026-12-11T10:42:05+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.1847,
+      "importance_score": 6.25,
+      "rank_score": 3.8345,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/427273/winter-vegetables-flood-dhaka-markets-but-prices",
-          "title": "Winter vegetables flood Dhaka markets, but prices remain high",
-          "snippet": "Winter vegetables flood Dhaka markets, but prices remain high"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/capital/post-1232150/",
-          "title": "শীতের সবজি এখনও নাগালের বাইরে, চড়া ডিমের দাম",
-          "snippet": "শীতের সবজি এখনও নাগালের বাইরে, চড়া ডিমের দাম"
-        },
-        {
           "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825755/%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF-%E0%A7%A7%E0%A7%A6%E0%A7%A6-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AC%E0%A6%9C%E0%A6%BF-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A3",
-          "title": "কেজিপ্রতি ১০০ টাকা ছাড়িয়েছে শীতের সবজি, তিন কারণ জানালো কৃষি অফিস",
-          "snippet": "কেজিপ্রতি ১০০ টাকা ছাড়িয়েছে শীতের সবজি, তিন কারণ জানালো কৃষি অফিস"
+          "url": "https://www.ittefaq.com.bd/825762/%E0%A6%A8%E0%A6%A6%E0%A7%80-%E0%A6%96%E0%A6%BE%E0%A6%B2-%E0%A6%96%E0%A6%A8%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF-%E0%A6%93-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%9C%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%A8%E0%A6%A4%E0%A7%87",
+          "title": "নদী-খাল খনন করে কৃষি ও অর্থনীতিতে নতুন জোয়ার আনতে চায় সরকার: স্থানীয় সরকার প্রতিমন্ত্রী",
+          "snippet": "নদী-খাল খনন করে কৃষি ও অর্থনীতিতে নতুন জোয়ার আনতে চায় সরকার: স্থানীয় সরকার প্রতিমন্ত্রী"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1189233",
+          "title": "নদী-খাল জাগিয়ে অর্থনীতিতে নতুন জোয়ার আনতে চায় সরকার",
+          "snippet": "নদী-খাল জাগিয়ে অর্থনীতিতে নতুন জোয়ার আনতে চায় সরকার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাজধানীর বাজারে শীতের সবজির সরবরাহ বাড়লেও দাম চড়া রয়েছে।",
-        "title_en": "Winter vegetable supply rises in Dhaka markets but prices remain high.",
-        "summary_bn": "রাজধানীর বাজারে শীতের সবজির সরবরাহ বাড়লেও বেশিরভাগ সবজি প্রতি কেজি ১০০ থেকে ১৪০ টাকায় বিক্রি হচ্ছে।",
-        "summary_en": "Winter vegetables are arriving in greater quantities at Dhaka markets, but most seasonal vegetables are selling for Tk100 to Tk140 per kg.",
+        "title_bn": "নদী ও খাল খনন করে অর্থনীতি সচল করতে চায় সরকার",
+        "title_en": "Government wants to revive economy by excavating rivers and canals",
+        "summary_bn": "স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম জানিয়েছেন, নদী-খাল খনন করে সরকার কৃষি ও অর্থনীতিতে নতুন জোয়ার আনতে চায়।",
+        "summary_en": "State Minister for Local Government Mir Shahe Alam said the government wants to bring a new wave in agriculture and economy by excavating rivers and canals.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
           "climate_environment"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T08:36:37+00:00",
-        "lead_bn": "রাজধানীর বাজারে শীতের সবজির সরবরাহ বাড়লেও বেশিরভাগ সবজি প্রতি কেজি ১০০ থেকে ১৪০ টাকায় বিক্রি হচ্ছে।",
-        "lead_en": "Winter vegetables are arriving in greater quantities at Dhaka markets, but most seasonal vegetables are selling for Tk100 to Tk140 per kg.",
+        "published_at": "2026-12-11T10:42:05+00:00",
+        "lead_bn": "স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম জানিয়েছেন, নদী-খাল খনন করে সরকার কৃষি ও অর্থনীতিতে নতুন জোয়ার আনতে চায়।",
+        "lead_en": "State Minister for Local Government Mir Shahe Alam said the government wants to bring a new wave in agriculture and economy by excavating rivers and canals.",
         "bullets_bn": [
-          "বেশিরভাগ শীতকালীন সবজির মূল্য কেজিপ্রতি ১০০ টাকা ছাড়িয়েছে।",
-          "কৃষি অফিস জানিয়েছে স্থানীয় উৎপাদনে ঘাটতি, জলাবদ্ধতা এবং স্থানীয় এলাকার কারণ রয়েছে।",
-          "এক মাসের ব্যবধানে সবজির দাম প্রায় দ্বিগুণ বৃদ্ধি পেয়েছে।"
+          "আগামী পাঁচ বছরে সারা দেশে ২০ হাজার কিলোমিটার খাল খননের কর্মসূচি নেওয়া হয়েছে।",
+          "পলি জমে নাব্যতা হারিয়ে নদীগুলো মরা খালে পরিণত হয়েছে বলে উল্লেখ করেন প্রতিমন্ত্রী।",
+          "নদীগুলোর হারানো যৌবন ফিরিয়ে আনতে বৃহৎ পরিসরে পুনঃখনন কর্মসূচি হাতে নিয়েছে সরকার।"
         ],
         "bullets_en": [
-          "Prices of winter vegetables have exceeded Tk100 per kg for most items.",
-          "The agriculture office stated reasons including local production shortfalls, waterlogging, and local issues.",
-          "Vegetable prices have nearly doubled over the span of a month."
+          "A program has been taken to excavate 20,000 kilometers of canals across the country in the next five years.",
+          "The state minister mentioned that rivers have turned into dead canals due to silt accumulation and loss of navigability.",
+          "The government has undertaken a large-scale re-excavation program to restore the lost youth of the rivers."
         ],
-        "impact_bn": "সবজির চড়া দামের কারণে সাধারণ মানুষ ও নিম্ন ও মধ্যবিত্ত আয়ের মানুষের খরচ সামলাতে হিমশিম খেতে হচ্ছে।",
-        "impact_en": "General people and low- and middle-income earners are struggling to manage expenses due to high vegetable prices.",
-        "details_bn": "রাজধানীসহ বিভিন্ন এলাকায় শীতের সবজির পর্যাপ্ত সরবরাহ সত্ত্বেও দাম চড়া রয়েছে এবং কিছু সবজির দাম গত দুই সপ্তাহে প্রতি কেজি ২০ থেকে ৫০ টাকা পর্যন্ত বেড়েছে। মফস্বল এলাকাতেও সবজির চড়া দামে সাধারণ মানুষ হিমশিম খাচ্ছেন। কৃষি অফিসের পক্ষ থেকে স্থানীয় উৎপাদনে ঘাটতি, ঘূর্ণিঝড় আকনাভের প্রভাবে সৃষ্ট জলাবদ্ধতা এবং স্থানীয় এলাকার কারণ উল্লেখ করা হয়েছে।",
-        "details_en": "Despite greater arrival quantities of winter vegetables in the capital and other areas, prices remain high, with some vegetable prices increasing by Tk20 to Tk50 per kg over the past two weeks. General people are also struggling with high vegetable prices in rural areas. The agriculture office has reported local production shortfalls, waterlogging caused by cyclone Aknav, and local factors.",
-        "hook_bn": "শীতের সবজির দাম ছাড়াল ১০০ টাকা",
-        "kicker_bn": "দাম বাড়ছে",
-        "share_value": true,
-        "question_bn": "আপনার এলাকার বাজারে শীতের সবজির দাম কেমন যাচ্ছে?"
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় প্রতিমন্ত্রী জানান, একসময় যে নদীগুলোতে প্রবল স্রোত ও মাছের প্রাচুর্য ছিল, পলি জমে নাব্যতা হারিয়ে সেগুলো মরা খালে পরিণত হয়েছে। এর ফলে নদীর স্বাভাবিক প্রবাহ ফেরাতে সরকার এই উদ্যোগ নিয়েছে।",
+        "details_en": "The State Minister for Local Government, Rural Development and Cooperatives stated that rivers which once had strong currents and abundant fish have now turned into dead canals due to silt accumulation and loss of navigability. Consequently, the government has taken this initiative to restore the normal flow of the rivers.",
+        "hook_bn": "নদী ও খাল খননে অর্থনীতিতে নতুন জোয়ার",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "আপনার এলাকার নদী বা খালের বর্তমান অবস্থা কেমন?"
       },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
+      "desk_importance": 6.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 9.0,
+      "social_appeal": 5.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-11T11:02:03.922794+00:00"
       }
     },
     {
-      "story_id": "264608a8-324f-5490-b260-82073598efe7",
+      "story_id": "fe95229c-931c-591c-82d7-594930016aa3",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy"
+        "world_diplomacy",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
         "#Geopolitics",
         "#Diplomacy"
       ],
-      "image_url": "https://images.unsplash.com/photo-1770308144171-77831cf9130a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMHJhbmtlZCUyMHNldmVudGglMjBjYW5hZGElMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5Njk4MzI5NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/mongolia-workers.jpg",
       "image_caption": null,
-      "published_at": "2026-12-11T09:48:55+00:00",
+      "published_at": "2026-12-11T10:42:14+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5574,
+      "rank_score": 3.5344,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825754/%E0%A7%A7%E0%A7%A6-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A1%E0%A6%BE-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%B9%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87",
-          "title": "১০ মাসে কানাডা থেকে বহিষ্কারের তালিকায় শীর্ষে ভারত, বাংলাদেশ সপ্তম",
-          "snippet": "১০ মাসে কানাডা থেকে বহিষ্কারের তালিকায় শীর্ষে ভারত, বাংলাদেশ সপ্তম"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/national/post-1232214/",
+          "title": "মঙ্গোলিয়া থেকে দেশে ফিরছেন ৫৯ বাংলাদেশি কর্মী",
+          "snippet": "মঙ্গোলিয়া থেকে দেশে ফিরছেন ৫৯ বাংলাদেশি কর্মী"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কানাডা থেকে বহিষ্কারের তালিকায় সপ্তম স্থানে বাংলাদেশ",
-        "title_en": "Bangladesh ranked seventh on Canada deportation list",
-        "summary_bn": "চলতি ২০২৬ সালের প্রথম ১০ মাসে কানাডা থেকে ৪০৪ জন বাংলাদেশি নাগরিককে বহিষ্কার করা হয়েছে।",
-        "summary_en": "Canada deported 404 Bangladeshi citizens during the first 10 months of the current year 2026.",
+        "title_bn": "মঙ্গোলিয়া থেকে দেশে ফিরছেন ৫৯ বাংলাদেশি কর্মী",
+        "title_en": "59 Bangladeshi workers are returning home from Mongolia",
+        "summary_bn": "মঙ্গোলিয়ায় বিভিন্ন অভিযোগে কর্মরত ৫৯ জন বাংলাদেশি কর্মীকে বেইজিংয়ে অবস্থিত বাংলাদেশ দূতাবাসের সহযোগিতায় দেশে ফেরানোর উদ্যোগ নেওয়া হয়েছে।",
+        "summary_en": "Initiatives have been taken to repatriate 59 Bangladeshi workers from Mongolia with the cooperation of the Bangladesh Embassy in Beijing.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "world_diplomacy",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T09:48:55+00:00",
-        "lead_bn": "চলতি ২০২৬ সালের প্রথম ১০ মাসে কানাডা থেকে ৪০৪ জন বাংলাদেশি নাগরিককে বহিষ্কার করা হয়েছে।",
-        "lead_en": "Canada deported 404 Bangladeshi citizens during the first 10 months of the current year 2026.",
+        "published_at": "2026-12-11T10:42:14+00:00",
+        "lead_bn": "মঙ্গোলিয়ায় বিভিন্ন অভিযোগে কর্মরত ৫৯ জন বাংলাদেশি কর্মীকে বেইজিংয়ে অবস্থিত বাংলাদেশ দূতাবাসের সহযোগিতায় দেশে ফেরানোর উদ্যোগ নেওয়া হয়েছে।",
+        "lead_en": "Initiatives have been taken to repatriate 59 Bangladeshi workers from Mongolia with the cooperation of the Bangladesh Embassy in Beijing.",
         "bullets_bn": [
-          "কানাডা বর্ডার সার্ভিসেস এজেন্সির সর্বশেষ পরিসংখ্যানে এই তথ্য উঠে এসেছে।",
-          "গত ৩১ অক্টোবর পর্যন্ত বিভিন্ন দেশের মোট ১৮ হাজার ২৭৫ জন নাগরিককে কানাডা থেকে বহিষ্কার করা হয়েছে।",
-          "বহিষ্কারের সংখ্যায় বিভিন্ন দেশের নাগরিকদের মধ্যে ভারত শীর্ষে রয়েছে।"
+          "কর্মক্ষেত্রে চুক্তির বাইরে জোরপূর্বক কাজ করানো, শারীরিক হয়রানি এবং বেতন-ভাতা না পাওয়ার অভিযোগ রয়েছে।",
+          "বেইজিংয়ের বাংলাদেশ দূতাবাস জানিয়েছে যে সংশ্লিষ্ট সব পক্ষের সহযোগিতায় কর্মীদের বিমান টিকিট নিশ্চিত করা হয়েছে।",
+          "আগামী দুই সপ্তাহের মধ্যে সব কর্মীর প্রত্যাবাসন সম্পন্ন হবে বলে আশা করা হচ্ছে।"
         ],
         "bullets_en": [
-          "This information emerged in the latest statistics of the Canada Border Services Agency.",
-          "A total of 18,275 citizens from various countries were deported from Canada up to last October 31.",
-          "India is at the top among the citizens of different countries in the number of deportations."
+          "There are complaints of forced work beyond contracts, physical harassment, and unpaid wages at workplaces.",
+          "The Bangladesh Embassy in Beijing stated that plane tickets have been secured with cooperation from all concerned parties.",
+          "The repatriation of all workers is expected to be completed within the next two weeks."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "কানাডা থেকে বহিষ্কার ৪০৪ বাংলাদেশি",
+        "details_bn": "মঙ্গোলিয়ায় কর্মরত বাংলাদেশি অভিবাসী কর্মীদের কাছ থেকে অভিযোগ পাওয়ার পর দূতাবাস সংশ্লিষ্ট দুটি বাংলাদেশি রিক্রুটিং এজেন্সি, একটি সিঙ্গাপুরভিত্তিক এজেন্সি, পররাষ্ট্র মন্ত্রণালয় এবং প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়ের সঙ্গে যোগাযোগ ও সমন্বয় করে।",
+        "details_en": "After receiving complaints from Bangladeshi migrant workers in Mongolia, the embassy coordinated with two related Bangladeshi recruiting agencies, a Singapore-based agency, the Ministry of Foreign Affairs, and the Ministry of Expatriates' Welfare and Overseas Employment.",
+        "hook_bn": "মঙ্গোলিয়া থেকে দেশে ফিরছেন ৫৯ বাংলাদেশি কর্মী",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
@@ -230,153 +140,222 @@
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-11T11:02:03.922794+00:00"
       }
     },
     {
-      "story_id": "3d03be00-bbd4-560c-8fda-fb7f6ee1ef28",
-      "primary_category": "sports_fitness",
+      "story_id": "bf49c511-d7a0-545f-90df-a8e5fca51df8",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "sports_fitness",
-        "society_education",
-        "world_diplomacy"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Sports",
-        "#BangladeshCricket"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1571008887538-b36bb32f4571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bm9ydGglMjBzaWRlJTIwZmVldCUyMHJvYWQlMjBzcG9ydHN8ZW58MXwwfHx8MTc5Njk4MzI5N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-14%2Fqa15k1ct%2FWhatsApp-Image-2026-05-14-at-3.20.25-PM.jpeg?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-11T09:46:59+00:00",
+      "published_at": "2026-12-11T10:04:30+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5508,
+      "rank_score": 3.4083,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1189219",
-          "title": "ঢাকা আন্তর্জাতিক ম্যারাথন, ৩০০ ফিটে ১৯ ঘণ্টা বন্ধ থাকবে উত্তর পাশ",
-          "snippet": "ঢাকা আন্তর্জাতিক ম্যারাথন, ৩০০ ফিটে ১৯ ঘণ্টা বন্ধ থাকবে উত্তর পাশ"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/63bielrgdk",
+          "title": "খুলনায় একসঙ্গে নিখোঁজ তিন কিশোর বন্ধু, ৫ কোটি টাকার মুক্তিপণ দাবি",
+          "snippet": "খুলনায় একসঙ্গে নিখোঁজ তিন কিশোর বন্ধু, ৫ কোটি টাকার মুক্তিপণ দাবি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকা আন্তর্জাতিক ম্যারাটনের জন্য ৩০০ ফিটে উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে।",
-        "title_en": "North side of 300 Feet road to stay closed for 19 hours for Dhaka International Marathon.",
-        "summary_bn": "ঢাকা আন্তর্জাতিক ম্যারাটনের কারণে ৩০০ ফিট সড়কের উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে বলে ট্রাফিক নির্দেশনায় জানানো হয়েছে।",
-        "summary_en": "Traffic directives state that the north side of the 300 Feet road will remain closed for 19 hours due to the Dhaka International Marathon.",
+        "title_bn": "খুলনায় তিন কিশোর বন্ধু নিখোঁজ, পাঁচ কোটি টাকা মুক্তিপণ দাবি",
+        "title_en": "Three teenage friends go missing in Khulna, five crore taka ransom demanded",
+        "summary_bn": "খুলনা নগরের বড় বয়রা বকুলতলা এলাকা থেকে তিন কিশোর বন্ধু নিখোঁজ হওয়ার পর একটি পরিবারের কাছে পাঁচ কোটি টাকা মুক্তিপণ দাবি করা হয়েছে।",
+        "summary_en": "Three teenage friends have gone missing from the Bara Boyra Bokultola area of Khulna city, and a ransom of five crore taka has been demanded.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness",
-          "society_education",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T09:46:59+00:00",
-        "lead_bn": "ঢাকা আন্তর্জাতিক ম্যারাটনের কারণে ৩০০ ফিট সড়কের উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে বলে ট্রাফিক নির্দেশনায় জানানো হয়েছে।",
-        "lead_en": "Traffic directives state that the north side of the 300 Feet road will remain closed for 19 hours due to the Dhaka International Marathon.",
+        "published_at": "2026-12-11T10:04:30+00:00",
+        "lead_bn": "খুলনা নগরের বড় বয়রা বকুলতলা এলাকা থেকে তিন কিশোর বন্ধু নিখোঁজ হওয়ার পর একটি পরিবারের কাছে পাঁচ কোটি টাকা মুক্তিপণ দাবি করা হয়েছে।",
+        "lead_en": "Three teenage friends have gone missing from the Bara Boyra Bokultola area of Khulna city, and a ransom of five crore taka has been demanded.",
         "bullets_bn": [
-          "ট্রাফিক নির্দেশনায় বলা হয়েছে এ সময়ে কুড়িল থেকে কাঞ্চনগামী যানবাহনকে দক্ষিণ পাশের মূল সড়ক ব্যবহার করতে হবে।",
-          "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে এই ট্রাফিক নির্দেশনা দেওয়া হয়েছে।",
-          "সড়কটির উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে।"
+          "নিখোঁজ তিন কিশোরের পরিবারের পক্ষ থেকে খালিশপুর থানায় পৃথক সাধারণ ডায়েরি করা হয়েছে।",
+          "নিখোঁজদের মধ্যে একজন নবম শ্রেণির শিক্ষার্থী এবং বাকি দুজনের একজন এসএসসি ও অপরজন এইচএসসি পরীক্ষা দিয়েছেন।",
+          "পুলিশ জানিয়েছে যে নিখোঁজ তিন বন্ধু কোনো সন্ত্রাসী গোষ্ঠীর সঙ্গে জড়িত থাকতে পারে কিংবা অনলাইন ক্যাসিনোর বিষয় থাকতে পারে।"
         ],
         "bullets_en": [
-          "Traffic directives state that vehicles heading from Kuril to Kanchan must use the main road on the south side during this time.",
-          "This traffic directive has been issued on the occasion of the Dhaka International Marathon.",
-          "The north side of the road will remain closed for 19 hours."
+          "Separate general diaries were lodged by the families of the three missing teenagers at the Khalishpur police station.",
+          "Among the missing teenagers, one is a ninth-grade student while another gave the SSC exam and the other gave the HSC exam.",
+          "Police stated that the three missing friends might be involved with a terrorist group or there could be an online casino issue."
         ],
-        "impact_bn": "কুড়িল থেকে কাঞ্চনগামী যাত্রীদের দক্ষিণ পাশের মূল সড়ক ব্যবহার করতে হবে।",
-        "impact_en": "Passengers traveling from Kuril to Kanchan will need to use the main road on the south side.",
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "৩০০ ফিটে ১৯ ঘণ্টা বন্ধ উত্তর পাশ",
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সন্ধ্যা থেকে সকাল পর্যন্ত পরিবার তাদের কোনো খোঁজ পায়নি। নিখোঁজ এক কিশোরের মা জানান, তাঁর ছেলে ব্যাংকের কাজে বাসা থেকে বের হয়ে এক বন্ধুকে দেখতে হাসপাতালে যায় এবং পরে বাড়ির পাশে পিকনিক করার কথা জানায়। সন্ধ্যার পর থেকে তার মুঠোফোন বন্ধ পাওয়া যায় এবং তার বড় ভাই জানান যে তাকে ধরে নিয়ে মুক্তিপণ চাওয়া হয়েছে।",
+        "details_en": "The family found no trace of them from Tuesday evening until Friday morning. The mother of one missing teenager stated her son left home Tuesday morning for bank work, visited a friend at a hospital, and later mentioned a picnic near home. His phone was switched off after and his elder brother reported he was abducted and a ransom was demanded.",
+        "hook_bn": "পাঁচ কোটি টাকা মুক্তিপণ দাবি",
         "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "ম্যারাটনের কারণে চলাচলের এই পরিবর্তনে আপনার যাতায়াতে কেমন প্রভাব পড়বে বলে মনে করেন?"
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-11T11:02:03.922794+00:00"
       }
     },
     {
-      "story_id": "9e3f1c9b-a657-5a16-83b6-75d833e4c280",
-      "primary_category": "world_diplomacy",
+      "story_id": "b205860b-ada7-5322-82ce-98725f47e306",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "climate_environment"
+        "governance_law",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#NarendraModi",
-        "#Canada",
-        "#India"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://static.dw.com/image/72956039_6.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F6umb6dsk%2Frangpurdh201220261211img-20261211-wa0035.jpg?rect=0%2C39%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-11T05:24:00+00:00",
+      "published_at": "2026-12-11T10:29:29+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.2352,
+      "importance_score": 5.25,
+      "rank_score": 2.673,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/india-news-sikh-protests-mark-modi-s-visit-to-canada/live-80196014?maca=en-rss-en-all-1573-rdf",
-          "title": "India news: Sikh protests mark Modi's visit to Canada",
-          "snippet": "India news: Sikh protests mark Modi's visit to Canada"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/5ygyl8w7p7",
+          "title": "রাতে ভুট্টাখেতে জাল পেতে ধরা হচ্ছিল পাখি, দুই শতাধিক চড়ুইসহ আটকের পর দুজন কারাগারে",
+          "snippet": "রাতে ভুট্টাখেতে জাল পেতে ধরা হচ্ছিল পাখি, দুই শতাধিক চড়ুইসহ আটকের পর দুজন কারাগারে"
         },
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/world/asia/427276/modi-visits-canada-critics-accuse-carney-of",
-          "title": "Modi visits Canada, critics accuse Carney of 'appeasement'",
-          "snippet": "Modi visits Canada, critics accuse Carney of 'appeasement'"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
-          "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-          "snippet": "Modi’s Canada visit signals sharp break from Trudeau-era tensions"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1232226/",
+          "title": "মরদেহ উদ্ধারের পর বাবাকে ফোন: ‘টাকা দিলি না, দেখ কেমন লাগে’",
+          "snippet": "মরদেহ উদ্ধারের পর বাবাকে ফোন: ‘টাকা দিলি না, দেখ কেমন লাগে’"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ভারতের নরেন্দ্র মোদি কানাডা সফর করেছেন",
-        "title_en": "Indian Prime Minister Narendra Modi visited Canada",
-        "summary_bn": "ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদির কানাডা সফর দুই দেশের সম্পর্কে ট্রুডো আমলের উত্তেজনার অবসান ঘটিয়েছে।",
-        "summary_en": "Indian Prime Minister Narendra Modi's visit to Canada signaled a sharp break from Trudeau-era tensions.",
+        "title_bn": "রংপুরে দুই শতাধিক চড়ুইসহ আটক দুজনকে কারাদণ্ড দেওয়া হয়েছে",
+        "title_en": "Two men jailed after being caught with over two hundred sparrows in Rangpur",
+        "summary_bn": "রংপুরের বদরগঞ্জে ভুট্টাখেতে জাল পেতে পাখি শিকারের সময় দুই শতাধিক চড়ুইসহ দুজনকে আটক করে ১৫ দিন করে বিনাশ্রম কারাদণ্ড দেওয়া হয়েছে।",
+        "summary_en": "Two men were arrested and sentenced to 15 days of simple imprisonment each with over two hundred sparrows caught using nets in a corn field in Badarganj, Rangpur.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "climate_environment"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T05:24:00+00:00",
-        "lead_bn": "ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদির কানাডা সফর দুই দেশের সম্পর্কে ট্রুডো আমলের উত্তেজনার অবসান ঘটিয়েছে।",
-        "lead_en": "Indian Prime Minister Narendra Modi's visit to Canada signaled a sharp break from Trudeau-era tensions.",
+        "published_at": "2026-12-11T10:29:29+00:00",
+        "lead_bn": "রংপুরের বদরগঞ্জে ভুট্টাখেতে জাল পেতে পাখি শিকারের সময় দুই শতাধিক চড়ুইসহ দুজনকে আটক করে ১৫ দিন করে বিনাশ্রম কারাদণ্ড দেওয়া হয়েছে।",
+        "lead_en": "Two men were arrested and sentenced to 15 days of simple imprisonment each with over two hundred sparrows caught using nets in a corn field in Badarganj, Rangpur.",
         "bullets_bn": [
-          "কানাডার প্রধানমন্ত্রী কার্নি নয়াদিল্লির কথিত আন্তর্জাতিক অপরাধের চেয়ে ব্যবসাকে অগ্রাধিকার দিয়েছেন।",
-          "উভয় দেশ ২০৩০ সালের মধ্যে ৭০ বিলিয়ন কানাডিয়ান ডলারে বাণিজ্য বাড়ানোর লক্ষ্য নির্ধারণ করেছে।",
-          "কৃষি, গুরুত্বপূর্ণ খনিজ এবং জ্বালানি দুই দেশের বাণিজ্যের প্রধান অগ্রাধিকার ক্ষেত্র।"
+          "মধ্যরাতে ৯৯৯ নম্বরে ফোন পেয়ে পুলিশ অভিযান চালিয়ে ইব্রাহিম হোসেন ও মাহফুজ হোসেনকে আটক করে।",
+          "ঘটনাস্থল থেকে জবাই করা অন্তত ২০টি চড়ুইসহ শতাধিক মৃত পাখি এবং শতাধিক জীবিত পাখি উদ্ধার করা হয়।",
+          "ভ্রাম্যমাণ আদালতের বিচারক ও উপজেলা নির্বাহী কর্মকর্তা মুসা নাসের চৌধুরী বন্য প্রাণী সংরক্ষণ আইনে এই দণ্ড দেন।"
         ],
         "bullets_en": [
-          "PM Carney prioritised trade over New Delhi's alleged transnational crimes in swift relations repair.",
-          "Both countries aim to increase trade to CAN$70 billion by 2030.",
-          "Agriculture, critical minerals and energy are major trade priorities."
+          "Police detained Ibrahim Hossain and Mahfuz Hossain after conducting a drive following a call to the 999 number at midnight.",
+          "More than a hundred dead birds including at least 20 slaughtered sparrows and a hundred live birds were recovered from the scene.",
+          "Mobile court judge and Upazila Nirbahi Officer Musa Naser Chowdhury handed down the sentence under the Wildlife Conservation Act."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নরেন্দ্র মোদির কানাডা সফরকালে শিখ বিক্ষোভ দেখা গেছে এবং সমালোচকেরা কার্নির বিরুদ্ধে তোষণ নীতির অভিযোগ তুলেছেন।",
-        "details_en": "Sikh protests marked Modi's visit to Canada, with critics accusing Carney of appeasement amidst shifting bilateral relations.",
-        "hook_bn": "নরেন্দ্র মোদির কানাডা সফর",
-        "kicker_bn": null,
+        "details_bn": "পুলিশ জানায়, রংপুরের বদরগঞ্জের ছকিমুদ্দিনের ডাঙ্গা সরকারি প্রাথমিক বিদ্যালয়ের পেছনের একটি ভুট্টাখেতে ১০ থেকে ১২ জন জাল পেতে পাখি শিকার করছিলেন। পুলিশের উপস্থিতি টের পেয়ে অন্যরা পালিয়ে গেলেও দুজনকে আটক করা হয় এবং জীবিত পাখিগুলো রাতেই ছেড়ে দেওয়া হয়। পাখিপ্রেমী বেগম রোকেয়া বিশ্ববিদ্যালয়ের শিক্ষক তুহিন ওয়াদুদ জানান, শীতের মৌসুমে উত্তরাঞ্চলের বিভিন্ন এলাকায় পাখিশিকারিদের তৎপরতা বেড়ে গেছে এবং পাখির অস্তিত্ব রক্ষায় নিয়মিত নজরদারি ও আইনের যথাযথ প্রয়োগ জরুরি।",
+        "details_en": "Police stated that 10 to 12 people were hunting birds using nets in a corn field behind Sokimuddin's Danga Government Primary School in Badarganj, Rangpur. While others fled sensing police presence, two were detained and the live birds were released at night. Begum Rokeya University teacher and bird lover Tuhin Wadud stated that bird hunters' activities increase in various northern areas during the winter season, making regular monitoring and proper enforcement of law essential to protect birds' existence.",
+        "hook_bn": "দুই শতাধিক চড়ুইসহ আটক দুজন কারাগারে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": "শীতের মৌসুমে আপনার এলাকায় পাখি শিকারে জড়িতদের বিরুদ্ধে কী ধরনের ব্যবস্থা নেওয়া উচিত বলে মনে করেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-11T11:02:03.922794+00:00"
+      }
+    },
+    {
+      "story_id": "f62b34e3-cb5b-5ee9-9681-3e450817e8b6",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#CyberSecurity",
+        "#PrinceHarry",
+        "#Immigration"
+      ],
+      "image_url": "https://static.dw.com/image/79909204_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-11T10:33:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.1113,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf",
+          "title": "Immigration systems breach exposes high-profile travel documents",
+          "snippet": "Immigration systems breach exposes high-profile travel documents"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/uk-probes-passport-data-breach-after-flaws-expose-harry-and-meghan-records-1630116",
+          "title": "UK probes passport data breach after flaws expose Harry and Meghan records",
+          "snippet": "UK probes passport data breach after flaws expose Harry and Meghan records"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/national/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents-including-pm-modis/article71803437.ece",
+          "title": "Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s",
+          "snippet": "Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাইবার হামলায় বিশ্বনেতাদের ভ্রমণ নথির তথ্য ফাঁস হয়েছে",
+        "title_en": "Cyber breach exposes travel documents of high-profile figures",
+        "summary_bn": "যুক্তরাষ্ট্রের একজন সাইবার নিরাপত্তা গবেষক ছয়টি দেশের অনলাইন অভিবাসন ব্যবস্থা লঙ্ঘনের দাবি করেছেন।",
+        "summary_en": "A US-based cybersecurity researcher claims to have breached online immigration systems in six countries.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T10:33:00+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের একজন সাইবার নিরাপত্তা গবেষক ছয়টি দেশের অনলাইন অভিবাসন ব্যবস্থা লঙ্ঘনের দাবি করেছেন।",
+        "lead_en": "A US-based cybersecurity researcher claims to have breached online immigration systems in six countries.",
+        "bullets_bn": [
+          "গবেষক ইটন জভিয়ার নাইজেরিয়া, ইথিওপিয়া, ফিজি, শ্রীলঙ্কা, জাম্বিয়া ও ঘানার অভিবাসন প্ল্যাটফর্মে দুর্বলতা খুঁজে পেয়েছেন।",
+          "এই লঙ্ঘনের ফলে প্রিন্স হ্যারি ও মেগান মার্কলের পাসপোর্টসহ অনেকের সংবেদনশীল তথ্য উন্মুক্ত হয়েছে।",
+          "যুক্তরাজ্য আন্তর্জাতিক ডেটাবেস থেকে ব্রিটিশ নাগরিকদের ডেটা ফাঁসের সম্ভাব্য ঘটনা জরুরিভাবে তদন্ত করছে।"
+        ],
+        "bullets_en": [
+          "Researcher Eaton Zveare found weaknesses in immigration platforms of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana.",
+          "The breach exposed sensitive data, including passports of Prince Harry and Meghan Markle.",
+          "Britain is urgently investigating a potential breach of British nationals data from international databases."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "লন্ডনে অনুষ্ঠিত একটি সাইবার নিরাপত্তা সম্মেলনে ইটন জভিয়ার তার গবেষণা উপস্থাপন করেন। তিনি জানান, তার গবেষণাটি মাসব্যাপী চলেছে এবং সম্প্রতি কৃত্রিম বুদ্ধিমত্তার হ্যাকিং তরঙ্গ শুরুর অনেক আগেই এটি করা হয়েছিল। এদিকে নাইজেরিয়ান কর্তৃপক্ষ জানিয়েছে, ২০২৫ সালে তাদের অভিবাসন ব্যবস্থা আপডেট ও রক্ষণাবেক্ষণের সময় এই সাইবার হামলা ঘটে।",
+        "details_en": "Eaton Zveare presented his findings at a cybersecurity conference in London. He stated that his research took months and was done well before the recent AI hack wave. Meanwhile, Nigerian authorities confirmed that the cyberattack occurred in 2025 while updating and maintaining its immigration system.",
+        "hook_bn": "সাইবার হামলায় বিশ্বনেতাদের ভ্রমণ নথি ফাঁস",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
@@ -385,95 +364,77 @@
       "trending": true,
       "social_appeal": 6.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-11T11:02:03.922794+00:00"
       }
     },
     {
-      "story_id": "ab1f6c54-3663-5f75-bf3b-96bdf1e48cb1",
-      "primary_category": "governance_law",
+      "story_id": "a7256ef8-78fa-53da-9bdc-db349e0d7b7d",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "governance_law",
         "world_diplomacy",
-        "society_education",
-        "economy_business"
+        "society_education"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#RuhulKabirRizvi",
-        "#BNP",
-        "#BangladeshIndiaRelations",
-        "#IMCB"
+        "#PolioVaccine",
+        "#WHO"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/11/image-455755-1796978911.jpg",
+      "image_url": "https://images.unsplash.com/photo-1778864874969-16e2432b2709?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YWZnaGFuJTIwcG9saW8lMjB2YWNjaW5lJTIwZHJpdmUlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5Njk4NjkyM3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-11T09:00:00+00:00",
+      "published_at": "2026-12-11T09:16:32+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.8517,
+      "importance_score": 5.0,
+      "rank_score": 2.2601,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/rizvi-stresses-cultural-practices-strengthen-national-identity-sovereignty-1630026",
-          "title": "Rizvi stresses cultural practices to strengthen national identity, sovereignty",
-          "snippet": "Rizvi stresses cultural practices to strengthen national identity, sovereignty"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/uncategorized/post-1232183/",
-          "title": "‘ভারত জনগণের সঙ্গে নয়, একটি গোষ্ঠীর সঙ্গে সম্পর্ক রাখে’",
-          "snippet": "‘ভারত জনগণের সঙ্গে নয়, একটি গোষ্ঠীর সঙ্গে সম্পর্ক রাখে’"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825751/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8B-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%80-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%B9%E0%A6%A4%E0%A7%87",
-          "title": "কোনো দলের নয়, প্রতিবেশী দেশের সঙ্গে সম্পর্ক হতে হবে রাষ্ট্রের: রিজভী",
-          "snippet": "কোনো দলের নয়, প্রতিবেশী দেশের সঙ্গে সম্পর্ক হতে হবে রাষ্ট্রের: রিজভী"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/asia/427274/afghan-polio-vaccine-drive-at-risk-as-new-ban-hits",
+          "title": "Afghan polio vaccine drive at risk as new ban hits women",
+          "snippet": "Afghan polio vaccine drive at risk as new ban hits women"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ভারতের সঙ্গে রাষ্ট্রীয় সম্পর্ক ও সংস্কৃতি রক্ষার আহ্বান রিজভীর",
-        "title_en": "Rizvi calls for state-to-state ties with India and protecting national cultural identity",
-        "summary_bn": "পারস্পরিক সম্মান ও সার্বভৌমত্বের ভিত্তিতে ভারতের সঙ্গে রাষ্ট্রীয় সম্পর্ক প্রতিষ্ঠা এবং নিজস্ব সংস্কৃতি রক্ষার আহ্বান জানিয়েছেন বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী।",
-        "summary_en": "BNP Acting Secretary General Ruhul Kabir Rizvi stressed upholding indigenous culture and establishing state-to-state relations with India based on mutual respect and sovereignty.",
+        "title_bn": "আফগান পোলিও টিকাদান কর্মসূচি ঝুঁকির মুখে পড়েছে",
+        "title_en": "Afghan polio vaccine drive at risk as new ban hits women",
+        "summary_bn": "আফগানিস্তানে নারীদের ওপর নতুন নিষেধাজ্ঞা পোলিও টিকাদান কর্মসূচিকে মারাত্মক ঝুঁকিতে ফেলেছে।",
+        "summary_en": "A new ban hitting women in Afghanistan has put the polio vaccination drive at serious risk.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
           "world_diplomacy",
-          "society_education",
-          "economy_business"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T09:00:00+00:00",
-        "lead_bn": "পারস্পরিক সম্মান ও সার্বভৌমত্বের ভিত্তিতে ভারতের সঙ্গে রাষ্ট্রীয় সম্পর্ক প্রতিষ্ঠা এবং নিজস্ব সংস্কৃতি রক্ষার আহ্বান জানিয়েছেন বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী।",
-        "lead_en": "BNP Acting Secretary General Ruhul Kabir Rizvi stressed upholding indigenous culture and establishing state-to-state relations with India based on mutual respect and sovereignty.",
+        "published_at": "2026-12-11T09:16:32+00:00",
+        "lead_bn": "আফগানিস্তানে নারীদের ওপর নতুন নিষেধাজ্ঞা পোলিও টিকাদান কর্মসূচিকে মারাত্মক ঝুঁকিতে ফেলেছে।",
+        "lead_en": "A new ban hitting women in Afghanistan has put the polio vaccination drive at serious risk.",
         "bullets_bn": [
-          "তিনি বলেন, জনগণের পরিবর্তে একটি নির্দিষ্ট রাজনৈতিক গোষ্ঠীর সঙ্গে সম্পর্ক বজায় রাখা প্রতিবেশী দেশের সঙ্গে সুসম্পর্কের ক্ষেত্রে বাধা তৈরি করে।",
-          "১১ ডিসেম্বর গুলশানের এক অনুষ্ঠানে তিনি মন্তব্য করেন, আধিপত্যবাদী শক্তি কোনো জাতিকে বশীভূত করতে সাংস্কৃতিক প্রভাব বিস্তার করার চেষ্টা করে।",
-          "রিজভী আরও বলেন, অন্য দেশের পোশাক, ভাষা বা জীবনযাত্রা অনুকরণ করলেই কেউ আধুনিক হয়ে ওঠে না।"
+          "নতুন এই নিষেধাজ্ঞার কারণে দেশব্যাপী টিকাদান প্রচেষ্টা গুরুতরভাবে ব্যাহত হতে পারে বলে বিশ্ব স্বাস্থ্য সংস্থা সতর্ক করেছে।",
+          "নারী কর্মীরা অতীতে বাড়ির ভেতরে প্রবেশ করে শিশুদের কাছে আরও সহজে পৌঁছাতে পেরেছিলেন।",
+          "বিশ্ব স্বাস্থ্য সংস্থা পোলিও টিকাদান কর্মসূচি নিয়ে এই সতর্কবার্তা দিয়েছে।"
         ],
         "bullets_en": [
-          "He said maintaining relations with a specific political group rather than the public creates barriers to good relations with neighbouring nations.",
-          "Speaking at an IMCB event in Gulshan on 11 December, he stated that hegemonic forces use cultural influence to subjugate nations.",
-          "Rizvi added that adopting another country's clothing, language, or lifestyle does not make anyone modern."
+          "The WHO warns that the ban could seriously disrupt vaccination efforts nationwide.",
+          "Women vaccinators previously accessed children inside homes more easily.",
+          "The warning regarding the polio vaccination drive was issued by the WHO."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইন্টারন্যাশনাল মিডিয়া সেন্টার অব বাংলাদেশের উদ্বোধনী অনুষ্ঠানে রিজভী বিদেশী সংস্কৃতি চাপিয়ে দেওয়ার চেষ্টা প্রতিরোধের আহ্বান জানান। তবে তিনি বিজ্ঞান ও সাহিত্যের বৈশ্বিক অগ্রগতি গ্রহণের কথা বলেন। তিনি উল্লেখ করেন, ব্রিটিশ শাসনের অবসান হলেও এই অঞ্চলে তাদের প্রভাব রয়ে গেছে। তিনি আরও বলেন, ভারতের সঙ্গে বাংলাদেশের সম্পর্ক কোনো দলের ভিত্তিতে না হয়ে রাষ্ট্র পর্যায়ে হওয়া উচিত।",
-        "details_en": "At the inaugural ceremony of the International Media Centre of Bangladesh, Rizvi urged resistance against attempts to impose foreign culture while embracing global advancements in science and literature. He noted that the influence of British culture continues in the region. He also said relations between India and Bangladesh should be between states rather than centered on any particular political party.",
-        "hook_bn": "'ভারতের সঙ্গে সম্পর্ক হতে হবে রাষ্ট্রের'",
-        "kicker_bn": null,
+        "details_bn": "আফগানিস্তানে নারীদের ওপর নতুন নিষেধাজ্ঞা জারির ফলে দেশজুড়ে পোলিও টিকাদান কর্মসূচি মারাত্মকভাবে ব্যাহত হতে পারে বলে বিশ্ব স্বাস্থ্য সংস্থা সতর্ক করেছে। পূর্বে নারী vaccinators দের মাধ্যমে টিকাদান কর্মীরা বাড়ির ভেতরে প্রবেশ করে শিশুদের টিকা দেওয়া সহজতর করেছিলেন।",
+        "details_en": "The WHO warns that the ban could seriously disrupt vaccination efforts nationwide. Women vaccinators previously accessed children inside homes more easily.",
+        "hook_bn": "ঝুঁকিতে আফগানিস্তানের পোলিও টিকাদান কর্মসূচি",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
-        "question_bn": "ভারতের সঙ্গে বাংলাদেশের সম্পর্ক কেমন হওয়া উচিত বলে আপনি মনে করেন?"
+        "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 3,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-11T11:02:03.922794+00:00"
       }
     }
   ]
