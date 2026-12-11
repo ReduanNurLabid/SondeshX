@@ -1,86 +1,479 @@
 {
-  "updated_at": "2026-12-11T09:00:43.618532",
-  "total_stories": 1,
+  "updated_at": "2026-12-11T10:00:44.904478",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "a0912605-514b-594b-af1f-26724b6262e0",
+      "story_id": "f71a9543-b423-5937-a806-6c598de62768",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#SheikhHasina",
+        "#CrisisGroup",
+        "#AwamiLeague"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/20/whatsapp_image_2026-11-18_at_4.25.05_pm_1.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-11T09:35:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.4845,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/hasinas-return-campaign-threatens-bangladeshs-fragile-stability-crisis-group-1630051",
+          "title": "Hasina's return campaign threatens Bangladesh's fragile stability: Crisis Group",
+          "snippet": "Hasina's return campaign threatens Bangladesh's fragile stability: Crisis Group"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/sheikh-hasina-icg-warns-awami-league-return/",
+          "title": "শেখ হাসিনার সংঘাতমুখী অবস্থানে লীগের রাজনীতিতে ফেরার পথ সংকুচিত: আইসিজি",
+          "snippet": "শেখ হাসিনার সংঘাতমুখী অবস্থানে লীগের রাজনীতিতে ফেরার পথ সংকুচিত: আইসিজি"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825748/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%B9%E0%A6%BF%E0%A6%82%E0%A6%B8%E0%A6%A4%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%AA%E0%A7%87",
+          "title": "শেখ হাসিনার ফেরার প্রচারণায় বাড়ছে সহিংসতা, চাপে ঢাকা–দিল্লি সম্পর্ক: ক্রাইসিস গ্রুপ",
+          "snippet": "শেখ হাসিনার ফেরার প্রচারণায় বাড়ছে সহিংসতা, চাপে ঢাকা–দিল্লি সম্পর্ক: ক্রাইসিস গ্রুপ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আইসিজির মতে হাসিনার ফেরার প্রচারণা অস্থিরতা তৈরি করছে",
+        "title_en": "Hasina's return campaign fuels unrest, warns Crisis Group",
+        "summary_bn": "শেখ হাসিনার দেশে ফেরার প্রচারণা বাংলাদেশে সহিংসতা ও রাজনৈতিক অস্থিরতা বাড়াচ্ছে বলে জানিয়েছে ইন্টারন্যাশনাল ক্রাইসিস গ্রুপ।",
+        "summary_en": "International Crisis Group warns that former prime minister Sheikh Hasina's campaign to return to Bangladesh fuels unrest and violence.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T09:35:00+00:00",
+        "lead_bn": "শেখ হাসিনার দেশে ফেরার প্রচারণা বাংলাদেশে সহিংসতা ও রাজনৈতিক অস্থিরতা বাড়াচ্ছে বলে জানিয়েছে ইন্টারন্যাশনাল ক্রাইসিস গ্রুপ।",
+        "lead_en": "International Crisis Group warns that former prime minister Sheikh Hasina's campaign to return to Bangladesh fuels unrest and violence.",
+        "bullets_bn": [
+          "নভেম্বর মাসে রাজনৈতিক সহিংসতায় ১৭ জনের মৃত্যু হয়েছে এবং ১৭৯টি হাতবোমা হামলার ঘটনা ঘটেছে।",
+          "সংস্থাটি সরকারকে শান্তিপূর্ণ উপায়ে শৃঙ্খলা ফিরিয়ে আনার এবং নির্বিচারে গ্রেপ্তার না করার আহ্বান জানিয়েছে।",
+          "আওয়ামী লীগের নেতৃত্বকে প্রতিবাদ কর্মসূচি বন্ধ করার আহ্বান জানিয়েছে আইসিজি।"
+        ],
+        "bullets_en": [
+          "At least seventeen people died in political violence in November, alongside 179 crude bomb attacks.",
+          "The organisation urged the government to restore order through lawful policing and avoid indiscriminate arrests.",
+          "ICG stated that the Awami League leadership should call off its protest plans."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ছাত্র-জনতার অভ্যুত্থানে পতন হওয়ার পর গত ৫ আগস্ট ২০২৪ শেখ হাসিনা ভারতে পালিয়ে যান। বর্তমানে তিনি বাংলাদেশে মৃত্যুদণ্ডের মুখোমুখি রয়েছেন এবং ১৬ থেকে ৩১ ডিসেম্বরের মধ্যে ফেরার ঘোষণা দিয়েছেন।",
+        "details_en": "Hasina fled to India on 5 August 2024 following a student-led uprising and now faces a death sentence, announcing plans to return between 16 and 31 December.",
+        "hook_bn": "দেশে ফেরার প্রচারণায় বাড়ছে সহিংসতা",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+      }
+    },
+    {
+      "story_id": "1ae271b0-1705-5c45-9bd2-20866a66691d",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#Dhaka",
+        "#VegetablePrices"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1597362925123-77861d3fbac7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8d2ludGVyJTIwdmVnZXRhYmxlJTIwc3VwcGx5JTIwcmlzZXMlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk2OTgzMjkzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-11T08:36:37+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.1847,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/427273/winter-vegetables-flood-dhaka-markets-but-prices",
+          "title": "Winter vegetables flood Dhaka markets, but prices remain high",
+          "snippet": "Winter vegetables flood Dhaka markets, but prices remain high"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/capital/post-1232150/",
+          "title": "শীতের সবজি এখনও নাগালের বাইরে, চড়া ডিমের দাম",
+          "snippet": "শীতের সবজি এখনও নাগালের বাইরে, চড়া ডিমের দাম"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825755/%E0%A6%95%E0%A7%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF-%E0%A7%A7%E0%A7%A6%E0%A7%A6-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AC%E0%A6%9C%E0%A6%BF-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A3",
+          "title": "কেজিপ্রতি ১০০ টাকা ছাড়িয়েছে শীতের সবজি, তিন কারণ জানালো কৃষি অফিস",
+          "snippet": "কেজিপ্রতি ১০০ টাকা ছাড়িয়েছে শীতের সবজি, তিন কারণ জানালো কৃষি অফিস"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজধানীর বাজারে শীতের সবজির সরবরাহ বাড়লেও দাম চড়া রয়েছে।",
+        "title_en": "Winter vegetable supply rises in Dhaka markets but prices remain high.",
+        "summary_bn": "রাজধানীর বাজারে শীতের সবজির সরবরাহ বাড়লেও বেশিরভাগ সবজি প্রতি কেজি ১০০ থেকে ১৪০ টাকায় বিক্রি হচ্ছে।",
+        "summary_en": "Winter vegetables are arriving in greater quantities at Dhaka markets, but most seasonal vegetables are selling for Tk100 to Tk140 per kg.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T08:36:37+00:00",
+        "lead_bn": "রাজধানীর বাজারে শীতের সবজির সরবরাহ বাড়লেও বেশিরভাগ সবজি প্রতি কেজি ১০০ থেকে ১৪০ টাকায় বিক্রি হচ্ছে।",
+        "lead_en": "Winter vegetables are arriving in greater quantities at Dhaka markets, but most seasonal vegetables are selling for Tk100 to Tk140 per kg.",
+        "bullets_bn": [
+          "বেশিরভাগ শীতকালীন সবজির মূল্য কেজিপ্রতি ১০০ টাকা ছাড়িয়েছে।",
+          "কৃষি অফিস জানিয়েছে স্থানীয় উৎপাদনে ঘাটতি, জলাবদ্ধতা এবং স্থানীয় এলাকার কারণ রয়েছে।",
+          "এক মাসের ব্যবধানে সবজির দাম প্রায় দ্বিগুণ বৃদ্ধি পেয়েছে।"
+        ],
+        "bullets_en": [
+          "Prices of winter vegetables have exceeded Tk100 per kg for most items.",
+          "The agriculture office stated reasons including local production shortfalls, waterlogging, and local issues.",
+          "Vegetable prices have nearly doubled over the span of a month."
+        ],
+        "impact_bn": "সবজির চড়া দামের কারণে সাধারণ মানুষ ও নিম্ন ও মধ্যবিত্ত আয়ের মানুষের খরচ সামলাতে হিমশিম খেতে হচ্ছে।",
+        "impact_en": "General people and low- and middle-income earners are struggling to manage expenses due to high vegetable prices.",
+        "details_bn": "রাজধানীসহ বিভিন্ন এলাকায় শীতের সবজির পর্যাপ্ত সরবরাহ সত্ত্বেও দাম চড়া রয়েছে এবং কিছু সবজির দাম গত দুই সপ্তাহে প্রতি কেজি ২০ থেকে ৫০ টাকা পর্যন্ত বেড়েছে। মফস্বল এলাকাতেও সবজির চড়া দামে সাধারণ মানুষ হিমশিম খাচ্ছেন। কৃষি অফিসের পক্ষ থেকে স্থানীয় উৎপাদনে ঘাটতি, ঘূর্ণিঝড় আকনাভের প্রভাবে সৃষ্ট জলাবদ্ধতা এবং স্থানীয় এলাকার কারণ উল্লেখ করা হয়েছে।",
+        "details_en": "Despite greater arrival quantities of winter vegetables in the capital and other areas, prices remain high, with some vegetable prices increasing by Tk20 to Tk50 per kg over the past two weeks. General people are also struggling with high vegetable prices in rural areas. The agriculture office has reported local production shortfalls, waterlogging caused by cyclone Aknav, and local factors.",
+        "hook_bn": "শীতের সবজির দাম ছাড়াল ১০০ টাকা",
+        "kicker_bn": "দাম বাড়ছে",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার বাজারে শীতের সবজির দাম কেমন যাচ্ছে?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+      }
+    },
+    {
+      "story_id": "264608a8-324f-5490-b260-82073598efe7",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1770308144171-77831cf9130a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMHJhbmtlZCUyMHNldmVudGglMjBjYW5hZGElMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5Njk4MzI5NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-11T09:48:55+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5574,
+      "sources": [
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825754/%E0%A7%A7%E0%A7%A6-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A1%E0%A6%BE-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%B9%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87",
+          "title": "১০ মাসে কানাডা থেকে বহিষ্কারের তালিকায় শীর্ষে ভারত, বাংলাদেশ সপ্তম",
+          "snippet": "১০ মাসে কানাডা থেকে বহিষ্কারের তালিকায় শীর্ষে ভারত, বাংলাদেশ সপ্তম"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কানাডা থেকে বহিষ্কারের তালিকায় সপ্তম স্থানে বাংলাদেশ",
+        "title_en": "Bangladesh ranked seventh on Canada deportation list",
+        "summary_bn": "চলতি ২০২৬ সালের প্রথম ১০ মাসে কানাডা থেকে ৪০৪ জন বাংলাদেশি নাগরিককে বহিষ্কার করা হয়েছে।",
+        "summary_en": "Canada deported 404 Bangladeshi citizens during the first 10 months of the current year 2026.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T09:48:55+00:00",
+        "lead_bn": "চলতি ২০২৬ সালের প্রথম ১০ মাসে কানাডা থেকে ৪০৪ জন বাংলাদেশি নাগরিককে বহিষ্কার করা হয়েছে।",
+        "lead_en": "Canada deported 404 Bangladeshi citizens during the first 10 months of the current year 2026.",
+        "bullets_bn": [
+          "কানাডা বর্ডার সার্ভিসেস এজেন্সির সর্বশেষ পরিসংখ্যানে এই তথ্য উঠে এসেছে।",
+          "গত ৩১ অক্টোবর পর্যন্ত বিভিন্ন দেশের মোট ১৮ হাজার ২৭৫ জন নাগরিককে কানাডা থেকে বহিষ্কার করা হয়েছে।",
+          "বহিষ্কারের সংখ্যায় বিভিন্ন দেশের নাগরিকদের মধ্যে ভারত শীর্ষে রয়েছে।"
+        ],
+        "bullets_en": [
+          "This information emerged in the latest statistics of the Canada Border Services Agency.",
+          "A total of 18,275 citizens from various countries were deported from Canada up to last October 31.",
+          "India is at the top among the citizens of different countries in the number of deportations."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "কানাডা থেকে বহিষ্কার ৪০৪ বাংলাদেশি",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+      }
+    },
+    {
+      "story_id": "3d03be00-bbd4-560c-8fda-fb7f6ee1ef28",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness",
+        "society_education",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Sports",
+        "#BangladeshCricket"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1571008887538-b36bb32f4571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bm9ydGglMjBzaWRlJTIwZmVldCUyMHJvYWQlMjBzcG9ydHN8ZW58MXwwfHx8MTc5Njk4MzI5N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-11T09:46:59+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5508,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1189219",
+          "title": "ঢাকা আন্তর্জাতিক ম্যারাথন, ৩০০ ফিটে ১৯ ঘণ্টা বন্ধ থাকবে উত্তর পাশ",
+          "snippet": "ঢাকা আন্তর্জাতিক ম্যারাথন, ৩০০ ফিটে ১৯ ঘণ্টা বন্ধ থাকবে উত্তর পাশ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকা আন্তর্জাতিক ম্যারাটনের জন্য ৩০০ ফিটে উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে।",
+        "title_en": "North side of 300 Feet road to stay closed for 19 hours for Dhaka International Marathon.",
+        "summary_bn": "ঢাকা আন্তর্জাতিক ম্যারাটনের কারণে ৩০০ ফিট সড়কের উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে বলে ট্রাফিক নির্দেশনায় জানানো হয়েছে।",
+        "summary_en": "Traffic directives state that the north side of the 300 Feet road will remain closed for 19 hours due to the Dhaka International Marathon.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "society_education",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T09:46:59+00:00",
+        "lead_bn": "ঢাকা আন্তর্জাতিক ম্যারাটনের কারণে ৩০০ ফিট সড়কের উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে বলে ট্রাফিক নির্দেশনায় জানানো হয়েছে।",
+        "lead_en": "Traffic directives state that the north side of the 300 Feet road will remain closed for 19 hours due to the Dhaka International Marathon.",
+        "bullets_bn": [
+          "ট্রাফিক নির্দেশনায় বলা হয়েছে এ সময়ে কুড়িল থেকে কাঞ্চনগামী যানবাহনকে দক্ষিণ পাশের মূল সড়ক ব্যবহার করতে হবে।",
+          "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে এই ট্রাফিক নির্দেশনা দেওয়া হয়েছে।",
+          "সড়কটির উত্তর পাশ ১৯ ঘণ্টা বন্ধ থাকবে।"
+        ],
+        "bullets_en": [
+          "Traffic directives state that vehicles heading from Kuril to Kanchan must use the main road on the south side during this time.",
+          "This traffic directive has been issued on the occasion of the Dhaka International Marathon.",
+          "The north side of the road will remain closed for 19 hours."
+        ],
+        "impact_bn": "কুড়িল থেকে কাঞ্চনগামী যাত্রীদের দক্ষিণ পাশের মূল সড়ক ব্যবহার করতে হবে।",
+        "impact_en": "Passengers traveling from Kuril to Kanchan will need to use the main road on the south side.",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "৩০০ ফিটে ১৯ ঘণ্টা বন্ধ উত্তর পাশ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "ম্যারাটনের কারণে চলাচলের এই পরিবর্তনে আপনার যাতায়াতে কেমন প্রভাব পড়বে বলে মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+      }
+    },
+    {
+      "story_id": "9e3f1c9b-a657-5a16-83b6-75d833e4c280",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
+        "economy_business",
+        "climate_environment"
+      ],
+      "region": "international",
+      "tags": [
+        "#NarendraModi",
+        "#Canada",
+        "#India"
+      ],
+      "image_url": "https://static.dw.com/image/72956039_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-11T05:24:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 3.2352,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/india-news-sikh-protests-mark-modi-s-visit-to-canada/live-80196014?maca=en-rss-en-all-1573-rdf",
+          "title": "India news: Sikh protests mark Modi's visit to Canada",
+          "snippet": "India news: Sikh protests mark Modi's visit to Canada"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/asia/427276/modi-visits-canada-critics-accuse-carney-of",
+          "title": "Modi visits Canada, critics accuse Carney of 'appeasement'",
+          "snippet": "Modi visits Canada, critics accuse Carney of 'appeasement'"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+          "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+          "snippet": "Modi’s Canada visit signals sharp break from Trudeau-era tensions"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারতের নরেন্দ্র মোদি কানাডা সফর করেছেন",
+        "title_en": "Indian Prime Minister Narendra Modi visited Canada",
+        "summary_bn": "ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদির কানাডা সফর দুই দেশের সম্পর্কে ট্রুডো আমলের উত্তেজনার অবসান ঘটিয়েছে।",
+        "summary_en": "Indian Prime Minister Narendra Modi's visit to Canada signaled a sharp break from Trudeau-era tensions.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T05:24:00+00:00",
+        "lead_bn": "ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদির কানাডা সফর দুই দেশের সম্পর্কে ট্রুডো আমলের উত্তেজনার অবসান ঘটিয়েছে।",
+        "lead_en": "Indian Prime Minister Narendra Modi's visit to Canada signaled a sharp break from Trudeau-era tensions.",
+        "bullets_bn": [
+          "কানাডার প্রধানমন্ত্রী কার্নি নয়াদিল্লির কথিত আন্তর্জাতিক অপরাধের চেয়ে ব্যবসাকে অগ্রাধিকার দিয়েছেন।",
+          "উভয় দেশ ২০৩০ সালের মধ্যে ৭০ বিলিয়ন কানাডিয়ান ডলারে বাণিজ্য বাড়ানোর লক্ষ্য নির্ধারণ করেছে।",
+          "কৃষি, গুরুত্বপূর্ণ খনিজ এবং জ্বালানি দুই দেশের বাণিজ্যের প্রধান অগ্রাধিকার ক্ষেত্র।"
+        ],
+        "bullets_en": [
+          "PM Carney prioritised trade over New Delhi's alleged transnational crimes in swift relations repair.",
+          "Both countries aim to increase trade to CAN$70 billion by 2030.",
+          "Agriculture, critical minerals and energy are major trade priorities."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নরেন্দ্র মোদির কানাডা সফরকালে শিখ বিক্ষোভ দেখা গেছে এবং সমালোচকেরা কার্নির বিরুদ্ধে তোষণ নীতির অভিযোগ তুলেছেন।",
+        "details_en": "Sikh protests marked Modi's visit to Canada, with critics accusing Carney of appeasement amidst shifting bilateral relations.",
+        "hook_bn": "নরেন্দ্র মোদির কানাডা সফর",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T10:02:52.785572+00:00"
+      }
+    },
+    {
+      "story_id": "ab1f6c54-3663-5f75-bf3b-96bdf1e48cb1",
+      "primary_category": "governance_law",
+      "interest_categories": [
         "governance_law",
+        "world_diplomacy",
         "society_education",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Pakistan",
-        "#UnitedStates",
-        "#Islamabad",
-        "#AsimIftikharAhmad"
+        "#RuhulKabirRizvi",
+        "#BNP",
+        "#BangladeshIndiaRelations",
+        "#IMCB"
       ],
-      "image_url": "https://th-i.thgim.com/public/news/national/ucz7q2/article71803106.ece/alternates/LANDSCAPE_1200/us%20pakistan%20talks%20islamabad.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/11/image-455755-1796978911.jpg",
       "image_caption": null,
-      "published_at": "2026-12-11T07:42:51+00:00",
+      "published_at": "2026-12-11T09:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3384,
+      "importance_score": 5.5,
+      "rank_score": 2.8517,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/pakistan-us-discuss-trade-security-regional-issues-in-bilateral-talks-held-after-nearly-a-decade/article71803024.ece",
-          "title": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade",
-          "snippet": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/rizvi-stresses-cultural-practices-strengthen-national-identity-sovereignty-1630026",
+          "title": "Rizvi stresses cultural practices to strengthen national identity, sovereignty",
+          "snippet": "Rizvi stresses cultural practices to strengthen national identity, sovereignty"
         },
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/monkeypox-bangladesh-no-panic-experts-stress-preparation/",
-          "title": "বাংলাদেশে এমপক্স: আতঙ্ক নয়, প্রস্তুতিতে জোর বিশেষজ্ঞদের",
-          "snippet": "বাংলাদেশে এমপক্স: আতঙ্ক নয়, প্রস্তুতিতে জোর বিশেষজ্ঞদের"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/uncategorized/post-1232183/",
+          "title": "‘ভারত জনগণের সঙ্গে নয়, একটি গোষ্ঠীর সঙ্গে সম্পর্ক রাখে’",
+          "snippet": "‘ভারত জনগণের সঙ্গে নয়, একটি গোষ্ঠীর সঙ্গে সম্পর্ক রাখে’"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825751/%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8B-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%80-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%B9%E0%A6%A4%E0%A7%87",
+          "title": "কোনো দলের নয়, প্রতিবেশী দেশের সঙ্গে সম্পর্ক হতে হবে রাষ্ট্রের: রিজভী",
+          "snippet": "কোনো দলের নয়, প্রতিবেশী দেশের সঙ্গে সম্পর্ক হতে হবে রাষ্ট্রের: রিজভী"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পাকিস্তান ও যুক্তরাষ্ট্র প্রায় এক দশক পর দ্বিপক্ষীয় আলোচনা করেছে।",
-        "title_en": "Pakistan and the United States held bilateral talks after nearly a decade.",
-        "summary_bn": "প্রায় এক দশক পর পাকিস্তান ও যুক্তরাষ্ট্র বাণিজ্য, নিরাপত্তা এবং আঞ্চলিক বিষয় নিয়ে দ্বিপক্ষীয় আলোচনা করেছে।",
-        "summary_en": "Pakistan and the United States discussed trade, security, and regional issues in bilateral talks held after nearly a decade.",
+        "title_bn": "ভারতের সঙ্গে রাষ্ট্রীয় সম্পর্ক ও সংস্কৃতি রক্ষার আহ্বান রিজভীর",
+        "title_en": "Rizvi calls for state-to-state ties with India and protecting national cultural identity",
+        "summary_bn": "পারস্পরিক সম্মান ও সার্বভৌমত্বের ভিত্তিতে ভারতের সঙ্গে রাষ্ট্রীয় সম্পর্ক প্রতিষ্ঠা এবং নিজস্ব সংস্কৃতি রক্ষার আহ্বান জানিয়েছেন বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী।",
+        "summary_en": "BNP Acting Secretary General Ruhul Kabir Rizvi stressed upholding indigenous culture and establishing state-to-state relations with India based on mutual respect and sovereignty.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
           "governance_law",
+          "world_diplomacy",
           "society_education",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T07:42:51+00:00",
-        "lead_bn": "প্রায় এক দশক পর পাকিস্তান ও যুক্তরাষ্ট্র বাণিজ্য, নিরাপত্তা এবং আঞ্চলিক বিষয় নিয়ে দ্বিপক্ষীয় আলোচনা করেছে।",
-        "lead_en": "Pakistan and the United States discussed trade, security, and regional issues in bilateral talks held after nearly a decade.",
+        "published_at": "2026-12-11T09:00:00+00:00",
+        "lead_bn": "পারস্পরিক সম্মান ও সার্বভৌমত্বের ভিত্তিতে ভারতের সঙ্গে রাষ্ট্রীয় সম্পর্ক প্রতিষ্ঠা এবং নিজস্ব সংস্কৃতি রক্ষার আহ্বান জানিয়েছেন বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী।",
+        "lead_en": "BNP Acting Secretary General Ruhul Kabir Rizvi stressed upholding indigenous culture and establishing state-to-state relations with India based on mutual respect and sovereignty.",
         "bullets_bn": [
-          "বৈঠকে বাণিজ্য, বিনিয়োগ, জ্বালানি সহযোগিতা এবং সন্ত্রাসবাদবিরোধী সম্পর্ক জোরদার করার ওপর ফোকাস করা হয়েছে।",
-          "যুক্তরাষ্ট্রের পক্ষ থেকে পশ্চিম এশিয়ায় পাকিস্তানের মধ্যস্থতাকারীর ভূমিকার প্রশংসা করা হয়েছে।",
-          "পাকিস্তান ও যুক্তরাষ্ট্রের মধ্যে শান্তিপূর্ণ সমঝোতা অর্জনে ইসলামাবাদ সমঝোতা স্মারকের গুরুত্ব তুলে ধরা হয়েছে।"
+          "তিনি বলেন, জনগণের পরিবর্তে একটি নির্দিষ্ট রাজনৈতিক গোষ্ঠীর সঙ্গে সম্পর্ক বজায় রাখা প্রতিবেশী দেশের সঙ্গে সুসম্পর্কের ক্ষেত্রে বাধা তৈরি করে।",
+          "১১ ডিসেম্বর গুলশানের এক অনুষ্ঠানে তিনি মন্তব্য করেন, আধিপত্যবাদী শক্তি কোনো জাতিকে বশীভূত করতে সাংস্কৃতিক প্রভাব বিস্তার করার চেষ্টা করে।",
+          "রিজভী আরও বলেন, অন্য দেশের পোশাক, ভাষা বা জীবনযাত্রা অনুকরণ করলেই কেউ আধুনিক হয়ে ওঠে না।"
         ],
         "bullets_en": [
-          "The consultations focused on strengthening trade, investment, energy cooperation, and counterterrorism ties.",
-          "The U.S. appreciated Pakistan's mediatory role in West Asia according to a foreign office statement.",
-          "Pakistan underscored the significance of the Islamabad Memorandum of Understanding in securing a peaceful settlement."
+          "He said maintaining relations with a specific political group rather than the public creates barriers to good relations with neighbouring nations.",
+          "Speaking at an IMCB event in Gulshan on 11 December, he stated that hegemonic forces use cultural influence to subjugate nations.",
+          "Rizvi added that adopting another country's clothing, language, or lifestyle does not make anyone modern."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইসলামাবাদের পররাষ্ট্র মন্ত্রণালয়ে গত ১০ ডিসেম্বর প্রায় এক দশক পর এই দ্বিপক্ষীয় রাজনৈতিক পরামর্শ সভা অনুষ্ঠিত হয়। পাকিস্তানি প্রতিনিধি দলের নেতৃত্ব দেন পররাষ্ট্র সচিব আসিম ইফতিখার আহমেদ এবং যুক্তরাষ্ট্র পক্ষের নেতৃত্ব দেন রাজনৈতিক বিষয়ক আন্ডার সেক্রেটারি অব স্টেট অ্যালিসন হুকার। আঞ্চলিক উন্নয়ন এবং যুক্তরাষ্ট্র-ইরান যুদ্ধও এই আলোচনায় স্থান পেয়েছে।",
-        "details_en": "The Bilateral Political Consultations were held on December 10 at the Ministry of Foreign Affairs in Islamabad after nearly a decade-long gap. Foreign Secretary Asim Iftikhar Ahmad led the Pakistani delegation, while the U.S. side was headed by Under Secretary of State for Political Affairs Allison Hooker. Regional developments and the U.S.-Iran war also featured in the talks.",
-        "hook_bn": "যুক্তরাষ্ট্র ও পাকিস্তানের দ্বিপক্ষীয় আলোচনা",
-        "kicker_bn": "দ্বিপক্ষীয় বৈঠক",
+        "details_bn": "ইন্টারন্যাশনাল মিডিয়া সেন্টার অব বাংলাদেশের উদ্বোধনী অনুষ্ঠানে রিজভী বিদেশী সংস্কৃতি চাপিয়ে দেওয়ার চেষ্টা প্রতিরোধের আহ্বান জানান। তবে তিনি বিজ্ঞান ও সাহিত্যের বৈশ্বিক অগ্রগতি গ্রহণের কথা বলেন। তিনি উল্লেখ করেন, ব্রিটিশ শাসনের অবসান হলেও এই অঞ্চলে তাদের প্রভাব রয়ে গেছে। তিনি আরও বলেন, ভারতের সঙ্গে বাংলাদেশের সম্পর্ক কোনো দলের ভিত্তিতে না হয়ে রাষ্ট্র পর্যায়ে হওয়া উচিত।",
+        "details_en": "At the inaugural ceremony of the International Media Centre of Bangladesh, Rizvi urged resistance against attempts to impose foreign culture while embracing global advancements in science and literature. He noted that the influence of British culture continues in the region. He also said relations between India and Bangladesh should be between states rather than centered on any particular political party.",
+        "hook_bn": "'ভারতের সঙ্গে সম্পর্ক হতে হবে রাষ্ট্রের'",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": null
+        "question_bn": "ভারতের সঙ্গে বাংলাদেশের সম্পর্ক কেমন হওয়া উচিত বলে আপনি মনে করেন?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
+      "desk_importance": 5.0,
+      "outlet_count": 3,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T09:01:40.350533+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-12-11T10:02:52.785572+00:00"
       }
     }
   ]
