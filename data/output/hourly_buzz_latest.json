@@ -1,77 +1,321 @@
 {
-  "updated_at": "2026-12-11T17:00:56.644368",
-  "total_stories": 2,
+  "updated_at": "2026-12-11T18:00:44.029761",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "1be3e272-625f-536e-81db-5b931d9c2e27",
+      "story_id": "1687a7cc-d2a6-5634-9a01-25e8fdce62c0",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Chittagong",
-        "#SwechchhasebakDal",
-        "#BangladeshPolice"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk3MDA4NjAxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-13%2Fh0itvh3g%2Fjessore.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-11T16:28:14+00:00",
+      "published_at": "2026-12-11T16:10:27+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.7432,
+      "importance_score": 6.75,
+      "rank_score": 4.0906,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/427324/swechchhasebak-dal-leader-shot-14-times-in",
-          "title": "Swechchhasebak Dal leader shot 14 times in 12-second attack in Chittagong",
-          "snippet": "Swechchhasebak Dal leader shot 14 times in 12-second attack in Chittagong"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/crime/kkpm6ecfow",
+          "title": "গোপালগঞ্জের মুকসুদপুরে ছুড়ে মারা ককটেল বিস্ফোরণে দগ্ধ ৩, শ্বাসনালি পুড়েছে সবার",
+          "snippet": "গোপালগঞ্জের মুকসুদপুরে ছুড়ে মারা ককটেল বিস্ফোরণে দগ্ধ ৩, শ্বাসনালি পুড়েছে সবার"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/3-suffer-burns-crude-bomb-explosion-gopalganj-two-critical-1630316",
+          "title": "3 suffer burns in crude bomb explosion in Gopalganj; two critical",
+          "snippet": "3 suffer burns in crude bomb explosion in Gopalganj; two critical"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/3-suffer-burns-in-crude-bomb-explosion-in-gopalganj-two-critical",
+          "title": "3 suffer burns in crude bomb explosion in Gopalganj; two critical",
+          "snippet": "3 suffer burns in crude bomb explosion in Gopalganj; two critical"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825816/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A6%B8%E0%A7%81%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A9",
+          "title": "গোপালগঞ্জের মুকসুদপুরে ককটেল বিস্ফোরণে দগ্ধ ৩, শ্বাসনালি পুড়েছে সবার",
+          "snippet": "গোপালগঞ্জের মুকসুদপুরে ককটেল বিস্ফোরণে দগ্ধ ৩, শ্বাসনালি পুড়েছে সবার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "চট্টগ্রামে ১২ সেকেন্ডের হামলায় সেচ্ছাসেবক দল নেতা গুলিবিদ্ধ",
-        "title_en": "Swechchhasebak Dal leader shot in 12-second attack in Chittagong",
-        "summary_bn": "চট্টগ্রামে ১২ সেকেন্ডের একটি হামলায় সেচ্ছাসেবক দলের এক নেতাকে ১৪ বার গুলি করা হয়েছে।",
-        "summary_en": "A Swechchhasebak Dal leader was shot 14 times in a 12-second attack in Chittagong.",
+        "title_bn": "মুকসুদপুরে ককটেল বিস্ফোরণে দগ্ধ তিন",
+        "title_en": "Three suffer burns in Gopalganj crude bomb blast",
+        "summary_bn": "গোপালগঞ্জের মুকসুদপুরে ককটেল বিস্ফোরণে স্থানীয় তিন বাসিন্দা দগ্ধ হয়েছেন এবং তাঁদের ঢাকায় নেওয়া হয়েছে।",
+        "summary_en": "Three local residents suffered burns in a crude bomb explosion in Gopalganj's Muksudpur and were taken to Dhaka.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T16:28:14+00:00",
-        "lead_bn": "চট্টগ্রামে ১২ সেকেন্ডের একটি হামলায় সেচ্ছাসেবক দলের এক নেতাকে ১৪ বার গুলি করা হয়েছে।",
-        "lead_en": "A Swechchhasebak Dal leader was shot 14 times in a 12-second attack in Chittagong.",
+        "published_at": "2026-12-11T16:10:27+00:00",
+        "lead_bn": "গোপালগঞ্জের মুকসুদপুরে ককটেল বিস্ফোরণে স্থানীয় তিন বাসিন্দা দগ্ধ হয়েছেন এবং তাঁদের ঢাকায় নেওয়া হয়েছে।",
+        "lead_en": "Three local residents suffered burns in a crude bomb explosion in Gopalganj's Muksudpur and were taken to Dhaka.",
         "bullets_bn": [
-          "পঞ্চলাইশের ওসি মোজাম্মেল হক ঘটনার বিবরণ দিয়েছেন।",
-          "সিসিটিভি ফুটেজে দেখা যাওয়া ব্যক্তিদের বাইরে অন্যরা জড়িত কি না, পুলিশ তা খতিয়ে দেখছে।",
-          "পুলিশ এই হত্যা মামলায় জড়িতদের বিষয়ে তদন্ত চালাচ্ছে।"
+          "দগ্ধ ব্যক্তিরা হলেন ইলিয়াস কাজী, লালন কাজী ও মো. রাকিব।",
+          "চিকিৎসকেরা জানান, দগ্ধ প্রত্যেকের শ্বাসনালি পুড়ে গেছে এবং তাঁদের অবস্থা আশঙ্কাজনক।",
+          "স্বজনেরা অভিযোগ করেন, হেলমেট পরা ৮-১০ জন তাঁদের লক্ষ্য করে ককটেল ছুড়ে মারেন।"
         ],
         "bullets_en": [
-          "Panchlaish OC Mozammel Haque detailed the incident.",
-          "Police are examining whether others beyond those seen in the CCTV footage were involved.",
-          "Authorities are investigating the individuals linked to the killing."
+          "The victims are Iliyas Kazi, Lalon Kazi, and Md. Rakib.",
+          "Doctors said the airway of each injured person is burnt and their condition is critical.",
+          "Relatives alleged that 8 to 10 helmet-wearing people hurled crude bombs targeting them."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "চট্টগ্রামে ১২ সেকেন্ডে ১৪ গুলি",
+        "details_bn": "স্বজনদের অভিযোগ, এর আগে ১ ডিসেম্বর আওয়ামী লীগের লোকজন তাঁদের বাড়িঘরে ভাঙচুর ও অগ্নিসংযোগ করেন। তাঁরা বিএনপির রাজনীতি করায় আওয়ামী লীগের লোকজন এ ঘটনা ঘটিয়েছেন বলে অভিযোগ করা হয়েছে। মুকসুদপুর থানার ভারপ্রাপ্ত কর্মকর্তা জানান, পুলিশ বিষয়টি জানার চেষ্টা করছে।",
+        "details_en": "Relatives alleged that on December 1, Awami League people vandalized and set fire to their houses. It was alleged that Awami League people carried out this incident because they do politics for BNP. The officer-in-charge of Muksudpur police station said police are trying to know about the matter.",
+        "hook_bn": "মুকসুদপুরে ককটেল বিস্ফোরণে দগ্ধ তিন",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
+      "desk_importance": 6.0,
+      "outlet_count": 5,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T18:03:44.235270+00:00"
+      }
+    },
+    {
+      "story_id": "dcce2938-e023-583c-b5e1-8c4304bfa667",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Climate",
+        "#Environment"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/electricity1-20261211232650.jpg?cid=504647",
+      "image_caption": null,
+      "published_at": "2026-12-11T17:26:50+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4787,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/504647",
+          "title": "শনিবার যে ১৪টি এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না",
+          "snippet": "শনিবার যে ১৪টি এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সুনামগঞ্জের ১৪ এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না",
+        "title_en": "Power supply will remain suspended for 9 hours in 14 areas of Sunamganj on Saturday",
+        "summary_bn": "বিদ্যুৎ লাইনের আশপাশের গাছের ডালপালা ছাঁটাই ও রক্ষণাবেক্ষণ কাজের জন্য ১২ ডিসেম্বর সুনামগঞ্জের ১৪টি এলাকায় টানা ৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে।",
+        "summary_en": "Power supply will remain suspended for 9 consecutive hours in 14 areas of Sunamganj on December 12 for tree branch trimming and maintenance work.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T17:26:50+00:00",
+        "lead_bn": "বিদ্যুৎ লাইনের আশপাশের গাছের ডালপালা ছাঁটাই ও রক্ষণাবেক্ষণ কাজের জন্য ১২ ডিসেম্বর সুনামগঞ্জের ১৪টি এলাকায় টানা ৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে।",
+        "lead_en": "Power supply will remain suspended for 9 consecutive hours in 14 areas of Sunamganj on December 12 for tree branch trimming and maintenance work.",
+        "bullets_bn": [
+          "বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের সুনামগঞ্জ বিক্রয় ও বিতরণ বিভাগ এক বিজ্ঞপ্তিতে এই তথ্য জানিয়েছে।",
+          "সকাল ৮টা থেকে বিকেল ৫টা পর্যন্ত ১১ কেভি মল্লিকপুর ফিডারের আওতাধীন এলাকায় বিদ্যুৎ সরবরাহ বন্ধ থাকবে।",
+          "নির্ধারিত সময়ের আগেই কাজ শেষ হলে দ্রুত বিদ্যুৎ সরবরাহ স্বাভাবিক করা হবে বলে জানিয়েছে কর্তৃপক্ষ।"
+        ],
+        "bullets_en": [
+          "The Sunamganj Sales and Distribution Division of the Bangladesh Power Development Board announced this in a notice.",
+          "Power supply will remain suspended from 8 am to 5 pm in areas under the 11 kV Mallikpur feeder.",
+          "Authorities stated that power supply will be restored quickly if the work is finished before the scheduled time."
+        ],
+        "impact_bn": "সাময়িক অসুবিধার জন্য গ্রাহকদের কাছে দুঃখ প্রকাশ করেছেন সুনামগঞ্জ বিক্রয় ও বিতরণ বিভাগের নির্বাহী প্রকৌশলী রাসেল আহামাদ।",
+        "impact_en": "Rasel Ahamad, executive engineer of the Sunamganj Sales and Distribution Division, expressed regret to consumers for the temporary inconvenience.",
+        "details_bn": "বিদ্যুৎ লাইনের আশপাশের গাছের ডালপালা ছাঁটাই ও রক্ষণাবেক্ষণ কাজের জন্য ১১ ডিসেম্বর রাতে প্রকাশিত বিজ্ঞপ্তির মাধ্যমে এই তথ্য জানানো হয়। পশ্চিম হাজীপাড়া, মল্লিকপুর, জেলা পরিষদ, মৌচাক, কালিপুর, বাগানবাড়ি, নতুন বাসস্ট্যান্ড এলাকা, বিসিক, ওয়েজখালী, শ্রীপুর, জলিলপুর, পিরিজপুর, ফকিরনগর ও হবতপুর এলাকায় এই সময় বিদ্যুৎ সরবরাহ বন্ধ থাকবে।",
+        "details_en": "This information was communicated through a notice published on the night of December 11 for tree branch trimming and maintenance work around power lines. Power supply will remain shut during this time in West Hajipara, Mallikpur, Zila Parishad, Mouchak, Kalipur, Baganbari, New Bus Stand area, BSCIC, Weezkhali, Sreepur, Jalilpur, Pirijpur, Fakirnagar, and Habatpur areas.",
+        "hook_bn": "সুনামগঞ্জের ১৪ এলাকায় ৯ ঘণ্টা বিদ্যুৎ বন্ধ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকায় কি নিয়মিত রক্ষণাবেক্ষণের জন্য বিদ্যুৎ সরবরাহ বন্ধ রাখা হয়?"
+      },
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T17:03:59.738515+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-12-11T18:03:44.235270+00:00"
       }
     },
     {
-      "story_id": "eff21084-ba12-58da-8c8b-1e2fa63a64ea",
+      "story_id": "f17188cd-595f-5d23-afeb-02e1ea6dd88e",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "climate_environment",
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Chile",
+        "#ShamaObaed",
+        "#RenewableEnergy"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/11/shama_obaed_3.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-11T15:20:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.5871,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-seeks-chiles-cooperation-renewable-energy-trade-and-technology-1630296",
+          "title": "Bangladesh seeks Chile's cooperation in renewable energy, trade and technology",
+          "snippet": "Bangladesh seeks Chile's cooperation in renewable energy, trade and technology"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427323/bangladesh-seeks-renewable-energy-cooperation-with",
+          "title": "Bangladesh seeks renewable energy cooperation with Chile",
+          "snippet": "Bangladesh seeks renewable energy cooperation with Chile"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bangladesh-eyes-renewable-energy-ties-with-chile",
+          "title": "Bangladesh eyes renewable energy ties with Chile",
+          "snippet": "Bangladesh eyes renewable energy ties with Chile"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চিলির সঙ্গে নবায়নযোগ্য জ্বালানি ও বাণিজ্য সহযোগিতা চায় বাংলাদেশ",
+        "title_en": "Bangladesh seeks cooperation with Chile in renewable energy and trade",
+        "summary_bn": "বাংলাদেশ ছাদের সোলার পাওয়ার এবং বর্জ্য থেকে বিদ্যুৎ উৎপাদনসহ নবায়নযোগ্য জ্বালানিতে চিলির সহযোগিতা চেয়েছে।",
+        "summary_en": "Bangladesh is seeking cooperation with Chile in renewable energy, including rooftop solar power and energy generation from agricultural and industrial waste.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "climate_environment",
+          "economy_business",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T15:20:00+00:00",
+        "lead_bn": "বাংলাদেশ ছাদের সোলার পাওয়ার এবং বর্জ্য থেকে বিদ্যুৎ উৎপাদনসহ নবায়নযোগ্য জ্বালানিতে চিলির সহযোগিতা চেয়েছে।",
+        "lead_en": "Bangladesh is seeking cooperation with Chile in renewable energy, including rooftop solar power and energy generation from agricultural and industrial waste.",
+        "bullets_bn": [
+          "পররাষ্ট্র মন্ত্রণালয়ে চিলির উপ-পররাষ্ট্রমন্ত্রী প্যাট্রিসিও টরেসের সঙ্গে এক বৈঠকে এই আহ্বান জানান পররাষ্ট্র প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম।",
+          "চিলির বিদ্যুতের প্রায় ৬০ শতাংশ নবায়নযোগ্য উৎস থেকে আসে বলে জানান প্যাট্রিসিও টরেস।",
+          "দুই দেশ বাণিজ্য, প্রযুক্তি, জ্বালানি ও শিক্ষায় সহযোগিতা বাড়াতে সম্মত হয়েছে।"
+        ],
+        "bullets_en": [
+          "State Minister for Foreign Affairs Shama Obaed Islam made the remarks during a meeting with Chilean Vice-Minister of Foreign Affairs Patricio Torres.",
+          "Torres said around 60% of Chile's electricity comes from renewable sources and offered to share experience in solar power and climate action.",
+          "Both sides reaffirmed friendly relations and agreed to expand cooperation in trade, technology, energy, education and other sectors."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাজধানীর পররাষ্ট্র মন্ত্রণালয়ে দুই দেশের মধ্যে অনুষ্ঠিত দ্বিতীয় দফার দ্বিপক্ষীয় পরামর্শসভাসমূহ যৌথভাবে পরিচালনা করতে ঢাকায় আসেন চিলির উপ-পররাষ্ট্রমন্ত্রী প্যাট্রিসিও টরেস। বৈঠকে শামা ওবায়েদ নতুন সরকারের অগ্রাধিকারের বিষয়গুলো তুলে ধরেন এবং বিনিয়োগের পরিবেশ উন্নত করতে সরকারের বিভিন্ন উদ্যোগের কথা জানান। পাশাপাশি তিনি কৃত্রিম বুদ্ধিমত্তা ও বিনিয়োগের সুযোগ অন্বেষণে চিলির কোম্পানিগুলোকে আমন্ত্রণ জানান।",
+        "details_en": "Chilean Vice-Minister Patricio Torres was in Dhaka to co-chair the second round of bilateral consultations between the two countries. Shama Obaed briefed him on the priorities of Bangladesh's new government, outlined initiatives to improve the investment climate, and invited Chilean companies to explore investment opportunities in Bangladesh.",
+        "hook_bn": "নবায়নযোগ্য জ্বালানিতে চিলির সহযোগিতা চায় বাংলাদেশ",
+        "kicker_bn": "দ্বিপক্ষীয় বৈঠক",
+        "share_value": false,
+        "question_bn": "নবায়নযোগ্য জ্বালানি খাতে চিলির অভিজ্ঞতা বাংলাদেশ কীভাবে কাজে লাগাতে পারে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T18:03:44.235270+00:00"
+      }
+    },
+    {
+      "story_id": "ad50bdcd-21a4-54f5-adea-51a9fe22aa70",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2F7dn7lxlq%2FWhatsApp-Image-2026-12-11-at-10.24.21-PM.jpeg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-11T16:58:41+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3511,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/1xyu0r5z81",
+          "title": "মেলায় সাক্ষাৎকারেই চাকরি ২ হাজার জনের, বেতন ২৫ থেকে ৬০ হাজার টাকা",
+          "snippet": "মেলায় সাক্ষাৎকারেই চাকরি ২ হাজার জনের, বেতন ২৫ থেকে ৬০ হাজার টাকা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চট্টগ্রামে চাকরি মেলায় মৌখিক পরীক্ষায় ২ হাজার প্রার্থীর চাকরি হয়েছে",
+        "title_en": "Two thousand candidates got jobs through oral tests at a Chattogram job fair",
+        "summary_bn": "চট্টগ্রাম নগরে মাইক্রোক্রেডিট রেগুলেটরি অথরিটির আয়োজিত চাকরি মেলায় মৌখিক পরীক্ষা দিয়ে তাৎক্ষণিক ২ হাজার ৯ জন চাকরি পেয়েছেন।",
+        "summary_en": "Two thousand and nine job seekers received instant jobs through oral tests at a job fair organised by the Microcredit Regulatory Authority in Chattogram city.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T16:58:41+00:00",
+        "lead_bn": "চট্টগ্রাম নগরে মাইক্রোক্রেডিট রেগুলেটরি অথরিটির আয়োজিত চাকরি মেলায় মৌখিক পরীক্ষা দিয়ে তাৎক্ষণিক ২ হাজার ৯ জন চাকরি পেয়েছেন।",
+        "lead_en": "Two thousand and nine job seekers received instant jobs through oral tests at a job fair organised by the Microcredit Regulatory Authority in Chattogram city.",
+        "bullets_bn": [
+          "মেলায় অংশ নেয় দেশের ৪৮টি সনদপ্রাপ্ত ক্ষুদ্রঋণ প্রদানকারী প্রতিষ্ঠান।",
+          "মেলায় মোট আবেদন জমা পড়েছিল ৭৬ হাজার ৭৪১টি।",
+          "নিয়োগপ্রাপ্ত প্রার্থীরা ২৫ থেকে ৬০ হাজার টাকা পর্যন্ত বেতন পাবেন।"
+        ],
+        "bullets_en": [
+          "Forty-eight certified microfinance institutions of the country participated in the fair.",
+          "A total of 76,741 applications were submitted at the fair.",
+          "The appointed candidates will receive salaries ranging from 25,000 to 60,000 taka."
+        ],
+        "impact_bn": "এই চাকরি পাওয়ায় স্বল্প আয়ের পরিবার নিয়ে চলতে হিমশিম খাওয়া প্রার্থীদের পরিবারে কিছুটা সচ্ছলতা ও স্বস্তি আসবে।",
+        "impact_en": "Getting these jobs will bring some solvency and relief to the families of candidates who were struggling to run their families on low incomes.",
+        "details_bn": "চট্টগ্রাম নগরের নাসিরাবাদ সরকারি উচ্চবিদ্যালয় প্রাঙ্গণে মাইক্রোক্রেডিট রেগুলেটরি অথরিটির আয়োজনে এই চাকরি মেলা অনুষ্ঠিত হয়। মেলায় ঋণ কর্মকর্তা, হিসাবরক্ষক, শাখা ব্যবস্থাপক, তথ্যপ্রযুক্তি ও তথ্য ব্যবস্থাপনাসহ বিভিন্ন পদে নিয়োগ দেওয়া হয়। বিভিন্ন বেসরকারি প্রতিষ্ঠানে কম বেতনে চাকরি করা বা বেকার থাকা প্রার্থীরা পত্রিকায় বিজ্ঞাপন দেখে মেলায় আবেদন করেছিলেন এবং মৌখিক পরীক্ষার মাধ্যমে চাকরি লাভ করেন।",
+        "details_en": "This job fair was organised by the Microcredit Regulatory Authority on the premises of Nasirabad Government High School in Chattogram city. Appointments were made to various positions including loan officers, accountants, branch managers, and information technology and information management. Candidates who were unemployed or working at low salaries in various private institutions applied to the fair after seeing advertisements and secured jobs through oral examinations.",
+        "hook_bn": "'ভাবিনি এত সহজে চাকরি পাব'",
+        "kicker_bn": null,
+        "share_value": true,
+        "question_bn": "চাকরি মেলা থেকে তাৎক্ষণিক চাকরি পাওয়ার এই অভিজ্ঞতা আপনার কেমন লাগে?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-11T18:03:44.235270+00:00"
+      }
+    },
+    {
+      "story_id": "46a52474-419f-5481-932c-9fb47c997b60",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
@@ -79,29 +323,34 @@
       ],
       "region": "international",
       "tags": [
-        "#Indonesia",
-        "#AmranSulaiman",
-        "#PrabowoSubianto"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1bff74841f-1796996980.jpg?resize=1920%2C1440",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Fo58k7zu4%2Ftangail3.png?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-11T15:29:14+00:00",
+      "published_at": "2026-12-11T17:24:32+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2924,
+      "importance_score": 7.25,
+      "rank_score": 5.0679,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-          "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-          "snippet": "Indonesia picks agriculture minister Amran Sulaiman as new vice president"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/wv5xlleppo",
+          "title": "কাগজপত্র হলেই স্ত্রী–সন্তানদের ওমরাহ করাতে নেবেন বলেছিলেন শাহীনুর",
+          "snippet": "কাগজপত্র হলেই স্ত্রী–সন্তানদের ওমরাহ করাতে নেবেন বলেছিলেন শাহীনুর"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/504648",
+          "title": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত",
+          "snippet": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইন্দোনেশিয়ার নতুন উপরাষ্ট্রপতি নির্বাচিত হয়েছেন কৃষিমন্ত্রী আমরান সুলাইমান।",
-        "title_en": "Indonesia picks agriculture minister Amran Sulaiman as new vice president.",
-        "summary_bn": "ইন্দোনেশিয়ার সংসদ কৃষিমন্ত্রী আন্দি আমরান সুলাইমানকে নতুন উপরাষ্ট্রপতি হিসেবে নির্বাচিত করেছে।",
-        "summary_en": "Indonesia’s parliament has elected Agriculture Minister Andi Amran Sulaiman as vice president.",
+        "title_bn": "সৌদি আরবে হুতি গোষ্ঠীর হামলায় দুই বাংলাদেশি নিহত হয়েছেন।",
+        "title_en": "Two Bangladeshis were killed in Houthi attacks in Saudi Arabia.",
+        "summary_bn": "সৌদি আরবের জিজান শহরের একটি সেনাশিবিরে ইয়েমেনের হুতি গোষ্ঠীর হামলায় টাঙ্গাইলের দুই প্রবাসী বাংলাদেশি নিহত হয়েছেন।",
+        "summary_en": "Two Bangladeshi expatriates from Tangail were killed in attacks by Yemen's Houthi group at a military camp in Saudi Arabia's Jizan city.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -109,35 +358,35 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T15:29:14+00:00",
-        "lead_bn": "ইন্দোনেশিয়ার সংসদ কৃষিমন্ত্রী আন্দি আমরান সুলাইমানকে নতুন উপরাষ্ট্রপতি হিসেবে নির্বাচিত করেছে।",
-        "lead_en": "Indonesia’s parliament has elected Agriculture Minister Andi Amran Sulaiman as vice president.",
+        "published_at": "2026-12-11T17:24:32+00:00",
+        "lead_bn": "সৌদি আরবের জিজান শহরের একটি সেনাশিবিরে ইয়েমেনের হুতি গোষ্ঠীর হামলায় টাঙ্গাইলের দুই প্রবাসী বাংলাদেশি নিহত হয়েছেন।",
+        "lead_en": "Two Bangladeshi expatriates from Tangail were killed in attacks by Yemen's Houthi group at a military camp in Saudi Arabia's Jizan city.",
         "bullets_bn": [
-          "প্রবোও সুবিয়ান্তোর মনোনীত দুই প্রার্থীর মধ্যে ৭২৭ জনের মধ্যে ৭১৫ জন আইনপ্রণেতার ভোটে আমরান নির্বাচিত হন।",
-          "দলবহির্ভূত আমরান প্রবোওয়ের দীর্ঘদিনের অনুগত এবং সাবেক পররাষ্ট্রমন্ত্রী সুগিওনোকে পরাজিত করেছেন।",
-          "আমরান ২০২৯ সাল পর্যন্ত মেয়াদকালের বাকি সময়ের জন্য ঐকমত্যের ভিত্তিতে নিযুক্ত হয়েছেন বলে স্পিকার জানান।"
+          "নিহত ব্যক্তিরা হলেন শাহীনুর মিয়া ও লালন মিয়া।",
+          "প্রায় আট মাস আগে তাঁরা জীবিকার সন্ধানে সৌদি আরবে যান এবং জিজান শহরের একটি সেনাশিবিরে রান্নার কাজ নেন।",
+          "পরিবারের পক্ষ থেকে ভাইয়ের মরদেহ দেশে এনে দাফনের দাবি জানানো হয়েছে।"
         ],
         "bullets_en": [
-          "Amran was chosen by 715 out of 727 legislators from two candidates nominated by Prabowo Subianto.",
-          "Amran, who is not in a political party, beat Sugiono, a longtime Prabowo loyalist.",
-          "Speaker Ahmad Muzani said Amran was appointed by consensus for the remainder of the term to 2029."
+          "The victims are Shahinur Mia and Lalon Mia.",
+          "They went to Saudi Arabia about eight months ago in search of livelihood and took cooking jobs at a military camp in Jizan city.",
+          "The family has demanded that the brother's body be brought back home for burial."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ইন্দোনেশিয়ার নতুন উপরাষ্ট্রপতি নির্বাচিত কৃষিমন্ত্রী আমরান",
+        "details_bn": "টাঙ্গাইলের সখীпор উপজেলার খোলাঘাটা গ্রামের শাহীনুর মিয়া ও লালন মিয়া জীবিকার সন্ধানে প্রায় আট মাস আগে সৌদি আরবে যান। জিজান শহরের একটি সেনাশিবিরে রান্নার কাজ নেওয়ার পর তাঁদের মৃত্যু হয়। শাহীনুরের স্ত্রী ও সন্তানদের ওমরাহ করাতে সৌদি নেওয়ার ইচ্ছা ছিল। এই ঘটনায় নিহত প্রবাসীদের পরিবারগুলোতে শোকের মাতম চলছে।",
+        "details_en": "Shahinur Mia and Lalon Mia from Kholaghata village in Tangail's Sakhipur upazila went to Saudi Arabia about eight months ago for livelihood. They died after taking cooking jobs at a military camp in Jizan city. Shahinur had wished to take his wife and children to Saudi Arabia for Umrah. Mourning prevails in the families of the deceased expatriates following the incident.",
+        "hook_bn": "সৌদি আরবে হুতি গোষ্ঠীর হামলায় দুই বাংলাদেশি নিহত",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 7.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 8.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T17:03:59.738515+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-12-11T18:03:44.235270+00:00"
       }
     }
   ]
