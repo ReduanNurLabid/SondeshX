@@ -1,84 +1,360 @@
 {
-  "updated_at": "2026-12-11T03:00:49.294340",
-  "total_stories": 1,
+  "updated_at": "2026-12-11T04:00:48.434256",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "2addcba5-b537-5116-9b19-dade2d110627",
-      "primary_category": "world_diplomacy",
+      "story_id": "6d260135-4984-56df-8212-d45b3e1f5df7",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "economy_business"
+        "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Canada",
-        "#MarkCarney",
-        "#CSIS",
-        "#G7"
+        "#Gazipur",
+        "#RoadAccident"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/08/06/carney.jpg",
+      "image_url": "https://images.unsplash.com/photo-1684049350031-3357b7c114c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGVvcGxlJTIwa2lsbGVkJTIwc2VwYXJhdGUlMjByb2FkJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk2OTYxNzAwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-11T01:55:00+00:00",
+      "published_at": "2026-12-11T03:43:59+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.8378,
+      "importance_score": 6.25,
+      "rank_score": 3.841,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/canada-establish-foreign-spy-service-gather-intelligence-trade-diplomacy-1629831",
-          "title": "Canada to establish foreign spy service to gather intelligence on trade, diplomacy",
-          "snippet": "Canada to establish foreign spy service to gather intelligence on trade, diplomacy"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/accidents/427258/four-killed-in-separate-road-accidents-in-gazipur",
+          "title": "Four killed in separate road accidents in Gazipur",
+          "snippet": "Four killed in separate road accidents in Gazipur"
         },
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-          "snippet": "Canada has been quietly building its first ever foreign spy service, Carney says"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/ahej8cmncq",
+          "title": "এক্সপ্রেসওয়ের একই স্থানে দেড় ঘণ্টার ব্যবধানে দুই দুর্ঘটনা, আহত ১৭",
+          "snippet": "এক্সপ্রেসওয়ের একই স্থানে দেড় ঘণ্টার ব্যবধানে দুই দুর্ঘটনা, আহত ১৭"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বিদেশি গোয়েন্দা সংস্থা প্রতিষ্ঠার ঘোষণা কানাডার",
-        "title_en": "Canada to establish foreign intelligence service",
-        "summary_bn": "বাণিজ্য, কূটনীতি ও বৈশ্বিক রাজনৈতিক পরিস্থিতি সম্পর্কে তথ্য সংগ্রহ করতে একটি বিদেশি গোয়েন্দা সংস্থা প্রতিষ্ঠা করবে কানাডা।",
-        "summary_en": "Canada will establish a foreign intelligence service to gather information abroad on trade, diplomacy and global political developments.",
+        "title_bn": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় চারজন নিহত এবং চারজন আহত হয়েছেন।",
+        "title_en": "Four people were killed in separate road accidents in Gazipur.",
+        "summary_bn": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় এক শিশু ও তার মাসহ চারজন নিহত হয়েছেন এবং চারজন আহত হয়েছেন।",
+        "summary_en": "Four people, including a mother and her seven-year-old daughter, were killed in separate road accidents in Gazipur.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T03:43:59+00:00",
+        "lead_bn": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় এক শিশু ও তার মাসহ চারজন নিহত হয়েছেন এবং চারজন আহত হয়েছেন।",
+        "lead_en": "Four people, including a mother and her seven-year-old daughter, were killed in separate road accidents in Gazipur.",
+        "bullets_bn": [
+          "দুর্ঘটনাগুলো ঘটে সলনা এলাকায় এবং পুবাইলে।",
+          "গাজীপুর মেট্রোপলিটন পুলিশের সদর মেট্রো থানার উপপরিদর্শক মিজানুর রহমান তথ্যটি জানান।",
+          "ঢাকা-মাওয়া এক্সপ্রেসওয়ের মুন্সিগঞ্জের শ্রীনগরে দুটি দুর্ঘটনায় ১৭ জন আহত হয়েছেন।"
+        ],
+        "bullets_en": [
+          "The accidents occurred in the Salna area and in Pubail.",
+          "Sub-Inspector Mizanur Rahman of Gazipur Metropolitan Police's Sadar Metro Police Station provided the information.",
+          "Seventeen people were injured in two accidents on the Dhaka-Mawa Expressway in Munshiganj's Sreenagar."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গাজীপুরের সলনা এলাকায় ভোর ৩টার দিকে এবং একই দিনে রাত সাড়ে ১২টার দিকে পুবাইলে দুর্ঘটনাগুলো ঘটে। অন্যদিকে ঢাকা-মাওয়া এক্সপ্রেসওয়ের মুন্সিগঞ্জের শ্রীনগরের ষোলঘর এলাকায় প্রায় দেড় ঘণ্টার ব্যবধানে দুটি দুর্ঘটনা ঘটে।",
+        "details_en": "The accidents in Gazipur occurred in the Salna area around 3am on Friday and in Pubail around 12:30am the same day. Meanwhile, two accidents occurred on the Dhaka-Mawa Expressway in the Sholaghor area of Munshiganj's Sreenagar upazila with an interval of about one and a half hours.",
+        "hook_bn": "গাজীপুরে সড়ক দুর্ঘটনায় চারজন নিহত",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-11T04:01:59.875418+00:00"
+      }
+    },
+    {
+      "story_id": "1431fd2a-d8f8-55ba-b6a6-5ddf7f1b3270",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1610375461246-83df859d849d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z29sZCUyMHByaWNlcyUyMGJlZW4lMjByZWR1Y2VkJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5Njk2MTcwM3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-11T03:59:20+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5926,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1189125",
+          "title": "ভরিতে সোনার দাম কমলো ৫২৪৯ টাকা",
+          "snippet": "ভরিতে সোনার দাম কমলো ৫২৪৯ টাকা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দেশের বাজারে সোনার দাম কমানো হয়েছে",
+        "title_en": "Gold prices have been reduced in the country market",
+        "summary_bn": "দেশের বাজারে সোনার গহনার দাম কমানো হয়েছে এবং সবচেয়ে ভালো মানের সোনার দাম প্রতি ভরিতে ৫ হাজার ২৪৯ টাকা কমানো হয়েছে।",
+        "summary_en": "Gold jewelry prices have been reduced in the domestic market, with the best quality gold decreasing by 5,249 taka per bhori.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T03:59:20+00:00",
+        "lead_bn": "দেশের বাজারে সোনার গহনার দাম কমানো হয়েছে এবং সবচেয়ে ভালো মানের সোনার দাম প্রতি ভরিতে ৫ হাজার ২৪৯ টাকা কমানো হয়েছে।",
+        "lead_en": "Gold jewelry prices have been reduced in the domestic market, with the best quality gold decreasing by 5,249 taka per bhori.",
+        "bullets_bn": [
+          "দেশের বাজারে সোনার গহনার দাম কমানো হয়েছে।",
+          "সবচেয়ে ভালো মানের সোনার দাম প্রতি ভরিতে কমানো হয়েছে ৫ হাজার ২৪৯ টাকা।",
+          "২২ ক্যারেটের প্রতি ভরি সোনার গহনার দাম কমানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "Gold jewelry prices have been reduced in the domestic market.",
+          "The price of the highest quality gold has been reduced by 5,249 taka per bhori.",
+          "The price of 22-karat gold jewelry per bhori has been lowered."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "সোনার দাম কমলো ৫২৪৯ টাকা",
+        "kicker_bn": "দাম কমছে",
+        "share_value": true,
+        "question_bn": "সোনার দাম কমার এই সিদ্ধান্তকে আপনি কীভাবে দেখছেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-11T04:01:59.875418+00:00"
+      }
+    },
+    {
+      "story_id": "cdcf137b-1fee-5e2f-9b88-2626f97b193c",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.channelionline.com/2026/12/swaa.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-11T03:30:02+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.674,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/bangabandhu-security-guard-mohammad-mahfuzuddin-dies/",
+          "title": "বীর মুক্তিযোদ্ধা মোহাম্মদ মহিউদ্দিন মারা গেছেন",
+          "snippet": "বীর মুক্তিযোদ্ধা মোহাম্মদ মহিউদ্দিন মারা গেছেন"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/504503",
+          "title": "মুন্সীগঞ্জের প্রবীণ রাজনীতিবিদ বীর মুক্তিযোদ্ধা মো. মহিউদ্দিন মারা গেছেন",
+          "snippet": "মুন্সীগঞ্জের প্রবীণ রাজনীতিবিদ বীর মুক্তিযোদ্ধা মো. মহিউদ্দিন মারা গেছেন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বীর মুক্তিযোদ্ধা মোহাম্মদ মহিউদ্দিন মারা গেছেন",
+        "title_en": "Freedom Fighter Mohammad Mohiuddin passes away",
+        "summary_bn": "বঙ্গবন্ধু শেখ মুজিবুর রহমানের চিফ সিকিউরিটি গার্ড ও বীর মুক্তিযোদ্ধা মোহাম্মদ মহিউদ্দিন ১১ ডিসেম্বর গভীর রাতে মারা গেছেন।",
+        "summary_en": "Freedom Fighter and Bangabandhu Sheikh Mujibur Rahman's chief security guard Mohammad Mohiuddin passed away late on 11 December.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T03:30:02+00:00",
+        "lead_bn": "বঙ্গবন্ধু শেখ মুজিবুর রহমানের চিফ সিকিউরিটি গার্ড ও বীর মুক্তিযোদ্ধা মোহাম্মদ মহিউদ্দিন ১১ ডিসেম্বর গভীর রাতে মারা গেছেন।",
+        "lead_en": "Freedom Fighter and Bangabandhu Sheikh Mujibur Rahman's chief security guard Mohammad Mohiuddin passed away late on 11 December.",
+        "bullets_bn": [
+          "উত্তরায় নিজের বাসভবনে আত্মগোপনে থাকা অবস্থায় তার মৃত্যু হয়।",
+          "মোহাম্মপুরের বাসভবন এলাকার সামাজিক মসজিদে তার প্রথম জানাজা অনুষ্ঠিত হয়েছে।",
+          "তার বড় ছেলে মোহাম্মদ ফয়সাল বিপ্লবের প্যারোলে মুক্তির বিষয়টি চূড়ান্ত হলে মুন্সিগঞ্জে জানাজার সময় ও স্থান ঘোষণা করা হবে।"
+        ],
+        "bullets_en": [
+          "He died while in hiding at his residence in Uttara.",
+          "His first namaj-e-janaza was held at the social mosque in the Mohammadpur residence area.",
+          "The time and venue of the janaza in Munshiganj will be announced once the parole release of his eldest son Mohammad Faisal Biplob is finalised."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মোহাম্মদ মহিউদ্দিন বঙ্গবন্ধু শেখ মুজিবুর রহমানের চিফ সিকিউরিটি গার্ড, মুক্তিযুদ্ধকালীন ঢাকা বিএলএফের প্রধান এবং মুন্সিগঞ্জ জেলা আওয়ামী লীগের দীর্ঘদিনের সভাপতি ছিলেন। ১৯৭১ সালের ৭ মার্চ বঙ্গবন্ধুর ঐতিহাসিক ভাষণের সময় তিনি পেছনে দাঁড়িয়ে হাততালি দিয়ে উপস্থিত লাখো মানুষকে উজ্জীবিত করেছিলেন। তার মৃত্যুতে মুন্সিগঞ্জে শোকের ছায়া নেমে এসেছে।",
+        "details_en": "Mohammad Mohiuddin was Bangabandhu Sheikh Mujibur Rahman's chief security guard, the head of Dhaka BLF during the Liberation War, and the long-time president of Munshiganj District Awami League. On 7 March 1971, he stood behind Bangabandhu during the historic speech and clapped to inspire the gathering crowds. His death has cast a shadow of grief over Munshiganj.",
+        "hook_bn": "বীর মুক্তিযোদ্ধা মোহাম্মদ মহিউদ্দিন মারা গেছেন",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-11T04:01:59.875418+00:00"
+      }
+    },
+    {
+      "story_id": "36d1f57a-c06a-5d6a-a0bf-774af79de13e",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#SalmanRushdie",
+        "#HadiMatar",
+        "#Hezbollah"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1b500f5f-1796952079.jpg?resize=1200%2C675",
+      "image_caption": null,
+      "published_at": "2026-12-11T02:23:25+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.7525,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+          "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+          "snippet": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সালমান রুশদির হামলাকারী হিজবুলকে সহায়তার দায়ে আরও ১০ বছরের কারাদণ্ড পেয়েছেন।",
+        "title_en": "Salman Rushdie attacker gets 10 more years for aiding Hezbollah.",
+        "summary_bn": "লেখক সালমান রুশদির ওপর হামলাকারী হাদি মাতারকে হিজবুলকে সহায়তার দায়ে অতিরিক্ত ১০ বছরের কারাদণ্ড দেওয়া হয়েছে।",
+        "summary_en": "Hadi Matar, who attacked author Salman Rushdie, received an additional 10 years in prison for aiding Hezbollah.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T01:55:00+00:00",
-        "lead_bn": "বাণিজ্য, কূটনীতি ও বৈশ্বিক রাজনৈতিক পরিস্থিতি সম্পর্কে তথ্য সংগ্রহ করতে একটি বিদেশি গোয়েন্দা সংস্থা প্রতিষ্ঠা করবে কানাডা।",
-        "lead_en": "Canada will establish a foreign intelligence service to gather information abroad on trade, diplomacy and global political developments.",
+        "published_at": "2026-12-11T02:23:25+00:00",
+        "lead_bn": "লেখক সালমান রুশদির ওপর হামলাকারী হাদি মাতারকে হিজবুলকে সহায়তার দায়ে অতিরিক্ত ১০ বছরের কারাদণ্ড দেওয়া হয়েছে।",
+        "lead_en": "Hadi Matar, who attacked author Salman Rushdie, received an additional 10 years in prison for aiding Hezbollah.",
         "bullets_bn": [
-          "প্রধানমন্ত্রী মার্ক কার্নি ১০ ডিসেম্বর এই বিদেশি গোয়েন্দা সংস্থা প্রতিষ্ঠার ঘোষণা দেন।",
-          "কার্নি জানান, জি-সেভেনভুক্ত দেশগুলোর মধ্যে কানাডাই একমাত্র দেশ যার কোনো বিদেশি মানব গোয়েন্দা সংস্থা নেই।",
-          "সরকার ২০২৭ সালের শুরুর দিকে সংসদে আইন উত্থাপন করার পরিকল্পনা করেছে।"
+          "যুক্তরাষ্ট্রের বিচারক রিচার্ড আর্কারা এই অতিরিক্ত সাজা ঘোষণা করেন।",
+          "মার্কিন কৌঁসুলিরা জানান, হাদি মাতার একটি সন্ত্রাসী মতাদর্শ প্রচার করেছিলেন।",
+          "হাদি মাতার রুশদির ওপর হামলার ঘটনায় ইতিমধ্যেই ২৫ বছরের কারাদণ্ড ভোগ করছেন।"
         ],
         "bullets_en": [
-          "Prime Minister Mark Carney announced the establishment of a foreign intelligence service on 10 December.",
-          "Carney stated that Canada was the only Group of Seven country without a foreign human intelligence service.",
-          "The government plans to introduce legislation in early 2027 to be passed by Parliament."
+          "US District Judge Richard Arcara issued the additional sentence on Thursday.",
+          "US Attorney Michael DiGiacomo stated that the defendant promoted a terrorist cause.",
+          "Matar is already serving a 25-year prison term for his assault on Rushdie."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "কানাডার গোয়েন্দা সংস্থা সিএসআইএস বর্তমানে সন্ত্রাসবাদ এবং বিদেশি হস্তক্ষেপের মতো হুমকিগুলো নিয়ে বিদেশে গোয়েন্দা তথ্য সংগ্রহ করে। তবে দেশটির ব্যাপকভিত্তিক বিদেশি গোয়েন্দা তথ্য সংগ্রহের ক্ষমতা সাধারণত কানাডার অভ্যন্তরে পরিচালিত অভিযানের মধ্যেই সীমাবদ্ধ ছিল। প্রস্তাবিত এই সম্প্রসারণের মাধ্যমে ওটোয়া অন্যান্য সরকারের উদ্দেশ্য এবং বাণিজ্য চুক্তিতে তাদের অবস্থান সম্পর্কে ধারণা লাভ করতে পারবে। প্রস্তাবিত নতুন এই গোয়েন্দা সেবাটি প্রাথমিকভাবে সিএসআইএসের অধীনেই পরিচালিত হবে।",
-        "details_en": "Canada's intelligence agency, the Canadian Security Intelligence Service (CSIS), already collects intelligence overseas on threats such as terrorism and foreign interference. However, its authority to gather broader foreign intelligence has generally been restricted to operations within Canada. The proposed expansion would enable Ottawa to gain insights into the intentions of other governments, including their positions in trade negotiations. The service would initially operate within CSIS.",
-        "hook_bn": "অন্যের উদ্দেশ্য না জানলে নিজেদের ভাগ্য নির্ধারণ করা কঠিন",
-        "kicker_bn": "নতুন গোয়েন্দা সংস্থা",
+        "details_bn": "এর আগে ২০২২ সালের আগস্টে হাদি মাতার সালমান রুশদিকে ১৫ বার ছুরিকাঘাত করেন, যার ফলে রুশদির বাম হাতে স্নায়ুর ক্ষতি হয় এবং এক চোখে দৃষ্টিশক্তি হারান। বিচার চলাকালীন আইনজীবী নাথানিয়েল ব্যারোভ বলেন যে মাতার ব্যক্তিগত ধর্মীয় বিশ্বাস ও উপন্যাসের ওপর রাগের কারণে এই হামলা চালান।",
+        "details_en": "In August 2022, Matar stabbed Rushdie 15 times, leaving him with nerve damage in his left hand and blinding him in one eye. Barone argued at the trial that Matar was motivated by personal religious beliefs and anger over the novel.",
+        "hook_bn": "রুশদি হামলাকারীকে অতিরিক্ত ১০ বছরের কারাদণ্ড",
+        "kicker_bn": "রায় ঘোষণা",
         "share_value": false,
-        "question_bn": "অন্যান্য দেশের গোয়েন্দা সংস্থাগুলোর তৎপরতা এবং কানাডার এই নতুন পদক্ষেপকে আপনারা কীভাবে দেখছেন?"
+        "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": true,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-11T04:01:59.875418+00:00"
+      }
+    },
+    {
+      "story_id": "1ae8b271-6db0-57fa-a12a-e7d5258829bb",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#India",
+        "#ScotchWhisky",
+        "#JohnHealey"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/fxuov6/article71802618.ece/alternates/LANDSCAPE_1200/iStock-490361148.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-11T03:08:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3752,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+          "title": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
+          "snippet": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারত ও যুক্তরাজ্য ৫০ হাজার লিটার স্কচ হুইস্কি আটক মুক্ত করেছে",
+        "title_en": "India and U.K. release 50,000 litres of Scotch whisky",
+        "summary_bn": "ভারত ও যুক্তরাজ্য bulk স্কচ হুইস্কির ওপর শুল্ক বিরোধ প্রশমিত করতে প্রায় ৫০ হাজার লিটার আটক চালান মুক্ত করেছে।",
+        "summary_en": "India and Britain moved to defuse a dispute over bulk Scotch whisky, releasing nearly 50,000 litres of detained shipments.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-11T03:08:17+00:00",
+        "lead_bn": "ভারত ও যুক্তরাজ্য bulk স্কচ হুইস্কির ওপর শুল্ক বিরোধ প্রশমিত করতে প্রায় ৫০ হাজার লিটার আটক চালান মুক্ত করেছে।",
+        "lead_en": "India and Britain moved to defuse a dispute over bulk Scotch whisky, releasing nearly 50,000 litres of detained shipments.",
+        "bullets_bn": [
+          "ভারতীয় শুল্ক কর্তৃপক্ষ আটক চালানগুলো মুক্ত করেছে এবং আর্থিক জামানত ফেরত দিয়েছে।",
+          "যুক্তরাজ্যের চ্যান্সেলর অব দ্য এক্সচেকার জন হিলি নতুন দিল্লিতে অর্থমন্ত্রী নির্মলা সীতারামের সঙ্গে বৈঠকটি যৌথভাবে সহ-সভাপতিত্ব করেন।",
+          "মুক্তির পর উভয় পক্ষ মুক্ত বাণিজ্য চুক্তির শুল্ক ছাড়ের বিষয়ে মতপার্থক্য নিরসনে কাজ চালিয়ে যাচ্ছে।"
+        ],
+        "bullets_en": [
+          "Indian customs authorities released the detained consignments and returned financial guarantees.",
+          "British Chancellor of the Exchequer John Healey co-chaired the meeting with Finance Minister Nirmala Sitharaman in New Delhi.",
+          "Both sides continue working to resolve differences over tariff concessions under the free trade agreement after the release."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এই বিরোধটি তৈরি হয়েছিল bulk-এ আমদানিকৃত এবং ভারতে বোতলজাত করা স্কচ হুইস্কি মুক্ত বাণিজ্য চুক্তির আওতায় কম অগ্রাধিকারমূলক শুল্কের যোগ্য কি না, তা নিয়ে। যুক্তরাজ্য ও ভারতের ১৪তম অর্থনৈতিক ও আর্থিক সংলাপে এই বিষয়ে আলোচনা হয় এবং কর্মকর্তারা জানান যে সমস্যার সম্পূর্ণ সমাধানের কাজ তীব্রগতিতে এগিয়ে চলছে।",
+        "details_en": "The dispute centers on whether bulk Scotch whisky bottled in India qualifies for lower preferential import duty under the free trade agreement or separate bulk classification. The issue was discussed during the 14th India-U.K. Economic and Financial Dialogue, with sources stating that work on a full resolution is progressing intensely.",
+        "hook_bn": "৫০ হাজার লিটার স্কচ হুইস্কি আটক মুক্ত",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "ভারত ও যুক্তরাজ্যের মধ্যে এই ধরনের শুল্ক বিরোধ দ্বিপক্ষীয় বাণিজ্য চুক্তিতে কী প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
       "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-11T03:01:51.386347+00:00"
+        "checked_at": "2026-12-11T04:01:59.875418+00:00"
       }
     }
   ]
