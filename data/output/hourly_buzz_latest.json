@@ -1,298 +1,82 @@
 {
-  "updated_at": "2026-12-11T05:00:49.636736",
-  "total_stories": 4,
+  "updated_at": "2026-12-11T06:00:48.488861",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "c2712773-23bf-502c-a6f2-b6112ebcde40",
+      "story_id": "bac9cd67-2c5c-5ca3-a687-96bcab4ed301",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Bandarban",
-        "#NazninSultana"
+        "#BorderGuardBangladesh",
+        "#LawAndOrder",
+        "#Dhaka",
+        "#Gopalganj"
       ],
-      "image_url": "https://images.unsplash.com/photo-1760872645824-49f490ea9538?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YWRtaW5pc3RyYXRpb24lMjBkaXNjb3VyYWdlcyUyMHZpc2l0aW5nJTIwdG91cmlzdCUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5Njk2NTM0OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/23/screenshot_2026-11-23_154553.png",
       "image_caption": null,
-      "published_at": "2026-12-11T04:38:22+00:00",
+      "published_at": "2026-12-11T05:05:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.7884,
+      "importance_score": 7.25,
+      "rank_score": 4.9781,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/427261/tourists-discouraged-from-visiting-several",
-          "title": "Tourists discouraged from visiting several Bandarban destinations",
-          "snippet": "Tourists discouraged from visiting several Bandarban destinations"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/110-bgb-platoons-deployed-dhaka-gopalganj-7-other-districts-maintain-law-and-order",
+          "title": "110 BGB platoons deployed in Dhaka, Gopalganj, 7 other districts to maintain law and order",
+          "snippet": "110 BGB platoons deployed in Dhaka, Gopalganj, 7 other districts to maintain law and order"
         },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/bangladesh/post-1232096/",
-          "title": "বান্দরবানের ৪ উপজেলার পর্যটনকেন্দ্রে না যেতে অনুরোধ প্রশাসনের",
-          "snippet": "বান্দরবানের ৪ উপজেলার পর্যটনকেন্দ্রে না যেতে অনুরোধ প্রশাসনের"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825707/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%A8%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3%E0%A7%87",
-          "title": "বান্দরবানের চার উপজেলার পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করল প্রশাসন",
-          "snippet": "বান্দরবানের চার উপজেলার পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করল প্রশাসন"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/504524",
-          "title": "বান্দরবানের চিম্বুকসহ কয়েকটি পর্যটন কেন্দ্রে ভ্রমণে সতর্কতা জারি",
-          "snippet": "বান্দরবানের চিম্বুকসহ কয়েকটি পর্যটন কেন্দ্রে ভ্রমণে সতর্কতা জারি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বান্দরবানের চার উপজেলার পর্যটনকেন্দ্রে না যেতে প্রশাসনের অনুরোধ",
-        "title_en": "Administration discourages visiting tourist spots in four Bandarban upazilas",
-        "summary_bn": "নিরাপত্তার কথা বিবেচনায় বান্দরবানের চার উপজেলার বিভিন্ন পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করেছে জেলা প্রশাসন।",
-        "summary_en": "The district administration has discouraged tourists from visiting various tourist spots in four Bandarban upazilas, citing security concerns.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T04:38:22+00:00",
-        "lead_bn": "নিরাপত্তার কথা বিবেচনায় বান্দরবানের চার উপজেলার বিভিন্ন পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করেছে জেলা প্রশাসন।",
-        "lead_en": "The district administration has discouraged tourists from visiting various tourist spots in four Bandarban upazilas, citing security concerns.",
-        "bullets_bn": [
-          "বান্দরবান সদর উপজেলার চিম্বুকসহ চিম্বুক থেকে থানচি অভিমুখী পর্যটনকেন্দ্রে যাওয়ার বিষয়ে এ নির্দেশনা দেওয়া হয়েছে।",
-          "রোয়াংছড়ি, রুমা ও থানচি উপজেলার পর্যটনকেন্দ্রে ভ্রমণেও নিরুৎসাহিত করা হয়েছে।",
-          "বান্দরবানের জেলা প্রশাসক নাজনীন সুলতানার স্বাক্ষরিত এক গণবিজ্ঞপ্তিতে এ নির্দেশনা দেওয়া হয়।"
-        ],
-        "bullets_en": [
-          "The directive was issued regarding visits to Chimbuk and tourist spots along the Chimbuk-Thanchi route in Bandarban Sadar upazila.",
-          "Visiting tourist centers in Rowangchhari, Ruma and Thanchi upazilas has also been discouraged.",
-          "The directive was issued in a public notice signed by Bandarban Deputy Commissioner Naznin Sultana."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "জেলা প্রশাসনের মূল কমিটির আইনশৃঙ্খলা বিষয়ক সভার সিদ্ধান্তের পর ১০ ডিসেম্বর এ গণবিজ্ঞপ্তি জারি করা হয়। পরবর্তী নির্দেশ না দেওয়া পর্যন্ত এ নির্দেশনা কার্যকর থাকবে বলে জানানো হয়েছে।",
-        "details_en": "The public notice was issued on 10 December following a decision at a meeting of the district's core committee on law and order. It was stated that the directive will remain in effect until further notice.",
-        "hook_bn": "বান্দরবানের চার উপজেলার পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "বান্দরবানের পর্যটন এলাকাগুলোর নিরাপত্তা নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 4,
-      "trending": true,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T05:02:50.312688+00:00"
-      }
-    },
-    {
-      "story_id": "01424edb-0f22-5064-8431-7eea57600c28",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://media.channelionline.com/2026/12/dhakatoday1760062383BCS-1-1200w.jpg?w=1200",
-      "image_caption": null,
-      "published_at": "2026-12-11T03:46:03+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3452,
-      "sources": [
         {
           "name": "Channel i",
-          "url": "https://www.channelionline.com/51st-special-bcs-exam-today/",
-          "title": "৫১ তম বিশেষ বিসিএস পরীক্ষা আজ",
-          "snippet": "৫১ তম বিশেষ বিসিএস পরীক্ষা আজ"
+          "url": "https://www.channelionline.com/bgb-deployed-9-districts-2/",
+          "title": "ঢাকাসহ ৯ জেলায় ১১৩ প্লাটুন বিজিবি মোতায়েন",
+          "snippet": "ঢাকাসহ ৯ জেলায় ১১৩ প্লাটুন বিজিবি মোতায়েন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "স্বাস্থ্য ক্যাডারে পাঁচ হাজার চিকিৎসক নিয়োগে ৫১তম বিশেষ বিসিএস পরীক্ষা শুরু",
-        "title_en": "51st special BCS exam begins for recruiting five thousand doctors in health cadre",
-        "summary_bn": "স্বাস্থ্য ক্যাডারে ৫ হাজার চিকিৎসক নিয়োগের লক্ষ্যে ৪৪ হাজার ৬৩৪ জন প্রার্থীর অংশগ্রহণে ৫১তম বিশেষ বিসিএসের লিখিত এমসিকিউ পরীক্ষা অনুষ্ঠিত হচ্ছে।",
-        "summary_en": "The written MCQ exam of the 51st special BCS is being held with the participation of 44,634 candidates to recruit 5,000 doctors.",
+        "title_bn": "আইন-শৃঙ্খলা রক্ষায় ঢাকাসহ ৯ জেলায় ১১০ প্লাটুন বিজিবি মোতায়েন করা হয়েছে।",
+        "title_en": "One hundred and ten BGB platoons deployed in Dhaka and eight districts.",
+        "summary_bn": "আইন-শৃঙ্খলা পরিস্থিতি বজায় রাখা এবং জননিরাপত্তা নিশ্চিত করতে ঢাকাসহ ৯টি জেলায় ১১০ প্লাটুন বর্ডার গার্ড বাংলাদেশ মোতায়েন করা হয়েছে।",
+        "summary_en": "A total of 110 Border Guard Bangladesh platoons have been deployed in Dhaka and eight districts to maintain law and order.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T03:46:03+00:00",
-        "lead_bn": "স্বাস্থ্য ক্যাডারে ৫ হাজার চিকিৎসক নিয়োগের লক্ষ্যে ৪৪ হাজার ৬৩৪ জন প্রার্থীর অংশগ্রহণে ৫১তম বিশেষ বিসিএসের লিখিত এমসিকিউ পরীক্ষা অনুষ্ঠিত হচ্ছে।",
-        "lead_en": "The written MCQ exam of the 51st special BCS is being held with the participation of 44,634 candidates to recruit 5,000 doctors.",
+        "published_at": "2026-12-11T05:05:00+00:00",
+        "lead_bn": "আইন-শৃঙ্খলা পরিস্থিতি বজায় রাখা এবং জননিরাপত্তা নিশ্চিত করতে ঢাকাসহ ৯টি জেলায় ১১০ প্লাটুন বর্ডার গার্ড বাংলাদেশ মোতায়েন করা হয়েছে।",
+        "lead_en": "A total of 110 Border Guard Bangladesh platoons have been deployed in Dhaka and eight districts to maintain law and order.",
         "bullets_bn": [
-          "১১ ডিসেম্বর সকাল ১০টা থেকে দুপুর ১২টা পর্যন্ত ঢাকার ২৫টি কেন্দ্রে একযোগে পরীক্ষা নেওয়া হচ্ছে।",
-          "পরীক্ষার্থীদের সকাল সাড়ে ৯টার মধ্যে কেন্দ্রে প্রবেশ করতে হবে এবং নির্ধারিত সময়ের পর মূল ফটক বন্ধ করে দেওয়া হবে।",
-          "পরীক্ষায় মোট ২০০টি এমসিকিউ প্রশ্ন থাকবে এবং প্রতিটি ভুল উত্তরের জন্য ০.৫ নম্বর কাটা হবে।"
+          "স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশনা অনুযায়ী বিজিবি সদস্যরা জেলা প্রশাসন ও আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে কাজ করছেন।",
+          "গোপালগঞ্জে ৬১ প্লাটুন এবং ঢাকায় ১০ প্লাটুনসহ বিভিন্ন স্থানে বিজিবি মোতায়েন করা হয়েছে।",
+          "বিজিবি সদর দপ্তর প্রযুক্তিভিত্তিক মনিটরিং সেলের মাধ্যমে মাঠপর্যায়ের পরিস্থিতি পর্যবেক্ষণ করছে।"
         ],
         "bullets_en": [
-          "The exam is being held simultaneously at 25 centers in Dhaka from 10 am to 12 pm on 11 December.",
-          "Candidates must enter the centers by 9:30 am, after which the main gates will be closed.",
-          "The exam will consist of 200 MCQ questions, and 0.5 marks will be deducted for each incorrect answer."
+          "Acting on home ministry instructions, BGB personnel are working with district administrations and law enforcement agencies.",
+          "A total of 61 platoons are deployed in Gopalganj and 10 in Dhaka among other locations.",
+          "The BGB headquarters is monitoring ground-level developments through a technology-based monitoring cell."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "স্বাস্থ্য ক্যাডারে ৫ হাজার চিকিৎসক নিয়োগের লক্ষ্যে আয়োজিত এই বিশেষ বিসিএসে আসনবিন্যাসে বিশেষ পদ্ধতি অনুসরণ করা হচ্ছে। পরীক্ষার্থীদের রেজিস্ট্রেশন নম্বরের জোড় ও বিজোড় ক্রম অনুযায়ী কক্ষভিত্তিক দৈবচয়ন পদ্ধতিতে হাজিরা তালিকা প্রস্তুত করা হয়েছে। পরীক্ষার কেন্দ্রে মোবাইল ফোন, ঘড়ি, ক্যালকুলেটর ও ইলেকট্রনিক ডিভাইসসহ বিভিন্ন সামগ্রী বহন সম্পূর্ণ নিষিদ্ধ করা হয়েছে।",
-        "details_en": "A special method is being followed in seat arrangement for this special BCS organized to recruit 5,000 doctors in the health cadre. Attendance lists have been prepared through room-based random sampling according to the odd and even sequence of registration numbers. Carrying mobile phones, watches, calculators, and electronic devices inside the exam center is completely prohibited.",
-        "hook_bn": "সকাল সাড়ে ৯টায় কেন্দ্রের ফটক বন্ধ",
+        "impact_bn": "সাধারণ মানুষের নিরবচ্ছিন্ন চলাচল ও দৈনন্দিন কার্যক্রম নিশ্চিত করতে এই ব্যবস্থা নেওয়া হয়েছে।",
+        "impact_en": "Measures are taken to ensure uninterrupted public movement and daily activities.",
+        "details_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশনা অনুযায়ী বিজিবি সদস্যরা গুরুত্বপূর্ণ স্থাপনা, শিল্পাঞ্চল এবং অন্যান্য গুরুত্বপূর্ণ স্থানে নিরাপত্তা ও নজরদারি জোরদার করেছেন। পাশাপাশি আরও তিন প্লাটুন বিজিবি সদস্য প্রস্তুত রাখা হয়েছে।",
+        "details_en": "Acting on instructions from the Ministry of Home Affairs, BGB personnel are strengthening security at key installations and industrial zones, while another three platoons remain on standby.",
+        "hook_bn": "ঢাকাসহ নয় জেলায় বিজিবি মোতায়েন",
         "kicker_bn": "সতর্কতা",
         "share_value": true,
-        "question_bn": "বিসিএস পরীক্ষার এই কড়া নিয়মগুলো নিয়ে আপনার মতামত কী?"
+        "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 7.0,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T05:02:50.312688+00:00"
-      }
-    },
-    {
-      "story_id": "89e98ebb-bd3f-5471-8cc0-a7e42125ebd9",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#CycloneKaani",
-        "#Maldives",
-        "#MohamedMuizzu",
-        "#SriLanka"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-11T04:17:38+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.8976,
-      "sources": [
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "snippet": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ঘূর্ণিঝড় কানির আঘাতে মালদ্বীপে জাতীয় দুর্যোগ অবস্থা জারি",
-        "title_en": "Cyclone Kaani lashes Maldives as national disaster declared",
-        "summary_bn": "শ্রীলঙ্কায় বন্যা সৃষ্টির পর মালদ্বীপে আঘাত হেনেছে ঘূর্ণিঝড় কানি, ফলে দেশটিতে জাতীয় দুর্যোগ অবস্থা ঘোষণা করা হয়েছে।",
-        "summary_en": "A cyclone has hit the Maldives, as the island nation declared a state of national disaster.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T04:17:38+00:00",
-        "lead_bn": "শ্রীলঙ্কায় বন্যা সৃষ্টির পর মালদ্বীপে আঘাত হেনেছে ঘূর্ণিঝড় কানি, ফলে দেশটিতে জাতীয় দুর্যোগ অবস্থা ঘোষণা করা হয়েছে।",
-        "lead_en": "A cyclone has hit the Maldives, as the island nation declared a state of national disaster.",
-        "bullets_bn": [
-          "রাজধানী মালোর দক্ষিণে আঘাত হানা ঝড়ে ৬৫ থেকে ৭৫ মাইল পর্যন্ত স্থায়ী বাতাস এবং ৮০ মাইল বেগে দমকা হাওয়া বইছে।",
-          "মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জু জীবন ও সম্পত্তির ওপর উল্লেখযোগ্য ঝুঁকির বিষয়ে সতর্ক করেছেন।",
-          "মানুষকে ঘরের ভেতরে থাকার পরামর্শ দেওয়া হয়েছে এবং চার হাজার মানুষকে অস্থায়ী আশ্রয়ে সরিয়ে নেওয়া হয়েছে।"
-        ],
-        "bullets_en": [
-          "The cyclone made landfall south of Male carrying maximum sustained winds of 65-75mph with 80mph gusts.",
-          "Maldivian President Mohamed Muizzu warned of significant risks to life and property as the disaster was declared.",
-          "People were advised to stay indoors while 4,000 others were moved to temporary shelters."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এর মাত্র কয়েক দিন আগে কানি শ্রীলঙ্কায় মুষলধারে বৃষ্টি নিয়ে আসে, যার ফলে বন্যা ও ভূমিধসের কারণে শত শত মানুষকে সরিয়ে নিতে বাধ্য হয় কর্তৃপক্ষ। এটি ভারত মহাসাগরের ওপর দিয়ে বয়ে যাওয়া দুটি ঘূর্ণিঝড়ের একটি, যা আবহাওয়াবিদ ও ঝড় পর্যবেক্ষকদের আকৃষ্ট করেছে। কানি ও ঘূর্ণিঝড় বার্ট্রান্ড বিষুবরেখার বিপরীত দিকে অবস্থান করছে।",
-        "details_en": "Just days earlier, Kaani brought torrential rains to Sri Lanka, unleashing floods and landslides that forced hundreds to evacuate. It is one of two cyclones currently swirling over the Indian Ocean, a rare occurence that has fascinated meteorologists and storm watchers. Kaani and Cyclone Bertrand are located on opposite sides of the equator.",
-        "hook_bn": "মালদ্বীপে ঘূর্ণিঝড় কানির আঘাত, জাতীয় দুর্যোগ অবস্থা",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T05:02:50.312688+00:00"
-      }
-    },
-    {
-      "story_id": "f6e72643-de44-5e78-9297-b7e2468cb7b3",
-      "primary_category": "tech_innovation",
-      "interest_categories": [
-        "tech_innovation"
-      ],
-      "region": "international",
-      "tags": [
-        "#Anthropic",
-        "#Technology",
-        "#Innovation"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261119__D8394NG__v7__MidRes__TopshotUsEconomyMarketsTechnologyAiAnthropic-1-1796954098_3b6372-1796954269.jpg?resize=1200%2C630&quality=80",
-      "image_caption": null,
-      "published_at": "2026-12-11T04:18:58+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3978,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
-          "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-          "snippet": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "কৃত্রিম বুদ্ধিমত্তার মারাত্মক ঝুঁকি বেড়েছে বলে জানিয়েছে অ্যানথ্রপিক।",
-        "title_en": "Anthropic says catastrophic AI risks have grown since last assessment.",
-        "summary_bn": "কৃত্রিম বুদ্ধিমত্তা প্রতিষ্ঠান অ্যানথ্রপিক অপ্রকাশিত মডেলের অগ্রগতির ওপর ভিত্তি করে কৃত্রিম বুদ্ধিমত্তার মারাত্মক ঝুঁকির মূল্যায়ন বাড়িয়েছে।",
-        "summary_en": "AI creator Anthropic has raised its assessment of catastrophic risks posed by AI based on advances in unreleased models.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T04:18:58+00:00",
-        "lead_bn": "কৃত্রিম বুদ্ধিমত্তা প্রতিষ্ঠান অ্যানথ্রপিক অপ্রকাশিত মডেলের অগ্রগতির ওপর ভিত্তি করে কৃত্রিম বুদ্ধিমত্তার মারাত্মক ঝুঁকির মূল্যায়ন বাড়িয়েছে।",
-        "lead_en": "AI creator Anthropic has raised its assessment of catastrophic risks posed by AI based on advances in unreleased models.",
-        "bullets_bn": [
-          "মিসঅ্যালাইনমেন্টের হুমকি কম থেকে কম হিসেবে মূল্যায়ন করা হয়েছে।",
-          "অটোমেটেড এআই গবেষণা ও উন্নয়নের ঝুঁকি অনিশ্চিত বলে জানানো হয়েছে।",
-          "পরবর্তী মডেলের প্রশিক্ষণ অন্তত ছয় সপ্তাহ পেছানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "The threat of misalignment is now assessed as low compared to very low.",
-          "The risk from automated AI R&D is assessed as uncertain compared to previously low.",
-          "Training of the next frontier model has been delayed by at least six weeks."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "কৃত্রিম বুদ্ধিমত্তার মারাত্মক ঝুঁকি বাড়ছে",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T05:02:50.312688+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-12-11T06:02:06.872155+00:00"
       }
     }
   ]
