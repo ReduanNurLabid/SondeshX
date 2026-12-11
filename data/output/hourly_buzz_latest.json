@@ -1,436 +1,73 @@
 {
-  "updated_at": "2026-12-11T19:00:56.654881",
-  "total_stories": 6,
+  "updated_at": "2026-12-11T20:00:41.777186",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "52d7888e-1fb8-533b-b7c4-6ecd2d77c325",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2020-09%2F4b635da0-5f71-4f8c-a56a-6af381e441ea%2Fmymensing.png?rect=0%2C69%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-11T18:14:59+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7355,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/1wnpug58fk",
-          "title": "হালুয়াঘাট সীমান্তে আবারও বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত",
-          "snippet": "হালুয়াঘাট সীমান্তে আবারও বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/nation/427329/bsf-shoots-bangladeshi-youth-along-haluaghat",
-          "title": "BSF shoots Bangladeshi youth along Haluaghat border",
-          "snippet": "BSF shoots Bangladeshi youth along Haluaghat border"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত",
-        "title_en": "Bangladeshi youth injured in BSF firing along Haluaghat border",
-        "summary_bn": "ময়মনসিংহের হালুয়াঘাট সীমান্তে গরু আনতে গিয়ে ভারতীয় সীমান্তরক্ষী বাহিনীর গুলিতে মো. নয়ন নামের এক বাংলাদেশি তরুণ আহত হয়েছেন।",
-        "summary_en": "A Bangladeshi youth named Md. Nayan was injured in firing by the Indian Border Security Force while bringing cows across the Haluaghat border in Mymensingh.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T18:14:59+00:00",
-        "lead_bn": "ময়মনসিংহের হালুয়াঘাট সীমান্তে গরু আনতে গিয়ে ভারতীয় সীমান্তরক্ষী বাহিনীর গুলিতে মো. নয়ন নামের এক বাংলাদেশি তরুণ আহত হয়েছেন।",
-        "lead_en": "A Bangladeshi youth named Md. Nayan was injured in firing by the Indian Border Security Force while bringing cows across the Haluaghat border in Mymensingh.",
-        "bullets_bn": [
-          "পুলিশ জানিয়েছে, স্থানীয় লোকজন আহত তরুণকে উদ্ধার করে উন্নত চিকিৎসার জন্য ময়মনসিংহ মেডিকেল কলেজ হাসপাতালে পাঠান এবং তাঁর ঘাড়ে ছররা গুলি লেগেছে।",
-          "হালুয়াঘাট থানার ভারপ্রাপ্ত কর্মকর্তা মো. জালাল উদ্দীন জানিয়েছেন, এ ঘটনায় আইনগত ব্যবস্থা নেওয়ার প্রক্রিয়া চলছে।",
-          "এর আগে ১ ডিসেম্বর একই উপজেলার গাবরাখালী সীমান্তে বিএসএফের গুলিতে হারেজ আলী নামের আরেক বাংলাদেশি যুবক আহত হয়েছিলেন।"
-        ],
-        "bullets_en": [
-          "Police stated that local people rescued the injured youth and sent him to Mymensingh Medical College Hospital for treatment, noting he sustained pellet injuries on his neck.",
-          "Haluaghat police station officer-in-charge Md. Jalal Uddin stated that a process is underway to take legal action regarding the incident.",
-          "Earlier on December 1, another Bangladeshi youth named Harez Ali was injured in BSF firing along the Gabrakhali border of the same upazila."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশের ভাষ্য অনুযায়ী, আহত তরুণ নয়ন গরু আনতে সীমান্ত এলাকায় গিয়েছিলেন। তবে গরুগুলো তাঁর নিজের নাকি চোরাচালানের কাজে তিনি বাহক হিসেবে গিয়েছিলেন, তা নিশ্চিত হওয়া যায়নি। তাঁর বিরুদ্ধে এ ধরনের কোনো মামলা রয়েছে কি না, তা খতিয়ে দেখা হচ্ছে। বিজিবির ময়মনসিংহ ব্যাটালিয়নের অধিনায়ক এবং সেক্টর কমান্ডারের সঙ্গে যোগাযোগের চেষ্টা করা হলেও তাৎক্ষণিক বক্তব্য জানা যায়নি।",
-        "details_en": "According to police, the injured youth Nayan went to the border area to bring cows. However, it could not be confirmed whether the cows belonged to him or if he went as a carrier for smuggling, and authorities are checking if any such cases exist against him. Attempts to contact the commander of the BGB Mymensingh Battalion and the sector commander for comments were unsuccessful.",
-        "hook_bn": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T19:02:23.745383+00:00"
-      }
-    },
-    {
-      "story_id": "22a5314a-13fd-5bc8-ba68-b946ad3d822f",
+      "story_id": "f520153f-f4c0-516f-bca8-5e12f8abea02",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#Pirojpur",
+        "#Bhandaria",
+        "#HabibaAkter"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-11%2Ful0j0eu6%2FUntitled-1.png?rect=0%2C0%2C830%2C436&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-05/Pirojpur%20Map.jpg",
       "image_caption": null,
-      "published_at": "2026-12-11T18:06:29+00:00",
+      "published_at": "2026-12-11T17:42:19+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6143,
+      "importance_score": 6.0,
+      "rank_score": 3.1496,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/mjrzn91kh1",
-          "title": "নোয়াখালীতে যুবলীগ নেতার জামিননামায় সই, বিএনপি নেতাকে দলীয় পদ থেকে অব্যাহতি",
-          "snippet": "নোয়াখালীতে যুবলীগ নেতার জামিননামায় সই, বিএনপি নেতাকে দলীয় পদ থেকে অব্যাহতি"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825825/%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%A6%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%A4%E0%A6%BF",
-          "title": "যুবলীগ নেতার জামিনদার হওয়ায় বিএনপি নেতাকে অব্যাহতি",
-          "snippet": "যুবলীগ নেতার জামিনদার হওয়ায় বিএনপি নেতাকে অব্যাহতি"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/missing-six-year-old-found-murdered-betel-nut-grove-near-her-pirojpur-home-4358481",
+          "title": "Missing six-year-old found murdered in betel nut grove near her Pirojpur home",
+          "snippet": "Missing six-year-old found murdered in betel nut grove near her Pirojpur home"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুবলীগ নেতার জামিননামায় সই করায় বিএনপি নেতাকে অব্যাহতি দেওয়া হয়েছে।",
-        "title_en": "BNP leader relieved from party post for signing Jubo League leader's bail bond.",
-        "summary_bn": "কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আতিক উল্লাহর জামিননামায় সই করায় নোয়াখালী জেলা বিএনপির জ্যেষ্ঠ যুগ্ম আহ্বায়ক এ বি এম জাকারিয়াকে দলীয় পদ থেকে অব্যাহতি দেওয়া হয়েছে।",
-        "summary_en": "ABM Zakaria, senior joint convener of Noakhali district BNP, was relieved from his party post for signing the bail bond of banned Jubo League leader Atiq Ullah.",
+        "title_bn": "পিরোজপুরের ভাণ্ডারিয়ায় সুপারি বাগান থেকে ছয় বছরের শিশুর গলাকাটা লাশ উদ্ধার",
+        "title_en": "Six-year-old girl found murdered in betel nut grove in Pirojpur",
+        "summary_bn": "পিরোজপুরের ভাণ্ডারিয়া উপজেলায় নিখোঁজ হওয়ার কয়েক ঘণ্টা পর একটি সুপারি বাগান থেকে ছয় বছরের এক শিশুর গলাকাটা লাশ উদ্ধার করেছে পুলিশ।",
+        "summary_en": "Police recovered the throat-slit body of a six-year-old girl from a betel nut grove in Pirojpur's Bhandaria upazila hours after she went missing.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-11T18:06:29+00:00",
-        "lead_bn": "কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আতিক উল্লাহর জামিননামায় সই করায় নোয়াখালী জেলা বিএনপির জ্যেষ্ঠ যুগ্ম আহ্বায়ক এ বি এম জাকারিয়াকে দলীয় পদ থেকে অব্যাহতি দেওয়া হয়েছে।",
-        "lead_en": "ABM Zakaria, senior joint convener of Noakhali district BNP, was relieved from his party post for signing the bail bond of banned Jubo League leader Atiq Ullah.",
+        "published_at": "2026-12-11T17:42:19+00:00",
+        "lead_bn": "পিরোজপুরের ভাণ্ডারিয়া উপজেলায় নিখোঁজ হওয়ার কয়েক ঘণ্টা পর একটি সুপারি বাগান থেকে ছয় বছরের এক শিশুর গলাকাটা লাশ উদ্ধার করেছে পুলিশ।",
+        "lead_en": "Police recovered the throat-slit body of a six-year-old girl from a betel nut grove in Pirojpur's Bhandaria upazila hours after she went missing.",
         "bullets_bn": [
-          "কেন্দ্রীয় বিএনপির সহদপ্তর সম্পাদক মুহাম্মদ মনির হোসেন স্বাক্ষরিত বিজ্ঞপ্তিতে দলীয় শৃঙ্খলা পরিপন্থী কর্মকাণ্ডের অভিযোগ আনা হয়।",
-          "আইনজীবী এ বি এম জাকারিয়া জেলা আইনজীবী সমিতির বর্তমান সভাপতি ও জ্যেষ্ঠ আইনজীবী।",
-          "অব্যাহতিপ্রাপ্ত নেতার সঙ্গে যোগাযোগ রাখলে সাংগঠনিক ব্যবস্থা নেওয়ার সতর্কবার্তা দেওয়া হয়েছে।"
+          "নিহত Habiba Akter স্থানীয় একটি মাদ্রাসার প্রথম শ্রেণির ছাত্রী ছিল এবং তার বাবা একজন জেলে।",
+          "সকালে নাস্তা করে খেলার জন্য বাড়ি থেকে বের হওয়ার পর দুপুর থেকে শিশুটিকে খুঁজে পাওয়া যাচ্ছিল না।",
+          "সন্ধ্যায় বাড়ির কাছের একটি বাগান থেকে তার রক্তমাখা লাশ উদ্ধার করেন তার চাচা ও প্রতিবেশীরা।"
         ],
         "bullets_en": [
-          "A notice signed by central BNP assistant office secretary Muhammad Monir Hossain cited charges of anti-party activities.",
-          "Lawyer ABM Zakaria is the current president and a senior advocate of the district bar association.",
-          "The party warned that organizational action will be taken against anyone who maintains contact with the relieved leader."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সুবর্ণচর উপজেলা যুবলীগের জ্যেষ্ঠ যুগ্ম আহ্বায়ক আতিক উল্লাহ উচ্চ আদালত থেকে আগাম জামিন নেওয়ার পর নোয়াখালীর আদালতে জামিননামা জমা দেওয়া হয়। ওই জামিননামায় জামিনদার হিসেবে সই করেন বিএনপি নেতা এ বি এম জাকারিয়া। জাকারিয়া ও আতিক দুজনই জেলার সুবর্ণচর উপজেলার বাসিন্দা। জাকারিয়া দাবি করেন, চেম্বারে সই করার সময় তিনি আতিকের বিষয়টি জানতেন না।",
-        "details_en": "After Atiq Ullah, senior joint convener of Subornochar upazila Jubo League, obtained anticipatory bail from the high court, the bail bond was submitted to a Noakhali court. BNP leader ABM Zakaria signed as the guarantor. Both Zakaria and Atiq are residents of Subornochar upazila. Zakaria claimed he did not know Atiq's identity when signing in his chamber.",
-        "hook_bn": "যুবলীগ নেতার জামিননামায় সই করায় বিএনপি নেতা অব্যাহতি",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T19:02:23.745383+00:00"
-      }
-    },
-    {
-      "story_id": "2c9dcf4c-2e98-56c6-94d7-2d465b0aa358",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#DonaldTrump",
-        "#VladimirPutin",
-        "#Ukraine"
-      ],
-      "image_url": "https://static.dw.com/image/80136795_6.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-11T18:14:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0365,
-      "sources": [
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf",
-          "title": "Trump says Putin agreed to two short ceasefires with Ukraine",
-          "snippet": "Trump says Putin agreed to two short ceasefires with Ukraine"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইউক্রেনের সঙ্গে দুটি সংক্ষিপ্ত যুদ্ধবিরতিতে পুতিন সম্মত হয়েছেন বলে জানিয়েছেন ট্রাম্প",
-        "title_en": "Trump says Putin agreed to two short ceasefires with Ukraine",
-        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিন ইউক্রেনের সঙ্গে দুটি ছুটির দিনের যুদ্ধবিরতিতে সম্মত হয়েছেন।",
-        "summary_en": "President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires in Ukraine.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T18:14:00+00:00",
-        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিন ইউক্রেনের সঙ্গে দুটি ছুটির দিনের যুদ্ধবিরতিতে সম্মত হয়েছেন।",
-        "lead_en": "President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires in Ukraine.",
-        "bullets_bn": [
-          "ট্রাম্পের ভাষ্য অনুযায়ী, পুতিন ৩১ ডিসেম্বর থেকে ২ জানুয়ারি এবং ৬ জানুয়ারি থেকে ৮ জানুয়ারি পর্যন্ত লড়াই স্থগিত করতে সম্মত হয়েছেন।",
-          "ট্রাম্প একটি সামাজিক যোগাযোগ মাধ্যম পোস্টে লিখেছেন, দুই পক্ষ ২৪ ডিসেম্বর থেকে ২৬ ডিসেম্বর পর্যন্ত লড়াই বন্ধের বিষয়টিও বিবেচনা করছে।",
-          "ট্রাম্প জানিয়েছেন, আবুধাবিতে আলোচনার সময় সম্মত হওয়া বন্দি বিনিময় চূড়ান্ত করেছেন দুই নেতা।"
-        ],
-        "bullets_en": [
-          "Trump said Putin agreed to pause fighting from December 31 to January 2 and from January 6 to January 8.",
-          "Both sides were also weighing a possible halt to the fighting from December 24 to December 26, Trump wrote in a social media post.",
-          "The leaders also finalized a prisoner exchange that had been agreed upon during negotiations in Abu Dhabi, Trump said."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "কিইভে একটি গাড়ি বোমা বিস্ফোরণে একজন সাজাপ্রাপ্ত ইউক্রেনীয় কমান্ডারসহ চারজন নিহত হওয়ার খবর পাওয়া গেছে। অ্যাসোসিয়েটেড প্রেসের একটি সূত্রের তথ্য অনুযায়ী, নিহতদের মধ্যে ব্রিগেডিয়ার জেনারেল সেরহি সিরচেঙ্কো রয়েছেন। এছাড়া নিহতদের মধ্যে আরও দুজন সামরিক বাহিনীর সদস্য এবং চতুর্থ জন ইউক্রেনীয় ন্যাশনাল গার্ডের একজন প্রাক্তন সদস্য ছিলেন।",
-        "details_en": "A car bomb blast in Kyiv killed a decorated Ukrainian commander and three others on Friday. Brigadier General Serhii Sirchenko was among those killed, the Associated Press reported citing a source who spoke on condition of anonymity. Two others killed were also in the military and the fourth victim was a former Ukrainian National Guard member.",
-        "hook_bn": "যুদ্ধবিরতিতে সম্মত হয়েছেন পুতিন",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T19:02:23.745383+00:00"
-      }
-    },
-    {
-      "story_id": "eabccd06-eeb7-5941-b23b-8782d08b81d6",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "climate_environment",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Economy",
-        "#Finance"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1624771002998-4aadfd43e7c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z2xvYmFsJTIwZnVlbCUyMG9pbCUyMHByaWNlcyUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTcwMTU3MTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-11T17:36:05+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3161,
-      "sources": [
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825819/%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%9C%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A4%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE",
-          "title": "আরও কমলো জ্বালানি তেলের দাম",
-          "snippet": "আরও কমলো জ্বালানি তেলের দাম"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বিশ্ববাজারে আরও কমেছে জ্বালানি তেলের দাম",
-        "title_en": "Global fuel oil prices drop further",
-        "summary_bn": "আন্তর্জাতিক বাজারে অপরিশোধিত জ্বালানি তেলের দাম আরও কমেছে বলে রয়টার্সের প্রতিবেদনে জানানো হয়েছে।",
-        "summary_en": "Crude oil prices have fallen further in the international market, according to a Reuters report.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "climate_environment",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T17:36:05+00:00",
-        "lead_bn": "আন্তর্জাতিক বাজারে অপরিশোধিত জ্বালানি তেলের দাম আরও কমেছে বলে রয়টার্সের প্রতিবেদনে জানানো হয়েছে।",
-        "lead_en": "Crude oil prices have fallen further in the international market, according to a Reuters report.",
-        "bullets_bn": [
-          "ব্রেন্ট ক্রুড তেলের দাম ব্যারেলপ্রতি ১ দশমিক ১৬ ডলার কমে ৮৯ দশমিক ০২ ডলারে নেমে এসেছে।",
-          "দাম ১ দশমিক ২৯ শতাংশ কমেছে বলে রয়টার্সের প্রতিবেদনে জানানো হয়েছে।",
-          "বাংলাদেশ সময় সকাল ৭টা ২৯ মিনিটে এ দরপতন দেখা যায়।"
-        ],
-        "bullets_en": [
-          "Brent crude oil price decreased by 1.16 dollars per barrel to 89.02 dollars.",
-          "The price fell by 1.29 percent, according to the Reuters report.",
-          "This price drop was observed at 7:29 AM Bangladesh time."
+          "The victim, Habiba Akter, was a class 1 student at a local madrasa and her father was a fisherman.",
+          "She went missing after going out to play in the morning following breakfast with her mother.",
+          "Her uncle and neighbours found her bloodstained body in a grove near her home in the evening."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "৮৯ দশমিক ০২ ডলারে নেমেছে ব্রেন্ট ক্রুড",
-        "kicker_bn": "দাম কমছে",
-        "share_value": true,
+        "hook_bn": "সুপারি বাগান থেকে শিশুর গলাকাটা লাশ উদ্ধার",
+        "kicker_bn": null,
+        "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-11T19:02:23.745383+00:00"
-      }
-    },
-    {
-      "story_id": "cda31e14-a08b-5b7e-b41c-391a6a11c749",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#EuropeanUnion",
-        "#SimonHarris",
-        "#TobaccoTax"
-      ],
-      "image_url": "https://static.dw.com/image/68866100_6.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-11T18:15:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3908,
-      "sources": [
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf",
-          "title": "EU to raise minimum tobacco tax, extend levies to vapes",
-          "snippet": "EU to raise minimum tobacco tax, extend levies to vapes"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইউরোপীয় ইউনিয়ন সিগারেটের সর্বনিম্ন কর বাড়ানোর সিদ্ধান্ত নিয়েছে",
-        "title_en": "European Union agrees to raise minimum cigarette tax",
-        "summary_bn": "ইউরোপীয় ইউনিয়নের অর্থমন্ত্রীর সিগ্রেটের সর্বনিম্ন কর বাড়ানোর এবং ভ্যাপসহ নতুন তামাকজাত পণ্যে শুল্ক আরোপের সিদ্ধান্ত নিয়েছেন।",
-        "summary_en": "European Union finance ministers agreed to raise the bloc's minimum tax on cigarettes and extend excise duties to vapes.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T18:15:00+00:00",
-        "lead_bn": "ইউরোপীয় ইউনিয়নের অর্থমন্ত্রীর সিগ্রেটের সর্বনিম্ন কর বাড়ানোর এবং ভ্যাপসহ নতুন তামাকজাত পণ্যে শুল্ক আরোপের সিদ্ধান্ত নিয়েছেন।",
-        "lead_en": "European Union finance ministers agreed to raise the bloc's minimum tax on cigarettes and extend excise duties to vapes.",
-        "bullets_bn": [
-          "সিগারেটের সর্বনিম্ন শুল্ক প্রতি ১,০০০ সিগারেটে ৯০ ইউরো থেকে বাড়িয়ে ২০৩২ সালের মধ্যে ২০০ ইউরো করা হবে।",
-          "আয়ারল্যান্ডের অর্থমন্ত্রী সাইমন হ্যারিস জানিয়েছেন যে এই চুক্তির মূল উদ্দেশ্য নাগরিকদের স্বাস্থ্য রক্ষা করা।",
-          "ই-সিগারেটের তরল, নিকোটিন পাউচ এবং হিটেড তামাক নতুন কর কাঠামোর আওতায় আনা হবে।"
-        ],
-        "bullets_en": [
-          "The minimum duty on cigarettes will increase from 90 euros to 200 euros per 1,000 cigarettes by 2032.",
-          "Irish Finance Minister Simon Harris stated that the core objective is to protect citizens' health.",
-          "E-cigarette liquids, nicotine pouches and heated tobacco will be brought under the new tax framework."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ইউরোপীয় কমিশনের তথ্য অনুযায়ী, তামাকের কারণে প্রতি বছর আনুমানিক ৫৩৫,০০০ মানুষের মৃত্যু হয়। ব্লকের বিস্তৃত ক্যান্সার প্রতিরোধ কৌশলের অংশ হিসেবে জুলাই ২০২৫ সালে এই নিয়মগুলোর সংস্কার প্রস্তাব করা হয়েছিল।",
-        "details_en": "Tobacco accounts for an estimated 535,000 deaths each year, according to the European Commission. The overhaul of the rules was proposed in July 2025 as part of an action plan to support the bloc's wider cancer prevention strategy.",
-        "hook_bn": "তামাকমুক্ত প্রজন্মের দিকে এগোতে চায় ইউরোপ",
-        "kicker_bn": "নতুন নীতি",
-        "share_value": false,
-        "question_bn": "নতুন তামাক শুল্ক কি ধূমপান কমাতে সাহায্য করবে?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T19:02:23.745383+00:00"
-      }
-    },
-    {
-      "story_id": "fb0af14e-035c-53e2-97f3-42d816359872",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "economy_business",
-        "society_education"
-      ],
-      "region": "international",
-      "tags": [
-        "#UttarPradesh",
-        "#India",
-        "#Police"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/05/10/arrest-tbs.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-11T18:10:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3793,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/south-asia/5-arrested-indias-over-alleged-conversion-racket-targeting-dalit-families-1630366",
-          "title": "5 arrested in India's UP over alleged conversion racket targeting Dalit families",
-          "snippet": "5 arrested in India's UP over alleged conversion racket targeting Dalit families"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারতের উত্তরপ্রদেশে দলিত পরিবারকে ধর্মান্তরিত করার অভিযোগে ৫ জন গ্রেপ্তার",
-        "title_en": "Five arrested in India's UP over alleged conversion racket targeting Dalit families",
-        "summary_bn": "ভারতের উত্তরপ্রদেশে দলিত পরিবারগুলোকে লক্ষ্য করে আন্তঃরাজ্য ধর্মান্তর চক্রের সঙ্গে জড়িত থাকার অভিযোগে দুই দম্পতিসহ পাঁচজনকে গ্রেপ্তার করা হয়েছে।",
-        "summary_en": "Five people, including two couples, have been arrested in India's Uttar Pradesh for their alleged involvement in an interstate religious conversion racket.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "economy_business",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-11T18:10:00+00:00",
-        "lead_bn": "ভারতের উত্তরপ্রদেশে দলিত পরিবারগুলোকে লক্ষ্য করে আন্তঃরাজ্য ধর্মান্তর চক্রের সঙ্গে জড়িত থাকার অভিযোগে দুই দম্পতিসহ পাঁচজনকে গ্রেপ্তার করা হয়েছে।",
-        "lead_en": "Five people, including two couples, have been arrested in India's Uttar Pradesh for their alleged involvement in an interstate religious conversion racket.",
-        "bullets_bn": [
-          "১১ ডিসেম্বর কোতোয়ালি নগর পুলিশ গোপন সংবাদের ভিত্তিতে এই অভিযান পরিচালনা করে।",
-          "পুলিশ খ্রিস্টান ধর্মীয় বই, ডায়েরি, নয়টি মোবাইল ফোন এবং একটি মোটরসাইকেল জব্দ করেছে।",
-          "অভিযুক্তরা মহারাষ্ট্র, দিল্লি, ঝাড়খণ্ড এবং উত্তরপ্রদেশের বাসিন্দা বলে পুলিশ জানিয়েছে।"
-        ],
-        "bullets_en": [
-          "Kotwali Nagar police made the arrests on 11 December following a tip-off.",
-          "Police seized Christian religious books, diaries, nine mobile phones and a motorcycle.",
-          "The accused hail from Maharashtra, Delhi, Jharkhand and Uttar Pradesh, police said."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশের ভাষ্যমতে, অভিযুক্তরা মহারাষ্ট্র, দিল্লি, ঝাড়খণ্ড, কর্ণাটক এবং উত্তরপ্রদেশে জেহোভাস উইটনেস অব ইন্ডিয়া এবং দ্য ওয়াচ টাওয়ার বাইবেল অ্যান্ড ট্র্যাক সোসাইটি অব ইন্ডিয়ার ব্যানারে কার্যক্রম চালাতো। তারা প্রতাপগড় এবং কৌশাম্বীর গ্রামীণ এলাকায় অর্থনৈতিকভাবে পিছিয়ে থাকা তপশিলি জাতিভুক্ত পরিবারগুলোকে লক্ষ্যবস্তু করত এবং পূর্বে খ্রিস্টধর্মোন্তরিত ব্যক্তিদের ব্যবহার করে পরিবারের আস্থা অর্জন করত।",
-        "details_en": "According to police, the group operated across several states under the banners of Jehovah's Witnesses of India and The Watch Tower Bible and Tract Society of India. They identified economically disadvantaged Scheduled Caste families in rural areas and used previously converted individuals to gain their trust.",
-        "hook_bn": "উত্তরপ্রদেশে ধর্মান্তর চক্রের অভিযোগে গ্রেপ্তার পাঁচ",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-11T19:02:23.745383+00:00"
+        "checked_at": "2026-12-11T20:01:45.444825+00:00"
       }
     }
   ]
