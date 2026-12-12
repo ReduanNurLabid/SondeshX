@@ -1,74 +1,154 @@
 {
-  "updated_at": "2026-12-12T02:00:48.708109",
-  "total_stories": 1,
+  "updated_at": "2026-12-12T03:00:48.364661",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "9f6a03ac-0daf-5443-9e09-697f63ccaa16",
-      "primary_category": "economy_business",
+      "story_id": "978ed16f-4353-50f1-bd8e-d7825578d8c8",
+      "primary_category": "society_education",
       "interest_categories": [
-        "economy_business",
         "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://images.unsplash.com/photo-1758691463084-17ed846d4a50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGF0aWVudHMlMjBmYWNlJTIwaGFyZHNoaXBzJTIwZHVlJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5NzA0MDg4Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2023-03%2F4c3b53ed-ec9c-4bec-9df9-753a9ad9fe42%2F2.jpeg?rect=0%2C0%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-12T00:00:00+00:00",
+      "published_at": "2026-12-12T02:22:33+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.3598,
+      "importance_score": 7.25,
+      "rank_score": 5.0642,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825826/%E0%A6%B9%E0%A6%A0%E0%A6%BE%E0%A7%8E-%E0%A6%93%E0%A6%B7%E0%A7%81%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%C2%A0%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%80",
-          "title": "হঠাৎ ওষুধের মূল্য বৃদ্ধি, বিপাকে রোগী",
-          "snippet": "হঠাৎ ওষুধের মূল্য বৃদ্ধি, বিপাকে রোগী"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/chakri/chakri-news/64v1m0syip",
+          "title": "৩৬ হাজার শিক্ষকের পদোন্নতির পর ৫০ হাজার সহকারী শিক্ষক নিয়োগের উদ্যোগ",
+          "snippet": "৩৬ হাজার শিক্ষকের পদোন্নতির পর ৫০ হাজার সহকারী শিক্ষক নিয়োগের উদ্যোগ"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1189353",
+          "title": "সহকারী উপজেলা যুব উন্নয়ন কর্মকর্তা নিয়োগের চূড়ান্ত ফল প্রকাশ",
+          "snippet": "সহকারী উপজেলা যুব উন্নয়ন কর্মকর্তা নিয়োগের চূড়ান্ত ফল প্রকাশ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জীবন রক্ষাকারী ওষুধের দাম হঠাৎ বৃদ্ধিতে রোগীরা বিপাকে পড়েছেন",
-        "title_en": "Patients face hardships due to sudden price hike of life-saving drugs",
-        "summary_bn": "জীবন রক্ষাকারী ওষুধের দাম হঠাৎ বৃদ্ধি পাওয়ায় রোগীরা বিপাকে পড়েছেন এবং ক্রেতা-বিক্রেতাদের মধ্যে বচসা হচ্ছে।",
-        "summary_en": "Patients are facing hardships and buyers and sellers are arguing due to a sudden price hike of life-saving medicines.",
+        "title_bn": "সরকারি প্রাথমিক বিদ্যালয়ে প্রধান শিক্ষক পদে পদোন্নতির কাজ চলছে",
+        "title_en": "Promotion activities for head teacher posts in government primary schools are underway",
+        "summary_bn": "প্রাথমিক শিক্ষা অধিদপ্তর সারা দেশে একযোগে জ্যেষ্ঠতার তালিকা হালনাগাদ ও যাচাই-বাছাইয়ের কাজ পরিচালনা করছে।",
+        "summary_en": "The Directorate of Primary Education is conducting the simultaneous updating and verification of the seniority list across the country.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-12T02:22:33+00:00",
+        "lead_bn": "প্রাথমিক শিক্ষা অধিদপ্তর সারা দেশে একযোগে জ্যেষ্ঠতার তালিকা হালনাগাদ ও যাচাই-বাছাইয়ের কাজ পরিচালনা করছে।",
+        "lead_en": "The Directorate of Primary Education is conducting the simultaneous updating and verification of the seniority list across the country.",
+        "bullets_bn": [
+          "প্রাথমিক শিক্ষা অধিদপ্তরের নতুন মহাপরিচালক মো. আনোয়ারুল ইসলাম জানিয়েছেন পদোন্নতির কাজে অহেতুক সময়ক্ষেপণের সুযোগ নেই।",
+          "দেশে মোট ৬৫ হাজার ৫৬৯টি সরকারি প্রাথমিক বিদ্যালয়ের মধ্যে প্রধান শিক্ষকের ৩৬ হাজার ৭৩৯টি পদ শূন্য রয়েছে।",
+          "শূন্য পদের মধ্যে সরাসরি নিয়োগের জন্য ২৭৬টি এবং পদোন্নতির জন্য ৩৬ হাজার ৪৩২টি পদ খালি রয়েছে।"
+        ],
+        "bullets_en": [
+          "Director General of the Directorate of Primary Education Md. Anarul Islam stated there is no scope for unnecessary delay in promotions.",
+          "Out of a total of 65,569 government primary schools in the country, 36,739 head teacher posts are vacant.",
+          "Among the vacant posts, 276 are for direct recruitment and 36,432 are for promotion."
+        ],
+        "impact_bn": "দীর্ঘদিন ধরে স্থায়ী প্রধান শিক্ষক না থাকায় ভারপ্রাপ্ত দায়িত্ব পালনকারী জ্যেষ্ঠ সহকারী শিক্ষকদের নিয়মিত শ্রেণিকক্ষে পাঠদান ব্যাহত হচ্ছে এবং প্রান্তিক শিক্ষার্থীদের শিখনদক্ষতায় প্রভাব পড়ছে।",
+        "impact_en": "Due to the long-term absence of permanent head teachers, senior assistant teachers performing acting duties face disrupted regular classroom teaching, impacting the learning skills of marginalized students.",
+        "details_bn": "দীর্ঘদিনের আইনি জট খোলার পর সরকারি প্রাথমিক বিদ্যালয়গুলোয় প্রধান শিক্ষক পদে পদোন্নতির কার্যক্রমে গতি এসেছে। বর্তমানে দেশে প্রধান শিক্ষকের অনুমোদিত পদের বিপরীতে অর্ধেকের বেশি পদে কেউ কর্মরত নেই। এ ছাড়া সহকারী শিক্ষকের প্রায় ১২ হাজার পদ ফাঁকা রয়েছে।",
+        "details_en": "After resolving long-standing legal complexities, promotion activities for head teacher posts in government primary schools have gained momentum. Currently, more than half of the approved head teacher posts in the country are vacant. Additionally, nearly 12,000 assistant teacher posts remain empty.",
+        "hook_bn": "পদোন্নতির কাজে অহেতুক সময়ক্ষেপণের কোনো সুযোগ নেই",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "আপনার এলাকার সরকারি প্রাথমিক বিদ্যালয়ে কি প্রধান শিক্ষক পদ শূন্য রয়েছে"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-12T03:01:45.392206+00:00"
+      }
+    },
+    {
+      "story_id": "5129b8f0-4fae-5d1c-a2a4-7a680a69f821",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#ChattogramPort",
+        "#ChittagongPortAuthority",
+        "#BangladeshShippingAgentsAssociation"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/07/ctg_port_2_1_0_0.png",
+      "image_caption": null,
+      "published_at": "2026-12-12T01:10:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 4.7226,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/economic-slowdown-cuts-chattogram-port-container-traffic-47-1630416",
+          "title": "Economic slowdown cuts Chattogram Port container traffic by 4.7%",
+          "snippet": "Economic slowdown cuts Chattogram Port container traffic by 4.7%"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/industry/6166atyq64",
+          "title": "এক দশকে দেশের ৩০০ রপ্তানিকারক ব্যবসা থেকে হারিয়ে গেছে",
+          "snippet": "এক দশকে দেশের ৩০০ রপ্তানিকারক ব্যবসা থেকে হারিয়ে গেছে"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "অর্থনৈতিক মন্দায় চট্টগ্রাম বন্দরে কনটেইনার হ্যান্ডলিং কমেছে ৪.৭ শতাংশ",
+        "title_en": "Economic slowdown cuts Chattogram Port container traffic by 4.7%",
+        "summary_bn": "অর্থনৈতিক মন্দা ও আমদানি-রপ্তানি হ্রাসের কারণে চলতি অর্থবছরের প্রথম পাঁচ মাসে চট্টগ্রাম বন্দরে কনটেইনার হ্যান্ডলিং ৪.৭ শতাংশ কমেছে।",
+        "summary_en": "Container handling at Chattogram Port fell 4.7% year-on-year in the first five months of FY27 amid economic slowdown.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business",
-          "society_education"
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-12T00:00:00+00:00",
-        "lead_bn": "জীবন রক্ষাকারী ওষুধের দাম হঠাৎ বৃদ্ধি পাওয়ায় রোগীরা বিপাকে পড়েছেন এবং ক্রেতা-বিক্রেতাদের মধ্যে বচসা হচ্ছে।",
-        "lead_en": "Patients are facing hardships and buyers and sellers are arguing due to a sudden price hike of life-saving medicines.",
+        "published_at": "2026-12-12T01:10:00+00:00",
+        "lead_bn": "অর্থনৈতিক মন্দা ও আমদানি-রপ্তানি হ্রাসের কারণে চলতি অর্থবছরের প্রথম পাঁচ মাসে চট্টগ্রাম বন্দরে কনটেইনার হ্যান্ডলিং ৪.৭ শতাংশ কমেছে।",
+        "lead_en": "Container handling at Chattogram Port fell 4.7% year-on-year in the first five months of FY27 amid economic slowdown.",
         "bullets_bn": [
-          "ওষুধের দাম হঠাৎ বাড়ানোয় রোগীরা ক্ষোভ প্রকাশ করেছেন।",
-          "ক্রেতা-বিক্রেতাদের মধ্যে দাম বৃদ্ধি নিয়ে প্রতিদিনই কোথাও না কোথাও বচসার ঘটনা ঘটছে।",
-          "ইত্তেফাকের প্রতিনিধি দেশের একাধিক বড় ওষুধ বিক্রয়কারী প্রতিষ্ঠানে অবস্থান করে দাম বৃদ্ধি নিয়ে কথা কাটাকাটি পর্যবেক্ষণ করেছেন।"
+          "চট্টগ্রাম বন্দর কর্তৃপক্ষ জানিয়েছে, জুলাই থেকে নভেম্বর সময়ে বন্দরটি ১,৪২৮,৫২৭ টিইউএস হ্যান্ডলিং করেছে।",
+          "বাংলাদেশ শিপিং এজেন্টস অ্যাসোসিয়েশনের সভাপতি ক্যাপ্টেন মো. সালাহ উদ্দিন চৌধুরী জানান, আমদানি-রপ্তানি কনটেইনার চলাচল হ্রাস পাওয়ায় এই পতন ঘটেছে।",
+          "বেসরকারিভাবে পরিচালিত পতেঙ্গা কনটেইনার টার্মিনালে থ্রুপুট ৮০ শতাংশ বৃদ্ধি পেলেও সিপিএ-চালিত সুবিধাগুলোয় তা কমেছে।"
         ],
         "bullets_en": [
-          "Patients have expressed anger over the sudden increase in medicine prices.",
-          "Arguments between buyers and sellers over price hikes are occurring daily somewhere or other.",
-          "An Ittefaq reporter observed altercations over price increases while stationed at multiple large medicine retail establishments in the country."
+          "The port handled 1,428,527 TEUs between July and November, down from 1,499,153 TEUs in FY2025-26, according to CPA data.",
+          "Captain Md Salah Uddin Chowdhury said declining import-export container traffic was the main reason behind the fall.",
+          "While privately operated Patenga Container Terminal recorded an 80% increase, CPA-operated facilities saw a decline of around 10.2%."
         ],
-        "impact_bn": "জীবন রক্ষাকারী ওষুধের দাম হঠাৎ বেড়ে যাওয়ায় সাধারণ রোগীরা বিপাকে পড়েছেন এবং ক্ষোভ প্রকাশ করছেন।",
-        "impact_en": "Ordinary patients are facing hardships and expressing anger due to the sudden increase in prices of life-saving medicines.",
-        "details_bn": "ইত্তেফাকের প্রতিনিধি দেশের একাধিক বড় ওষুধ বিক্রয়কারী প্রতিষ্ঠানে অবস্থান করে ক্রেতা-বিক্রেতাদের মধ্যে দাম বৃদ্ধি নিয়ে কথা কাটাকাটির ঘটনা পর্যবেক্ষণ করেছেন এবং রাজধানীর কলাবাগানে একটি বড় ওষুধ বিক্রয়কারী প্রতিষ্ঠানে এমন পরিস্থিতি দেখা গেছে।",
-        "details_en": "an Ittefaq reporter observed altercations between buyers and sellers over price increases while stationed at multiple large medicine retail establishments in the country, including one in Kalsbagan, Dhaka.",
-        "hook_bn": "হঠাৎ ওষুধের মূল্য বৃদ্ধি, বিপাকে রোগী",
-        "kicker_bn": "দাম বাড়ছে",
-        "share_value": true,
-        "question_bn": "ওষুধের এই দাম বৃদ্ধি আপনার চিকিৎসাসেবায় কেমন প্রভাব ফেলছে?"
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "উচ্চ মূল্যস্ফীতি, দুর্বল ক্রেতা সাধারণের ক্রয়ক্ষমতা, জ্বালানি সংকট, এবং উৎপাদন ও ফ্রেইট খরচ বৃদ্ধির কারণে এই পতন হয়েছে বলে ব্যবসায়ীরা জানিয়েছেন। এছাড়া জিসিবি এবং সিসিটি টার্মিনালে ক্রেন সংকট ও কম বার্থ বরাদ্দের ফলে বড় ধরনের পরিমাণ লোকসান হয়েছে।",
+        "details_en": "Business leaders attributed the decline to high inflation, weaker consumer purchasing power, energy shortages, and rising production and freight costs. Performance varied across terminals, with the General Cargo Berth recording the largest absolute volume loss and CCT affected by ageing cranes.",
+        "hook_bn": "চট্টগ্রাম বন্দরে কনটেইনার হ্যান্ডলিং কমেছে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "কনটেইনার হ্যান্ডলিং কমে যাওয়ার এই প্রভাব কি আপনার ব্যবসায়িক খরচে পড়ছে?"
       },
       "desk_importance": 7.0,
-      "outlet_count": 1,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 9.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-12T02:02:02.668953+00:00"
+        "checked_at": "2026-12-12T03:01:45.392206+00:00"
       }
     }
   ]
