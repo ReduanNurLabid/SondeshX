@@ -1,84 +1,444 @@
 {
-  "updated_at": "2026-12-12T12:00:47.931150",
-  "total_stories": 1,
+  "updated_at": "2026-12-12T13:00:49.210450",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "8f39951a-d35b-5e5e-bfad-a376daae59b8",
+      "story_id": "feab50c1-de3c-5098-8463-fb73ba729561",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Faridpur",
+        "#Explosion"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk3MDgwNTI2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-12T12:27:22+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.4405,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions",
+          "title": "Child killed, two injured in Faridpur explosions amid helicopter claim",
+          "snippet": "Child killed, two injured in Faridpur explosions amid helicopter claim"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/12-year-old-boy-killed-faridpur-explosion-source-explosive-remains-unclear-1630821",
+          "title": "12-year-old boy killed in Faridpur explosion; source of explosive remains unclear",
+          "snippet": "12-year-old boy killed in Faridpur explosion; source of explosive remains unclear"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/504813",
+          "title": "ফরিদপুরে দেড় কিলোমিটারের মধ্যে ৫ বিস্ফোরণ, স্কুলছাত্র নিহত",
+          "snippet": "ফরিদপুরে দেড় কিলোমিটারের মধ্যে ৫ বিস্ফোরণ, স্কুলছাত্র নিহত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ফরিদপুরে বিস্ফোরণে স্কুলছাত্র নিহত ও দুই জন আহত",
+        "title_en": "Schoolboy killed and two injured in Faridpur explosions",
+        "summary_bn": "ফরিদপুরে বিস্ফোরণে ১২ বছর বয়সী এক স্কুলছাত্র নিহত এবং দুই জন আহত হয়েছে।",
+        "summary_en": "A 12-year-old schoolboy was killed and two people were injured in explosions in Faridpur.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-12T12:27:22+00:00",
+        "lead_bn": "ফরিদপুরে বিস্ফোরণে ১২ বছর বয়সী এক স্কুলছাত্র নিহত এবং দুই জন আহত হয়েছে।",
+        "lead_en": "A 12-year-old schoolboy was killed and two people were injured in explosions in Faridpur.",
+        "bullets_bn": [
+          "দেড় কিলোমিটারের মধ্যে পাঁচটি বিস্ফোরণের ঘটনা ঘটেছে।",
+          "স্থানীয়দের দাবি, বিস্ফোরণের আগে এলাকা দিয়ে একটি নিচু দিয়ে ওড়া হেলিকপ্টার দেখা গেছে।",
+          "কর্তৃপক্ষ হেলিকপ্টার থেকে বস্তু ফেলে দেওয়ার এই দাবি এখনো যাচাই করেনি এবং বিস্ফোরণের উৎস এখনো অজানা।"
+        ],
+        "bullets_en": [
+          "Five explosions occurred within a distance of one and a half kilometres.",
+          "Residents alleged that a low-flying helicopter was seen flying over the area shortly before the explosions.",
+          "Authorities have yet to verify the claim of objects dropped from a helicopter, and the source of the explosive remains unclear."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ফরিদপুরে বিস্ফোরণে নিহত স্কুলছাত্র",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-12T13:02:52.982874+00:00"
+      }
+    },
+    {
+      "story_id": "0895c884-2560-5382-b14d-2d45e27926f6",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Sports",
+        "#BangladeshCricket"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/sdri-20261212184543.jpg?cid=504812",
+      "image_caption": null,
+      "published_at": "2026-12-12T12:41:16+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5288,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/sports/504812",
+          "title": "রোমাঞ্চ ছড়িয়ে শেষ ওভারে শ্রীলঙ্কার কাছে হারল বাংলাদেশ",
+          "snippet": "রোমাঞ্চ ছড়িয়ে শেষ ওভারে শ্রীলঙ্কার কাছে হারল বাংলাদেশ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রোমাঞ্চকর শেষ ওভারে শ্রীলঙ্কার কাছে হেরে এশিয়া কাপ শুরু করল বাংলাদেশ",
+        "title_en": "Bangladesh lost to Sri Lanka in the Asia Cup after a last-over finish",
+        "summary_bn": "দুবাইয়ে এশিয়া কাপের উদ্বোধনী ম্যাচে তিন বল হাতে রেখে শ্রীলঙ্কার কাছে হেরে গেছে বাংলাদেশ অনূর্ধ্ব-১৯ দল।",
+        "summary_en": "Bangladesh lost to Sri Lanka in their opening Asia Cup match in Dubai after Sri Lanka reached the 108-run target with three balls to spare.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-12T12:41:16+00:00",
+        "lead_bn": "দুবাইয়ে এশিয়া কাপের উদ্বোধনী ম্যাচে তিন বল হাতে রেখে শ্রীলঙ্কার কাছে হেরে গেছে বাংলাদেশ অনূর্ধ্ব-১৯ দল।",
+        "lead_en": "Bangladesh lost to Sri Lanka in their opening Asia Cup match in Dubai after Sri Lanka reached the 108-run target with three balls to spare.",
+        "bullets_bn": [
+          "প্রথমে ব্যাট করে বাংলাদেশ ৬ উইকেটে ১০৭ রান তোলে, যেখানে ওপেনার শামিহা সাবা সর্বোচ্চ ২৯ এবং অধিনায়ক সাদিয়া ১৬ রান করেন।",
+          "১০৮ রানের লক্ষ্যে খেলতে নেমে শ্রীলঙ্কা শেষ দুই ওভারে ১৫ রানের সমীকরণ মিলিয়ে সাত উইকেটে ১০৮ রান তুলে জয় পায়।",
+          "হার দিয়ে এশিয়া কাপ শুরু করা বাংলাদেশ বি গ্রুপে তাদের পরবর্তী ম্যাচে ১৪ ডিসেম্বর নেপাল এবং দুই দিন পর সংযুক্ত আরব আমিরাতের মুখোমুখি হবে।"
+        ],
+        "bullets_en": [
+          "Batting first, Bangladesh scored 107 for 6 in 20 overs, led by opener Samiha Saba's 29 runs and captain Sadia's 16.",
+          "Chasing 108, Sri Lanka scored 108 for 7 in the final over, despite needing 15 runs off the last two overs.",
+          "Bangladesh will play their remaining Group B matches against Nepal on 14 December and the United Arab Emirates two days later."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এর আগে পাকিস্তানে অনুষ্ঠিত অনূর্ধ্ব-১৯ ত্রিদেশীয় সিরিজের ফাইনালসহ চারবার শ্রীলঙ্কার কাছে হেরেছিল বাংলাদেশ। এই এশিয়া কাপ ম্যাচে বাংলাদেশ ৫৫ রানের উদ্বোধনী জুটি গড়ার পর দশম ওভারে প্রথম উইকেট হারায়। এরপর পরবর্তী ১০ ওভারে তারা মাত্র ৫২ রান যোগ করতে সক্ষম হয়। শ্রীলঙ্কা শেষ ওভারে জয়ের জন্য চার রান বাকি থাকা অবস্থায় প্রথম বলেই উইকেট হারালেও শেষ পর্যন্ত জয় নিশ্চিত করে।",
+        "details_en": "Before the Asia Cup, Bangladesh lost to Sri Lanka four times in an Under-19 tri-series in Pakistan, including the final. In this Asia Cup match, Bangladesh had a 55-run opening partnership before losing momentum and scoring only 52 runs in the remaining ten overs. Sri Lanka lost their seventh wicket on the first ball of the last over needing four runs, before completing the victory.",
+        "hook_bn": "রোমাঞ্চ ছড়িয়ে শেষ ওভারে হারল বাংলাদেশ",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "শেষ ওভারের এই হার নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-12T13:02:52.982874+00:00"
+      }
+    },
+    {
+      "story_id": "54f93ab0-f076-58d3-81a6-048986764531",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#MohamedMuizzu",
+        "#Dhaka",
+        "#Bangladesh"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/12/maldivs_president.png",
+      "image_caption": null,
+      "published_at": "2026-12-12T11:15:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.5239,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/dhaka-roll-out-red-carpet-maldivian-president-muizzu-arrives-tomorrow-1630846",
+          "title": "Dhaka to roll out red carpet as Maldivian President Muizzu arrives tomorrow",
+          "snippet": "Dhaka to roll out red carpet as Maldivian President Muizzu arrives tomorrow"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427372/dhaka-to-roll-out-red-carpet-as-maldivian",
+          "title": "Dhaka to roll out red carpet as Maldivian President Muizzu arrives Sunday",
+          "snippet": "Dhaka to roll out red carpet as Maldivian President Muizzu arrives Sunday"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকায় আসছেন মালদ্বীপের রাষ্ট্রপতি মোইজ্জু",
+        "title_en": "Maldivian President Muizzu arrives in Dhaka tomorrow",
+        "summary_bn": "মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মোইজ্জু দ্বিপক্ষীয় সম্পর্ক জোরদার করতে ১৩ ডিসেম্বর বিকেলে তিন দিনের রাষ্ট্রীয় সফরে ঢাকা পৌঁছাবেন।",
+        "summary_en": "Maldivian President Mohamed Muizzu arrives in Dhaka tomorrow afternoon for a three-day state visit to strengthen bilateral relations.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-12T11:15:00+00:00",
+        "lead_bn": "মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মোইজ্জু দ্বিপক্ষীয় সম্পর্ক জোরদার করতে ১৩ ডিসেম্বর বিকেলে তিন দিনের রাষ্ট্রীয় সফরে ঢাকা পৌঁছাবেন।",
+        "lead_en": "Maldivian President Mohamed Muizzu arrives in Dhaka tomorrow afternoon for a three-day state visit to strengthen bilateral relations.",
+        "bullets_bn": [
+          "স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় মন্ত্রী ড. আবদুল মঈন খান এবং পররাষ্ট্র প্রতিমন্ত্রী-১ হুমায়ুন কবির বিমানবন্দরে উপস্থিত থাকতে পারেন।",
+          "রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর মালদ্বীপের রাষ্ট্রপতির সম্মানে একটি রাষ্ট্রীয় ভোজসভার আয়োজন করবেন।",
+          "দুই নেতা বাণিজ্য, বিনিয়োগ, পর্যটন, শিক্ষা এবং সামুদ্রিক সংযোগ খাতে সহযোগিতা বাড়ানোর বিষয়ে আলোচনা করবেন।"
+        ],
+        "bullets_en": [
+          "Local Government, Rural Development and Co-operatives Minister Dr Abdul Moyeen Khan and state minister for foreign affairs-1 Humaiun Kobir are likely to be present at the airport.",
+          "President Mirza Fakhrul Islam Alamgir will host a state banquet in honour of the Maldivian President.",
+          "The two leaders will discuss expanding cooperation in trade, investment, tourism, education and maritime connectivity."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "পররাষ্ট্র মন্ত্রণালয়ের একজন ঊর্ধ্বতন কর্মকর্তা ইউএনবিকে জানান, রাষ্ট্রপতি মোইজ্জু ১৩ ডিসেম্বর বিকেল চারটার দিকে হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে পৌঁছাবেন এবং ১৫ ডিসেম্বর রাতে ঢাকা ত্যাগ করবেন। এটি গত ফেব্রুয়ারিতে বিএনপি-নেতৃত্বাধীন সরকার দায়িত্ব নেওয়ার পর কোনো বিদেশি রাষ্ট্র বা সরকারপ্রধানের প্রথম উচ্চপর্যায়ের রাষ্ট্রীয় সফর। প্রধানমন্ত্রী তারেক রহমান এবং পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির মালদ্বীপের রাষ্ট্রপতির সঙ্গে সাক্ষাৎ করবেন।",
+        "details_en": "A senior official at the Ministry of Foreign Affairs told UNB that President Muizzu will arrive at Hazrat Shahjalal International Airport around 4pm on 13 December and leave Dhaka on the night of 15 December. This is the first high-profile state visit by a foreign head of state or government since the BNP-led government assumed office last February. Prime Minister Tarique Rahman and State Minister for Foreign Affairs Humaiun Kobir will meet the Maldivian president.",
+        "hook_bn": "মালদ্বীপের রাষ্ট্রপতি মোইজ্জুর ঢাকা সফর",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": false,
+        "question_bn": "মালদ্বীপের সঙ্গে দ্বিপক্ষীয় সম্পর্ক জোরদারে কোন খাতে সহযোগিতাকে আপনার সবচেয়ে গুরুত্বপূর্ণ বলে মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-12T13:02:52.982874+00:00"
+      }
+    },
+    {
+      "story_id": "03b8bd85-1d15-5585-b549-baccb1856b8a",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1511629091441-ee46146481b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cmV0aXJlZSUyMHRlYWNoZXIlMjBhcnJlYXJzJTIwcGF5bWVudHMlMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NzA4MDU1N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-12T12:18:46+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4532,
+      "sources": [
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825953/%E0%A6%86%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A7%A8%E0%A7%AC-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A7%9F%E0%A6%BE",
+          "title": "আগামী ২৬ ডিসেম্বর অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধার টাকা দেওয়া শুরু হবে: শিক্ষামন্ত্রী",
+          "snippet": "আগামী ২৬ ডিসেম্বর অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধার টাকা দেওয়া শুরু হবে: শিক্ষামন্ত্রী"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আগামী ২৬ ডিসেম্বর থেকে অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধা দেওয়া শুরু হবে",
+        "title_en": "Retiree teacher arrears payments begin on December 26",
+        "summary_bn": "শিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন জানিয়েছেন, আগামী ২৬ ডিসেম্বর থেকে অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধার টাকা দেওয়া শুরু হবে।",
+        "summary_en": "Education Minister Dr. A N M Ehsanul Haque Milan stated that arrears payments for retired teachers will begin on December 26.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-12T12:18:46+00:00",
+        "lead_bn": "শিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন জানিয়েছেন, আগামী ২৬ ডিসেম্বর থেকে অবসরপ্রাপ্ত শিক্ষকদের বকেয়া সুবিধার টাকা দেওয়া শুরু হবে।",
+        "lead_en": "Education Minister Dr. A N M Ehsanul Haque Milan stated that arrears payments for retired teachers will begin on December 26.",
+        "bullets_bn": [
+          "আগামী বছরের মাঝামাঝি সময়ের মধ্যে অবসরে যাওয়া শিক্ষকদের সব বকেয়া পরিশোধের চেষ্টা করবে সরকার।",
+          "শিক্ষকদের কল্যাণে সরকার আন্তরিক বলে জানিয়েছেন শিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন।",
+          "গাজীপুরের সরকারি কালীগঞ্জ শ্রমিক কলেজের নবীনবরণ ও সাংস্কৃতিক অনুষ্ঠানে এই কথা জানান শিক্ষামন্ত্রী।"
+        ],
+        "bullets_en": [
+          "The government will try to clear all arrears of retired teachers by the middle of next year.",
+          "Education Minister Dr. A N M Ehsanul Haque Milan stated that the government is sincere about teacher welfare.",
+          "The Education Minister made this remark at the freshers reception and cultural event of Government Kaliganj Shramik College in Gazipur."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "২৬ ডিসেম্বর থেকে শিক্ষকদের বকেয়া দেওয়া শুরু",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "অবসরপ্রাপ্ত শিক্ষকদের বকেয়া পাওনা দ্রুত পরিশোধের বিষয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-12T13:02:52.982874+00:00"
+      }
+    },
+    {
+      "story_id": "a757fd4f-bcb3-5997-b672-ea021cd5ec7a",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Gaza",
-        "#Israel"
+        "#AfD",
+        "#SaxonyAnhalt",
+        "#Germany"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+      "image_url": "https://static.dw.com/image/80208048_6.jpg",
       "image_caption": null,
-      "published_at": "2026-12-12T11:25:39+00:00",
+      "published_at": "2026-12-12T12:27:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.4153,
+      "rank_score": 2.4171,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "snippet": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+          "title": "Germany news: Anti-AfD protests expected nationwide",
+          "snippet": "Germany news: Anti-AfD protests expected nationwide"
         },
         {
           "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-          "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
-          "snippet": "Pregnant woman and husband among five killed in Israeli attacks on Gaza"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/825943/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%87%E0%A6%9F-%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%BE%E0%A6%A8%E0%A7%8B",
-          "title": "ইসরায়েলি হামলায় প্রাণ গেল মায়ের, পেট কেটে বাঁচানো হলো নবজাতককে",
-          "snippet": "ইসরায়েলি হামলায় প্রাণ গেল মায়ের, পেট কেটে বাঁচানো হলো নবজাতককে"
+          "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+          "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+          "snippet": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলি হামলায় নিহত মায়ের পেট থেকে বাঁচানো হলো নবজাতক",
-        "title_en": "Baby saved from womb of mother killed in Israeli strike",
-        "summary_bn": "গাজায় ইসরায়েলি বিমান হামলায় নিহত দম্পতির অনাগত সন্তানকে অস্ত্রোপচারের মাধ্যমে বাঁচিয়েছেন চিকিৎসকেরা।",
-        "summary_en": "Doctors in Gaza delivered and saved a baby from a mother killed in an Israeli air strike.",
+        "title_bn": "জার্মানির স্যাক্সনি-আনহালট রাজ্যে এএফডি নেতা আলিশ জিগমুন্ট স্টেট প্রিমিয়ার নির্বাচিত হয়েছেন।",
+        "title_en": "AfD member Ulrich Siegmund was elected state premier in Saxony-Anhalt, Germany.",
+        "summary_bn": "জার্মানির স্যাক্সনি-আনহালট রাজ্যে দূরডানপন্থী অলটারনেটিভ ফর জার্মানি পার্টির সদস্য আলিশ জিগমুন্ট স্টেট প্রিমিয়ার নির্বাচিত হওয়ার পর দেশজুড়ে বিক্ষোভের পরিকল্পনা করা হয়েছে।",
+        "summary_en": "Mass protests are planned across Germany after Alternative for Germany member Ulrich Siegmund was elected state premier in Saxony-Anhalt.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-12T11:25:39+00:00",
-        "lead_bn": "গাজায় ইসরায়েলি বিমান হামলায় নিহত দম্পতির অনাগত সন্তানকে অস্ত্রোপচারের মাধ্যমে বাঁচিয়েছেন চিকিৎসকেরা।",
-        "lead_en": "Doctors in Gaza delivered and saved a baby from a mother killed in an Israeli air strike.",
+        "published_at": "2026-12-12T12:27:00+00:00",
+        "lead_bn": "জার্মানির স্যাক্সনি-আনহালট রাজ্যে দূরডানপন্থী অলটারনেটিভ ফর জার্মানি পার্টির সদস্য আলিশ জিগমুন্ট স্টেট প্রিমিয়ার নির্বাচিত হওয়ার পর দেশজুড়ে বিক্ষোভের পরিকল্পনা করা হয়েছে।",
+        "lead_en": "Mass protests are planned across Germany after Alternative for Germany member Ulrich Siegmund was elected state premier in Saxony-Anhalt.",
         "bullets_bn": [
-          "খান ইউনিসের নাসের হাসপাতালের চিকিৎসকেরা ৩৭ বছর বয়সী রাওয়া আবু মুসার পেট থেকে জরুরি অস্ত্রোপচারে শিশুটিকে বের করেন।",
-          "ইসরায়েলি হামলায় নিহত রাওয়া আবু মুসার স্বামী ৩৮ বছর বয়সী তৌফিক আবু মুসাও প্রাণ হারিয়েছেন।",
-          "নজাতকটিকে জীবিত অবস্থায় ভেন্টিলেটরে যুক্ত করার পর হাসপাতালের নবজাতক নিবিড় পরিচর্যা ইউনিটে স্থানান্তর করা হয়।"
+          "বিক্ষোভকারীরা এএফডির নীতি এবং নারী অধিকার, সংবাদমাধ্যমের স্বাধীনতা ও শিক্ষার ক্ষেত্রে উদারতাবিরোধী অবস্থানের প্রতিবাদ জানাচ্ছেন।",
+          "জার্মানির পুরো জুড়েই বিদ্যমান চ্যালেঞ্জের মুখে দলটির অর্থনৈতিক নীতির কার্যকারিতা নিয়ে অর্থনীতিবিদেরাও গুরুতর সংশয় প্রকাশ করেছেন।",
+          "পরিবহন মন্ত্রক জানিয়েছে যে হামবুর্গ ও বার্লিনের মধ্যে প্রধান সংস্কারের পরেও দূরপাল্লার ট্রেনগুলো দেরিতে আসছে।"
         ],
         "bullets_en": [
-          "Medical staff at Nasser Hospital in Khan Younis performed an emergency operation to deliver the baby from 37-year-old Rawya Abu Musa.",
-          "Her husband, 38-year-old Tawfiq Abu Musa, was also killed in the attack.",
-          "The newborn was connected to a ventilator and transferred to the hospital's neonatal intensive care unit."
+          "Demonstrators are protesting against the AfD's agenda and illiberal policies on women's rights, media freedom and education.",
+          "Economists also have serious doubts about the viability of the party's economic policies facing challenges across Germany.",
+          "The Transport Ministry stated that long-distance trains between Hamburg and Berlin still arrive late despite major route renovations."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "খান ইউনিসের আল-মাওয়াসি এলাকায় করোগেট টিন দিয়ে তৈরি একটি অস্থায়ী ঘরে ইসরায়েলি হামলায় ওই দম্পতি নিহত হন। গাজায় ইসরায়েলি বাহিনীর এই ধারাবাহিক হামলায় অন্তত ১৫ জন নিহত হয়েছেন বলে উদ্ধারকর্মীরা জানিয়েছেন।",
-        "details_en": "The Israeli strike hit a makeshift home built from corrugated metal sheets in the al-Mawasi area of Khan Younis. Rescuers say at least 15 people have been killed in a series of strikes across Gaza.",
-        "hook_bn": "হামলায় নিহত মায়ের পেট থেকে নবজাতক উদ্ধার",
+        "details_bn": "জার্মানির দুটি বড় শহর হামবুর্গ ও বার্লিনের মধ্যে বড় ধরনের সংস্কারের পরেও ট্রেন চলাচলে বিলম্ব ঘটছে। পরিবহন মন্ত্রকের সংসদীয় রাজ্য সচিব উলরিচ লঙ্গে বাম দলের এক সংসদীয় প্রশ্নের জবাবে জানান যে গত অক্টোবর মাসে হামবুর্গ থেকে ছাড়া দূরপাল্লার ট্রেনগুলোর মাত্র অর্ধেকের একটু বেশি সঠিক সময়ে জার্মানির রাজধানীতে পৌঁছেছিল।",
+        "details_en": "Long-distance trains between Germany's two biggest cities, Hamburg and Berlin, are still arriving late even after major route renovations. Ulrich Lange, parliamentary state secretary at the Transport Ministry, told a Left Party inquiry that just over half of long-distance trains from Hamburg arrived punctually in Berlin in October.",
+        "hook_bn": "জার্মানিতে এএফডির নিয়ন্ত্রণে রাজ্য জয়",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 3,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-12T12:01:48.781652+00:00"
+        "checked_at": "2026-12-12T13:02:52.982874+00:00"
+      }
+    },
+    {
+      "story_id": "4198ba2b-aaea-5680-bc75-9530ac4cda48",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Dhaka",
+        "#DhakaTraffic",
+        "#TrafficJam"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1716388611346-b4858944f346?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGhha2ElMjByb2FkcyUyMGdyaWRsb2NrZWQlMjBjb21tdXRlcnMlMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NzA4MDU3Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-12T12:01:08+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3951,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/427366/dhaka-roads-gridlocked-as-commuters-face",
+          "title": "Dhaka roads gridlocked as commuters face hours-long delays",
+          "snippet": "Dhaka roads gridlocked as commuters face hours-long delays"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকার সড়কে তীব্র যানজটে দীর্ঘ সময় আটকে রইলেন যাত্রীরা",
+        "title_en": "Dhaka roads gridlocked as commuters face hours-long delays",
+        "summary_bn": "রাজধানী জুড়ে তীব্র যানজটের কারণে সড়কে ঘণ্টার পর ঘণ্টা আটকে থেকে চরম ভোগান্তিতে পড়েছেন সাধারণ যাত্রীরা।",
+        "summary_en": "Commuters faced hours-long delays and were stranded as heavy traffic gridlocked roads across the capital.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-12T12:01:08+00:00",
+        "lead_bn": "রাজধানী জুড়ে তীব্র যানজটের কারণে সড়কে ঘণ্টার পর ঘণ্টা আটকে থেকে চরম ভোগান্তিতে পড়েছেন সাধারণ যাত্রীরা।",
+        "lead_en": "Commuters faced hours-long delays and were stranded as heavy traffic gridlocked roads across the capital.",
+        "bullets_bn": [
+          "রাজধানীজুড়ে তীব্র যানজট সৃষ্টি হয়েছে।",
+          "সড়ক বন্ধ থাকা এবং মিছিলের কারণে এই পরিস্থিতি তৈরি হয়েছে।",
+          "যানজটের ফলে যাত্রীরা ঘণ্টার পর ঘণ্টা সড়কে আটকা পড়েছেন।"
+        ],
+        "bullets_en": [
+          "Severe traffic congestion built up across the capital.",
+          "Road closures and processions caused the disruption.",
+          "Commuters were left stranded for hours due to the gridlock."
+        ],
+        "impact_bn": "রাজধানীর সড়কে দীর্ঘ যানজটের কারণে সাধারণ মানুষ যাতায়াতে চরম ভোগান্তি ও দীর্ঘ বিলম্বের মুখোমুখি হচ্ছেন।",
+        "impact_en": "Ordinary people face severe commuting difficulties and long delays due to heavy traffic gridlock on the capital's roads.",
+        "details_bn": "রাজধানীর বিভিন্ন স্থানে সড়ক বন্ধ থাকা এবং মিছিলের কারণে এই পরিস্থিতি তৈরি হয়েছে। এর ফলে রাজধানী জুড়ে ট্রাফিক ব্যবস্থা ভেঙে পড়ে এবং তীব্র যানজটে যাত্রীদের দীর্ঘ সময় সড়কে কাটাতে হয়।",
+        "details_en": "The situation arose due to road closures and processions in various parts of the capital. This disrupted traffic movement and left commuters stranded on roads for hours.",
+        "hook_bn": "ঢাকার সড়কে তীব্র যানজট, আটকে যাত্রীরা",
+        "kicker_bn": "যানজট",
+        "share_value": true,
+        "question_bn": "রাজধানীর কোন এলাকায় সবচেয়ে বেশি যানজটের মুখোমুখি হয়েছেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-12T13:02:52.982874+00:00"
       }
     }
   ]
