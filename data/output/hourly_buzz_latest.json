@@ -1,163 +1,244 @@
 {
-  "updated_at": "2026-12-12T04:00:44.746455",
-  "total_stories": 2,
+  "updated_at": "2026-12-12T05:00:47.226151",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "df07019b-2e26-5557-b43e-8282b3e8773b",
-      "primary_category": "world_diplomacy",
+      "story_id": "f4878f91-b148-5034-a267-ca1e068b307d",
+      "primary_category": "climate_environment",
       "interest_categories": [
+        "climate_environment",
         "world_diplomacy",
-        "society_education"
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#DhakaAirQuality",
+        "#AQI",
+        "#BangladeshEnvironment"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-12%2Fm8bv71a1%2Fisrael-001.jxl?rect=0%2C14%2C3800%2C1995&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/12/air_dhaka.jpg",
       "image_caption": null,
-      "published_at": "2026-12-12T03:49:43+00:00",
+      "published_at": "2026-12-12T03:50:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.1779,
+      "importance_score": 7.5,
+      "rank_score": 5.2508,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/middle-east/h4we86ikg4",
-          "title": "প্রধানমন্ত্রী হিসেবে আইজেনকটের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০",
-          "snippet": "প্রধানমন্ত্রী হিসেবে আইজেনকটের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/dhakas-air-quality-worst-world-today-1630466",
+          "title": "Dhaka's air quality worst in the world today",
+          "snippet": "Dhaka's air quality worst in the world today"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/427332/dhaka%E2%80%99s-air-quality-worst-in-the-world-saturday",
+          "title": "Dhaka’s air quality worst in the world Saturday",
+          "snippet": "Dhaka’s air quality worst in the world Saturday"
         },
         {
           "name": "Channel i",
-          "url": "https://www.channelionline.com/gaza-israeli-strikes-basketball-player-killed/",
-          "title": "গাজায় ইসরায়েলি হামলায় বাস্কেটবল খেলোয়াড়সহ নিহত অন্তত ১০",
-          "snippet": "গাজায় ইসরায়েলি হামলায় বাস্কেটবল খেলোয়াড়সহ নিহত অন্তত ১০"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/international/504681",
-          "title": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত",
-          "snippet": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত"
+          "url": "https://www.channelionline.com/dhaka-ranked-first-polluted-cities-list/",
+          "title": "দূষিত শহরের তালিকায় প্রথম অবস্থানে ঢাকা",
+          "snippet": "দূষিত শহরের তালিকায় প্রথম অবস্থানে ঢাকা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলের নতুন প্রধানমন্ত্রীর দায়িত্ব নেওয়ার দিনে গাজায় হামলায় নিহত ১০",
-        "title_en": "Ten killed in Gaza strikes on Israeli PM Eisenkot first day",
-        "summary_bn": "ইসরায়েলের নতুন প্রধানমন্ত্রী হিসেবে গাদি আইজেনকটের দায়িত্ব নেওয়ার প্রথম দিনে গাজায় ইসরায়েলি হামলায় অন্তত ১০ ফিলিস্তিনি নিহত হয়েছেন।",
-        "summary_en": "At least ten Palestinians were killed in Israeli strikes in Gaza on Gadi Eisenkot first day as Israeli Prime Minister.",
+        "title_bn": "১২ ডিসেম্বর ঢাকার বায়ুমান বিশ্বের সবচেয়ে খারাপ অবস্থায় ছিল",
+        "title_en": "Dhaka recorded the worst air quality in the world on 12 December",
+        "summary_bn": "১২ ডিসেম্বর সকাল ৯টা ১৫ মিনিটে ৩২৫ একিউআই স্কোর নিয়ে বিশ্বের দূষিত শহরের তালিকায় প্রথম অবস্থানে ছিল ঢাকা।",
+        "summary_en": "Dhaka topped the list of cities worldwide with an AQI score of 325 at 9:15am on 12 December.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "climate_environment",
           "world_diplomacy",
-          "society_education"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-12T03:49:43+00:00",
-        "lead_bn": "ইসরায়েলের নতুন প্রধানমন্ত্রী হিসেবে গাদি আইজেনকটের দায়িত্ব নেওয়ার প্রথম দিনে গাজায় ইসরায়েলি হামলায় অন্তত ১০ ফিলিস্তিনি নিহত হয়েছেন।",
-        "lead_en": "At least ten Palestinians were killed in Israeli strikes in Gaza on Gadi Eisenkot first day as Israeli Prime Minister.",
+        "published_at": "2026-12-12T03:50:00+00:00",
+        "lead_bn": "১২ ডিসেম্বর সকাল ৯টা ১৫ মিনিটে ৩২৫ একিউআই স্কোর নিয়ে বিশ্বের দূষিত শহরের তালিকায় প্রথম অবস্থানে ছিল ঢাকা।",
+        "lead_en": "Dhaka topped the list of cities worldwide with an AQI score of 325 at 9:15am on 12 December.",
         "bullets_bn": [
-          "ইসরায়েলের পার্লামেন্ট নেসেটে ৫৮-৫০ ভোটে অনুমোদন পাওয়ার পর সাবেক সেনাপ্রধান গাদি আইজেনকটের নেতৃত্বে নতুন সরকার গঠিত হয়েছে।",
-          "ফিলিস্তিন অলিম্পিক কমিটি জানিয়েছে, নিহত ব্যক্তিদের মধ্যে জাতীয় বাস্কেটবল দলের সাবেক খেলোয়াড় মুসা খালেদ মুসা রয়েছেন।",
-          "হামাসের মুখপাত্র হাজেম কাসেম যুদ্ধবিরতি কার্যকর করতে ইসরায়েলের ওপর চাপ সৃষ্টি করার জন্য বোর্ডের পিস বা শান্তি পর্ষদের প্রতি আহ্বান জানিয়েছেন।"
+          "আন্তর্জাতিক বায়ুমান পর্যবেক্ষণকারী সংস্থার তথ্য অনুযায়ী ঢাকার এই বাতাসের মান বিপজ্জনক হিসেবে চিহ্নিত করা হয়েছে।",
+          "তালিকায় ১৯৫ স্কোর নিয়ে মঙ্গোলিয়ার উলানবাটার দ্বিতীয় এবং ১৯৪ স্কোর নিয়ে ভারতের কোলকাতা তৃতীয় অবস্থানে ছিল।",
+          "তালিকায় ১৭৯ স্কোর নিয়ে চতুর্থ স্থানে ছিল দিল্লির নাম এবং ১৭৩ স্কোর নিয়ে পঞ্চম স্থানে ছিল মুম্বাইয়ের নাম।"
         ],
         "bullets_en": [
-          "A new government led by former military chief Gadi Eisenkot was formed after winning approval in the Israeli parliament with 58 to 50 votes.",
-          "The Palestinian Olympic Committee reported that Musa Khaled Musa, a former national basketball team player, was among those killed.",
-          "Hamas spokesperson Hazem Qassem called on the Board of Peace to pressure Israel to enforce a ceasefire."
+          "Dhaka's air was classified as hazardous according to the air quality and pollution city ranking.",
+          "Mongolia's Ulaanbaatar and India's Kolkata occupied the second and third spots with scores of 195 and 194.",
+          "Delhi and Mumbai took the fourth and fifth spots on the list with scores of 179 and 173."
+        ],
+        "impact_bn": "এই বায়ুমান বাসিন্দাদের জন্য গুরুতর স্বাস্থ্যঝুঁকি তৈরি করে।",
+        "impact_en": "This poses severe health risks to residents.",
+        "details_bn": "বাংলাদেশে পাঁচটি প্রধান দূষণকারীর ওপর ভিত্তি করে একিউআই হিসাব করা হয়। দীর্ঘকাল ধরে বায়ুদূষণে ভুগছে ঢাকা এবং সাধারণত শীতকালে এখানকার বাতাস বেশি খারাপ হয়।",
+        "details_en": "In Bangladesh, the AQI is calculated based on five major pollutants. Dhaka has long struggled with air pollution, typically deteriorating during winter.",
+        "hook_bn": "ঢাকার বায়ুমান বিশ্বের সবচেয়ে খারাপ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার বায়ুর বর্তমান পরিস্থিতি কেমন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-12T05:02:32.122126+00:00"
+      }
+    },
+    {
+      "story_id": "fc6380cd-a2d4-591e-94a7-45ffdde5269f",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness"
+      ],
+      "region": "national",
+      "tags": [
+        "#Sports",
+        "#BangladeshCricket"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMGxvc3QlMjBmaXJzdCUyMG1hdGNoJTIwc3BvcnRzfGVufDF8MHx8fDE3OTcwNTE3MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-12T04:57:53+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.238,
+      "sources": [
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/825868/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%95%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A6%A4%E0%A6%BE-%E0%A6%AC%E0%A7%81%E0%A6%9D%E0%A6%BE%E0%A6%B2-%E0%A6%A6%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A3-%E0%A6%86%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%9C",
+          "title": "বাংলাদেশকে বাস্তবতা বুঝাল দক্ষিণ আফ্রিকা, সিরিজ জয়ের আশা বাঁচিয়ে রাখার লড়াই আজ",
+          "snippet": "বাংলাদেশকে বাস্তবতা বুঝাল দক্ষিণ আফ্রিকা, সিরিজ জয়ের আশা বাঁচিয়ে রাখার লড়াই আজ"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/new-zealand-win-series-against-bangladesh/",
+          "title": "এক ম্যাচ হাতে রেখেই বাংলাদেশের বিপক্ষে সিরিজ জিতে নিলো নিউজিল্যান্ড",
+          "snippet": "এক ম্যাচ হাতে রেখেই বাংলাদেশের বিপক্ষে সিরিজ জিতে নিলো নিউজিল্যান্ড"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দক্ষিণ আফ্রিকার কাছে টি-টোয়েন্টি সিরিজের প্রথম ম্যাচে হেরেছে বাংলাদেশ।",
+        "title_en": "Bangladesh lost the first T20 match of the series against South Africa.",
+        "summary_bn": "তিন ম্যাচের টি-টোয়েন্টি সিরিজের প্রথম ম্যাচে দক্ষিণ আফ্রিকার কাছে ৩ বল হাতে রেখে হেরেছে বাংলাদেশ।",
+        "summary_en": "Bangladesh lost to South Africa with 3 balls to spare in the first match of the three-match T20 series.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-12T04:57:53+00:00",
+        "lead_bn": "তিন ম্যাচের টি-টোয়েন্টি সিরিজের প্রথম ম্যাচে দক্ষিণ আফ্রিকার কাছে ৩ বল হাতে রেখে হেরেছে বাংলাদেশ।",
+        "lead_en": "Bangladesh lost to South Africa with 3 balls to spare in the first match of the three-match T20 series.",
+        "bullets_bn": [
+          "বাংলাদেশের দেওয়া ২০৮ রানের লক্ষ্য পেরিয়ে ম্যাচ জিতে নেয় দক্ষিণ আফ্রিকা।",
+          "শান্ত, তানজিদ ও লিটনরা ২০৮ রানকে জয়ের জন্য যথেষ্ট মনে করেছিলেন।",
+          "জর্ডান হারম্যান, সিনথেম্বা কেশে ও ডিওয়াল্ড ব্রেভিসরা বাংলাদেশের ধারণা ভুল প্রমাণ করেন।"
+        ],
+        "bullets_en": [
+          "South Africa won the match by surpassing the target of 208 runs set by Bangladesh.",
+          "Shanto, Tanzid and Litton thought 208 runs were enough for victory.",
+          "Jordan Hermann, Sinthemba Qeshile and Dewald Brevis proved Bangladesh's assumption wrong."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইজেনকট গাজা নিয়ে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের পরিকল্পনা কার্যকর করার অঙ্গীকার করেছেন। গাজা সিটির উত্তরে আল-সাফতাওয়ি এলাকা, জেইতুন এলাকা, মাগাজি ও নুসেইরাত শরণার্থীশিবিরে ইসরায়েলি বাহিনী হামলা চালিয়েছে। আইডিএফ জানিয়েছে, এলাকাগুলোতে সশস্ত্র যোদ্ধাদের লক্ষ্য করে হামলা চালানো হয়েছে এবং এ বিষয়ে পরে বিস্তারিত তথ্য জানানো হবে। এই মৃত্যুর মধ্য দিয়ে গাজায় ইসরায়েলি হামলায় ফিলিস্তিনের ক্রীড়া, যুব ও স্কাউট সংগঠনের নিহত সদস্যের সংখ্যা বেড়ে ১ হাজার ২৩ এ দাঁড়িয়েছে।",
-        "details_en": "Israeli Prime Minister Gadi Eisenkot has pledged to implement US President Donald Trump plan for Gaza. The Israeli military launched attacks in the Al-Saftawi area north of Gaza City, the Zeitoun area, and the Maghazi and Nuseirat refugee camps in central Gaza. The IDF stated that the strikes targeted armed fighters in those areas and further details would be provided later. With these deaths, the number of killed members of Palestinian sports, youth, and scout organizations in Israeli attacks in Gaza has risen to 1,023.",
-        "hook_bn": "গাজায় ইসরায়েলি হামলায় নিহত ১০",
+        "details_bn": "স্কোর বোর্ডে ২০৮ রান তুলে বাংলাদেশের ক্রিকেটাররা জয়ের জন্য তা যথেষ্ট মনে করেছিলেন। তবে জর্ডান হারম্যান, সিনথেম্বা কেশে ও ডিওয়াল্ড ব্রেভিসরা দেখিয়ে দেন আধুনিক ক্রিকেটে ম্যাচ জয়ের জন্য ২১০-২১৫ রান যথেষ্ট না। ম্যাচ শেষে সংবাদ সম্মেলনে দক্ষিণ আফ্রিকা জয় তুলে নেয়।",
+        "details_en": "After posting 208 runs on the scoreboard, Bangladeshi cricketers thought it was enough to win. However, Jordan Hermann, Sinthemba Qeshile and Dewald Brevis showed that 210-215 runs are not enough to win matches in modern cricket. South Africa secured the victory as detailed in the post-match press conference.",
+        "hook_bn": "দক্ষিণ আফ্রিকার বিপক্ষে প্রথম ম্যাচে হেরেছে বাংলাদেশ",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
+      "desk_importance": 7.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-12T04:02:06.412669+00:00"
+        "checked_at": "2026-12-12T05:02:32.122126+00:00"
       }
     },
     {
-      "story_id": "a8d3fa6b-0e9c-5569-ad76-3ef981a02dcf",
-      "primary_category": "tech_innovation",
+      "story_id": "ec3a6257-6fe6-569b-87ea-0b796113a178",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "tech_innovation",
-        "world_diplomacy"
+        "governance_law",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Ryanair",
-        "#APEXX",
-        "#WizzAir",
-        "#Jet2"
+        "#DhakaAirport",
+        "#GoldSmuggling",
+        "#CustomsIntelligence"
       ],
-      "image_url": "https://static.dw.com/image/79651060_6.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/12/gold_airport_rectum.jpg",
       "image_caption": null,
-      "published_at": "2026-12-12T03:45:00+00:00",
+      "published_at": "2026-12-12T04:50:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4609,
+      "importance_score": 5.5,
+      "rank_score": 2.9917,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
-          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
-          "snippet": "Ryanair data breach exposes personal details of 500,000 passengers"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/gold-bars-concealed-passengers-rectum-recovered-dhaka-airport-1630491",
+          "title": "Gold bars concealed in passenger's rectum recovered at Dhaka airport",
+          "snippet": "Gold bars concealed in passenger's rectum recovered at Dhaka airport"
         },
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-          "title": "Ryanair confirms data breach affecting 500,000 customers",
-          "snippet": "Ryanair confirms data breach affecting 500,000 customers"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/gold-bars-found-in-passengers-rectum-at-dhaka-airport",
+          "title": "Gold bars found in passenger’s rectum at Dhaka airport",
+          "snippet": "Gold bars found in passenger’s rectum at Dhaka airport"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/504692",
+          "title": "বিমানবন্দরে যাত্রীর রেকটাম থেকে ৬৪ লাখ টাকার স্বর্ণ উদ্ধার",
+          "snippet": "বিমানবন্দরে যাত্রীর রেকটাম থেকে ৬৪ লাখ টাকার স্বর্ণ উদ্ধার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রায়ানএয়ারের ডেটা ব্রিচে পাঁচ লাখ যাত্রীর ব্যক্তিগত তথ্য প্রকাশ",
-        "title_en": "Ryanair data breach exposes personal details of 500,000 passengers",
-        "summary_bn": "তৃতীয় পক্ষের পেমেন্ট সার্ভিস প্রোভাইডারের ডেটা ব্রিচে প্রায় পাঁচ লাখ যাত্রীর ব্যক্তিগত তথ্য প্রকাশ পেয়েছে বলে জানিয়েছে রায়ানএয়ার।",
-        "summary_en": "Ryanair said that a data breach at a third-party payment service provider had exposed personal information of about 500,000 passengers.",
+        "title_bn": "ঢাকায় বিমানবন্দরের যাত্রীর রেকটাম থেকে সোনার বার উদ্ধার",
+        "title_en": "Gold bars recovered from passenger's rectum at Dhaka airport",
+        "summary_bn": "কাস্টমস গোয়েন্দারা হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে এক যাত্রীর রেকটামের ভেতর থেকে তিনটি সোনার বার উদ্ধার করেছেন।",
+        "summary_en": "Customs intelligence officials have recovered three gold bars concealed inside a passenger's rectum at Hazrat Shahjalal International Airport.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "world_diplomacy"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-12T03:45:00+00:00",
-        "lead_bn": "তৃতীয় পক্ষের পেমেন্ট সার্ভিস প্রোভাইডারের ডেটা ব্রিচে প্রায় পাঁচ লাখ যাত্রীর ব্যক্তিগত তথ্য প্রকাশ পেয়েছে বলে জানিয়েছে রায়ানএয়ার।",
-        "lead_en": "Ryanair said that a data breach at a third-party payment service provider had exposed personal information of about 500,000 passengers.",
+        "published_at": "2026-12-12T04:50:00+00:00",
+        "lead_bn": "কাস্টমস গোয়েন্দারা হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে এক যাত্রীর রেকটামের ভেতর থেকে তিনটি সোনার বার উদ্ধার করেছেন।",
+        "lead_en": "Customs intelligence officials have recovered three gold bars concealed inside a passenger's rectum at Hazrat Shahjalal International Airport.",
         "bullets_bn": [
-          "লন্ডনভিত্তিক পেমেন্ট প্ল্যাটফর্ম এপেক্সে এই ডেটা ব্রিচ ঘটে।",
-          "যাত্রীদের নাম, যোগাযোগের বিবরণ এবং বুকিং রেফারেন্স নম্বর প্রকাশ পেয়েছে।",
-          "ব্যাংক বা পেমেন্ট সম্পর্কিত কোনো তথ্য প্রকাশ পায়নি।"
+          "অভিযানে যাত্রীর কাছ থেকে ১০০ গ্রাম ঘোষণা না দেওয়া সোনার গহনাও উদ্ধার করা হয়।",
+          "জব্দ করা মোট ৪০০ গ্রামের সোনার আনুমানিক বাজারমূল্য ৬৪ লাখ টাকা।",
+          "কর্তৃপক্ষ আটক যাত্রীর বিরুদ্ধে কাস্টমস অ্যাক্ট, ২০২৩ অনুযায়ী বিভাগীয় ব্যবস্থা গ্রহণ করেছে।"
         ],
         "bullets_en": [
-          "The breach occurred at London-based payment platform APEXX.",
-          "Passengers' names, contact details and booking reference numbers were compromised.",
-          "Bank or payment information were not exposed."
+          "Officials also recovered 100 grams of undeclared gold jewellery from the passenger's possession during the operation.",
+          "The total 400 grams of gold has an estimated market value of Tk64 lakh.",
+          "Authorities initiated departmental proceedings against the passenger under the Customs Act, 2023."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রায়ানএয়ার জানায়, এই ঘটনা এপেক্সের সিস্টেমে ঘটেছে এবং রায়ানএয়ারের নিজস্ব আইটি সিস্টেমে এর কোনো প্রভাব পড়েনি। বিমান সংস্থাটি ক্ষতিগ্রস্ত সব গ্রাহককে বিষয়টি জানাচ্ছে এবং অননুমোদিত হস্তক্ষেপ থেকে এই বুকিংগুলো সুরক্ষায় ব্যবস্থা নিচ্ছে। সম্পূর্ণ সমাধান না হওয়া পর্যন্ত এপেক্স বিমান সংস্থাটির পেমেন্ট প্রসেসিং বন্ধ রেখেছে। এদিকে বাজেট এয়ারলাইন উইজ এয়ার এবং জেটটুও যাত্রীদের ব্যক্তিগত ডেটা চুরির কথা জানিয়েছে। হাঙ্গেরিভিত্তিক উইজ এয়ার জানায়, কিছু গ্রাহক অ্যাকাউন্টে অননুমোদিত প্রবেশের কারণে ইমেইল ঠিকানা প্রকাশ পেলেও পাসওয়ার্ড বা পেমেন্ট কার্ডের বিস্তারিত প্রকাশ পায়নি।",
-        "details_en": "Ryanair said the incident occurred within APEXX's systems and did not affect Ryanair's own IT systems. The airline is notifying all affected customers and implementing measures to protect these bookings from unauthorized interference. APEXX has stopped processing payments for the airline pending a full resolution of the incident. Meanwhile, budget Wizz Air and Jet2 also reported theft of personal data of passengers. Hungary-based Wizz Air said unauthorized access to some customer accounts had exposed email addresses, but not passwords or payment card details.",
-        "hook_bn": "পাঁচ লাখ যাত্রীর ব্যক্তিগত তথ্য ফাঁস",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "১০ ডিসেম্বর রাতে গোপন সংবাদের ভিত্তিতে শুল্ক গোয়েন্দা ও তদন্ত অধিদপ্তর (সিআইডি) এই চোরাচালানবিরোধী অভিযান চালায়। অভিযুক্ত যাত্রী সাজেদুল হক ১১ ডিসেম্বর রাত ১১টার দিকে ইউএস-বাংলা এয়ারলাইন্সের বিএস ৩১৬ ফ্লাইটে ব্যাংকক থেকে আসেন। প্রাথমিক তল্লাশির পর এক্স-রে রিপোর্টে তার রেকটামে সোনার বার থাকার বিষয়টি ধরা পড়ে।",
+        "details_en": "The Customs Intelligence and Investigation Directorate seized the gold during an anti-smuggling operation based on a tip-off late on 10 December. The passenger, Sajedul Haque, arrived from Bangkok on a US-Bangla Airlines flight, BS 316, at around 11pm on 11 December. An initial search found jewellery, while an X-ray report revealed gold bars inside his rectum.",
+        "hook_bn": "শাহজালাল বিমানবন্দরে যাত্রীর রেকটামে সোনা",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-12T04:02:06.412669+00:00"
+        "checked_at": "2026-12-12T05:02:32.122126+00:00"
       }
     }
   ]
