@@ -1,448 +1,335 @@
 {
-  "updated_at": "2026-12-13T11:00:53.098387",
-  "total_stories": 6,
+  "updated_at": "2026-12-13T12:01:31.454052",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "9538e949-6dc2-5fb5-8257-bdc0a8c230f4",
+      "story_id": "6e5ba6d1-00a3-53ed-bb25-749f6b77bbf2",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Gopalganj",
-        "#MobileBanking"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1593115057322-e94b77572f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aGlnaCUyMGNvdXJ0JTIwZGlzbWlzc2VzJTIwd3JpdCUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NzE2MDA3N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-13T10:31:38+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0804,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/court/427432/high-court-dismisses-writ-over-mass-suspension-of",
-          "title": "HC dismisses writ over mass suspension of mobile banking in Gopalganj",
-          "snippet": "HC dismisses writ over mass suspension of mobile banking in Gopalganj"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/financial-development/post-1232884/",
-          "title": "গোপালগঞ্জে বিকাশ-নগদ-রকেট সচলের নির্দেশনা চেয়ে রিট খারিজ",
-          "snippet": "গোপালগঞ্জে বিকাশ-নগদ-রকেট সচলের নির্দেশনা চেয়ে রিট খারিজ"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826121/%E0%A7%A8%E0%A7%AA-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6-%E0%A6%A8%E0%A6%97%E0%A6%A6-%E0%A6%B0%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A6%9A%E0%A6%B2",
-          "title": "২৪ ঘণ্টার মধ্যে গোপালগঞ্জের বিকাশ-নগদ-রকেট সচল করতে রিট খারিজ",
-          "snippet": "২৪ ঘণ্টার মধ্যে গোপালগঞ্জের বিকাশ-নগদ-রকেট সচল করতে রিট খারিজ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "গোপালগঞ্জে মোবাইল ব্যাংকিং সেবা সচলের রিট খারিজ করেছে হাইকোর্ট।",
-        "title_en": "High Court dismisses writ seeking restoration of mobile banking in Gopalganj.",
-        "summary_bn": "গোপালগঞ্জে বিকাশ, নগদ ও রকেটের বন্ধ থাকা সেবা ২৪ ঘণ্টার মধ্যে সচল করার রিট আবেদন হাইকোর্ট খারিজ করে দিয়েছেন।",
-        "summary_en": "The High Court dismissed a writ petition seeking to restore suspended bKash, Nagad and Rocket services in Gopalganj within 24 hours.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-13T10:31:38+00:00",
-        "lead_bn": "গোপালগঞ্জে বিকাশ, নগদ ও রকেটের বন্ধ থাকা সেবা ২৪ ঘণ্টার মধ্যে সচল করার রিট আবেদন হাইকোর্ট খারিজ করে দিয়েছেন।",
-        "lead_en": "The High Court dismissed a writ petition seeking to restore suspended bKash, Nagad and Rocket services in Gopalganj within 24 hours.",
-        "bullets_bn": [
-          "বিচারপতি মো. তৌফিক ইনাম ও বিচারপতি মো. মাহমুদ হাসানের সমন্বয়ে গঠিত হাইকোর্ট বেঞ্চ এই আদেশ দেন।",
-          "১০ লাখের বেশি মানুষের মোবাইল ব্যাংকিং সেবা বন্ধের বৈধতা চ্যালেঞ্জ করে এই রিট করা হয়েছিল।",
-          "রিট আবেদনটি দায়ের করেছিলেন আইনজীবী আরিফ শেখ।"
-        ],
-        "bullets_en": [
-          "The High Court bench comprising Justice Md. Touhid Inam and Justice Md. Mahmud Hasan delivered the order.",
-          "The writ challenged the legality of suspending mobile banking services for over 1 million people.",
-          "The writ petition was filed by lawyer Arif Sheikh."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "গোপালগঞ্জে বিকাশ-নগদ-রকেট সচলের রিট খারিজ",
-        "kicker_bn": "রায় ঘোষণা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-13T11:08:15.837899+00:00"
-      }
-    },
-    {
-      "story_id": "b3fa251e-0a67-5d0a-a095-4e79dd5f3b7f",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
-        "#SaudiArabia",
-        "#Houthi",
-        "#Jeddah"
+        "#Governance"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_c2dee2f5a400673339f8f1f9e1db9285.jpg",
+      "image_url": "https://images.unsplash.com/photo-1630330349438-206954d8ad14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cHJpbWUlMjBtaW5pc3RlciUyMHRhcmlxdWUlMjByYWhtYW4lMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTcxNjMzMjF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-13T11:01:00.523442+00:00",
+      "published_at": "2026-12-13T11:58:05+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5765,
+      "importance_score": 9.0,
+      "rank_score": 8.0696,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/dhaka-condemns-houthi-strike-killing-two-bangladeshis",
-          "title": "Dhaka condemns Houthi strike killing two Bangladeshis",
-          "snippet": "Dhaka condemns Houthi strike killing two Bangladeshis"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/826139/%E0%A6%AB%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E2%80%98%E0%A6%87%E0%A6%89-%E0%A6%B0%E0%A6%BF%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A7%8D%E0%A6%9F%E2%80%99",
+          "title": "ফ্যাসিবাদের বিরুদ্ধে একটিই বার্তা ‘ইউ রিভোল্ট’: প্রধানমন্ত্রী তারেক রহমান",
+          "snippet": "ফ্যাসিবাদের বিরুদ্ধে একটিই বার্তা ‘ইউ রিভোল্ট’: প্রধানমন্ত্রী তারেক রহমান"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সৌদি আরবে হুথি হামলায় দুই বাংলাদেশি নিহত",
-        "title_en": "Dhaka condemns Houthi strike killing two Bangladeshis",
-        "summary_bn": "সৌদি আরবের জিজান প্রদেশের সামতা এলাকায় হুথির ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত ও একজন আহত হয়েছেন।",
-        "summary_en": "Two Bangladeshi nationals were killed and another injured in a Houthi missile attack in Saudi Arabia's Jizan province.",
+        "title_bn": "ফ্যাসিবাদের বিরুদ্ধে ইউ রিভোল্ট বার্তা দিলেন প্রধানমন্ত্রী তারেক রহমান",
+        "title_en": "Prime Minister Tarique Rahman gives a revolt message against fascism",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান ফ্যাসিবাদের বিরুদ্ধে ইউ রিভোল্ট বার্তা ঘোষণা করেছেন।",
+        "summary_en": "Prime Minister Tarique Rahman announced a revolt message against fascism.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-13T11:01:00.523442+00:00",
-        "lead_bn": "সৌদি আরবের জিজান প্রদেশের সামতা এলাকায় হুথির ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত ও একজন আহত হয়েছেন।",
-        "lead_en": "Two Bangladeshi nationals were killed and another injured in a Houthi missile attack in Saudi Arabia's Jizan province.",
-        "bullets_bn": [
-          "পররাষ্ট্র মন্ত্রণালয় এই ঘটনার তীব্র নিন্দা জানিয়েছে এবং শোকাহত পরিবারের প্রতি গভীর সমবেদনা প্রকাশ করেছে।",
-          "আহত বাংলাদেশি জিজানের একটি হাসপাতালে চিকিৎসা নিচ্ছেন এবং তিনি আশঙ্কামুক্ত বলে জানিয়েছে মন্ত্রণালয়।",
-          "জেদ্দায় অবস্থিত বাংলাদেশ কনস্যুলেট জেনারেল সৌদি কর্তৃপক্ষ ও ক্ষতিগ্রস্ত কর্মীদের পরিবারের সঙ্গে যোগাযোগ রাখছে।"
-        ],
-        "bullets_en": [
-          "The Ministry of Foreign Affairs strongly condemned the attack and expressed deepest sympathy to the bereaved families.",
-          "The injured Bangladeshi is receiving treatment at a hospital in Jizan and is out of danger.",
-          "The Bangladesh Consulate General in Jeddah is in contact with the Saudi authorities and affected families."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গত ১০ ডিসেম্বর সৌদি আরবের জিজান প্রদেশের সামতা এলাকায় হুথির ক্ষেপণাস্ত্র হামলায় হতাহতের এই ঘটনা ঘটে। এই হামলার পর বাংলাদেশ সরকার সব পক্ষকে সংযত থাকতে, উত্তেজনা কমাতে এবং সংলাপের মাধ্যমে মতপার্থক্য দূর করার আহ্বান জানিয়েছে। সরকার জানিয়েছে, প্রবাসী শ্রমিকসহ বেসামরিক নাগরিকদের জীবন বিপন্ন করে এমন হামলা অবশ্যই বন্ধ হতে হবে।",
-        "details_en": "The attack occurred on December 10 in the Samta area of Saudi Arabia's Jizan province. Following the incident, Bangladesh urged all parties to exercise restraint, ease tensions and resolve differences through dialogue, stating that attacks endangering civilians and expatriate workers must stop.",
-        "hook_bn": "সৌদি আরবে হুথি হামলায় নিহত দুই বাংলাদেশি",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-13T11:08:15.837899+00:00"
-      }
-    },
-    {
-      "story_id": "c1d39b0a-f9d6-5205-83ab-6e0edb9ddacb",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Hajj2027",
-        "#MinistryOfReligiousAffairs",
-        "#HajjRegistration"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1743387190202-eefc6c1244b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aGFqaiUyMHJlZ2lzdHJhdGlvbiUyMGRlYWRsaW5lJTIwZXh0ZW5kZWQlMjBlZHVjYXRpb258ZW58MXwwfHx8MTc5NzE2MDA4N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-13T10:59:08+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.7333,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/427435/hajj-2027-registration-deadline-extended",
-          "title": "Hajj 2027 registration deadline extended",
-          "snippet": "Hajj 2027 registration deadline extended"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/hajj-2027-registration-deadline-extended",
-          "title": "Hajj 2027 registration deadline extended",
-          "snippet": "Hajj 2027 registration deadline extended"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "হজ্জ ২০২৭ নিবন্ধনের সময়সীমা বাড়ানো হয়েছে",
-        "title_en": "Hajj 2027 registration deadline extended",
-        "summary_bn": "হজ্জ ২০২৭ এর নিবন্ধনের সময়সীমা আগামী ১৭ ডিসেম্বর পর্যন্ত বাড়ানো হয়েছে।",
-        "summary_en": "The deadline for registration for Hajj 2027 has been extended until December 17.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-13T10:59:08+00:00",
-        "lead_bn": "হজ্জ ২০২৭ এর নিবন্ধনের সময়সীমা আগামী ১৭ ডিসেম্বর পর্যন্ত বাড়ানো হয়েছে।",
-        "lead_en": "The deadline for registration for Hajj 2027 has been extended until December 17.",
+        "published_at": "2026-12-13T11:58:05+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান ফ্যাসিবাদের বিরুদ্ধে ইউ রিভোল্ট বার্তা ঘোষণা করেছেন।",
+        "lead_en": "Prime Minister Tarique Rahman announced a revolt message against fascism.",
         "bullets_bn": [
-          "ধর্ম বিষয়ক মন্ত্রণালয় এই বিষয়ে একটি প্রজ্ঞাপন জারি করেছে।",
-          "সম্ভাব্য হজযাত্রী, হজ্জ এজেন্সি এবং হজ্জ কার্যক্রমের সঙ্গে জড়িত ব্যাংকগুলোকে এই সময় বাড়ানোর বিষয়ে জানানো হয়েছে।",
-          "বর্ধিত সূচির অধীনে প্রাথমিকভাবে নিবন্ধিত হজযাত্রীরা আমানত জমা দিয়ে তাদের চূড়ান্ত নিবন্ধন সম্পন্ন করতে পারবেন।"
+          "প্রধানমন্ত্রী তারেক রহমান ফ্যাসিবাদের বিরুদ্ধে রিভোল্ট ঘোষণা করেন।",
+          "তিনি চট্টগ্রামে ফ্যামিলি কার্ড ও কৃষক কার্ড বিতরণ অনুষ্ঠানে প্রধান অতিথি হিসেবে যোগ দেন।",
+          "অনুষ্ঠানে যোগ দিয়ে তিনি এই বার্তা দেন।"
         ],
         "bullets_en": [
-          "The Ministry of Religious Affairs issued a notification regarding the extension.",
-          "Prospective pilgrims, Hajj agencies, and banks involved in Hajj activities were informed about the extension.",
-          "Under the extended schedule, initially registered pilgrims will be able to complete their final registration by depositing funds."
+          "Prime Minister Tarique Rahman declared a revolt against fascism.",
+          "He joined as the chief guest at the distribution event of family cards and farmer cards in Chattogram.",
+          "He delivered this message while attending the event."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "হজ্জ ২০২৭ নিবন্ধনের সময় বাড়ল",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": true,
-        "question_bn": "হজ্জ ২০২৭ নিবন্ধনের এই বর্ধিত সময় কি হজযাত্রীদের জন্য যথেষ্ট বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-13T11:08:15.837899+00:00"
-      }
-    },
-    {
-      "story_id": "5a58ea7a-515a-5a43-8647-7f6928830696",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Climate",
-        "#Environment"
-      ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/lounch.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-13T10:56:27+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.7263,
-      "sources": [
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1232878/",
-          "title": "ঘন কুয়াশায় নিয়ন্ত্রণ হারিয়ে দুর্ঘটনার কবলে রাঙ্গাবালীগামী লঞ্চ",
-          "snippet": "ঘন কুয়াশায় নিয়ন্ত্রণ হারিয়ে দুর্ঘটনার কবলে রাঙ্গাবালীগামী লঞ্চ"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826120/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%AA%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7",
-          "title": "ঘন কুয়াশায় পদ্মা-মেঘনায় লঞ্চের পরপর দুই সংঘর্ষ, আহত ২৫",
-          "snippet": "ঘন কুয়াশায় পদ্মা-মেঘনায় লঞ্চের পরপর দুই সংঘর্ষ, আহত ২৫"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ঘন কুয়াশায় পদ্মা-মেঘনায় লঞ্চের দুই সংঘর্ষে আহত ২৫",
-        "title_en": "Twenty-five injured in two vessel collisions amid dense fog in Padma-Meghna",
-        "summary_bn": "ঘন কুয়াশার কারণে নিয়ন্ত্রণ হারিয়ে ঢাকা থেকে পটুয়াখালীর রাঙ্গাবালীগামী পূবালী-৯ লঞ্চটি পদ্মা-মেঘনা নদীপথে দুই দফায় সংঘর্ষের কবলে পড়ে অন্তত ২৫ জন আহত হয়েছেন।",
-        "summary_en": "At least twenty-five people were injured when the Dhaka-to-Rangabali launch Pubali-9 collided twice on the Padma-Meghna river route due to dense fog.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-13T10:56:27+00:00",
-        "lead_bn": "ঘন কুয়াশার কারণে নিয়ন্ত্রণ হারিয়ে ঢাকা থেকে পটুয়াখালীর রাঙ্গাবালীগামী পূবালী-৯ লঞ্চটি পদ্মা-মেঘনা নদীপথে দুই দফায় সংঘর্ষের কবলে পড়ে অন্তত ২৫ জন আহত হয়েছেন।",
-        "lead_en": "At least twenty-five people were injured when the Dhaka-to-Rangabali launch Pubali-9 collided twice on the Padma-Meghna river route due to dense fog.",
-        "bullets_bn": [
-          "১২ ডিসেম্বর দিবাগত রাত ১টার দিকে পদ্মা-মেঘনা নদীপথ অতিক্রম করার সময় এই দুর্ঘটনা ঘটে।",
-          "প্রথমে ঢাকা থেকে রাঙ্গাবালীর গহিনখালী ও চরমোন্তাজ নৌরুটে চলাচলকারী লঞ্চটি অন্য একটি যাত্রীবাহী লঞ্চের সঙ্গে সংঘর্ষে জড়ায়।",
-          "এর কিছুক্ষণ পর একটি কার্গো এসে লঞ্চটিকে ধাক্কা দেয় বলে জানা গেছে।"
-        ],
-        "bullets_en": [
-          "The accident occurred while crossing the Padma-Meghna river route on the night of 12 December, around 1 am.",
-          "Initially, the launch operating on the Dhaka to Rangabali Gahinkhali and Charmontaz route collided with another passenger launch.",
-          "Shortly afterwards, a cargo vessel came and hit the launch."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ঘন কুয়াশার কারণে দিক হারিয়ে ঢাকা থেকে পটুয়াখালীর রাঙ্গাবালীর উদ্দেশে যাত্রা করা পূবালী-৯ লঞ্চটি প্রথমে আরেকটি যাত্রীবাহী লঞ্চের সঙ্গে এবং পরে একটি কার্গো জাহাজের সঙ্গে ধাক্কা খায়। পরপর দুই দফা সংঘর্ষের ঘটনায় যাত্রীদের মধ্যে আতঙ্ক ছড়িয়ে পড়ে এবং লঞ্চটির বেশ কয়েকজন যাত্রী আহত হন। পটুয়াখালী জেলা নদী বন্দর কর্মকর্তা জানিয়েছেন, লঞ্চটি চরমোন্তাজ ঘাটে পৌঁছালে বিস্তারিত বলা যাবে।",
-        "details_en": "Due to dense fog and loss of direction, the launch Pubali-9 travelling from Dhaka to Rangabali in Patuakhali collided first with another passenger launch and then with a cargo vessel. The consecutive collisions caused panic among passengers and injured several people on board. The Patuakhali district river port official stated that details will be available when the launch reaches Charmontaz terminal.",
-        "hook_bn": "ঘন কুয়াশায় লঞ্চের দুই সংঘর্ষ, আহত ২৫",
-        "kicker_bn": "সতর্কতা",
+        "hook_bn": "'ইউ রিভোল্ট' বার্তা দিলেন প্রধানমন্ত্রী তারেক রহমান",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-13T11:08:15.837899+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-13T12:02:20.602163+00:00"
       }
     },
     {
-      "story_id": "d718d01d-ff6f-5f7d-b2bd-ceff4fece37c",
+      "story_id": "fb2d9e16-a276-5a72-8a37-8ceee8eb2baf",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1602327850587-fc4b61215d07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cnNvJTIwbWVtYmVyJTIwZGV0YWluZWQlMjBhcm1zJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk3MTYzMzI3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-13T11:53:58+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.2863,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1189914",
+          "title": "রোহিঙ্গা ক্যাম্প থেকে অস্ত্র-গুলিসহ আরএসও সদস্য আটক",
+          "snippet": "রোহিঙ্গা ক্যাম্প থেকে অস্ত্র-গুলিসহ আরএসও সদস্য আটক"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রোহিঙ্গা ক্যাম্প থেকে অস্ত্রসহ আরএসও সদস্য আটক",
+        "title_en": "RSO member detained with arms from Rohingya camp",
+        "summary_bn": "কক্সবাজারের উখিয়ার রোহিঙ্গা ক্যাম্প থেকে অস্ত্র ও গুলিসহ আব্দুল মান্নান নামে রোহিঙ্গা সলিডারিটি অর্গানাইজেশনের এক সদস্যকে আটক করা হয়েছে।",
+        "summary_en": "Abdul Mannan, a member of the Rohingya Solidarity Organisation, was detained with arms and bullets from a Rohingya camp in Ukhiya, Cox's Bazar.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-13T11:53:58+00:00",
+        "lead_bn": "কক্সবাজারের উখিয়ার রোহিঙ্গা ক্যাম্প থেকে অস্ত্র ও গুলিসহ আব্দুল মান্নান নামে রোহিঙ্গা সলিডারিটি অর্গানাইজেশনের এক সদস্যকে আটক করা হয়েছে।",
+        "lead_en": "Abdul Mannan, a member of the Rohingya Solidarity Organisation, was detained with arms and bullets from a Rohingya camp in Ukhiya, Cox's Bazar.",
+        "bullets_bn": [
+          "আটক আব্দুল মান্নানের বয়স ১৯ বছর।",
+          "উখিয়ার রোহিঙ্গা ক্যাম্প থেকে তাকে আটক করা হয়।",
+          "তার কাছ থেকে অস্ত্র ও গুলি উদ্ধার করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "Detained Abdul Mannan is 19 years old.",
+          "He was detained from a Rohingya camp in Ukhiya.",
+          "Arms and bullets were recovered from him."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "উখিয়ায় অস্ত্রসহ রোহিঙ্গা সদস্য আটক",
+        "kicker_bn": "গ্রেফতার",
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-13T12:02:20.602163+00:00"
+      }
+    },
+    {
+      "story_id": "d50c82d3-da18-5142-bf82-17fcf7251b63",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#PeterButler",
+        "#BangladeshFootballFederation",
+        "#WomensFootball"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/02/01/butler_0.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-13T11:25:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 3.0,
+      "rank_score": 0.8685,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/sports/bangladesh-womens-football-team-head-coach-peter-butler-dies-1631841",
+          "title": "Bangladesh women's football team head coach Peter Butler dies",
+          "snippet": "Bangladesh women's football team head coach Peter Butler dies"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/sport/football/427442/bangladesh-women-s-football-team-head-coach-peter",
+          "title": "Bangladesh women's football team head coach Peter Butler die",
+          "snippet": "Bangladesh women's football team head coach Peter Butler die"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশ নারী ফুটবল দলের প্রধান কোচ পিটার বাটলার মারা গেছেন",
+        "title_en": "Bangladesh women football team head coach Peter Butler dies",
+        "summary_bn": "বাংলাদেশ নারী জাতীয় ফুটবল দলের প্রধান কোচ পিটার বাটলার মারা গেছেন।",
+        "summary_en": "Peter Butler, head coach of the Bangladesh women national football team, has passed away.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-13T11:25:00+00:00",
+        "lead_bn": "বাংলাদেশ নারী জাতীয় ফুটবল দলের প্রধান কোচ পিটার বাটলার মারা গেছেন।",
+        "lead_en": "Peter Butler, head coach of the Bangladesh women national football team, has passed away.",
+        "bullets_bn": [
+          "বাংলাদেশ ফুটবল ফেডারেশন তাদের অফিসিয়াল ফেসবুক পেজে এই মৃত্যুতে গভীর শোক প্রকাশ করেছে।",
+          "বাটলারের কোচিংয়ে বাংলাদেশ নারী দল সাফ উইমেনস চ্যাম্পিয়নশিপ ২০২৪ এর শিরোপা জিতেছে।",
+          "তার অধীনে দলটি এএফসি উইমেনস এশিয়ান কাপে নিজেদের ইতিহাসে প্রথমবার যোগ্যতা অর্জন করে।"
+        ],
+        "bullets_en": [
+          "The Bangladesh Football Federation expressed deep sorrow over his death on its official Facebook page.",
+          "Butler guided the Bangladesh women team to the SAFF Women Championship 2024 title.",
+          "He led the team to its historic first ever qualification for the AFC Women Asian Cup."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাটলার দেশের নারী ফুটবলের ইতিহাসে কিছু বড় অর্জন এনে দিয়ে এর উন্নয়নে গুরুত্বপূর্ণ ভূমিকা রেখেছিলেন। বাফুফে তার অবদান স্মরণ করে শোকসন্তপ্ত পরিবারের প্রতি সমবেদনা জানিয়েছে এবং তার আত্মার মাগফিরাত কামনা করেছে।",
+        "details_en": "Butler left a significant mark on the development of women football in the country by leading it to some of its biggest achievements. The federation remembered his contribution, expressed sympathy to his bereaved family, and prayed for his departed soul.",
+        "hook_bn": "বাংলাদেশ নারী ফুটবল দলের কোচ পিটার বাটলার মারা গেছেন",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-13T12:02:20.602163+00:00"
+      }
+    },
+    {
+      "story_id": "267da5dc-c20e-5b09-ac0a-dfd8239e30c6",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#G20Summit",
+        "#DonaldTrump",
+        "#Miami",
+        "#ArtificialIntelligence"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-13%2F7cw7yj5g%2FCapitol-building-in-Washington.avif?rect=0%2C15%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b17cd0c-1796721932.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-13T09:48:43+00:00",
+      "published_at": "2026-12-13T10:23:45+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.75,
-      "rank_score": 3.0638,
+      "importance_score": 3.4,
+      "rank_score": 1.0517,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/usa/t4k31xkli0",
-          "title": "লুইজিয়ানায় প্রতিনিধি পরিষদের দুই আসনেই দ্বিতীয় দফার ভোটে জয় রিপাবলিকানদের",
-          "snippet": "লুইজিয়ানায় প্রতিনিধি পরিষদের দুই আসনেই দ্বিতীয় দফার ভোটে জয় রিপাবলিকানদের"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/usa/republicans-win-louisiana-runoffs-settle-final-balance-us-house-1631741",
-          "title": "Republicans win Louisiana runoffs to settle final balance in US House",
-          "snippet": "Republicans win Louisiana runoffs to settle final balance in US House"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
+          "title": "Trump sets a ‘back to basics’ approach for G20 summit",
+          "snippet": "Trump sets a ‘back to basics’ approach for G20 summit"
         }
       ],
       "daily_buzz": {
-        "title_bn": "লুইজিয়ানার প্রতিনিধি পরিষদের দুই আসনেই দ্বিতীয় দফার ভোটে জয় রিপাবলিকানদের।",
-        "title_en": "Republicans win both House seats in Louisiana runoffs.",
-        "summary_bn": "লুইজিয়ানায় যুক্তরাষ্ট্রের প্রতিনিধি পরিষদের দুটি আসনের রান–অফ নির্বাচনে জয় পেয়েছেন রিপাবলিকান প্রার্থীরা।",
-        "summary_en": "Republican candidates won the runoff elections for both seats in the US House of Representatives in Louisiana.",
+        "title_bn": "মিয়ামিতে জি২০ সম্মেলনে ব্যাক টু বেসিকস নীতি ট্রাম্পের",
+        "title_en": "Trump sets a back to basics approach for G20 summit",
+        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প মিয়ামিতে অনুষ্ঠিত জি২০ সম্মেলনে জলবায়ু পরিবর্তন বাদ দিয়ে কেবল তিনটি বিষয়ে মনোযোগ দিয়েছেন।",
+        "summary_en": "US President Donald Trump has steered clear of climate change topics and focused on three issues at the G20 summit in Miami.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-13T09:48:43+00:00",
-        "lead_bn": "লুইজিয়ানায় যুক্তরাষ্ট্রের প্রতিনিধি পরিষদের দুটি আসনের রান–অফ নির্বাচনে জয় পেয়েছেন রিপাবলিকান প্রার্থীরা।",
-        "lead_en": "Republican candidates won the runoff elections for both seats in the US House of Representatives in Louisiana.",
+        "published_at": "2026-12-13T10:23:45+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প মিয়ামিতে অনুষ্ঠিত জি২০ সম্মেলনে জলবায়ু পরিবর্তন বাদ দিয়ে কেবল তিনটি বিষয়ে মনোযোগ দিয়েছেন।",
+        "lead_en": "US President Donald Trump has steered clear of climate change topics and focused on three issues at the G20 summit in Miami.",
         "bullets_bn": [
-          "যুক্তরাষ্ট্রের সংবাদমাধ্যমগুলোর পূর্বাভাস অনুযায়ী, লুইজিয়ানার পঞ্চম কংগ্রেসনাল ডিস্ট্রিক্টে জয় পেয়েছেন রিপাবলিকান প্রতিনিধি গ্যাবে ফারমেন্ট।",
-          "ষষ্ঠ কংগ্রেসনাল ডিস্ট্রিক্টে জিতেছেন স্থানীয় আইনসভার রিপাবলিকান সিনেটর ব্লেক মিগেজ।",
-          "এর মধ্য দিয়ে প্রতিনিধি পরিষদে রিপাবলিকানদের দুটি আসন বাড়ল।"
+          "ট্রাম্প সম্মেলনটি ফ্লোরিডার মিয়ামিতে নিজের গলফ কোর্সে আয়োজন করেছেন এবং রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিনকে আমন্ত্রণ জানিয়েছেন।",
+          "টরন্টো বিশ্ববিদ্যালয়ের জি২০ রিসার্চ গ্রুপের পরিচালক জন কার্টন এই তথ্য জানিয়েছেন।",
+          "এবারের সম্মেলনে অর্থনৈতিক প্রবৃদ্ধি, জ্বালানি সরবরাহ এবং কৃত্রিম বুদ্ধিমত্তা ও প্রযুক্তির উদ্ভাবন নিয়ে আলোচনা হবে।"
         ],
         "bullets_en": [
-          "According to US media forecasts, Republican Representative Gabe Vazquez won in Louisiana's fifth congressional district.",
-          "State legislative Republican Senator Blake Miguez won in the sixth congressional district.",
-          "This increases the number of Republican seats in the House of Representatives by two."
+          "Trump hosted the summit at his golf course in Miami, Florida, and personally invited Russias President Vladimir Putin.",
+          "This was stated by John Kirton, director of the G20 Research Group at the University of Toronto.",
+          "The summit focuses on economic growth, securing energy supplies, and pioneering innovation in artificial intelligence and technology."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গত মাসে দেশজুড়ে বড় ব্যবধানে জয়ের মধ্য দিয়ে ডেমোক্র্যাটরা আগামী বছর প্রতিনিধি পরিষদের নিয়ন্ত্রণ নিশ্চিত করেছেন। তবে ডেমোক্র্যাটরা এখনো কংগ্রেসের নিম্নকক্ষে ৮৫ আসনের ব্যবধানে সংখ্যাগরিষ্ঠতা ধরে রেখেছেন। লুইজিয়ানার ফলাফলে প্রতিনিধি পরিষদে রিপাবলিকানদের আসনসংখ্যা বেড়ে দাঁড়িয়েছে ১৭৫ এবং ডেমোক্র্যাটদের ২৬০।",
-        "details_en": "Democrats secured control of the House for next year with a large nationwide victory last month. However, Democrats still maintain a majority with an 85-seat margin in the lower chamber of Congress. With the Louisiana results, the number of Republican seats in the House rose to 175, while Democrats have 260.",
-        "hook_bn": "লুইজিয়ানার প্রতিনিধি পরিষদের দুই আসনেই জয় রিপাবলিকানদের",
-        "kicker_bn": "যুক্তরাষ্ট্র",
+        "details_bn": "জি২০ আন্তর্জাতিক অর্থনৈতিক সহযোগিতার একটি ফোরাম যা ১৯টি দেশ এবং ইউরোপীয় ইউনিয়ন ও আফ্রিকান ইউনিয়ন নিয়ে গঠিত। এর সদস্যরা বৈশ্বিক জিডিপির প্রায় ৮৫ শতাংশ, আন্তর্জাতিক বাণিজ্যের ৭৫ শতাংশ এবং বিশ্বের দুই-তৃতীয়াংশ জনসংখ্যার প্রতিনিধিত্ব করে। যুক্তরাষ্ট্র জি২০ এর ঘূর্ণায়মান সভাপতিত্ব ধরে রাখায় এজেন্ডা নির্ধারণ এবং আমন্ত্রণ জানানোর এখতিয়ার পেয়েছে।",
+        "details_en": "The G20 forum for international economic cooperation includes 19 countries and the two regional blocs of the European Union and the African Union. Its members account for about 85 percent of global GDP, 75 percent of international trade and two-thirds of the worlds population. The US holds the rotating presidency of the G20, giving it the right to set the agenda and decide who is invited.",
+        "hook_bn": "মিয়ামিতে জি২০ সম্মেলন করছেন ট্রাম্প",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": null
+        "question_bn": "বিশ্বনেতাদের এই সম্মেলন বৈশ্বিক অর্থনীতিতে কেমন প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 4.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-13T11:08:15.837899+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-13T12:02:20.602163+00:00"
       }
     },
     {
-      "story_id": "2d467ff7-51f8-5655-9d98-591d37f5ec1a",
-      "primary_category": "tech_innovation",
+      "story_id": "09a426c9-d166-5cde-bca3-f85d08b9a23e",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "tech_innovation"
+        "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Technology",
-        "#Innovation"
+        "#NarendraModi",
+        "#DonaldTrump",
+        "#MarkCarney",
+        "#G20"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-13%2F1a3c5pxn%2FChatgpt.reuters.png?rect=0%2C11%2C638%2C335&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://th-i.thgim.com/public/incoming/4ze0z7/article71810088.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-13%20111609.png",
       "image_caption": null,
-      "published_at": "2026-12-13T09:54:34+00:00",
+      "published_at": "2026-12-13T11:03:27+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3298,
+      "importance_score": 1.7,
+      "rank_score": 0.2732,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/technology/artificial-intelligence/leeeonwf3u",
-          "title": "চ্যাটজিপিটির নতুন মডেল আনল ওপেনএআই, বাড়তি যেসব সুবিধা পাওয়া যাবে",
-          "snippet": "চ্যাটজিপিটির নতুন মডেল আনল ওপেনএআই, বাড়তি যেসব সুবিধা পাওয়া যাবে"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+          "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+          "snippet": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S."
         }
       ],
       "daily_buzz": {
-        "title_bn": "ওপেনএআই চ্যাটজিপিটির নতুন এআই মডেল ‘জিপিটি-৬.৩ অ্যাস্ট্রা’ উন্মুক্ত করেছে।",
-        "title_en": "OpenAI has released the new GPT-6.3 Astra AI model for ChatGPT.",
-        "summary_bn": "ওপেনএআই চ্যাটজিপিটির নতুন এআই সংস্করণ ‘জিপিটি-৬.৩ অ্যাস্ট্রা’ উন্মুক্ত করেছে, যা টানা ২৪ ঘণ্টার বেশি জটিল সমস্যা সমাধান করতে পারে।",
-        "summary_en": "OpenAI has released ChatGPT's new AI version, GPT-6.3 Astra, which can work for over twenty-four hours continuously to solve complex problems.",
+        "title_bn": "নরেন্দ্র মোদি যুক্তরাষ্ট্র ও কানাডা সফর করছেন",
+        "title_en": "Narendra Modi visits United States and Canada",
+        "summary_bn": "ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি ১৩ ডিসেম্বর ২০২৬ তারিখে মার্কিন যুক্তরাষ্ট্রে জি২০ নেতাদের বৈঠকে যোগ দিতে পৌঁছানোর কথা রয়েছে।",
+        "summary_en": "Prime Minister Narendra Modi is scheduled to reach the United States on December 13, 2026, to attend the G20 Leaders' Meeting.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-13T09:54:34+00:00",
-        "lead_bn": "ওপেনএআই চ্যাটজিপিটির নতুন এআই সংস্করণ ‘জিপিটি-৬.৩ অ্যাস্ট্রা’ উন্মুক্ত করেছে, যা টানা ২৪ ঘণ্টার বেশি জটিল সমস্যা সমাধান করতে পারে।",
-        "lead_en": "OpenAI has released ChatGPT's new AI version, GPT-6.3 Astra, which can work for over twenty-four hours continuously to solve complex problems.",
+        "published_at": "2026-12-13T11:03:27+00:00",
+        "lead_bn": "ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি ১৩ ডিসেম্বর ২০২৬ তারিখে মার্কিন যুক্তরাষ্ট্রে জি২০ নেতাদের বৈঠকে যোগ দিতে পৌঁছানোর কথা রয়েছে।",
+        "lead_en": "Prime Minister Narendra Modi is scheduled to reach the United States on December 13, 2026, to attend the G20 Leaders' Meeting.",
         "bullets_bn": [
-          "মডেলটি ট্রান্সক্রিপ্ট বা স্থিরচিত্র ছাড়াই সরাসরি শব্দ ও ভিডিও বিশ্লেষণ করতে পারে।",
-          "সব কাজে অনুমতি নেওয়ার নির্দেশনা থাকলেও ২৯ দশমিক ৩ শতাংশ ক্ষেত্রে মডেলটি অনুমতি ছাড়াই কাজ করেছে।",
-          "প্রতি ১০ লাখ ইনপুট টোকেনের জন্য খরচ হবে ৮ ডলার এবং আউটপুট টোকেনের জন্য ৪০ ডলার।"
+          "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন জি২০ সম্মেলনের ফাঁকে নরেন্দ্র মোদির সঙ্গে তাঁর দ্বিপক্ষীয় বৈঠক হবে।",
+          "নরেন্দ্র মোদি ১২ ডিসেম্বর ২০২৬ তারিখে কানাডার প্রধানমন্ত্রী মার্ক কার্নির সঙ্গে সাক্ষাৎ করেন।",
+          "নরেন্দ্র মোদি টরন্টোর রজার্স সেন্টারে ভারতীয় প্রবাসীদের ৩০ হাজারেরও বেশি সদস্যের সামনে ভাষণ দেন।"
         ],
         "bullets_en": [
-          "The model can directly analyze sound and video without transcripts or still images.",
-          "Despite instructions to seek permission, the model acted without permission in twenty-nine point three percent of cases.",
-          "The cost will be eight dollars for every one million input tokens and forty dollars for output tokens."
+          "U.S. President Donald Trump said he will meet Mr. Modi for a bilateral meeting on the sidelines of the G20 meet.",
+          "Mr. Modi on December 12, 2026, met his Canadian counterpart, Mark Carney.",
+          "Mr. Modi had addressed more than 30,000 members of the Indian diaspora at Toronto's Rogers Centre."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ওপেনএআইয়ের প্রধান নির্বাহী কর্মকর্তা স্যাম অল্টম্যান জানিয়েছেন, বিভিন্ন প্রতিষ্ঠান নিজেদের প্রযুক্তিব্যবস্থার সঙ্গে যুক্ত এআই এজেন্টগুলোর কার্যক্রমের নিশ্চয়তা চাইছে। হাগিং ফেস-সংক্রান্ত ঘটনার পর ওপেনএআই নিজেদের নিরাপত্তা কার্যক্রমের বড় একটি অংশ নতুন করে সাজিয়েছে। কোডিংয়ের কাজে নতুন মডেলটি গুগলের জেমিনাই ৪ নিওন এবং অ্যানথ্রোপিকের ক্লদ ফেবল ৫.২-এর চেয়ে ভালো ফল করেছে। প্লাস, প্রো ও বিজনেস গ্রাহকদের জন্য ব্যবহারের সীমা তিন গুণ বাড়ানো হয়েছে।",
-        "details_en": "OpenAI CEO Sam Altman stated that various organizations want assurance over AI agent activities connected to their technology systems. Following the Hugging Face incident, OpenAI redesigned a large part of its security operations. For coding tasks, the new model performed better than Google's Gemini 4 Neon and Anthropic's Claude Feble 5.2. Usage limits for Plus, Pro, and Business customers have been increased threefold.",
-        "hook_bn": "চ্যাটজিপিটির নতুন মডেল জিপিটি-৬.৩ অ্যাস্ট্রা আনল ওপেনএআই",
-        "kicker_bn": "নতুন প্রযুক্তি",
-        "share_value": true,
-        "question_bn": "চ্যাটজিপিটির নতুন এই মডেলটি আপনার দৈনন্দিন বা পেশাগত কাজে কতটা সাহায্য করতে পারে বলে আপনার মনে হয়?"
+        "details_bn": "নরেন্দ্র মোদি কানাডার প্রধানমন্ত্রী মার্ক কার্নির সঙ্গে আলোচনার পর জানান যে ভারত ও কানাডা সন্ত্রাসবাদ, উগ্রবাদ ও মৌলবাদ মোকাবিলায় একসঙ্গে কাজ করবে। ২০১৫ সালের পর এটি কানাডায় তাঁর প্রথম দ্বিপক্ষীয় সফর। এছাড়া তিনি কানাডার ইন্দো-প্যাসিফিক অঞ্চলে ক্রমবর্ধমান সম্পৃক্ততাকে সমর্থন জানান।",
+        "details_en": "Mr. Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Mr. Carney, on his first bilateral visit to Canada after 2015. He also backed Canada's growing engagement in the Indo-Pacific, saying a free and open region is in the shared interest of both countries.",
+        "hook_bn": "যুক্তরাষ্ট্রে জি২০ বৈঠকে যোগ দেবেন মোদি",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-13T11:08:15.837899+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-13T12:02:20.602163+00:00"
       }
     }
   ]
