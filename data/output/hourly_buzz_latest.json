@@ -1,159 +1,251 @@
 {
-  "updated_at": "2026-12-13T21:00:46.816314",
-  "total_stories": 2,
+  "updated_at": "2026-12-13T22:00:47.123786",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "b4f24c2c-e73e-596d-ab8a-11904877d355",
-      "primary_category": "climate_environment",
+      "story_id": "245b48c8-793a-5005-9ea2-d727d5695913",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "climate_environment",
-        "society_education",
-        "governance_law"
+        "sports_fitness",
+        "climate_environment"
       ],
       "region": "national",
       "tags": [
-        "#Climate",
-        "#Environment"
+        "#Sports",
+        "#BangladeshCricket"
       ],
-      "image_url": "https://images.unsplash.com/photo-1593091285708-8dc58f9ff4b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmlyZSUyMGRlc3Ryb3lzJTIwaG91c2VzJTIwc2hvcCUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTcxOTU2NzN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-13%2Fp274kw25%2F065105-01-02.jpg?rect=0%2C0%2C6192%2C3251&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-13T20:32:50+00:00",
+      "published_at": "2026-12-13T19:32:34+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6821,
+      "importance_score": 7.75,
+      "rank_score": 5.2036,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826200/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80-%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%A8",
-          "title": "রাঙ্গামাটির কেরানী পাহাড়ে ভয়াবহ অগ্নিকাণ্ড, পুড়লো ১২ বসতঘর ও এক দোকান",
-          "snippet": "রাঙ্গামাটির কেরানী পাহাড়ে ভয়াবহ অগ্নিকাণ্ড, পুড়লো ১২ বসতঘর ও এক দোকান"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/2wbvqn5rhp",
+          "title": "আরও একবার বৃষ্টিতে বাঁচল বাংলাদেশ",
+          "snippet": "আরও একবার বৃষ্টিতে বাঁচল বাংলাদেশ"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/third-t20-rain-interrupted-proteas-lead-series/",
+          "title": "তৃতীয় টি-টুয়েন্টিতেও বৃষ্টির হানা, ১-০তে সিরিজ প্রোটিয়াদের",
+          "snippet": "তৃতীয় টি-টুয়েন্টিতেও বৃষ্টির হানা, ১-০তে সিরিজ প্রোটিয়াদের"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1190045",
+          "title": "বৃষ্টিতে ভেসে গেলো তৃতীয় টি-২০ও, সিরিজ দক্ষিণ আফ্রিকার",
+          "snippet": "বৃষ্টিতে ভেসে গেলো তৃতীয় টি-২০ও, সিরিজ দক্ষিণ আফ্রিকার"
         },
         {
           "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/505164",
-          "title": "রাঙামাটির কেরানী পাহাড়ে ভয়াবহ অগ্নিকাণ্ড, পুড়লো ১২ বসতঘর ও এক দোকান",
-          "snippet": "রাঙামাটির কেরানী পাহাড়ে ভয়াবহ অগ্নিকাণ্ড, পুড়লো ১২ বসতঘর ও এক দোকান"
+          "url": "https://www.dhakapost.com/sports/505165",
+          "title": "ভেস্তে গেল তৃতীয় টি-টোয়েন্টিও, সিরিজ দক্ষিণ আফ্রিকার",
+          "snippet": "ভেস্তে গেল তৃতীয় টি-টোয়েন্টিও, সিরিজ দক্ষিণ আফ্রিকার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাঙামাটির কেরানী পাহাড়ে অগ্নিকাণ্ডে ১২ বসতঘর ও এক দোকান পুড়ে গেছে",
-        "title_en": "Fire destroys 12 houses and a shop in Kerani Hill, Rangamati",
-        "summary_bn": "রাঙামাটির কেরানী পাহাড় এলাকায় অগ্নিকাণ্ডে ১২টি বসতঘর ও ১টি দোকান পুড়ে গেছে।",
-        "summary_en": "A fire has burned down 12 residential houses and one shop in the Kerani Hill area of Rangamati.",
+        "title_bn": "বৃষ্টির কারণে পরিত্যক্ত হলো বাংলাদেশ ও দক্ষিণ আফ্রিকার তৃতীয় টি-টোয়েন্টি ম্যাচ।",
+        "title_en": "Third T20 match between Bangladesh and South Africa abandoned due to rain.",
+        "summary_bn": "বৃষ্টির কারণে সেঞ্চুরিয়নে বাংলাদেশ ও দক্ষিণ আফ্রিকার তৃতীয় ও শেষ টি-টোয়েন্টি ম্যাচটি পরিত্যক্ত হয়েছে।",
+        "summary_en": "The third and final T20 match between Bangladesh and South Africa in Centurion was abandoned due to rain.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
-          "society_education",
-          "governance_law"
+          "sports_fitness",
+          "climate_environment"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-13T20:32:50+00:00",
-        "lead_bn": "রাঙামাটির কেরানী পাহাড় এলাকায় অগ্নিকাণ্ডে ১২টি বসতঘর ও ১টি দোকান পুড়ে গেছে।",
-        "lead_en": "A fire has burned down 12 residential houses and one shop in the Kerani Hill area of Rangamati.",
+        "published_at": "2026-12-13T19:32:34+00:00",
+        "lead_bn": "বৃষ্টির কারণে সেঞ্চুরিয়নে বাংলাদেশ ও দক্ষিণ আফ্রিকার তৃতীয় ও শেষ টি-টোয়েন্টি ম্যাচটি পরিত্যক্ত হয়েছে।",
+        "lead_en": "The third and final T20 match between Bangladesh and South Africa in Centurion was abandoned due to rain.",
         "bullets_bn": [
-          "১৩ ডিসেম্বর সন্ধ্যা পৌনে ৭টার দিকে এ অগ্নিকাণ্ডের ঘটনা ঘটে।",
-          "ফায়ার সার্ভিস ও স্থানীয়দের প্রায় দেড় ঘণ্টার প্রচেষ্টায় আগুন নিয়ন্ত্রণে আসে।",
-          "স্থানীয় সূত্রে জানা যায়, এলাকার বাসিন্দা মনির হোসেনের রান্নাঘর থেকে আগুনের সূত্রপাত হয়।"
+          "বৃষ্টির কারণে খেলা বন্ধ হওয়ার আগে বাংলাদেশ ৫.১ ওভারে ৫ উইকেট হারিয়ে ৩২ রান সংগ্রহ করে।",
+          "কেভিন বশের ফেক ফিল্ডিংয়ের কারণে বাংলাদেশ পেনাল্টি হিসেবে ৫ রান পায়।",
+          "দুই ম্যাচ পরিত্যক্ত হওয়ায় দক্ষিণ আফ্রিকা ১-০ ব্যবধানে টি-টোয়েন্টি সিরিজ জিতে নেয়।"
         ],
         "bullets_en": [
-          "The fire incident took place on 13 December at around 6:45 PM.",
-          "The fire was brought under control through the efforts of fire service and locals for about an hour and a half.",
-          "According to local sources, the fire originated from the kitchen of local resident Monir Hossain."
+          "Bangladesh scored 32 runs for the loss of 5 wickets in 5.1 overs before rain stopped play.",
+          "Bangladesh received 5 penalty runs due to fake fielding by Kevin Bosch.",
+          "South Africa won the T20 series 1-0 as two matches were abandoned."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সন্ধের দিকে কেরানী পাহাড় এলাকার বাসিন্দা মনির হোসেনের রান্নাঘর থেকে আগুনের সূত্রপাত হয়। মুহূর্তেই আগুন চারদিকে ছড়িয়ে পড়ে এবং আশপাশের ঘরবাড়ি ও একটি দোকান পুড়ে যায়।",
-        "details_en": "In the evening, the fire originated from the kitchen of Kerani Hill area resident Monir Hossain. Instantly the fire spread all around and burned nearby houses and a shop.",
-        "hook_bn": "রাঙামাটির কেরানী পাহাড়ে ভয়াবহ অগ্নিকাণ্ড",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-13T21:01:18.971053+00:00"
-      }
-    },
-    {
-      "story_id": "1a088198-a31b-593d-ac76-2f0caf860a85",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "climate_environment",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#WestBengal",
-        "#CoalMine"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NzE5NTY3Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-13T20:21:51+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6539,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/world/427485/west-bengal-coal-mine-blast-injures-4-over-60",
-          "title": "West Bengal coal mine blast injures 4, over 60 feared trapped",
-          "snippet": "West Bengal coal mine blast injures 4, over 60 feared trapped"
-        },
-        {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826195/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%95%E0%A7%9F%E0%A6%B2%E0%A6%BE-%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7-%E0%A6%86%E0%A6%9F%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%9C%E0%A6%BE%E0%A6%B0",
-          "title": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার শঙ্কা ৪৮ শ্রমিকের",
-          "snippet": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণে নিহত ১, আটকা পড়ার শঙ্কা ৪৮ শ্রমিকের"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "পশ্চিমবঙ্গের কয়লা খনিতে বিস্ফোরণে শ্রমিক নিহত ও আটকা",
-        "title_en": "Coal mine blast in West Bengal leaves worker dead and trapped",
-        "summary_bn": "ভারতের পশ্চিমবঙ্গের আসানসোলে একটি ভূগর্ভস্থ কয়লা খনিতে বিস্ফোরণে এক শ্রমিক নিহত এবং ৪৮ জন আটকা পড়েছেন বলে আশঙ্কা করা হচ্ছে।",
-        "summary_en": "One worker was killed and 48 others are feared trapped following an explosion at an underground coal mine in Asansol, West Bengal.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "climate_environment",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-13T20:21:51+00:00",
-        "lead_bn": "ভারতের পশ্চিমবঙ্গের আসানসোলে একটি ভূগর্ভস্থ কয়লা খনিতে বিস্ফোরণে এক শ্রমিক নিহত এবং ৪৮ জন আটকা পড়েছেন বলে আশঙ্কা করা হচ্ছে।",
-        "lead_en": "One worker was killed and 48 others are feared trapped following an explosion at an underground coal mine in Asansol, West Bengal.",
-        "bullets_bn": [
-          "বিস্ফোরণের পর খনি থেকে চারজন শ্রমিককে উদ্ধার করা হয়েছে।",
-          "পুলিশের সন্দেহ খনির ভেতরে মিথেন গ্যাসের জমে থাকা বিস্ফোরণ ঘটাতে পারে।",
-          "চিনাকুড়ি নম্বর ৩ কয়লাখনিতে রোববার সন্ধ্যায় এই বিস্ফোরণ ঘটে।"
-        ],
-        "bullets_en": [
-          "Four workers were rescued from the mine following the explosion.",
-          "Police suspected that a methane gas buildup inside the mine may have triggered the explosion.",
-          "The explosion occurred on Sunday evening at the Chinakuri number 3 coal mine."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ভারতের পশ্চিমবঙ্গের আসানসোলে চিনাকুড়ি নম্বর ৩ কয়লাখনিতে রোববার সন্ধ্যায় বিস্ফোরণ ঘটে। খনিটি মাইন ডেভেলপার অ্যান্ড অপারেটর ব্যবস্থার আওতায় একটি বেসরকারি প্রতিষ্ঠান পরিচালনা করে। পুলিশ জানিয়েছে খনিতে মিথেন গ্যাস জমে থাকার কারণে এই বিস্ফোরণ ঘটে থাকতে পারে, তবে সঠিক কারণ এখনও স্পষ্ট নয়।",
-        "details_en": "The explosion occurred on Sunday evening at the Chinakuri number 3 coal mine in Asansol, West Bengal. The mine is operated by a private company under the Mine Developer and Operator system. Police suspected a methane gas buildup inside the mine may have triggered the explosion, though the exact cause remains unclear.",
-        "hook_bn": "পশ্চিমবঙ্গের কয়লা খনিতে বিস্ফোরণ, নিহত ১",
+        "details_bn": "দক্ষিণ আফ্রিকার বিপক্ষে প্রথম টি-টোয়েন্টিতে বাংলাদেশ ৭ উইকেটে হেরেছিল। দ্বিতীয় ম্যাচও বৃষ্টিতে ভেস্তে গিয়েছিল। সেঞ্চুরিয়নে তৃতীয় ম্যাচেও বৃষ্টির হানা দেয় এবং ম্যাচ পরিত্যক্ত হয়। এর আগে দুই টেস্ট ও তিন ওয়ানডের সব কটিতেই বাংলাদেশ হারে।",
+        "details_en": "Bangladesh lost the first T20 against South Africa by 7 wickets. The second match was also washed out by rain. Rain interrupted the third match in Centurion as well, leading to abandonment. Earlier, Bangladesh lost all two Tests and three ODIs.",
+        "hook_bn": "সেঞ্চুরিয়নে বৃষ্টিতে পরিত্যক্ত বাংলাদেশ-দক্ষিণ আফ্রিকা ম্যাচ",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-13T22:02:23.705919+00:00"
+      }
+    },
+    {
+      "story_id": "34b194dd-f037-5fcf-8f00-33df107db955",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-13%2Fh1ctx6vl%2FDU-job.jpg?rect=0%2C454%2C4032%2C2117&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-13T20:22:02+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 3.8389,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/pvymjjfn4q",
+          "title": "‘কোটা না মেধা—স্লোগানের গুরুত্ব বোঝেন না বলেই চাকরিতে বাণিজ্য শুরু করেছেন’",
+          "snippet": "‘কোটা না মেধা—স্লোগানের গুরুত্ব বোঝেন না বলেই চাকরিতে বাণিজ্য শুরু করেছেন’"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/826201/%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2",
+          "title": "নিয়োগে স্বচ্ছতার দাবিতে ঢাবিতে শিক্ষার্থীদের মশাল মিছিল",
+          "snippet": "নিয়োগে স্বচ্ছতার দাবিতে ঢাবিতে শিক্ষার্থীদের মশাল মিছিল"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1190047",
+          "title": "নিয়োগে স্বচ্ছতার দাবিতে ঢাবিতে শিক্ষার্থীদের মশাল মিছিল",
+          "snippet": "নিয়োগে স্বচ্ছতার দাবিতে ঢাবিতে শিক্ষার্থীদের মশাল মিছিল"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নিয়োগে দুর্নীতির অভিযোগে ঢাবিতে শিক্ষার্থীদের মশালমিছিল",
+        "title_en": "Students bring out torch procession at DU over recruitment corruption",
+        "summary_bn": "যুব উন্নয়ন অধিদপ্তরের নিয়োগে দুর্নীতির অভিযোগ ও স্বচ্ছ নিয়োগপ্রক্রিয়ার দাবিতে ঢাকা বিশ্ববিদ্যালয়ে মশালমিছিল করেছেন একদল শিক্ষার্থী।",
+        "summary_en": "A group of students held a torch procession at Dhaka University demanding transparent recruitment and protesting corruption in the Youth Development Department.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-13T20:22:02+00:00",
+        "lead_bn": "যুব উন্নয়ন অধিদপ্তরের নিয়োগে দুর্নীতির অভিযোগ ও স্বচ্ছ নিয়োগপ্রক্রিয়ার দাবিতে ঢাকা বিশ্ববিদ্যালয়ে মশালমিছিল করেছেন একদল শিক্ষার্থী।",
+        "lead_en": "A group of students held a torch procession at Dhaka University demanding transparent recruitment and protesting corruption in the Youth Development Department.",
+        "bullets_bn": [
+          "রোববার রাত নয়টার দিকে বিশ্ববিদ্যালয়ের কেন্দ্রীয় গ্রন্থাগারের সামনে থেকে মিছিলটি শুরু হয়।",
+          "বক্তারা রাজনৈতিক পরিচয় বা পারিবারিক রাজনৈতিক সংশ্লিষ্টতাকে ভেরিফিকেশনের মানদণ্ড না করার দাবি জানান।",
+          "মিছিল শেষে ডাকসু ভবনের সামনে একটি সংক্ষিপ্ত সমাবেশ অনুষ্ঠিত হয়।"
+        ],
+        "bullets_en": [
+          "The procession started from in front of the central library of the university around nine o'clock on Sunday night.",
+          "Speakers demanded that political identity or family political affiliation should not be the criterion for verification.",
+          "A brief rally was held in front of the DUCSU building at the end of the procession."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সমাবেশে বক্তারা অভিযোগ করেন, যুব উন্নয়ন অধিদপ্তরের নিয়োগ পরীক্ষায় অংশ নেওয়া কয়েকজন পরীক্ষার্থী এমসিকিউর উত্তর না দিয়ে সাদা খাতা জমা দিয়েও প্রিলিমিনারি ও লিখিত পরীক্ষায় উত্তীর্ণ হয়েছেন। পাশাপাশি পেট্রোবাংলার লিখিত পরীক্ষার নম্বর কমিয়ে ভাইভার নম্বর বাড়ানোর সিদ্ধান্তের সমালোচনা করা হয়।",
+        "details_en": "Speakers at the rally alleged that several candidates in the Youth Development Department recruitment exam passed the preliminary and written tests despite submitting blank answer sheets without answering multiple-choice questions. They also criticized the decision to reduce written test marks and increase viva marks for Petrochemical recruitment.",
+        "hook_bn": "চাকরিতে নিয়োগ–বাণিজ্য যাঁরা করছেন, আমরা স্পষ্ট ভাষায় বলতে চাই",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "সরকারি চাকরির নিয়োগ প্রক্রিয়ায় স্বচ্ছতা নিশ্চিত করতে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-13T22:02:23.705919+00:00"
+      }
+    },
+    {
+      "story_id": "166a0bf8-0ba0-5e52-81bb-6dc98ad624cd",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#PopeLeoXIV",
+        "#Vatican",
+        "#Cardinals"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/vj7feo/article71811194.ece/alternates/LANDSCAPE_1200/Vatican_Pope_43758.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-13T14:35:23+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 1.9687,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece",
+          "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church",
+          "snippet": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church"
+        },
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf",
+          "title": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+          "snippet": "Pope Leo XIV appoints 7 new cardinals in first papal picks"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পোপ লিউ চতুর্দশ সাতজন নতুন কার্ডিনাল ঘোষণা করেছেন।",
+        "title_en": "Pope Leo XIV announces seven new cardinals.",
+        "summary_bn": "পোপ লিউ চতুর্দশ গত ১৩ ডিসেম্বর ২০২৬ তারিখে তার প্রথম সাতজন নতুন কার্ডিনাল নিয়োগের ঘোষণা দিয়েছেন।",
+        "summary_en": "Pope Leo XIV announced his first seven new cardinals on December 13, 2026.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-13T14:35:23+00:00",
+        "lead_bn": "পোপ লিউ চতুর্দশ গত ১৩ ডিসেম্বর ২০২৬ তারিখে তার প্রথম সাতজন নতুন কার্ডিনাল নিয়োগের ঘোষণা দিয়েছেন।",
+        "lead_en": "Pope Leo XIV announced his first seven new cardinals on December 13, 2026.",
+        "bullets_bn": [
+          "নিয়োগপ্রাপ্তদের মধ্যে নিউইয়র্ক ও প্যারিসের আর্চবিশপদের নাম রয়েছে।",
+          "পোপ লিউ জানিয়েছেন যে তিনি আগামী ২২ ফেব্রুয়ারি এক বিশেষ কনসিস্টরিতে এই কার্ডিনালদের সৃষ্টি করবেন।",
+          "এই নিয়োগের ফলে পরবর্তীতে নতুন পোপ নির্বাচনের দায়িত্ব পালনকারী চার্চের রাজকুমারদের সংখ্যা বৃদ্ধি পেল।"
+        ],
+        "bullets_en": [
+          "The new appointees include the archbishops of New York and Paris.",
+          "Pope Leo said he would create the cardinals at a special consistory on February 22.",
+          "The appointments expand the group of churchmen who will eventually elect his successor."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "সাতজন নতুন কার্ডিনাল ঘোষণা পোপের",
+        "kicker_bn": "ভ্যাটিকান",
+        "share_value": false,
+        "question_bn": null
+      },
       "desk_importance": 5.0,
       "outlet_count": 2,
-      "trending": false,
+      "trending": true,
       "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-13T21:01:18.971053+00:00"
+        "checked_at": "2026-12-13T22:02:23.705919+00:00"
       }
     }
   ]
