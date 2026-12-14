@@ -1,262 +1,385 @@
 {
-  "updated_at": "2026-12-14T04:00:47.768844",
-  "total_stories": 4,
+  "updated_at": "2026-12-14T05:00:52.327395",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "a117a920-a23e-53d9-ad74-d06455009e11",
-      "primary_category": "world_diplomacy",
+      "story_id": "fd68889b-6509-52cf-8b5c-6d17ffb520da",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "world_diplomacy"
+        "tech_innovation",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#BTRC",
+        "#SIMLimit",
+        "#Bangladesh"
       ],
-      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5NzIyMDg3OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/03/25/mobile-sim-declined.png",
       "image_caption": null,
-      "published_at": "2026-12-14T03:53:06+00:00",
+      "published_at": "2026-12-14T04:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.6,
-      "rank_score": 4.3219,
+      "importance_score": 7.0,
+      "rank_score": 4.6159,
       "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/telecom/459cr-sims-face-disconnection-btrc-plans-new-curbs-1632441",
+          "title": "4.59cr SIMs face disconnection as BTRC plans new curbs",
+          "snippet": "4.59cr SIMs face disconnection as BTRC plans new curbs"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বিটিআরসি পরিকল্পনা করায় ৪.৫৯ কোটি সিম সংযোগ বিচ্ছিন্ন হওয়ার ঝুঁকিতে রয়েছে।",
+        "title_en": "Over four crore SIM cards face disconnection as BTRC plans curbs.",
+        "summary_bn": "জাতীয় পরিচয়পত্রপ্রতি সিম নিবন্ধনের সীমা ১০ থেকে কমিয়ে পাঁচ করার সরকারি পরিকল্পনার কারণে চার কোটি উনপঞ্চাশ লাখ সিম সংযোগ বিচ্ছিন্ন হওয়ার ঝুঁকিতে রয়েছে।",
+        "summary_en": "A government plan to halve the SIM ownership limit per national identity card from 10 to five puts 4.59 crore connections at risk.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-14T04:00:00+00:00",
+        "lead_bn": "জাতীয় পরিচয়পত্রপ্রতি সিম নিবন্ধনের সীমা ১০ থেকে কমিয়ে পাঁচ করার সরকারি পরিকল্পনার কারণে চার কোটি উনপঞ্চাশ লাখ সিম সংযোগ বিচ্ছিন্ন হওয়ার ঝুঁকিতে রয়েছে।",
+        "lead_en": "A government plan to halve the SIM ownership limit per national identity card from 10 to five puts 4.59 crore connections at risk.",
+        "bullets_bn": [
+          "বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন বা বিটিআরসি নথির তথ্য অনুযায়ী এই পদক্ষেপে এক কোটি একাত্তর লাখ জাতীয় পরিচয়পত্রধারী প্রভাবিত হতে পারেন।",
+          "আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সুপারিশের ভিত্তিতে স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশ অনুযায়ী এই সিদ্ধান্ত নেওয়া হয়েছে বলে জানিয়েছেন বিটিআরসি কমিশনার ব্রিগেডিয়ার জেনারেল (অব.) ইকবাল আহমেদ।",
+          "অক্টোবর মাসে বাংলাদেশে প্রায় উনিশ কোটি উনিশ লাখ সচল মোবাইল সংযোগ ছিল।"
+        ],
+        "bullets_en": [
+          "The move could affect 1.71 crore NID holders, according to Bangladesh Telecommunication Regulatory Commission documents.",
+          "Brig Gen (retd) Iqbal Ahmed said the decision came from the government following recommendations from law enforcement agencies.",
+          "Bangladesh had around 19.19 crore active mobile connections in October 2026."
+        ],
+        "impact_bn": "এই পরিকল্পনার কারণে ব্যবহারকারীদের আর্থিক লেনদেন ব্যাহত হতে পারে এবং ব্যবসার খরচ বৃদ্ধি পেতে পারে।",
+        "impact_en": "The plan could disrupt financial transactions and raise business costs.",
+        "details_bn": "সেপ্টেম্বর মাসে সরকার বিটিআরসিকে এই সীমা কার্যকর করার নির্দেশ দেয়, যার ফলে চার কোটি উনপঞ্চাশ লাখ সংযোগ বাতিলের ঝুঁকিতে পড়ে। প্রস্তাবিত নিয়মে জরুরি বা অন্যান্য বৈধ পরিস্থিতিতে গ্রাহকরা কীভাবে অতিরিক্ত সংযোগ পেতে পারেন তা স্পষ্ট করা হয়নি। মোবাইল অপারেটররা সতর্ক করে বলেছেন যে এই বিধিনিষেধ প্রতিযোগিতা দুর্বল করতে পারে এবং গ্রাহক অর্জনকে নিরুৎসাহিত করতে পারে।",
+        "details_en": "In September, the government asked BTRC to enforce the limit, putting about 4.59 crore connections at risk of de-registration. The proposed rule does not clarify how customers could obtain additional connections in emergencies or other legitimate circumstances. Mobile operators warn that the restriction could weaken competition and discourage customer acquisition.",
+        "hook_bn": "৪ কোটি ৫৯ লাখ সিম সংযোগ ঝুঁকিতে",
+        "kicker_bn": "নতুন কড়াকড়ি",
+        "share_value": true,
+        "question_bn": "আপনার জাতীয় পরিচয়পত্রে কয়টি সিম নিবন্ধিত আছে?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-14T05:02:26.065322+00:00"
+      }
+    },
+    {
+      "story_id": "e844b735-607a-52d6-b7ea-681651864952",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#Climate",
+        "#Environment"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-14%2Fwgnl04lm%2FWhatsApp-Image-2026-12-14-at-10.10.37-AM.jpeg?rect=0%2C66%2C1599%2C839&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-14T03:31:40+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 3.8729,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/environment/s6s9sr7ako",
+          "title": "দুই বিভাগে হতে পারে বৃষ্টি, কুয়াশা আজ কমলেও আসছে শৈত্যপ্রবাহ",
+          "snippet": "দুই বিভাগে হতে পারে বৃষ্টি, কুয়াশা আজ কমলেও আসছে শৈত্যপ্রবাহ"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/capital/post-1233161/",
+          "title": "রাজধানীতে আজও বৃষ্টির আভাস",
+          "snippet": "রাজধানীতে আজও বৃষ্টির আভাস"
+        },
         {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1190078",
-          "title": "ইরান নিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রীর মনোভাব নেতানিয়াহুর মতোই",
-          "snippet": "ইরান নিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রীর মনোভাব নেতানিয়াহুর মতোই"
+          "url": "https://www.jagonews24.com/country/news/1190093",
+          "title": "পঞ্চগড়ে গুঁড়ি গুঁড়ি বৃষ্টিতে কনকনে শীত",
+          "snippet": "পঞ্চগড়ে গুঁড়ি গুঁড়ি বৃষ্টিতে কনকনে শীত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইরান নিয়ে গাদি আইজেনকটের মনোভাব নেতানিয়াহুর মতোই",
-        "title_en": "Gadi Eisenkot attitude on Iran like Netanyahu says Trump",
-        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প মন্তব্য করেছেন যে ইরান নিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইজেনকটের মনোভাব নেতানিয়াহুর মতোই।",
-        "summary_en": "US President Donald Trump commented that Israeli new Prime Minister Gadi Eisenkot attitude on Iran is like Netanyahu.",
+        "title_bn": "দুই বিভাগে বৃষ্টির সম্ভাবনা ও শৈত্যপ্রবাহের পূর্বাভাস",
+        "title_en": "Rain forecast in two divisions and cold wave ahead",
+        "summary_bn": "আবহাওয়া অধিদপ্তর জানিয়েছে, বরিশাল ও চট্টগ্রাম বিভাগে বৃষ্টির সম্ভাবনা রয়েছে এবং পরবর্তীতে শৈত্যপ্রবাহ আসতে পারে।",
+        "summary_en": "The meteorological department stated that rain is likely in Barishal and Chattogram divisions followed by a cold wave.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "climate_environment"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-14T03:53:06+00:00",
-        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প মন্তব্য করেছেন যে ইরান নিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইজেনকটের মনোভাব নেতানিয়াহুর মতোই।",
-        "lead_en": "US President Donald Trump commented that Israeli new Prime Minister Gadi Eisenkot attitude on Iran is like Netanyahu.",
+        "published_at": "2026-12-14T03:31:40+00:00",
+        "lead_bn": "আবহাওয়া অধিদপ্তর জানিয়েছে, বরিশাল ও চট্টগ্রাম বিভাগে বৃষ্টির সম্ভাবনা রয়েছে এবং পরবর্তীতে শৈত্যপ্রবাহ আসতে পারে।",
+        "lead_en": "The meteorological department stated that rain is likely in Barishal and Chattogram divisions followed by a cold wave.",
         "bullets_bn": [
-          "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরান নিয়ে মন্তব্য করেছেন।",
-          "ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইজেনকট।",
-          "তার মনোভাব নেতানিয়াহুর মতোই বলে জানানো হয়েছে।"
+          "কিশোরগঞ্জের নিকলীতে সর্বোচ্চ ৬২ মিলিমিটার বৃষ্টি রেকর্ড করা হয়েছে।",
+          "আবহাওয়াবিদ মো. শাহিনুল ইসলাম জানিয়েছেন তাপমাত্রা ৫ ডিগ্রি সেলসিয়াস পর্যন্ত কমতে পারে।",
+          "১৬ ডিসেম্বরের পর উত্তর, উত্তর-পশ্চিমাঞ্চল ও দক্ষিণ-পশ্চিমাঞ্চলে মৃদু শৈত্যপ্রবাহ বয়ে যেতে পারে।"
         ],
         "bullets_en": [
-          "US President Donald Trump made a comment regarding Iran.",
-          "Gadi Eisenkot is the new Prime Minister of Israel.",
-          "His attitude is stated to be just like Netanyahu."
+          "The highest rainfall of 62 millimeters was recorded in Nikli of Kishoreganj.",
+          "Meteorologist Md. Shahinul Islam stated that temperatures may drop by up to 5 degrees Celsius.",
+          "A mild cold wave may sweep over northern, northwestern, and southwestern regions after December 16."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ইরান নিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রীর মনোভাব",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "impact_bn": "পঞ্চগড়ে গুঁড়ি গুঁড়ি বৃষ্টিতে কনকনে শীত অনুভূত হচ্ছে।",
+        "impact_en": "A biting cold is felt due to drizzle in Panchagarh.",
+        "details_bn": "পশ্চিমা লঘুচাপের কারণে দেশের বিভিন্ন স্থানে থেমে থেমে বৃষ্টি হয়েছে। রাজধানীতে তাপমাত্রা কমে ১৭.২ ডিগ্রি সেলসিয়াসে নেমেছে।",
+        "details_en": "Intermittent rain occurred in various parts of the country due to a westerly low. The temperature in the capital dropped to 17.2 degrees Celsius.",
+        "hook_bn": "দুটি বিভাগে বৃষ্টির সম্ভাবনা ও শৈত্যপ্রবাহ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকায় কি কুয়াশা ও শীতের অনুভূতি বেড়েছে?"
       },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-14T04:01:33.737120+00:00"
+        "checked_at": "2026-12-14T05:02:26.065322+00:00"
       }
     },
     {
-      "story_id": "8408ff87-1c31-5349-8f88-73b44ce96c6d",
-      "primary_category": "governance_law",
+      "story_id": "315a4ffb-3839-5f3f-91c6-4a6a22d7adfb",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy"
+        "climate_environment",
+        "world_diplomacy",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#DhakaAirPollution",
+        "#AQI",
+        "#Dhaka"
       ],
-      "image_url": "https://media.channelionline.com/2026/12/bnp-9362e5.jpeg?w=1200",
+      "image_url": "https://images.unsplash.com/photo-1630987871777-f7b2d62894d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGhha2ElMjBhaXIlMjBxdWFsaXR5JTIwYmVlbiUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTcyMjQ1Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-14T03:16:27+00:00",
+      "published_at": "2026-12-14T03:55:41+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.6,
-      "rank_score": 4.172,
+      "importance_score": 6.25,
+      "rank_score": 3.6644,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/supreme-sacrifice-martyred-intellectuals-will-serve-as-inspiration/",
-          "title": "শহীদ বুদ্ধিজীবীদের আত্মত্যাগ স্বাধীনতা-সার্বভৌমত্ব রক্ষায় অনুপ্রেরণা জোগাবে: প্রধানমন্ত্রী",
-          "snippet": "শহীদ বুদ্ধিজীবীদের আত্মত্যাগ স্বাধীনতা-সার্বভৌমত্ব রক্ষায় অনুপ্রেরণা জোগাবে: প্রধানমন্ত্রী"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/dhaka/427493/dhaka-ranks-3rd-among-world-s-most-polluted-cities",
+          "title": "Dhaka ranks 3rd among world's most polluted cities",
+          "snippet": "Dhaka ranks 3rd among world's most polluted cities"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/environment/qbxxa0n7jd",
+          "title": "বৃষ্টিতেও কমল না ঢাকার বায়ুদূষণ",
+          "snippet": "বৃষ্টিতেও কমল না ঢাকার বায়ুদূষণ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শহীদ বুদ্ধিজীবীদের আত্মত্যাগ স্বাধীনতা রক্ষায় অনুপ্রেরণা জোগাবে: প্রধানমন্ত্রী",
-        "title_en": "Martyred intellectuals' sacrifice will inspire protecting independence, says Prime Minister",
-        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান বলেছেন, শহীদ বুদ্ধিজীবীদের আত্মত্যাগ দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রজন্মের পর প্রজন্মকে অনুপ্রেরণা জোগাবে।",
-        "summary_en": "Prime Minister Tarique Rahman stated that the sacrifice of martyred intellectuals will inspire generations to protect the country's independence and sovereignty.",
+        "title_bn": "ঢাকার বাতাসের মান অস্বাস্থ্যকর হিসেবে চিহ্নিত হয়েছে",
+        "title_en": "Dhaka air quality has been marked as unhealthy",
+        "summary_bn": "ঢাকার বায়ুমান সূচক ১৭৩ ও ১৬৭ রেকর্ড করা হয়েছে এবং শহরটির বায়ুমান অস্বাস্থ্যকর হিসেবে শ্রেণিবদ্ধ করা হয়েছে।",
+        "summary_en": "Dhaka recorded AQI scores of 173 and 167, with its air quality classified as unhealthy.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy"
+          "climate_environment",
+          "world_diplomacy",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-14T03:16:27+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান বলেছেন, শহীদ বুদ্ধিজীবীদের আত্মত্যাগ দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় প্রজন্মের পর প্রজন্মকে অনুপ্রেরণা জোগাবে।",
-        "lead_en": "Prime Minister Tarique Rahman stated that the sacrifice of martyred intellectuals will inspire generations to protect the country's independence and sovereignty.",
+        "published_at": "2026-12-14T03:55:41+00:00",
+        "lead_bn": "ঢাকার বায়ুমান সূচক ১৭৩ ও ১৬৭ রেকর্ড করা হয়েছে এবং শহরটির বায়ুমান অস্বাস্থ্যকর হিসেবে শ্রেণিবদ্ধ করা হয়েছে।",
+        "lead_en": "Dhaka recorded AQI scores of 173 and 167, with its air quality classified as unhealthy.",
         "bullets_bn": [
-          "প্রধানমন্ত্রী বলেন, ১৪ ডিসেম্বর বাংলাদেশের মুক্তিযুদ্ধের ইতিহাসে গভীর শোক, বেদনা ও শ্রদ্ধার দিন।",
-          "তিনি জানান, পাকিস্তানি বাহিনী ও তাদের দোসররা দেশের মেধাবী সন্তানদের পরিকল্পিতভাবে হত্যা করে দেশকে মেধাশূন্য করতে চেয়েছিল।",
-          "প্রধানমন্ত্রী একটি জ্ঞানভিত্তিক, মানবিক, স্বনির্ভর, সমৃদ্ধ ও গণতান্ত্রিক রাষ্ট্র প্রতিষ্ঠায় সবাইকে কাজ করার আহ্বান জানান।"
+          "প্রথম আলোর প্রতিবেদন অনুযায়ী সকাল আটটার দিকে ঢাকার বায়ুমান সূচক ছিল ১৭৩।",
+          "ঢাকা ট্রিবিউনের তথ্য অনুযায়ী সকাল নয়টা ত্রিশ মিনিটে ঢাকা ১৬৭ একিউআই স্কোর নিয়ে তৃতীয় স্থানে ছিল।",
+          "একিউআই rankings অনুযায়ী পাকিস্তানের লাহোর এই তালিকায় শীর্ষে অবস্থান করছে।"
         ],
         "bullets_en": [
-          "The Prime Minister said that fourteen December is a day of deep grief, pain, and respect in Bangladesh's liberation war history.",
-          "He stated that Pakistani forces and their collaborators systematically killed the nation's talented sons to make the country devoid of intellect.",
-          "The Prime Minister urged everyone to work together to establish a knowledge-based, humane, self-reliant, prosperous, and democratic state."
+          "According to Prothom Alo, Dhaka's air quality index was 173 around eight in the morning.",
+          "According to Dhaka Tribune, Dhaka ranked third at nine thirty in the morning with an AQI score of 167.",
+          "According to the AQI ranking, Pakistan's Lahore topped the list."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "১৯৭১ সালের মহান মুক্তিযুদ্ধের শেষলগ্নে বিজয়ের প্রাক্কালে পাকিস্তানি হানাদার বাহিনী ও তাদের এদেশীয় দোসররা শিক্ষাবিদ, সাংবাদিক, সাহিত্যিক, চিকিৎসক, বিজ্ঞানী, আইনজীবী, শিল্পী, প্রকৌশলী, দার্শনিক, রাজনীতিক ও চিন্তাবিদদের গুম ও হত্যা করে। শহীদ বুদ্ধিজীবীরা জাতির বিবেক এবং জ্ঞান ও প্রগতির আলোকবর্তিকা ছিলেন বলে বাণীতে উল্লেখ করা হয়।",
-        "details_en": "At the end of the 1971 Liberation War on the eve of victory, Pakistani occupation forces and their domestic collaborators abducted and killed educators, journalists, litterateurs, doctors, scientists, lawyers, artists, engineers, philosophers, politicians, and thinkers. The statement noted that the martyred intellectuals were the conscience of the nation and beacons of knowledge and progress.",
-        "hook_bn": "শহীদ বুদ্ধিজীবীরা ছিলেন জাতির বিবেক ও প্রগতির আলোকবর্তিকা",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "impact_bn": "অস্বাস্থ্যকর বাতাসের কারণে স্বাস্থ্যগত অবস্থা নির্বিশেষে স্বল্পমেয়াদি বায়ুদূষণে সকলেরই গুরুতর স্বাস্থ্যগত প্রভাব পড়ার আশঙ্কা রয়েছে।",
+        "impact_en": "Short-term exposure to unhealthy air may cause serious health effects for everyone, regardless of their health condition.",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ঢাকার বায়ুমান অস্বাস্থ্যকর",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনার এলাকার বায়ুর বর্তমান পরিস্থিতি কেমন?"
       },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-14T04:01:33.737120+00:00"
+        "checked_at": "2026-12-14T05:02:26.065322+00:00"
       }
     },
     {
-      "story_id": "b545b2f9-7fa5-50e4-bb78-0e2932e46b44",
+      "story_id": "c157921d-9097-5fe8-922f-df779cea7f1f",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy"
+        "world_diplomacy",
+        "economy_business"
       ],
-      "region": "national",
+      "region": "international",
+      "tags": [
+        "#Iran",
+        "#Kuwait",
+        "#US"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/25/iran_missile.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-14T04:45:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.8426,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-claims-strike-us-military-communications-centre-kuwaits-ali-al-salem-air",
+          "title": "Iran claims strike on US military communications centre at Kuwait’s Ali Al Salem air base",
+          "snippet": "Iran claims strike on US military communications centre at Kuwait’s Ali Al Salem air base"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/international/505215",
+          "title": "কুয়েতে মার্কিন সেনাবাহিনীর ড্রোন কমিউনিকেশন কেন্দ্র ধ্বংসের দাবি ইরানের",
+          "snippet": "কুয়েতে মার্কিন সেনাবাহিনীর ড্রোন কমিউনিকেশন কেন্দ্র ধ্বংসের দাবি ইরানের"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কুয়েতে মার্কিন ড্রোন কমিউনিকেশন কেন্দ্র লক্ষ্য করে হামলার দাবি ইরানের",
+        "title_en": "Iran claims strike on US drone communication centre in Kuwait",
+        "summary_bn": "কুয়েতের আলী আল সালেম বিমানঘাঁটিতে মার্কিন ড্রোন পরিচালনার একটি কমিউনিকেশন কেন্দ্র লক্ষ্য করে হামলা চালানোর দাবি করেছে ইরানের রেভল্যুশনারি গার্ডস।",
+        "summary_en": "Iran's Revolutionary Guards targeted a communications centre used to guide US drones at the Ali Al Salem air base in Kuwait.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-14T04:45:00+00:00",
+        "lead_bn": "কুয়েতের আলী আল সালেম বিমানঘাঁটিতে মার্কিন ড্রোন পরিচালনার একটি কমিউনিকেশন কেন্দ্র লক্ষ্য করে হামলা চালানোর দাবি করেছে ইরানের রেভল্যুশনারি গার্ডস।",
+        "lead_en": "Iran's Revolutionary Guards targeted a communications centre used to guide US drones at the Ali Al Salem air base in Kuwait.",
+        "bullets_bn": [
+          "কুয়েতের সেনাবাহিনী জানিয়েছে, তাদের আকাশ প্রতিরক্ষা ব্যবস্থা প্রতিকূল ড্রোন হুমকির জবাব দিচ্ছিল।",
+          "কুয়েতে এর আগে নভেম্বর মাসের শেষের দিকে ড্রোন হামলায় দুই ইতালীয় নাগরিক নিহত হয়েছিল।",
+          "ইরানের রেভল্যুশনারি গার্ডস এর আগে ইরানের হাঙ্গাম দ্বীপে একটি টেলিযোগাযোগ টাওয়ারে মার্কিন বিমান হামলার অভিযোগ করেছে।"
+        ],
+        "bullets_en": [
+          "Kuwait's army said its air defence systems were responding to hostile drone threats.",
+          "Kuwait reported its first fatal attack in months in late November when a drone strike killed two Italian nationals.",
+          "The IRGC accused the US of carrying out an unsuccessful air strike against a telecommunications tower on Iran's Hengam Island."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যুক্তরাষ্ট্রের সাথে সংঘাতের মধ্যে হরমুজ প্রণালীর ওপর নিয়ন্ত্রণ বজায় রাখতে গিয়ে ইরান নভেম্বর মাসে কুয়েত ও পার্শ্ববর্তী বাহরাইনে আক্রমণ জোরদার করেছে। এই সংঘাত শুরু হয় ফেব্রুয়ারি মাসের শেষের দিকে ইরানের ওপর যুক্তরাষ্ট্র ও ইসরায়েলের হামলার মধ্য দিয়ে, যার ফলে উপসাগরীয় দেশগুলোও এই শত্রুতার মধ্যে জড়িয়ে পড়ে এবং মার্কিন সামরিক স্থাপনাসহ জ্বালানি অবকাঠামো আক্রান্ত হয়।",
+        "details_en": "Iran had stepped up attacks on Kuwait and neighbouring Bahrain in November as it continued to assert control over the Strait of Hormuz amid its war with the United States. The conflict, which began with US-Israeli strikes on Iran in late February, has drawn Gulf countries into the hostilities, with American military installations and energy infrastructure across the region also coming under attack.",
+        "hook_bn": "কুয়েতে মার্কিন কেন্দ্রে ইরানের হামলা",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-14T05:02:26.065322+00:00"
+      }
+    },
+    {
+      "story_id": "6f0107db-18c8-5893-b7a3-0a88fcb2f1d3",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law",
+        "climate_environment"
+      ],
+      "region": "international",
       "tags": [
         "#Geopolitics",
         "#Diplomacy"
       ],
-      "image_url": "https://images.unsplash.com/photo-1541872705-1f73c6400ec9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cHJlc2lkZW50JTIwZXhwcmVzc2VzJTIwZGlzcGxlYXN1cmUlMjBob3V0aGklMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NzIyMDg4NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/31ee/live/0be7aa60-f767-11f1-a177-cdd300155b36.jpg",
       "image_caption": null,
-      "published_at": "2026-12-14T03:14:06+00:00",
+      "published_at": "2026-12-14T03:20:05+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 4.8,
-      "rank_score": 2.2017,
+      "importance_score": 5.25,
+      "rank_score": 2.4985,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826218/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E2%80%98%E0%A6%96%E0%A7%81%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%A8%E2%80%99-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA",
-          "title": "সৌদি আরবে হুথিদের হামলায় ‘খুশি নন’ ট্রাম্প",
-          "snippet": "সৌদি আরবে হুথিদের হামলায় ‘খুশি নন’ ট্রাম্প"
+          "name": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cmr4gven45r2o?at_medium=RSS&at_campaign=rss",
+          "title": "গাজার মানুষের দুর্ভোগ একটি 'মানবিক বিপর্যয়', বললেন ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী",
+          "snippet": "গাজার মানুষের দুর্ভোগ একটি 'মানবিক বিপর্যয়', বললেন ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/gaza-flood-emergency-mobile-pumps/",
+          "title": "গাজার প্লাবিত আশ্রয়শিবির: পানি সরাতে ৮০ পাম্প চাইল জরুরি কমিটি",
+          "snippet": "গাজার প্লাবিত আশ্রয়শিবির: পানি সরাতে ৮০ পাম্প চাইল জরুরি কমিটি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সৌদি আরবে হুথিদের হামলায় মার্কিন প্রেসিডেন্টের অসন্তুষ্টি প্রকাশ",
-        "title_en": "US President expresses displeasure over Houthi attacks in Saudi Arabia",
-        "summary_bn": "সৌদি আরবের প্রতিরক্ষামন্ত্রীর সঙ্গে বৈঠকে ইয়েমেনের হুথি গোষ্ঠীর হামলা নিয়ে অসন্তোষ প্রকাশ করেছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প।",
-        "summary_en": "US President Donald Trump expressed displeasure over attacks by Yemen's Houthi group during a meeting with the Saudi Arabian defense minister.",
+        "title_bn": "ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী গাজার পরিস্থিতিকে মানবিক বিপর্যয় বলেছেন",
+        "title_en": "Israel new foreign minister calls Gaza situation a humanitarian disaster",
+        "summary_bn": "ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী ইয়ার লাপিদ গাজার মানুষের দুর্ভোগকে একটি মানবিক বিপর্যয় হিসেবে অভিহিত করেছেন।",
+        "summary_en": "Israel new foreign minister Yair Lapid has described the suffering of people in Gaza as a humanitarian disaster.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "world_diplomacy",
+          "governance_law",
+          "climate_environment"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-14T03:14:06+00:00",
-        "lead_bn": "সৌদি আরবের প্রতিরক্ষামন্ত্রীর সঙ্গে বৈঠকে ইয়েমেনের হুথি গোষ্ঠীর হামলা নিয়ে অসন্তোষ প্রকাশ করেছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প।",
-        "lead_en": "US President Donald Trump expressed displeasure over attacks by Yemen's Houthi group during a meeting with the Saudi Arabian defense minister.",
+        "published_at": "2026-12-14T03:20:05+00:00",
+        "lead_bn": "ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী ইয়ার লাপিদ গাজার মানুষের দুর্ভোগকে একটি মানবিক বিপর্যয় হিসেবে অভিহিত করেছেন।",
+        "lead_en": "Israel new foreign minister Yair Lapid has described the suffering of people in Gaza as a humanitarian disaster.",
         "bullets_bn": [
-          "আল জাজিরার এক প্রতিবেদনে এই খবর জানানো হয়েছে।",
-          "ইয়েমেনের হুথিরা মার্কিন বাহিনীর ওপর গুলি চালায়নি বলে জানান ডোনাল্ড ট্রাম্প।",
-          "হুথিরা মার্কিন বাহিনীর প্রতি খুব শ্রদ্ধাশীল ছিল বলে উল্লেখ করেন ট্রাম্প।"
+          "প্রধানমন্ত্রী গাদি আইজেনকোটের নতুন সরকারে দায়িত্ব নেওয়ার পর এটি লাপিদের প্রথম গুরুত্বপূর্ণ ভাষণ।",
+          "ইসরায়েল হামাসের বিরুদ্ধে লড়াই চালিয়ে যাবে বলে জানিয়েছেন নতুন পররাষ্ট্রমন্ত্রী লাপিদ।",
+          "গাজার ১৪ লাখ মানুষ তাঁবুতে বসবাস করছে বলে উল্লেখ করেছেন ইয়ার লাপিদ।"
         ],
         "bullets_en": [
-          "This news was reported in a report by Al Jazeera.",
-          "Donald Trump stated that Yemen's Houthis did not shoot at US forces.",
-          "Trump mentioned that the Houthis were very respectful towards US forces."
+          "This was Lapid first major speech after taking office in Prime Minister Gadi Eisenkot new government.",
+          "New foreign minister Lapid stated that Israel will continue to fight against Hamas.",
+          "Yair Lapid noted that fourteen lakh people in Gaza are living in tents."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "হুথিদের হামলায় খুশি নন ট্রাম্প",
+        "details_bn": "প্রধানমন্ত্রী গাদি আইজেনকোট ২০২৩ সালের ৭ই অক্টোবর হামাসের নেতৃত্বে চালানো হামলার সময় নিরাপত্তাব্যবস্থার ব্যর্থতা তদন্তের রাষ্ট্রীয় তদন্ত কমিশন গঠনের ঘোষণা দিয়েছেন। তিন বছর আগে দক্ষিণ ইসরায়েলে ওই হামলায় প্রায় ১ হাজার ২০০ মানুষ নিহত হন এবং ২৫১ জনকে জিম্মি করা হয়। এরপর থেকে গাজায় ইসরায়েলি হামলায় ৭৪ হাজার ৮০০ জনের বেশি মানুষ নিহত হয়েছেন।",
+        "details_en": "Prime Minister Gadi Eisenkot announced the formation of a state commission of inquiry into security failures during the Hamas-led attacks on 7 October 2023. About one thousand two hundred people were killed and two hundred fifty-one taken hostage in those attacks in southern Israel three years ago. Since then, Israeli attacks in Gaza have killed more than seventy-four thousand eight hundred people.",
+        "hook_bn": "গাজার মানুষের দুর্ভোগ একটি মানবিক বিপর্যয়",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-14T04:01:33.737120+00:00"
-      }
-    },
-    {
-      "story_id": "2b3ed6d6-1a93-593d-97bf-8f1639ae009c",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "tech_innovation"
-      ],
-      "region": "national",
-      "tags": [
-        "#NationalSavings",
-        "#Economy",
-        "#Finance"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_b276af8606f7353c49980bbf162473cf.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-14T04:00:56.919316+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 3.0,
-      "rank_score": 0.8997,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/economy/national-savings-online-server-remains-down-likely-to-resume-monday",
-          "title": "National Savings online server remains down; likely to resume Monday",
-          "snippet": "National Savings online server remains down; likely to resume Monday"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জাতীয় সঞ্চয় স্কিমের অনলাইন সার্ভার বন্ধ রয়েছে",
-        "title_en": "National Savings online server remains down",
-        "summary_bn": "জাতীয় সঞ্চয় অধিদপ্তরের অনলাইন সার্ভারটি ১৩ ডিসেম্বর বিকেল পর্যন্ত নিষ্ক্রিয় ছিল এবং এটি ১৪ ডিসেম্বর বা চলতি সপ্তাহের মধ্যে চালুর সম্ভাবনা রয়েছে।",
-        "summary_en": "The online server of the Department of National Savings remained inactive until December 13 afternoon and is likely to resume on December 14 or within the week.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-14T04:00:56.919316+00:00",
-        "lead_bn": "জাতীয় সঞ্চয় অধিদপ্তরের অনলাইন সার্ভারটি ১৩ ডিসেম্বর বিকেল পর্যন্ত নিষ্ক্রিয় ছিল এবং এটি ১৪ ডিসেম্বর বা চলতি সপ্তাহের মধ্যে চালুর সম্ভাবনা রয়েছে।",
-        "lead_en": "The online server of the Department of National Savings remained inactive until December 13 afternoon and is likely to resume on December 14 or within the week.",
-        "bullets_bn": [
-          "জাতীয় সঞ্চয় অধিদপ্তরের সহকারী পরিচালক লুববা সাদিয়া সার্ভার বন্ধ থাকার এই তথ্য জানিয়েছেন।",
-          "প্রযুক্তির উন্নয়নের কারণে অনলাইন ম্যানেজমেন্ট সিস্টেমের সেবা সাময়িক ব্যাহত হয়েছে বলে জানিয়েছে অধিদপ্তর।",
-          "কারিগরী দল সিস্টেমটি চালুর জন্য কাজ করছে বলে অধিদপ্তর সূত্রে জানা গেছে।"
-        ],
-        "bullets_en": [
-          "Lubaba Sadia, Assistant Director at the Department of National Savings, shared the update regarding the server status.",
-          "The department stated services are temporarily disrupted due to ongoing development and modernisation of the online management system.",
-          "The technical team of the department is working to restore the system."
-        ],
-        "impact_bn": "দীর্ঘদিন সার্ভার বন্ধ থাকায় সঞ্চয়পত্র গ্রাহকরা ক্রয়, নগদায়ন এবং মুনাফা উত্তোলনে সমস্যার মুখে পড়েছেন।",
-        "impact_en": "The prolonged disruption has caused hardship for savings certificate customers by halting purchases, encashments, and profit disbursements.",
-        "details_bn": "ডিসেম্বর মাসের ৬ তারিখ থেকে এই সার্ভার বিঘ্নিত হওয়ার কারণে সঞ্চয়পত্র কেনা, ভাঙানো, মুনাফা পাওয়া এবং বিনিয়োগের বিবরণী সংগ্রহ করা বন্ধ রয়েছে। ফলে বয়স্ক নাগরিক ও আয়কর দাতারা চরম ভোগান্তিতে পড়েছেন। এআই-চালিত সাইবার হামলার কারণেও সার্ভারটি আক্রান্ত হয়েছে বলে জানিয়েছে দ্য ফাইন্যান্সিয়াল এক্সপ্রেস।",
-        "details_en": "The disruption began on December 6, halting purchases, encashments, profit disbursements, and retrieval of investment statements. This caused difficulties for elderly citizens and taxpayers filing income tax returns. The Financial Express also reported that the server was hit by an AI-powered cyberattack.",
-        "hook_bn": "সঞ্চয়পত্রের সার্ভার বন্ধ, ভোগান্তিতে গ্রাহক",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "সঞ্চয়পত্রের সার্ভার বন্ধ থাকায় আপনার কী ধরনের সমস্যা হচ্ছে?"
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-14T04:01:33.737120+00:00"
+        "checked_at": "2026-12-14T05:02:26.065322+00:00"
       }
     }
   ]
