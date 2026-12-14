@@ -1,153 +1,216 @@
 {
-  "updated_at": "2026-12-14T09:00:49.355095",
+  "updated_at": "2026-12-14T10:00:49.235832",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "18300b5d-17de-5741-99e8-8a6dffb42f19",
-      "primary_category": "economy_business",
+      "story_id": "5a5e597e-44b3-5b0b-a228-c1ba802b6ba1",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "economy_business",
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#DonaldTrump",
+        "#VladimirPutin",
+        "#G20Summit",
+        "#Miami"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/02/24/trump-putin.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-14T07:50:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.2,
+      "rank_score": 4.5509,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/usa/trump-expects-world-leaders-be-respectful-if-putin-joins-g20-summit-remotely-1632696",
+          "title": "Trump expects world leaders to be respectful if Putin joins G20 summit remotely",
+          "snippet": "Trump expects world leaders to be respectful if Putin joins G20 summit remotely"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/g20-summit-2026-miami-leaders-attending-putin-participation-likely-agenda-key-disputes/article71812921.ece",
+          "title": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes",
+          "snippet": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes"
+        },
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
+          "title": "G20: World leaders double down on diplomacy before summit begins",
+          "snippet": "G20: World leaders double down on diplomacy before summit begins"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মিয়ামিতে জি২০ সম্মেলনে পুতিনের অংশগ্রহণ নিয়ে মতপার্থক্য তৈরি হয়েছে।",
+        "title_en": "World leaders prepare for the G20 summit in Miami amid tensions over Russia.",
+        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, জি২০ সম্মেলনে ভিডিও লিংকের মাধ্যমে রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিন অংশ নিলে বিশ্বনেতারা তাকে সম্মান দেখাবেন।",
+        "summary_en": "US President Donald Trump expects world leaders to treat Russian President Vladimir Putin respectfully if he attends the G20 summit remotely.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-14T07:50:00+00:00",
+        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, জি২০ সম্মেলনে ভিডিও লিংকের মাধ্যমে রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিন অংশ নিলে বিশ্বনেতারা তাকে সম্মান দেখাবেন।",
+        "lead_en": "US President Donald Trump expects world leaders to treat Russian President Vladimir Putin respectfully if he attends the G20 summit remotely.",
+        "bullets_bn": [
+          "রুশ প্রেসিডেন্ট পুতিনকে আমন্ত্রণ জানানো হলেও সম্মেলনে রাশিয়ার প্রতিনিধিত্ব করছেন পররাষ্ট্রমন্ত্রী সের্গেই লাভরভ।",
+          "ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম জানিয়েছেন, তিনি কক্ষ ত্যাগ না করে ইউক্রেনে রাশিয়ার আগ্রাসনের বিরুদ্ধে কথা বলবেন।",
+          "মার্কিন আয়োজকরা ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কিকে আমন্ত্রণ জানাননি।"
+        ],
+        "bullets_en": [
+          "Putin was invited to the summit, but Russia is being represented in person by Foreign Minister Sergei Lavrov.",
+          "British Prime Minister Andy Burnham stated he would remain in the room to confront Moscow over its invasion.",
+          "Ukrainian President Volodymyr Zelensky was not invited to the summit by the US hosts."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের ডোরল রিসোর্টে জি২০ সম্মেলন অনুষ্ঠিত হচ্ছে। সম্মেলনটি মূলত অর্থনৈতিক বিষয় নিয়ে আয়োজনের পরিকল্পনা থাকলেও, ইরান ও ইউক্রেনের যুদ্ধ এবং বাণিজ্য উত্তেজনা আলোচনায় প্রাধান্য পাবে বলে আশঙ্কা করা হচ্ছে। ব্রিটিশ প্রধানমন্ত্রী বার্নহাম ইউক্রেনে রাশিয়ার কয়েক লাখ সেনা হতাহতের বিষয়টি তুলে ধরার পরিকল্পনা করেছেন।",
+        "details_en": "US President Donald Trump is hosting world leaders for the G20 summit at his Doral resort in Miami. The agenda is to steer it as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.",
+        "hook_bn": "জি২০ সম্মেলনে পুতিনের অংশগ্রহণ নিয়ে বিশ্বনেতাদের প্রস্তুতি",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-14T10:05:40.764445+00:00"
+      }
+    },
+    {
+      "story_id": "b14a15c0-903c-5574-b30f-e8d715fa5c7b",
+      "primary_category": "governance_law",
+      "interest_categories": [
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#MinimumWageBoard",
-        "#RMGWorkers"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1741176505800-caaa3a52631a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZHJhZnQlMjB3YWdlJTIwc3RydWN0dXJlJTIwZ2FybWVudCUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTcyMzg5MTN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aGlnaCUyMGNvdXJ0JTIwaXNzdWVzJTIwc2hvdyUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5NzI0MjcyNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-14T08:47:06+00:00",
+      "published_at": "2026-12-14T09:50:59+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.1824,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/business/427515/govt-unveils-draft-wage-structure-for-rmg-workers",
-          "title": "Govt unveils draft wage structure for RMG workers",
-          "snippet": "Govt unveils draft wage structure for RMG workers"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1190182",
-          "title": "নারায়ণগঞ্জে শ্রমিক অসন্তোষ, তিন কারখানা বন্ধ",
-          "snippet": "নারায়ণগঞ্জে শ্রমিক অসন্তোষ, তিন কারখানা বন্ধ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "পোশাক শ্রমিকদের জন্য নতুন খসড়া মজুরি কাঠামো প্রস্তাব করা হয়েছে।",
-        "title_en": "Draft wage structure for garment workers recommended.",
-        "summary_bn": "ন্যূনতম মজুরি বোর্ড তৈরি পোশাক শিল্পের শ্রমিক ও কর্মচারীদের জন্য নতুন একটি খসড়া মজুরি কাঠামো প্রস্তাব করেছে।",
-        "summary_en": "The Minimum Wage Board has recommended a new draft wage structure for workers and employees in the readymade garment industry.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-14T08:47:06+00:00",
-        "lead_bn": "ন্যূনতম মজুরি বোর্ড তৈরি পোশাক শিল্পের শ্রমিক ও কর্মচারীদের জন্য নতুন একটি খসড়া মজুরি কাঠামো প্রস্তাব করেছে।",
-        "lead_en": "The Minimum Wage Board has recommended a new draft wage structure for workers and employees in the readymade garment industry.",
-        "bullets_bn": [
-          "খসড়ায় চতুর্থ গ্রেডের শ্রমিকের মোট মজুরি ১৭,০০০ টাকা করার প্রস্তাব দেওয়া হয়েছে।",
-          "চতুর্থ গ্রেডের শ্রমিকের বর্তমান মজুরি ১৬,৫০০ টাকা বা ১৭,০০০ টাকার বেশি হলে নির্দিষ্ট শর্তে অন্তত ২,০০০ টাকা বাড়তি দেওয়ার প্রস্তাব করা হয়েছে।",
-          "মজুরি বৃদ্ধির দাবিতে নারায়ণগঞ্জে শ্রমিক অসন্তোষের জেরে মাইক্রো ফাইবার গ্রুপের তিনটি কারখানা অনির্দিষ্টকালের জন্য বন্ধ ঘোষণা করা হয়েছে।"
-        ],
-        "bullets_en": [
-          "The draft proposes setting the total wage of a fourth-grade worker at Tk17,000.",
-          "The draft proposes giving fourth-grade workers currently earning Tk16,500 or more than Tk17,000 at least Tk2,000 extra under specific conditions.",
-          "Authorities have declared three factories of Micro Fibre Group in Narayanganj indefinitely closed following workers' unrest over wage hikes."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "তৈরি পোশাক শিল্পের শ্রমিক ও কর্মচারীদের জন্য ন্যূনতম মজুরি বোর্ড এই নতুন খসড়া মজুরি কাঠামো সুপারিশ করেছে এবং এসংক্রান্ত গেজেট প্রকাশিত হয়েছে। এর বাইরে নারায়ণগঞ্জে মজুরি বৃদ্ধির দাবিতে শ্রমিক অসন্তোষের ঘটনা ঘটেছে।",
-        "details_en": "The Minimum Wage Board recommended this new draft wage structure for workers and employees in the readymade garment industry, and a gazette was published. Separately, workers' unrest over wage hike demands occurred in Narayanganj.",
-        "hook_bn": "নারায়ণগঞ্জে শ্রমিক অসন্তোষ, তিন কারখানা বন্ধ",
-        "kicker_bn": "শ্রমিক অসন্তোষ",
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-14T09:02:21.452273+00:00"
-      }
-    },
-    {
-      "story_id": "d3a63105-777f-56f0-917a-d0be0b32a92c",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#Economy",
-        "#Finance"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1643208936459-48b77614f82f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBjb25zb3J0aXVtJTIwdGFrZXMlMjBvcGVyYXRpb24lMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk3MjM4OTE3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-14T08:45:50+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8253,
+      "importance_score": 6.6,
+      "rank_score": 4.2963,
       "sources": [
         {
           "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826282/%E0%A6%A5%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A7%A7%E0%A7%AA-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A6%B0",
-          "title": "থার্ড টার্মিনালে ১৪ মাসে শতভাগ কার্যক্রম চালুর লক্ষ্য, সেবার মানে ব্যর্থ হলে জরিমানা",
-          "snippet": "থার্ড টার্মিনালে ১৪ মাসে শতভাগ কার্যক্রম চালুর লক্ষ্য, সেবার মানে ব্যর্থ হলে জরিমানা"
+          "url": "https://www.ittefaq.com.bd/826295/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%B9-%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A7%A9%E0%A7%A6%E0%A7%A8-%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B8%E0%A6%B9-%E0%A7%AA",
+          "title": "ওসমান হাদি হ'ত্যা মামলায় নেই ৩০২ ধারা, বিচারকসহ ৪ জনকে হাইকোর্টের শোকজ",
+          "snippet": "ওসমান হাদি হ'ত্যা মামলায় নেই ৩০২ ধারা, বিচারকসহ ৪ জনকে হাইকোর্টের শোকজ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জাপানি কনসোর্টিয়ামের কাছে হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের থার্ড টার্মিনাল হস্তান্তর",
-        "title_en": "Japanese consortium takes over operation of Hazrat Shahjalal International Airport third terminal",
-        "summary_bn": "জাপানি কনসোর্টিয়াম হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের নবনির্মিত থার্ড টার্মিনাল ভবন, বহুতল কার পার্কিং ও কার্গো কমপ্লেক্সের পরিচালনার দায়িত্ব বুঝে নিয়েছে।",
-        "summary_en": "A Japanese consortium has officially taken over the operation of the newly built third terminal, multi-storey car parking, and cargo complex.",
+        "title_bn": "ওসমান হাদি হত্যা মামলায় বিচারকসহ চারজনকে হাইকোর্টের শোকজ",
+        "title_en": "High Court issues show cause to judge and four others in Osman Hadi murder case",
+        "summary_bn": "ইনকিলাব মঞ্চের মুখপাত্র শহীদ ওসমান হাদি হত্যা মামলায় বিচারকসহ চারজনকে কারণ দর্শানোর নির্দেশ দিয়েছেন হাইকোর্ট।",
+        "summary_en": "The High Court has directed a judge and four others to show cause in the murder case of Inquilab Mancha spokesperson martyr Osman Hadi.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-14T08:45:50+00:00",
-        "lead_bn": "জাপানি কনসোর্টিয়াম হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের নবনির্মিত থার্ড টার্মিনাল ভবন, বহুতল কার পার্কিং ও কার্গো কমপ্লেক্সের পরিচালনার দায়িত্ব বুঝে নিয়েছে।",
-        "lead_en": "A Japanese consortium has officially taken over the operation of the newly built third terminal, multi-storey car parking, and cargo complex.",
+        "published_at": "2026-12-14T09:50:59+00:00",
+        "lead_bn": "ইনকিলাব মঞ্চের মুখপাত্র শহীদ ওসমান হাদি হত্যা মামলায় বিচারকসহ চারজনকে কারণ দর্শানোর নির্দেশ দিয়েছেন হাইকোর্ট।",
+        "lead_en": "The High Court has directed a judge and four others to show cause in the murder case of Inquilab Mancha spokesperson martyr Osman Hadi.",
         "bullets_bn": [
-          "বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ আনুষ্ঠানিকভাবে এই হস্তান্তর সম্পন্ন করেছে।",
-          "মহান বিজয় দিবসে রাষ্ট্রপতির উদ্বোধনের মাধ্যমে সীমিত পরিসরে টার্মিনালটির কার্যক্রম শুরু হওয়ার কথা রয়েছে।",
-          "টার্মিনালটিতে আগামী ১৪ মাসের মধ্যে শতভাগ কার্যক্রম চালুর লক্ষ্য নির্ধারণ করা হয়েছে এবং সেবার মানে ব্যর্থ হলে জরিমানা করা হবে।"
+          "নিম্ন আদালতে এক আসামির জামিন নামঞ্জুর করা হয়।",
+          "হাইকোর্টে করা জামিন আবেদনে দণ্ডবিধির ৩০২ ধারা উল্লেখ ছিল না।",
+          "বিচারকসহ চারজনকে কারণ দর্শানোর নির্দেশ দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "The Civil Aviation Authority of Bangladesh officially completed this handover process.",
-          "Limited operations of the terminal are scheduled to begin on Victory Day through the President's inauguration.",
-          "The target is to launch 100 percent operations within 14 months, with fines for failure in service standards."
+          "Bail of an accused was rejected in the lower court.",
+          "Section 302 of the Penal Code was not mentioned in the bail application filed in the High Court.",
+          "The judge and four others were directed to show cause."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "থার্ড টার্মিনালের পরিচালনার দায়িত্ব বুঝে নিয়েছে জাপানি কনসোর্টিয়াম",
-        "kicker_bn": "নতুন টার্মিনাল",
-        "share_value": true,
-        "question_bn": "নতুন এই টার্মিনাল চালু হলে বিমানবন্দরের সেবার মান কেমন হতে পারে বলে আপনার মনে হয়?"
+        "details_bn": "ইনকিলাব মঞ্চের মুখপাত্র শহীদ ওসমান হাদি হত্যা মামলায় এক আসামির জামিন নামঞ্জুর করার নিম্ন আদালতের আদেশ এবং হাইকোর্টে করা জামিন আবেদনে দণ্ডবিধির ৩০২ ধারা উল্লেখ না থাকার ঘটনায় বিচারকসহ চারজনকে কারণ দর্শানোর নির্দেশ দিয়েছেন হাইকোর্ট।",
+        "details_en": "In the murder case of Inquilab Mancha spokesperson martyr Osman Hadi, the High Court directed a judge and four others to show cause over the lower court order rejecting an accused's bail and the omission of Section 302 of the Penal Code in the bail application filed in the High Court.",
+        "hook_bn": "ওসমান হাদি হত্যা মামলায় হাইকোর্টের শোকজ",
+        "kicker_bn": "রায় ঘোষণা",
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-14T09:02:21.452273+00:00"
+        "checked_at": "2026-12-14T10:05:40.764445+00:00"
       }
     },
     {
-      "story_id": "7fd26ee7-7682-5b8f-ac61-471722f1fb4e",
+      "story_id": "fa570162-b0dc-55c1-88f0-765e952ea397",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://media.channelionline.com/2026/12/Bangladesh-Maldives.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-14T09:06:21+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.6,
+      "rank_score": 4.1156,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/bangladesh-maldives-trade-50-million-dollars/",
+          "title": "বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর",
+          "snippet": "বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "প্রধানমন্ত্রী বাংলাদেশ ও মালদ্বীপের মধ্যকার বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব দিয়েছেন।",
+        "title_en": "Prime Minister proposed to raise Bangladesh-Maldives trade to 50 million dollars.",
+        "summary_bn": "প্রধানমন্ত্রী বাংলাদেশ ও মালদ্বীপের মধ্যকার দ্বিপক্ষীয় বাণিজ্যের পরিমাণ ৫ কোটি মার্কিন ডলারে উন্নীত করার প্রস্তাব দিয়েছেন।",
+        "summary_en": "Prime Minister proposed to increase the bilateral trade volume between Bangladesh and the Maldives to 50 million US dollars.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-14T09:06:21+00:00",
+        "lead_bn": "প্রধানমন্ত্রী বাংলাদেশ ও মালদ্বীপের মধ্যকার দ্বিপক্ষীয় বাণিজ্যের পরিমাণ ৫ কোটি মার্কিন ডলারে উন্নীত করার প্রস্তাব দিয়েছেন।",
+        "lead_en": "Prime Minister proposed to increase the bilateral trade volume between Bangladesh and the Maldives to 50 million US dollars.",
+        "bullets_bn": [
+          "মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জুর সঙ্গে প্রধানমন্ত্রীর কার্যালয়ে দ্বিপক্ষীয় বৈঠক অনুষ্ঠিত হয়।",
+          "বৈঠকে অগ্রাধিকারমূলক বাণিজ্য চুক্তি ও ব্যবসায়িক যোগাযোগ বৃদ্ধির বিষয়ে আলোচনা হয়েছে বলে জানিয়েছেন শাহাদাৎ স্বাধীন।",
+          "মালদ্বীপে বসবাসরত এক লাখেরও বেশি বাংলাদেশি কর্মীর স্বার্থ সংরক্ষণের ওপর বিশেষ গুরুত্বারোপ করা হয়।"
+        ],
+        "bullets_en": [
+          "A bilateral meeting was held with Maldives President Dr. Mohamed Muizzu at the Prime Minister's Office.",
+          "Shahadat Shadhin stated that preferential trade agreement and business communication were discussed in the meeting.",
+          "Special emphasis was given on protecting the interests of more than one lakh Bangladeshi workers living in the Maldives."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাসসের প্রতিবেদনে জানানো হয়, প্রধানমন্ত্রী তারেক রহমান ১৪ ডিসেম্বর সকালে প্রধানমন্ত্রীর কার্যালয়ে অনুষ্ঠিত এক ঘন্টার বৈঠকে মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জুর সঙ্গে এ প্রস্তাব দেন। বৈঠকে রাজনৈতিক সহযোগিতা, পর্যটন, যোগাযোগ, স্বাস্থ্য, কৃষি, মৎস্য ও প্রাণিসম্পদ, শিক্ষা এবং দক্ষতা উন্নয়নসহ বিভিন্ন বিষয় গুরুত্ব পায়। এছাড়া ঢাকা-মালে সরাসরি বিমান চলাচল বৃদ্ধি এবং মালদ্বীপে রেমিট্যান্স পাঠানোর ক্ষেত্রে বিদ্যমান প্রতিবন্ধকতা দূর করার বিষয়েও আলোচনা হয়।",
+        "details_en": "According to a BSS report, Prime Minister Tarique Rahman proposed this during a one-hour bilateral meeting with Maldives President Dr. Mohamed Muizzu held at the Prime Minister's Office. The meeting emphasized political cooperation, tourism, communication, health, agriculture, fisheries and livestock, education, and skill development. Discussions also covered increasing direct flights between Dhaka and Male and removing existing obstacles in sending remittances to the Maldives.",
+        "hook_bn": "বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব",
+        "kicker_bn": "দ্বিপক্ষীয় বৈঠক",
+        "share_value": false,
+        "question_bn": "মালদ্বীপে প্রবাসী বাংলাদেশিদের কল্যাণে আর কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-14T10:05:40.764445+00:00"
+      }
+    },
+    {
+      "story_id": "7c5b3ac5-747c-578f-b4cc-aa5bb0ba04a5",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
@@ -155,36 +218,30 @@
       ],
       "region": "national",
       "tags": [
-        "#ShajahanOmar",
-        "#BananiPoliceStation",
-        "#JulyUprising",
-        "#DhakaCourt"
+        "#AwamiLeague",
+        "#Chattogram",
+        "#Jorarganj",
+        "#TariqueRahman"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/14/received_1477807327800910.jpeg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/09/01/1660100471-four-arrested-with-hoarded-diesel-stock-l.jpg",
       "image_caption": null,
-      "published_at": "2026-12-14T07:30:00+00:00",
+      "published_at": "2026-12-14T09:20:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.5758,
+      "importance_score": 6.0,
+      "rank_score": 3.4464,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/ex-mp-shajahan-omar-shown-arrested-july-uprising-attempted-murder-case-1632636",
-          "title": "Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case",
-          "snippet": "Ex-MP Shajahan Omar shown arrested in July Uprising attempted murder case"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/law-courts/505284",
-          "title": "হত্যাচেষ্টা মামলায় শাহজাহান ওমরকে গ্রেপ্তার দেখানো হলো",
-          "snippet": "হত্যাচেষ্টা মামলায় শাহজাহান ওমরকে গ্রেপ্তার দেখানো হলো"
+          "url": "https://www.tbsnews.net/bangladesh/crime/awami-league-activist-arrested-over-whatsapp-death-threats-ahead-pms-chattogram",
+          "title": "Awami League activist arrested over WhatsApp death threats ahead of PM's Chattogram visit",
+          "snippet": "Awami League activist arrested over WhatsApp death threats ahead of PM's Chattogram visit"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শাহজাহান ওমর হত্যাচেষ্টা মামলায় গ্রেপ্তার দেখানো হয়েছে",
-        "title_en": "Shajahan Omar shown arrested in attempted murder case",
-        "summary_bn": "ঢাকার একটি আদালত ১৪ ডিসেম্বর সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমরকে জুলাই অভ্যুত্থানে হত্যাচেষ্টা মামলায় গ্রেপ্তার দেখানোর আদেশ দিয়েছেন।",
-        "summary_en": "A Dhaka court on 14 December ordered former MP Barrister Shahjahan Omar shown arrested in a July Uprising attempted murder case.",
+        "title_bn": "হোয়াটসঅ্যাপে হত্যার হুমকির অভিযোগে জোরালগঞ্জে আওয়ামী লীগ কর্মী গ্রেপ্তার",
+        "title_en": "Awami League activist arrested over WhatsApp death threats in Jorarganj",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমানকে হত্যার হুমকি ও রাষ্ট্রীয় সম্পર્কে ক্ষতির উসকানি দেওয়ার অভিযোগে জোরালগঞ্জ থেকে এক আওয়ামী লীগ কর্মীকে গ্রেপ্তার করেছে পুলিশ।",
+        "summary_en": "Police arrested an Awami League activist from Jorarganj for allegedly threatening Prime Minister Tarique Rahman with death and inciting damage to state property.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -192,178 +249,114 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-14T07:30:00+00:00",
-        "lead_bn": "ঢাকার একটি আদালত ১৪ ডিসেম্বর সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমরকে জুলাই অভ্যুত্থানে হত্যাচেষ্টা মামলায় গ্রেপ্তার দেখানোর আদেশ দিয়েছেন।",
-        "lead_en": "A Dhaka court on 14 December ordered former MP Barrister Shahjahan Omar shown arrested in a July Uprising attempted murder case.",
+        "published_at": "2026-12-14T09:20:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমানকে হত্যার হুমকি ও রাষ্ট্রীয় সম্পર્কে ক্ষতির উসকানি দেওয়ার অভিযোগে জোরালগঞ্জ থেকে এক আওয়ামী লীগ কর্মীকে গ্রেপ্তার করেছে পুলিশ।",
+        "lead_en": "Police arrested an Awami League activist from Jorarganj for allegedly threatening Prime Minister Tarique Rahman with death and inciting damage to state property.",
         "bullets_bn": [
-          "ঢাকার অতিরিক্ত মেট্রোপলিটন ম্যাজিস্ট্রেট মো. সেফাতুল্লাহ শুনানির পর এই আদেশ দেন।",
-          "তদন্ত কর্মকর্তা ও বনানী থানার উপপরিদর্শক মো. আমজাদ শেখ ৭ ডিসেম্বর এই আবেদন জমা দিয়েছিলেন।",
-          "তদন্তে সরাসরি জড়িত থাকার প্রমাণ পাওয়ায় সুষ্ঠু তদন্তের স্বার্থে তাকে গ্রেপ্তার দেখানো প্রয়োজন বলে আবেদনে বলা হয়।"
+          "জোরালগঞ্জ থানার মেহদিনগর এলাকা থেকে ১৪ ডিসেম্বর সকাল নয়টার দিকে কাজি আনোয়ার সাদাত ওরফে কাজি সম্রাটকে গ্রেপ্তার করা হয়।",
+          "পুলিশের প্রেস বিজ্ঞপ্তিতে বলা হয়, অভিযুক্ত কাজি সম্রাট 'ডব্লিউপি' নামের একটি হোয়াটসঅ্যাপ গ্রুপের অ্যাডমিন ছিলেন।",
+          "অন্য একটি অভিযানে তুরাগ থানার ধৌর এলাকা থেকে মো. কামাল হোসেন নামের আরেক আওয়ামী লীগ নেতাকে গ্রেপ্তার করা হয়।"
         ],
         "bullets_en": [
-          "Dhaka Additional Metropolitan Magistrate Md Sefatullah passed the order following a hearing.",
-          "Investigating officer and Banani Police Station Sub-Inspector Md Amzad Sheikh submitted the application on 7 December.",
-          "The application stated Omar's direct involvement was found and showing him arrested was essential for a proper investigation."
+          "Kazi Anwar Sadat, also known as Kazi Samrat, was arrested from the Mehedinagar area under Jorarganj Police Station at around 9am on 14 December.",
+          "Police stated in a press release that the arrestee Kazi Samrat was the administrator of a WhatsApp group named 'WP'.",
+          "In another operation, another Awami League leader named Md Kamal Hossain was arrested from the Dhour area under Turag Police Station."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মামলার বিবরণে বলা হয়, ২০২৪ সালের ১৯ জুলাই বৈষম্যবিরোধী ছাত্র আন্দোলনের একটি মিছিল এলাকা দিয়ে যাওয়ার সময় আওয়ামী লীগ, ছাত্রলীগ, যুবলীগ ও স্বেচ্ছাসেবক লীগের নেতারা মিছিলে গুলি চালান এবং ইটপাটকেল নিক্ষেপ করেন। এতে মো. ফয়সালসহ বেশ কয়েকজন গুলিবিদ্ধ ও আহত হন। পরে এ ঘটনায় বনানী থানায় মামলা দায়ের করা হয়।",
-        "details_en": "According to the case statement, on 19 July 2024, when an Anti-Discrimination Student Movement procession passed the area, Awami League, Chhatra League, Jubo League and Swechasebak League leaders and activists opened fire and hurled brickbats. Several people, including Faisal, were shot and injured in the incident.",
-        "hook_bn": "হত্যাচেষ্টা মামলায় শাহজাহান ওমর গ্রেপ্তার",
-        "kicker_bn": "আদালতের আদেশ",
+        "details_bn": "পুলিশ জানায়, প্রধানমন্ত্রীর চট্টগ্রাম সফরকে সামনে রেখে 'ডব্লিউপি' নামের হোয়াটসঅ্যাপ গ্রুপে বিভিন্ন উসকানিমূলক বার্তা ছড়ানো হয়। গোপালগঞ্জের ঘটনার মতো চট্টগ্রাম অবরুদ্ধ করে সরকারের পতন ঘটানো এবং সাবেক রাষ্ট্রপতি জিয়াউর রহমানের ঘটনার মতো প্রধানমন্ত্রীর বিরুদ্ধে অপারেশন চালানোর বার্তা দেওয়া হয়েছিল গ্রুপটিতে। পাশাপাশি বিদ্যুৎ ও গ্যাসের সংকট, দ্রব্যমূল্য বৃদ্ধি, ব্যাংকিং খাত ও আইনশৃঙ্খলা পরিস্থিতি নিয়ে সরকারের সমালোচনা করে সরকার অপসারণের আহ্বান জানানো হয়।",
+        "details_en": "Police stated that provocative messages were circulated in a WhatsApp group named 'WP' ahead of the prime minister's visit to Chattogram. Messages called for blocking Chattogram similarly to Gopalganj to oust the government and carrying out an operation against the prime minister like the one involving former president Ziaur Rahman. The messages also criticized the government over issues including electricity and gas shortages, rising prices, the banking sector, and law and order while calling for its removal.",
+        "hook_bn": "হুমকি ও উসকানির অভিযোগে আওয়ামী লীগ কর্মী গ্রেপ্তার",
+        "kicker_bn": "গ্রেপ্তার",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-14T09:02:21.452273+00:00"
+        "checked_at": "2026-12-14T10:05:40.764445+00:00"
       }
     },
     {
-      "story_id": "615515fa-814e-51b7-83e9-fafd01634fb8",
-      "primary_category": "society_education",
+      "story_id": "308ee1b5-c9d0-57a0-b3a8-3cf4df3cd94f",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "society_education",
-        "governance_law"
+        "world_diplomacy",
+        "economy_business",
+        "climate_environment",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#EducationMinistry",
-        "#DSHE",
-        "#BangladeshEducation"
+        "#Bangladesh",
+        "#Maldives",
+        "#TariqueRahman",
+        "#MohamedMuizzu"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2021/01/23/primary_students.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/14/bangladesh_maldives_mou.jpg",
       "image_caption": null,
-      "published_at": "2026-12-14T06:20:00+00:00",
+      "published_at": "2026-12-14T07:40:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.0807,
+      "importance_score": 3.6,
+      "rank_score": 1.1268,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/re-admission-fees-banned-public-private-educational-institutions-what-do-guidelines-say",
-          "title": "Re-admission fees banned at public, private edu institutions: What do the guidelines say?",
-          "snippet": "Re-admission fees banned at public, private edu institutions: What do the guidelines say?"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সরকারি ও বেসরকারি শিক্ষাপ্রতিষ্ঠানে পুনঃভর্তি ফি নিষিদ্ধ করেছে শিক্ষা মন্ত্রণালয়।",
-        "title_en": "Education ministry bans re-admission fees at public and private educational institutions.",
-        "summary_bn": "শিক্ষা মন্ত্রণালয় সরকারি ও বেসরকারি শিক্ষাপ্রতিষ্ঠানে এক শ্রেণি থেকে অন্য শ্রেণিতে উন্নীত হওয়ার সময় শিক্ষার্থীদের কাছ থেকে পুনঃভর্তি ফি আদায় নিষিদ্ধ করেছে।",
-        "summary_en": "The education ministry banned public and private educational institutions from charging re-admission fees to students progressing to the next class.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-14T06:20:00+00:00",
-        "lead_bn": "শিক্ষা মন্ত্রণালয় সরকারি ও বেসরকারি শিক্ষাপ্রতিষ্ঠানে এক শ্রেণি থেকে অন্য শ্রেণিতে উন্নীত হওয়ার সময় শিক্ষার্থীদের কাছ থেকে পুনঃভর্তি ফি আদায় নিষিদ্ধ করেছে।",
-        "lead_en": "The education ministry banned public and private educational institutions from charging re-admission fees to students progressing to the next class.",
-        "bullets_bn": [
-          "বেসরকারি প্রতিষ্ঠানগুলো সরকারি নীতিমালা অনুযায়ী টিউশন ফি এবং সেশন চার্জ নিতে পারবে।",
-          "মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর ৯ ফেব্রুয়ারি এই নীতি প্রকাশ করে।",
-          "আর্থিক অনিয়ম রোধ ও স্বচ্ছতা নিশ্চিত করতে এই নির্দেশনা জারি করা হয়েছে।"
-        ],
-        "bullets_en": [
-          "Private institutions may collect tuition fees and session charges according to government guidelines.",
-          "The Directorate of Secondary and Higher Education published the policy on 9 February.",
-          "The directive was issued to prevent financial irregularities and ensure transparency."
-        ],
-        "impact_bn": "এই সিদ্ধান্তের ফলে শিক্ষার্থীরা একই প্রতিষ্ঠানে এক শ্রেণি থেকে অন্য শ্রেণিতে ওঠার সময় অতিরিক্ত পুনঃভর্তি ফি দেওয়া থেকে অব্যাহতি পাবে।",
-        "impact_en": "Students will no longer have to pay extra re-admission fees when progressing to the next class within the same institution.",
-        "details_bn": "আর্থিক অনিয়ম রোধ ও ফি আদায়ে স্বচ্ছতা নিশ্চিত করতে শিক্ষা মন্ত্রণালয় এই নির্দেশনা জারি করেছে। এর আগে ১১ নভেম্বর ২০২৫ তারিখে জারি করা একটি নির্দেশনায় বলা হয়েছিল যে পরবর্তী শ্রেণিতে উন্নীত শিক্ষার্থীদের কোনো ভর্তি ফি নেওয়া যাবে না। এছাড়া ৯ ফেব্রুয়ারি মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর বেসরকারি শিক্ষাপ্রতিষ্ঠানের জন্য আর্থিক স্বচ্ছতা ও জবাবদিহিতা নীতিমালা ২০২৬ প্রকাশ করে, যা সব বেসরকারি প্রতিষ্ঠানের ক্ষেত্রে সরাসরি প্রযোজ্য হবে।",
-        "details_en": "The Ministry of Education issued the directive to prevent financial irregularities and ensure transparency in fee collection. Earlier, a directive on 11 November 2025 stated that students moving up to the next class should not be charged an admission fee. On 9 February, the Directorate of Secondary and Higher Education published the Financial Transparency and Accountability Policy for Private Educational Institutions, 2026, which directly applies to all private institutions.",
-        "hook_bn": "শিক্ষাপ্রতিষ্ঠানে পুনঃভর্তি ফি সম্পূর্ণ নিষিদ্ধ",
-        "kicker_bn": "নতুন নির্দেশনা",
-        "share_value": true,
-        "question_bn": "আপনাদের প্রতিষ্ঠানে কি এই নির্দেশনার পর পুনঃভর্তি ফি নেওয়া বন্ধ হয়েছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-14T09:02:21.452273+00:00"
-      }
-    },
-    {
-      "story_id": "953cf4d1-1cfa-5d94-bdd3-cefb5a9c9acc",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-14%2Fqn77s8xl%2FUS-President-Donald-Trump.avif?rect=0%2C0%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-14T08:12:25+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7248,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/middle-east/agurk2oxw9",
-          "title": "যুক্তরাষ্ট্র এবার আক্রমণাত্মক অবস্থানে যাবে, ইরানের সবকিছু শেষ করা হবে: ট্রাম্পের হুঁশিয়ারি",
-          "snippet": "যুক্তরাষ্ট্র এবার আক্রমণাত্মক অবস্থানে যাবে, ইরানের সবকিছু শেষ করা হবে: ট্রাম্পের হুঁশিয়ারি"
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-maldives-exchange-11-mous-expand-cooperation-1632671",
+          "title": "Bangladesh, Maldives exchange 11 MoUs to expand cooperation",
+          "snippet": "Bangladesh, Maldives exchange 11 MoUs to expand cooperation"
         },
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826288/%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E2%80%98%E0%A6%8F%E0%A6%95%E0%A7%87%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B6%E0%A7%87%E0%A6%B7-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87%E2%80%99-%E0%A6%9A%E0%A6%BE%E0%A6%A8-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA",
-          "title": "ইরানকে ‘একেবারে শেষ করে দিতে’ চান ট্রাম্প",
-          "snippet": "ইরানকে ‘একেবারে শেষ করে দিতে’ চান ট্রাম্প"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427512/bangladesh-maldives-exchange-11-mous-to-expand",
+          "title": "Bangladesh, Maldives exchange 11 MoUs to expand cooperation",
+          "snippet": "Bangladesh, Maldives exchange 11 MoUs to expand cooperation"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bangladesh-maldives-exchange-11-mous",
+          "title": "Bangladesh, Maldives exchange 11 MoUs",
+          "snippet": "Bangladesh, Maldives exchange 11 MoUs"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্র আক্রমণাত্মক অবস্থানে যাবে এবং ইরানের সবকিছু শেষ করা হবে",
-        "title_en": "US will move to an offensive stance and destroy everything in Iran",
-        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে যুদ্ধে অর্থ ব্যয়ের ওপর বিধিনিষেধ রাখা হলে প্রতিরক্ষা অনুমোদন বিলটিতে ভেটো দেওয়ার হুঁশিয়ারি দিয়েছেন।",
-        "summary_en": "US President Donald Trump warned he may veto the defense authorization bill if restrictions are placed on spending for war against Iran.",
+        "title_bn": "বাংলাদেশ ও মালদ্বীপ ১১টি সমঝোতা স্মারক বিনিময় করেছে",
+        "title_en": "Bangladesh and Maldives exchange 11 MoUs",
+        "summary_bn": "দ্বিপক্ষীয় সম্পর্ক জোরদার করতে বাংলাদেশ ও মালদ্বীপ প্রতিরক্ষা, বাণিজ্য, পর্যটন ও শিক্ষা খাতসহ বিভিন্ন ক্ষেত্রে ১১টি সমঝোতা স্মারক বিনিময় করেছে।",
+        "summary_en": "Bangladesh and the Maldives exchanged 11 memorandums of understanding to strengthen bilateral relations and expand cooperation in areas including defence, trade, tourism and education.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "world_diplomacy",
+          "economy_business",
+          "climate_environment",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-14T08:12:25+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে যুদ্ধে অর্থ ব্যয়ের ওপর বিধিনিষেধ রাখা হলে প্রতিরক্ষা অনুমোদন বিলটিতে ভেটো দেওয়ার হুঁশিয়ারি দিয়েছেন।",
-        "lead_en": "US President Donald Trump warned he may veto the defense authorization bill if restrictions are placed on spending for war against Iran.",
+        "published_at": "2026-12-14T07:40:00+00:00",
+        "lead_bn": "দ্বিপক্ষীয় সম্পর্ক জোরদার করতে বাংলাদেশ ও মালদ্বীপ প্রতিরক্ষা, বাণিজ্য, পর্যটন ও শিক্ষা খাতসহ বিভিন্ন ক্ষেত্রে ১১টি সমঝোতা স্মারক বিনিময় করেছে।",
+        "lead_en": "Bangladesh and the Maldives exchanged 11 memorandums of understanding to strengthen bilateral relations and expand cooperation in areas including defence, trade, tourism and education.",
         "bullets_bn": [
-          "এ বছরের ন্যাশনাল ডিফেন্স অথরাইজেশন অ্যাক্টে সামরিক খাতে রেকর্ড ১ লাখ ১৫ হাজার কোটি ডলার ব্যয়ের অনুমোদন দেওয়া হয়েছে।",
-          "প্রতিনিধি পরিষদের ডেমোক্র্যাট সদস্যরা প্রস্তাব করেছেন কংগ্রেসের অনুমোদন ছাড়া ইরানের বিরুদ্ধে সামরিক অভিযানে সরকারি অর্থ ব্যয় করা যাবে না।",
-          "ফ্লোরিডার ডোরাল এলাকায় নিজের গলফ ক্লাবে সাংবাদিকদের সঙ্গে কথা বলার সময় ট্রাম্প ইরানকে একটি ব্যর্থ রাষ্ট্র হিসেবে উল্লেখ করেন।"
+          "প্রধানমন্ত্রী তারিক রহমান এবং মালদ্বীপের প্রেসিডেন্ট ড. মোহাম্মদ মুইজ্জুর উপস্থিতিতে তেজগাঁওয়ে প্রধানমন্ত্রীর কার্যালয়ে সমঝোতা স্মারকগুলো বিনিময় হয়।",
+          "প্রতিরক্ষা, পুলিশ বিষয়ক সহযোগিতা, পরিবেশ, কৃষি, মৎস্য ও প্রাণিসম্পদ এবং বেসামরিক বিমান চলাচল খাতে এই সমঝোতা স্মারকগুলো সই হয়েছে।",
+          "বাংলাদেশ পুলিশ ও মালদ্বীপ পুলিশ সার্ভিস এবং উভয় দেশের পুলিশ স্টাফ কলেজের মধ্যে প্রাতিষ্ঠানিক সহযোগিতা প্রতিষ্ঠিত হবে।"
         ],
         "bullets_en": [
-          "The National Defense Authorization Act this year approved a record 1.15 trillion dollars in military spending.",
-          "House Democrat members proposed that government funds cannot be spent on military operations against Iran without congressional approval.",
-          "Trump referred to Iran as a failed state while speaking to journalists at his golf club in Doral, Florida."
+          "The exchange took place at the Prime Minister's Office in Tejgaon in the presence of Prime Minister Tarique Rahman and Maldivian President Dr Mohamed Muizzu.",
+          "The agreements cover cooperation in defence, police affairs, environment, agriculture, fisheries and livestock, tourism and civil aviation.",
+          "Cooperation will be established between Bangladesh Police and the Maldives Police Service, as well as between their respective police staff colleges."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মার্কিন প্রতিনিধি পরিষদের ডেমোক্র্যাট সদস্যরা প্রতিরক্ষা বিলে একটি সংশোধনী প্রস্তাব এনেছেন যাতে কংগ্রেসের অনুমোদন ছাড়া ইরানের বিরুদ্ধে সামরিক অভিযানে অর্থ ব্যয় না করা হয়। ফ্লোরিডার ডোরাল এলাকায় নিজের গলফ ক্লাবে সৌদি আরবের প্রতিরক্ষামন্ত্রীর সঙ্গে বৈঠকের শুরুতে সাংবাদিকদের সঙ্গে কথা বলার সময় ডোনাল্ড ট্রাম্প এই মন্তব্য করেন। ট্রাম্প বলেন ইরান একটি ব্যর্থ রাষ্ট্র এবং কিউবার মতো, তবে তুলনামূলকভাবে শক্তিশালী।",
-        "details_en": "Democratic members of the US House of Representatives introduced an amendment to the defense bill to prevent spending on military operations against Iran without congressional approval. Donald Trump made these remarks while speaking to journalists at his golf club in Doral, Florida, at the start of a meeting with the Saudi Arabian defense minister. Trump stated that Iran is a failed state and like Cuba, but relatively stronger.",
-        "hook_bn": "'ইরানের সবকিছু শেষ করা হবে'",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "তেজগাঁওয়ে প্রধানমন্ত্রীর কার্যালয়ে দুই নেতার মধ্যে দ্বিপক্ষীয় আলোচনার পর এই সমঝোতা স্মারকগুলো বিনিময় করা হয়। প্রধানমন্ত্রীর সহকারী প্রেস সচিব আবদুল্লাহ আল মাহমুদ শাহরিয়ার জানান, দুই দেশের তথ্য ও সম্প্রচার মন্ত্রণালয় এবং উচ্চশিক্ষা ও কারিগরি শিক্ষার ক্ষেত্রগুলোও এই চুক্তির আওতাভুক্ত।",
+        "details_en": "The MoUs were exchanged following bilateral talks between the two leaders at a ceremony at the Prime Minister's Office in Tejgaon. PM's Assistant Press Secretary Abdullah Al Mahmud Shahriar said the agreements also cover information and broadcasting, higher education, and technical and vocational education.",
+        "hook_bn": "বাংলাদেশ ও মালদ্বীপের ১১ সমঝোতা স্মারক বিনিময়",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-14T09:02:21.452273+00:00"
+        "checked_at": "2026-12-14T10:05:40.764445+00:00"
       }
     }
   ]
