@@ -1,405 +1,157 @@
 {
-  "updated_at": "2026-12-14T06:00:46.308195",
-  "total_stories": 5,
+  "updated_at": "2026-12-14T07:01:01.559670",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "3b024a4c-54d8-546e-bcf6-26be2970994b",
+      "story_id": "e81e831c-a448-5cac-8d00-dc3090bb9f04",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "economy_business"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#DhakaMetropolitanPolice",
-        "#AwamiLeague",
-        "#BangladeshPolice"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/07/20/woman_arrested.jpg",
+      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk3MjMxNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-14T04:35:00+00:00",
+      "published_at": "2026-12-14T06:39:16+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.1756,
+      "importance_score": 6.25,
+      "rank_score": 3.8231,
       "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/509-arrested-24hrs-including-57-linked-banned-organisations-1632491",
-          "title": "509 arrested in 24hrs, including 57 linked to banned organisations",
-          "snippet": "509 arrested in 24hrs, including 57 linked to banned organisations"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/capital/post-1233155/",
-          "title": "রাজধানীতে পুলিশের অভিযানে ২৪ ঘণ্টায় গ্রেফতার ৫০৯",
-          "snippet": "রাজধানীতে পুলিশের অভিযানে ২৪ ঘণ্টায় গ্রেফতার ৫০৯"
-        },
         {
           "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826241/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A7%A8%E0%A7%AA-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A7%AB%E0%A7%A6%E0%A7%AF-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%95",
-          "title": "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৫০৯, উদ্ধার বিস্ফোরক ও মাদক",
-          "snippet": "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৫০৯, উদ্ধার বিস্ফোরক ও মাদক"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রাজধানীতে বিশেষ অভিযানে ৫০৯ জন গ্রেফতার",
-        "title_en": "509 arrested in special drives across the capital",
-        "summary_bn": "রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের অভিযানে নিষিদ্ধ সংগঠনের সঙ্গে জড়িত ৫৭ জনসহ মোট ৫০৯ জনকে গ্রেফতার করা হয়েছে।",
-        "summary_en": "The Dhaka Metropolitan Police arrested 509 people, including 57 linked to banned organisations, in drives across the capital.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-14T04:35:00+00:00",
-        "lead_bn": "রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের অভিযানে নিষিদ্ধ সংগঠনের সঙ্গে জড়িত ৫৭ জনসহ মোট ৫০৯ জনকে গ্রেফতার করা হয়েছে।",
-        "lead_en": "The Dhaka Metropolitan Police arrested 509 people, including 57 linked to banned organisations, in drives across the capital.",
-        "bullets_bn": [
-          "অভিযানে অস্ত্র সরঞ্জাম, বিস্ফোরক, মাদকদ্রব্য, মোবাইল ফোন ও প্রসাধনী সামগ্রী উদ্ধার করা হয়েছে এবং একজন ভুক্তভোগীকে উদ্ধার করা হয়েছে।",
-          "ডিএমপির উপ-পুলিশ কমিশনার মো. মফিজুল ইসলাম জানান যে গত ২৪ ঘণ্টায় বিভিন্ন অপরাধে ৪৯টি মামলা দায়ের করা হয়েছে।",
-          "গ্রেফতারকৃতদের মধ্যে ময়মনসিংহের ভালুকার মেদুয়ারী ইউনিয়ন আওয়ামী লীগের সভাপতি এবং ফরিদপুর জেলা মহিলা আওয়ামী লীগের সভাপতি রয়েছেন।"
-        ],
-        "bullets_en": [
-          "Police recovered weapons equipment, explosives, narcotics, mobile phones, cosmetics, and rescued one victim during the drives.",
-          "DMP Deputy Commissioner Md Mofizul Islam stated that 49 cases were filed over various crimes in the last 24 hours.",
-          "Those arrested include the president of Meduari Union Awami League in Bhaluka and the president of Faridpur District Mohila Awami League."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গোয়েন্দা পুলিশ উত্তরা ও গুলশান এলাকা থেকে দুই নারী নেতাকে গ্রেফতার করেছে। এছাড়া মোহাম্মদপুরে ককটেল বিস্ফোরণের ঘটনায় চারজনকে এবং আফতাবনগরে বাস পোড়ানোর ঘটনায় এক আওয়ামী লীগ কর্মীকে গ্রেফতার করা হয়েছে।",
-        "details_en": "Detective police arrested two women leaders from Uttara and Gulshan areas. Additionally, four people were arrested over a cocktail explosion in Mohammadpur and an Awami League activist for setting a bus on fire in Aftabnagar.",
-        "hook_bn": "রাজধানীতে পুলিশের অভিযানে গ্রেফতার ৫০৯",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-14T06:01:56.421947+00:00"
-      }
-    },
-    {
-      "story_id": "9b4d0bb8-a836-5e92-8552-21643c7f91f0",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#HumanRightsWatch",
-        "#RMGWorkers",
-        "#Bangladesh"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/rmg_rajib-dhar.png",
-      "image_caption": null,
-      "published_at": "2026-12-14T04:40:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.5303,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/rmg/hrw-finds-sweeping-retaliation-against-rmg-workers-bangladesh-1632496",
-          "title": "HRW finds sweeping retaliation against RMG workers in Bangladesh",
-          "snippet": "HRW finds sweeping retaliation against RMG workers in Bangladesh"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "পোশাক শ্রমিকদের ওপর নিপীড়নের ঘটনা খুঁজে পেয়েছে হিউম্যান রাইটস ওয়াচ",
-        "title_en": "HRW finds sweeping retaliation against RMG workers in Bangladesh",
-        "summary_bn": "হিউম্যান রাইটস ওয়াচ ১৩ ডিসেম্বর জানিয়েছে, তারা উন্নত মজুরি ও কর্মপরিবেশের দাবি তোলা পোশাক শ্রমিকদের ওপর ব্যাপক নিপীড়ন দেখতে পেয়েছে।",
-        "summary_en": "Human Rights Watch said on 13 December that it found sweeping retaliation against garment workers organising for better wages.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-14T04:40:00+00:00",
-        "lead_bn": "হিউম্যান রাইটস ওয়াচ ১৩ ডিসেম্বর জানিয়েছে, তারা উন্নত মজুরি ও কর্মপরিবেশের দাবি তোলা পোশাক শ্রমিকদের ওপর ব্যাপক নিপীড়ন দেখতে পেয়েছে।",
-        "lead_en": "Human Rights Watch said on 13 December that it found sweeping retaliation against garment workers organising for better wages.",
-        "bullets_bn": [
-          "শ্রমিকেরা নজরদারি, ভয়ভীতি প্রদর্শন, বরখাস্ত, পুলিশি হুমকি এবং পদত্যাগের চাপের মুখোমুখি হচ্ছেন বলে প্রতিবেদনে জানানো হয়েছে।",
-          "হিউম্যান রাইটস ওয়াচের এশিয়া বিষয়ক পরিচালক ইলেন পিয়ারসন বলেছেন যে শ্রমিকদের চাকরি বা স্বাধীনতার ঝুঁকি ছাড়াই স্বাধীনভাবে সংগঠিত হওয়া উচিত।",
-          "সংস্থাটি সরকারকে ন্যূনতম মজুরি বোর্ডের সুপারিশ পুনর্বিবেচনা করার এবং ব্র্যান্ডগুলোকে ন্যায্য ক্রয় অনুশীলন গ্রহণের আহ্বান জানিয়েছে।"
-        ],
-        "bullets_en": [
-          "The report states that workers face surveillance, intimidation, dismissal, police threats, and pressure to resign.",
-          "Elaine Pearson, Asia director at HRW, said workers should be able to freely organise without risking their jobs or freedom.",
-          "The organisation urged the government to reconsider the Minimum Wage Board recommendation and brands to adopt fair purchasing practices."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "হিউম্যান রাইটস ওয়াচ ১০ ডিসেম্বর পর্যন্ত বৈশ্বিক ব্র্যান্ডগুলোর সরবরাহকারী ১৬টি কারখানার ৫৯ জন শ্রমিকের সাক্ষাৎকার নেয়। এর মধ্যে দশটি কারখানা আন্তর্জাতিক accords-এর সদস্য ব্র্যান্ডের পোশাক তৈরি করে। সংস্থাটি ন্যূনতম মজুরি বোর্ডের ১৭,০০০ টাকা মাসিক সুপারিশ পুনর্বিবেচনার আহ্বান জানিয়েছে।",
-        "details_en": "HRW interviewed 59 workers from 16 garment factories supplying global brands as of 10 December. Ten of the factories produce garments for brands in the International Accord. The organisation urged reconsidering the Minimum Wage Board recommendation of Tk17,000 a month.",
-        "hook_bn": "'শ্রমিকদের স্বাধীনভাবে সংগঠিত হওয়া উচিত'",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-14T06:01:56.421947+00:00"
-      }
-    },
-    {
-      "story_id": "de0e3500-4436-557f-95c9-f73eb95fdc8e",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#DhakaAirport",
-        "#CustomsIntelligence",
-        "#SumitMehta"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Diamond_CIID.jpeg",
-      "image_caption": null,
-      "published_at": "2026-12-14T05:59:35+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.7512,
-      "sources": [
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/indian-national-held-dhaka-airport-651-diamonds-hidden-wallet-4360501",
-          "title": "Indian national held at Dhaka airport with 651 diamonds hidden in wallet",
-          "snippet": "Indian national held at Dhaka airport with 651 diamonds hidden in wallet"
+          "url": "https://www.ittefaq.com.bd/826253/%E0%A6%B0%E0%A6%BE%E0%A6%89%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B8-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A7%87",
+          "title": "রাউজানে এমপি গিয়াস উদ্দিন কাদের চৌধুরীর বাড়িতে দুর্বৃত্তদের গুলিবর্ষণ",
+          "snippet": "রাউজানে এমপি গিয়াস উদ্দিন কাদের চৌধুরীর বাড়িতে দুর্বৃত্তদের গুলিবর্ষণ"
         },
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826238/%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87-%E0%A7%AC%E0%A7%AB%E0%A7%A7-%E0%A6%B9%E0%A7%80%E0%A6%B0%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F",
-          "title": "মানিব্যাগে ৬৫১ হীরা নিয়ে ঢাকা বিমানবন্দরে ভারতীয় যাত্রী আটক",
-          "snippet": "মানিব্যাগে ৬৫১ হীরা নিয়ে ঢাকা বিমানবন্দরে ভারতীয় যাত্রী আটক"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190135",
+          "title": "রাউজানে এমপি গিয়াস উদ্দিনের বাড়ি লক্ষ্য করে ৬ রাউন্ড গুলি",
+          "snippet": "রাউজানে এমপি গিয়াস উদ্দিনের বাড়ি লক্ষ্য করে ৬ রাউন্ড গুলি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকা বিমানবন্দরে ৬৫১ হীরাসহ ভারতীয় যাত্রী আটক",
-        "title_en": "Indian national held at Dhaka airport with 651 diamonds",
-        "summary_bn": "কাস্টমস গোয়েন্দারা হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে এক ভারতীয় নাগরিকের মানিব্যাগ থেকে ৬৫১টি প্রাকৃতিক হীরা উদ্ধার করেছেন।",
-        "summary_en": "Customs intelligence officials seized 651 natural diamonds from an Indian national's wallet at Hazrat Shahjalal International Airport.",
+        "title_bn": "রাউজানে সংসদ সদস্য গিয়াস উদ্দিন কাদের চৌধুরীর বাড়িতে দুর্বৃত্তদের গুলিবর্ষণ",
+        "title_en": "Gunfire fired at MP Gias Uddin Kader Chowdhury's residence in Rauzan",
+        "summary_bn": "চট্টগ্রাম-৬ আসনের সংসদ সদস্য গিয়াস উদ্দিন কাদের চৌধুরীর রাউজান উপজেলার গহিরার গ্রামের বাড়ি লক্ষ্য করে বেশ কয়েক রাউন্ড গুলি ছুড়েছে দুর্বৃত্তরা।",
+        "summary_en": "Miscreants fired several rounds of bullets targeting the village home of Chattogram-6 MP Gias Uddin Kader Chowdhury in Rauzan upazila's Gohira.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-14T05:59:35+00:00",
-        "lead_bn": "কাস্টমস গোয়েন্দারা হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে এক ভারতীয় নাগরিকের মানিব্যাগ থেকে ৬৫১টি প্রাকৃতিক হীরা উদ্ধার করেছেন।",
-        "lead_en": "Customs intelligence officials seized 651 natural diamonds from an Indian national's wallet at Hazrat Shahjalal International Airport.",
+        "published_at": "2026-12-14T06:39:16+00:00",
+        "lead_bn": "চট্টগ্রাম-৬ আসনের সংসদ সদস্য গিয়াস উদ্দিন কাদের চৌধুরীর রাউজান উপজেলার গহিরার গ্রামের বাড়ি লক্ষ্য করে বেশ কয়েক রাউন্ড গুলি ছুড়েছে দুর্বৃত্তরা।",
+        "lead_en": "Miscreants fired several rounds of bullets targeting the village home of Chattogram-6 MP Gias Uddin Kader Chowdhury in Rauzan upazila's Gohira.",
         "bullets_bn": [
-          "আটক সুমিত মেহতা মুম্বাই থেকে এয়ার ইন্ডিয়ার একটি ফ্লাইটে ঢাকায় আসেন।",
-          "উদ্ধার করা হীরার আনুমানিক বাজারমূল্য ৫ লাখ টাকা বলে জাতীয় রাজস্ব বোর্ডের সংবাদ বিজ্ঞপ্তিতে জানানো হয়েছে।",
-          "সিআইআইডি বিমানবন্দর থানায় কাস্টমস আইন ও অন্যান্য প্রযোজ্য আইনে মামলা দায়েরের প্রস্তুতি নিচ্ছে।"
+          "১৪ ডিসেম্বরের ভোররাতের দিকে এই গুলিবর্ষণের ঘটনা ঘটে।",
+          "ঘটনার সময় বাড়িতে কেয়ারটেকার ছাড়া পরিবারের আর কেউ উপস্থিত ছিলেন না।",
+          "গুলিতে কোনো হতাহতের ঘটনা ঘটেনি।"
         ],
         "bullets_en": [
-          "Detained passenger Sumit Mehta arrived in Dhaka on an Air India flight from Mumbai.",
-          "The estimated market value of the seized diamonds is Tk 5 lakh, according to an NBR press release.",
-          "The CIID is preparing to file a case at Airport Police Station under the Customs Act."
+          "The incident of gunfire took place in the early hours of 14 December.",
+          "No other family members except the caretaker were present at the house during the incident.",
+          "No casualties were reported from the gunfire."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গোপন সংবাদের ভিত্তিতে এবং একটি রাষ্ট্রীয় গোয়েন্দা সংস্থার সহায়তায় কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর গতকালে এই অভিযান পরিচালনা করে। ইমিগ্রেশন অপেক্ষাগার থেকে ওই যাত্রীকে গ্রিন চ্যানেল-১ এ এনে জিজ্ঞাসাবাদ করা হয়।",
-        "details_en": "The operation was conducted by the CIID based on confidential information with assistance from a state intelligence agency. Officials brought the passenger from the immigration waiting area to Green Channel-1 for questioning.",
-        "hook_bn": "বিমানবন্দরে মানিব্যাগে ৬৫১ হীরা, ভারতীয় আটক",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "রাউজানে এমপি গিয়াস উদ্দিনের বাড়িতে গুলিবর্ষণ",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-14T07:02:16.601462+00:00"
+      }
+    },
+    {
+      "story_id": "4a9b52f7-41c0-503d-8922-723706c17de1",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "climate_environment"
+      ],
+      "region": "international",
+      "tags": [
+        "#OilPrices",
+        "#Houthis",
+        "#SaudiArabia",
+        "#BrentCrude"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-10/OIL-web.JPG",
+      "image_caption": null,
+      "published_at": "2026-12-14T05:53:19+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.6576,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/oil-rebounds-four-month-lows-fear-more-houthi-attacks-4360496",
+          "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+          "snippet": "Oil rebounds from four-month lows on fear of more Houthi attacks"
+        },
+        {
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/826254/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A6%9C%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A4%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE",
+          "title": "বিশ্ববাজারে আবারও বাড়লো জ্বালানি তেলের দাম",
+          "snippet": "বিশ্ববাজারে আবারও বাড়লো জ্বালানি তেলের দাম"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "হুতি হামলার আশঙ্কায় বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে",
+        "title_en": "Oil prices rose globally due to fears of Houthi attacks",
+        "summary_bn": "সৌদি আরবে হুতিদের আরও হামলার আশঙ্কায় চার মাসের সর্বনিম্ন দর থেকে বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে।",
+        "summary_en": "Oil prices rose globally from four-month lows due to investor concerns about further Houthi attacks on Saudi Arabia.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-14T05:53:19+00:00",
+        "lead_bn": "সৌদি আরবে হুতিদের আরও হামলার আশঙ্কায় চার মাসের সর্বনিম্ন দর থেকে বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে।",
+        "lead_en": "Oil prices rose globally from four-month lows due to investor concerns about further Houthi attacks on Saudi Arabia.",
+        "bullets_bn": [
+          "ব্রেন্ট ক্রুড ফিউচার্স ব্যারেলপ্রতি ৯১ সেন্ট বা ১ দশমিক ০৭ শতাংশ বেড়ে ৮৫ দশমিক ৬৮ ডলারে দাঁড়িয়েছে।",
+          "ফুজিটমি সিকিউরিটিজের বিশ্লেষক তোশিতাকা তাজাওয়া বলেন, বাজারের কিছু ক্রেতা তাদের অবস্থান সামঞ্জস্য করতে ফিরে আসছে।",
+          "ইরানের রেভলুশনারি গার্ডস কুয়েতের আলি আল সালেম বিমান ঘাঁটিতে ইউএস ড্রোন নির্দেশনার কেন্দ্র লক্ষ্য করে হামলা চালায়।"
+        ],
+        "bullets_en": [
+          "Brent crude futures gained 91 cents, or 1.07 percent, to reach $85.68 a barrel.",
+          "Toshitaka Tazawa of Fujitomi Securities said some buyers are returning to adjust their positions.",
+          "Iran's Revolutionary Guards targeted a communications centre used to guide US drones at Ali Al Salem air base in Kuwait."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এর আগে উভয় বেঞ্চমার্ক আগস্ট মাসের পর সর্বনিম্ন পর্যায়ে নেমে যায় এবং সাপ্তাহিক পতনের হার ছিল ৭ শতাংশেরও বেশি। ইসরায়েল ও যুক্তরাষ্ট্রের রাজনৈতিক পরিস্থিতির কারণে ইরান যুদ্ধ নাড়ার আশঙ্কা কিছুটা কমলেও monetary tightening এর কারণে অর্থনৈতিক প্রবৃদ্ধি মন্থর হওয়া এবং তেলের চাহিদা কমার উদ্বেগ এখনও রয়ে গেছে। হুতিরা রিয়াদ ও জেদ্দার আর্থিক খাতের টাওয়ার খালি করার আহ্বান জানিয়েছে।",
+        "details_en": "Both benchmarks fell to their lowest levels since August posting weekly losses of more than 7 percent. While political developments in Israel and the United States raised hopes that the Iran war would not escalate further, concerns remain that monetary tightening could slow economic growth and weigh on oil demand. The Houthis called for the immediate evacuation of towers in Riyadh and Jeddah.",
+        "hook_bn": "হুতি হামলার আশঙ্কায় বিশ্ববাজারে বাড়ছে তেল",
+        "kicker_bn": "দাম বাড়ছে",
+        "share_value": true,
+        "question_bn": "বিশ্ববাজারে জ্বালানি তেলের দাম বাড়ার এই প্রভাব দেশের বাজারে কেমন পড়তে পারে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
       "outlet_count": 2,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-14T06:01:56.421947+00:00"
-      }
-    },
-    {
-      "story_id": "218e9105-3d1e-50e9-9c91-85a972ccfd27",
-      "primary_category": "tech_innovation",
-      "interest_categories": [
-        "tech_innovation",
-        "society_education",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Technology",
-        "#Innovation"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2024-09-17%2Fxuiebybe%2FMeta.png?rect=0%2C35%2C700%2C368&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-14T05:31:49+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.8372,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/hnhqm9tklc",
-          "title": "ফেসবুক–হোয়াটসঅ্যাপ–মেসেঞ্জার–ইনস্টাগ্রামে বার্তা–ছবি পাঠাতে বিভ্রাট",
-          "snippet": "ফেসবুক–হোয়াটসঅ্যাপ–মেসেঞ্জার–ইনস্টাগ্রামে বার্তা–ছবি পাঠাতে বিভ্রাট"
-        },
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/science-technology-environment/technology/427502/meta-platforms-facebook-instagram-whatsapp-face",
-          "title": "Meta platforms Facebook, Instagram, WhatsApp face global outage",
-          "snippet": "Meta platforms Facebook, Instagram, WhatsApp face global outage"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/tech/meta-faces-possible-outage-users-report-problems-accessing-facebook-instagram-1632501",
-          "title": "Meta outage hits Instagram, Facebook and WhatsApp worldwide",
-          "snippet": "Meta outage hits Instagram, Facebook and WhatsApp worldwide"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/facebook-instagram-whatsapp-down/",
-          "title": "বিশ্বজুড়ে ফেসবুক-ইনস্টাগ্রাম-হোয়াটসঅ্যাপ ডাউন, ভোগান্তিতে ব্যবহারকারীরা",
-          "snippet": "বিশ্বজুড়ে ফেসবুক-ইনস্টাগ্রাম-হোয়াটসঅ্যাপ ডাউন, ভোগান্তিতে ব্যবহারকারীরা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মেটার প্ল্যাটফর্মে বিশ্বজুড়ে বার্তা ও ছবি পাঠানো ব্যাহত",
-        "title_en": "Meta platforms face global disruptions in sending messages and photos",
-        "summary_bn": "ফেসবুক, হোয়াটসঅ্যাপ, মেসেঞ্জার এবং ইনস্টাগ্রামে ছবি, ফাইল ও বার্তা আদান-প্রদান এবং লগইন করতে সমস্যা হয়েছে ব্যবহারকারীদের।",
-        "summary_en": "Users faced problems sending photos, files, and messages, as well as logging into Facebook, WhatsApp, Messenger, and Instagram.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation",
-          "society_education",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-14T05:31:49+00:00",
-        "lead_bn": "ফেসবুক, হোয়াটসঅ্যাপ, মেসেঞ্জার এবং ইনস্টাগ্রামে ছবি, ফাইল ও বার্তা আদান-প্রদান এবং লগইন করতে সমস্যা হয়েছে ব্যবহারকারীদের।",
-        "lead_en": "Users faced problems sending photos, files, and messages, as well as logging into Facebook, WhatsApp, Messenger, and Instagram.",
-        "bullets_bn": [
-          "আন্তর্জাতিক সেবার সমস্যা পর্যবেক্ষণকারী ওয়েবসাইট ডাউনডিটেক্টরের তথ্যে সংযোগ ও ছবি পাঠানোর ক্ষেত্রে সমস্যার অভিযোগ এসেছে।",
-          "ইন্টারনেট সার্ভিস প্রোভাইডারস অ্যাসোসিয়েশন অব বাংলাদেশের সভাপতি আমিনুল হাকিম জানান যে সমস্যাটি মেটার এবং অনেক দেশে ঘটেছে।",
-          "মেটা আনুষ্ঠানিকভাবে বা সুনির্দিষ্ট কারণ জানিয়ে কোনো কিছু জানায়নি এবং সমস্যার ব্যাপ্তি স্পষ্ট নয়।"
-        ],
-        "bullets_en": [
-          "International outage monitoring website Downdetector received complaints regarding connection and sending photo issues.",
-          "Internet Service Providers Association of Bangladesh President Aminul Hakim stated the issue belongs to Meta and occurred in many countries.",
-          "Meta has not officially stated anything or given a specific reason, and the extent of the disruption is not clear."
-        ],
-        "impact_bn": "বাংলাদেশের ব্যবহারকারীরা ফেসবুক, ইনস্টাগ্রাম, মেসেঞ্জার ও হোয়াটসঅ্যাপে প্রবেশ, লগইন এবং বার্তা ও ছবি আদান-প্রদানে ভোগান্তিতে পড়েছেন।",
-        "impact_en": "Users in Bangladesh experienced difficulties accessing, logging in, and sending messages and photos on Facebook, Instagram, Messenger, and WhatsApp.",
-        "details_bn": "ইন্টারনেট সার্ভিস প্রোভাইডারস অ্যাসোসিয়েশন অব বাংলাদেশের সভাপতি আমিনুল হাকিম জানান যে যুক্তরাষ্ট্র, ভারত ও ইন্দোনেশিয়াসহ পৃথিবীর অনেক দেশে এই সমস্যা ঘটেছে। ডাউনডিটেক্টরের ভারতীয় সংস্করণে হোয়াটসঅ্যাপের সমস্যা নিয়ে অভিযোগ থাকলেও সামগ্রিক পরিসরে সেবা বিঘ্নিত হওয়ার বিষয়টি নিশ্চিত করা হয়নি। সার্ভারজনিত সমস্যা নাকি ইন্টারনেট সংযোগ ও অ্যাপের সমস্যার কারণে এটি হয়েছে, তা নিশ্চিত হওয়া যায়নি।",
-        "details_en": "Internet Service Providers Association of Bangladesh President Aminul Hakim stated that this issue occurred in many countries including the United States, India, and Indonesia. While Downdetector's Indian version had complaints about WhatsApp, widespread service disruption was not confirmed. It was not confirmed whether this was due to server issues or personal internet connection and app problems.",
-        "hook_bn": "বিশ্বজুড়ে ফেসবুক-ইনস্টাগ্রাম-হোয়াটসঅ্যাপ ডাউন",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "মেটার প্ল্যাটফর্মগুলো ব্যবহারে আপনার কি কোনো সমস্যা হয়েছিল?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 6,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-14T06:01:56.421947+00:00"
-      }
-    },
-    {
-      "story_id": "1472e00b-4e1e-59a9-8909-b73f99697c82",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
-      ],
-      "region": "international",
-      "tags": [
-        "#ChinaEarthquake",
-        "#Gansu"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1569167419666-e94167ac991d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZWFydGhxdWFrZSUyMG5vcnRod2VzdCUyMGNoaW5hJTIwa2lsbHMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NzIyODExMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-14T03:52:37+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.6721,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/world/asia/427491/14-dead-in-earthquake-in-northwest-china",
-          "title": "39 dead in earthquake in northwest China",
-          "snippet": "39 dead in earthquake in northwest China"
-        },
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
-          "title": "At least 39 people killed as 5.8-magnitude earthquake jolts China’s Gansu Province",
-          "snippet": "At least 39 people killed as 5.8-magnitude earthquake jolts China’s Gansu Province"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "title": "Earthquake in northwest China kills at least 39",
-          "snippet": "Earthquake in northwest China kills at least 39"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চীনের উত্তর-পশ্চিমাঞ্চলে ভূমিকম্পে ৩৯ জন নিহত",
-        "title_en": "Earthquake in northwest China kills 39 people",
-        "summary_bn": "চীনের উত্তর-পশ্চিমাঞ্চলে ভূমিকম্পে অন্তত ৩৯ জন নিহত এবং অনেকে আহত হয়েছেন।",
-        "summary_en": "At least 39 people were killed and many injured when an earthquake struck northwestern China.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-14T03:52:37+00:00",
-        "lead_bn": "চীনের উত্তর-পশ্চিমাঞ্চলে ভূমিকম্পে অন্তত ৩৯ জন নিহত এবং অনেকে আহত হয়েছেন।",
-        "lead_en": "At least 39 people were killed and many injured when an earthquake struck northwestern China.",
-        "bullets_bn": [
-          "যুক্তরাষ্ট্রের ভূপ্রতাত্ত্বিক জরিপ সংস্থা গানসু প্রদেশে রিখটার স্কেলে কম্পনের মাত্রা ৫.৪ এবং গভীরতা ১০ কিলোমিটার জানিয়েছে।",
-          "চিনের গণমাধ্যম জানিয়েছে, গানসু প্রদেশে ৩৭ জন এবং পার্শ্ববর্তী নিংজিয়া অঞ্চলে আরও দুজন মারা গেছেন।",
-          "জি২০ নেতাদের বৈঠকে যোগ দিতে মায়ামিতে থাকা চীনা প্রেসিডেন্ট সি চিন পিং ভূমিকম্পে ক্ষতিগ্রস্তদের সহায়তায় সর্বাত্মক উদ্ধার তৎপরতার নির্দেশ দিয়েছেন।"
-        ],
-        "bullets_en": [
-          "The United States Geological Survey put the magnitude in Gansu province at 5.4 and the depth at 10 kilometres.",
-          "State media reported the quake killed 37 in Gansu province and two more in the neighbouring region of Ningxia.",
-          "Chinese President Xi Jinping, in Miami for the G20 leaders meeting, ordered all-out rescue efforts to help affected people."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "স্থানীয় কর্তৃপক্ষের বরাত দিয়ে রাষ্ট্রীয় গণমাধ্যমের খবরে বলা হয়েছে, কম্পনের ফলে ভবন ধসে পড়েছে এবং মানুষ আটকা পড়েছে।",
-        "details_en": "State media, citing local authorities, reported that the tremor also caused buildings to collapse and left people trapped.",
-        "hook_bn": "চীনের গানসু প্রদেশে ভূমিকম্পে ৩৯ নিহত",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 3,
-      "trending": true,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-14T06:01:56.421947+00:00"
+        "checked_at": "2026-12-14T07:02:16.601462+00:00"
       }
     }
   ]
