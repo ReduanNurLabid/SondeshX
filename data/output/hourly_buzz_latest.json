@@ -1,82 +1,400 @@
 {
-  "updated_at": "2026-12-15T12:00:51.777674",
-  "total_stories": 1,
+  "updated_at": "2026-12-15T13:00:46.695683",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "58eca592-9cca-5f79-a647-6044829023af",
+      "story_id": "13058ab7-d14a-56c7-a162-0f2c5cd2c5bb",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Fx48fpj60%2Fbarishaldh059020261215barishal-0000.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-15T12:07:09+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.75,
+      "rank_score": 5.7006,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/vpvy6f5je3",
+          "title": "পুলিশের তল্লাশিচৌকিতে ঢুকে গেল বেপরোয়া বাস, কনস্টেবল নিহত",
+          "snippet": "পুলিশের তল্লাশিচৌকিতে ঢুকে গেল বেপরোয়া বাস, কনস্টেবল নিহত"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/constable-killed-sakura-bus-ploughs-police-checkpoint-barishal-1634016",
+          "title": "Constable killed as Sakura bus ploughs into police checkpoint in Barishal",
+          "snippet": "Constable killed as Sakura bus ploughs into police checkpoint in Barishal"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/post-1233934/",
+          "title": "চেকপোস্টে বেপরোয়া গতিতে ঢুকে পড়লো বাস, কনস্টেবল নিহত",
+          "snippet": "চেকপোস্টে বেপরোয়া গতিতে ঢুকে পড়লো বাস, কনস্টেবল নিহত"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/bus-crashes-police-checkpost-constable-killed/",
+          "title": "নিয়ন্ত্রণ হারিয়ে বাস ঢুকে পড়ল পুলিশ চেকপোস্টে, কনস্টেবল নিহত",
+          "snippet": "নিয়ন্ত্রণ হারিয়ে বাস ঢুকে পড়ল পুলিশ চেকপোস্টে, কনস্টেবল নিহত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বরিশালে বাসের ধাক্কায় পুলিশ কনস্টেবল নিহত",
+        "title_en": "Police constable killed in bus crash in Barishal",
+        "summary_bn": "বরিশালের উজিরপুরে নিয়ন্ত্রণ হারিয়ে পুলিশের তল্লাশিচৌকিতে বাস ঢুকে পড়ায় মোহাম্মদ জাহাঙ্গীর হোসেন নামের এক কনস্টেবল নিহত হয়েছেন।",
+        "summary_en": "A police constable named Mohammad Jahangir Hossain was killed when a bus lost control and crashed into a police checkpoint in Wazirpur, Barishal.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-15T12:07:09+00:00",
+        "lead_bn": "বরিশালের উজিরপুরে নিয়ন্ত্রণ হারিয়ে পুলিশের তল্লাশিচৌকিতে বাস ঢুকে পড়ায় মোহাম্মদ জাহাঙ্গীর হোসেন নামের এক কনস্টেবল নিহত হয়েছেন।",
+        "lead_en": "A police constable named Mohammad Jahangir Hossain was killed when a bus lost control and crashed into a police checkpoint in Wazirpur, Barishal.",
+        "bullets_bn": [
+          "ঢাকা-বরিশাল মহাসড়কের ইচলাদী বাসস্ট্যান্ডসংলগ্ন পুলিশ চেকপোস্টে এ দুর্ঘটনা ঘটে।",
+          "দুর্ঘটনায় ইউসুফ হোসেন নামের আরেক কনস্টেবল আহত হয়েছেন।",
+          "নিহত জাহাঙ্গীর হোসেনের পুলিশ সদস্য নম্বর ৯৩৬ এবং তাঁর বাড়ি পটুয়াখালীর সুবিদখালী এলাকায়।"
+        ],
+        "bullets_en": [
+          "The accident took place at the police checkpoint near Ichladi bus stand on the Dhaka-Barishal highway.",
+          "Another constable named Yusuf Hossain was injured in the accident.",
+          "The deceased constable Jahangir Hossain had the police member number 936 and hailed from Subidkhali area of Patuakhali."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বরিশাল থেকে ঢাকা অভিমুখী সাকুরা পরিবহনের একটি বাস দ্রুতগতিতে এসে মহাসড়কের পশ্চিম পাশে পুলিশ চেকপোস্টে ঢুকে পড়ে। বাসের ধাক্কায় জাহাঙ্গীর হোসেন ঘটনাস্থলেই নিহত হন। ফায়ার সার্ভিস ও পুলিশ সদস্যরা আহত কনস্টেবল ইউসুফ হোসেনকে উদ্ধার করে উজিরপুর উপজেলা স্বাস্থ্য কমপ্লেক্সে নিয়ে যান এবং পরে তাঁকে শের-ই-বাংলা মেডিকেল কলেজ হাসপাতালে পাঠান। দুর্ঘটনায় পুলিশ চেকপোস্টের স্থাপনাসহ আশপাশের কয়েকটি স্থাপনা ক্ষতিগ্রস্ত হয়।",
+        "details_en": "A speeding Sakura Paribahan bus travelling from Barishal towards Dhaka entered the police checkpoint on the west side of the highway. Jahangir Hossain died on the spot from the bus impact. Fire service and police personnel rescued injured constable Yusuf Hossain and took him to Wazirpur Upazila Health Complex before sending him to Sher-e-Bangla Medical College Hospital. The accident damaged the police checkpoint installation and several surrounding structures.",
+        "hook_bn": "উজিরপুরে চেকপোস্টে বাস ঢুকে নিহত কনস্টেবল",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-15T13:04:55.620250+00:00"
+      }
+    },
+    {
+      "story_id": "454df071-41d8-50a5-8c8b-aeb06300d27a",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshParliament",
+        "#NationalParliament"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmlmdGglMjBzZXNzaW9uJTIwcGFybGlhbWVudCUyMGJlZ2luJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk3MzM5NzI3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-15T12:46:01+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.1629,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
+          "title": "13th parliament’s fifth session to begin January 4",
+          "snippet": "13th parliament’s fifth session to begin January 4"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/13th-parliaments-fifth-session-begin-4-january-1634011",
+          "title": "13th parliament's fifth session to begin 4 January",
+          "snippet": "13th parliament's fifth session to begin 4 January"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/first-parliament-session-of-new-year-scheduled-for-jan-4",
+          "title": "New year’s first parliament session on Jan 4",
+          "snippet": "New year’s first parliament session on Jan 4"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সংসদের পঞ্চম অধিবেশন বসছে আগামী ৪ জানুয়ারি",
+        "title_en": "Fifth session of 13th parliament to begin January 4",
+        "summary_bn": "সংবিধানের ৭২(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি ত্রয়োদশ জাতীয় সংসদের পঞ্চম অধিবেশন আগামী ৪ জানুয়ারি বিকেল ৪টায় আহ্বান করেছেন।",
+        "summary_en": "President summons the fifth session of the 13th parliament for January 4 at 4pm under Article 72(1) of the Constitution.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-15T12:46:01+00:00",
+        "lead_bn": "সংবিধানের ৭২(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি ত্রয়োদশ জাতীয় সংসদের পঞ্চম অধিবেশন আগামী ৪ জানুয়ারি বিকেল ৪টায় আহ্বান করেছেন।",
+        "lead_en": "President summons the fifth session of the 13th parliament for January 4 at 4pm under Article 72(1) of the Constitution.",
+        "bullets_bn": [
+          "সংসদের পঞ্চম অধিবেশনটি ৪ জানুয়ারি বিকেল ৪টায় শুরু হবে।",
+          "সংবিধানের ৭২(১) অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি এই অধিবেশন আহ্বান করেছেন।",
+          "দ্বাদশ জাতীয় সাধারণ নির্বাচনের পর গঠিত বর্তমান সংসদের এটি পঞ্চম অধিবেশন।"
+        ],
+        "bullets_en": [
+          "The fifth session of parliament will begin on January 4 at 4pm.",
+          "The President summoned the session under Article 72(1) of the Constitution.",
+          "This will be the fifth session since the current parliament was constituted following the general election."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ত্রয়োদশ জাতীয় সংসদের পূর্ববর্তী অধিবেশনটি আটটি বৈঠকের পর গত ১৮ নভেম্বর শেষ হয়েছিল। ১২ ফেব্রুয়ারি সাধারণ নির্বাচনের পর গঠিত বর্তমান সংসদের এটি হবে নতুন বছরের প্রথম সংসদ অধিবেশন।",
+        "details_en": "The previous session of the parliament ended on November 18 after eight sittings. This will be the new year's first parliament session and the fifth since the current parliament was constituted following the general election.",
+        "hook_bn": "৪ জানুয়ারি বসছে সংসদের পঞ্চম অধিবেশন",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "আসন্ন সংসদ অধিবেশন থেকে আপনার প্রত্যাশা কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-15T13:04:55.620250+00:00"
+      }
+    },
+    {
+      "story_id": "2e96d18b-2e92-5972-96dc-7020a116962f",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshBank",
+        "#ImportBills",
+        "#ForeignExchange"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/09/bangladesh_bank_1.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-15T12:55:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.8822,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/bangladesh-bank-bars-bundling-service-charges-import-bills-1634056",
+          "title": "Bangladesh Bank bars bundling service charges with import bills",
+          "snippet": "Bangladesh Bank bars bundling service charges with import bills"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/economy/505633",
+          "title": "বৈদেশিক মুদ্রার লেনদেনের নতুন ব্যবস্থা চালু",
+          "snippet": "বৈদেশিক মুদ্রার লেনদেনের নতুন ব্যবস্থা চালু"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আমদানি বিলের সাথে সেবামূল্য যুক্ত করতে পারবে না ব্যাংক",
+        "title_en": "Banks barred from bundling service charges with import bills",
+        "summary_bn": "বাংলাদেশ ব্যাংক আমদানিপণ্য ও সেবামূল্য আলাদা রাখতে নির্দেশ দিয়েছে, যা ঘোষণা মূল্যের সাথে পরামর্শক ফি যুক্ত করা নিষিদ্ধ করেছে।",
+        "summary_en": "Bangladesh Bank has instructed banks to keep imported goods costs separate from related services, barring importers from bundling fees.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-15T12:55:00+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংক আমদানিপণ্য ও সেবামূল্য আলাদা রাখতে নির্দেশ দিয়েছে, যা ঘোষণা মূল্যের সাথে পরামর্শক ফি যুক্ত করা নিষিদ্ধ করেছে।",
+        "lead_en": "Bangladesh Bank has instructed banks to keep imported goods costs separate from related services, barring importers from bundling fees.",
+        "bullets_bn": [
+          "বৈদেশিক মুদ্রানীতি বিভাগ অনুমোদিত ডিলার ব্যাংকগুলোর কাছে একটি সার্কুলার জারি করেছে।",
+          "পরামর্শক ও প্রযুক্তিগত সহায়তার মতো সেবা খরচ আলাদাভাবে নির্ধারণ ও উপস্থাপন করতে হবে।",
+          "সরকার অনুমোদিত টার্নকি বা ইপিসি চুক্তির ক্ষেত্রে নির্দিষ্ট ছাড় প্রযোজ্য হবে।"
+        ],
+        "bullets_en": [
+          "The Foreign Exchange Policy Department issued a circular to authorised dealer banks.",
+          "Consultancy and technical assistance charges must be determined and presented separately.",
+          "An exception applies to government-approved turnkey or engineering, procurement and construction contracts."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাংলাদেশ ব্যাংক জানিয়েছে, পণ্য ও সেবার মূল্য একত্রিত করলে মূল্য সংযোজন কর, উৎসে কর এবং অন্যান্য প্রযোজ্য কর ফাঁকি দেওয়ার সুযোগ তৈরি হতে পারে।",
+        "details_en": "Bangladesh Bank said combining the prices of goods and services could create opportunities to evade withholding tax, value-added tax and other applicable taxes.",
+        "hook_bn": "আমদানি বিলে সেবামূল্য যুক্ত করা নিষিদ্ধ",
+        "kicker_bn": "নতুন নির্দেশনা",
+        "share_value": true,
+        "question_bn": "আমদানি বাণিজ্যে নতুন এই নিয়ম কীভাবে প্রভাব ফেলবে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-15T13:04:55.620250+00:00"
+      }
+    },
+    {
+      "story_id": "40f1e345-cb59-5758-892d-7741a7c3b173",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
         "economy_business",
-        "society_education"
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#Satkhira",
-        "#Court"
+        "#InternationalCrimesTribunal",
+        "#LiberationWar",
+        "#AminulIslam"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/02/29/death_sentence_0.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/09/chief_prosecutor_aminul_islam.jpg",
       "image_caption": null,
-      "published_at": "2026-12-15T10:10:00+00:00",
+      "published_at": "2026-12-15T11:35:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.25,
-      "rank_score": 3.5092,
+      "rank_score": 3.5944,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/court/3-sentenced-death-7-get-life-prison-killing-college-student-satkhira-1633916",
-          "title": "3 sentenced to death, 7 get life in prison for killing college student in Satkhira",
-          "snippet": "3 sentenced to death, 7 get life in prison for killing college student in Satkhira"
+          "url": "https://www.tbsnews.net/bangladesh/nearly-30-liberation-war-crimes-cases-stalled-over-lack-witnesses-investigators-ict-chief",
+          "title": "Nearly 30 Liberation War crimes cases stalled over lack of witnesses, investigators: ICT chief prosecutor",
+          "snippet": "Nearly 30 Liberation War crimes cases stalled over lack of witnesses, investigators: ICT chief prosecutor"
         },
         {
           "name": "Sarabangla",
-          "url": "https://sarabangla.net/bangladesh/post-1233824/",
-          "title": "প্রেমিককে হত্যার দায়ে প্রেমিকার বাবাসহ ৩ জনকে মৃত্যুদণ্ড",
-          "snippet": "প্রেমিককে হত্যার দায়ে প্রেমিকার বাবাসহ ৩ জনকে মৃত্যুদণ্ড"
+          "url": "https://sarabangla.net/news/law-justice/post-1233785/",
+          "title": "একাত্তরের ৩০ মামলায় মিলছে না সাক্ষী, খোঁজ নেই তদন্ত কর্মকর্তাদেরও",
+          "snippet": "একাত্তরের ৩০ মামলায় মিলছে না সাক্ষী, খোঁজ নেই তদন্ত কর্মকর্তাদেরও"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সাতক্ষীরায় কলেজছাত্র হত্যার দায়ে তিনজনের মৃত্যুদণ্ড ও সাতজনের যাবজ্জীবন",
-        "title_en": "Three sentenced to death and seven to life for Satkhira student murder",
-        "summary_bn": "একটি আদালতের রায়ে ২০২০ সালে প্রেমের সম্পর্কের জেরে কলেজছাত্র হত্যার দায়ে তিনজনকে মৃত্যুদণ্ড ও সাতজনকে যাবজ্জীবন কারাদণ্ড দেওয়া হয়েছে।",
-        "summary_en": "A court sentenced three people to death and seven others to life imprisonment for killing a college student over a love affair in 2020.",
+        "title_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালে প্রায় ৩০টি মামলা সাক্ষী ও তদন্ত কর্মকর্তার অভাবে আটকে আছে।",
+        "title_en": "Nearly thirty war crimes cases are stalled at the tribunal due to lack of witnesses.",
+        "summary_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালে বিচারাধীন একাত্তরের মানবতাবিরোধী অপরাধের প্রায় ৩০টি মামলা সাক্ষী, তদন্ত কর্মকর্তা ও ভুক্তভোগী পরিবারের সন্ধান না পাওয়ায় আটকে রয়েছে।",
+        "summary_en": "Nearly thirty 1971 crimes against humanity cases pending at the International Crimes Tribunal are stalled as witnesses, investigators, and victim families are untraceable.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
           "economy_business",
-          "society_education"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T10:10:00+00:00",
-        "lead_bn": "একটি আদালতের রায়ে ২০২০ সালে প্রেমের সম্পর্কের জেরে কলেজছাত্র হত্যার দায়ে তিনজনকে মৃত্যুদণ্ড ও সাতজনকে যাবজ্জীবন কারাদণ্ড দেওয়া হয়েছে।",
-        "lead_en": "A court sentenced three people to death and seven others to life imprisonment for killing a college student over a love affair in 2020.",
+        "published_at": "2026-12-15T11:35:00+00:00",
+        "lead_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালে বিচারাধীন একাত্তরের মানবতাবিরোধী অপরাধের প্রায় ৩০টি মামলা সাক্ষী, তদন্ত কর্মকর্তা ও ভুক্তভোগী পরিবারের সন্ধান না পাওয়ায় আটকে রয়েছে।",
+        "lead_en": "Nearly thirty 1971 crimes against humanity cases pending at the International Crimes Tribunal are stalled as witnesses, investigators, and victim families are untraceable.",
         "bullets_bn": [
-          "সাতক্ষীরার অতিরিক্ত জেলা ও দায়রা জজ মো. আরিফুল ইসলাম ১৫ ডিসেম্বর এই রায় ঘোষণা করেন।",
-          "মৃত্যুদণ্ডপ্রাপ্ত আসামিরা হলেন কামরুজ্জামান, ওহিদুজ্জামান পিন্টু এবং সোহাগ হোসেন।",
-          "আদালত প্রত্যেক আসামিকে ১০,০০০ টাকা জরিমানা এবং অনাদায়ে অতিরিক্ত ছয় মাসের সশ্রম কারাদণ্ড দিয়েছেন।"
+          "চিফ প্রসিকিউটর মো. আমিনুল ইসলাম জানান যে ৫ আগস্ট ২০২৪ সালের পর থেকে এসব মামলার কোনো সাক্ষী পাওয়া যায়নি।",
+          "তদন্তের সঙ্গে যুক্ত তদন্ত কর্মকর্তারাও খোঁজ না মেলায় অপ্রাপ্য হয়ে পড়েছেন বলে জানান প্রধান প্রসিকিউটর।",
+          "আগ্রহী ভুক্তভোগী পরিবারগুলোকে প্রসিকিউশনের সঙ্গে যোগাযোগ করে প্রাসঙ্গিক প্রমাণ দেওয়ার আহ্বান জানানো হয়েছে।"
         ],
         "bullets_en": [
-          "Satkhira Additional District and Sessions Judge Md Ariful Islam delivered the verdict on 15 December.",
-          "The condemned convicts are Kamruzzaman, Ohiduzzaman Pintu and Shohagh Hossain.",
-          "The court also fined each of them Tk 10,000, with an additional six months of rigorous imprisonment in default."
+          "Chief Prosecutor Aminul Islam stated that no witnesses had been found for these cases since 5 August 2024.",
+          "The chief prosecutor said that investigators involved in ongoing probes had also become untraceable.",
+          "Families of victims who remain interested in pursuing the cases were urged to contact the prosecution and provide evidence."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মামলার বিবরণ অনুযায়ী, ঢাকা পলিটেকনিক ইনস্টিটিউটের ছাত্র ২২ বছর বয়সী তুষার একই গ্রামের কামরুজ্জামানের মেয়ে সায়মা জামান ময়নার সঙ্গে প্রেমের সম্পর্কে যুক্ত ছিলেন। ২০২০ সালের ২২ এপ্রিল রাতে মোবাইল ফোনে কথাবার্তার সময় মেয়ের বাবা কথোপকথন শুনে ফেলেন এবং পরে তুষারকে বাড়িতে ডেকে নিয়ে হত্যা করা হয়। বিচার চলাকালে এক আসামির মৃত্যু হয়েছে এবং অভিযোগ প্রমাণিত না হওয়ায় একজনকে খালাস দেওয়া হয়েছে।",
-        "details_en": "According to the case statement, 22-year-old Tushar, a Dhaka Polytechnic Institute student, was in a relationship with Saima Zaman Moyna, daughter of Kamruzzaman. On 22 April 2020, the girl's father overheard their phone conversation and later invited him to their house where he was killed. During the trial, one accused died and another was acquitted due to lack of proven charges.",
-        "hook_bn": "সাতক্ষীরায় কলেজছাত্র হত্যায় তিনজনের ফাঁসি",
-        "kicker_bn": "রায় ঘোষণা",
+        "details_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল ২০১০ সালে একাত্তরের মানবতাবিরোধী অপরাধের বিচারের জন্য প্রথম প্রতিষ্ঠিত হয়। প্রসিকিউশন পুরানো মামলাগুলোর সাক্ষীদের নোটিশ ও সমন জারি করে চলেছে। প্রসিকিউটরের মতে, সাক্ষীদের নিবন্ধিত ঠিকানায় পাওয়া না গেলে বা তারা স্বেচ্ছায় উপস্থিত না হলে প্রসিকিউশনের সীমিত বিকল্প থাকে।",
+        "details_en": "The International Crimes Tribunal was first established in 2010 to try crimes against humanity committed during the Liberation War. The prosecution has been issuing notices and summonses to witnesses in older cases. According to the chief prosecutor, the prosecution has limited options when witnesses cannot be found at their registered addresses or refuse to appear voluntarily.",
+        "hook_bn": "৩০ মামলায় মিলছে না সাক্ষী",
+        "kicker_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "সাক্ষী ও তদন্ত কর্মকর্তার অভাবে বিচারাধীন একাত্তরের মামলার জট কীভাবে সমাধান করা উচিত বলে আপনি মনে করেন?"
       },
       "desk_importance": 6.0,
       "outlet_count": 2,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T12:01:51.204834+00:00"
+        "checked_at": "2026-12-15T13:04:55.620250+00:00"
+      }
+    },
+    {
+      "story_id": "5b0ab908-9370-5028-a106-a1333f4f36dc",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#SharminSultanaShormi",
+        "#JuboMohilaLeague",
+        "#KotwaliPoliceStation",
+        "#AntiTerrorismAct"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/15/jubo_mohila_league_sharmin.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-15T11:10:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.4759,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/court/can-state-bring-my-child-back-jubo-mohila-league-leader-sharmin-asks-court-1633971",
+          "title": "'Can the state bring my child back?' Jubo Mohila League leader Sharmin asks in court",
+          "snippet": "'Can the state bring my child back?' Jubo Mohila League leader Sharmin asks in court"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/capital/j8mdrehukd",
+          "title": "‘রাষ্ট্র কি আমার সন্তানকে ফিরিয়ে দিতে পারবে’—কাঠগড়ায় কাঁদতে কাঁদতে বিচারককে বলেন যুব মহিলা লীগ নেত্রী শারমিন",
+          "snippet": "‘রাষ্ট্র কি আমার সন্তানকে ফিরিয়ে দিতে পারবে’—কাঠগড়ায় কাঁদতে কাঁদতে বিচারককে বলেন যুব মহিলা লীগ নেত্রী শারমিন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুব মহিলা লীগ নেত্রী শারমিনকে একটি সন্ত্রাসবিরোধী মামলায় গ্রেফতার দেখানো হয়েছে।",
+        "title_en": "Jubo Mohila League leader Sharmin has been shown arrested in an Anti-Terrorism Act case.",
+        "summary_bn": "একটি সন্ত্রাসবিরোধী মামলায় যুব মহিলা লীগ নেত্রী শারমিন সুলতানা শর্মীকে গ্রেফতার দেখানোর আদেশ দিয়েছেন আদালত।",
+        "summary_en": "A Dhaka court has ordered that Jubo Mohila League leader Sharmin Sultana Shormi be shown arrested in an Anti-Terrorism Act case.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-15T11:10:00+00:00",
+        "lead_bn": "একটি সন্ত্রাসবিরোধী মামলায় যুব মহিলা লীগ নেত্রী শারমিন সুলতানা শর্মীকে গ্রেফতার দেখানোর আদেশ দিয়েছেন আদালত।",
+        "lead_en": "A Dhaka court has ordered that Jubo Mohila League leader Sharmin Sultana Shormi be shown arrested in an Anti-Terrorism Act case.",
+        "bullets_bn": [
+          "ঢাকা মেট্রোপলিটন ম্যাজিস্ট্রেট নাজমিন আক্তার পুলিশের আবেদনের পরিপ্রেক্ষিতে এই আদেশ দেন।",
+          "শুনানিকালে কাঠগড়ায় দাঁড়িয়ে শারমিন তার ছেলের মৃত্যু ও তাকে দেখতে না দেওয়ার কথা বলেন।",
+          "শারমিন অভিযোগ করেন যে তিনি কারাগারে মানসিক নির্যাতনের শিকার হয়েছেন এবং বন্দীদের সাথে অমানবিক আচরণ করা হয়।"
+        ],
+        "bullets_en": [
+          "Dhaka Metropolitan Magistrate Nazmin Akter passed the order following a police petition.",
+          "Seeking permission to speak from the dock, Sharmin spoke about her son's death and her inability to see him.",
+          "Sharmin alleged that she faced mental torture in prison and that inmates were subjected to inhuman treatment."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "১৫ ডিসেম্বর কতোয়ালি থানায় দায়ের করা একটি সন্ত্রাসবিরোধী আইনের মামলায় শারমিনকে আদালতে হাজির করা হয়। তিনি বলেন, ৫ আগস্টের পর তার সব ব্যবসা ধ্বংস হয়ে গেছে এবং সন্তানকে বাঁচাতে তিনি রাজনীতি ছেড়েছিলেন। তিনি দাবি করেন যে তাকে তার সন্তানের লাশের সামনে থাকতে বা স্পর্শ করতে দেওয়া হয়নি।",
+        "details_en": "Sharmin was produced in court in connection with an Anti-Terrorism Act case filed with Kotwali Police Station on 15 December. She stated that her businesses were destroyed after 5 August and she left politics to save her child. She claimed she was not allowed to touch her child or be with the body.",
+        "hook_bn": "'রাষ্ট্র কি আমার সন্তানকে ফিরিয়ে দিতে পারবে'",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-15T13:04:55.620250+00:00"
       }
     }
   ]
