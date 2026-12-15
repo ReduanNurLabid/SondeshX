@@ -1,249 +1,450 @@
 {
-  "updated_at": "2026-12-15T10:00:44.148175",
-  "total_stories": 3,
+  "updated_at": "2026-12-15T11:00:50.979236",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "8283ff85-1184-5d82-afca-4d6aabf3e8d2",
-      "primary_category": "governance_law",
+      "story_id": "c5c49213-ef20-500e-a2a0-2678103eaef8",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#BenazirAhmed",
-        "#ACC",
-        "#DhakaCourt",
-        "#CorruptionCase"
+        "#Ecnec",
+        "#BangladeshRailway"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/10/18/benazir.ahmed_.jpg",
+      "image_url": "https://images.unsplash.com/photo-1722871513403-1a56a543390a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGVjb25vbXklMjBiYW5nbGFkZXNofGVufDF8MHx8fDE3OTczMjE2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-15T08:55:00+00:00",
+      "published_at": "2026-12-15T10:54:03+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.9317,
+      "importance_score": 8.75,
+      "rank_score": 7.5946,
       "sources": [
         {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/government-affairs/427631/ecnec-approves-21-projects-railway-expansion",
+          "title": "Ecnec approves 21 projects, railway expansion project gets Tk14,219cr",
+          "snippet": "Ecnec approves 21 projects, railway expansion project gets Tk14,219cr"
+        },
+        {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/court/verdict-corruption-case-against-former-igp-benazir-ahmed-set-14-january-1633831",
-          "title": "Verdict in corruption case against former IGP Benazir Ahmed set for 14 January",
-          "snippet": "Verdict in corruption case against former IGP Benazir Ahmed set for 14 January"
+          "url": "https://www.tbsnews.net/bangladesh/ecnec-approves-two-rail-projects-including-laksam-chattogram-dual-gauge-double-track",
+          "title": "Ecnec approves two rail projects including Laksam-Chattogram dual gauge double track",
+          "snippet": "Ecnec approves two rail projects including Laksam-Chattogram dual gauge double track"
         },
         {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/law-courts/news/1190575",
-          "title": "সাবেক আইজিপি বেনজীরের বিরুদ্ধে মামলার রায় ১৪ জানুয়ারি",
-          "snippet": "সাবেক আইজিপি বেনজীরের বিরুদ্ধে মামলার রায় ১৪ জানুয়ারি"
+          "url": "https://www.jagonews24.com/national/news/1190602",
+          "title": "ঢাকা-চট্টগ্রাম রেলপথ ডুয়েলগেজে রূপান্তরসহ ২১ প্রকল্প অনুমোদন",
+          "snippet": "ঢাকা-চট্টগ্রাম রেলপথ ডুয়েলগেজে রূপান্তরসহ ২১ প্রকল্প অনুমোদন"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/505593",
+          "title": "একনেকে ২১ প্রকল্প অনুমোদন, ব্যয় সাড়ে ৫৩ হাজার কোটি টাকা",
+          "snippet": "একনেকে ২১ প্রকল্প অনুমোদন, ব্যয় সাড়ে ৫৩ হাজার কোটি টাকা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সাবেক আইজিপি বেনজীরের বিরুদ্ধে মামলার রায় ১৪ জানুয়ারি",
-        "title_en": "Verdict in corruption case against former IGP Benazir Ahmed set for 14 January",
-        "summary_bn": "জ্ঞাত আয়বহির্ভূত সম্পদ অর্জনের অভিযোগে সাবেক আইজিপি বেনজীর আহমেদের বিরুদ্ধে মামলার রায় আগামী ১৪ জানুয়ারি ঘোষণা করা হবে।",
-        "summary_en": "A Dhaka court has set 14 January next year to deliver its verdict in a corruption case against former IGP Benazir Ahmed.",
+        "title_bn": "একনেকে ২১ প্রকল্প অনুমোদন, ব্যয় সাড়ে ৫৩ হাজার কোটি টাকা",
+        "title_en": "Ecnec approves 21 projects with total cost of Tk53,500 crore",
+        "summary_bn": "জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি (একনেক) ২১টি প্রকল্প অনুমোদন করেছে, যার মোট ব্যয় সাড়ে ৫৩ হাজার কোটি টাকা।",
+        "summary_en": "The Executive Committee of the National Economic Council (Ecnec) approved 21 projects with a total cost of Tk53,500 crore.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-15T10:54:03+00:00",
+        "lead_bn": "জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটি (একনেক) ২১টি প্রকল্প অনুমোদন করেছে, যার মোট ব্যয় সাড়ে ৫৩ হাজার কোটি টাকা।",
+        "lead_en": "The Executive Committee of the National Economic Council (Ecnec) approved 21 projects with a total cost of Tk53,500 crore.",
+        "bullets_bn": [
+          "রেলওয়ে সম্প্রসারণ প্রকল্পের জন্য ১৪ হাজার ২১৯ কোটি টাকা বরাদ্দ দেওয়া হয়েছে।",
+          "লক্ষ্মীপুর-চট্টগ্রাম ডুয়েল গেজ ডাবল ট্র্যাকসহ দুটি রেল প্রকল্পের মোট প্রাক্কলিত ব্যয় ১৭ হাজার ৮১৮ কোটি ১৩ লাখ টাকা।",
+          "অনুমোদিত ২১টি প্রকল্পের মোট ব্যয়ের মধ্যে সরকারি তহবিল থেকে ২৪ হাজার ৪৪৩ কোটি ১৫ লাখ টাকা এবং প্রকল্প ঋণ ও অনুদান থেকে ২৭ হাজার ৬০৬ কোটি টাকা ব্যয় হবে।"
+        ],
+        "bullets_en": [
+          "The railway expansion project received Tk14,219 crore.",
+          "Two rail projects including the Laksam-Chattogram dual gauge double track have a total estimated cost of Tk17,818.13 crore.",
+          "Out of the total cost of the 21 approved projects, Tk24,443.15 crore will come from government funds and Tk27,606 crore from project loans and grants."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "অনুমোদিত প্রকল্পগুলো বিভিন্ন মন্ত্রণালয় ও সংস্থার মাধ্যমে বাস্তবায়িত হবে বলে জানানো হয়েছে। এর মধ্যে লাকসাম-চট্টগ্রাম ডুয়েল গেজ ডাবল ট্র্যাকসহ দুটি রেল প্রকল্পও রয়েছে।",
+        "details_en": "The approved projects will be implemented by different ministries and agencies. These include two rail projects such as the Laksam-Chattogram dual gauge double track.",
+        "hook_bn": "একনেকে ২১ প্রকল্প অনুমোদন, ব্যয় সাড়ে ৫৩ হাজার কোটি টাকা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "রেলযোগাযোগ উন্নয়নে এসব প্রকল্প কতটা ভূমিকা রাখবে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-15T11:03:02.628799+00:00"
+      }
+    },
+    {
+      "story_id": "9e7c4cd2-c572-5d46-a944-0539f0938a93",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshBank",
+        "#LoanDisbursement",
+        "#StateOwnedBanks",
+        "#Economy"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/185917/bb-pix.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-15T11:01:00.963661+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.8933,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/bb-relaxes-restrictions-on-loan-disbursement-for-six-state-run-banks",
+          "title": "BB relaxes restrictions on loan disbursement for six state-run banks",
+          "snippet": "BB relaxes restrictions on loan disbursement for six state-run banks"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশ ব্যাংক ছয়টি রাষ্ট্রায়ত্ত ব্যাংকের ঋণ বিতরণের নিষেধাজ্ঞা শিথিল করেছে।",
+        "title_en": "Bangladesh Bank relaxes loan disbursement restrictions for six state-owned banks.",
+        "summary_bn": "অর্থনীতিতে ঋণের প্রবাহ বাড়াতে বাংলাদেশ ব্যাংক ছয়টি রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংকের ঋণ বিতরণের বিভিন্ন নিষেধাজ্ঞা শিথিল করেছে।",
+        "summary_en": "To increase credit flow into the economy, Bangladesh Bank has relaxed various loan disbursement restrictions for six state-owned commercial banks.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-15T11:01:00.963661+00:00",
+        "lead_bn": "অর্থনীতিতে ঋণের প্রবাহ বাড়াতে বাংলাদেশ ব্যাংক ছয়টি রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংকের ঋণ বিতরণের বিভিন্ন নিষেধাজ্ঞা শিথিল করেছে।",
+        "lead_en": "To increase credit flow into the economy, Bangladesh Bank has relaxed various loan disbursement restrictions for six state-owned commercial banks.",
+        "bullets_bn": [
+          "ব্যাংকগুলোর পরিচালনা পর্ষদ এখন বড় ঋণ অনুমোদন এবং ঋণ নবায়ন ও পুনঃতফসিলের বিষয়ে স্বাধীন সিদ্ধান্ত নিতে পারবে।",
+          "বাংলাদেশ ব্যাংকের মুখপাত্র ও নির্বাহী পরিচালক আরিফ হোসেন খান অর্থনীতিতে ঋণের প্রবাহ বাড়ানোর প্রয়োজনীয়তার কথা জানিয়েছেন।",
+          "সোনালী ব্যাংক, জনতা ব্যাংক, অগ্রণী ব্যাংক, রূপালী ব্যাংক, বাংলাদেশ ডেভেলপমেন্ট ব্যাংক এবং বেসিক ব্যাংক এই সিদ্ধান্তের আওতায় রয়েছে।"
+        ],
+        "bullets_en": [
+          "Boards of directors can now make independent decisions regarding large-scale loan approvals and restructuring.",
+          "Bangladesh Bank spokesperson and executive director Arief Hossain Khan stated the need to increase credit flow.",
+          "Sonali Bank, Janata Bank, Agrani Bank, Rupali Bank, Bangladesh Development Bank, and BASIC Bank are covered."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাংলাদেশ ব্যাংক আর্থিক শৃঙ্খলা ফেরাতে ২০২৫-২০২৭ মেয়াদের সমঝোতা স্মারকের আওতায় ব্যাংকগুলোর ওপর কিছু শর্ত আরোপ করেছিল। কেন্দ্রীয় ব্যাংক সম্প্রতি এই প্রতিষ্ঠানগুলোর ব্যবস্থাপনা পরিচালকদের কাছে চিঠি পাঠিয়ে ব্যাংকগুলোর বর্তমান রোডম্যাপ আপাতত স্থগিত করার ঘোষণা দিয়েছে।",
+        "details_en": "The central bank had previously imposed conditions under a Memorandum of Understanding covering the 2025-2027 period to restore financial discipline. The central bank recently issued letters to managing directors announcing that the current roadmap is set aside for the time being.",
+        "hook_bn": "অর্থনীতি সচল করতে শিথিল হলো ব্যাংক ঋণ",
+        "kicker_bn": "নতুন নিয়ম",
+        "share_value": false,
+        "question_bn": "রাষ্ট্রায়ত্ত ব্যাংকগুলো থেকে ঋণ বিতরণের শর্ত শিথিল করার এই সিদ্ধান্ত অর্থনীতিতে কী ধরনের প্রভাব ফেলতে পারে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-15T11:03:02.628799+00:00"
+      }
+    },
+    {
+      "story_id": "f5b2a7ca-1c37-5d0f-9583-498cffa1fb89",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#KNF",
+        "#BGB"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1751358017764-1466ffc118aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8a25mJTIwbGlua2VkJTIwbWVuJTIwZ2V0JTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk3MzMyNTY0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-15T10:40:04+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.75,
+      "rank_score": 4.4591,
+      "sources": [
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/427630/three-knf-linked-men-get-bail-as-fresh-gunfight",
+          "title": "Three KNF-linked men get bail as fresh gunfight wounds BGB member",
+          "snippet": "Three KNF-linked men get bail as fresh gunfight wounds BGB member"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/3-accused-cases-over-knf-links-granted-bail-amid-tension-bandarban-1633876",
+          "title": "Three granted bail in five cases over KNF links, Bandarban bank robberies",
+          "snippet": "Three granted bail in five cases over KNF links, Bandarban bank robberies"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কেএনএফের সঙ্গে সম্পৃক্ত তিন ব্যক্তি জামিন পেয়েছেন",
+        "title_en": "Three KNF-linked men get bail",
+        "summary_bn": "বান্দরবানে ব্যাংক ডাকাতি ও কেএনএফ সংশ্লিষ্ট পাঁচ মামলায় তিনজন জামিন পেয়েছেন।",
+        "summary_en": "Three men have been granted bail in five cases over KNF links and Bandarban bank robberies.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "economy_business"
+          "economy_business",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T08:55:00+00:00",
-        "lead_bn": "জ্ঞাত আয়বহির্ভূত সম্পদ অর্জনের অভিযোগে সাবেক আইজিপি বেনজীর আহমেদের বিরুদ্ধে মামলার রায় আগামী ১৪ জানুয়ারি ঘোষণা করা হবে।",
-        "lead_en": "A Dhaka court has set 14 January next year to deliver its verdict in a corruption case against former IGP Benazir Ahmed.",
+        "published_at": "2026-12-15T10:40:04+00:00",
+        "lead_bn": "বান্দরবানে ব্যাংক ডাকাতি ও কেএনএফ সংশ্লিষ্ট পাঁচ মামলায় তিনজন জামিন পেয়েছেন।",
+        "lead_en": "Three men have been granted bail in five cases over KNF links and Bandarban bank robberies.",
         "bullets_bn": [
-          "ঢাকা স্পেশাল জজ আদালত-৫ এর বিচারক আবদুল্লাহ আল মামুন রাষ্ট্রপক্ষের যুক্তি উপস্থাপন শেষে এই তারিখ নির্ধারণ করেন।",
-          "অ্যান্টি-কর্রাপশন কমিশন (দুদক) পাবলিক প্রসিকিউটর মীর আহমেদ সালাম জানান যে আদালত ৪৮ জন সাক্ষীর জবানবন্দি রেকর্ড করেছে।",
-          "অভিযুক্ত পলাতক থাকায় সাক্ষীদের জবানবন্দিতে জেরা করা সম্ভব হয়নি বলে তিনি উল্লেখ করেন।"
+          "জামিনপ্রাপ্ত তিনজন হলেন লাল সিয়াম থাং বম, কুচুয়া খুমি ও মামুন বম।",
+          "নতুন একটি বন্দুকযুদ্ধে একজন বিজিবি সদস্য আহত হয়েছেন।",
+          "কেএনএফ এবং বম সোশ্যাল কাউন্সিলের মধ্যে আলোচনা স্থগিত রয়েছে।"
         ],
         "bullets_en": [
-          "Judge Abdullah Al Mamun of Dhaka Special Judge Court-5 fixed the date after the prosecution concluded its arguments.",
-          "Anti-Corruption Commission (ACC) Public Prosecutor Mir Ahmed Salam said the court scheduled the verdict after recording statements from 48 witnesses.",
-          "The witnesses could not be cross-examined as the accused remains absconding, he added."
+          "The three bail recipients are Lal Siam Thang Bawm, Kuchua Khumi and Mamun Bawm.",
+          "A fresh gunfight has wounded a BGB member.",
+          "Negotiations between the KNF and the Bom Social Council remain stalled."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "দুদকের উপপরিচালক হাফিজুল ইসলাম ৩০ নভেম্বর ২০২৪ তারিখে চার্জশিট দাখিল করেন এবং ১৫ ডিসেম্বর ২০২৪ তারিখে মামলাটি দায়ের করেন। চার্জশিট অনুযায়ী, বেনজীর ৬.৪৫ কোটি টাকার স্থাবর ও ৫.৭৪ কোটি টাকার অস্থাবর সম্পদ ঘোষণা করলেও তদন্তে ৭.৫২ কোটি টাকার স্থাবর ও ৮.১৫ কোটি টাকার অস্থাবর সম্পদ পাওয়া যায়। গত ৮ মার্চ আদালত চার্জশিট আমলে নিয়ে পরোয়ানা জারি করে এবং ৩ মে বিচার শুরু করে।",
-        "details_en": "ACC Deputy Director Hafizul Islam filed the case on 15 December 2024 and submitted the charge sheet on 30 November accusing Benazir of acquiring assets beyond known sources of income, concealing asset information and money laundering. He declared immovable assets worth Tk6.45 crore and movable assets worth Tk5.74 crore, but the investigation found immovable assets worth Tk7.52 crore and movable assets worth Tk8.15 crore. The court took cognisance on 8 March and framed charges on 3 May.",
-        "hook_bn": "বেনজীর আহমেদের মামলার রায় ১৪ জানুয়ারি",
-        "kicker_bn": "রায় ঘোষণা",
-        "share_value": true,
+        "details_bn": "কেএনএফের সঙ্গে সম্পৃক্ততা এবং বান্দরবানে ব্যাংক ডাকাতির ঘটনায় দায়ের করা মামলাগুলোর প্রেক্ষাপটে এই জামিন দেওয়া হয়েছে। এর আগে কেএনএফ এবং বম সোশ্যাল কাউন্সিলের মধ্যে আলোচনা স্থগিত ছিল এবং চলমান জিম্মি সংকটের মধ্যেই নতুন এই বন্দুকযুদ্ধের ঘটনা ঘটে।",
+        "details_en": "The bails come amid cases filed over KNF links and Bandarban bank robberies. These developments follow an ongoing hostage crisis and stalled negotiations between the KNF and the Bom Social Council, alongside a fresh gunfight that wounded a BGB member.",
+        "hook_bn": "বান্দরবানে কেএনএফ মামলায় তিনজন জামিন পেয়েছেন",
+        "kicker_bn": null,
+        "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
+      "desk_importance": 6.0,
       "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
+      "trending": true,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T10:02:31.235237+00:00"
+        "checked_at": "2026-12-15T11:03:02.628799+00:00"
       }
     },
     {
-      "story_id": "3d483236-6817-5bea-88bd-9d1c0eea215f",
-      "primary_category": "governance_law",
+      "story_id": "9f39bfbb-513a-55af-9153-d7edc1a31c91",
+      "primary_category": "society_education",
       "interest_categories": [
-        "governance_law"
+        "society_education",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#HealthMinistry",
+        "#MedicalTechnologists",
+        "#MAMuhit"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Figtv9i8q%2FRafiq.jpg?rect=0%2C94%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/15/ma_muhit.jpg",
       "image_caption": null,
-      "published_at": "2026-12-15T09:19:07+00:00",
+      "published_at": "2026-12-15T09:10:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0572,
+      "importance_score": 6.25,
+      "rank_score": 3.5055,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/glq8k1a0i8",
-          "title": "রফিকুল মাদানীর অভিযোগ, সড়কে গাছ ফেলে তাঁর গাড়ি আটকে গুলি করা হয়েছে",
-          "snippet": "রফিকুল মাদানীর অভিযোগ, সড়কে গাছ ফেলে তাঁর গাড়ি আটকে গুলি করা হয়েছে"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/rafiqul-islam-madani-alleges-shots-fired-at-his-car-in-netrokona",
-          "title": "Madani alleges shots fired at his car in Netrokona",
-          "snippet": "Madani alleges shots fired at his car in Netrokona"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/health/recruitment-1300-medical-technologists-begin-within-week-state-minister-1633841",
+          "title": "Recruitment of 1,300 medical technologists to begin within a week: State minister",
+          "snippet": "Recruitment of 1,300 medical technologists to begin within a week: State minister"
         },
         {
           "name": "Sarabangla",
-          "url": "https://sarabangla.net/bangladesh/post-1233754/",
-          "title": "রফিকুল ইসলাম মাদানীর গাড়িতে হামলা ও গুলির অভিযোগ",
-          "snippet": "রফিকুল ইসলাম মাদানীর গাড়িতে হামলা ও গুলির অভিযোগ"
+          "url": "https://sarabangla.net/news/post-1233806/",
+          "title": "এক সপ্তাহের মধ্যে ১৩শ’ মেডিকেল টেকনোলজিস্ট নিয়োগ প্রক্রিয়া শুরু: স্বাস্থ্য প্রতিমন্ত্রী",
+          "snippet": "এক সপ্তাহের মধ্যে ১৩শ’ মেডিকেল টেকনোলজিস্ট নিয়োগ প্রক্রিয়া শুরু: স্বাস্থ্য প্রতিমন্ত্রী"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নেত্রকোনার পূর্বধলায় রফিকুল ইসলাম মাদানীর গাড়িতে হামলা ও গুলির অভিযোগ উঠেছে",
-        "title_en": "Rafiqul Islam Madani alleges his car was blocked and shot at in Netrokona",
-        "summary_bn": "নেত্রকোনার পূর্বধলায় সড়কে গাছের গুঁড়ি ফেলে ইসলামি বক্তা রফিকুল ইসলাম মাদানীর গাড়ি আটকে হামলা ও গুলি চালানোর অভিযোগ উঠেছে।",
-        "summary_en": "Islamic speaker Rafiqul Islam Madani alleged that his car was blocked with a tree trunk and shot at in Netrokona's Purbadhala.",
+        "title_bn": "এক সপ্তাহের মধ্যে ১,৩০০ মেডিকেল টেকনোলজিস্ট নিয়োগ শুরু হবে",
+        "title_en": "Recruitment of 1,300 medical technologists to begin within a week",
+        "summary_bn": "স্বাস্থ্য খাতের জনবল সংকট দূর করতে আগামী এক সপ্তাহের মধ্যে প্রায় ১,৩০০ মেডিকেল টেকনোলজিস্ট নিয়োগের প্রক্রিয়া শুরু হবে বলে জানিয়েছেন স্বাস্থ্য প্রতিমন্ত্রী ড. এমএ মুহিত।",
+        "summary_en": "The government will begin recruiting around 1,300 medical technologists within the next week to address the healthcare worker shortage, State Minister for Health Dr MA Muhit said.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "society_education",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T09:19:07+00:00",
-        "lead_bn": "নেত্রকোনার পূর্বধলায় সড়কে গাছের গুঁড়ি ফেলে ইসলামি বক্তা রফিকুল ইসলাম মাদানীর গাড়ি আটকে হামলা ও গুলি চালানোর অভিযোগ উঠেছে।",
-        "lead_en": "Islamic speaker Rafiqul Islam Madani alleged that his car was blocked with a tree trunk and shot at in Netrokona's Purbadhala.",
+        "published_at": "2026-12-15T09:10:00+00:00",
+        "lead_bn": "স্বাস্থ্য খাতের জনবল সংকট দূর করতে আগামী এক সপ্তাহের মধ্যে প্রায় ১,৩০০ মেডিকেল টেকনোলজিস্ট নিয়োগের প্রক্রিয়া শুরু হবে বলে জানিয়েছেন স্বাস্থ্য প্রতিমন্ত্রী ড. এমএ মুহিত।",
+        "lead_en": "The government will begin recruiting around 1,300 medical technologists within the next week to address the healthcare worker shortage, State Minister for Health Dr MA Muhit said.",
         "bullets_bn": [
-          "ঘটনাস্থলে তল্লাশি চালিয়ে পুলিশ একটি পেট্রলভর্তি বয়াম এবং পটকাসদৃশ দুটি বস্তুর খোসা উদ্ধার করেছে।",
-          "পূর্বধলা থানার ওসি জানান, স্থানীয়রা গুলির শব্দ শোনেননি এবং পুলিশও গুলির কোনো আলামত পায়নি।",
-          "ময়মনসিংহের ফুলপুরে মাহফিল শেষে সঙ্গীদের নিয়ে দুটি গাড়িতে ফেরার সময় এই হামলার ঘটনা ঘটে বলে মাদানী জানান।"
+          "স্বাস্থ্য অধিদপ্তরে আইপাস বাংলাদেশ-এর দুটি নতুন স্বাস্থ্য প্রকল্পের উদ্বোধনী অনুষ্ঠানে প্রতিমন্ত্রী এই ঘোষণা দেন।",
+          "দীর্ঘদিন ধরে নিয়োগ বন্ধ থাকায় স্বাস্থ্য খাতে এই শূন্যতা তৈরি হয়েছে বলে তিনি জানান।",
+          "পাশাপাশি আগামী পাঁচ বছরে ধাপে ধাপে ২৫,০০০ মিডওয়াইফ নিয়োগের পরিকল্পনা রয়েছে সরকারের।"
         ],
         "bullets_en": [
-          "Police inspected the spot and recovered a jar filled with petrol and two shells of firecracker-like objects.",
-          "The local police officer-in-charge stated that locals heard no gunshots and police found no evidence of shooting.",
-          "Madani stated the attack occurred while returning with companions in two cars from a religious gathering in Mymensingh's Phulpur."
+          "The state minister announced this at the inauguration of two new health projects by Ipas Bangladesh at the Directorate General of Health Services.",
+          "He stated that vacancies were created due to years of stalled recruitment in the healthcare sector.",
+          "The government also plans to recruit 25,000 midwives in phases over the next five years."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "হামলার পর রফিকুল ইসলাম মাদানী ফেসবুকে জানান, শ্যামগঞ্জ-বিরিশিরি সড়কের ফাজিলপুর বাজার এলাকায় সড়কে গাছের গুঁড়ি ফেলে তাঁর গাড়ি আটকানো হয়। তাঁর দাবি, গাছের ভেতরে পেট্রল রেখে গুলি করা হলে সেখানে আগুন ধরে যায়। পরে এক ফেসবুক লাইভে তিনি বলেন, ঘটনার পর পুলিশ দ্রুত সাড়া দেয় এবং তাদের থানায় বসিয়ে রেখে অকুস্থল পরিদর্শন করে। তবে পুলিশ জানিয়েছে, ঘটনাটি নিয়ে তদন্ত চললেও এখনো কেউ লিখিত অভিযোগ করেননি।",
-        "details_en": "Following the incident, Rafiqul Islam Madani posted on Facebook that his car was stopped using tree trunks on the Shyamganj-Birishiri road in Fazilpur Bazar area. He claimed petrol was kept inside the wood and shot at, starting a fire. In a Facebook Live session, he added that police responded quickly after being called. Police stated that an investigation is underway, though no written complaint has been filed yet.",
-        "hook_bn": "'আমার গাড়ি গাছ দিয়ে আটকে গুলি করা হয়েছে'",
-        "kicker_bn": null,
+        "details_bn": "সুইডিশ উন্নয়ন সংস্থা সিডা-র অর্থায়নে আইপাস বাংলাদেশের এই দুটি শহর ও গ্রামীণ স্বাস্থ্য প্রকল্প ৪০টি সিটি করপোরেশন ওয়ার্ড এবং নির্বাচিত জেলায় স্বাস্থ্যসেবা বাড়াতে কাজ করবে।",
+        "details_en": "Funded by Swedish development agency Sida, the two urban and rural health projects by Ipas Bangladesh will expand healthcare services to 40 city corporation wards and selected districts.",
+        "hook_bn": "এক সপ্তাহের মধ্যে ১৩শ’ মেডিকেল টেকনোলজিস্ট নিয়োগ",
+        "kicker_bn": "নিয়োগ প্রক্রিয়া",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "স্বাস্থ্য খাতের সংকট দূর করতে এই ধরনের পদক্ষেপে সাধারণ মানুষ কতটা উপকৃত হবে বলে আপনার মনে হয়?"
       },
       "desk_importance": 6.0,
-      "outlet_count": 3,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T10:02:31.235237+00:00"
+        "checked_at": "2026-12-15T11:03:02.628799+00:00"
       }
     },
     {
-      "story_id": "2467984e-520d-516c-afb9-4e176e137c8f",
+      "story_id": "fe1a6304-2054-5a6f-bebc-1c22f47a19d7",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
+        "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#CoalMine",
-        "#Geopolitics",
-        "#Diplomacy"
+        "#DonaldTrump",
+        "#FriedrichMerz",
+        "#SergeyLavrov",
+        "#G20"
       ],
-      "image_url": "https://images.unsplash.com/photo-1523848309072-c199db53f137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bWluZXJzJTIwdHJhcHBlZCUyMGFmdGVyJTIwY29hbCUyMGRpcGxvbWFjeXxlbnwxfDB8fHwxNzk3MzI4OTM5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://static.dw.com/image/76232057_6.jpg",
       "image_caption": null,
-      "published_at": "2026-12-15T09:47:23+00:00",
+      "published_at": "2026-12-15T09:32:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8352,
+      "importance_score": 6.0,
+      "rank_score": 3.2998,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/world/south-asia/427622/india-rescuers-face-%E2%80%98unbearable%E2%80%99-heat-in-race-to",
-          "title": "India rescuers face ‘unbearable’ heat in race to save trapped miners",
-          "snippet": "India rescuers face ‘unbearable’ heat in race to save trapped miners"
-        },
-        {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/c8n50vw25761o?at_medium=RSS&at_campaign=rss",
-          "title": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: ৪০ ঘণ্টারও বেশি আটকে আছেন ৫৭ শ্রমিক, বাড়ছে উৎকণ্ঠা",
-          "snippet": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: ৪০ ঘণ্টারও বেশি আটকে আছেন ৫৭ শ্রমিক, বাড়ছে উৎকণ্ঠা"
-        },
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-          "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-          "snippet": "Hope and anguish as Indian miners remain trapped since Sunday"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/rice-fungicide-residue-risk-reduced-washing/",
-          "title": "ধান ক্ষেতে ব্যবহৃত ছত্রাকনাশকের অবশিষ্টাংশ, চাল ধুয়ে কি ঝুঁকি এড়ানো সম্ভব?",
-          "snippet": "ধান ক্ষেতে ব্যবহৃত ছত্রাকনাশকের অবশিষ্টাংশ, চাল ধুয়ে কি ঝুঁকি এড়ানো সম্ভব?"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf",
+          "title": "Russia and Ukraine set for largest prisoner exchange",
+          "snippet": "Russia and Ukraine set for largest prisoner exchange"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পশ্চিমবঙ্গের কয়লা খনিতে বিস্ফোরণের পর আটকে আছেন ৫৭ শ্রমিক।",
-        "title_en": "Miners trapped after coal mine explosion in West Bengal.",
-        "summary_bn": "পশ্চিমবঙ্গের একটি কয়লা খনিতে বিস্ফোরণের পর খনির নিচে ৫৭ জনের বেশি শ্রমিক আটকে আছেন।",
-        "summary_en": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state.",
+        "title_bn": "জি২০ সম্মেলনে রাশিয়া ও ইউক্রেন যুদ্ধ নিয়ে বিশ্বনেতাদের আলোচনা",
+        "title_en": "World leaders discuss Russia-Ukraine war at G20 summit",
+        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মার-এ-লাগো রিসোর্টে জি২০ নেতাদের এক নৈশভোজে জার্মান চ্যান্সেলর ফ্রিডরিখ মেয়ার্স রাশিয়ার পররাষ্ট্রমন্ত্রী সের্গেই লাভরভকে চ্যালেঞ্জ করেছেন।",
+        "summary_en": "German Chancellor Friedrich Merz directly challenged Russian Foreign Minister Sergey Lavrov over the war at a G20 leaders dinner.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "climate_environment"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T09:47:23+00:00",
-        "lead_bn": "পশ্চিমবঙ্গের একটি কয়লা খনিতে বিস্ফোরণের পর খনির নিচে ৫৭ জনের বেশি শ্রমিক আটকে আছেন।",
-        "lead_en": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state.",
+        "published_at": "2026-12-15T09:32:00+00:00",
+        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মার-এ-লাগো রিসোর্টে জি২০ নেতাদের এক নৈশভোজে জার্মান চ্যান্সেলর ফ্রিডরিখ মেয়ার্স রাশিয়ার পররাষ্ট্রমন্ত্রী সের্গেই লাভরভকে চ্যালেঞ্জ করেছেন।",
+        "lead_en": "German Chancellor Friedrich Merz directly challenged Russian Foreign Minister Sergey Lavrov over the war at a G20 leaders dinner.",
         "bullets_bn": [
-          "ে ঘটা বিস্ফোরণের পর ৪০ ঘণ্টারও বেশি সময় পেরিয়ে গেছে।",
-          "উদ্ধারকারীরা এখনো খনির দুর্ঘটনাস্থলে পৌঁছাতে পারেননি।",
-          "উদ্ধারকারীরা খনির শ্যাফটের মাত্র অর্ধেক পথ অতিক্রম করতে পেরেছেন এবং তারা অসহনীয় গরমের মুখোমুখি হচ্ছেন।"
+          "জার্মান চ্যান্সেলর ফ্রিডরিখ মেয়ার্স জিজ্ঞাসা করেছিলেন যে রাশিয়া এই অর্থহীন যুদ্ধের জন্য কতজন সেনাকে বলিদান দিতে চায়।",
+          "ফরাসি প্রেসিডেন্ট ইমানুয়েল ম্যাক্রোঁ রুশ প্রেসিডেন্ট ভ্লাদিমির পুতিনকে আগ্রাসন বন্ধ করতে এবং নিষেধাজ্ঞা প্রত্যাহারের পথ উন্মুক্ত করতে বলেছেন।",
+          "ব্রিটিশ প্রধানমন্ত্রী অ্যান্ডি বার্নহাম বলেছেন যে পুতিন একমাত্র ব্যক্তি যিনি এখনই হত্যা বন্ধ করতে এবং স্থায়ী যুদ্ধবিরতি আনতে পারেন।"
         ],
         "bullets_en": [
-          "More than 40 hours have passed since the explosion occurred on Sunday.",
-          "Rescuers have not yet been able to reach the accident site inside the mine.",
-          "Rescuers have reached only halfway through the mine shafts and are facing unbearable heat."
+          "German Chancellor Friedrich Merz asked how many Russian soldiers Moscow intends to sacrifice for this senseless war.",
+          "French President Emmanuel Macron urged Vladimir Putin to end the invasion and open the way to lifting sanctions.",
+          "British Prime Minister Andy Burnham stated that Putin is the one person who could end the killing now."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "পশ্চিমবঙ্গের চিনাকুরি খনিতে ে এই বিস্ফোরণের ঘটনা ঘটে। বিস্ফোরণের পর থেকেই শ্রমিকদের উদ্ধারে তৎপরতা চলছে এবং উদ্ধারকাজ এখনো অব্যাহত রয়েছে।",
-        "details_en": "The explosion occurred on Sunday at the Chinakuri mine in West Bengal. Rescue operations have been underway since the explosion.",
-        "hook_bn": "পশ্চিমবঙ্গের কয়লা খনিতে আটকে ৫৭ শ্রমিক",
+        "details_bn": "জার্মান চ্যান্সেলর মস্কোর এই দাবি প্রত্যাখ্যান করেছেন যে তারা ইউক্রেনে নাৎসিদের বিরুদ্ধে লড়াই করছে এবং বলেছেন যে যুদ্ধটি ২০২৭ সালের শুরুতে শেষ হওয়া উচিত। ফরাসি প্রেসিডেন্ট আসন্ন ছুটির দিনের যুদ্ধবিরতি ব্যবহার করে একটি বৃহত্তর চুক্তি আলোচনার আহ্বান জানিয়েছেন। ব্রিটেন ২০২৭ সালে যুক্তরাষ্ট্র থেকে জি২০ প্রেসিডেন্সি গ্রহণ করবে।",
+        "details_en": "The German chancellor rejected Moscow's claim that it was fighting Nazis in Ukraine and said the war should end at the start of 2027. The French president called for using the planned holiday ceasefire to negotiate a broader deal. Britain takes over the G20 presidency from the US in 2027.",
+        "hook_bn": "'এই অর্থহীন যুদ্ধের জন্য কতজন সেনাকে বলিদান দিতে চান'",
+        "kicker_bn": "জি২০ সম্মেলন",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-15T11:03:02.628799+00:00"
+      }
+    },
+    {
+      "story_id": "08631ec8-f5b4-5c62-bd52-df89fc29a9d5",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Iran",
+        "#Kuwait",
+        "#UnitedStates",
+        "#Houthi"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/669rju/article71816467.ece/alternates/LANDSCAPE_1200/Iran-claims-droG19GUB5EH.3.jpg.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-15T08:48:51+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.1655,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces/article71816476.ece",
+          "title": "Iran claims drone attack on air base in Kuwait used by U.S. forces",
+          "snippet": "Iran claims drone attack on air base in Kuwait used by U.S. forces"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কুয়েতের মার্কিন ঘাঁটিতে ইরানের ড্রোন হামলা",
+        "title_en": "Iran claims drone attack on U.S. base in Kuwait",
+        "summary_bn": "যুক্তরাষ্ট্রের ব্যবহৃত কুয়েতের একটি বিমান ঘাঁটিতে ড্রোন হামলার দায় স্বীকার করেছে ইরান।",
+        "summary_en": "Iran claimed responsibility for a drone attack on an air base in Kuwait used by the U.S. military.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-15T08:48:51+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের ব্যবহৃত কুয়েতের একটি বিমান ঘাঁটিতে ড্রোন হামলার দায় স্বীকার করেছে ইরান।",
+        "lead_en": "Iran claimed responsibility for a drone attack on an air base in Kuwait used by the U.S. military.",
+        "bullets_bn": [
+          "ইরানের রেভোলিউশনারি গার্ড জানিয়েছে, আলী আল সালেম বিমান ঘাঁটির একটি রেডিও কমান্ড-অ্যান্ড-কন্ট্রোল কেন্দ্র লক্ষ্য করা হয়েছে।",
+          "কুয়েতের পররাষ্ট্র মন্ত্রণালয় এই হামলাকে সার্বভৌমত্বের লঙ্ঘন এবং বিপজ্জনক উত্তেজনা বলে নিন্দা জানিয়েছে।",
+          "ইয়েমেনের হুতি বিদ্রোহীরা লোহিত সাগরপ্রদেশের হুদেদাহতে একটি হাসপাতালে বিমান হামলায় সাতজন নিহত হওয়ার জন্য সৌদি আরবকে দায়ী করেছে।"
+        ],
+        "bullets_en": [
+          "Iran's Revolutionary Guard said it targeted a radio command-and-control center at the Ali Al Salem Air Base.",
+          "Kuwait's Foreign Ministry denounced the attack as a violation of its sovereignty and a dangerous escalation.",
+          "Yemen's Houthi rebels blamed Saudi Arabia for an airstrike hitting a hospital in Hodeida, killing seven people."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের বিরুদ্ধে ইরানের যুদ্ধ শুরুর পর থেকে যুক্তরাষ্ট্রের মিত্র আরব দেশগুলোতে ধারাবাহিক হামলার ঘটনা ঘটে আসছে। এর মধ্যেই কুয়েতের মার্কিন ঘাঁটিতে এই ড্রোন হামলার দাবি করল ইরান। কুয়েতের সামরিক বাহিনী জানিয়েছে যে তারা একটি শত্রুভাবাপন্ন ড্রোন হামলার জবাব দিচ্ছে। অন্যদিকে, ইসরায়েলের নতুন সরকার ২০২৩ সালের ৭ অক্টোবর হামাসের হামলার সময়ের নিরাপত্তা ব্যর্থতা নিয়ে একটি রাষ্ট্রীয় তদন্ত কমিশন গঠনের পক্ষে ভোট দিয়েছে।",
+        "details_en": "Since the U.S.-Israel war against Iran began, a string of attacks has targeted Gulf Arab nations allied with the United States. Meanwhile, the Kuwaiti military said it was responding to a hostile drone attack. Israel's new government voted to establish a state commission of inquiry into security failings around the October 7, 2023 attack.",
+        "hook_bn": "কুয়েতের মার্কিন ঘাঁটিতে ইরানের ড্রোন হামলা",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 4,
-      "trending": true,
+      "outlet_count": 1,
+      "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T10:02:31.235237+00:00"
+        "checked_at": "2026-12-15T11:03:02.628799+00:00"
       }
     }
   ]
