@@ -1,451 +1,322 @@
 {
-  "updated_at": "2026-12-15T05:00:57.215315",
-  "total_stories": 6,
+  "updated_at": "2026-12-15T06:00:49.441447",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "923ab396-b558-5685-a656-a7ed3ebbd8ff",
-      "primary_category": "governance_law",
+      "story_id": "d874f9d0-a7ec-5413-9dac-1f06a73eb5a5",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "governance_law"
+        "climate_environment",
+        "economy_business",
+        "world_diplomacy",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#BorderGuardBangladesh",
-        "#LawAndOrder"
+        "#RooppurNuclearPowerPlant",
+        "#Rosatom",
+        "#Russia"
       ],
-      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dG90YWwlMjBiZ2IlMjBwbGF0b29ucyUyMGRlcGxveWVkJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk3MzEwODk2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1539954629891-ece1856ddfe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cnVzc2lhbiUyMG1lZGljYWwlMjB0ZWFtJTIwY29taW5nJTIwZW52aXJvbm1lbnR8ZW58MXwwfHx8MTc5NzMxNDQ5MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-15T04:10:43+00:00",
+      "published_at": "2026-12-15T03:31:02+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.3565,
+      "importance_score": 6.5,
+      "rank_score": 3.6558,
       "sources": [
         {
           "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/427594/132-bgb-platoons-deployed-in-8-districts",
-          "title": "132 BGB platoons deployed in 8 districts",
-          "snippet": "132 BGB platoons deployed in 8 districts"
+          "url": "https://www.dhakatribune.com/bangladesh/427592/russian-medical-specialists-to-arrive-in-rooppur",
+          "title": "Russian medical specialists to arrive in Rooppur after 3 deaths in 10 days",
+          "snippet": "Russian medical specialists to arrive in Rooppur after 3 deaths in 10 days"
         },
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/bgb-deploys-132-platoons-eight-districts-1633611",
-          "title": "BGB deploys 132 platoons in eight districts",
-          "snippet": "BGB deploys 132 platoons in eight districts"
+          "url": "https://www.tbsnews.net/bangladesh/medical-specialists-arrive-rooppur-charter-flight-russia-after-three-deaths-10-days",
+          "title": "Medical specialists to arrive in Rooppur on charter flight from Russia after three deaths in 10 days",
+          "snippet": "Medical specialists to arrive in Rooppur on charter flight from Russia after three deaths in 10 days"
         },
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/national/post-1233633/",
-          "title": "গোপালগঞ্জসহ ৮ জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন",
-          "snippet": "গোপালগঞ্জসহ ৮ জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/russia-to-send-medical-team-to-rooppur-after-three-deaths-in-10-days",
+          "title": "Russia to send medical team to Rooppur after three deaths in 10 days",
+          "snippet": "Russia to send medical team to Rooppur after three deaths in 10 days"
         }
       ],
       "daily_buzz": {
-        "title_bn": "আইনশৃঙ্খলা রক্ষায় আট জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন করা হয়েছে",
-        "title_en": "A total of 132 BGB platoons deployed in eight districts",
-        "summary_bn": "আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণ ও জননিরাপত্তা নিশ্চিত করতে আট জেলায় ১৩২ প্লাটুন বর্ডার গার্ড বাংলাদেশ মোতায়েন করা হয়েছে।",
-        "summary_en": "A total of 132 platoons of Border Guard Bangladesh personnel have been deployed in eight districts to maintain law and order.",
+        "title_bn": "রূপপুরে তিন মৃত্যুর পর আসছে রাশিয়ার চিকিৎসাক দল",
+        "title_en": "Russian medical team coming to Rooppur after three deaths",
+        "summary_bn": "১০ দিনের মধ্যে রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র প্রকল্পে তিন রুশ নাগরিকের মৃত্যুর পর রাশিয়া থেকে চিকিৎসা বিশেষজ্ঞ দল আসছে।",
+        "summary_en": "A team of medical specialists is coming from Russia after three Russian nationals died at the Rooppur project within 10 days.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "climate_environment",
+          "economy_business",
+          "world_diplomacy",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T04:10:43+00:00",
-        "lead_bn": "আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণ ও জননিরাপত্তা নিশ্চিত করতে আট জেলায় ১৩২ প্লাটুন বর্ডার গার্ড বাংলাদেশ মোতায়েন করা হয়েছে।",
-        "lead_en": "A total of 132 platoons of Border Guard Bangladesh personnel have been deployed in eight districts to maintain law and order.",
+        "published_at": "2026-12-15T03:31:02+00:00",
+        "lead_bn": "১০ দিনের মধ্যে রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র প্রকল্পে তিন রুশ নাগরিকের মৃত্যুর পর রাশিয়া থেকে চিকিৎসা বিশেষজ্ঞ দল আসছে।",
+        "lead_en": "A team of medical specialists is coming from Russia after three Russian nationals died at the Rooppur project within 10 days.",
         "bullets_bn": [
-          "স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশনায় বিজিবি সদস্যরা জেলা প্রশাসন ও আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে সমন্বয় করে কাজ করছেন।",
-          "মোতায়েন করা ট্রুপের মধ্যে ঢাকা ও আশুলিয়ায় ১২ প্লাটুন এবং গাজীপুরে ১১ প্লাটুন রয়েছে।",
-          "আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণ এবং যেকোনো ধরনের অনাকাঙ্ক্ষিত পরিস্থিতি মোকাবিলায় এই বিজিবি মোতায়েন করা হয়েছে।"
+          "রোসাটম চার্টার ফ্লাইটে রূপপুর সাইটে চিকিৎসা বিশেষজ্ঞ দল পাঠাচ্ছে।",
+          "হঠাৎ কার্ডিওভাসকুলার জটিলতায় তিন রুশ নাগরিকের মৃত্যু হয়েছে।",
+          "প্রকল্পটি নির্মাণ থেকে অপারেশনাল পর্যায়ে রূপান্তরের কারণে নতুন বিশেষজ্ঞ আসছেন।"
         ],
         "bullets_en": [
-          "Acting on directives from the Ministry of Home Affairs, BGB personnel are working in coordination with district administrations.",
-          "Among the deployed troops, 12 platoons are in Savar and Ashulia in Dhaka, and 11 are in Gazipur.",
-          "The deployment aims to maintain law and order, ensure public security, and respond to any untoward incidents."
+          "Rosatom is sending a team of medical specialists to the Rooppur site on a charter flight.",
+          "Three Russian nationals died due to sudden cardiovascular complications.",
+          "New specialists are arriving as the project transitions from construction to the operational phase."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশনায় বিজিবি সদর দপ্তরের জনসংযোগ কর্মকর্তা মো. শরীফুল ইসলাম জানান, ঢাকা, গাজীপুর, নারায়ণগঞ্জ, ময়মনসিংহ, গোপালগঞ্জ, খুলনা, মেহেরপুর ও চট্টগ্রামে এই বিজিবি মোতায়েন করা হয়েছে।",
-        "details_en": "Acting on directives from the Ministry of Home Affairs, BGB headquarters public relations officer Md Shariful Islam stated that troops were deployed in Dhaka, Gazipur, Narayanganj, Mymensingh, Gopalganj, Khulna, Meherpur, and Chittagong.",
-        "hook_bn": "আট জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন",
+        "details_bn": "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র প্রকল্পে নির্মাণ থেকে অপারেশনাল পর্যায়ে রূপান্তরের সময় প্রচুর নতুন বিশেষজ্ঞ আসছেন। স্থানীয় জলবায়ুর সঙ্গে তাদের খাপ খাইয়ে নেওয়া এবং কার্ডিওভাসকুলার ঝুঁকিগুলো আরও নিবিড়ভাবে পর্যবেক্ষণ করার প্রয়োজন দেখা দিয়েছে বলে রোসাটম জানিয়েছে।",
+        "details_en": "As Rooppur transitions from construction towards the operational phase, a large number of new specialists are arriving, requiring closer monitoring of how they adapt to local climatic conditions and related cardiovascular risks, Rosatom said.",
+        "hook_bn": "রূপপুরে তিন রুশ নাগরিকের মৃত্যু",
         "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
+      "desk_importance": 6.0,
       "outlet_count": 3,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T05:02:04.956129+00:00"
+        "checked_at": "2026-12-15T06:01:59.043060+00:00"
       }
     },
     {
-      "story_id": "a40c3017-573c-5bba-9762-888366320cd3",
+      "story_id": "1bc1bda2-b64b-5f88-b02f-5256184fe6a9",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "society_education",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Gazipur",
-        "#Sreepur",
-        "#RafiqulIslamBachchu"
+        "#JahangirnagarUniversity",
+        "#Mohammadpur",
+        "#Dhaka"
       ],
-      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk3MjQ2MTA1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/15/screenshot_2026-12-15_114952.png",
       "image_caption": null,
-      "published_at": "2026-12-15T04:56:42+00:00",
+      "published_at": "2026-12-15T05:40:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.232,
+      "importance_score": 5.5,
+      "rank_score": 2.9635,
       "sources": [
         {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/nation/427599/petrol-bombs-hurled-at-gazipur-3-mp-s-home",
-          "title": "Petrol bombs hurled at Gazipur-3 MP's home",
-          "snippet": "Petrol bombs hurled at Gazipur-3 MP's home"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/ju-student-found-dead-throat-slit-dhaka-flat-roommate-missing-1633671",
+          "title": "JU student found dead with throat slit in Dhaka flat, roommate missing",
+          "snippet": "JU student found dead with throat slit in Dhaka flat, roommate missing"
         },
         {
           "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-gazipur-3-mps-house-4361361",
-          "title": "Petrol bomb hurled at Gazipur-3 MP’s house",
-          "snippet": "Petrol bomb hurled at Gazipur-3 MP’s house"
+          "url": "https://www.thedailystar.net/news/crime-justice/news/ex-ju-student-found-dead-mohammadpur-flat-one-arrested-4361376",
+          "title": "Ex-JU student found dead in Mohammadpur flat; one arrested",
+          "snippet": "Ex-JU student found dead in Mohammadpur flat; one arrested"
+        },
+        {
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/politics/427598/body-of-ex-ju-chhatra-dal-leader-recovered-in",
+          "title": "Body of ex-JU Chhatra Dal leader recovered in Mohammadpur",
+          "snippet": "Body of ex-JU Chhatra Dal leader recovered in Mohammadpur"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গাজীপুর-৩ আসনের সংসদ সদস্যের বাড়িতে পেট্রল বোমা হামলা",
-        "title_en": "Petrol bombs hurled at Gazipur-3 MP's home",
-        "summary_bn": "গাজীপুর-৩ আসনের সংসদ সদস্য অধ্যাপক ডা. এস এম রফিকুল ইসলাম বাচ্চুর শ্রীপুরের বাসভবনে তিনটি পেট্রল বোমা নিক্ষেপ করা হয়েছে।",
-        "summary_en": "Three petrol bombs were hurled at the residence of Gazipur-3 MP Professor Dr SM Rafiqul Islam Bachchu in Sreepur, Gazipur.",
+        "title_bn": "মোহাম্মদপুরের ফ্ল্যাট থেকে জাবি শিক্ষার্থীর গলাকাটা লাশ উদ্ধার",
+        "title_en": "JU student found dead with throat slit in Mohammadpur flat",
+        "summary_bn": "রাজধানীর মোহাম্মদপুরের একটি ফ্ল্যাট থেকে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের এক শিক্ষার্থীর গলাকাটা লাশ উদ্ধার করেছে পুলিশ।",
+        "summary_en": "Police recovered the body of a Jahangirnagar University student with his throat slit from a Dhaka flat.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "governance_law",
+          "society_education",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T04:56:42+00:00",
-        "lead_bn": "গাজীপুর-৩ আসনের সংসদ সদস্য অধ্যাপক ডা. এস এম রফিকুল ইসলাম বাচ্চুর শ্রীপুরের বাসভবনে তিনটি পেট্রল বোমা নিক্ষেপ করা হয়েছে।",
-        "lead_en": "Three petrol bombs were hurled at the residence of Gazipur-3 MP Professor Dr SM Rafiqul Islam Bachchu in Sreepur, Gazipur.",
+        "published_at": "2026-12-15T05:40:00+00:00",
+        "lead_bn": "রাজধানীর মোহাম্মদপুরের একটি ফ্ল্যাট থেকে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের এক শিক্ষার্থীর গলাকাটা লাশ উদ্ধার করেছে পুলিশ।",
+        "lead_en": "Police recovered the body of a Jahangirnagar University student with his throat slit from a Dhaka flat.",
         "bullets_bn": [
-          "ঘটনার সময় সংসদ সদস্য বাড়িতে ছিলেন না।",
-          "উপজেলার তেলিহাটি ইউনিয়নের টেপ্রিবাড়ি গ্রামে হামলাটি ঘটে।",
-          "ঘটনাটি ভোরে সংঘটিত হয়।"
+          "নিহতের মরদেহে গলায় গভীর কাটা ও মাথায় আঘাতের চিহ্ন পাওয়া গেছে বলে জানিয়েছে পুলিশ।",
+          "পুলিশের প্রাথমিক ধারণা, দুই থেকে তিন দিন আগে তাঁর মৃত্যু হয়ে থাকতে পারে।",
+          "মাদক সেবনের বিরোধকে কেন্দ্র করে এই হত্যাকাণ্ডে ৩ থেকে ৪ জন জড়িত বলে জানিয়েছে পিবিআই।"
         ],
         "bullets_en": [
-          "The MP was not at home at the time of the attack.",
-          "The incident occurred in Tepribari village under Telihati union of the upazila.",
-          "The incident took place early in the morning."
+          "Police said the body bore a deep cut on the throat and injury marks on the head.",
+          "Preliminary assessment suggests the death occurred two to three days ago, according to police.",
+          "PBI said 3 to 4 people were involved in the killing over a dispute on drug use."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঘটনার সময় অধ্যাপক ডা. এস এম রফিকুল ইসলাম বাচ্চু বাড়িতে ছিলেন না। তিনি গাজীপুর জেলা বিএনপির সিনিয়র যুগ্ম আহ্বায়ক এবং সংসদীয় কমিটির চেয়ারম্যান হিসেবেও দায়িত্ব পালন করছেন। ভোর সোয়া পাঁচটার দিকে উপজেলার তেলিহাটি ইউনিয়নের টেপ্রিবাড়ি গ্রামে তাঁর বাসভবনে এই হামলা চালানো হয়।",
-        "details_en": "Professor Dr SM Rafiqul Islam Bachchu was not at home at the time of the incident. He is also the senior joint convener of the Gazipur district BNP and chairman of the parliamentary committee. The attack was carried out at his residence in Tepribari village under Telihati union of the upazila around 5:15am on Tuesday.",
-        "hook_bn": "গাজীপুরে সংসদ সদস্যের বাড়িতে পেট্রল বোমা",
+        "details_bn": "নিহত আব্দুল্লাহ আল এহতেশিমুল হক পিয়াস জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের ২০১৮-১৯ শিক্ষাবর্ষের আন্তর্জাতিক সম্পর্ক বিভাগের শিক্ষার্থী ছিলেন। তাঁর গ্রামের বাড়ি কুড়িগ্রাম জেলার নাগেশ্বরী উপজেলার আঁধারঝাড় ইউনিয়নে। পিয়াসের সঙ্গে ওই ফ্ল্যাটে তাঁর এক রুমমেট থাকতেন এবং ঘটনার পর থেকেই তিনি নিখোঁজ রয়েছেন। তিন দিন ধরে পরিবারের লোকজন ফোনে যোগাযোগ করতে না পেরে ফ্ল্যাটে গিয়ে লাশ দেখতে পান।",
+        "details_en": "The deceased Abdullah Al Ehteshimul Haque Piyas was a student of the Department of International Relations of the 2018-19 academic session of JU. He was from Andharijhar Union under Nageshwari upazila in Kurigram. Piyas had been living with a roommate at the flat, and the roommate has been missing since the incident. Family members found the body after failing to contact him over the phone for three days.",
+        "hook_bn": "মোহাম্মদপুরে জাবি শিক্ষার্থীর গলাকাটা লাশ উদ্ধার",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
+      "desk_importance": 5.0,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T05:02:04.956129+00:00"
+        "checked_at": "2026-12-15T06:01:59.043060+00:00"
       }
     },
     {
-      "story_id": "f0806476-aa8e-5973-b51a-c0ae5a9e19f9",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "society_education",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#Dhaka",
-        "#AirQuality",
-        "#AQI"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1630987871777-f7b2d62894d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGhha2ElMjBhaXIlMjBxdWFsaXR5JTIwdmVyeSUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTczMTA5MDh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-15T04:13:44+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.75,
-      "rank_score": 4.3514,
-      "sources": [
-        {
-          "name": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/dhaka/427595/dhaka-air-quality-%E2%80%98very-unhealthy%E2%80%99-ranks-3rd",
-          "title": "Dhaka air quality ‘very unhealthy’, ranks 3rd globally",
-          "snippet": "Dhaka air quality ‘very unhealthy’, ranks 3rd globally"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/dhakas-air-quality-very-unhealthy-ranks-3rd-globally-1633606",
-          "title": "Dhaka's air quality 'very unhealthy'; ranks 3rd globally",
-          "snippet": "Dhaka's air quality 'very unhealthy'; ranks 3rd globally"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ঢাকার বাতাস অত্যন্ত অস্বাস্থ্যকর, বিশ্বে তৃতীয় অবস্থান",
-        "title_en": "Dhaka air quality very unhealthy, ranks 3rd globally",
-        "summary_bn": "২৩৩ স্কোর নিয়ে বিশ্বের দূষিত শহরগুলোর তালিকায় তৃতীয় অবস্থানে রয়েছে ঢাকা এবং বাতাসের মান খুব অস্বাস্থ্যকর হিসেবে চিহ্নিত করা হয়েছে।",
-        "summary_en": "Dhaka ranked 3rd among the world's most polluted cities recording an Air Quality Index score of 233.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "society_education",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-15T04:13:44+00:00",
-        "lead_bn": "২৩৩ স্কোর নিয়ে বিশ্বের দূষিত শহরগুলোর তালিকায় তৃতীয় অবস্থানে রয়েছে ঢাকা এবং বাতাসের মান খুব অস্বাস্থ্যকর হিসেবে চিহ্নিত করা হয়েছে।",
-        "lead_en": "Dhaka ranked 3rd among the world's most polluted cities recording an Air Quality Index score of 233.",
-        "bullets_bn": [
-          "সকাল ৯টা ৫৫ মিনিটে এই এয়ার কোয়ালিটি ইনডেক্স বা একিউআই স্কোর রেকর্ড করা হয়।",
-          "বাতাসের এই মানের অর্থ হলো যেকোনো স্বাস্থ্যগত অবস্থা নির্বিশেষে সবাই মারাত্মক স্বাস্থ্যঝুঁকিতে পড়তে পারেন।",
-          "সামান্য সময়ের জন্য বায়ুদূষণের সংস্পর্শে এলেও এই স্বাস্থ্যঝুঁকি তৈরি হতে পারে।"
-        ],
-        "bullets_en": [
-          "The air quality index score was recorded at 9:55am.",
-          "The very unhealthy air quality means everyone may experience serious health effects.",
-          "These health effects can occur even after short-term exposure to air pollution."
-        ],
-        "impact_bn": "সব মানুষ, তাদের স্বাস্থ্যগত অবস্থা নির্বিশেষে, স্বল্প সময়ের জন্য বায়ুদূষণের সংস্পর্শে এলেও মারাত্মক স্বাস্থ্যঝুঁকির মুখে পড়তে পারেন।",
-        "impact_en": "Everyone, regardless of health condition, may experience serious health effects from exposure to air pollution, even after short-term exposure.",
-        "details_bn": "একিউআই স্কোর প্রতিদিনের বায়ুর মানের আপডেট প্রদান করে, যা বায়ু কতটুকু পরিষ্কার বা দূষিত এবং এর সম্ভাব্য স্বাস্থ্যগত প্রভাব নির্দেশ করে। একিউআই র‍্যাংকিংয়ে ঢাকার আগে পাকিস্তানের লাহোর রয়েছে।",
-        "details_en": "The AQI provides daily updates on air quality, indicating how clean or polluted the air is and highlighting its potential health impacts. According to the AQI ranking, Pakistan's Lahore is also listed.",
-        "hook_bn": "ঢাকার বাতাস অত্যন্ত অস্বাস্থ্যকর, বিশ্বে তৃতীয় অবস্থান",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার এলাকার বাতাসের মান কেমন মনে হচ্ছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-15T05:02:04.956129+00:00"
-      }
-    },
-    {
-      "story_id": "e19a76ed-72f4-52de-85b5-8dad8603edd9",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Climate",
-        "#Environment"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1563372949-0483fa40e5da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c2Vhc29uJTIwbG93ZXN0JTIwdGVtcGVyYXR1cmUlMjBkcm9wcyUyMGVudmlyb25tZW50fGVufDF8MHx8fDE3OTczMTA5MTR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-15T04:42:33+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.1485,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1190447",
-          "title": "চুয়াডাঙ্গায় মৌসুমের সর্বনিম্ন তাপমাত্রা",
-          "snippet": "চুয়াডাঙ্গায় মৌসুমের সর্বনিম্ন তাপমাত্রা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চুয়াডাঙ্গায় মৌসুমের সর্বনিম্ন তাপমাত্রা ১২ ডিগ্রি সেলসিয়াসে নেমেছে",
-        "title_en": "Season's lowest temperature drops to 12 degrees Celsius in Chuadanga",
-        "summary_bn": "চুয়াডাঙ্গায় শীতের প্রকোপ বাড়তে শুরু করার মধ্যে তাপমাত্রার পারদ নেমে ১২ ডিগ্রি সেলসিয়াসে পৌঁছেছে।",
-        "summary_en": "The temperature mercury has dropped to 12 degrees Celsius in Chuadanga as the cold intensity begins to increase.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-15T04:42:33+00:00",
-        "lead_bn": "চুয়াডাঙ্গায় শীতের প্রকোপ বাড়তে শুরু করার মধ্যে তাপমাত্রার পারদ নেমে ১২ ডিগ্রি সেলসিয়াসে পৌঁছেছে।",
-        "lead_en": "The temperature mercury has dropped to 12 degrees Celsius in Chuadanga as the cold intensity begins to increase.",
-        "bullets_bn": [
-          "জেলায় শীতের প্রকোপ বাড়তে শুরু করেছে।",
-          "কয়েকদিন তাপমাত্রা বাড়ার পর এই পরিবর্তন হয়েছে।",
-          "একদিন ব্যবধানে জেলার তাপমাত্রার পারদ নেমেছে।"
-        ],
-        "bullets_en": [
-          "The severity of winter has started to increase in the district.",
-          "This change occurred after temperatures increased for a few days.",
-          "The temperature mercury in the district dropped within a span of one day."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "চুয়াডাঙ্গায় ১২ ডিগ্রি সেলসিয়াসে নামল তাপমাত্রা",
-        "kicker_bn": "শীতের প্রকোপ",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-15T05:02:04.956129+00:00"
-      }
-    },
-    {
-      "story_id": "566c8ce3-3ae2-5c98-ad59-022110130515",
+      "story_id": "ba92f962-c19c-525f-a9c2-009393219e22",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "economy_business",
-        "tech_innovation"
+        "governance_law"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#IndiaBangladeshBorder",
+        "#Malda",
+        "#WestBengal"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-07-22%2F2i5tvefw%2FUSINDIA.avif?rect=0%2C0%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1712186567176-c5e790e45720?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aW5kaWElMjBiZWdpbnMlMjBkaWdnaW5nJTIwdHJlbmNoZXMlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NzMxNDQ5OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-15T04:27:40+00:00",
+      "published_at": "2026-12-15T05:23:18+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.75,
-      "rank_score": 4.4102,
+      "importance_score": 6.25,
+      "rank_score": 3.7658,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/world-business/2kr2cv9yzk",
-          "title": "অবশেষে যুক্তরাষ্ট্রের সঙ্গে ভারতের বাণিজ্যচুক্তি, বোয়িংয়ের উড়োজাহাজ কিনবে ভারত",
-          "snippet": "অবশেষে যুক্তরাষ্ট্রের সঙ্গে ভারতের বাণিজ্যচুক্তি, বোয়িংয়ের উড়োজাহাজ কিনবে ভারত"
+          "name": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/world/asia/427601/india-digs-trenches-along-bangladesh-border-in",
+          "title": "India digs trenches along Bangladesh border in West Bengal",
+          "snippet": "India digs trenches along Bangladesh border in West Bengal"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1190446",
-          "title": "ছবির জন্য দেশ বিক্রি? যুক্তরাষ্ট্র-ভারত চুক্তি নিয়ে মোদীকে রাহুলের তোপ",
-          "snippet": "ছবির জন্য দেশ বিক্রি? যুক্তরাষ্ট্র-ভারত চুক্তি নিয়ে মোদীকে রাহুলের তোপ"
+          "name": "ইত্তেফাক",
+          "url": "https://www.ittefaq.com.bd/826432/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A7%A7%E0%A7%A8-%E0%A6%AB%E0%A7%81%E0%A6%9F-%E0%A6%9A%E0%A6%93%E0%A6%A1%E0%A6%BC%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%96%E0%A6%BE-%E0%A6%96%E0%A6%A8%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%9B%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4",
+          "title": "বাংলাদেশ সীমান্তে ১২ ফুট চওড়া পরিখা খনন করছে ভারত",
+          "snippet": "বাংলাদেশ সীমান্তে ১২ ফুট চওড়া পরিখা খনন করছে ভারত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের সঙ্গে ভারতের বাণিজ্যচুক্তি সই হয়েছে",
-        "title_en": "US and India signed a trade agreement",
-        "summary_bn": "প্রায় দুই বছরের টানাপোড়েনের পর যুক্তরাষ্ট্র ও ভারতের মধ্যে বাণিজ্যচুক্তি সই হয়েছে।",
-        "summary_en": "The United States and India signed a trade agreement after nearly two years of tension.",
+        "title_bn": "ভারতের মালদা জেলায় সীমান্ত বরাবর পরিখা খনন শুরু",
+        "title_en": "India begins digging trenches along border in Malda district",
+        "summary_bn": "ভারতের মালদা জেলা প্রশাসন বাংলাদেশ সীমান্ত বরাবর অবৈধ পারাপার ও চোরাচালান রোধে পরিখা খননের উদ্যোগ নিয়েছে।",
+        "summary_en": "The Malda district administration in India has initiated trench digging along the Bangladesh border to prevent illegal crossings and smuggling.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "economy_business",
-          "tech_innovation"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T04:27:40+00:00",
-        "lead_bn": "প্রায় দুই বছরের টানাপোড়েনের পর যুক্তরাষ্ট্র ও ভারতের মধ্যে বাণিজ্যচুক্তি সই হয়েছে।",
-        "lead_en": "The United States and India signed a trade agreement after nearly two years of tension.",
+        "published_at": "2026-12-15T05:23:18+00:00",
+        "lead_bn": "ভারতের মালদা জেলা প্রশাসন বাংলাদেশ সীমান্ত বরাবর অবৈধ পারাপার ও চোরাচালান রোধে পরিখা খননের উদ্যোগ নিয়েছে।",
+        "lead_en": "The Malda district administration in India has initiated trench digging along the Bangladesh border to prevent illegal crossings and smuggling.",
         "bullets_bn": [
-          "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ও ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি এ চুক্তিতে সই করেন।",
-          "চুক্তির আওতায় ভারত আগামী পাঁচ বছরে যুক্তরাষ্ট্র থেকে অন্তত ৫০ হাজার কোটি ডলারের পণ্য কিনবে।",
-          "চুক্তিটি নিয়ে ভারতের বাণিজ্য বিশ্লেষকদের মধ্যে উদ্বেগ রয়েছে।"
+          "মালদার পাঁচটি ব্লকে এই খননকাজ চালানোর পরিকল্পনা রয়েছে এবং ইতোমধ্যে হাবিবপুর, বামনগোলা ও ইংলিশ বাজার ব্লকে কাজ শুরু হয়েছে।",
+          "হাবিবপুর ব্লকে সীমান্তের প্রায় ৫ কিলোমিটার, বামনগোলা ব্লকে ২ দশমিক ৫ কিলোমিটার এবং ইংলিশ বাজার ব্লকে কাজ হচ্ছে।",
+          "পুরাতন মালদা ও কালিয়াচক-৩ ব্লকেও পরিখা খনন করা হবে।"
         ],
         "bullets_en": [
-          "US President Donald Trump and Indian Prime Minister Narendra Modi signed the agreement.",
-          "Under the deal, India will buy at least 500 billion dollars worth of goods from the US in five years.",
-          "Indian trade analysts have expressed concerns regarding the agreement."
+          "The work is planned across five blocks in Malda, with work already started in Habibpur, Bamangola, and English Bazar blocks.",
+          "Trench work covers nearly 5 kilometers in Habibpur block, 2.5 kilometers in Bamangola block, and English Bazar block.",
+          "Excavation will also be conducted in Old Malda and Kaliachak-3 blocks."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের ফ্লোরিডায় অনুষ্ঠিত জি-২০ সম্মেলনের মধ্যে দুই দেশের নেতারা চুক্তিতে সই করেন। চুক্তির আওতায় জ্বালানি, উড়োজাহাজ, উড়োজাহাজের ইঞ্জিন, তথ্যপ্রযুক্তির সরঞ্জাম, জিপিইউ ও কয়লা কেনা হবে। তবে শুল্কের হার কত হবে, তার চূড়ান্ত ফয়সালা এখনো হয়নি। এর আগে ২০২৫ সালে দুই দেশের মধ্যে পণ্য ও সেবার বাণিজ্যের পরিমাণ ছিল ২৩ হাজার ৯৮০ কোটি ডলার।",
-        "details_en": "The two leaders signed the agreement during the G20 summit held in Florida, US. Under the deal, purchases will include energy, aircraft, aircraft engines, IT equipment, GPUs, and coal. However, the final tariff rates have not yet been decided. In 2025, bilateral trade in goods and services between the two countries was 239.8 billion dollars.",
-        "hook_bn": "যুক্তরাষ্ট্রের সঙ্গে ভারতের বাণিজ্যচুক্তি সই",
-        "kicker_bn": null,
+        "details_bn": "ভারতের মালদা জেলা প্রশাসন সীমান্ত নিরাপত্তা জোরদার করতে এবং অবৈধ সীমান্ত পারাপার, চোরাচালান ও অন্যান্য অবৈধ কার্যক্রম প্রতিরোধ করতে বিদ্যমান কন্টকাকীর্ণ তারের বেড়ার পাশাপাশি সীমান্ত এলাকায় বড় পরিখা খননের এই বিশেষ উদ্যোগ নিয়েছে। কলকাতাভিত্তিক গণমাধ্যম নিউজ১৮ জানিয়েছে যে জেলার পাঁচটি ব্লকে এই খননকাজ পরিকল্পনা করা হয়েছে। দৈনিক ইত্তেফাকের প্রতিবেদন অনুযায়ী, পুরাতন মালদা ও কালিয়াচক-৩ ব্লকেও এই পরিখা খননকাজ করা হবে।",
+        "details_en": "The Malda district administration in West Bengal launched a special initiative to strengthen border security and prevent illegal border crossing, smuggling, and other illegal activities alongside existing barbed-wire fencing by digging large trenches in border areas. Kolkata-based media outlet News18 reported that the work is planned across five blocks in the district. According to Dainik Ittefaq, the excavation will also be carried out in Old Malda and Kaliachak-3 blocks.",
+        "hook_bn": "ভারত-বাংলাদেশ সীমান্তে পরিখা খনন শুরু",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 2,
-      "trending": true,
+      "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T05:02:04.956129+00:00"
+        "checked_at": "2026-12-15T06:01:59.043060+00:00"
       }
     },
     {
-      "story_id": "12331b24-5b13-56a2-83e7-71bb937ee746",
-      "primary_category": "economy_business",
+      "story_id": "863c3a42-88cd-5dc4-a6f5-21f541be60bd",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
+        "world_diplomacy",
+        "economy_business"
       ],
       "region": "international",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#NorthKorea",
+        "#Japan",
+        "#KimJongSik",
+        "#MinoruKihara"
       ],
-      "image_url": "https://images.unsplash.com/photo-1610375461246-83df859d849d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z29sZCUyMHByaWNlcyUyMGRyb3BwZWQlMjBuZWFybHklMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk3MzEwOTI0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/15/north_korea_kim_jong_un.png",
       "image_caption": null,
-      "published_at": "2026-12-15T04:35:03+00:00",
+      "published_at": "2026-12-15T05:45:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.1187,
+      "importance_score": 5.0,
+      "rank_score": 2.461,
       "sources": [
         {
-          "name": "ইত্তেফাক",
-          "url": "https://www.ittefaq.com.bd/826421/%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A6%AA%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%AE%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A7%A8",
-          "title": "ডলারের চাপে বিশ্ববাজারে স্বর্ণের দাম কমল প্রায় ২ শতাংশ",
-          "snippet": "ডলারের চাপে বিশ্ববাজারে স্বর্ণের দাম কমল প্রায় ২ শতাংশ"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/asia/north-korea-revise-nuclear-buildup-plans-names-japan-target-1633676",
+          "title": "North Korea to revise nuclear buildup plans, names Japan as target",
+          "snippet": "North Korea to revise nuclear buildup plans, names Japan as target"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বিশ্ববাজারে স্বর্ণের দাম প্রায় ২ শতাংশ কমেছে।",
-        "title_en": "Gold prices dropped by nearly 2 percent in the global market.",
-        "summary_bn": "শক্তিশালী মার্কিন ডলারের প্রভাবে আন্তর্জাতিক বাজারে স্বর্ণের দামে বড় ধরনের পতন হয়েছে।",
-        "summary_en": "Gold prices experienced a major drop in the international market due to the strong US dollar.",
+        "title_bn": "উত্তর কোরিয়া পারমাণবিক পরিকল্পনা সংশোধন করবে এবং জাপানকে লক্ষ্যবস্তু হিসেবে নাম দিয়েছে।",
+        "title_en": "North Korea to revise nuclear plans and names Japan as a target.",
+        "summary_bn": "মার্কিন যুক্তরাষ্ট্র, দক্ষিণ কোরিয়া এবং জাপানের সামরিক হুমকির প্রতিক্রিয়ায় উত্তর কোরিয়া তাদের পারমাণবিক তৈরির পরিকল্পনা সংশোধন করার পরিকল্পনা করছে।",
+        "summary_en": "North Korea plans to revise its nuclear build-up goals in response to military threats from the US, South Korea and Japan.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
+          "world_diplomacy",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-15T04:35:03+00:00",
-        "lead_bn": "শক্তিশালী মার্কিন ডলারের প্রভাবে আন্তর্জাতিক বাজারে স্বর্ণের দামে বড় ধরনের পতন হয়েছে।",
-        "lead_en": "Gold prices experienced a major drop in the international market due to the strong US dollar.",
+        "published_at": "2026-12-15T05:45:00+00:00",
+        "lead_bn": "মার্কিন যুক্তরাষ্ট্র, দক্ষিণ কোরিয়া এবং জাপানের সামরিক হুমকির প্রতিক্রিয়ায় উত্তর কোরিয়া তাদের পারমাণবিক তৈরির পরিকল্পনা সংশোধন করার পরিকল্পনা করছে।",
+        "lead_en": "North Korea plans to revise its nuclear build-up goals in response to military threats from the US, South Korea and Japan.",
         "bullets_bn": [
-          "আন্তর্জাতিক বাজারে মূল্যবান এই ধাতুর দাম একদিনেই প্রায় ২ শতাংশ কমেছে।",
-          "বার্তা সংস্থা রয়টার্সের প্রতিবেদনে এ তথ্য জানানো হয়েছে।",
-          "বিশ্লেষকেরা ডলারের ঊর্ধ্বমুখী অবস্থানকে এ দরপতনের প্রধান কারণ হিসেবে দেখছেন।"
+          "ক্ষমতাসীন দলের কর্মকর্তা কিম জং সিক বলেছেন যে জাপানের ভূখণ্ডকে উত্তর কোরিয়ার জন্য একটি গুরুত্বপূর্ণ লক্ষ্যবস্তুতে পরিণত করা হয়েছে।",
+          "জাপানের প্রধান মন্ত্রিপরিষদ সচিব মিনোরু কিহারা বলেছেন যে উত্তর কোরিয়ার পারমাণবিক ও ক্ষেপণাস্ত্র উন্নয়ন শান্তি ও নিরাপত্তাকে হুমকিতে ফেলে।",
+          "পারমাণবিক বাহিনীর শক্তি বাড়ানোর অতিরিক্ত প্রস্তাব বছর শেষের দলীয় বৈঠকে পেশ করা হবে।"
         ],
         "bullets_en": [
-          "The price of the precious metal fell by nearly 2 percent in a single day in the international market.",
-          "The information was reported by the news agency Reuters.",
-          "Analysts see the upward position of the dollar as the main reason for this price fall."
+          "Ruling party official Kim Jong Sik said Japan had made its territory an important target for North Korea.",
+          "Japan's Chief Cabinet Secretary Minoru Kihara said North Korea's nuclear and missile development threatens peace and security.",
+          "Additional measures to strengthen nuclear forces will be proposed at a year-end party meeting."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বার্তা সংস্থা রয়টার্সের প্রতিবেদনে বলা হয়, ডলারের ঊর্ধ্বমুখী অবস্থান এবং যুক্তরাষ্ট্রের সুদের হার বাড়ার আশঙ্কাকে এ দরপতনের প্রধান কারণ হিসেবে দেখছেন বিশ্লেষকেরা।",
-        "details_en": "According to a report by the news agency Reuters, analysts view the upward position of the dollar and fears of rising US interest rates as the main reasons for this price fall.",
-        "hook_bn": "বিশ্ববাজারে স্বর্ণের দাম কমল প্রায় ২ শতাংশ",
-        "kicker_bn": "দাম কমছে",
-        "share_value": true,
-        "question_bn": "বিশ্ববাজারে স্বর্ণের দাম কমার এই প্রবণতা স্থানীয় বাজারে কী ধরনের প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
+        "details_bn": "উত্তর কোরিয়ার নেতা কিম জং উন একটি পারমাণবিক অস্ত্র ঘাঁটি পরিদর্শনের পর ক্ষমতাসীন দলের কর্মকর্তা কিম জং সিক এই হুশিয়ারি দেন। জাপান সম্প্রতি হুক্কাইডোতে টাইপ-২৫ হাই-স্পিড গ্লাইড প্রজেক্টাইল মোতায়েন করেছে, যা উত্তর কোরিয়াকে জাপানি সামরিক সাইটগুলোকে লক্ষ্যবস্তু হিসেবে মনোনীত করতে প্ররোচিত করবে বলে পিয়ংইয়ং জানিয়েছে।",
+        "details_en": "Ruling party official Kim Jong Sik issued the warning following leader Kim Jong Un's visit to a nuclear weapons base. Pyongyang stated that Japan's deployment of Type-25 high-speed glide projectiles in Hokkaido would prompt it to designate Japanese military sites as targets.",
+        "hook_bn": "জাপানকে লক্ষ্যবস্তু বানাল উত্তর কোরিয়া",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 7.0,
+      "trending": false,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-15T05:02:04.956129+00:00"
+        "checked_at": "2026-12-15T06:01:59.043060+00:00"
       }
     }
   ]
