@@ -1,216 +1,165 @@
 {
-  "updated_at": "2026-12-16T12:00:49.644786",
-  "total_stories": 3,
+  "updated_at": "2026-12-16T13:00:58.159591",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "676231b4-47e3-5884-8a33-575c859ecec5",
-      "primary_category": "society_education",
+      "story_id": "527de861-6cd1-5ff8-87b7-40ce3f35d03b",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "society_education"
+        "sports_fitness",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Sports",
+        "#BangladeshCricket"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2F8ffbafax%2FWhatsApp_Image_2026_06_09_at_4_53_39_PM.jpeg?rect=0%2C0%2C1088%2C571&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-16T12:01:06+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.0286,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/izlu9tprm6",
+          "title": "রেকর্ড ১৫ কোটি রুপিতে আইপিএলে নাহিদ রানা",
+          "snippet": "রেকর্ড ১৫ কোটি রুপিতে আইপিএলে নাহিদ রানা"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/ipl-nahid-rana-mustafizur-auction-rajasthan-royals-lead/",
+          "title": "আইপিএল নিলামে রেকর্ড মূল্যে নাহিদ রানাকে নিল রাজস্থান",
+          "snippet": "আইপিএল নিলামে রেকর্ড মূল্যে নাহিদ রানাকে নিল রাজস্থান"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1190974",
+          "title": "নাহিদ রানাকে ‘নতুন জামাই’ সাজিয়ে বরণ করে নিলো রাজস্থান রয়্যালস",
+          "snippet": "নাহিদ রানাকে ‘নতুন জামাই’ সাজিয়ে বরণ করে নিলো রাজস্থান রয়্যালস"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/sports/505855",
+          "title": "রাজস্থানে নতুন ‘ডাকনাম’ পেয়ে গেলেন নাহিদ রানা",
+          "snippet": "রাজস্থানে নতুন ‘ডাকনাম’ পেয়ে গেলেন নাহিদ রানা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আইপিএল নিলামে ১৫ কোটি রুপিতে নাহিদ রানাকে কিনেছে রাজস্থান রয়্যালস",
+        "title_en": "Rajasthan Royals buys Bangladeshi pacer Nahid Rana for 15 crore rupees in IPL",
+        "summary_bn": "আইপিএল নিলামে বাংলাদেশি পেসার নাহিদ রানাকে রেকর্ড ১৫ কোটি রুপিতে দলে নিয়েছে রাজস্থান রয়্যালস।",
+        "summary_en": "Rajasthan Royals has acquired Bangladeshi pacer Nahid Rana for a record 15 crore rupees in the IPL auction.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-16T12:01:06+00:00",
+        "lead_bn": "আইপিএল নিলামে বাংলাদেশি পেসার নাহিদ রানাকে রেকর্ড ১৫ কোটি রুপিতে দলে নিয়েছে রাজস্থান রয়্যালস।",
+        "lead_en": "Rajasthan Royals has acquired Bangladeshi pacer Nahid Rana for a record 15 crore rupees in the IPL auction.",
+        "bullets_bn": [
+          "দুই কোটি টাকা ভিত্তিমূল্যের রানাকে কিনতে গুজরাট টাইটান্স, লক্ষ্ণৌ সুপার জায়ান্টস ও রাজস্থান রয়্যালসের মধ্যে কাড়াকাড়ি হয়।",
+          "এটি আইপিএলের ইতিহাসে যেকোনো বাংলাদেশি ক্রিকেটারের পাওয়া সর্বোচ্চ পারিশ্রমিক বা বিক্রির রেকর্ড।",
+          "বাংলাদেশ থেকে শামীম হোসেন, হাসান মাহমুদ, তাসকিন আহমেদ ও তাওহিদ হৃদয় নিলামে উঠলেও কোনো দল আগ্রহ দেখায়নি।"
+        ],
+        "bullets_en": [
+          "A bidding war broke out between Gujarat Titans, Lucknow Super Giants, and Rajasthan Royals for Rana, whose base price was 2 crore rupees.",
+          "This is the highest price ever fetched by any Bangladeshi cricketer in the history of the IPL.",
+          "Shamim Hossain, Hasan Mahmud, Taskin Ahmed, and Tawhid Hridoy from Bangladesh were also in the auction, but went unsold."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আইপিএলে দল পাওয়া অষ্টম বাংলাদেশি ক্রিকেটার হলেন নাহিদ রানা। এর আগে আবদুর রাজ্জাক, মাশরাফি বিন মুর্তজা, মোহাম্মদ আশরাফুল, তামিম ইকবাল, সাকিব আল হাসান, মোস্তাফিজুর রহমান ও লিটন দাস আইপিএলে দল পেয়েছিলেন। মোস্তাফিজুর রহমানের ৯ কোটি ২০ লাখ রুপির রেকর্ড ভেঙে নতুন রেকর্ড গড়েছেন রানা। এর আগে মোস্তাফিজ ২০২১ মৌসুমে রাজস্থানের হয়ে ১৪ ম্যাচে ১৪টি উইকেট নিয়েছিলেন।",
+        "details_en": "Nahid Rana is the eighth Bangladeshi cricketer to get an IPL team, following Abdur Razzak, Mashrafe Bin Mortaza, Mohammad Ashraful, Tamim Iqbal, Shakib Al Hasan, Mustafizur Rahman, and Litton Das. Rana broke the previous Bangladeshi record held by Mustafizur Rahman, who was bought for 9.20 crore rupees. Mustafizur previously played for Rajasthan Royals in the 2021 season, taking 14 wickets in 14 matches.",
+        "hook_bn": "১৫ কোটি রুপিতে রাজস্থানে নাহিদ রানা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "আইপিএলে রাজস্থান রয়্যালসের হয়ে নাহিদ রানা কেমন করবেন বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-16T13:04:50.691501+00:00"
+      }
+    },
+    {
+      "story_id": "f28314f8-db1f-5a57-853f-f28a025b1f7b",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
-        "#NationalAffairs"
+        "#Governance"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Fh06twzhg%2FUntitled-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://images.unsplash.com/photo-1723037970740-def39d9b5ed8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFubmVkJTIwY2hoYXRyYSUyMGxlYWd1ZSUyMGF0dGFja3MlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTc0MjYyNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-16T11:01:11+00:00",
+      "published_at": "2026-12-16T12:43:14+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3962,
+      "importance_score": 6.25,
+      "rank_score": 3.8319,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/d2xl3blxpu",
-          "title": "বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য অধ্যাপক জাকির হোসেন",
-          "snippet": "বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য অধ্যাপক জাকির হোসেন"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190973",
+          "title": "সরকারি গাড়িবহরে নিষিদ্ধ ছাত্রলীগের হামলা, ৬ পুলিশ সদস্য আহত",
+          "snippet": "সরকারি গাড়িবহরে নিষিদ্ধ ছাত্রলীগের হামলা, ৬ পুলিশ সদস্য আহত"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/505856",
+          "title": "চাঁপাইনবাবগঞ্জে যৌথ বাহিনীর টহল গাড়িতে নিষিদ্ধ ছাত্রলীগের হামলা",
+          "snippet": "চাঁপাইনবাবগঞ্জে যৌথ বাহিনীর টহল গাড়িতে নিষিদ্ধ ছাত্রলীগের হামলা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য হিসেবে নিয়োগ পেয়েছেন ঢাকা বিশ্ববিদ্যালয়ের অধ্যাপক জাকির হোসেন হাওলাদার।",
-        "title_en": "Prof Zakir Hossain Hawlader appointed as new vice-chancellor of Bogura University.",
-        "summary_bn": "ঢাকা বিশ্ববিদ্যালয়ের প্রাণরসায়ন ও অণুপ্রাণবিজ্ঞান বিভাগের অধ্যাপক মো. জাকির হোসেন হাওলাদার বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য হিসেবে নিয়োগ পেয়েছেন।",
-        "summary_en": "Dhaka University biochemistry and molecular biology professor Md Zakir Hossain Hawlader has been appointed as the new vice-chancellor of Bogura University.",
+        "title_bn": "চাঁপাইনবাবগঞ্জে সরকারি গাড়িবহরে নিষিদ্ধ ছাত্রলীগের হামলা, আহত ৬ পুলিশ",
+        "title_en": "Banned Chhatra League attacks government vehicle convoy in Chapainawabganj, six police injured",
+        "summary_bn": "চাঁপাইনবাবগঞ্জের শিবগঞ্জে সরকারি গাড়িবহরে হামলা চালিয়েছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও নিষিদ্ধ ছাত্রলীগের নেতাকর্মীরা, যাতে ছয় পুলিশ সদস্য আহত হয়েছেন।",
+        "summary_en": "Activists of the banned Awami League and banned Chhatra League attacked a government vehicle convoy in Shibganj, Chapainawabganj, injuring six police personnel.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-16T11:01:11+00:00",
-        "lead_bn": "ঢাকা বিশ্ববিদ্যালয়ের প্রাণরসায়ন ও অণুপ্রাণবিজ্ঞান বিভাগের অধ্যাপক মো. জাকির হোসেন হাওলাদার বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য হিসেবে নিয়োগ পেয়েছেন।",
-        "lead_en": "Dhaka University biochemistry and molecular biology professor Md Zakir Hossain Hawlader has been appointed as the new vice-chancellor of Bogura University.",
+        "published_at": "2026-12-16T12:43:14+00:00",
+        "lead_bn": "চাঁপাইনবাবগঞ্জের শিবগঞ্জে সরকারি গাড়িবহরে হামলা চালিয়েছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও নিষিদ্ধ ছাত্রলীগের নেতাকর্মীরা, যাতে ছয় পুলিশ সদস্য আহত হয়েছেন।",
+        "lead_en": "Activists of the banned Awami League and banned Chhatra League attacked a government vehicle convoy in Shibganj, Chapainawabganj, injuring six police personnel.",
         "bullets_bn": [
-          "শিক্ষা মন্ত্রণালয়ের মাধ্যমিক ও উচ্চশিক্ষা বিভাগ এ-সংক্রান্ত প্রজ্ঞাপন জারি করেছে।",
-          "বিশ্ববিদ্যালয়টির প্রতিষ্ঠাকালীন উপাচার্য অধ্যাপক মো. কুদরত-ই-জাহানকে সরিয়ে তাঁকে এ পদে নিয়োগ দেওয়া হয়েছে।",
-          "বগুড়া বিশ্ববিদ্যালয় আইন, ২০২৬-এর ১০(১) ধারা অনুযায়ী তাঁকে চার বছর মেয়াদের জন্য অথবা অবসর গ্রহণের তারিখ পর্যন্ত নিয়োগ দেওয়া হয়েছে।"
+          "চাঁপাইনবাবগঞ্জের শিবগঞ্জে সরকারি গাড়িবহরে হামলা চালানো হয়।",
+          "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও নিষিদ্ধ ছাত্রলীগের নেতাকর্মীরা এই হামলা চালান।",
+          "হামলার ঘটনায় ছয় পুলিশ সদস্য আহত হয়েছেন।"
         ],
         "bullets_en": [
-          "The Secondary and Higher Education Division of the Ministry of Education issued a gazette notification regarding this.",
-          "He was appointed to this position by removing the university founding vice-chancellor Professor Md Kudrat-e-Jahan.",
-          "He was appointed for a four-year term or until the date of his retirement in accordance with section 10(1) of the Bogura University Act, 2026."
+          "The attack was carried out on a government vehicle convoy in Shibganj, Chapainawabganj.",
+          "Activists of the banned Awami League and banned Chhatra League carried out the attack.",
+          "Six police personnel were injured in the incident of the attack."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নতুন বিশ্ববিদ্যালয়টিকে একটি মানসম্পন্ন বিশ্ববিদ্যালয় হিসেবে গড়ে তোলার প্রত্যয় ব্যক্ত করেছেন নবনিযুক্ত উপাচার্য অধ্যাপক জাকির হোসেন হাওলাদার। ইতোমধ্যে বিশ্ববিদ্যালয় মঞ্জুরি কমিশন ছয়টি অনুষদের অধীন ১০টি বিষয়ে প্রথমবারের মতো শিক্ষার্থী ভর্তি কার্যক্রম চালুর অনুমতি দিয়েছে। আগামী ২০২৬-২৭ শিক্ষাবর্ষ থেকে বিশ্ববিদ্যালয়ের অস্থায়ী ক্যাম্পাসে এসব বিষয়ে পাঠদান শুরুর প্রস্তুতি চলছে। ইউজিসির অনুমোদন পাওয়া বিষয়গুলোর মধ্যে রয়েছে প্রকৌশল অনুষদের চারটি বিষয়—কৃত্রিম বুদ্ধিমত্তা অ্যান্ড ডেটা সায়েন্স, কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং, অটোমোবাইল ইঞ্জিনিয়ারিং ও রোবোটিকস। এ ছাড়া কলা অনুষদে ইংরেজি, ব্যবসায় শিক্ষা অনুষদে ফিন্যান্স অ্যান্ড টেকনোলজি এবং ট্যুরিজম অ্যান্ড হসপিটালিটি ম্যানেজমেন্ট, কৃষিবিজ্ঞান অনুষদে কৃষি, চিকিৎসা অনুষদে নার্সিং অ্যান্ড মিডওয়াইফারি এবং অ্যানিমেল সায়েন্স অ্যান্ড ভেটেরিনারি মেডিসিন বিষয়ে পাঠদানের অনুমতি দেওয়া হয়েছে।",
-        "details_en": "Newly appointed vice-chancellor Professor Zakir Hossain Hawlader expressed his commitment to building the new university as a quality institution. The University Grants Commission has already permitted student admission for the first time in 10 subjects under six faculties. Preparations are underway to start teaching these subjects at the temporary campus from the 2026-27 academic year. The subjects approved by the UGC include four engineering subjects—Artificial Intelligence and Data Science, Computer Science and Engineering, Automobile Engineering, and Robotics. Additionally, teaching permission has been granted for English under the faculty of arts, Finance and Technology and Tourism and Hospitality Management under business studies, Agriculture under agricultural sciences, and Nursing and Midwifery and Animal Science and Veterinary Medicine under medical sciences.",
-        "hook_bn": "নতুন বিশ্ববিদ্যালয়টিকে মানসম্পন্ন করা বড় চ্যালেঞ্জ",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "শিবগঞ্জে সরকারি গাড়িবহরে হামলা, আহত ৬ পুলিশ",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": "নতুন এই বিশ্ববিদ্যালয়ে পড়াশোনা শুরু হওয়া নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-16T12:02:35.467744+00:00"
-      }
-    },
-    {
-      "story_id": "33d54cc8-fc44-577d-831e-069fd8836825",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Ganges",
-        "#India",
-        "#JalShaktiMinistry"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/16/himalaya.png",
-      "image_caption": null,
-      "published_at": "2026-12-16T11:25:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4749,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/south-asia/india-studies-impact-himalayan-glacier-melt-ganges-water-flows-1635111",
-          "title": "India studies impact of Himalayan glacier melt on Ganges water flows",
-          "snippet": "India studies impact of Himalayan glacier melt on Ganges water flows"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "গঙ্গার পানিপ্রবাহে হিমালয়ের বরফ গলার প্রভাব নিয়ে ভারতের গবেষণা",
-        "title_en": "India studies impact of Himalayan glacier melt on Ganges water flows",
-        "summary_bn": "হিমালয়ের হিমবাহ গলার ফলে গঙ্গার পানিপ্রবাহে কীভাবে প্রভাব পড়ে, তা মূল্যায়নে চার বছরের একটি বৈজ্ঞানিক গবেষণা শুরু করেছে ভারত।",
-        "summary_en": "India has launched a four-year scientific study to assess how melting Himalayan glaciers affect Ganges water flows.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-16T11:25:00+00:00",
-        "lead_bn": "হিমালয়ের হিমবাহ গলার ফলে গঙ্গার পানিপ্রবাহে কীভাবে প্রভাব পড়ে, তা মূল্যায়নে চার বছরের একটি বৈজ্ঞানিক গবেষণা শুরু করেছে ভারত।",
-        "lead_en": "India has launched a four-year scientific study to assess how melting Himalayan glaciers affect Ganges water flows.",
-        "bullets_bn": [
-          "বাংলাদেশ ও ভারতের মধ্যে একটি নতুন পানি বণ্টন চুক্তি নিয়ে চিন্তার মধ্যে এই গবেষণা শুরু হয়েছে।",
-          "জলশক্তি মন্ত্রণালয়ের অধীনে ন্যাশনাল ইনস্টিটিউট অব হাইদ্রোলজি এই গবেষণা পরিচালনা করছে।",
-          "গঙ্গার উজান অববাহিকায় হিমবাহ ও নদীপ্রবাহের পর্যবেক্ষণ জোরদার করাই এই গবেষণার লক্ষ্য।"
-        ],
-        "bullets_en": [
-          "The research comes as Bangladesh and India consider a new water-sharing treaty.",
-          "The project is being conducted by the National Institute of Hydrology under the Jal Shakti Ministry.",
-          "The research aims to strengthen monitoring of glaciers and river flows in the upper Ganges basin."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গঙ্গার উজান অববাহিকা পর্যন্ত হিমবাহ ও নদীপ্রবাহের পর্যবেক্ষণ জোরদার করতে এবং জলবায়ু পরিবর্তন কীভাবে পানির প্রাপ্যতায় প্রভাব ফেলতে পারে তা নির্ধারণ করতে এই গবেষণা শুরু হয়েছে। জলশক্তি মন্ত্রণালয়ের ন্যাশনাল মিশন ফর ক্লিন গঙ্গার অধীনে এটি পরিচালিত হচ্ছে। এই প্রকল্প শুরু হয়েছে ২০২৬ সালের ৮ জানুয়ারি। উত্তরাখণ্ডের দেবপ্রয়াগ পর্যন্ত গঙ্গার উজান অংশ, এর প্রধান শাখা এবং শাখা নদীগুলো এই প্রকল্পের আওতাভুক্ত। গবেষণাটির শিরোনাম হলো গ্লেসিয়ার মেল্ট রানঅফ চেঞ্জেস অ্যান্ড দেয়ার লিংকেজ টু দ্য হাইড্রো-ক্লাইমেটিক অ্যান্ড টপোগ্রাফিক কনটেক্সট ইন দ্য আপার গঙ্গা বেসিন। বিস্তারিত বৈজ্ঞানিক মূল্যায়নের জন্য গঙ্গোত্রী, সতোপন্থ, নন্দা ঘুণ্টি, পিন্ডারি, চৌরাবাড়ি, খাটলিং, দুধগঙ্গা ও রাইকানাসহ আটটি হিমবাহ নির্বাচন করা হয়েছে।",
-        "details_en": "The project aims to strengthen monitoring of glaciers and river flows in the upper Ganges basin and determine how climate change affects water availability. Conducted under the Jal Shakti Ministry's National Mission for Clean Ganga, the project began on 8 January 2026 and covers the upper reaches of the Ganges up to Devprayag. Titled Glacier Melt Runoff Changes and Their Linkage to the Hydro-climatic and Topographic Context in the Upper Ganga Basin, the study selected eight Himalayan glaciers for detailed scientific assessment, including Gangotri, Satopanth, Nanda Ghunti, Pindari, Chorabari, Khatling, Doodhganga and Raikana.",
-        "hook_bn": "হিমালয়ের বরফ গলার প্রভাব নিয়ে ভারতের গবেষণা",
-        "kicker_bn": "বিজ্ঞান",
-        "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 1,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-16T12:02:35.467744+00:00"
-      }
-    },
-    {
-      "story_id": "b3d60601-fd32-5e6d-be6a-2d04a2a42298",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#NarendraModi",
-        "#AmitShah",
-        "#SikhActivist"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/16/https_archive-images.prod_.global.a201836.reutersmedia.net_2019_05_23_lynxnpef4m0qy.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-16T10:35:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3116,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/us-court-issues-summons-modi-amit-shah-over-torture-sikh-activists-brother-1635066",
-          "title": "US court issues summons to Modi, Amit Shah over torture of Sikh activist's brother",
-          "snippet": "US court issues summons to Modi, Amit Shah over torture of Sikh activist's brother"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মোদি, শাহ ও সান্ধুর বিরুদ্ধে মার্কিন আদালতে সমন জারি",
-        "title_en": "US court issues summonses to Modi, Shah and Sandhu",
-        "summary_bn": "মার্কিন আদালত ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি ও স্বরাষ্ট্রমন্ত্রী অমিত শাহের বিরুদ্ধে সমন জারি করেছে।",
-        "summary_en": "A US federal court issued summonses to Indian Prime Minister Narendra Modi and Home Minister Amit Shah.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-16T10:35:00+00:00",
-        "lead_bn": "মার্কিন আদালত ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি ও স্বরাষ্ট্রমন্ত্রী অমিত শাহের বিরুদ্ধে সমন জারি করেছে।",
-        "lead_en": "A US federal court issued summonses to Indian Prime Minister Narendra Modi and Home Minister Amit Shah.",
-        "bullets_bn": [
-          "ফ্লোরিডার দক্ষিণ জেলার মার্কিন জেলা আদালত ১৪ ডিসেম্বর এই সমন জারি করে।",
-          "যুক্তরাষ্ট্রে রাজনৈতিক তৎপরতার অভিযোগে শিখ কর্মীর ভাইকে নির্যাতনের মামলায় এই সমন জারি করা হয়।",
-          "তিন আসামিকে সমন জারির ২১ দিনের মধ্যে জবাব দেওয়ার নির্দেশ দেওয়া হয়েছে।"
-        ],
-        "bullets_en": [
-          "The US District Court for the Southern District of Florida issued the summonses on 14 December.",
-          "The summonses were issued in a civil lawsuit alleging torture of a Sikh activist's brother.",
-          "The three defendants are directed to respond within 21 days of being served."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের ইন্ডিয়ানাপোলিসের বাসিন্দা সুখিন্দার সিং মামলাটি দায়ের করেন। অভিযোগে বলা হয়, ভারতে শিখ কর্মীর ভাইকে পুলিশ আটক করে মারধর ও নির্যাতন চালায়।",
-        "details_en": "The lawsuit was filed by Sukhwinder Singh, a US citizen living in Indianapolis. The complaint alleges that Indian authorities detained the activist's brother and subjected him to severe beatings and torture.",
-        "hook_bn": "মোদি ও শাহের বিরুদ্ধে মার্কিন আদালতে সমন",
-        "kicker_bn": "সমন জারি",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-16T12:02:35.467744+00:00"
+        "checked_at": "2026-12-16T13:04:50.691501+00:00"
       }
     }
   ]
