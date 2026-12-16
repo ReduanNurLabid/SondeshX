@@ -1,149 +1,288 @@
 {
-  "updated_at": "2026-12-16T06:00:41.679764",
-  "total_stories": 2,
+  "updated_at": "2026-12-16T07:00:56.902312",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "877b9327-5ed7-597a-968c-51a465cfc96a",
+      "story_id": "8f0e2f2d-0c15-5ace-babc-74c1cb431c7b",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-07-25%2Ffjg146fl%2F1-third-terminal-project-at-shahjalal-airport-palo-file-25072026.jpg?rect=0%2C19%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-16T06:00:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 4.9465,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/6c431nnx8t",
+          "title": "শাহজালালের তৃতীয় টার্মিনাল: বিমানের ফ্লাইট দিয়ে শুরু, পূর্ণাঙ্গ কার্যক্রমে লাগবে আরও ১৪ মাস",
+          "snippet": "শাহজালালের তৃতীয় টার্মিনাল: বিমানের ফ্লাইট দিয়ে শুরু, পূর্ণাঙ্গ কার্যক্রমে লাগবে আরও ১৪ মাস"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1190855",
+          "title": "বিমানের যেসব ফ্লাইট যাবে থার্ড টার্মিনাল থেকে, কোনগুলো নামবে",
+          "snippet": "বিমানের যেসব ফ্লাইট যাবে থার্ড টার্মিনাল থেকে, কোনগুলো নামবে"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনাল ফ্লাইট পরিচালনার মাধ্যমে কার্যক্রম শুরু করছে",
+        "title_en": "Shahjalal airport third terminal begins flight operations",
+        "summary_bn": "ঢাকার হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল ১৬ ডিসেম্বর ফ্লাইট পরিচালনার মাধ্যমে আংশিক কার্যক্রম শুরু করছে।",
+        "summary_en": "The third terminal of Hazrat Shahjalal International Airport in Dhaka is starting partial operations through flight operations on 16 December.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-16T06:00:17+00:00",
+        "lead_bn": "ঢাকার হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল ১৬ ডিসেম্বর ফ্লাইট পরিচালনার মাধ্যমে আংশিক কার্যক্রম শুরু করছে।",
+        "lead_en": "The third terminal of Hazrat Shahjalal International Airport in Dhaka is starting partial operations through flight operations on 16 December.",
+        "bullets_bn": [
+          "উদ্বোধনী দিন সন্ধ্যা ৭টা ৫৫ মিনিটে ঢাকা-কুয়ালালামপুর রুটের বিমান বাংলাদেশ এয়ারলাইনসের ফ্লাইট দিয়ে কার্যক্রম শুরু হবে।",
+          "বেসামরিক বিমান পরিবহন ও পর্যটনমন্ত্রী এম রশিদুজ্জামান মিল্লাত ১৪ নভেম্বর ১৪ নভেম্বর অনুষ্ঠিত সভায় ১৬ ডিসেম্বর চারটি ফ্লাইটের মাধ্যমে আংশিক কার্যক্রম শুরুর পরিকল্পনার কথা জানান।",
+          "তৃতীয় টার্মিনালে পূর্ণাঙ্গ কার্যক্রম শুরু করতে আরও ১৪ মাস সময় লাগতে পারে।"
+        ],
+        "bullets_en": [
+          "Operations will begin with a Biman Bangladesh Airlines flight on the Dhaka-Kuala Lumpur route at 7:55 pm on the opening day.",
+          "Civil Aviation and Tourism Minister M. Rashiduzzaman Millat stated the plan to start partial operations with four flights on 16 December during a meeting on 14 November.",
+          "It may take another 14 months to start full operations at the third terminal."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ ও বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের পরিকল্পনা অনুযায়ী প্রথম পর্যায়ে সীমিতসংখ্যক ফ্লাইট পরিচালনার মাধ্যমে নতুন টার্মিনালের কার্যক্রম শুরু হবে। ৩০ নভেম্বর জাপানি কনসোর্টিয়ামের সঙ্গে বেবিচকের ১৫ বছর মেয়াদি কনসেশন চুক্তি সই হয়। ১৭ ডিসেম্বর থেকে এ টার্মিনালে নিয়মিত ফ্লাইট পরিচালিত হবে এবং ব্যাংকক ও সিঙ্গাপুর থেকে ঢাকায় আসা বিমানের সব ফ্লাইট তৃতীয় টার্মিনালে অবতরণ করবে।",
+        "details_en": "According to the plans of the Civil Aviation Authority of Bangladesh and the Ministry of Civil Aviation and Tourism, the new terminal will start operations through limited flight operations in the first phase. On 30 November, a 15-year concession agreement was signed between CAAB and the Japanese consortium. Regular flights will be operated from this terminal starting 17 December, and all Biman flights arriving in Dhaka from Bangkok and Singapore will land at the third terminal.",
+        "hook_bn": "শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনালে ফ্লাইট শুরু",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল চালুর মাধ্যমে যাত্রীদের সেবা কেমন উন্নত হবে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-16T07:04:12.599455+00:00"
+      }
+    },
+    {
+      "story_id": "f35f6e55-33e6-54f9-a398-472ec269d589",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Fzd8ueb7v%2F41e1bccf-8938-4ed4-b7fb-bc5126874d8c.jfif?rect=0%2C0%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2F3phx5y9p%2F26144bc2-aa3f-45a6-9d8c-7fa16c572f9a.jfif?rect=0%2C109%2C1536%2C806&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-16T05:44:45+00:00",
+      "published_at": "2026-12-16T06:12:11+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.1734,
+      "importance_score": 5.5,
+      "rank_score": 2.8795,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/1sa5yk59s7",
-          "title": "জিম্মিদের অবিলম্বে মুক্তি না দিলে তাদের পরিণতি হবে ভয়াবহ: স্বরাষ্ট্রমন্ত্রী",
-          "snippet": "জিম্মিদের অবিলম্বে মুক্তি না দিলে তাদের পরিণতি হবে ভয়াবহ: স্বরাষ্ট্রমন্ত্রী"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/knf-face-severe-consequences-unless-hostages-released-unconditionally-home-minister",
-          "title": "KNF to face severe consequences unless hostages released unconditionally: Home minister",
-          "snippet": "KNF to face severe consequences unless hostages released unconditionally: Home minister"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/xgt7i5gn75",
+          "title": "‘অখণ্ড বাংলার’ মানচিত্র ফেসবুকে পোস্ট করলেন পাটওয়ারী ও হাসনাত, ‘হঠকারী’ বলল এনসিপি",
+          "snippet": "‘অখণ্ড বাংলার’ মানচিত্র ফেসবুকে পোস্ট করলেন পাটওয়ারী ও হাসনাত, ‘হঠকারী’ বলল এনসিপি"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কেএনএফের হাতে জিম্মিদের মুক্তি না দিলে ভয়াবহ পরিণতি হবে: স্বরাষ্ট্রমন্ত্রী",
-        "title_en": "KNF must release hostages unconditionally or face severe consequences",
-        "summary_bn": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ বলেছেন, সশস্ত্র সন্ত্রাসী গোষ্ঠী কেএনএফের হাতে জিম্মি বিজিবি সদস্যসহ তিনজনকে অবিলম্বে মুক্তি দিতে হবে অন্যথায় ভয়াবহ পরিণতি হবে।",
-        "summary_en": "Home minister Salahuddin Ahmed said armed group KNF must unconditionally release three hostages including a BGB member or face severe consequences.",
+        "title_bn": "এনসিপি নেতাদের অখণ্ড বাংলার মানচিত্র প্রকাশকে হঠকারী বলল দল",
+        "title_en": "NCP calls leaders posting undivided Bengal map reckless",
+        "summary_bn": "জাতীয় নাগরিক পার্টির দুই জ্যেষ্ঠ যুগ্ম আহ্বায়ক অখণ্ড বাংলার মানচিত্র ফেসবুকে প্রকাশ করলেও দল জানিয়েছে এটি হঠকারী সিদ্ধান্ত।",
+        "summary_en": "Two senior joint conveners of National Citizens Party posted an undivided Bengal map on Facebook, which the party called reckless.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-16T05:44:45+00:00",
-        "lead_bn": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ বলেছেন, সশস্ত্র সন্ত্রাসী গোষ্ঠী কেএনএফের হাতে জিম্মি বিজিবি সদস্যসহ তিনজনকে অবিলম্বে মুক্তি দিতে হবে অন্যথায় ভয়াবহ পরিণতি হবে।",
-        "lead_en": "Home minister Salahuddin Ahmed said armed group KNF must unconditionally release three hostages including a BGB member or face severe consequences.",
+        "published_at": "2026-12-16T06:12:11+00:00",
+        "lead_bn": "জাতীয় নাগরিক পার্টির দুই জ্যেষ্ঠ যুগ্ম আহ্বায়ক অখণ্ড বাংলার মানচিত্র ফেসবুকে প্রকাশ করলেও দল জানিয়েছে এটি হঠকারী সিদ্ধান্ত।",
+        "lead_en": "Two senior joint conveners of National Citizens Party posted an undivided Bengal map on Facebook, which the party called reckless.",
         "bullets_bn": [
-          "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ বলেন, জিম্মিদের ফেরাতে দেশের অভ্যন্তরে ও বাইরে খুব দ্রুত অপারেশন পরিচালনা করা হবে।",
-          "সীমান্তের অভ্যন্তরে বাংলাদেশের ভূখণ্ডের মধ্যে কোনো ধরনের সশস্ত্র বিচ্ছিন্নতাবাদী সংগঠনের অস্তিত্ব রাখা হবে না বলে জানান স্বরাষ্ট্রমন্ত্রী।",
-          "এর আগে বান্দরবানের রুমা উপজেলার সীমান্ত এলাকায় সশস্ত্র কেএনএফ সদস্যদের সঙ্গে সেনা ও বিজিবি টহল দলের সংঘর্ষ হয়।"
+          "নাসীরুদ্দীন পাটওয়ারী ও হাসনাত আবদুল্লাহ ফেসবুকে অখণ্ড বাংলার মানচিত্র প্রকাশ করেন।",
+          "এনসিপির রাজনৈতিক পর্ষদের সদস্য আরিফুল ইসলাম আদীব বলেছেন রাজনৈতিক পর্ষদ এই মানচিত্র সমর্থন করে না।",
+          "হাসনাত আবদুল্লাহ ফেসবুক পোস্টে জানান এটি বাংলাদেশ দখলের হুমকি দেওয়ার প্রতিক্রিয়া।"
         ],
         "bullets_en": [
-          "Home minister Salahuddin Ahmed said operations will be conducted very quickly inside and outside the country to rescue the hostages.",
-          "The home minister stated that no armed separatist organization will be allowed to exist within Bangladesh territory along the border.",
-          "Earlier, clashes broke out between armed KNF members and army and BGB patrol teams in border areas of Ruma upazila in Bandarban."
+          "Nasir Uddin Patwary and Hasnat Abdullah published the undivided Bengal map on Facebook.",
+          "NCP political board member Ariful Islam Adeeb stated the political board does not support this map.",
+          "Hasnat Abdullah wrote in a Facebook post that this was a reaction to threats of occupying Bangladesh."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ রাজারবাগ পুলিশ লাইনস স্মৃতিসৌধে মুক্তিযুদ্ধে শহীদ পুলিশ সদস্যদের প্রতি শ্রদ্ধা নিবেদন শেষে সাংবাদিকদের সঙ্গে আলাপকালে এসব কথা বলেন। এছাড়া তিনি পিলখানায় বিশেষ অনুষ্ঠানে অংশ নেন এবং পাকিস্তানের সঙ্গে কূটনৈতিক সম্পর্ক নিয়ে মন্তব্য করেন।",
-        "details_en": "Home minister Salahuddin Ahmed made the remarks while talking to journalists after paying tribute to police martyrs at the Rajarbagh Police Lines memorial. He also attended a special program at Pilkhana and commented on diplomatic relations with Pakistan.",
-        "hook_bn": "‘নিঃশর্তে তাঁদের যেন অবিলম্বে মুক্তি দেওয়া হয়’",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "মহান বিজয় দিবসের প্রথম প্রহরে নিজেদের ভেরিফায়েড ফেসবুক অ্যাকাউন্টে অখণ্ড বাংলার মানচিত্র প্রকাশ করেন নাসীরুদ্দীন পাটওয়ারী ও হাসনাত আবদুল্লাহ। পরে হাসনাত আবদুল্লাহ আরেক ফেসবুক পোস্টে ব্যাখ্যা দিয়ে জানান, যারা অখণ্ড ভারতের কথা বলে বাংলাদেশ দখলের হুমকি দেন, এটি তাদের কথার প্রতিক্রিয়া। তবে এনসিপির রাজনৈতিক পর্ষদ এই পোস্ট সমর্থন করে না বলে দলের পক্ষ থেকে জানানো হয়েছে।",
+        "details_en": "Nasir Uddin Patwary and Hasnat Abdullah published the undivided Bengal map on their verified Facebook accounts in the early hours of Victory Day. Later, Hasnat Abdullah explained in another Facebook post that this was a reaction to those who talk of undivided India and threaten to occupy Bangladesh. However, the party stated that the political board of NCP does not support this post.",
+        "hook_bn": "'এই মানচিত্রের রাজনীতি বাংলাদেশ ও জনগণের জন্য কল্যাণকর'",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": null
+        "question_bn": "রাজনীতিতে এমন মানচিত্র প্রকাশের প্রতিক্রিয়া নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-16T07:04:12.599455+00:00"
+      }
+    },
+    {
+      "story_id": "29a7f3d6-c3f8-5383-831f-bbbb6322a5be",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#DhakaNorthCityCorporation",
+        "#DhakaSouthCityCorporation",
+        "#WasteCollection",
+        "#Dhaka"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/16/05.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-16T06:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.352,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/residents-charged-double-official-waste-collection-fee-many-get-no-receipts-1634541",
+          "title": "Residents charged double the official waste collection fee, many get no receipts",
+          "snippet": "Residents charged double the official waste collection fee, many get no receipts"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকায় গৃহস্থালির বর্জ্য সংগ্রহে অতিরিক্ত ফি আদায় ও রসিদ না দেওয়ার অভিযোগ",
+        "title_en": "Residents in Dhaka charged double for waste collection without receipts",
+        "summary_bn": "ঢাকার বিভিন্ন এলাকার বাসিন্দাদের কাছ থেকে নির্ধারিত ফির চেয়ে দ্বিগুণ বর্জ্য সংগ্রহ ফি আদায় করা হচ্ছে এবং অনেককে কোনো রসিদ দেওয়া হচ্ছে না।",
+        "summary_en": "Residents in several areas of Dhaka are being charged more than prescribed waste collection fees, with some collectors failing to issue receipts.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-16T06:00:00+00:00",
+        "lead_bn": "ঢাকার বিভিন্ন এলাকার বাসিন্দাদের কাছ থেকে নির্ধারিত ফির চেয়ে দ্বিগুণ বর্জ্য সংগ্রহ ফি আদায় করা হচ্ছে এবং অনেককে কোনো রসিদ দেওয়া হচ্ছে না।",
+        "lead_en": "Residents in several areas of Dhaka are being charged more than prescribed waste collection fees, with some collectors failing to issue receipts.",
+        "bullets_bn": [
+          "ঢাকা দক্ষিণ সিটি করপোরেশনের ১১ নম্বর ওয়ার্ডের বাসিন্দা সাখাওয়াত প্রিন্স রসিদে ১০০ টাকা লেখা থাকলেও প্রতি মাসে ২০০ টাকা দেন।",
+          "মিরপুর-১ এর বাতেন নগর আবাসিক এলাকার বাসিন্দা দেলোয়ার হোসেন দোলন প্রতি মাসে ২০০ টাকা দিলেও কোনো রসিদ পান না।",
+          "ঢাকা উত্তর ও দক্ষিণ সিটি করপোরেশন নির্ধারিত মাসিক ফি ১০০ টাকা হলেও সংগ্রাহকরা অতিরিক্ত টাকা নেন বলে অভিযোগ রয়েছে।"
+        ],
+        "bullets_en": [
+          "Shakhawat Prince, a resident of Ward 11 under Dhaka South City Corporation, pays Tk200 monthly despite a receipt showing Tk100.",
+          "Delawar Hossain Dolon of Baten Nagar Residential Area in Mirpur-1 pays Tk200 a month but receives no receipt.",
+          "Dhaka North and South set a flat monthly fee of Tk100, though residents allege collectors routinely charge more."
+        ],
+        "impact_bn": "অতিরিক্ত ফি দেওয়ার পরেও নিয়মিত সেবা না পাওয়ায় বর্জ্য জমে দুর্গন্ধ ছড়াচ্ছে সাধারণ মানুষের বসবাসের এলাকায়।",
+        "impact_en": "In some cases, residents pay higher charges but still do not receive regular services, leaving waste to pile up and spread foul odours.",
+        "details_bn": "২০০৯ সালে ঢাকার একক সিটি করপোরেশনে গৃহস্থালির বর্জ্য সংগ্রহ ফি সর্বোচ্চ ৩০ টাকা নির্ধারিত ছিল। ২০১১ সালে ঢাকা উত্তর ও দক্ষিণে বিভক্ত হওয়ার পর ২০২০ সালের ডিসেম্বরে ঢাকা উত্তর কিছু এলাকায় ১০০ টাকা এবং অন্য এলাকায় ৫০ টাকা ফি অনুমোদন করলেও তা বাস্তবায়ন হয়নি। পরবর্তীতে ২০২৩ সালের ফেব্রুয়ারিতে ঢাকা উত্তর নির্দেশিকা প্রণয়ন করে এবং ঢাকা দক্ষিণ ১০০ টাকা নির্দিষ্ট ফি নির্ধারণ করে।",
+        "details_en": "In 2009, when Dhaka had a single city corporation, monthly fees were capped at Tk30. The corporation split into Dhaka North and South in 2011. In December 2020, Dhaka North approved monthly fees of Tk100 in some areas and Tk50 in others, but these were unexecuted. In February 2023, Dhaka North drafted guidelines setting fees at Tk100 for former wards 1-36 and Tk50 for newly incorporated wards 37-54, while Dhaka South set a flat monthly fee of Tk100.",
+        "hook_bn": "ময়লা সংগ্রহে দ্বিগুণ ফি আদায়",
+        "kicker_bn": "অতিরিক্ত ফি",
+        "share_value": true,
+        "question_bn": "আপনার এলাকায় কি বর্জ্য সংগ্রহে নির্ধারিত পরিমাণের চেয়ে বেশি ফি নেওয়া হয়?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-16T06:02:01.180729+00:00"
+        "checked_at": "2026-12-16T07:04:12.599455+00:00"
       }
     },
     {
-      "story_id": "78da3ce8-85f9-5c23-bcfa-84a6e7038342",
-      "primary_category": "climate_environment",
+      "story_id": "3c15a680-71ed-56c0-b340-a2b342ce5711",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "climate_environment",
-        "governance_law"
+        "world_diplomacy",
+        "economy_business"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Climate",
-        "#Environment"
+        "#Balochistan",
+        "#Pakistan",
+        "#BalochistanLiberationFront"
       ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/08e3/live/69670ca0-f896-11f1-a177-cdd300155b36.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/02/01/balochistan.jpg",
       "image_caption": null,
-      "published_at": "2026-12-16T05:47:13+00:00",
+      "published_at": "2026-12-16T06:20:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5517,
+      "importance_score": 5.0,
+      "rank_score": 2.3978,
       "sources": [
         {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cxyvdrq6lmdno?at_medium=RSS&at_campaign=rss",
-          "title": "অভয়ারণ্যের আওতা কমানোর কী প্রভাব পড়বে সুন্দরবনে",
-          "snippet": "অভয়ারণ্যের আওতা কমানোর কী প্রভাব পড়বে সুন্দরবনে"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-asia/least-10-civilians-killed-attack-highway-pakistans-balochistan-1634701",
+          "title": "At least 10 civilians killed in attack on highway in Pakistan's Balochistan",
+          "snippet": "At least 10 civilians killed in attack on highway in Pakistan's Balochistan"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সুন্দরবনে বন্য প্রাণী অভয়ারণ্যের আওতা কমানো হয়েছে",
-        "title_en": "Wildlife sanctuary area reduced in the Sundarbans",
-        "summary_bn": "সরকার সুন্দরবনের কিছু এলাকা অভয়ারণ্যের আওতামুক্ত ঘোষণা করায় পরিবেশবাদী সংগঠনগুলো উদ্বেগ প্রকাশ করেছে।",
-        "summary_en": "Environmental organizations expressed concern as the government declared parts of the Sundarbans exempt from the sanctuary area.",
+        "title_bn": "পাকিস্তানের বেলুচিস্তানে বন্দুক হামলায় ১০ জন বেসামরিক নাগরিক নিহত হয়েছেন।",
+        "title_en": "At least 10 civilians killed in attack on highway in Pakistan's Balochistan.",
+        "summary_bn": "পাকিস্তানের বেলুচিস্তান প্রদেশে কোস্টাল হাইওয়েতে বিচ্ছিন্নতাবাদী militants-দের গুলিতে অন্তত ১০ জন বেসামরিক নাগরিক নিহত হয়েছেন।",
+        "summary_en": "At least 10 civilians were killed when separatist militants opened fire on vehicles travelling along a coastal highway in Pakistan's Balochistan province.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
-          "governance_law"
+          "world_diplomacy",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-16T05:47:13+00:00",
-        "lead_bn": "সরকার সুন্দরবনের কিছু এলাকা অভয়ারণ্যের আওতামুক্ত ঘোষণা করায় পরিবেশবাদী সংগঠনগুলো উদ্বেগ প্রকাশ করেছে।",
-        "lead_en": "Environmental organizations expressed concern as the government declared parts of the Sundarbans exempt from the sanctuary area.",
+        "published_at": "2026-12-16T06:20:00+00:00",
+        "lead_bn": "পাকিস্তানের বেলুচিস্তান প্রদেশে কোস্টাল হাইওয়েতে বিচ্ছিন্নতাবাদী militants-দের গুলিতে অন্তত ১০ জন বেসামরিক নাগরিক নিহত হয়েছেন।",
+        "lead_en": "At least 10 civilians were killed when separatist militants opened fire on vehicles travelling along a coastal highway in Pakistan's Balochistan province.",
         "bullets_bn": [
-          "সরকারের প্রজ্ঞাপনে জানানো হয়েছে যে এই সিদ্ধান্ত পর্যটন ও বনজীবীদের জন্য সহায়ক হবে।",
-          "পরিবেশ, বন ও জলবায়ু বিষয়ক প্রতিমন্ত্রী শেখ ফরিদুল ইসলাম দাবি করেছেন এটি বন সংরক্ষণ ও জীবিকা সুরক্ষার পদক্ষেপ।",
-          "পরিবেশবাদী সংগঠন বাপা ও গবেষকরা বলছেন এর ফলে সুন্দরবনে অবৈধ কার্যক্রম ও অপরাধমূলক কর্মকাণ্ড বেড়ে যাবে।"
+          "১৬ ডিসেম্বর ঘটে যাওয়া এই হামলায় আরও তিনজন বেসামরিক নাগরিক আহত হয়েছেন।",
+          "পাকিস্তান সামরিক বাহিনীর মতে, মূল উদ্দেশ্য অর্জনে ব্যর্থ হয়ে জঙ্গিরা বেসামরিক লোকজনের ওপর অস্ত্র তাক করে।",
+          "বালোচ লিবারেশন ফ্রন্ট বা বিএলএফ এই হামলার দায় স্বীকার করেছে।"
         ],
         "bullets_en": [
-          "A government notification stated that the decision will be helpful for tourism and forest dwellers.",
-          "State Minister for Environment, Forest and Climate Change Sheikh Faridul Islam claimed this is a step to protect forests and livelihoods.",
-          "Environmental organization Poribesh Andolon and researchers say this will increase illegal activities and crimes in the Sundarbans."
+          "Three other civilians were injured in the attack that took place on December 16.",
+          "The military stated that militants turned their weapons on civilians after failing to achieve their primary objective.",
+          "The Balochistan Liberation Front claimed responsibility for the operation, stating its fighters targeted state security installations."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সিইজিআইএসের সুন্দরবন বিষয়ক গবেষণার প্রধান মালিক ফিদা এ খান জানিয়েছেন, অভয়ারণ্যের সীমানা নির্ধারণ যেমন যাচাই করে করা হয়নি, তেমনি কোন critérios-এর ভিত্তিতে কমানো হয়েছে তাও সরকার পরিষ্কার করেনি। বাপা সাধারণ সম্পাদক আলমগীর কবির বলেছেন, অভয়ারণ্য থাকা সত্ত্বেও সরকার নিরাপত্তা নিশ্চিত করতে পারে না, ফলে আওতা কমালে নিরাপত্তাহীনতা বাড়বে।",
-        "details_en": "Malik Fida Khan, former executive director of CEGIS, stated that the sanctuary boundaries were not determined through proper verification, and the government has not clarified the criteria for reducing the area. BAPA General Secretary Alamgir Kabir said the government already fails to ensure security within sanctuaries, so reducing the area will increase insecurity.",
-        "hook_bn": "সুন্দরবনের অভয়ারণ্যের আওতা কমানো নিয়ে উদ্বেগ",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "পাকিস্তানের গ্বদর জেলার পাসনির কাছে এই হামলার পর নিরাপত্তা বাহিনী শহর ও এর আশপাশে একটি ক্লিয়ারেন্স অপারেশন শুরু করে। পরবর্তীতে সংঘাতে এক সেনাসদস্য এবং নারী আক্রমণকারীসহ ছয় বিচ্ছিন্নতাবাদী জঙ্গি নিহত হয়। পাকিস্তানের স্বরাষ্ট্রমন্ত্রী মহসিন নকভি এই হামলার জন্য ভারতপন্থী বলে অভিযোগ ওঠা 'ফিতনা আল হিন্দুস্তান' নামক বালোচ বিদ্রোহী গোষ্ঠীকে দায়ী করেছেন, যদিও নয়াদিল্লি এই বিদ্রোহকে সমর্থন করার কথা অস্বীকার করেছে।",
+        "details_en": "The attack near Pasni in Gwadar district prompted security forces to launch a clearance operation in and around the town. In the ensuing engagement, one soldier and six separatist fighters, including a female attacker, were killed. Pakistan's Interior Minister Mohsin Naqvi blamed the assault on 'Fitna al Hindustan', alleging Indian backing, while New Delhi denies supporting the rebellion.",
+        "hook_bn": "বেলুচিস্তানে হাইওয়েতে হামলায় নিহত ১০",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": "সুন্দরবনের অভয়ারণ্যের আওতা কমানোর সিদ্ধান্ত নিয়ে আপনার মতামত কী?"
+        "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-16T06:02:01.180729+00:00"
+        "checked_at": "2026-12-16T07:04:12.599455+00:00"
       }
     }
   ]
