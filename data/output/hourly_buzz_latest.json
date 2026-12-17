@@ -1,142 +1,355 @@
 {
-  "updated_at": "2026-12-17T08:01:04.822242",
-  "total_stories": 4,
+  "updated_at": "2026-12-17T09:00:44.704761",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "790db34a-de40-5b0e-b930-39242dbdc0f6",
+      "story_id": "d037f5d0-b8d0-5b5e-a167-2c44c0b640e0",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness",
+        "economy_business",
+        "climate_environment",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#TamimIqbal",
+        "#MohsinNaqvi",
+        "#AsiaCup",
+        "#BCB"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2024/01/05/tamim_iqbal.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-17T08:05:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.6413,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/sports/cricket/tamim-confident-india-will-play-dhaka-asia-cup-june-1635746",
+          "title": "Tamim confident India will play in Dhaka Asia Cup in June",
+          "snippet": "Tamim confident India will play in Dhaka Asia Cup in June"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "জুন মাসে ঢাকায় এশিয়া কাপে খেলবে ভারত, আত্মবিশ্বাসী বিসিবি সভাপতি",
+        "title_en": "Tamim confident India will play in Dhaka Asia Cup in June",
+        "summary_bn": "বাংলাদেশ ক্রিকেট বোর্ডের সভাপতি তামিম ইকবাল আত্মবিশ্বাস প্রকাশ করেছেন যে রাজনৈতিক উত্তেজনা সত্ত্বেও আগামী জুন মাসে ঢাকায় অনুষ্ঠিত হতে যাওয়া এশিয়া কাপে ভারত অংশগ্রহণ করবে।",
+        "summary_en": "Bangladesh Cricket Board President Tamim Iqbal expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "economy_business",
+          "climate_environment",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-17T08:05:00+00:00",
+        "lead_bn": "বাংলাদেশ ক্রিকেট বোর্ডের সভাপতি তামিম ইকবাল আত্মবিশ্বাস প্রকাশ করেছেন যে রাজনৈতিক উত্তেজনা সত্ত্বেও আগামী জুন মাসে ঢাকায় অনুষ্ঠিত হতে যাওয়া এশিয়া কাপে ভারত অংশগ্রহণ করবে।",
+        "lead_en": "Bangladesh Cricket Board President Tamim Iqbal expressed confidence that India will participate in the Asia Cup scheduled to be held in Dhaka in June.",
+        "bullets_bn": [
+          "পিসিবির চেয়ারম্যান মহসিন নাকভি ভারতের অংশগ্রহণ ও এসিসির ভবিষ্যৎ নিয়ে অনিশ্চয়তা প্রকাশ করেছিলেন।",
+          "লাহোরে সাংবাদিকদের তামিম বলেন, নাকভির কাছে কোনো তথ্য না থাকা মানে এই নয় যে ভারত খেলবে না।",
+          "তামিম জানান, বাংলাদেশ টুর্নামেন্ট আয়োজনে প্রস্তুত এবং দেশটিতে ক্রিকেট খেলার জন্য নিরাপদ পরিবেশ রয়েছে।"
+        ],
+        "bullets_en": [
+          "PCB Chairman Mohsin Naqvi had expressed uncertainty over India's participation and the future of the ACC.",
+          "Tamim told reporters in Lahore that lack of information from Naqvi does not mean India will not participate.",
+          "Tamim stated that Bangladesh is ready to host the tournament and provides a safe environment for cricket."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "পাকিস্তান ক্রিকেট বোর্ডের চেয়ারম্যান মহসিন নাকভি পাকিস্তানের লাহোরে সাংবাদিকদের কাছে ভারতের অংশগ্রহণ ও এশিয়ান ক্রিকেট কাউন্সিলের অভ্যন্তরীণ চ্যালেঞ্জ নিয়ে অনিশ্চয়তার কথা প্রকাশ করেছিলেন। এর প্রতিক্রিয়ায় বিসিবি সভাপতি তামিম ইকবাল বলেন, বাংলাদেশ এশিয়া কাপ আয়োজনের জন্য প্রস্তুত এবং দেশটিতে ক্রিকেট খেলার পরিবেশ সম্পূর্ণ নিরাপদ।",
+        "details_en": "PCB Chairman Mohsin Naqvi expressed uncertainty to journalists in Lahore regarding India's participation and internal challenges within the ACC. Responding to this, BCB President Tamim Iqbal said Bangladesh is ready to host the Asia Cup and the country has always been safe for cricket.",
+        "hook_bn": "জুন মাসে ঢাকায় এশিয়া কাপ খেলবে ভারত",
+        "kicker_bn": "এশিয়া কাপ",
+        "share_value": false,
+        "question_bn": "ঢাকায় এশিয়া কাপ আয়োজন নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-17T09:01:53.768118+00:00"
+      }
+    },
+    {
+      "story_id": "1454713b-cab5-5233-8db5-fa0dae9cbb0c",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "world_diplomacy"
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#DigitalBailBond",
+        "#LawMinistry",
+        "#MdAsaduzzaman"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_9164c81ff2c6de86a795b14c44bbdbae.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-17T09:01:03.196521+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5989,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/e-bail-bonds-to-help-tackle-judicial-corruption-restore-public-trust-asaduzzaman",
+          "title": "Digital bail bond system expands to 34 districts",
+          "snippet": "Digital bail bond system expands to 34 districts"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "৩৪ জেলায় ডিজিটাল জামিন বন্ড ব্যবস্থা সম্প্রসারিত হয়েছে",
+        "title_en": "Digital bail bond system expands to 34 districts",
+        "summary_bn": "আইনমন্ত্রী মো. আসাদুজ্জামান ছয়টি নতুন জেলায় অনলাইন সেবার সম্প্রসারণ করে ৩৪ জেলায় ডিজিটাল জামিন বন্ড ব্যবস্থা চালুর কথা জানিয়েছেন।",
+        "summary_en": "Law Minister Md Asaduzzaman expanded the digital bail bond system to 34 districts by inaugurating the online service in six new districts.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-17T09:01:03.196521+00:00",
+        "lead_bn": "আইনমন্ত্রী মো. আসাদুজ্জামান ছয়টি নতুন জেলায় অনলাইন সেবার সম্প্রসারণ করে ৩৪ জেলায় ডিজিটাল জামিন বন্ড ব্যবস্থা চালুর কথা জানিয়েছেন।",
+        "lead_en": "Law Minister Md Asaduzzaman expanded the digital bail bond system to 34 districts by inaugurating the online service in six new districts.",
+        "bullets_bn": [
+          "অনলাইন সেবার পঞ্চম ধাপের সম্প্রসারণে গজিপুর, রংপুর, কুমিল্লা, সুনামগঞ্জ, চুয়াডাঙ্গা এবং ভোলা জেলা যুক্ত হয়েছে।",
+          "প্রথাগত ম্যানুয়াল কাঠামোতে ১২টি কষ্টকর ধাপ ও অনিয়মিত আর্থিক লেনদেন হতো বলে মন্ত্রী উল্লেখ করেন।",
+          "আইনমন্ত্রী দুর্নীতির বিষয়ে সরাসরি তার দপ্তরে লিখিত অভিযোগ পাঠানোর আহ্বান জানান এবং গোপনীয়তার প্রতিশ্রুতি দেন।"
+        ],
+        "bullets_en": [
+          "Gazipur, Rangpur, Cumilla, Sunamganj, Chuadanga, and Bhola districts were connected in the fifth phase of the online service expansion.",
+          "The minister noted that the traditional manual framework involved 12 cumbersome stages and irregular monetary transactions.",
+          "The law minister invited written complaints about corruption directly to his office and promised anonymity."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আইনমন্ত্রী ফৌজদারি কার্যবিধি, ১৮৯৮-এর ধারা ৪৯৯(৩)-এ ইলেকট্রনিক জামিন বন্ডের বিধান অন্তর্ভুক্ত করার কথা তুলে ধরেন। আইন ও বিচার বিভাগের সচিব লিয়াকত আলী মোল্লা এবং মন্ত্রণালয়ের ঊর্ধ্বতন কর্মকর্তারা অনুষ্ঠানে বক্তব্য দেন।",
+        "details_en": "The law minister highlighted the incorporation of electronic bail bond provisions into Section 499(3) of the Code of Criminal Procedure, 1898. Law and Justice Division Secretary Liaquet Ali Molla and senior ministry officials addressed the ceremony.",
+        "hook_bn": "৩৪ জেলায় ডিজিটাল জামিন বন্ড চালু",
+        "kicker_bn": "নতুন সেবা",
+        "share_value": false,
+        "question_bn": "ডিজিটাল জামিন বন্ড ব্যবস্থা বিচার প্রক্রিয়ায় স্বচ্ছতা আনতে কতটা সহায়ক হবে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-17T09:01:53.768118+00:00"
+      }
+    },
+    {
+      "story_id": "1e361c11-d257-588c-9b8e-0e8458f64784",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2Fwuli6cn4%2FUntitled-3.jpg?rect=0%2C75%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/nilfapamri-2-20261217143358.jpg?cid=506006",
       "image_caption": null,
-      "published_at": "2026-12-17T06:56:32+00:00",
+      "published_at": "2026-12-17T08:33:58+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.6692,
+      "importance_score": 6.0,
+      "rank_score": 3.5063,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/fajhzhaz9r",
-          "title": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
-          "snippet": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭"
-        },
-        {
           "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/505992",
-          "title": "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে নারী-শিশুসহ আটক ৭",
-          "snippet": "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে নারী-শিশুসহ আটক ৭"
+          "url": "https://www.dhakapost.com/country/506006",
+          "title": "ডিবি পুলিশ পরিচয়ে বিকাশ এজেন্টকে অপহরণ, গ্রেপ্তার ৪",
+          "snippet": "ডিবি পুলিশ পরিচয়ে বিকাশ এজেন্টকে অপহরণ, গ্রেপ্তার ৪"
         }
       ],
       "daily_buzz": {
-        "title_bn": "খাগড়াছড়িতে অবৈধভাবে ভারতে থেকে প্রবেশের অভিযোগে নারী ও শিশুসহ ৭ জন আটক।",
-        "title_en": "Seven people including women and children detained in Khagrachhari for illegal entry from India.",
-        "summary_bn": "ভারতের ত্রিপুরা থেকে বাংলাদেশে অবৈধভাবে প্রবেশের অভিযোগে রামগড় সীমান্ত এলাকা থেকে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ।",
-        "summary_en": "Border Guard Bangladesh detained seven people including women and children from the Ramgarh border area for illegally entering Bangladesh from Tripura, India.",
+        "title_bn": "নীলফামারীতে বিকাশ এজেন্ট অপহরণের অভিযোগে চারজন গ্রেপ্তার",
+        "title_en": "Four arrested in Nilphamari for kidnapping bKash agent",
+        "summary_bn": "পুলিশ নীলফামারীতে ডিবি পুলিশ পরিচয়ে এক বিকাশ এজেন্টকে অপহরণ করে টাকা ও মোবাইল ছিনিয়ে নেওয়ার অভিযোগে চারজনকে গ্রেপ্তার করেছে।",
+        "summary_en": "Police arrested four people in Nilphamari for allegedly kidnapping a bKash agent by posing as DB police and robbing him.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-17T06:56:32+00:00",
-        "lead_bn": "ভারতের ত্রিপুরা থেকে বাংলাদেশে অবৈধভাবে প্রবেশের অভিযোগে রামগড় সীমান্ত এলাকা থেকে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ।",
-        "lead_en": "Border Guard Bangladesh detained seven people including women and children from the Ramgarh border area for illegally entering Bangladesh from Tripura, India.",
+        "published_at": "2026-12-17T08:33:58+00:00",
+        "lead_bn": "পুলিশ নীলফামারীতে ডিবি পুলিশ পরিচয়ে এক বিকাশ এজেন্টকে অপহরণ করে টাকা ও মোবাইল ছিনিয়ে নেওয়ার অভিযোগে চারজনকে গ্রেপ্তার করেছে।",
+        "lead_en": "Police arrested four people in Nilphamari for allegedly kidnapping a bKash agent by posing as DB police and robbing him.",
         "bullets_bn": [
-          "রামগড় সীমান্তের এস পিলারসংলগ্ন বরইবাগান এলাকা থেকে বর্ডার গার্ড বাংলাদেশ সদস্যরা তাদের আটক করেন।",
-          "আটক ব্যক্তিদের মধ্যে মিজান মণ্ডল, সুইটি মণ্ডল, জামিলা, সোহাগী এবং তাদের সন্তানরা রয়েছেন।",
-          "রামগড়ের ৪৩ বিজিবি ব্যাটালিয়নের সহকারী পরিচালক শামছুল হক আটকের বিষয়টি নিশ্চিত করেছেন।"
+          "গ্রেপ্তার ব্যক্তিরা হলেন মো. তাওফিক ইসলাম, মো. ফয়সাল হোসেন নাসিম, শরিফ এবং রিভান।",
+          "জেলা পুলিশ সুপার মো. মেনহাজুল আলম ১৭ ডিসেম্বর সকালে সংবাদ সম্মেলনে এই তথ্য জানান।",
+          "চক্রের অন্য সদস্যদের গ্রেপ্তারে অভিযান চলছে বলে জানিয়েছে পুলিশ।"
         ],
         "bullets_en": [
-          "Border Guard Bangladesh members detained them from the Boroibagan area adjacent to the S pillar of the Ramgarh border.",
-          "The detainees include Mizan Mondal, Sweety Mondal, Jamila, Sohagi, and their children.",
-          "Shamsul Haque, assistant director of Ramgarh 43 BGB battalion, confirmed the detention."
+          "The arrested individuals are Md Tawhid Islam, Md Faisal Hossain Nasim, Sharif, and Rivan.",
+          "District Superintendent of Police Md Menhajul Alam shared this information in a press briefing on the morning of 17 December.",
+          "Police stated that operations are underway to arrest other members of the gang."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বিজিবি জানায়, জিজ্ঞাসাবাদে আটক ব্যক্তিরা সীমান্ত পেরিয়ে ভারত থেকে বাংলাদেশে প্রবেশের কথা স্বীকার করেছেন। জীবিকার সন্ধানে তাঁরা ভারতে গিয়েছিলেন এবং সেখানে ভারতীয় পুলিশ ও সীমান্তরক্ষী বাহিনীর নিপীড়নের শিকার হওয়ার পর বাধ্য হয়ে দেশে ফিরে আসেন বলে জানান। রামগড়ের ৪৩ বিজিবি ব্যাটালিয়নের সহকারী পরিচালক শামছুল হক জানান, আটক ব্যক্তিদের রামগড় থানার পুলিশের কাছে হস্তান্তর করা হয়েছে এবং পুলিশ পরবর্তী আইনগত ব্যবস্থা নেবে।",
-        "details_en": "BGB stated that the detainees admitted during interrogation to entering Bangladesh from India across the border. They stated they went to India in search of livelihoods, faced oppression from Indian police and border guards, and were forced to return home. Shamsul Haque, assistant director of Ramgarh 43 BGB battalion, stated that the detainees have been handed over to Ramgarh police station for legal action.",
-        "hook_bn": "রামগড় সীমান্তে নারী ও শিশুসহ ৭ জন আটক",
-        "kicker_bn": null,
-        "share_value": false,
+        "details_bn": "গত ১০ নভেম্বর ডোমার উপজেলার মটুকপুর এলাকার বিকাশ এজেন্ট ব্যবসায়ী রহিদুল ইসলামের ছেলে শাহানুর রহমান ব্যবসাপ্রতিষ্ঠান বন্ধ করে বাড়ি ফেরার সময় আসামিরা তাকে মাইক্রোবাসে অপহরণ করেন। মারধর করে নগদ ১ লাখ ৭০ হাজার টাকা ও পাঁচটি মোবাইল ফোন ছিনিয়ে নেওয়ার পর বিভিন্ন অ্যাকাউন্ট থেকে ২ লাখ ২৩ হাজার টাকা ক্যাশ আউট করা হয়। পরে দিনাজপুরের দেবীগঞ্জ এলাকার একটি স্কুল মাঠে টাকা ভাগাভাগি করে নীলফামারী ইপিজেডের পাশে কাজিরহাট এলাকায় ভুক্তভোগীকে ফেলে পালিয়ে যান আসামিরা।",
+        "details_en": "On 10 November, while Shahanur Rahman, son of bKash agent businessman Rohidul Islam from Domar upazila's Motukpur area, was returning home after closing his business, the accused abducted him in a microbus. After beating him, they snatched Tk 1,70,000 cash and five mobile phones, and cashed out Tk 2,23,000 from various accounts. The accused later divided the money at a school field in Debiganj upazila of Dinajpur and abandoned the victim near Kazirhat by the Nilphamari EPZ.",
+        "hook_bn": "ডিবি পুলিশ পরিচয়ে বিকাশ এজেন্ট অপহরণ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-17T08:02:05.295363+00:00"
+        "checked_at": "2026-12-17T09:01:53.768118+00:00"
       }
     },
     {
-      "story_id": "f6cdf34a-4898-5f5d-bc45-f9ca3cbb2c2a",
+      "story_id": "9c0aed2b-657d-5b07-ab6c-72cb309e7efb",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "economy_business",
+        "world_diplomacy",
         "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Shariatpur",
-        "#Naria",
-        "#BangladeshPolice"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/17/shariatpur_explosion.jpg",
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/IMG-20261217-WA0026.jpg",
       "image_caption": null,
-      "published_at": "2026-12-17T07:10:00+00:00",
+      "published_at": "2026-12-17T08:47:31+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4256,
+      "importance_score": 5.25,
+      "rank_score": 2.7198,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/4-injured-shariatpur-explosion-doctor-suspects-exposure-chemicals-1635736",
-          "title": "4 injured in Shariatpur explosion, doctor suspects exposure to chemicals",
-          "snippet": "4 injured in Shariatpur explosion, doctor suspects exposure to chemicals"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/uncategorized/post-1234532/",
+          "title": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সাক্ষাৎ",
+          "snippet": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সাক্ষাৎ"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/prime-minister-meets-buet-alumni-delegation/",
+          "title": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ",
+          "snippet": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শরীয়তপুরের নড়িয়ায় বিস্ফোরণে চারজন আহত",
-        "title_en": "Four injured in Shariatpur explosion",
-        "summary_bn": "শরীয়তপুরের নড়িয়া উপজেলার ভোজেশ্বর বাজারে একটি বিস্ফোরণে চারজন ব্যক্তি আহত হয়েছেন।",
-        "summary_en": "Four men sustained burn injuries in an explosion at Bhojeshwar Bazar in Shariatpur's Naria upazila.",
+        "title_bn": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সাক্ষাৎ",
+        "title_en": "BUET alumni delegation meets Prime Minister",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমানের সঙ্গে সচিবালয়ের মন্ত্রিপরিষদ বিভাগে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়ের অ্যালামনাই অ্যাসোসিয়েশনের একটি প্রতিনিধিদল।",
+        "summary_en": "A delegation of the Bangladesh University of Engineering and Technology Alumni Association paid a courtesy call on Prime Minister Tariq Rahman at the Cabinet Division in the Secretariat.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "economy_business",
+          "world_diplomacy",
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-17T07:10:00+00:00",
-        "lead_bn": "শরীয়তপুরের নড়িয়া উপজেলার ভোজেশ্বর বাজারে একটি বিস্ফোরণে চারজন ব্যক্তি আহত হয়েছেন।",
-        "lead_en": "Four men sustained burn injuries in an explosion at Bhojeshwar Bazar in Shariatpur's Naria upazila.",
+        "published_at": "2026-12-17T08:47:31+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমানের সঙ্গে সচিবালয়ের মন্ত্রিপরিষদ বিভাগে সৌজন্য সাক্ষাৎ করেছেন বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়ের অ্যালামনাই অ্যাসোসিয়েশনের একটি প্রতিনিধিদল।",
+        "lead_en": "A delegation of the Bangladesh University of Engineering and Technology Alumni Association paid a courtesy call on Prime Minister Tariq Rahman at the Cabinet Division in the Secretariat.",
         "bullets_bn": [
-          "বিস্ফোরণটি ঘটে ১৬ ডিসেম্বর রাতে ভোজেশ্বর বাজারে নড়িয়া উপজেলা বিএনপির যুগ্ম সাধারণ সম্পাদক রাসেল হাওলাদারের বাড়ির কাছে।",
-          "চিকিৎসক আহতদের শরীরে রাসায়নিক ও বিস্ফোরক পদার্থের গন্ধ পাওয়ার কথা জানিয়েছেন।",
-          "পুলিশ ও হাসপাতাল চিকিৎসকের প্রাথমিক বক্তব্যে বিস্ফোরণের প্রকৃতির বিষয়ে ভিন্নতা রয়েছে।"
+          "সাক্ষাৎটি ১৭ ডিসেম্বর বেলা ১১টায় প্রধানমন্ত্রীর কার্যালয়ে অনুষ্ঠিত হয়।",
+          "প্রতিনিধিদলে উপস্থিত ছিলেন অ্যাসোসিয়েশনের সভাপতি ড. আইনুন নিশাত ও বুয়েটের উপাচার্য অধ্যাপক ড. একরামুল হক।",
+          "সাক্ষাৎকালে প্রতিনিধিদলের সদস্যরা প্রধানমন্ত্রীর সঙ্গে সৌজন্য বিনিময় করেন।"
         ],
         "bullets_en": [
-          "The blast occurred on 16 December night near the house of Rasel Howladar, joint general secretary of Naria upazila BNP.",
-          "A doctor reported an odour of chemicals and explosive substances on the bodies of the injured men.",
-          "Police and the hospital physician offered differing preliminary accounts regarding the nature of the explosion."
+          "The meeting took place on 17 December at 11 am at the Prime Minister's Office.",
+          "The delegation included association president Dr Ainun Nishat and BUET vice-chancellor Professor Dr Ekramul Haque.",
+          "During the meeting, members of the delegation exchanged pleasantries with the Prime Minister."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "শরীয়তপুরের নড়িয়ায় বিস্ফোরণে আহত চার",
+        "hook_bn": "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাইয়ের সাক্ষাৎ",
         "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-17T09:01:53.768118+00:00"
+      }
+    },
+    {
+      "story_id": "a9c71aa9-d479-51d0-aeac-758add9a2622",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "climate_environment"
+      ],
+      "region": "international",
+      "tags": [
+        "#Gaza",
+        "#Israel"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261207__D9QJ4AV__v4__HighRes__TopshotPalestinianIsraelGazaConflict-1797495131.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-17T07:49:26+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3592,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+          "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+          "snippet": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইসরায়েলি অবরোধের মধ্যে গাজায় তীব্র ঝড় অব্যাহত রয়েছে",
+        "title_en": "Severe storms continue to batter Gaza amid Israeli blockade",
+        "summary_bn": "ইসরায়েলি অবরোধের মধ্যে তীব্র ঝড়ের কারণে গাজায় দুর্যোগপূর্ণ আবহাওয়া অব্যাহত রয়েছে।",
+        "summary_en": "Severe storms continue to batter Gaza amid the Israeli blockade, bringing rough weather.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-17T07:49:26+00:00",
+        "lead_bn": "ইসরায়েলি অবরোধের মধ্যে তীব্র ঝড়ের কারণে গাজায় দুর্যোগপূর্ণ আবহাওয়া অব্যাহত রয়েছে।",
+        "lead_en": "Severe storms continue to batter Gaza amid the Israeli blockade, bringing rough weather.",
+        "bullets_bn": [
+          "তীব্র আবহাওয়া গাজায় বসবাসরত মানুষের দুর্ভোগ আরও বাড়িয়ে দিয়েছে।",
+          "গাজায় তাঁবু বা অস্থায়ী আশ্রয়ে বসবাস করছেন ১.৪ মিলিয়নের বেশি ফিলিস্তিনি।",
+          "দুর্যোগপূর্ণ আবহাওয়া তাঁবু ও অস্থায়ী আশ্রয়ে থাকা মানুষের জন্য বাড়তি দুর্ভোগ বয়ে এনেছে।"
+        ],
+        "bullets_en": [
+          "The rough weather brings added misery to the residents.",
+          "Over 1.4 million Palestinians are living in tents or makeshift shelters.",
+          "The conditions in tents and makeshift shelters have worsened due to the storms."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "গাজায় তীব্র ঝড় ও অবরোধ অব্যাহত",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
@@ -146,169 +359,78 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-17T08:02:05.295363+00:00"
+        "checked_at": "2026-12-17T09:01:53.768118+00:00"
       }
     },
     {
-      "story_id": "a70e4798-b250-5fc8-b430-2893866af6f0",
+      "story_id": "f2ea3491-288e-5ddb-bb3e-fa169784fe1b",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "economy_business",
-        "society_education"
+        "economy_business"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Bangladesh",
-        "#Morocco",
-        "#Trade",
-        "#ForeignRelations"
+        "#Germany",
+        "#Parking",
+        "#Cars",
+        "#Transport"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/17/957929096_1736894844695709_8550331268963149209_n.jpg",
+      "image_url": "https://static.dw.com/image/80243665_6.jpg",
       "image_caption": null,
-      "published_at": "2026-12-17T06:50:00+00:00",
+      "published_at": "2026-12-17T08:25:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.5727,
+      "importance_score": 5.0,
+      "rank_score": 2.414,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
-          "title": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
-          "snippet": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1191123",
-          "title": "বাংলাদেশের ওষুধ, তৈরি পোশাক ও পাটজাত পণ্য আমদানিতে আগ্রহী মরক্কো",
-          "snippet": "বাংলাদেশের ওষুধ, তৈরি পোশাক ও পাটজাত পণ্য আমদানিতে আগ্রহী মরক্কো"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf",
+          "title": "Why German cities want drivers to pay more for parking",
+          "snippet": "Why German cities want drivers to pay more for parking"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশ ও মরক্কো দ্বিপক্ষীয় বাণিজ্য ও সংযোগ বাড়ানোর বিষয়ে আলোচনা করেছে।",
-        "title_en": "Bangladesh and Morocco discussed boosting bilateral trade and connectivity.",
-        "summary_bn": "ঢাকা সফররত মরক্কোর রাষ্ট্রদূত ও বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী বাণিজ্য, কৃষি ও শিক্ষা খাতে সহযোগিতা বাড়ানোর বিষয়ে আলোচনা করেছেন।",
-        "summary_en": "The visiting Moroccan ambassador and Bangladesh state minister for foreign affairs discussed boosting cooperation in trade, agriculture and education.",
+        "title_bn": "জার্মান শহরগুলো গাড়িচালকদের জন্য পার্কিংয়ের খরচ বাড়াতে চায়",
+        "title_en": "German cities want drivers to pay more for parking",
+        "summary_bn": "জার্মানির শহরগুলো ক্রমবর্ধমান গাড়ির চাপ এবং পার্কিং সমস্যা মোকাবিলায় চালকদের বেশি ফি দিতে বলার চিন্তা করছে।",
+        "summary_en": "German cities are considering making drivers pay more for parking to address growing vehicle congestion and space issues.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "economy_business",
-          "society_education"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-17T06:50:00+00:00",
-        "lead_bn": "ঢাকা সফররত মরক্কোর রাষ্ট্রদূত ও বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী বাণিজ্য, কৃষি ও শিক্ষা খাতে সহযোগিতা বাড়ানোর বিষয়ে আলোচনা করেছেন।",
-        "lead_en": "The visiting Moroccan ambassador and Bangladesh state minister for foreign affairs discussed boosting cooperation in trade, agriculture and education.",
+        "published_at": "2026-12-17T08:25:00+00:00",
+        "lead_bn": "জার্মানির শহরগুলো ক্রমবর্ধমান গাড়ির চাপ এবং পার্কিং সমস্যা মোকাবিলায় চালকদের বেশি ফি দিতে বলার চিন্তা করছে।",
+        "lead_en": "German cities are considering making drivers pay more for parking to address growing vehicle congestion and space issues.",
         "bullets_bn": [
-          "প্রতিমন্ত্রী মরক্কোকে বাংলাদেশ থেকে ওষুধ, তৈরি পোশাক, পাট ও সিরামিক পণ্য আমদানির প্রস্তাব দিয়েছেন।",
-          "মরক্কোর রাষ্ট্রদূত দুই দেশের মধ্যে ওষুধ, বস্ত্র ও সামুদ্রিক খাতে যৌথ উদ্যোগের প্রস্তাব দিয়েছেন।",
-          "উভয় পক্ষ সরাসরি আকাশ যোগাযোগ স্থাপন এবং সার খাতে সহযোগিতার ওপর গুরুত্ব দিয়েছে।"
+          "চলতি বছরের প্রথম ১১ মাসে দেশটিতে প্যাসেঞ্জার কারের নিবন্ধন গত বছরের তুলনায় ৪.৯ শতাংশ বৃদ্ধি পেয়েছে।",
+          "এনজিও এনভায়রনমেন্টাল অ্যাকশন জার্মানির পরিবহন বিশেষজ্ঞ রবিন কুলপা জানান যে শহরগুলোতে গাড়ি বাড়ছে এবং স্থান সংকট দেখা দিচ্ছে।",
+          "লিপ্রিজের মেয়র এবং অ্যাসোসিয়েশন অব জার্মান সিটির প্রধান বুর্খাড়্ড য়ুং বলেছেন চলন্ত গাড়ির চেয়ে পার্ক করা গাড়ি এখন বড় সমস্যা।"
         ],
         "bullets_en": [
-          "The state minister proposed that Morocco import pharmaceuticals, RMG, jute and ceramic products from Bangladesh.",
-          "The Moroccan ambassador proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors.",
-          "Both sides emphasized direct air connectivity and cooperation in the fertilizer sector."
+          "Registration of passenger cars across Germany was up 4.9% in the first 11 months of the year compared to last year.",
+          "Robin Kulpa, a transport expert at NGO Environmental Action Germany, said cities have more and bigger cars causing space problems.",
+          "Burkhard Jung, head of the Association of German Cities, stated that a parked car is a bigger problem than a moving one."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মরক্কোর রাষ্ট্রদূত লালা বুথাইনা এল কেরদৌদি এল কৌলালি ১৭ ডিসেম্বর পররাষ্ট্র মন্ত্রণালয়ে পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবিরের সাথে সৌজন্য সাক্ষাৎ করেন। প্রেস বিজ্ঞপ্তির তথ্য অনুযায়ী, এই বৈঠকে দুই দেশের দীর্ঘদিনের বন্ধুত্বপূর্ণ সম্পর্ক পুনর্ব্যক্ত করা হয় এবং মরক্কোর পক্ষ থেকে উচ্চ পর্যায়ের একটি ব্যবসায়িক প্রতিনিধি দলের বাংলাদেশ সফরের প্রস্তাবকে স্বাগত জানানো হয়।",
-        "details_en": "Moroccan Ambassador Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs on 17 December. According to a press release, the meeting reaffirmed longstanding friendly relations, and the proposed visit of a high-level Moroccan business delegation to Bangladesh was welcomed.",
-        "hook_bn": "বাংলাদেশ ও মরক্কোর বাণিজ্য আলোচনা",
+        "details_bn": "জার্মানি একটি গাড়িপ্রিয় দেশ হিসেবে পরিচিত এবং শহরগুলোতে বসবাসকারী মানুষের গাড়িগুলোর কারণে স্থান সংকট তীব্র হচ্ছে। একটি movilidad বা গতিশীলতা সমীক্ষা অনুসারে দেশটির প্রায় অর্ধেক গাড়ি একটি সাধারণ দিনে ব্যবহারই করা হয় না। বার্লিনভিত্তিক অলাভজনক সংস্থা জার্মান ট্রাফিক ক্লাবের পরিবহন মুখপাত্র মাইকেল মুলার-গোর্নার্ট এটিকে একটি দ্বন্দ্ব বলে উল্লেখ করেছেন যেখানে একদিকে গাড়ি বাড়ছে এবং অন্যদিকে মানুষ গাড়ি কম চালাচ্ছে।",
+        "details_en": "Germany is known as a car-loving nation where cars in cities are proving increasingly contentious due to space issues. A mobility study showed that nearly half the cars in Germany are not even used on a typical day. Michael Müller-Görnert of the German Traffic Club called it a contradiction that people have more cars but drive them less.",
+        "hook_bn": "পার্ক করা গাড়ি এখন বড় সমস্যা",
         "kicker_bn": null,
         "share_value": false,
-        "question_bn": null
+        "question_bn": "আপনার এলাকায় রাস্তার জায়গা দখল করে গাড়ি পার্কিং রোধে কী করা উচিত বলে আপনার মনে হয়?"
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-17T08:02:05.295363+00:00"
-      }
-    },
-    {
-      "story_id": "7366aad0-a3ba-5658-92c5-ad998ca3c978",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "governance_law",
-        "economy_business",
-        "tech_innovation",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Panchagarh",
-        "#Tentulia",
-        "#ColdWave",
-        "#Weather"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2020/12/18/photo_11.png",
-      "image_caption": null,
-      "published_at": "2026-12-17T06:20:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.7432,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/mild-cold-wave-sweeps-panchagarh-1635666",
-          "title": "Mild cold wave sweeps in Panchagarh",
-          "snippet": "Mild cold wave sweeps in Panchagarh"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
-          "title": "Asian stock markets climb amid renewed faith in AI boom",
-          "snippet": "Asian stock markets climb amid renewed faith in AI boom"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "পঞ্চগড়ে বইছে মৃদু শৈত্যপ্রবাহ",
-        "title_en": "Mild cold wave sweeps in Panchagarh",
-        "summary_bn": "তেঁতুলিয়ায় তাপমাত্রা সামান্য বৃদ্ধি পেয়ে আট ডিগ্রি সেলসিয়াসে পৌঁছানোর পর পঞ্চগড় জেলায় একটি মৃদু শৈত্যপ্রবাহ বইছে।",
-        "summary_en": "A mild cold wave is sweeping Panchagarh as the minimum temperature in Tentulia rose slightly to 8°C.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "governance_law",
-          "economy_business",
-          "tech_innovation",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-17T06:20:00+00:00",
-        "lead_bn": "তেঁতুলিয়ায় তাপমাত্রা সামান্য বৃদ্ধি পেয়ে আট ডিগ্রি সেলসিয়াসে পৌঁছানোর পর পঞ্চগড় জেলায় একটি মৃদু শৈত্যপ্রবাহ বইছে।",
-        "lead_en": "A mild cold wave is sweeping Panchagarh as the minimum temperature in Tentulia rose slightly to 8°C.",
-        "bullets_bn": [
-          "তেঁতুলিয়া আবহাওয়া পর্যবেক্ষণ কেন্দ্র ১৭ ডিসেম্বর সকাল নয়টায় তাপমাত্রা আট ডিগ্রি সেলসিয়াস রেকর্ড করেছে।",
-          "ঘন কুয়াশা এবং শীতল বাতাস অব্যাহত থাকায় তাপমাত্রার সামান্য বৃদ্ধি সত্ত্বেও কামড় বসানো ঠান্ডা অনুভূত হচ্ছে।",
-          "তেঁতুলিয়া আবহাওয়া পর্যবেক্ষণ কেন্দ্রের ভারপ্রাপ্ত কর্মকর্তা জিতেন্দ্রনাথ রায় জানিয়েছেন যে উত্তরাঞ্চলীয় বাতাস এবং রাতের তাপমাত্রা হ্রাস ঠান্ডার অনুভূতি বাড়িয়ে দিচ্ছে।"
-        ],
-        "bullets_en": [
-          "The Tentulia Weather Observation Centre recorded a minimum temperature of 8°C at 9:00am.",
-          "Despite the slight rise in temperature, the biting cold continued due to dense fog and chilly winds.",
-          "Acting Officer of the Tentulia Weather Observation Centre Jitendranath Roy said chilly winds and falling nighttime temperatures are intensifying the cold."
-        ],
-        "impact_bn": "ঘন কুয়াশা ও কামড় বসানো ঠান্ডার কারণে দৈনিক মজুরিভুক কর্মী ও বহিরাগত শ্রমিকেরা চরম দুর্ভোগে পড়েছেন এবং অনেকে খড় ও শুকনো পাতা দিয়ে আগুন পোহাচ্ছেন।",
-        "impact_en": "Daily wage earners and outdoor workers are worst affected by the biting cold, with many warming themselves around makeshift fires of straw and dry leaves.",
-        "details_bn": "১৬ ডিসেম্বর একই সময়ে তাপমাত্রা ছিল ৭ দশমিক দুই ডিগ্রি সেলসিয়াস এবং দিনের সর্বোচ্চ তাপমাত্রা রেকর্ড করা হয়েছিল ২২ দশমিক আট ডিগ্রি সেলসিয়াস। রাতে ঘন কুয়াশা পড়ে রাস্তাঘাটে স্বাভাবিক চলাচল ব্যাহত হয় এবং চালকেরা হেডলাইট জ্বালিয়ে চলাচল করতে বাধ্য হন।",
-        "details_en": "The temperature was 7.2°C at the same time on 16 December, and Wednesday's highest temperature was 22.8°C. Dense fog disrupted road movement, forcing drivers to use headlights.",
-        "hook_bn": "পঞ্চগড়ে বইছে মৃদু শৈত্যপ্রবাহ",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনাদের এলাকায় কি শীতের তীব্রতা বাড়ার সাথে কুয়াশা দেখা যাচ্ছে?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-17T08:02:05.295363+00:00"
+        "checked_at": "2026-12-17T09:01:53.768118+00:00"
       }
     }
   ]
