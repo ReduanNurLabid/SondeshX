@@ -1,230 +1,314 @@
 {
-  "updated_at": "2026-12-17T07:00:50.067302",
-  "total_stories": 3,
+  "updated_at": "2026-12-17T08:01:04.822242",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "c4e9d367-3e94-58b4-8bd5-5085974f7e27",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#TitasGas",
-        "#Petrobangla",
-        "#GasBill"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/08/895360934_1143569044883211_1541062614065089596_n.png",
-      "image_caption": null,
-      "published_at": "2026-12-17T06:30:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.4574,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/titas-gas-metered-billing-services-remain-suspended-28-hours-1635676",
-          "title": "Titas Gas metered billing services to remain suspended for 28 hours",
-          "snippet": "Titas Gas metered billing services to remain suspended for 28 hours"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/titas-gas-metered-billing-services-to-remain-suspended-for-28-hours",
-          "title": "Titas Gas metered billing services to remain suspended for 28 hours",
-          "snippet": "Titas Gas metered billing services to remain suspended for 28 hours"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/titas-gas-bill-not-paid-30-hours/",
-          "title": "আজ সন্ধ্যা থেকে ৩০ ঘণ্টা দেওয়া যাবে না তিতাসের গ্যাস বিল",
-          "snippet": "আজ সন্ধ্যা থেকে ৩০ ঘণ্টা দেওয়া যাবে না তিতাসের গ্যাস বিল"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "তিতাস গ্যাসের মিটারযুক্ত গ্রাহকদের বিল পরিশোধ সেবা স্থগিত",
-        "title_en": "Titas Gas metered billing payment services suspended",
-        "summary_bn": "সফটওয়্যার হালনাগাদের কারণে তিতাস গ্যাস ট্রান্সমিশন অ্যান্ড ডিস্ট্রিবিউশন কোম্পানি লিমিটেডের মিটারযুক্ত গ্রাহকদের বিল পরিশোধ সেবা স্থগিত রয়েছে।",
-        "summary_en": "Metered billing payment services for Titas Gas Transmission and Distribution Company Ltd customers remain suspended due to software upgrades.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-17T06:30:00+00:00",
-        "lead_bn": "সফটওয়্যার হালনাগাদের কারণে তিতাস গ্যাস ট্রান্সমিশন অ্যান্ড ডিস্ট্রিবিউশন কোম্পানি লিমিটেডের মিটারযুক্ত গ্রাহকদের বিল পরিশোধ সেবা স্থগিত রয়েছে।",
-        "lead_en": "Metered billing payment services for Titas Gas Transmission and Distribution Company Ltd customers remain suspended due to software upgrades.",
-        "bullets_bn": [
-          "সফটওয়্যার হালনাগাদের কাজ শুরুর কথা জানানো হয়েছে।",
-          "সব ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিসের মাধ্যমে বিল পরিশোধ বন্ধ রয়েছে।",
-          "অস্থায়ী অসুবিধার জন্য কোম্পানি দুঃখ প্রকাশ করেছে।"
-        ],
-        "bullets_en": [
-          "The upgrade of its metered billing software has begun.",
-          "Bill payments through all banking channels and mobile financial services are closed.",
-          "The company has expressed regret for the temporary inconvenience."
-        ],
-        "impact_bn": "গ্রাহকরা নির্দিষ্ট সময়ের জন্য ব্যাংকিং চ্যানেল ও মোবাইল ফাইন্যান্সিয়াল সার্ভিসের মাধ্যমে গ্যাস বিল পরিশোধ করতে পারছেন না।",
-        "impact_en": "Customers are unable to pay their gas bills through banking channels and mobile financial services for a specific period.",
-        "details_bn": "পেট্রোবাংলার অধীনস্থ কোম্পানি তিতাস গ্যাসের পক্ষ থেকে একটি নোটিশ জারি করা হয়েছে। সফটওয়্যার হালনাগাদ কাজের জন্য মিটারযুক্ত গ্রাহকদের সাময়িক এই অসুবিধার বিষয়ে কোম্পানিটি গ্রাহকদের নোট নিতে অনুরোধ করেছে।",
-        "details_en": "A notice was issued by Titas Gas, a subsidiary of Petrobangla. The company has requested customers to take note of this temporary disruption caused by the metered billing software upgrade.",
-        "hook_bn": "তিতাসের গ্যাস বিল পরিশোধ সেবা স্থগিত",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "ডিজিটাল মাধ্যমে বিল পরিশোধে সাময়িক বন্ধ থাকায় আপনার কি ধরনের সমস্যা হচ্ছে?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-17T07:02:04.847279+00:00"
-      }
-    },
-    {
-      "story_id": "895ea5af-ddc3-524d-a763-8ce38ef974ca",
+      "story_id": "790db34a-de40-5b0e-b930-39242dbdc0f6",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2Fenbdrr3u%2FHridoy.jpeg?rect=0%2C73%2C1448%2C760&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2Fwuli6cn4%2FUntitled-3.jpg?rect=0%2C75%2C1080%2C567&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-17T06:22:23+00:00",
+      "published_at": "2026-12-17T06:56:32+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4672,
+      "importance_score": 6.25,
+      "rank_score": 3.6692,
       "sources": [
         {
           "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/crime/mpzkkqdd3f",
-          "title": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার",
-          "snippet": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে নিষিদ্ধ ছাত্রলীগ কর্মী গ্রেপ্তার"
+          "url": "https://www.prothomalo.com/bangladesh/district/fajhzhaz9r",
+          "title": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭",
+          "snippet": "ভারত থেকে অবৈধভাবে বাংলাদেশে প্রবেশ, খাগড়াছড়িতে নারীশিশুসহ আটক ৭"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/505992",
+          "title": "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে নারী-শিশুসহ আটক ৭",
+          "snippet": "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে নারী-শিশুসহ আটক ৭"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকার তিনটি স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনায় ছাত্রলীগ কর্মী গ্রেপ্তার",
-        "title_en": "Chhatra League activist arrested for planning petrol bomb attacks on three Dhaka establishments",
-        "summary_bn": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে মো. হৃদয় ওরফে পাত্তি হৃদয়কে গ্রেপ্তার করেছে পুলিশ।",
-        "summary_en": "Police arrested Md Hridoy alias Patti Hridoy for planning petrol bomb attacks on three important establishments in Dhaka.",
+        "title_bn": "খাগড়াছড়িতে অবৈধভাবে ভারতে থেকে প্রবেশের অভিযোগে নারী ও শিশুসহ ৭ জন আটক।",
+        "title_en": "Seven people including women and children detained in Khagrachhari for illegal entry from India.",
+        "summary_bn": "ভারতের ত্রিপুরা থেকে বাংলাদেশে অবৈধভাবে প্রবেশের অভিযোগে রামগড় সীমান্ত এলাকা থেকে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ।",
+        "summary_en": "Border Guard Bangladesh detained seven people including women and children from the Ramgarh border area for illegally entering Bangladesh from Tripura, India.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-17T06:22:23+00:00",
-        "lead_bn": "ঢাকার তিনটি গুরুত্বপূর্ণ স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনার অভিযোগে মো. হৃদয় ওরফে পাত্তি হৃদয়কে গ্রেপ্তার করেছে পুলিশ।",
-        "lead_en": "Police arrested Md Hridoy alias Patti Hridoy for planning petrol bomb attacks on three important establishments in Dhaka.",
+        "published_at": "2026-12-17T06:56:32+00:00",
+        "lead_bn": "ভারতের ত্রিপুরা থেকে বাংলাদেশে অবৈধভাবে প্রবেশের অভিযোগে রামগড় সীমান্ত এলাকা থেকে নারী ও শিশুসহ সাতজনকে আটক করেছে বর্ডার গার্ড বাংলাদেশ।",
+        "lead_en": "Border Guard Bangladesh detained seven people including women and children from the Ramgarh border area for illegally entering Bangladesh from Tripura, India.",
         "bullets_bn": [
-          "পুলিশ জানায়, হৃদয় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের কর্মী।",
-          "ঢাকেশ্বরী মন্দির, পুলিশের লালবাগ বিভাগের উপকমিশনারের কার্যালয় ও লালবাগ থানায় হামলার পরিকল্পনা ছিল।",
-          "লালবাগ থানার শহীদনগর এলাকা থেকে হৃদয়কে গ্রেপ্তার করা হয়।"
+          "রামগড় সীমান্তের এস পিলারসংলগ্ন বরইবাগান এলাকা থেকে বর্ডার গার্ড বাংলাদেশ সদস্যরা তাদের আটক করেন।",
+          "আটক ব্যক্তিদের মধ্যে মিজান মণ্ডল, সুইটি মণ্ডল, জামিলা, সোহাগী এবং তাদের সন্তানরা রয়েছেন।",
+          "রামগড়ের ৪৩ বিজিবি ব্যাটালিয়নের সহকারী পরিচালক শামছুল হক আটকের বিষয়টি নিশ্চিত করেছেন।"
         ],
         "bullets_en": [
-          "Police stated that Hridoy is an activist of the banned organization Chhatra League.",
-          "The attack plans targeted Dhakeshwari Temple, the office of the Lalbagh division deputy commissioner of police, and Lalbagh Police Station.",
-          "Hridoy was arrested from the Shahidnagar area of Lalbagh police station."
+          "Border Guard Bangladesh members detained them from the Boroibagan area adjacent to the S pillar of the Ramgarh border.",
+          "The detainees include Mizan Mondal, Sweety Mondal, Jamila, Sohagi, and their children.",
+          "Shamsul Haque, assistant director of Ramgarh 43 BGB battalion, confirmed the detention."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গত ২৯ নভেম্বর লালবাগের ঢাকেশ্বরী রোড এলাকায় পুলিশের গাড়ি দেখে পালানোর সময় নুরের হাতে থাকা শপিংব্যাগ থেকে বোমাসদৃশ বস্তু ও চারটি তরল দাহ্য পদার্থভর্তি বোতল উদ্ধার হয়। সেদিন হৃদয় পালিয়ে গেলেও পরবর্তীতে শহীদনগর থেকে গ্রেপ্তার হন। নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনের লকডাউন ঘিরে এই নাশকতার পরিকল্পনা করা হয়েছিল। এ ঘটনায় লালবাগ থানায় সন্ত্রাসবিরোধী আইন ও বিস্ফোরক দ্রব্য আইনে মামলা হয়েছে।",
-        "details_en": "On November 29, while attempting to flee upon seeing a police car in Lalbagh's Dhakeshwari Road area, a bomb-like object and four bottles containing liquid flammable substances were recovered from Nur's shopping bag. Hridoy escaped that day but was later arrested from Shahidnagar. This sabotage was planned around the lockdown called by the banned Awami League and its affiliate organizations. A case has been filed under the Anti-Terrorism Act and Explosives Act at Lalbagh Police Station.",
-        "hook_bn": "তিন স্থাপনায় পেট্রলবোমা হামলার পরিকল্পনা",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "বিজিবি জানায়, জিজ্ঞাসাবাদে আটক ব্যক্তিরা সীমান্ত পেরিয়ে ভারত থেকে বাংলাদেশে প্রবেশের কথা স্বীকার করেছেন। জীবিকার সন্ধানে তাঁরা ভারতে গিয়েছিলেন এবং সেখানে ভারতীয় পুলিশ ও সীমান্তরক্ষী বাহিনীর নিপীড়নের শিকার হওয়ার পর বাধ্য হয়ে দেশে ফিরে আসেন বলে জানান। রামগড়ের ৪৩ বিজিবি ব্যাটালিয়নের সহকারী পরিচালক শামছুল হক জানান, আটক ব্যক্তিদের রামগড় থানার পুলিশের কাছে হস্তান্তর করা হয়েছে এবং পুলিশ পরবর্তী আইনগত ব্যবস্থা নেবে।",
+        "details_en": "BGB stated that the detainees admitted during interrogation to entering Bangladesh from India across the border. They stated they went to India in search of livelihoods, faced oppression from Indian police and border guards, and were forced to return home. Shamsul Haque, assistant director of Ramgarh 43 BGB battalion, stated that the detainees have been handed over to Ramgarh police station for legal action.",
+        "hook_bn": "রামগড় সীমান্তে নারী ও শিশুসহ ৭ জন আটক",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-17T08:02:05.295363+00:00"
+      }
+    },
+    {
+      "story_id": "f6cdf34a-4898-5f5d-bc45-f9ca3cbb2c2a",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Shariatpur",
+        "#Naria",
+        "#BangladeshPolice"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/17/shariatpur_explosion.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-17T07:10:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4256,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/4-injured-shariatpur-explosion-doctor-suspects-exposure-chemicals-1635736",
+          "title": "4 injured in Shariatpur explosion, doctor suspects exposure to chemicals",
+          "snippet": "4 injured in Shariatpur explosion, doctor suspects exposure to chemicals"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শরীয়তপুরের নড়িয়ায় বিস্ফোরণে চারজন আহত",
+        "title_en": "Four injured in Shariatpur explosion",
+        "summary_bn": "শরীয়তপুরের নড়িয়া উপজেলার ভোজেশ্বর বাজারে একটি বিস্ফোরণে চারজন ব্যক্তি আহত হয়েছেন।",
+        "summary_en": "Four men sustained burn injuries in an explosion at Bhojeshwar Bazar in Shariatpur's Naria upazila.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-17T07:10:00+00:00",
+        "lead_bn": "শরীয়তপুরের নড়িয়া উপজেলার ভোজেশ্বর বাজারে একটি বিস্ফোরণে চারজন ব্যক্তি আহত হয়েছেন।",
+        "lead_en": "Four men sustained burn injuries in an explosion at Bhojeshwar Bazar in Shariatpur's Naria upazila.",
+        "bullets_bn": [
+          "বিস্ফোরণটি ঘটে ১৬ ডিসেম্বর রাতে ভোজেশ্বর বাজারে নড়িয়া উপজেলা বিএনপির যুগ্ম সাধারণ সম্পাদক রাসেল হাওলাদারের বাড়ির কাছে।",
+          "চিকিৎসক আহতদের শরীরে রাসায়নিক ও বিস্ফোরক পদার্থের গন্ধ পাওয়ার কথা জানিয়েছেন।",
+          "পুলিশ ও হাসপাতাল চিকিৎসকের প্রাথমিক বক্তব্যে বিস্ফোরণের প্রকৃতির বিষয়ে ভিন্নতা রয়েছে।"
+        ],
+        "bullets_en": [
+          "The blast occurred on 16 December night near the house of Rasel Howladar, joint general secretary of Naria upazila BNP.",
+          "A doctor reported an odour of chemicals and explosive substances on the bodies of the injured men.",
+          "Police and the hospital physician offered differing preliminary accounts regarding the nature of the explosion."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "শরীয়তপুরের নড়িয়ায় বিস্ফোরণে আহত চার",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-17T07:02:04.847279+00:00"
+        "checked_at": "2026-12-17T08:02:05.295363+00:00"
       }
     },
     {
-      "story_id": "370c75f1-6ad7-577c-9a29-3666f8050e60",
+      "story_id": "a70e4798-b250-5fc8-b430-2893866af6f0",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
         "economy_business",
-        "governance_law"
+        "society_education"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#UnitedNations",
-        "#SecurityCouncil",
-        "#AntonioGuterres"
+        "#Bangladesh",
+        "#Morocco",
+        "#Trade",
+        "#ForeignRelations"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2020/02/05/antonio_guterres.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/17/957929096_1736894844695709_8550331268963149209_n.jpg",
       "image_caption": null,
-      "published_at": "2026-12-17T06:25:00+00:00",
+      "published_at": "2026-12-17T06:50:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.75,
-      "rank_score": 4.3992,
+      "importance_score": 5.25,
+      "rank_score": 2.5727,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/security-council-continues-be-deadlocked-over-next-un-chief-1635681",
-          "title": "Security Council continues to be deadlocked over next UN chief",
-          "snippet": "Security Council continues to be deadlocked over next UN chief"
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-morocco-discuss-boosting-bilateral-trade-and-connectivity-1635701",
+          "title": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity",
+          "snippet": "Bangladesh, Morocco discuss boosting bilateral trade and connectivity"
         },
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/deadlock-over-election-new-un-secretary-general-persists/",
-          "title": "জাতিসংঘের নতুন মহাসচিব নির্বাচন নিয়ে কাটছে না অচলাবস্থা",
-          "snippet": "জাতিসংঘের নতুন মহাসচিব নির্বাচন নিয়ে কাটছে না অচলাবস্থা"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191123",
+          "title": "বাংলাদেশের ওষুধ, তৈরি পোশাক ও পাটজাত পণ্য আমদানিতে আগ্রহী মরক্কো",
+          "snippet": "বাংলাদেশের ওষুধ, তৈরি পোশাক ও পাটজাত পণ্য আমদানিতে আগ্রহী মরক্কো"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জাতিসংঘের নতুন মহাসচিব নির্বাচন নিয়ে নিরাপত্তা পরিষদের অচলাবস্থা অব্যাহত রয়েছে।",
-        "title_en": "Security Council continues to be deadlocked over next UN chief.",
-        "summary_bn": "জাতিসংঘের বর্তমান মহাসচিব আন্তোনিও গুতেরেসের মেয়াদ শেষ হতে দুই সপ্তাহ বাকি থাকলেও নিরাপত্তা পরিষদ নতুন মহাসচিব নির্বাচনে ব্যর্থ হয়েছে।",
-        "summary_en": "The United Nations Security Council has once again failed to agree on a successor to Secretary-General Antonio Guterres.",
+        "title_bn": "বাংলাদেশ ও মরক্কো দ্বিপক্ষীয় বাণিজ্য ও সংযোগ বাড়ানোর বিষয়ে আলোচনা করেছে।",
+        "title_en": "Bangladesh and Morocco discussed boosting bilateral trade and connectivity.",
+        "summary_bn": "ঢাকা সফররত মরক্কোর রাষ্ট্রদূত ও বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী বাণিজ্য, কৃষি ও শিক্ষা খাতে সহযোগিতা বাড়ানোর বিষয়ে আলোচনা করেছেন।",
+        "summary_en": "The visiting Moroccan ambassador and Bangladesh state minister for foreign affairs discussed boosting cooperation in trade, agriculture and education.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
           "economy_business",
-          "governance_law"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-17T06:25:00+00:00",
-        "lead_bn": "জাতিসংঘের বর্তমান মহাসচিব আন্তোনিও গুতেরেসের মেয়াদ শেষ হতে দুই সপ্তাহ বাকি থাকলেও নিরাপত্তা পরিষদ নতুন মহাসচিব নির্বাচনে ব্যর্থ হয়েছে।",
-        "lead_en": "The United Nations Security Council has once again failed to agree on a successor to Secretary-General Antonio Guterres.",
+        "published_at": "2026-12-17T06:50:00+00:00",
+        "lead_bn": "ঢাকা সফররত মরক্কোর রাষ্ট্রদূত ও বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী বাণিজ্য, কৃষি ও শিক্ষা খাতে সহযোগিতা বাড়ানোর বিষয়ে আলোচনা করেছেন।",
+        "lead_en": "The visiting Moroccan ambassador and Bangladesh state minister for foreign affairs discussed boosting cooperation in trade, agriculture and education.",
         "bullets_bn": [
-          "অনানুষ্ঠানিক ১১তম দফার ভোটে ১৫ সদস্যের পরিষদের প্রধান শক্তিগুলো বিভক্ত রয়েছে।",
-          "ভোটের ফলাফলে দেখা গেছে সাত প্রার্থীর কেউই পাঁচ স্থায়ী সদস্যের সমর্থন পায়নি।",
-          "বিশ্ব সংস্থাকে নেতৃত্বশূন্যতা এড়াতে ৩১ ডিসেম্বরের মধ্যে সিদ্ধান্ত নিতে হবে।"
+          "প্রতিমন্ত্রী মরক্কোকে বাংলাদেশ থেকে ওষুধ, তৈরি পোশাক, পাট ও সিরামিক পণ্য আমদানির প্রস্তাব দিয়েছেন।",
+          "মরক্কোর রাষ্ট্রদূত দুই দেশের মধ্যে ওষুধ, বস্ত্র ও সামুদ্রিক খাতে যৌথ উদ্যোগের প্রস্তাব দিয়েছেন।",
+          "উভয় পক্ষ সরাসরি আকাশ যোগাযোগ স্থাপন এবং সার খাতে সহযোগিতার ওপর গুরুত্ব দিয়েছে।"
         ],
         "bullets_en": [
-          "An 11th round of informal voting showed that major powers among the 15-member Council remained divided.",
-          "None of the seven candidates in the running has secured backing from the five permanent members.",
-          "The world body has until 31 December to make a decision and avoid a leadership vacuum."
+          "The state minister proposed that Morocco import pharmaceuticals, RMG, jute and ceramic products from Bangladesh.",
+          "The Moroccan ambassador proposed joint ventures between the two countries in the pharmaceutical, textile and maritime sectors.",
+          "Both sides emphasized direct air connectivity and cooperation in the fertilizer sector."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রতিবেদনে বলা হয়েছে, ভোটটি গোপনীয়ভাবে অনুষ্ঠিত হয় এবং ফলাফল নভেম্বর মাসের ভোটের মতোই ছিল। সংযুক্ত আরব আমিরাতের কূটনীতিক লানা নুসাইবা ও কোস্টারিকার রেবেকা গ্রিনস্পান ভেটো ক্ষমতাধর দেশের কাছ থেকে ভোট পেয়েছেন। রেবেকা গ্রিনস্পান ১০টি উৎসাহসূচক ভোট নিয়ে শীর্ষ প্রার্থী হিসেবে আছেন।",
-        "details_en": "The straw poll is conducted in secret, making it impossible to determine individual votes. Reuters cited sources saying results were similar to November, with Lana Nusseibeh receiving one vote against and Rebeca Grynspan receiving two. Grynspan remained the leading candidate with 10 encourage votes.",
-        "hook_bn": "জাতিসংঘের নতুন মহাসচিব নির্বাচন নিয়ে অচলাবস্থা",
-        "kicker_bn": "জাতিসংঘ",
+        "details_bn": "মরক্কোর রাষ্ট্রদূত লালা বুথাইনা এল কেরদৌদি এল কৌলালি ১৭ ডিসেম্বর পররাষ্ট্র মন্ত্রণালয়ে পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবিরের সাথে সৌজন্য সাক্ষাৎ করেন। প্রেস বিজ্ঞপ্তির তথ্য অনুযায়ী, এই বৈঠকে দুই দেশের দীর্ঘদিনের বন্ধুত্বপূর্ণ সম্পর্ক পুনর্ব্যক্ত করা হয় এবং মরক্কোর পক্ষ থেকে উচ্চ পর্যায়ের একটি ব্যবসায়িক প্রতিনিধি দলের বাংলাদেশ সফরের প্রস্তাবকে স্বাগত জানানো হয়।",
+        "details_en": "Moroccan Ambassador Lalla Bouthaina El Kerdoudi El Koulali paid a courtesy call on State Minister for Foreign Affairs Humaiun Kobir at the Ministry of Foreign Affairs on 17 December. According to a press release, the meeting reaffirmed longstanding friendly relations, and the proposed visit of a high-level Moroccan business delegation to Bangladesh was welcomed.",
+        "hook_bn": "বাংলাদেশ ও মরক্কোর বাণিজ্য আলোচনা",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 3.0,
+      "trending": false,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-17T07:02:04.847279+00:00"
+        "checked_at": "2026-12-17T08:02:05.295363+00:00"
+      }
+    },
+    {
+      "story_id": "7366aad0-a3ba-5658-92c5-ad998ca3c978",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "governance_law",
+        "economy_business",
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Panchagarh",
+        "#Tentulia",
+        "#ColdWave",
+        "#Weather"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2020/12/18/photo_11.png",
+      "image_caption": null,
+      "published_at": "2026-12-17T06:20:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.7432,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/mild-cold-wave-sweeps-panchagarh-1635666",
+          "title": "Mild cold wave sweeps in Panchagarh",
+          "snippet": "Mild cold wave sweeps in Panchagarh"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+          "title": "Asian stock markets climb amid renewed faith in AI boom",
+          "snippet": "Asian stock markets climb amid renewed faith in AI boom"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পঞ্চগড়ে বইছে মৃদু শৈত্যপ্রবাহ",
+        "title_en": "Mild cold wave sweeps in Panchagarh",
+        "summary_bn": "তেঁতুলিয়ায় তাপমাত্রা সামান্য বৃদ্ধি পেয়ে আট ডিগ্রি সেলসিয়াসে পৌঁছানোর পর পঞ্চগড় জেলায় একটি মৃদু শৈত্যপ্রবাহ বইছে।",
+        "summary_en": "A mild cold wave is sweeping Panchagarh as the minimum temperature in Tentulia rose slightly to 8°C.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "governance_law",
+          "economy_business",
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-17T06:20:00+00:00",
+        "lead_bn": "তেঁতুলিয়ায় তাপমাত্রা সামান্য বৃদ্ধি পেয়ে আট ডিগ্রি সেলসিয়াসে পৌঁছানোর পর পঞ্চগড় জেলায় একটি মৃদু শৈত্যপ্রবাহ বইছে।",
+        "lead_en": "A mild cold wave is sweeping Panchagarh as the minimum temperature in Tentulia rose slightly to 8°C.",
+        "bullets_bn": [
+          "তেঁতুলিয়া আবহাওয়া পর্যবেক্ষণ কেন্দ্র ১৭ ডিসেম্বর সকাল নয়টায় তাপমাত্রা আট ডিগ্রি সেলসিয়াস রেকর্ড করেছে।",
+          "ঘন কুয়াশা এবং শীতল বাতাস অব্যাহত থাকায় তাপমাত্রার সামান্য বৃদ্ধি সত্ত্বেও কামড় বসানো ঠান্ডা অনুভূত হচ্ছে।",
+          "তেঁতুলিয়া আবহাওয়া পর্যবেক্ষণ কেন্দ্রের ভারপ্রাপ্ত কর্মকর্তা জিতেন্দ্রনাথ রায় জানিয়েছেন যে উত্তরাঞ্চলীয় বাতাস এবং রাতের তাপমাত্রা হ্রাস ঠান্ডার অনুভূতি বাড়িয়ে দিচ্ছে।"
+        ],
+        "bullets_en": [
+          "The Tentulia Weather Observation Centre recorded a minimum temperature of 8°C at 9:00am.",
+          "Despite the slight rise in temperature, the biting cold continued due to dense fog and chilly winds.",
+          "Acting Officer of the Tentulia Weather Observation Centre Jitendranath Roy said chilly winds and falling nighttime temperatures are intensifying the cold."
+        ],
+        "impact_bn": "ঘন কুয়াশা ও কামড় বসানো ঠান্ডার কারণে দৈনিক মজুরিভুক কর্মী ও বহিরাগত শ্রমিকেরা চরম দুর্ভোগে পড়েছেন এবং অনেকে খড় ও শুকনো পাতা দিয়ে আগুন পোহাচ্ছেন।",
+        "impact_en": "Daily wage earners and outdoor workers are worst affected by the biting cold, with many warming themselves around makeshift fires of straw and dry leaves.",
+        "details_bn": "১৬ ডিসেম্বর একই সময়ে তাপমাত্রা ছিল ৭ দশমিক দুই ডিগ্রি সেলসিয়াস এবং দিনের সর্বোচ্চ তাপমাত্রা রেকর্ড করা হয়েছিল ২২ দশমিক আট ডিগ্রি সেলসিয়াস। রাতে ঘন কুয়াশা পড়ে রাস্তাঘাটে স্বাভাবিক চলাচল ব্যাহত হয় এবং চালকেরা হেডলাইট জ্বালিয়ে চলাচল করতে বাধ্য হন।",
+        "details_en": "The temperature was 7.2°C at the same time on 16 December, and Wednesday's highest temperature was 22.8°C. Dense fog disrupted road movement, forcing drivers to use headlights.",
+        "hook_bn": "পঞ্চগড়ে বইছে মৃদু শৈত্যপ্রবাহ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "আপনাদের এলাকায় কি শীতের তীব্রতা বাড়ার সাথে কুয়াশা দেখা যাচ্ছে?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-17T08:02:05.295363+00:00"
       }
     }
   ]
