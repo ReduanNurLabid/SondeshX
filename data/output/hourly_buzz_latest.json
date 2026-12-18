@@ -1,144 +1,212 @@
 {
-  "updated_at": "2026-12-18T12:00:49.113822",
-  "total_stories": 4,
+  "updated_at": "2026-12-18T13:00:56.181200",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "ebd42db5-d1d4-5e30-b289-9719be6ad111",
+      "story_id": "059c9398-7f14-544f-881f-c2e20430f37f",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#ProbashiCard",
+        "#MahdiAmin",
+        "#MirzaFakhrulIslamAlamgir",
+        "#InternationalMigrantsDay"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/18/screenshot_2026-12-18_161639.png",
+      "image_caption": null,
+      "published_at": "2026-12-18T10:10:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 5.4122,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/govt-launch-probashi-card-over-1cr-expatriates-mahdi-1636601",
+          "title": "Govt to launch 'Probashi Card' for over 1cr expatriates: Mahdi",
+          "snippet": "Govt to launch 'Probashi Card' for over 1cr expatriates: Mahdi"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "১ কোটির বেশি প্রবাসীর জন্য প্রোবাসী কার্ড চালু করছে সরকার",
+        "title_en": "Govt to launch Probashi Card for over 1cr expatriates",
+        "summary_bn": "প্রধানমন্ত্রী প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান বিষয়ক উপদেষ্টা মাহদি আমিন ১৮ ডিসেম্বর জানান যে সরকার ১ কোটির বেশি প্রবাসীর জন্য প্রোবাসী কার্ড স্কিম চালু করতে যাচ্ছে।",
+        "summary_en": "Prime Minister's Adviser Mahdi Amin said on 18 December that the government is going to introduce a Probashi Card scheme for over 1 crore expatriates.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-18T10:10:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান বিষয়ক উপদেষ্টা মাহদি আমিন ১৮ ডিসেম্বর জানান যে সরকার ১ কোটির বেশি প্রবাসীর জন্য প্রোবাসী কার্ড স্কিম চালু করতে যাচ্ছে।",
+        "lead_en": "Prime Minister's Adviser Mahdi Amin said on 18 December that the government is going to introduce a Probashi Card scheme for over 1 crore expatriates.",
+        "bullets_bn": [
+          "মাহদি আমিন ওসমানী স্মৃতি মিলনায়তনে আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস ২০২৬ উপলক্ষে আয়োজিত এক অনুষ্ঠানে এই ঘোষণা দেন।",
+          "রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর অনুষ্ঠানে প্রধান অতিথি হিসেবে উপস্থিত ছিলেন।",
+          "রাষ্ট্রপতি দেশের অর্থনীতিতে অবদানের জন্য ৮৭ জন প্রবাসীর হাতে সিআইপি পুরস্কার এবং সর্বোচ্চ রেমিট্যান্স সংগ্রহকারী ১০টি ব্যাংককে ক্রেস্ট তুলে দেন।"
+        ],
+        "bullets_en": [
+          "Mahdi Amin made the announcement at a programme at the Osmani Memorial Auditorium marking International Migrants Day and National Expatriates' Day 2026.",
+          "President Mirza Fakhrul Islam Alamgir attended the programme as the chief guest.",
+          "The President handed over CIP awards to 87 expatriates and crests to 10 remittance-collecting banks at the event."
+        ],
+        "impact_bn": "এই কার্ডের মাধ্যমে সরকার আইনি চ্যানেলে রেমিট্যান্স প্রবাহ শক্তিশালী করতে এবং স্বাস্থ্যসেবা, শিক্ষা ও আইনি সহায়তাসহ বিভিন্ন ক্ষেত্রে পরিবারগুলোর জন্য সহায়তা বাড়াতে চায়।",
+        "impact_en": "With the card, the government aimed to strengthen remittance flow through legal channels and expand support for families in healthcare, education, and legal assistance.",
+        "details_bn": "প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়ের আয়োজিত অনুষ্ঠানে প্রধানমন্ত্রী কার্যালয়ের মুখপাত্র মাহদি আমিন বলেন যে এই উদ্যোগটি প্রধানমন্ত্রী তারেক রহমানের প্রবাসী-বান্ধব সরকার গঠনের প্রতিশ্রুতির সাথে সামঞ্জস্যপূর্ণ।",
+        "details_en": "Speaking at the event organised by the Ministry of Expatriates' Welfare and Overseas Employment, Mahdi Amin said the initiative aligned with Prime Minister Tarique Rahman's commitment to an expatriate-friendly government.",
+        "hook_bn": "১ কোটি প্রবাসীর জন্য আসছে প্রোবাসী কার্ড",
+        "kicker_bn": "নতুন উদ্যোগ",
+        "share_value": true,
+        "question_bn": "প্রোবাসী কার্ড চালুর এই উদ্যোগে প্রবাসীদের পরিবারগুলো কীভাবে উপকৃত হতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-18T13:05:49.397530+00:00"
+      }
+    },
+    {
+      "story_id": "badc43b2-3064-5fb3-92f3-41f1a30a8615",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#ShipbreakingWorkers",
+        "#MinimumWage",
+        "#HighwayBlockade",
+        "#Chattogram"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/18/shipbreaking_workers.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-18T12:45:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.8105,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/transport/shipbreaking-workers-threaten-dhaka-ctg-highway-blockade-12-jan-over-delayed",
+          "title": "Shipbreaking workers threaten Dhaka-Ctg highway blockade on 12 Jan over delayed wage gazette",
+          "snippet": "Shipbreaking workers threaten Dhaka-Ctg highway blockade on 12 Jan over delayed wage gazette"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মজুরি গেজেটের দাবিতে ১২ জানুয়ারি ঢাকা-চট্টগ্রাম মহাসড়ক অবরোধের হুমকি শ্রমিকদের",
+        "title_en": "Shipbreaking workers threaten Dhaka-Chattogram highway blockade on 12 January over wages",
+        "summary_bn": "চূড়ান্ত মজুরি গেজেট প্রকাশের দাবিতে ১২ জানুয়ারি ঢাকা-চট্টগ্রাম মহাসড়ক অবরোধের হুমকি দিয়েছেন চট্টগ্রামের জাহাজভাঙা শ্রমিকেরা।",
+        "summary_en": "Shipbreaking workers in Chattogram have threatened to block the Dhaka-Chattogram highway on 12 January if the government fails to publish the final wage gazette.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-18T12:45:00+00:00",
+        "lead_bn": "চূড়ান্ত মজুরি গেজেট প্রকাশের দাবিতে ১২ জানুয়ারি ঢাকা-চট্টগ্রাম মহাসড়ক অবরোধের হুমকি দিয়েছেন চট্টগ্রামের জাহাজভাঙা শ্রমিকেরা।",
+        "lead_en": "Shipbreaking workers in Chattogram have threatened to block the Dhaka-Chattogram highway on 12 January if the government fails to publish the final wage gazette.",
+        "bullets_bn": [
+          "সীতাকুণ্ডের বার আউলিয়ায় জাহাজভাঙা শ্রমিক ট্রেড ইউনিয়ন ফোরাম আয়োজিত এক সমাবেশ থেকে এই কর্মসূচির ঘোষণা দেওয়া হয়।",
+          "শ্রমিকেরা আগামী ৭ জানুয়ারির মধ্যে তাঁদের ন্যূনতম মাসিক মজুরি ২২,০০০ টাকা নির্ধারণ করে চূড়ান্ত গেজেট প্রকাশের দাবি জানিয়েছেন।",
+          "এক গবেষণায় দেখা গেছে ৮১.৯% শ্রমিক বর্তমান মজুরি অপর্যাপ্ত মনে করেন, যেখানে শ্রমিক প্রতিনিধি ৩৬,০০০ টাকা মজুরির প্রস্তাব করেছিলেন।"
+        ],
+        "bullets_en": [
+          "The announcement was made at a rally organized by the Shipbreaking Workers Trade Union Forum at Bar Aulia in Sitakunda.",
+          "Workers demand the final gazette fixing their minimum monthly wage at 22,000 taka be published by 7 January 2027.",
+          "A study showed 81.9% of workers believe current wages are insufficient, while their representative proposed a minimum wage of 36,000 taka."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "২২,০০০ টাকা ন্যূনতম মাসিক মজুরির প্রস্তাব করে ৭ জানুয়ারি ২০২৬ তারিখে খসড়া গেজেট প্রকাশ করা হয়েছিল। কিন্তু প্রায় ১১ মাস পার হলেও সরকার চূড়ান্ত প্রজ্ঞাপন জারি করেনি বলে জানান শ্রমিক নেতারা। চট্টগ্রাম বিশ্ববিদ্যালয়ের অধ্যাপক ড. জামাল উদ্দিনের নেতৃত্বে পরিচালিত এক গবেষণার তথ্য উল্লেখ করে তাঁরা জানান, ৮১.৯% শ্রমিক বর্তমান মজুরিকে পরিবার চালানোর জন্য অপর্যাপ্ত মনে করেন। ন্যূনতম মজুরি বোর্ডের শ্রমিক প্রতিনিধি মোহাম্মদ আলী চার সদস্যের পরিবারের খরচ বিবেচনা করে ৩৬,০০০ টাকা মজুরির প্রস্তাব করেছিলেন।",
+        "details_en": "The draft gazette proposing a minimum monthly wage of 22,000 taka was published on 7 January 2026. However, workers' leaders stated that nearly 11 months later, the government has yet to issue the final notification. Citing a study led by Chittagong University Professor Dr Jamal Uddin, representatives noted most workers cannot support families on current pay. Minimum Wage Board worker representative Mohammad Ali had proposed 36,000 taka based on living expenses for a family of four.",
+        "hook_bn": "১২ জানুয়ারি ঢাকা-চট্টগ্রাম মহাসড়ক অবরোধের হুমকি",
+        "kicker_bn": "অবরোধের হুমকি",
+        "share_value": true,
+        "question_bn": "জাহাজভাঙা শ্রমিকদের ন্যূনতম মজুরি কত নির্ধারণ করা উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-18T13:05:49.397530+00:00"
+      }
+    },
+    {
+      "story_id": "2ff549a6-a3cf-5ac1-bd36-22e9ac9c5d0a",
       "primary_category": "sports_fitness",
       "interest_categories": [
-        "sports_fitness"
+        "sports_fitness",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Sports",
         "#BangladeshCricket"
       ],
-      "image_url": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c3RhZGl1bSUyMGZvb3RiYWxsJTIwY3JpY2tldCUyMHNwb3J0cyUyMG1hdGNofGVufDF8MHx8fDE3OTc1OTUzMDB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Fybaaju6d%2FNahid-Rana-during-before-start-1st-odi-match-1.jpg?rect=0%2C0%2C6720%2C3528&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-18T11:51:27+00:00",
+      "published_at": "2026-12-18T11:36:25+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.25,
-      "rank_score": 3.8689,
+      "rank_score": 3.5899,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/sports/football/1191498",
-          "title": "ব্রাদার্সের জালে বসুন্ধরা কিংসের ৮ গোল",
-          "snippet": "ব্রাদার্সের জালে বসুন্ধরা কিংসের ৮ গোল"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/pwai2sl4r7",
+          "title": "ফিটনেস টেস্টে পাস নাহিদ রানা, এখন ফেরার পথ কী",
+          "snippet": "ফিটনেস টেস্টে পাস নাহিদ রানা, এখন ফেরার পথ কী"
         },
         {
           "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/sports/506237",
-          "title": "ব্রাদার্সকে ৮ গোল দিয়ে কিংস শীর্ষে",
-          "snippet": "ব্রাদার্সকে ৮ গোল দিয়ে কিংস শীর্ষে"
+          "url": "https://www.dhakapost.com/sports/506253",
+          "title": "জাতীয় সম্পদ নাহিদ রানাকে যত্নের সঙ্গে সামলাতে বললেন সুজন",
+          "snippet": "জাতীয় সম্পদ নাহিদ রানাকে যত্নের সঙ্গে সামলাতে বললেন সুজন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বসুন্ধরা কিংস ব্রাদার্স ইউনিয়নকে হারিয়ে পয়েন্ট টেবিলের শীর্ষে উঠেছে",
-        "title_en": "Bashundhara Kings defeat Brothers Union to move to top of table",
-        "summary_bn": "বাংলাদেশ ফুটবল লিগে বর্তমান চ্যাম্পিয়ন বসুন্ধরা কিংস ব্রাদার্স ইউনিয়নকে ৮-১ গোলে বিধ্বস্ত করে পয়েন্ট টেবিলের শীর্ষে উঠেছে।",
-        "summary_en": "Current champions Bashundhara Kings defeated Brothers Union 8-1 to rise to the top of the point table in the Bangladesh Football League.",
+        "title_bn": "ফিটনেস পরীক্ষায় পাস করে প্রতিযোগিতামূলক ক্রিকেটে ফেরার ছাড়পত্র পেলেন নাহিদ রানা।",
+        "title_en": "Nahid Rana passes fitness test and gets clearance to return to competitive cricket.",
+        "summary_bn": "জিম্বাবুয়েতে চোট পাওয়ার পর দীর্ঘ প্রতীক্ষার অবসান ঘটিয়ে মিরপুরে ফিটনেস পরীক্ষায় পাস করেছেন পেসার নাহিদ রানা।",
+        "summary_en": "Ending a long wait after sustaining an injury in Zimbabwe, pace bowler Nahid Rana passed a fitness test in Mirpur.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness"
+          "sports_fitness",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-18T11:51:27+00:00",
-        "lead_bn": "বাংলাদেশ ফুটবল লিগে বর্তমান চ্যাম্পিয়ন বসুন্ধরা কিংস ব্রাদার্স ইউনিয়নকে ৮-১ গোলে বিধ্বস্ত করে পয়েন্ট টেবিলের শীর্ষে উঠেছে।",
-        "lead_en": "Current champions Bashundhara Kings defeated Brothers Union 8-1 to rise to the top of the point table in the Bangladesh Football League.",
+        "published_at": "2026-12-18T11:36:25+00:00",
+        "lead_bn": "জিম্বাবুয়েতে চোট পাওয়ার পর দীর্ঘ প্রতীক্ষার অবসান ঘটিয়ে মিরপুরে ফিটনেস পরীক্ষায় পাস করেছেন পেসার নাহিদ রানা।",
+        "lead_en": "Ending a long wait after sustaining an injury in Zimbabwe, pace bowler Nahid Rana passed a fitness test in Mirpur.",
         "bullets_bn": [
-          "খেলাটি মানিকগঞ্জ স্টেডিয়ামে অনুষ্ঠিত হয়।",
-          "বর্তমান চ্যাম্পিয়ন বসুন্ধরা কিংস ম্যাচে ৮ গোল করে।",
-          "ব্রাদার্স ইউনিয়ন ম্যাচে ১ গোল করে।"
+          "মিরপুরে ফিটনেস পরীক্ষায় পাস করার ফলে প্রতিযোগিতামূলক ক্রিকেটে ফেরার ছাড়পত্র পেয়েছেন নাহিদ রানা।",
+          "সুজন জানিয়েছেন যে জাতীয় সম্পদ নাহিদ রানাকে যত্নের সঙ্গে সামলাতে হবে।",
+          "পরিকল্পনা অনুযায়ী ২২ ডিসেম্বর থেকে ডি থ্রি ট্রফিতে এইচ ব্লু স্টার্সের হয়ে খেলবেন নাহিদ।"
         ],
         "bullets_en": [
-          "The match was held at Manikganj Stadium.",
-          "Current champions Bashundhara Kings scored 8 goals in the match.",
-          "Brothers Union scored 1 goal in the match."
+          "Nahid Rana received clearance to return to competitive cricket after passing the fitness test in Mirpur.",
+          "Sujan stated that national asset Nahid Rana needs to be handled with care.",
+          "According to the plan, Nahid will play for H Blue Stars in the D Three Trophy starting from December 22."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "মানিকগঞ্জ স্টেডিয়ামে ব্রাদার্সের জালে কিংসের ৮ গোল",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-18T12:02:35.037017+00:00"
-      }
-    },
-    {
-      "story_id": "e3c8bced-4484-5fe6-b286-0cbda122c2fe",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Khulna",
-        "#BangladeshBetar",
-        "#Dumuria"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/07/15/khulna_map.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-18T11:10:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7175,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/1-killed-8-injured-bus-overturns-khulna-school-field-1636636",
-          "title": "1 killed, 8 injured as bus overturns into Khulna school field",
-          "snippet": "1 killed, 8 injured as bus overturns into Khulna school field"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/506233",
-          "title": "খুলনায় বাস উল্টে বেতারশিল্পী নিহত, আহত ৮",
-          "snippet": "খুলনায় বাস উল্টে বেতারশিল্পী নিহত, আহত ৮"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "খুলনায় বাস উল্টে বেতারশিল্পী নিহত এবং আটজন আহত",
-        "title_en": "Bus overturns in Khulna, killing radio artist and injuring eight",
-        "summary_bn": "খুলনার ডুমুরিয়ায় বাস উল্টে একটি বিদ্যালয়ের মাঠে পড়ে বাংলাদেশ বেতারের এক শিল্পী নিহত এবং আটজন আহত হয়েছেন।",
-        "summary_en": "A bus overturned into a school field in Dumuria upazila of Khulna, killing a Bangladesh Betar artist and injuring eight people.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-18T11:10:00+00:00",
-        "lead_bn": "খুলনার ডুমুরিয়ায় বাস উল্টে একটি বিদ্যালয়ের মাঠে পড়ে বাংলাদেশ বেতারের এক শিল্পী নিহত এবং আটজন আহত হয়েছেন।",
-        "lead_en": "A bus overturned into a school field in Dumuria upazila of Khulna, killing a Bangladesh Betar artist and injuring eight people.",
-        "bullets_bn": [
-          "নিহত সুদীপ কুন্তু বেতার কেন্দ্রের একজন উপস্থাপক ও আবৃত্তি শিল্পী ছিলেন।",
-          "দুর্ঘটনায় আহত চারজনের নাম অজয় কর্মকার, অমল কৃষ্ণ বিশ্বাস, তাপস দাস এবং সুমি।",
-          "খর্নিয়া হাইওয়ে পুলিশ ফাঁড়ির সার্জেন্ট দীপু সরকার জানান হাইওয়ে পুলিশ উদ্ধার অভিযানে অংশ নেয়।"
-        ],
-        "bullets_en": [
-          "The deceased Sudip Kundu was a presenter and recitation artiste of the radio station.",
-          "Four of the injured were identified as Ajay Karmakar, Amal Krishna Biswas, Tapos Das, and Sumi.",
-          "Sergeant Dipu Sarkar of Kharnia Highway Police Outpost stated that highway police joined the rescue operation."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "খুলনার গুটুদিয়া এসিজিবি মাধ্যমিক বিদ্যালয়ের সামনে ১৮ ডিসেম্বর সকাল এগারোটার দিকে এই দুর্ঘটনা ঘটে। মহাসড়কের একটি অংশের সংস্কারকাজের কারণে এক লাইনে যানবাহন চলাচল করছিল এবং সড়ক নরম হয়ে যাওয়ায় বাসটির চাকা নরম মাটিতে বসে যায়।",
-        "details_en": "The accident occurred in front of Gutudia ACGB Secondary School around 11:00 am on 18 December. A section of the highway was undergoing renovation, and the bus wheels sank into loose soil causing it to overturn.",
-        "hook_bn": "খুলনায় বাস উল্টে বেতারশিল্পী নিহত",
-        "kicker_bn": null,
+        "details_bn": "গত জুনে জিম্বাবুয়েতে চোট পাওয়ার পর থেকেই মাঠের বাইরে ছিলেন ২৪ বছর বয়সী পেসার নাহিদ রানা। চোটের সমস্যা কাটিয়ে উঠলেও পুরোপুরি ফিট হওয়া নিয়ে সংশয় ছিল, যা আজকের ফিটনেস পরীক্ষায় পাস করার মাধ্যমে কেটে গেছে। চোটের পর সাইড স্ট্রেন ও নিতম্বে ব্যথার পাশাপাশি তাঁকে ডেঙ্গুতে আক্রান্ত হয়েও হাসপাতালে ভর্তি হতে হয়েছিল।",
+        "details_en": "The 24-year-old pace bowler Nahid Rana had been out of action since sustaining an injury in Zimbabwe last June. Although he had overcome the injury issues, doubts remained about his full fitness, which cleared after passing the fitness test. Following the injury, side strain, and hip pain, he also had to be hospitalized due to dengue.",
+        "hook_bn": "ফিটনেস টেস্টে পাস করলেন নাহিদ রানা",
+        "kicker_bn": "ক্রিকেট",
         "share_value": false,
         "question_bn": null
       },
@@ -148,65 +216,66 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-18T12:02:35.037017+00:00"
+        "checked_at": "2026-12-18T13:05:49.397530+00:00"
       }
     },
     {
-      "story_id": "b63aea67-0770-5dfe-953d-155ea5fd55b3",
-      "primary_category": "governance_law",
+      "story_id": "c05215b4-5215-5ff6-b2ef-bb99e31cbbfb",
+      "primary_category": "society_education",
       "interest_categories": [
-        "governance_law",
-        "society_education"
+        "society_education",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#MohammadAsafuddowlah",
+        "#EkusheyPadak",
+        "#TheBangladeshToday"
       ],
-      "image_url": "https://images.unsplash.com/photo-1588026236460-140eaa866e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bGVhZGVycyUyMGFycmVzdGVkJTIwYXJzb24lMjBzYXJqaXMlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTc1OTUzMzN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Asafuddowla.PNG",
       "image_caption": null,
-      "published_at": "2026-12-18T11:58:56+00:00",
+      "published_at": "2026-12-18T11:28:25+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5913,
+      "rank_score": 3.2831,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191500",
-          "title": "সারজিস আলমের বাড়িতে আগুন: আ.লীগ ও ছাত্রলীগের দুই নেতা গ্রেফতার",
-          "snippet": "সারজিস আলমের বাড়িতে আগুন: আ.লীগ ও ছাত্রলীগের দুই নেতা গ্রেফতার"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/obituary/news/mohammad-asafuddowlah-passes-away-4363996",
+          "title": "Mohammad Asafuddowlah passes away",
+          "snippet": "Mohammad Asafuddowlah passes away"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সারজিস আলমের বাড়িতে আগুন দেওয়ার ঘটনায় দুই নেতা গ্রেফতার",
-        "title_en": "Two leaders arrested over arson at Sarjis Alam's house",
-        "summary_bn": "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে অগ্নিসংযোগের মামলায় আওয়ামী লীগ ও ছাত্রলীগের দুই নেতাকে গ্রেফতার করা হয়েছে।",
-        "summary_en": "Two leaders of Awami League and Chhatra League have been arrested in a case over arson at the house of National Citizen Party senior joint member secretary Sarjis Alam.",
+        "title_bn": "প্রাক্তন আমলা ও সাংস্কৃতিক ব্যক্তিত্ব মোহাম্মদ আসাফদ্দৌলা মারা গেছেন",
+        "title_en": "Former bureaucrat and cultural personality Mohammad Asafuddowlah passes away",
+        "summary_bn": "প্রাক্তন আমলা, গীতিকার, সুরকার ও কবি মোহাম্মদ আসাফদ্দৌলা ঢাকার বাসভবনে মারা গেছেন।",
+        "summary_en": "Mohammad Asafuddowlah, former bureaucrat, lyricist, composer, and poet, died at his residence in Dhaka.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "society_education"
+          "society_education",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-18T11:58:56+00:00",
-        "lead_bn": "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে অগ্নিসংযোগের মামলায় আওয়ামী লীগ ও ছাত্রলীগের দুই নেতাকে গ্রেফতার করা হয়েছে।",
-        "lead_en": "Two leaders of Awami League and Chhatra League have been arrested in a case over arson at the house of National Citizen Party senior joint member secretary Sarjis Alam.",
+        "published_at": "2026-12-18T11:28:25+00:00",
+        "lead_bn": "প্রাক্তন আমলা, গীতিকার, সুরকার ও কবি মোহাম্মদ আসাফদ্দৌলা ঢাকার বাসভবনে মারা গেছেন।",
+        "lead_en": "Mohammad Asafuddowlah, former bureaucrat, lyricist, composer, and poet, died at his residence in Dhaka.",
         "bullets_bn": [
-          "জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব সারজিস আলমের বাড়িতে অগ্নিসংযোগের মামলা হয়েছে।",
-          "মামলায় আওয়ামী লীগ ও ছাত্রলীগের দুই নেতাকে গ্রেফতার করা হয়েছে।",
-          "গ্রেফতারকৃতরা আওয়ামী লীগ ও ছাত্রলীগের রাজনীতির সঙ্গে জড়িত।"
+          "তিনি একুশে পদকপ্রাপ্ত এবং দ্য বাংলাদেশ টুডে ইংরেজি দৈনিকের প্রতিষ্ঠাতা সম্পাদক ছিলেন।",
+          "পরিবার জানিয়েছে, গুলশান সোসাইটি মসজিদে এশার নামাজের পর তাঁর জানাজা অনুষ্ঠিত হবে।",
+          "তিনি চার সন্তান, নয় জন নাতি-নাতনি ও এক বড় ভাই রেখে গেছেন।"
         ],
         "bullets_en": [
-          "A case was filed over the arson at the house of National Citizen Party senior joint member secretary Sarjis Alam.",
-          "Two leaders of Awami League and Chhatra League were arrested in the case.",
-          "The arrested individuals are involved in the politics of Awami League and Chhatra League."
+          "He received the Ekushey Padak and was the founding editor of the English daily The Bangladesh Today.",
+          "His family said his namaz-e-janaza will be held at Gulshan Society Mosque after Esha prayers.",
+          "He is survived by four children, nine grandchildren, and an elder brother."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "সারজিস আলমের বাড়িতে আগুন, গ্রেফতার দুই",
+        "details_bn": "তিনি ১৯৩৬ সালে গোপালগঞ্জের রাটিল ঘোনাপাড়ায় জন্মগ্রহণ করেন এবং ঢাকা বিশ্ববিদ্যালয় থেকে ইংরেজি সাহিত্যে পড়াশোনা করেন। ৩৪ বছরের সিভিল সার্ভিস ক্যারিয়ারে তিনি সরকারের বিভিন্ন গুরুত্বপূর্ণ পদে দায়িত্ব পালন করেছেন।",
+        "details_en": "Born in Ratil Ghonapara, Gopalganj in 1936, he studied English literature at Dhaka University. Over a 34-year civil service career, he served in various important government positions.",
+        "hook_bn": "প্রাক্তন আমলা মোহাম্মদ আসাফদ্দৌলা মারা গেছেন",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
@@ -217,77 +286,75 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-18T12:02:35.037017+00:00"
+        "checked_at": "2026-12-18T13:05:49.397530+00:00"
       }
     },
     {
-      "story_id": "a3284ecb-bb6e-5bb8-bd57-65da7816f39f",
-      "primary_category": "tech_innovation",
+      "story_id": "8a19a3f1-931c-563f-bd30-add17b7a5000",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "tech_innovation",
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#CyberAttacks",
-        "#InformationCommissionsOffice",
-        "#PatrickGray"
+        "#Gaza",
+        "#MinistryOfHealth",
+        "#Israel"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b251456e5961-1797592150.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-18T11:56:13+00:00",
+      "published_at": "2026-12-18T12:17:57+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4874,
+      "importance_score": 6.0,
+      "rank_score": 3.4434,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "snippet": "We have never seen this many cyber-attacks. This is why they're happening"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+          "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+          "snippet": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বিশ্বজুড়ে নজিরবিহীন সাইবার হামলার শিকার বিভিন্ন সরকারি ও বেসরকারি প্রতিষ্ঠান।",
-        "title_en": "Organizations face an unprecedented global surge in cyber attacks worldwide.",
-        "summary_bn": "নভেম্বরের শুরু থেকে বিশ্বজুড়ে নজিরবিহীন সাইবার হামলায় সরকারি সেবা, বড় ব্র্যান্ড এবং আর্থিক প্রতিষ্ঠানসহ বিভিন্ন সংস্থা ক্ষতিগ্রস্ত হয়েছে।",
-        "summary_en": "Crucial government services, big brands and financial organizations have been hit in an unprecedented global surge in hacks since November.",
+        "title_bn": "গাজায় তীব্র ঠান্ডায় আরও এক শিশুর মৃত্যু হয়েছে",
+        "title_en": "Another child has died from extreme cold in Gaza",
+        "summary_bn": "গাজায় তীব্র ঠান্ডার কারণে ৩৩ দিন বয়সী এক শিশুর মৃত্যু হয়েছে বলে জানিয়েছে গাজার স্বাস্থ্য মন্ত্রণালয়।",
+        "summary_en": "A 33-day-old baby girl has died in Gaza due to extreme cold, according to Gaza's Ministry of Health.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-18T11:56:13+00:00",
-        "lead_bn": "নভেম্বরের শুরু থেকে বিশ্বজুড়ে নজিরবিহীন সাইবার হামলায় সরকারি সেবা, বড় ব্র্যান্ড এবং আর্থিক প্রতিষ্ঠানসহ বিভিন্ন সংস্থা ক্ষতিগ্রস্ত হয়েছে।",
-        "lead_en": "Crucial government services, big brands and financial organizations have been hit in an unprecedented global surge in hacks since November.",
+        "published_at": "2026-12-18T12:17:57+00:00",
+        "lead_bn": "গাজায় তীব্র ঠান্ডার কারণে ৩৩ দিন বয়সী এক শিশুর মৃত্যু হয়েছে বলে জানিয়েছে গাজার স্বাস্থ্য মন্ত্রণালয়।",
+        "lead_en": "A 33-day-old baby girl has died in Gaza due to extreme cold, according to Gaza's Ministry of Health.",
         "bullets_bn": [
-          "যুক্তরাজ্যের ডিপার্টমেন্ট ফর ওয়ার্ক অ্যান্ড পেনশনসসহ গুরুত্বপূর্ণ সরকারি সেবা সাইবার হামলার শিকার হয়েছে।",
-          "তথ্য কমিশন জানিয়েছে যে তারা ২০২৬ সালে আগের যেকোনো সময়ের চেয়ে বেশি সাইবার ঘটনার রিপোর্ট পেতে পারে।",
-          "সাইবার নিরাপত্তা বিশেষজ্ঞ প্যাট্রিক গ্রে বলেছেন যে তিনি তার ২৫ বছরের সাংবাদিকতায় এমন কিছু দেখেননি।"
+          "রাজা আবু হাতাব নামের ওই শিশুটি নিবিড় পরিচর্যা কেন্দ্রে ছয় দিন কাটানোর পর মারা যায়।",
+          "গাজার স্বাস্থ্য মন্ত্রণালয় জানিয়েছে, এই নিয়ে চলতি শীতে ঠান্ডায় শিশু মৃত্যুর সংখ্যা তিনে দাঁড়াল।",
+          "বৃষ্টির পানি তাঁবুতে ঢুকে পড়ায় শিশুরা জীবাটুর সংস্পর্শে আসছে বলে মন্ত্রণালয়ের এক মুখপাত্র জানিয়েছেন।"
         ],
         "bullets_en": [
-          "Crucial government services including the UK's Department for Work and Pensions have been hit by cyber attacks.",
-          "The Information Commission's Office says it is set to receive more reports of cyber incidents in 2026 than ever before.",
-          "Cyber security podcaster Patrick Gray stated he has never seen anything like this in his 25 years of reporting."
+          "The baby, named Raja Abu Hatab, died after spending six days in the intensive care unit.",
+          "This brings the number of child deaths from the cold this winter to three, the ministry said.",
+          "A ministry spokesperson stated that rainwater leaking into tents exposed children to pathogens."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "তথ্য কমিশন জানিয়েছে যে সেপ্টেম্বর মাসের আগের মাসগুলোতে তারা ৩ হাজার ২৭০টি রিপোর্ট পেয়েছে, যা ২০২৩ সালের সম্পূর্ণ বছরের সর্বোচ্চ রেকর্ডের চেয়ে মাত্র ৪৯টি কম। পডকাস্টার প্যাট্রিক গ্রে তার রিস্কি বিজনেস শোতে উল্লেখ করেছেন যে পরিস্থিতি এমন পর্যায়ে পৌঁছেছে যেখানে তিনি আর সবকিছু সামলে উঠতে পারছেন না।",
-        "details_en": "The Information Commission's Office said in the months leading up to September, it received 3,270 reports, just 49 less than the record high for a full year recorded in 2023. Podcaster Patrick Gray said on his Risky Business show that he has never seen anything like this in his 25 years of reporting and cannot keep up.",
-        "hook_bn": "বিশ্বজুড়ে নজিরবিহীন সাইবার হামলা চলছে",
+        "details_bn": "ইসরায়েলের চলমান অবরোধের মধ্যে গাজায় মানবিক পরিস্থিতি খারাপ হচ্ছে এবং গুরুত্বপূর্ণ ত্রাণসামগ্রী প্রবেশ করতে পারছে না। ভারী বৃষ্টি ও প্রবল বাতাসের কারণে শিশুদের জন্য ইনকিউবেটরের সংকটসহ বড় ধরনের সংকট চলছে। গাজায় প্রতি মাসে জন্ম নেওয়া শিশুদের ১০ থেকে ১৫ শতাংশ অপরিপক্ব বা ত্রুটিযুক্ত হয়। পরিস্থিতির কারণে কোল্ড শেল্টার ও প্রয়োজনীয় জ্বালানি প্রবেশের জন্য চাপ সৃষ্টির আহ্বান জানিয়েছেন খান ইউনিসের নাসের মেডিকেল কমপ্লেক্সের পরিচালক ড. আহমেদ আল-ফাররা। গত সপ্তাহে প্রয়োজনীয় ৪ হাজার ২০০ ট্রাকের মধ্যে মাত্র ২৯০টি সাহায্যবাহী ট্রাক গাজায় প্রবেশ করেছে।",
+        "details_en": "Humanitarian conditions in Gaza are worsening as Israel continues to block crucial supplies amid an ongoing blockade. Heavy rain and strong winds are devastating the enclave, creating a major crisis including a shortage of incubators. Between 10 and 15 percent of the average 6,000 births per month in Gaza are premature or have abnormalities. Dr Ahmed al-Farra, director of the Nasser Medical Complex, called for pressure to allow shelter equipment and fuel to enter. Over the past week, only 290 aid trucks entered out of 4,200 expected.",
+        "hook_bn": "তীব্র ঠান্ডায় গাজায় শিশুর মৃত্যু",
         "kicker_bn": "সতর্কতা",
         "share_value": false,
-        "question_bn": "আপনার বা আপনার প্রতিষ্ঠানের ডিজিটাল ব্যবস্থায় কি কখনো সাইবার নিরাপত্তার ঝুঁকি তৈরি হয়েছে?"
+        "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-18T12:02:35.037017+00:00"
+        "checked_at": "2026-12-18T13:05:49.397530+00:00"
       }
     }
   ]
