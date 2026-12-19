@@ -1,365 +1,425 @@
 {
-  "updated_at": "2026-12-19T07:01:14.939908",
-  "total_stories": 5,
+  "updated_at": "2026-12-19T08:00:49.937069",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "757872cd-1ea6-5089-a79b-52ce095c9022",
+      "story_id": "a0af1960-638d-539c-9712-4daa1fdcc251",
       "primary_category": "governance_law",
       "interest_categories": [
+        "governance_law",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#BGB",
+        "#Dhaka",
+        "#Bangladesh"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/18/bgb_16x9.png",
+      "image_caption": null,
+      "published_at": "2026-12-19T06:10:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.234,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/132-bgb-platoons-deployed-dhaka-8-other-districts-1637136",
+          "title": "132 BGB platoons deployed in Dhaka, 8 other districts",
+          "snippet": "132 BGB platoons deployed in Dhaka, 8 other districts"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকা ও আট জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন",
+        "title_en": "132 BGB platoons deployed in Dhaka and eight other districts",
+        "summary_bn": "আইনশৃঙ্খলা রক্ষা ও জননিরাপত্তা নিশ্চিত করতে ঢাকা সহ নয়টি জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন করা হয়েছে।",
+        "summary_en": "A total of 132 platoons of Border Guard Bangladesh have been deployed in Dhaka and eight other districts.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T06:10:00+00:00",
+        "lead_bn": "আইনশৃঙ্খলা রক্ষা ও জননিরাপত্তা নিশ্চিত করতে ঢাকা সহ নয়টি জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন করা হয়েছে।",
+        "lead_en": "A total of 132 platoons of Border Guard Bangladesh have been deployed in Dhaka and eight other districts.",
+        "bullets_bn": [
+          "স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশনা অনুযায়ী জেলা প্রশাসন ও অন্যান্য আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সাথে সমন্বয় করে দায়িত্ব পালন করছেন বিজিবি সদস্যরা।",
+          "সাভার ও আশুলিয়ায় ১০, গাজীpurে ১১ এবং গোপালগঞ্জে ৮৬ প্লাটুন বিজিবি মোতায়েন করা হয়েছে।",
+          "অবস্থা পর্যবেক্ষণের জন্য ড্রোন এবং বডি-রর্ন ক্যামেরার লাইভ ফুটেজ প্রযুক্তির মাধ্যমে ব্যবহার করা হচ্ছে।"
+        ],
+        "bullets_en": [
+          "The deployed personnel are performing duties in coordination with district administrations and law enforcement agencies following Home Ministry instructions.",
+          "Ten platoons are stationed in Savar and Ashulia, 11 in Gazipur, and 86 in Gopalganj.",
+          "The BGB headquarters monitoring cell is using technology-based surveillance including live footage from drones and body-worn cameras."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশনা অনুযায়ী আইনশৃঙ্খলা রক্ষা, জননিরাপত্তা নিশ্চিত করা এবং যেকোনো অনাকাঙ্ক্ষিত পরিস্থিতি মোকাবিলা করার জন্য এই বাহিনী মোতায়েন করা হয়। মূল স্থাপনাসমূহ এবং শিল্প এলাকায় নিরাপত্তা ও নজরদারি জোরদার করতে তারা কাজ করছেন। তিনটি প্লাটুন প্রস্তুত রাখা হয়েছে এবং বিজিবি সদর দপ্তরের মনিটরিং সেল সার্বক্ষণিক পরিস্থিতি পর্যবেক্ষণ করছে।",
+        "details_en": "The forces were deployed following instructions from the Ministry of Home Affairs to maintain law and order, ensure public security and respond to untoward situations. They are working to strengthen security and surveillance at key installations and industrial areas. Three additional platoons are kept on standby while the BGB headquarters monitoring cell monitors the situation round the clock.",
+        "hook_bn": "ঢাকা ও আট জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-19T08:02:01.454326+00:00"
+      }
+    },
+    {
+      "story_id": "05ad7e0b-a834-5fc9-aac4-522981b99027",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#EliasBrothers",
+        "#Chattogram",
+        "#BankDebt"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/19/formal_corporate_portrait.png",
+      "image_caption": null,
+      "published_at": "2026-12-19T05:05:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.0379,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/elias-brothers-seeks-revive-business-repay-tk2583-crore-bank-debt-1637041",
+          "title": "Elias Brothers seeks to revive business, repay Tk2,583 crore bank debt",
+          "snippet": "Elias Brothers seeks to revive business, repay Tk2,583 crore bank debt"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইলাইচ ব্রাদার্স আড়াই হাজার কোটি টাকার বেশি ব্যাংক ঋণ পরিশোধের পরিকল্পনা করেছে।",
+        "title_en": "Elias Brothers plans to repay over Tk2,500 crore in bank debt.",
+        "summary_bn": "চট্টগ্রমের শীর্ষস্থানীয় ব্যবসা প্রতিষ্ঠান ইলাইচ ব্রাদার্স এবং এর সহযোগী প্রতিষ্ঠানগুলো ১০টি ব্যাংকের কাছে সুদসহ প্রায় ২,৫৮৩ কোটি টাকা ঋণ পরিশোধ ও ব্যবসা পুনরুজ্জীবিত করতে চায়।",
+        "summary_en": "Chattogram business house Elias Brothers and its affiliates owe around Tk2,583 crore to 10 banks and plan to revive operations.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T05:05:00+00:00",
+        "lead_bn": "চট্টগ্রমের শীর্ষস্থানীয় ব্যবসা প্রতিষ্ঠান ইলাইচ ব্রাদার্স এবং এর সহযোগী প্রতিষ্ঠানগুলো ১০টি ব্যাংকের কাছে সুদসহ প্রায় ২,৫৮৩ কোটি টাকা ঋণ পরিশোধ ও ব্যবসা পুনরুজ্জীবিত করতে চায়।",
+        "lead_en": "Chattogram business house Elias Brothers and its affiliates owe around Tk2,583 crore to 10 banks and plan to revive operations.",
+        "bullets_bn": [
+          "ব্যবসা পুনরুজ্জীবিত করতে প্রতিষ্ঠানটি নির্দিষ্ট কিছু স্থায়ী সম্পদ বিক্রি করে ডাউন পেমেন্ট দিয়ে ঋণ নিয়মিত করতে চায়।",
+          "ব্যবস্থাপনা পরিচালক মোহাম্মদ শোয়াইব রিয়াদ জানান, বিগত ১৭ বছরে সেবা খাতের আয়ের মাধ্যমে তিনশ কোটি টাকার বেশি ব্যাংক দেনা পরিশোধ করা হয়েছে।",
+          "বিভিন্ন ব্যাংকের আইনি পদক্ষেপের মুখে পড়ার পর প্রতিষ্ঠানটি নতুন অর্থায়ন নিয়ে কার্যক্রম ফের চালুর পরিকল্পনা করছে।"
+        ],
+        "bullets_en": [
+          "The group plans to sell fixed assets, make down payments and regularise loans to resume operations.",
+          "Managing Director Mohammed Shouib Riad stated that over the past 17 years, the group has paid more than Tk300 crore to settle liabilities.",
+          "Several lenders have initiated legal proceedings to recover dues while the group seeks fresh financing."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "খাদ্য তেল, ভোগ্যপণ্য, শোধনাগার এবং সংরক্ষণ ট্যাংকের মতো বিভিন্ন খাতে ব্যাংক অর্থায়নে ব্যবসা পরিচালনা করেছিল ইলাইচ ব্রাদার্স। পরবর্তী সময়ে ব্যবসায়িক অসুবিধা, অপর্যাপ্ত অর্থায়ন, বাজার প্রতিযোগিতা এবং প্রকিউরমেন্ট খরচের চেয়ে কম দামে পণ্য বিক্রির বাধ্যবাধকতার কারণে প্রতিষ্ঠানটি লোকসানের মুখে পড়ে এবং সময়মতো ব্যাংক ঋণ পরিশোধ করতে পারেনি।",
+        "details_en": "Elias Brothers operated in sectors like edible oil, consumer goods, and storage tanks with bank financing. Business difficulties, inadequate financing, market competition, and selling products below procurement costs led to losses and unpaid liabilities over the years.",
+        "hook_bn": "আড়াই হাজার কোটি টাকার বেশি ব্যাংক ঋণ",
+        "kicker_bn": "ঋণ পরিশোধ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-19T08:02:01.454326+00:00"
+      }
+    },
+    {
+      "story_id": "897bee2c-108d-5e31-8298-915e72c5a3db",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/06/RFL.png",
+      "image_caption": null,
+      "published_at": "2026-12-19T06:25:30+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.5133,
+      "sources": [
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/jobs/post-1235082/",
+          "title": "নিয়োগ দিচ্ছে আরএফএল গ্রুপ",
+          "snippet": "নিয়োগ দিচ্ছে আরএফএল গ্রুপ"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/jobs-career/506394",
+          "title": "৪ জেলায় চাকরি দেবে আরএফএল গ্রুপ, অনলাইনে চলছে আবেদন",
+          "snippet": "৪ জেলায় চাকরি দেবে আরএফএল গ্রুপ, অনলাইনে চলছে আবেদন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ম্যানেজমেন্ট ট্রেইনি পদে নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে আরএফএল গ্রুপ",
+        "title_en": "RFL Group issues recruitment circular for management trainee position",
+        "summary_bn": "আরএফএল গ্রুপ ম্যানেজমেন্ট ট্রেইনি অফিসার পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে এবং ১৫ জানুয়ারির মধ্যে অনলাইনে আবেদন করতে হবে।",
+        "summary_en": "RFL Group has published a recruitment circular for the position of management trainee officer with online applications due by January 15.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T06:25:30+00:00",
+        "lead_bn": "আরএফএল গ্রুপ ম্যানেজমেন্ট ট্রেইনি অফিসার পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে এবং ১৫ জানুয়ারির মধ্যে অনলাইনে আবেদন করতে হবে।",
+        "lead_en": "RFL Group has published a recruitment circular for the position of management trainee officer with online applications due by January 15.",
+        "bullets_bn": [
+          "আগ্রহী প্রার্থীরা অনলাইনে আবেদন করতে পারবেন।",
+          "প্রার্থীদের এমবিএ ডিগ্রি থাকতে হবে এবং রফতানি বিষয়ে জ্ঞান থাকতে হবে।",
+          "নির্বাচিত প্রার্থীরা গাজীপুরের কালিয়গঞ্জে কাজ করবেন।"
+        ],
+        "bullets_en": [
+          "Interested candidates can apply online.",
+          "Candidates must hold an MBA degree and have knowledge regarding export.",
+          "Selected candidates will work in Kaliganj, Gazipur."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আরএফএল গ্রুপ ম্যানেজমেন্ট ট্রেইনি অফিসার পদে নিয়োগের জন্য বিজ্ঞপ্তি প্রকাশ করেছে। এই পদের জন্য মার্কেটিং, ইন্টারন্যাশনাল বিজনেস, ফাইন্যান্স অ্যান্ড ব্যাংকিং, ম্যানেজমেন্ট, অর্গানাইজেশনাল স্ট্র্যাটেজি অ্যান্ড লিডারশিপ, ট্যুরিজম অ্যান্ড হসপিটালিটি ম্যানেজমেন্ট, সাপ্লাই চেইন ম্যানেজমেন্ট, ম্যানেজমেন্ট ইনফরমেশন সিস্টেমস বা অন্য কোনো প্রাসঙ্গিক বিষয়ে এমবিএ পাস প্রার্থীরা আবেদন করতে পারবেন। এছাড়া রফতানি বিষয়ে জ্ঞান থাকতে হবে। চাকরিটি বেসরকারি এবং ফুল টাইম। কর্মস্থল গাজীপুরের কালিয়গঞ্জ। নির্বাচিত প্রার্থীরা কারখানার পাশে আবাসনের সুবিধা, মোবাইল বিল, ভ্রমণ ভাতা, প্রভিডেন্ট ফান্ড, দুপুর ও রাতের খাবার সুবিধা, বার্ষিক বেতন পর্যালোচনা, দুটি উৎসব বোনাস, ছুটির বিনিময়ে অর্থ এবং প্রাণ-আরএফএল আউটলেটগুলোতে ছাড়সহ বাকিতে কেনাকাটার সুবিধা পাবেন। ঢাকা পোস্ট জানিয়েছে যে আরএফএল গ্রুপ চার জেলায় চাকরি দেবে।",
+        "details_en": "RFL Group published a recruitment circular for the management trainee officer position. Candidates with an MBA in Marketing, International Business, Finance and Banking, Management, Organizational Strategy and Leadership, Tourism and Hospitality Management, Supply Chain Management, Management Information Systems or other relevant subjects can apply. Knowledge of export is required. It is a private, full-time job located in Kaliganj, Gazipur. Selected employees will receive housing near the factory, mobile allowance, travel allowance, provident fund, lunch and dinner facilities, annual salary review, two festival bonuses, leave encashment, and purchase facilities with discounts at Pran-RFL outlets on credit. Dhaka Post reported that RFL Group will provide jobs in four districts.",
+        "hook_bn": "আরএফএল গ্রুপে চাকরির সুযোগ",
+        "kicker_bn": "নতুন চাকরি",
+        "share_value": true,
+        "question_bn": "আরএফএল গ্রুপে এই পদে আবেদনের ক্ষেত্রে আপনার কি কোনো প্রশ্ন আছে?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-19T08:02:01.454326+00:00"
+      }
+    },
+    {
+      "story_id": "4deadde1-5d99-5a6f-912a-8cf2d3d4ebf5",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
-        "#Governance"
+        "#NationalAffairs"
       ],
-      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk3NjYzNzAxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-19%2Fw7hh23jr%2Fkhulnadh063020261219khulna-robi-3.jpg?rect=0%2C133%2C5472%2C2873&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-19T06:32:30+00:00",
+      "published_at": "2026-12-19T07:01:14+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7983,
+      "importance_score": 5.0,
+      "rank_score": 2.3594,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191668",
-          "title": "টাঙ্গাইলে গ্রামীণ ব্যাংকে আগুন",
-          "snippet": "টাঙ্গাইলে গ্রামীণ ব্যাংকে আগুন"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/506385",
-          "title": "কুষ্টিয়ায় গ্রামীণ ব্যাংকে পেট্রোল ঢেলে আগুন",
-          "snippet": "কুষ্টিয়ায় গ্রামীণ ব্যাংকে পেট্রোল ঢেলে আগুন"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/bo3so1mmoc",
+          "title": "খুলনায় তৃতীয়বারের মতো রবীন্দ্রনাথের প্রতিকৃতিতে কালি, পাশে ক্রসচিহ্ন",
+          "snippet": "খুলনায় তৃতীয়বারের মতো রবীন্দ্রনাথের প্রতিকৃতিতে কালি, পাশে ক্রসচিহ্ন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "টাঙ্গাইল ও কুষ্টিয়ায় গ্রামীণ ব্যাংকে আগুন দিয়েছে দুর্বৃত্তরা।",
-        "title_en": "Miscreants set fire to Grameen Bank in Tangail and Kushtia.",
-        "summary_bn": "টাঙ্গাইলের ঘাটাইলে ও কুষ্টিয়ায় গ্রামীণ ব্যাংকের শাখায় আগুন দিয়েছে দুর্বৃত্তরা।",
-        "summary_en": "Miscreants set fire to branches of Grameen Bank in Ghatail, Tangail and in Kushtia.",
+        "title_bn": "খুলনায় রবীন্দ্রনাথের প্রতিকৃতিতে তৃতীয়বার কালি ও ক্রসচিহ্ন দিয়েছে দুর্বৃত্তরা।",
+        "title_en": "Miscreants applied ink and cross marks on Rabindranath's portrait in Khulna.",
+        "summary_bn": "খুলনা নগরের যশোর রোডে রেলস্টেশনের দেয়ালে আঁকা রবীন্দ্রনাথ ঠাকুরের প্রতিকৃতিতে তৃতীয়বারের মতো কালি লেপে দেওয়া হয়েছে।",
+        "summary_en": "Rabindranath Tagore's portrait painted on the railway station wall on Jashore Road in Khulna city was smeared with ink for the third time.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-19T06:32:30+00:00",
-        "lead_bn": "টাঙ্গাইলের ঘাটাইলে ও কুষ্টিয়ায় গ্রামীণ ব্যাংকের শাখায় আগুন দিয়েছে দুর্বৃত্তরা।",
-        "lead_en": "Miscreants set fire to branches of Grameen Bank in Ghatail, Tangail and in Kushtia.",
+        "published_at": "2026-12-19T07:01:14+00:00",
+        "lead_bn": "খুলনা নগরের যশোর রোডে রেলস্টেশনের দেয়ালে আঁকা রবীন্দ্রনাথ ঠাকুরের প্রতিকৃতিতে তৃতীয়বারের মতো কালি লেপে দেওয়া হয়েছে।",
+        "lead_en": "Rabindranath Tagore's portrait painted on the railway station wall on Jashore Road in Khulna city was smeared with ink for the third time.",
         "bullets_bn": [
-          "টাঙ্গাইলের ঘাটাইল উপজেলার বিল ঘাটাইল এলাকায় গ্রামীণ ব্যাংকের একটি শাখায় আগুন দেওয়া হয়েছে।",
-          "১৯ ডিসেম্বর ভোরে টাঙ্গাইলের ঘাটাইল উপজেলায় এ অগ্নিকাণ্ডের ঘটনা ঘটে।",
-          "কুষ্টিয়ায় গ্রামীণ ব্যাংকে পেট্রোল ঢেলে আগুন দেওয়া হয়েছে।"
+          "প্রতিকৃতির মুখ কালিতে ঢাকার পাশাপাশি দুই পাশে কালো কালি দিয়ে দুটি ক্রসচিহ্ন দেওয়া হয়েছে।",
+          "গত ২৪ নভেম্বর নতুন করে আঁকার প্রায় এক মাসের মাথায় তৃতীয়বারের মতো প্রতিকৃতিটি বিকৃত করা হয়।",
+          "কে বা কারা এ ঘটনা ঘட்டியছে, তা শনাক্ত করতে পারেনি পুলিশ।"
         ],
         "bullets_en": [
-          "A fire was set at a branch of Grameen Bank in the Bil Ghatail area of Ghatail upazila in Tangail.",
-          "The incident in Ghatail upazila of Tangail took place on the morning of 19 December.",
-          "Petrol was poured to set fire to Grameen Bank in Kushtia."
+          "The face of the portrait was covered with ink alongside two black cross marks on both sides.",
+          "The portrait was vandalized for the third time nearly a month after it was repainted on November ২৪.",
+          "Police could not identify who carried out this incident."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "টাঙ্গাইল ও কুষ্টিয়ায় গ্রামীণ ব্যাংকে আগুন",
+        "hook_bn": "রবীন্দ্রনাথের প্রতিকৃতিতে তৃতীয়বার কালি ও ক্রসচিহ্ন",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T07:02:00.710391+00:00"
-      }
-    },
-    {
-      "story_id": "7d61aa83-ea3f-5ac4-85eb-4c855679a400",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#WinterVegetables",
-        "#VegetablePrices",
-        "#KitchenMarket"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_58190bce8440ca897ca8169b3835a18a.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-19T07:01:22.988123+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5992,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/winter-vegetable-prices-ease-slightly-remain-unusually-high",
-          "title": "Winter vegetable prices ease slightly, remain unusually high",
-          "snippet": "Winter vegetable prices ease slightly, remain unusually high"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "শীতের সবজির দাম কিছুটা কমলেও বাজারে এখনো অস্বস্তি",
-        "title_en": "Winter vegetable prices ease slightly but remain unusually high in markets",
-        "summary_bn": "বাজারে শীতের সবজির সরবরাহ বাড়ায় দাম কিছুটা কমেছে, তবে বেশিরভাগ পণ্য এখনও অস্বাভাবিক বেশি দামে বিক্রি হচ্ছে।",
-        "summary_en": "Prices of winter vegetables declined slightly over the past week as supplies improved, but most items remain unusually high.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T07:01:22.988123+00:00",
-        "lead_bn": "বাজারে শীতের সবজির সরবরাহ বাড়ায় দাম কিছুটা কমেছে, তবে বেশিরভাগ পণ্য এখনও অস্বাভাবিক বেশি দামে বিক্রি হচ্ছে।",
-        "lead_en": "Prices of winter vegetables declined slightly over the past week as supplies improved, but most items remain unusually high.",
-        "bullets_bn": [
-          "রাজধানীর কাঁচাবাজারগুলোতে তিন থেকে চারটি বাদে বেশিরভাগ সবজি প্রতি কেজি ৮০ থেকে ১২০ টাকা বা তার বেশি দামে বিক্রি হচ্ছে।",
-          "কৃষি সম্প্রসারণ অধিদপ্তরের তথ্য অনুযায়ী, প্রতিকূল আবহাওয়ায় প্রায় ২৫ হাজার হেক্টর সবজি ক্ষেত ক্ষতিগ্রস্ত হয়েছিল।",
-          "ছোট আকারের ফুলকপি প্রতি পিস প্রায় ৫০ এবং বাঁধাকপি ৫০ থেকে ৬০ টাকায় বিক্রি হচ্ছে।"
-        ],
-        "bullets_en": [
-          "Most vegetables are selling at Tk 80 to Tk 120 a kg or higher in city kitchen markets.",
-          "According to the Department of Agricultural Extension, nearly 25,000 hectares of vegetable fields were affected by adverse weather.",
-          "Small-sized cauliflowers were selling for around Tk 50 apiece, while cabbage prices declined to Tk 50 to Tk 60 apiece."
-        ],
-        "impact_bn": "অস্বাভাবিক উচ্চমূল্যের কারণে শীতকালীন সবজি কেনায় সাধারণ ভোক্তাদের তেমন স্বস্তি মিলছে না।",
-        "impact_en": "Consumers are offered little relief as most items are still selling at unusually high rates despite the seasonal produce.",
-        "details_bn": "নভেম্বরের প্রথমার্ধে একটি ঘূর্ণিঝড়জনিত নিম্নচাপের ফলে সৃষ্ট ভারী বৃষ্টিপাত ও তীব্র বাতাসে ফসল ক্ষতিগ্রস্ত হয় এবং সরবরাহ ব্যাহত হয়। এর ফলে প্রায় তিন সপ্তাহ ধরে শীতকালীন সবজি চড়া দামে বিক্রি হচ্ছিল।",
-        "details_en": "Traders and consumers said winter vegetables had been selling at elevated prices for nearly three weeks following heavy rainfall and strong winds caused by a cyclonic depression in November that damaged crops and disrupted supplies.",
-        "hook_bn": "শীতের সবজির দাম ৮০ থেকে ১২০ টাকা",
-        "kicker_bn": "দাম বাড়ছে",
-        "share_value": true,
-        "question_bn": "আপনার এলাকার বাজারে শীতের সবজির দাম কেমন যাচ্ছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 9.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T07:02:00.710391+00:00"
-      }
-    },
-    {
-      "story_id": "ff28ad12-d739-54e2-bcf2-52ffdebd84a8",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "governance_law",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#Inflation",
-        "#Healthcare",
-        "#BangladeshBureauOfStatistics"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/19/inflation.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-19T05:00:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2023,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/inflation-eases-rising-health-costs-deepen-household-burden-1636976",
-          "title": "Inflation eases, but rising health costs deepen household burden",
-          "snippet": "Inflation eases, but rising health costs deepen household burden"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মূল্যস্ফীতি কমলেও স্বাস্থ্যসেবার বর্ধিত খরচে চাপে পড়েছে পরিবারগুলো",
-        "title_en": "Inflation eases, but rising health costs deepen household burden",
-        "summary_bn": "দেশের সার্বিক মূল্যস্ফীতি কমে নভেম্বর মাসে ৭.৯৭ শতাংশে নেমেছে, যা ৫২ মাসের মধ্যে সর্বনিম্ন।",
-        "summary_en": "Bangladesh headline inflation declined to 7.97% in November, falling to the lowest in 52 months.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "governance_law",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T05:00:00+00:00",
-        "lead_bn": "দেশের সার্বিক মূল্যস্ফীতি কমে নভেম্বর মাসে ৭.৯৭ শতাংশে নেমেছে, যা ৫২ মাসের মধ্যে সর্বনিম্ন।",
-        "lead_en": "Bangladesh headline inflation declined to 7.97% in November, falling to the lowest in 52 months.",
-        "bullets_bn": [
-          "বাংলাদেশ পরিসংখ্যান ব্যুরোর তথ্য অনুযায়ী, খাদ্য মূল্যস্ফীতি সামান্য বাড়লেও অ-খাদ্য মূল্যস্ফীতি কমেছে।",
-          "স্বাস্থ্য মূল্যস্ফীতি অক্টোবর মাসে ১৭ মাসের মধ্যে সর্বোচ্চ ৪.৩৮ শতাংশে পৌঁছেছে।",
-          "বিশেষায়িত ওষুধের জোরালো চাহিদা এবং দীর্ঘমেয়াদি চিকিৎসা খরচ মানুষের আর্থিক চাপ বাড়াচ্ছে।"
-        ],
-        "bullets_en": [
-          "BBS data shows food inflation edged up slightly while non-food inflation declined.",
-          "Health inflation reached a 17-month high to 4.38% in October, highest since June 2025.",
-          "Strong sales of specialised medicines for chronic conditions reflect growing medical expenses."
-        ],
-        "impact_bn": "স্বাস্থ্যসেবার খরচ বৃদ্ধি পাওয়ায় সাধারণ মানুষের ক্রয়ক্ষমতা কমে যাচ্ছে এবং পরিবারগুলোর ওপর আর্থিক চাপ তৈরি হচ্ছে।",
-        "impact_en": "Rising healthcare costs are quietly eroding household purchasing power and increasing financial pressure on consumers.",
-        "details_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরোর তথ্য অনুযায়ী, অক্টোবরে স্বাস্থ্য খাতের মূল্যস্ফীতি ১৭ মাসের মধ্যে সর্বোচ্চ ৪.৩৮ শতাংশে পৌঁছানোর পর নভেম্বরে তা কিছুটা কমেছে, তবে শহর অঞ্চলে স্বাস্থ্য খাতের মূল্যস্ফীতি জাতীয় হারের চেয়ে অনেক বেশি রয়েছে। এর ফলে ডায়াবেটিস, থাইরয়েড ও পলিসিস্টিক ওভারি সিন্ড্রোমের মতো দীর্ঘমেয়াদি রোগে আক্রান্ত রোগীদের চিকিৎসা খরচ বহন করা কঠিন হয়ে পড়ছে।",
-        "details_en": "BBS data show that health inflation reached a 17-month high to 4.38% in October, highest since June 2025, before slightly easing in November. Urban health inflation remained significantly higher than the national rate, driven by treatments for chronic conditions like diabetes and thyroid disorders.",
-        "hook_bn": "স্বাস্থ্যসেবার খরচ বাড়ায় চাপে পরিবার",
-        "kicker_bn": "দাম বাড়ıyor",
-        "share_value": false,
-        "question_bn": "স্বাস্থ্যসেবার বর্ধিত খরচ মেটাতে আপনার পরিবারকে কী ধরনের চ্যালেঞ্জের মুখোমুখি হতে হচ্ছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T07:02:00.710391+00:00"
-      }
-    },
-    {
-      "story_id": "a80775b2-032d-5b2f-9a33-797e32de36c4",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#NitaiRoyChowdhury",
-        "#Jashore",
-        "#CulturalAffairsMinistry",
-        "#VictoryDay"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/19/screenshot_2026-12-19_121838.png",
-      "image_caption": null,
-      "published_at": "2026-12-19T06:15:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6353,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/govt-initiatives-revive-old-tradition-nitai-1637151",
-          "title": "Govt initiatives to revive old tradition: Nitai",
-          "snippet": "Govt initiatives to revive old tradition: Nitai"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.haal.fashion/arrangement/event/hx5vgyrdtr",
-          "title": "শীতের পরিপূর্ণ উদযাপনে উৎসবমুখর উইন্টার ফিয়েস্তার আজই শেষ দিন, বিশেষ আকর্ষণ উদ্যোক্তাদের ফ্যাশন শো",
-          "snippet": "শীতের পরিপূর্ণ উদযাপনে উৎসবমুখর উইন্টার ফিয়েস্তার আজই শেষ দিন, বিশেষ আকর্ষণ উদ্যোক্তাদের ফ্যাশন শো"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলার হাজার বছরের সাংস্কৃতিক ঐতিহ্য পুনরুজ্জীবিত করতে উদ্যোগ নিয়েছে সরকার",
-        "title_en": "Government takes initiatives to revive Bengal's thousand-year-old cultural heritage",
-        "summary_bn": "সাংস্কৃতিক বিষয়ক মন্ত্রী নিতাই রায় চৌধুরী বলেছেন, ঐতিহ্যবাহী যাত্রা পরিবেশনসহ বাংলার হাজার বছরের সাংস্কৃতিক ঐতিহ্য পুনরুজ্জীবিত করতে সরকার উদ্যোগ নিয়েছে।",
-        "summary_en": "Cultural Affairs Minister Nitai Roy Chowdhury said the government has taken initiatives to revive Bengal's thousand-year-old cultural heritage, including traditional Jatra performances.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T06:15:00+00:00",
-        "lead_bn": "সাংস্কৃতিক বিষয়ক মন্ত্রী নিতাই রায় চৌধুরী বলেছেন, ঐতিহ্যবাহী যাত্রা পরিবেশনসহ বাংলার হাজার বছরের সাংস্কৃতিক ঐতিহ্য পুনরুজ্জীবিত করতে সরকার উদ্যোগ নিয়েছে।",
-        "lead_en": "Cultural Affairs Minister Nitai Roy Chowdhury said the government has taken initiatives to revive Bengal's thousand-year-old cultural heritage, including traditional Jatra performances.",
-        "bullets_bn": [
-          "যশোরের মুনশি মেহেরউল্লাহ ময়দানে মহান বিজয় দিবস উপলক্ষে তিন দিনব্যাপী যাত্রা উৎসবের উদ্বোধনে এই কথা বলেন মন্ত্রী।",
-          "জেলা প্রশাসনের সহযোগিতায় এই উৎসবের আয়োজন করেছে যশোর ইনস্টিটিউট।",
-          "সংস্কৃতিকে বাঁচিয়ে রাখতে নৌকা বাইচ, লাঠিখেলা ও কাবাডির পাশাপাশি ফোক ঐতিহ্য সংরক্ষণের কাজ চলছে।"
-        ],
-        "bullets_en": [
-          "The minister said this while inaugurating a three-day Jatra festival at Munshi Meherullah Maidan in Jashore, marking the Great Victory Day.",
-          "The Jashore Institute organized the festival with the cooperation of the district administration.",
-          "The ministry is working to preserve traditional heritage through boat races, stick-fighting competitions, and kabaddi."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মন্ত্রী জানান, আগামী বছর থেকে বিশেষ নির্মিত প্যান্ডেলে টিকিটের মাধ্যমে মেলার পাশাপাশি যাত্রা পরিবেশন করা হবে। এছাড়া বাউল গান, মারফতি গান এবং হাসন রাজা, শাহ আবদুল করিম, রাধারমণ ও বিজয় সরকারের গানসহ লোকঐতিহ্য পুনরুজ্জীবিত করা হচ্ছে এবং পরবর্তীতে পরিচ্ছন্ন সার্কাস পরিবেশন চালু করা হবে।",
-        "details_en": "The minister said that from next year, Jatra performances will be staged in specially constructed pandals with ticketing facilities alongside fairs. He added that folk traditions and songs of prominent poets are being revived, and clean circus performances will be introduced subsequently.",
-        "hook_bn": "যাত্রাপালা সহ হাজার বছরের সংস্কৃতি পুনরুজ্জীবিত হবে",
-        "kicker_bn": "সাংস্কৃতিক ঐতিহ্য",
-        "share_value": false,
-        "question_bn": "আমাদের ঐতিহ্যবাহী গ্রামীণ সংস্কৃতি রক্ষায় আর কী কী পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
-      },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-19T07:02:00.710391+00:00"
+        "checked_at": "2026-12-19T08:02:01.454326+00:00"
       }
     },
     {
-      "story_id": "ba8fbb39-ff45-5e4b-857b-8c1ffec3bace",
-      "primary_category": "climate_environment",
+      "story_id": "c68af7c1-a7e7-5f1b-b14b-192dbdda4f89",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "climate_environment",
-        "economy_business"
+        "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#EnvironmentDepartment",
-        "#Rangunia",
-        "#Chattogram"
+        "#DonaldTrump",
+        "#KimJongUn",
+        "#LeeJaeMyung",
+        "#NorthKorea"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/19/hill_cutting_ctg_1.jpeg",
+      "image_url": "https://th-i.thgim.com/public/incoming/pe0bx6/article71834373.ece/alternates/LANDSCAPE_1200/Why-emboldened-GCGF3OAUI.3.jpg.jpg",
       "image_caption": null,
-      "published_at": "2026-12-19T05:55:00+00:00",
+      "published_at": "2026-12-19T07:25:58+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.3447,
+      "rank_score": 2.4163,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/environment-department-files-two-cases-over-39500cft-hill-cutting-rangunia-chattogram",
-          "title": "Environment Department files two cases over 39,500cft hill cutting in Rangunia, Chattogram",
-          "snippet": "Environment Department files two cases over 39,500cft hill cutting in Rangunia, Chattogram"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
+          "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
+          "snippet": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'"
         }
       ],
       "daily_buzz": {
-        "title_bn": "চট্টগ্রামের রাঙ্গুনিয়ায় পাহাড় কাটার অভিযোগে দুটি মামলা দায়ের",
-        "title_en": "Two cases filed over hill cutting in Chattogram's Rangunia",
-        "summary_bn": "পরিবেশ অধিদপ্তর চট্টগ্রামের রাঙ্গুনিয়ায় অবৈধভাবে পাহাড় কাটার অভিযোগে তিন ব্যক্তির বিরুদ্ধে দুটি পৃথক মামলা দায়ের করেছে।",
-        "summary_en": "The Department of Environment has filed two separate cases against three people over illegal hill cutting in Rangunia.",
+        "title_bn": "মার্কিন প্রেসিডেন্ট ট্রাম্প উত্তর কোরিয়ার নেতা কিমের সঙ্গে সাক্ষাতের আশা করছেন",
+        "title_en": "U.S. President Trump expects to meet North Korea leader Kim",
+        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, তিনি আগামী বছর উত্তর কোরিয়ার নেতা কিম জং উনের সঙ্গে সাক্ষাতের প্রত্যাশা করছেন।",
+        "summary_en": "U.S. President Donald Trump said Friday he expected to meet North Korean leader Kim Jong Un next year.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
-          "economy_business"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-19T05:55:00+00:00",
-        "lead_bn": "পরিবেশ অধিদপ্তর চট্টগ্রামের রাঙ্গুনিয়ায় অবৈধভাবে পাহাড় কাটার অভিযোগে তিন ব্যক্তির বিরুদ্ধে দুটি পৃথক মামলা দায়ের করেছে।",
-        "lead_en": "The Department of Environment has filed two separate cases against three people over illegal hill cutting in Rangunia.",
+        "published_at": "2026-12-19T07:25:58+00:00",
+        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, তিনি আগামী বছর উত্তর কোরিয়ার নেতা কিম জং উনের সঙ্গে সাক্ষাতের প্রত্যাশা করছেন।",
+        "lead_en": "U.S. President Donald Trump said Friday he expected to meet North Korean leader Kim Jong Un next year.",
         "bullets_bn": [
-          "মামলাগুলোতে আনুমানিক ৩৯,৫০০ ঘনফুট পাহাড়ের মাটি কাটার অভিযোগ আনা হয়েছে।",
-          "পরিবেশ অধিদপ্তর চট্টগ্রামের জেলা কার্যালয়ের গবেষণা কর্মকর্তা মোহাম্মদ আশরাফ উদ্দিন ১৮ ডিসেম্বর মামলাগুলো দায়ের করেন।",
-          "লালানগর ও দক্ষিণ রাজানগর ইউনিয়নে অননুমোদিতভাবে পাহাড় ও টিলা কাটা হয়েছে।"
+          "ফ্লোরিডায় মার-এ-লাগো বাড়িতে দক্ষিণ কোরিয়ার প্রেসিডেন্ট লি জে মিউংয়ের সঙ্গে আলোচনার সময় ট্রাম্প এই মন্তব্য করেন।",
+          "কিমের সঙ্গে একটি বৈঠক আগামী বছর নির্ধারিত হবে বলে ট্রাম্প জানিয়েছেন।",
+          "বৈঠকটি কোথায় অনুষ্ঠিত হবে তা তিনি জানেন না বলে উল্লেখ করেছেন।"
         ],
         "bullets_en": [
-          "The cases involve the excavation of an estimated 39,500 cubic feet of hill soil.",
-          "Mohammad Ashraf Uddin, a research officer at the DoE's Chattogram District Office, filed the cases on 18 December.",
-          "Hills and hillocks were cut without authorisation in Lalanagar and South Rajanagar unions."
+          "Mr. Trump made the comments alongside South Korean President Lee Jae Myung at Mar-a-Lago.",
+          "He stated that a meeting with Kim Jong Un is going to be scheduled sometime next year.",
+          "Mr. Trump said he did not know where the meeting with Mr. Kim would be held."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "লালানগর ইউনিয়নের ওয়ার্ড ৪-এর মুন্সি মেম্বার পাহাড়ে একটি দল ১১ ডিসেম্বর রাত ১০টার দিকে অভিযান চালায়। তবে অভিযানের আগেই অভিযুক্তরা পালিয়ে যাওয়ায় খননযন্ত্র ও ডাম্প ট্রাক জব্দ করা সম্ভব হয়নি। পরিদর্শনে দেখা যায়, বাক্টিয়ারের ফার্মের পাশের প্রায় ১০ শতক পাহাড়ি জমি থেকে প্রায় ৩৫,০০০ ঘনফুট মাটি সরানো হয়েছে।",
-        "details_en": "A DoE team conducted a drive at Munsi Member's Hill in Ward 4 of Lalanagar Union at around 10pm on 11 December. The accused fled before the team arrived, preventing officials from seizing the excavator and dump trucks. Officials found that around 35,000 cubic feet of soil had been removed from approximately 10 decimals of land.",
-        "hook_bn": "রাঙ্গুনিয়ায় পাহাড় কাটার অভিযোগে মামলা",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "নভেম্বরে ট্রাম্প বলেছিলেন তিনি চীনের একটি এপিেক্স সম্মেলনে কিমের সঙ্গে সাক্ষাতের আশা করেছিলেন, তবে কোনো বৈঠক হয়নি। এর পরপরই কিম জিনপিংয়ের সঙ্গে আলোচনার জন্য চীন সফর করেছিলেন। এরপর মার্কিন প্রেসিডেন্ট দক্ষিণ কোরিয়ায় মার্কিন সামরিক উপস্থিতি কমানোর হুমকি পুনর্ব্যক্ত করেন। ১৯৫০ থেকে ১৯৫৩ সালের কোরিয়ান যুদ্ধের পর থেকে দক্ষিণ কোরিয়া মার্কিন মিত্র হিসেবে রয়েছে।",
+        "details_en": "In November, Mr. Trump said he expected to meet Mr. Kim at an APEC summit in China, but no meeting took place. Mr. Kim visited China for talks with President Xi Jinping shortly afterwards. The U.S. President then doubled down on his repeated threats to reduce the American military presence in South Korea, a U.S. ally since the 1950-3 Korean War that split the peninsula.",
+        "hook_bn": "আগামী বছর কিম জং উনের সঙ্গে বৈঠক করবেন ট্রাম্প",
+        "kicker_bn": "নতুন তারিখ",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-19T07:02:00.710391+00:00"
+        "checked_at": "2026-12-19T08:02:01.454326+00:00"
+      }
+    },
+    {
+      "story_id": "90416563-211f-5161-acbe-af163f95f7bf",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#DonaldTrump",
+        "#Cuba",
+        "#UnitedStates",
+        "#Venezuela"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/cd6ghu/article71834127.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-19T05:10:07+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.12,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/something-very-dramatic-and-positive-will-happen-in-cuba-trump/article71834096.ece",
+          "title": "‘Something very dramatic and positive will happen in Cuba’: Trump",
+          "snippet": "‘Something very dramatic and positive will happen in Cuba’: Trump"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কিউবায় নাটকীয় ও ইতিবাচক পরিবর্তন আসবে: ট্রাম্প",
+        "title_en": "Something dramatic and positive will happen in Cuba: Trump",
+        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন, আগামী দুই বছরের মধ্যে কিউবায় অত্যন্ত নাটকীয় ও ইতিবাচক কিছু ঘটবে।",
+        "summary_en": "U.S. President Donald Trump said that something very dramatic and positive will happen in Cuba in the next two years.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T05:10:07+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন, আগামী দুই বছরের মধ্যে কিউবায় অত্যন্ত নাটকীয় ও ইতিবাচক কিছু ঘটবে।",
+        "lead_en": "U.S. President Donald Trump said that something very dramatic and positive will happen in Cuba in the next two years.",
+        "bullets_bn": [
+          "ফ্লোরিডায় সাংবাদিকদের সঙ্গে কথা বলার সময় ট্রাম্প এই মন্তব্য করেন।",
+          "নির্দিষ্ট কোনো বিষয়ে আলোচনা করতে চান না বলে জানান মার্কিন প্রেসিডেন্ট।",
+          "কিছু শাসনব্যবস্থা পতনের মুখে রয়েছে এবং তাদের পতনের কোনো বিকল্প নেই বলে মন্তব্য করেন তিনি।"
+        ],
+        "bullets_en": [
+          "Mr. Trump made the remark while speaking to reporters in Florida.",
+          "The U.S. President stated that he did not want to discuss specifics.",
+          "He said some regimes are going to topple and they are not going to have a choice."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কিউবার কমিউনিস্ট সরকারের অন্যতম প্রধান মিত্র ভেনেজুয়েলার সমাজতান্ত্রিক প্রেসিডেন্টকে ক্ষমতাচ্যুত করার পর, ২০২৬ সালের শুরুর দিকে দেশটির ওপর চাপ বাড়াতে শুরু করে যুক্তরাষ্ট্র। এর মধ্যেই মার্কিন সামরিক পদক্ষেপের সম্ভাবনা নিয়ে জল্পনা বাড়ছে।",
+        "details_en": "The United States began ramping up pressure on Cuba at the start of 2026 after overthrowing the socialist president of Venezuela, a vital ally to the communist-led island, amid growing speculation over possible American military action.",
+        "hook_bn": "কিউবায় নাটকীয় ও ইতিবাচক কিছু ঘটবে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-19T08:02:01.454326+00:00"
       }
     }
   ]
