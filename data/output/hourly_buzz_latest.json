@@ -1,83 +1,144 @@
 {
-  "updated_at": "2026-12-19T22:00:47.332511",
-  "total_stories": 1,
+  "updated_at": "2026-12-19T23:01:09.706695",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "7faedd95-f6ad-5410-83d8-0fae839728fd",
-      "primary_category": "world_diplomacy",
+      "story_id": "61972afc-8558-51ae-bec3-3a6cb094efa6",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "climate_environment",
-        "governance_law"
+        "governance_law",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Chile",
-        "#AngloAmerican",
-        "#LosBronces"
+        "#AhmedAazamKhan",
+        "#LiberationWarAffairsMinistry",
+        "#DhakaSouthCityCorporation",
+        "#FreedomFighters"
       ],
-      "image_url": "https://images.unsplash.com/photo-1647618920221-43306af5c58d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y2hpbGUlMjBzdXNwZW5kcyUyMGFuZ2xvJTIwYW1lcmljYW4lMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NzcxNzY4OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_ad23d1ec6130e31461e87a605873d751.jpg",
       "image_caption": null,
-      "published_at": "2026-12-19T21:30:00+00:00",
+      "published_at": "2026-12-19T23:01:17.882619+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.4261,
+      "rank_score": 2.4995,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-          "title": "Chile suspends Anglo American copper mine after pollution spill",
-          "snippet": "Chile suspends Anglo American copper mine after pollution spill"
-        },
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "snippet": "Anglo American copper mine in Chile ordered to suspend operations after spill"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/minister-announces-plans-to-raise-allowances-for-freedom-fighters",
+          "title": "Minister announces plans to raise allowances for freedom fighters",
+          "snippet": "Minister announces plans to raise allowances for freedom fighters"
         }
       ],
       "daily_buzz": {
-        "title_bn": "চিলিতে এংলো আমেরিকান তামার খনি সাময়িক স্থগিত",
-        "title_en": "Chile suspends Anglo American copper mine after pollution spill",
-        "summary_bn": "দূষণের কারণে চিলি এংলো আমেরিকান কোম্পানির লস ব্রোঞ্জেস তামার খনির কার্যক্রম ১০ দিনের জন্য স্থগিত করেছে।",
-        "summary_en": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills.",
+        "title_bn": "মুক্তিযোদ্ধাদের ভাতা বাড়ানোর পরিকল্পনা মন্ত্রীর",
+        "title_en": "Minister announces plans to raise allowances for freedom fighters",
+        "summary_bn": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রী আহমেদ আযম খান মুক্তিযোদ্ধাদের মাসিক সম্মানী ও ভাতা বাড়ানোর পরিকল্পনা ঘোষণা করেছেন।",
+        "summary_en": "Liberation War Affairs Minister Ahmed Aazam Khan has announced plans to raise monthly honorariums and allowances for freedom fighters.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "climate_environment",
-          "governance_law"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-19T21:30:00+00:00",
-        "lead_bn": "দূষণের কারণে চিলি এংলো আমেরিকান কোম্পানির লস ব্রোঞ্জেস তামার খনির কার্যক্রম ১০ দিনের জন্য স্থগিত করেছে।",
-        "lead_en": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills.",
+        "published_at": "2026-12-19T23:01:17.882619+00:00",
+        "lead_bn": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রী আহমেদ আযম খান মুক্তিযোদ্ধাদের মাসিক সম্মানী ও ভাতা বাড়ানোর পরিকল্পনা ঘোষণা করেছেন।",
+        "lead_en": "Liberation War Affairs Minister Ahmed Aazam Khan has announced plans to raise monthly honorariums and allowances for freedom fighters.",
         "bullets_bn": [
-          "দূষণের ফলে সান্তিয়াগোর নিকটবর্তী একটি নদী দূষিত হয়েছে।",
-          "চিলির পরিবেশগত নিয়ন্ত্রক সংস্থা এই খনির কাজ স্থগিতের আদেশ দিয়েছে।",
-          "এই ঘটনার জেরে খনিটির বিরুদ্ধে নিয়ন্ত্রক অভিযোগ ও একটি ফৌজদারি তদন্ত শুরু হয়েছে।"
+          "মন্ত্রী জানান তিনি প্রধানমন্ত্রীকে ২০ হাজার টাকার মাসিক ভাতা বাড়ানো এবং উৎসব বোনাস সর্বোচ্চ পর্যায়ে নিয়ে যাওয়ার বিষয়ে পরামর্শ দেবেন।",
+          "ডিএসসিসির তথ্যানুযায়ী, অনুষ্ঠানে রাজধানী জুড়ে প্রায় ১ হাজার ৫০০ মুক্তিযোদ্ধা উপস্থিত ছিলেন।",
+          "ডিএসসিসি প্রশাসক ও ঢাকা মহানগর দক্ষিণ বিএনপি আহ্বায়ক মো. আবদুস সালাম নতুন তালিকাভুক্তি বন্ধের আহ্বান জানান।"
         ],
         "bullets_en": [
-          "Pollution spills contaminated a river near Santiago.",
-          "Chile's environmental watchdog ordered the mine to halt work for 10 days.",
-          "The incident prompted regulatory charges and a criminal investigation."
+          "The minister said he will consult the prime minister to increase the Tk 20,000 monthly allowance and push festival bonuses.",
+          "Roughly 1,500 freedom fighters from across the capital attended the event, according to a DSCC statement.",
+          "DSCC Administrator and Dhaka South BNP Convenor Md Abdus Salam urged the government to halt new enlistments."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সান্তিয়াগোর কাছে দূষণ ছড়িয়ে পড়ার পর চিলির পরিবেশগত নিয়ন্ত্রক সংস্থা রাজধানী সংলগ্ন এই খনির ওপর কার্যক্রম বন্ধের নির্দেশ জারি করে।",
-        "details_en": "Following pollution spills near Santiago, Chile's environmental watchdog and regulatory authorities ordered the mine east of the capital to suspend operations.",
-        "hook_bn": "চিলিতে তামার খনিতে দূষণের জেরে স্থগিতাদেশ",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "মুক্তিযোদ্ধাদের ভাতা বাড়ানোর পরিকল্পনা",
+        "kicker_bn": "ভাতা বৃদ্ধি",
+        "share_value": false,
+        "question_bn": "মুক্তিযোদ্ধাদের ভাতা ও অন্যান্য সুযোগ-সুবিধা বাড়ানো প্রসঙ্গে আপনার মতামত কী?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-19T23:02:09.607156+00:00"
+      }
+    },
+    {
+      "story_id": "9d534e34-6c93-5e5f-9e70-5b1f68f0159b",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Ukraine",
+        "#Russia",
+        "#Christmas"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1661435374449-e3356fea8129?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dWtyYWluaWFucyUyMGNlbGVicmF0ZSUyMGNocmlzdG1hcyUyMGRlc3BpdGUlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NzcyMTMxNnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-19T20:47:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.1963,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+          "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+          "snippet": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাশিয়ার বোমা হামলার মধ্যেও ইউক্রেনে বড়দিনের উৎসব পালিত হচ্ছে।",
+        "title_en": "Ukrainians celebrate Christmas despite Russian bombardment and hope for a miracle.",
+        "summary_bn": "রাশিয়ার বোমা হামলার মুখেও ইউক্রেনের মানুষ বিদ্যুৎহীনতা ও শীতের ঠান্ডা উপেক্ষা করে ছুটির দিনের আনন্দ ছড়ানোর চেষ্টা করছেন।",
+        "summary_en": "Despite Russian bombardment, power outages and winter winds, Ukrainians are trying to spread holiday cheer.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T20:47:00+00:00",
+        "lead_bn": "রাশিয়ার বোমা হামলার মুখেও ইউক্রেনের মানুষ বিদ্যুৎহীনতা ও শীতের ঠান্ডা উপেক্ষা করে ছুটির দিনের আনন্দ ছড়ানোর চেষ্টা করছেন।",
+        "lead_en": "Despite Russian bombardment, power outages and winter winds, Ukrainians are trying to spread holiday cheer.",
+        "bullets_bn": [
+          "ইউক্রেনীয়রা ছুটির দিনের ঐতিহ্য উদযাপন করে আনন্দ খুঁজে নিচ্ছেন।",
+          "অনেকেই অন্য মানুষের সঙ্গে সময় কাটিয়ে আশা খুঁজে পাচ্ছেন।",
+          "শীতের তীব্র বাতাস ও বিদ্যুৎহীনতার মধ্যেও উৎসব পালিত হচ্ছে।"
+        ],
+        "bullets_en": [
+          "Many find hope in celebrating holiday traditions.",
+          "People are spending time with others during the holiday.",
+          "Festivities continue despite power outages and biting winter winds."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাশিয়ার লাগাতার বোমা হামলার মুখে ইউক্রেনের মানুষ বিদ্যুৎহীনতা এবং তীব্র শীতের বাতাস মোকাবেলা করছেন। এর মধ্যেও তারা ছুটির দিনের ঐতিহ্য উদযাপন এবং একে অপরের সঙ্গে সময় কাটানোর মাধ্যমে উৎসবের আনন্দ বজায় রাখার চেষ্টা চালিয়ে যাচ্ছেন।",
+        "details_en": "Amid ongoing Russian bombardment, power outages and biting winter winds, Ukrainians are doing their best to spread holiday cheer by celebrating traditions and spending time together.",
+        "hook_bn": "রাশিয়ার বোমা হামলার মাঝেও ইউক্রেনে বড়দিন উদযাপন",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 3.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-19T22:01:37.032939+00:00"
+        "checked_at": "2026-12-19T23:02:09.607156+00:00"
       }
     }
   ]
