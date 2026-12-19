@@ -1,76 +1,9 @@
 {
-  "updated_at": "2026-12-19T05:00:58.497243",
-  "total_stories": 4,
+  "updated_at": "2026-12-19T06:00:48.596948",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "bb92574e-c42a-5068-9eeb-6932d17e7739",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment"
-      ],
-      "region": "national",
-      "tags": [
-        "#Climate",
-        "#Environment"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2F69u6luzh%2F19.-Dhaka-air-pollution.jfif?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-19T04:27:18+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.7419,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/environment/fip2a157x3",
-          "title": "বিশ্বে বায়ুদূষণে ঢাকা তৃতীয়, নগরীর ৩ স্থানে মারাত্মক দূষণ",
-          "snippet": "বিশ্বে বায়ুদূষণে ঢাকা তৃতীয়, নগরীর ৩ স্থানে মারাত্মক দূষণ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বিশ্বে বায়ুদূষণে ঢাকা তৃতীয় অবস্থানে রয়েছে",
-        "title_en": "Dhaka ranks third in global air pollution",
-        "summary_bn": "সুইজারল্যান্ডভিত্তিক বায়ুমান পর্যবেক্ষণকারী প্রতিষ্ঠান আইকিউএয়ারের লাইভ সূচকে বিশ্বের ১২৪ নগরীর মধ্যে বায়ুদূষণে তৃতীয় অবস্থানে রয়েছে ঢাকা।",
-        "summary_en": "Dhaka ranked third among 124 global cities in air pollution on the live index of Swiss air quality monitoring organization IQAir.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T04:27:18+00:00",
-        "lead_bn": "সুইজারল্যান্ডভিত্তিক বায়ুমান পর্যবেক্ষণকারী প্রতিষ্ঠান আইকিউএয়ারের লাইভ সূচকে বিশ্বের ১২৪ নগরীর মধ্যে বায়ুদূষণে তৃতীয় অবস্থানে রয়েছে ঢাকা।",
-        "lead_en": "Dhaka ranked third among 124 global cities in air pollution on the live index of Swiss air quality monitoring organization IQAir.",
-        "bullets_bn": [
-          "আইকিউএয়ারের সূচকে ঢাকার বায়ুমান ছিল ২৭৮, যা অত্যন্ত অস্বাস্থ্যকর হিসেবে চিহ্নিত হয়েছে।",
-          "আফগানিস্তানের রাজধানী কাবুল ৬৫১ একিউআই নিয়ে বিশ্বে বায়ুদূষণে শীর্ষে রয়েছে এবং পাকিস্তানের লাহোর দ্বিতীয় অবস্থানে রয়েছে।",
-          "ঢাকার বারিধারার পার্ক রোড, বাড্ডা-গুলশান লেক ড্রাইভ রোড ও বসুন্ধরা আবাসিক এলাকার বায়ুমান দুর্যোগপূর্ণ অবস্থায় রয়েছে।"
-        ],
-        "bullets_en": [
-          "Dhaka recorded an air quality index of 278 on IQAir's index, which was marked as very unhealthy.",
-          "Afghanistan's capital Kabul topped global air pollution with an AQI of 651, followed by Pakistan's Lahore in second place.",
-          "Air quality remained in the hazardous category at Baridhara Park Road, Badda-Gulshan Lake Drive Road, and Bashundhara Residential Area in Dhaka."
-        ],
-        "impact_bn": "এই দূষিত বাতাসে সুস্থ মানুষেরও স্বাস্থ্যঝুঁকি তৈরি হতে পারে এবং শিশু, প্রবীণ, অন্তঃসত্ত্বা নারী ও শ্বাসতন্ত্রের রোগে আক্রান্ত ব্যক্তিদের ঝুঁকি বেশি।",
-        "impact_en": "This polluted air can pose health risks even to healthy people, with higher risks for children, the elderly, pregnant women, and those with respiratory diseases.",
-        "details_bn": "আইকিউএয়ারের তথ্য অনুযায়ী সকাল আটটা থেকে নয়টার মধ্যে ঢাকার একিউআই ছিল ২৮২ এবং বাতাসে দূষণের প্রধান উপাদান ছিল অতিক্ষুদ্র বস্তুকণা পিএম ২.৫। ঢাকার আশপাশের সাভারের একিউআই ছিল ৪০২ এবং টঙ্গীতে ছিল ২৮৮। শীত মৌসুমে ইটভাটা, যানবাহনের ধোঁয়া, নির্মাণকাজের ধুলা ও শিল্পকারখানার নির্গমনের কারণে ঢাকার বায়ুদূষণ বেড়ে যায়।",
-        "details_en": "According to IQAir, Dhaka's AQI was 282 between 8 am and 9 am, with PM2.5 as the primary pollutant. Savar recorded an AQI of 402 and Tongi recorded 288. Air pollution in Dhaka usually increases during the winter season due to brick kilns, vehicle smoke, construction dust, and industrial emissions.",
-        "hook_bn": "ঢাকার বায়ুমান খুব অস্বাস্থ্যকর",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার এলাকার বায়ুর বর্তমান অবস্থা কেমন?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T05:02:03.093498+00:00"
-      }
-    },
-    {
-      "story_id": "bd8a0c56-e0a4-539c-aba8-71a028c00209",
+      "story_id": "5a5589ad-bc36-5fd2-b5ca-dc15e0dc4f8b",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -80,51 +13,260 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk3NjU2NDkxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/93b2/live/7d7e2820-fa55-11f1-83aa-1be806eb3ef7.jpg",
       "image_caption": null,
-      "published_at": "2026-12-19T04:47:55+00:00",
+      "published_at": "2026-12-19T05:13:15+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5537,
+      "importance_score": 6.5,
+      "rank_score": 4.0303,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191621",
-          "title": "আওয়ামী লীগের বিক্ষোভে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
-          "snippet": "আওয়ামী লীগের বিক্ষোভে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ"
+          "name": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cq4gnnl45kjxo?at_medium=RSS&at_campaign=rss",
+          "title": "আওয়ামী লীগ নেতা ধরতে রাতে মব, মামলা ও গ্রেফতার নিয়ে উদ্বেগ",
+          "snippet": "আওয়ামী লীগ নেতা ধরতে রাতে মব, মামলা ও গ্রেফতার নিয়ে উদ্বেগ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "আওয়ামী লীগের বিক্ষোভে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
-        "title_en": "Traffic halted on Dhaka-Barishal highway due to Awami League protest",
-        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ডাকা লকডাউন ঘিরে মাদারীপুরের রাজৈর উপজেলার উত্তর টেকেরহাটে দলটির কর্মী-সমর্থকরা বিক্ষোভ করেছেন।",
-        "summary_en": "Awami League activists and supporters are protesting in Uttar Tekerhat of Madaripur's Rajoir upazila surrounding the lockdown called by the banned party.",
+        "title_bn": "আওয়ামী লীগ নেতা ধরতে রাতে মব ও অর্থ আদায়ের অভিযোগ উঠেছে",
+        "title_en": "Allegations rise of mobs and extortion at night targeting Awami League leaders",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের ধরতে গভীর রাতে বাড়িতে ঢুকে মব সৃষ্টি এবং অর্থ আদায়ের অভিযোগ উঠেছে।",
+        "summary_en": "Allegations have emerged of late-night mob creation, house intrusions, and extortion to capture activists of the banned Awami League.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-19T04:47:55+00:00",
-        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ডাকা লকডাউন ঘিরে মাদারীপুরের রাজৈর উপজেলার উত্তর টেকেরহাটে দলটির কর্মী-সমর্থকরা বিক্ষোভ করেছেন।",
-        "lead_en": "Awami League activists and supporters are protesting in Uttar Tekerhat of Madaripur's Rajoir upazila surrounding the lockdown called by the banned party.",
+        "published_at": "2026-12-19T05:13:15+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের ধরতে গভীর রাতে বাড়িতে ঢুকে মব সৃষ্টি এবং অর্থ আদায়ের অভিযোগ উঠেছে।",
+        "lead_en": "Allegations have emerged of late-night mob creation, house intrusions, and extortion to capture activists of the banned Awami League.",
         "bullets_bn": [
-          "বিক্ষোভের কারণে ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ রয়েছে।",
-          "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এই লকডাউন ডেকেছিল।",
-          "মাদারীপুরের রাজৈর উপজেলার উত্তর টেকেরহাটে এই বিক্ষোভ జరుగుছে।"
+          "ঢাকার মোহাম্মদপুর এলাকায় গত ১২ই ডিসেম্বর রাতে এক ব্যবসায়ীর বাড়িতে পুলিশ পরিচয়ে প্রবেশ করে দশ লাখ টাকা আদায়ের অভিযোগ পাওয়া গেছে।",
+          "সাবেক জনপ্রতিনিধি ও আওয়ামী লীগ নেতাদের বাড়িতে দলবদ্ধভাবে প্রবেশ করে পুলিশে ধরিয়ে দেওয়ার আগে মূল্যবান সামগ্রী লুটপাটের অভিযোগ উঠেছে।",
+          "আইনজীবীরা রাজনৈতিক নেতাকর্মীদের সম্পৃক্ততা, পুলিশের ভূমিকা এবং গ্রেপ্তারের ক্ষেত্রে আইনি সুরক্ষা অনুসরণ নিয়ে প্রশ্ন তুলেছেন।"
         ],
         "bullets_en": [
-          "Traffic movement on the Dhaka-Barishal highway remains suspended due to the protest.",
-          "The banned Awami League had called this lockdown.",
-          "This protest is taking place in Uttar Tekerhat of Madaripur's Rajoir upazila."
+          "Ten lakh taka was reportedly extorted on the night of December ১২ after individuals posing as police entered a businessman's home in Mohammadpur, Dhaka.",
+          "Groups have allegedly entered the homes of former public representatives and Awami League leaders to loot valuables before handing them to police.",
+          "Lawyers have raised questions regarding the involvement of political activists, the role of police, and whether legal protections for arrests are followed."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+        "details_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের খুঁজে বের করে পুলিশে ধরিয়ে দেওয়ার বেশ কিছু ঘটনা সম্প্রতি সামাজিক যোগাযোগমাধ্যম ও গণমাধ্যমে আলোচনায় এসেছে। এসব ঘটনায় রাজনৈতিক দলের নেতাকর্মীরা কেন আইনশৃঙ্খলা রক্ষাকারী বাহিনীর ভূমিকা পালন করছেন, সেই প্রশ্নও উঠছে। তবে উদ্বেগ আরও বেড়েছে গভীর রাতে বাড়িতে ঢুকে মব সৃষ্টি, ভয়ভীতি প্রদর্শন, লুটপাট এবং মামলা ও গ্রেপ্তারের ভয় দেখিয়ে অর্থ আদায়ের অভিযোগ সামনে আসায়। ঢাকায় এমন ঘটনার তথ্য পেয়েছে বিবিসি বাংলা। ঘটনার পর থেকে ক্ষতিগ্রস্ত পরিবারটি এতটাই আতঙ্কিত যে নিজেদের পরিচয় প্রকাশ কিংবা বিষয়টি গণমাধ্যমে আসুক, তারা তা চান না এবং নিরাপত্তার আশঙ্কায় থানায় কোনো অভিযোগও করেননি।",
+        "details_en": "Several incidents of finding and handing over activists of the banned Awami League to police have recently been discussed in social and mainstream media. Questions are rising why political party activists are playing the role of law enforcement agencies. Concern has increased further as allegations of late-night mob creation, intimidation, looting, and extortion using threats of cases and arrests have come forward. BBC Bangla received information about such an incident in Dhaka. Since the incident, the affected family is so terrified that they do not want their identity revealed or the matter in the media, and out of safety fears, they did not even file a complaint at the police station.",
+        "hook_bn": "গভীর রাতে বাড়িতে মব সৃষ্টি ও অর্থ আদায়",
         "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-19T06:02:52.488364+00:00"
+      }
+    },
+    {
+      "story_id": "3ab8c546-8a7c-5958-b988-6859f5337779",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/dhormoghot.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-19T04:39:25+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.324,
+      "sources": [
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1235074/",
+          "title": "সুনামগঞ্জে রোববার থেকে অনির্দিষ্টকালের পরিবহন ধর্মঘটের ডাক",
+          "snippet": "সুনামগঞ্জে রোববার থেকে অনির্দিষ্টকালের পরিবহন ধর্মঘটের ডাক"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সুনামগঞ্জে রোববার থেকে অনির্দিষ্টকালের পরিবহন ধর্মঘটের ডাক দিয়েছে শ্রমিক ইউনিয়ন",
+        "title_en": "Transport union calls indefinite transport strike in Sunamganj from Sunday",
+        "summary_bn": "বাস শ্রমিক সুজন মিয়ার গ্রেফতারের প্রতিবাদ এবং মুক্তির দাবিতে সুনামগঞ্জে রোববার থেকে অনির্দিষ্টকালের পরিবহন ধর্মঘটের ডাক দেওয়া হয়েছে।",
+        "summary_en": "An indefinite transport strike has been called in Sunamganj from Sunday protesting bus worker Sujan Mia's arrest and demanding his release.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T04:39:25+00:00",
+        "lead_bn": "বাস শ্রমিক সুজন মিয়ার গ্রেফতারের প্রতিবাদ এবং মুক্তির দাবিতে সুনামগঞ্জে রোববার থেকে অনির্দিষ্টকালের পরিবহন ধর্মঘটের ডাক দেওয়া হয়েছে।",
+        "lead_en": "An indefinite transport strike has been called in Sunamganj from Sunday protesting bus worker Sujan Mia's arrest and demanding his release.",
+        "bullets_bn": [
+          "১৮ ডিসেম্বর রাতে সুনামগঞ্জ শহরের মল্লিকপুর বাসস্ট্যান্ডে আয়োজিত এক সংবাদ সম্মেলনে ধর্মঘটের এই ঘোষণা দেওয়া হয়।",
+          "সংবাদ সম্মেলনে বক্তব্য দেন জেলা বাস, মিনিবাস, কোচ, মাইক্রোবাস শ্রমিক ইউনিয়নের সভাপতি মো. সুজাউল কবির ও সাধারণ সম্পাদক মো. নুরুল হক।",
+          "মিথ্যা মামলায় গত ১১ নভেম্বর বাস শ্রমিক সুজন মিয়াকে গ্রেফতার করা হয় বলে জানান শ্রমিক নেতারা।"
+        ],
+        "bullets_en": [
+          "The strike was announced at a press conference organized at the Mallikpur bus stand in Sunamganj town on the night of December 18.",
+          "District bus, minibus, coach, and microbus workers union president Md. Sujaul Kabir and general secretary Md. Nurul Haque spoke at the press conference.",
+          "Union leaders stated that bus worker Sujan Mia was arrested in a false case on November 11."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "শ্রমিক নেতারা জানান, সিলেটের গোয়াইনঘাটের রাতারগুলের একটি রিসোর্টে আওয়ামী লীগের সাবেক সংসদ সদস্য রনজিত সরকারের সভা অনুষ্ঠিত হয়েছিল। সেটি আওয়ামী লীগ নেতাদের সভা, তা বাস শ্রমিকরা আগে জানতেন না। শিক্ষা সফরের নামে কিছু মানুষ বাস ভাড়া করেছিলেন এবং বিষয়টি না জেনেই শ্রমিকরা বাস নিয়ে রাতারগুলে গিয়েছিলেন। এর আগে ২৪ নভেম্বর বাস শ্রমিক সুজন মিয়ার মুক্তির দাবিতে সুনামগঞ্জ শহরের মল্লিকপুর বাসস্ট্যান্ডের সামনে মানববন্ধন করে সুনামগঞ্জ জেলা বাস-মিনিবাস শ্রমিক ইউনিয়ন এবং ২০ ডিসেম্বর সকাল থেকে সুনামগঞ্জ-সিলেট সড়কে অনির্দিষ্টকালের পরিবহন ধর্মঘটের হুঁশিয়ারি দেওয়া হয়েছিল।",
+        "details_en": "Union leaders stated that a meeting of former Awami League MP Ronjit Sarker was held at a resort in Ratargul, Gowainghat, Sylhet. Bus workers did not know beforehand that it was an Awami League leaders' meeting. Some people hired buses in the name of an educational tour, and workers went to Ratargul with the buses without knowing the matter. Earlier on November 24, the Sunamganj District Bus-Minibus Workers Union formed a human chain in front of the Mallikpur bus stand in Sunamganj town demanding Sujan Mia's release and warned of an indefinite transport strike on the Sunamganj-Sylhet road from the morning of December 20.",
+        "hook_bn": "সুনামগঞ্জে রোববার থেকে অনির্দিষ্টকালের পরিবহন ধর্মঘট",
+        "kicker_bn": "নতুন তারিখ",
         "share_value": true,
+        "question_bn": "এই ধর্মঘটের কারণে আপনার যাতায়াতে কেমন সমস্যা হতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-19T06:02:52.488364+00:00"
+      }
+    },
+    {
+      "story_id": "c1957d8d-3e74-5cb5-81fc-8a399e5870d7",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law",
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Haiti",
+        "#GangSuppressionForce",
+        "#UnitedNations"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/19/haiti.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-19T03:35:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.1242,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-haiti-sign-agreement-facilitate-deployment-gang-suppression-force-1636946",
+          "title": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force",
+          "snippet": "Bangladesh, Haiti sign agreement to facilitate deployment of Gang Suppression Force"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশ ও হাইতি গ্ল্যাং সাপ্রেশন ফোর্স চুক্তি সই করেছে",
+        "title_en": "Bangladesh and Haiti sign Gang Suppression Force agreement",
+        "summary_bn": "বাংলাদেশ ও হাইতি হাইতিতে গ্যাং সাপ্রেশন ফোর্সের মোতায়েন সহজ করতে একটি স্ট্যাটাস অব ফোর্সেস চুক্তি সই করেছে।",
+        "summary_en": "Bangladesh and Haiti have signed an agreement to facilitate the deployment of the Gang Suppression Force in Haiti.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T03:35:00+00:00",
+        "lead_bn": "বাংলাদেশ ও হাইতি হাইতিতে গ্যাং সাপ্রেশন ফোর্সের মোতায়েন সহজ করতে একটি স্ট্যাটাস অব ফোর্সেস চুক্তি সই করেছে।",
+        "lead_en": "Bangladesh and Haiti have signed an agreement to facilitate the deployment of the Gang Suppression Force in Haiti.",
+        "bullets_bn": [
+          "নিউইয়র্কে জাতিসংঘের বাংলাদেশ স্থায়ী মিশনে এই চুক্তি সই হয়।",
+          "বাংলাদেশের পক্ষে রাষ্ট্রদূত শানচিতা হক এবং হাইতির পক্ষে রাষ্ট্রদূত পিয়ের এরিক পিয়ের চুক্তি সই করেন।",
+          "এই চুক্তির ফলে বাংলাদেশ সশস্ত্র বাহিনী ও পুলিশের দেড় হাজারেরও বেশি সদস্যের অংশগ্রহণ সহজ হবে।"
+        ],
+        "bullets_en": [
+          "The agreement was signed at the Permanent Mission of Bangladesh to the United Nations in New York.",
+          "Ambassador Shanchita Haque signed for Bangladesh and Ambassador Pierre Ericq Pierre signed for Haiti.",
+          "The agreement will facilitate the participation of more than 1,500 personnel from the Bangladesh Armed Forces and Police."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "১৯ ডিসেম্বর প্রকাশিত বাংলাদেশ স্থায়ী মিশনের এক প্রেস বিজ্ঞপ্তিতে জানানো হয়, হাইতির নিরাপত্তা চ্যালেঞ্জ মোকাবেলায় আন্তর্জাতিক প্রচেষ্টার অংশ হিসেবে এই চুক্তি সই হয়েছে। চুক্তিটি হাইতির জাতীয় পুলিশ ও সশস্ত্র বাহিনীকে সহায়তা করবে এবং মানবিক সহায়তা ও প্রাতিষ্ঠানিক সক্ষমতা বৃদ্ধির পরিবেশ তৈরি করবে বলে আশা করা হচ্ছে।",
+        "details_en": "According to a press release issued by the Permanent Mission of Bangladesh to the UN on 19 December, the agreement was signed as part of international efforts to address Haiti's security challenges. The initiative aims to support the Haitian National Police and Armed Forces while creating an enabling environment for humanitarian assistance and institutional capacity-building.",
+        "hook_bn": "হাইতিতে যাবে বাংলাদেশি বাহিনী",
+        "kicker_bn": "নতুন চুক্তি",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-19T06:02:52.488364+00:00"
+      }
+    },
+    {
+      "story_id": "ca96c482-d633-5e3e-932d-6b99c835f09e",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/IGP.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-19T03:06:33+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.0398,
+      "sources": [
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1235056/",
+          "title": "৪ জেলায় একটি দল শিশুদের হাতে অস্ত্র তুলে দিচ্ছে বলে অভিযোগ আইজিপি’র",
+          "snippet": "৪ জেলায় একটি দল শিশুদের হাতে অস্ত্র তুলে দিচ্ছে বলে অভিযোগ আইজিপি’র"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চার জেলায় শিশুদের হাতে অস্ত্র তুলে দেওয়া হচ্ছে বলে আইজিপির অভিযোগ",
+        "title_en": "IGP alleges a party is giving weapons to children in four districts",
+        "summary_bn": "পুলিশের মহাপরিদর্শক মো. আলী হোসেন ফকির অভিযোগ করেছেন যে গোপালগঞ্জ, ফরিদপুর, শরীয়তপুর ও মাদারীপুরে ছোট ছোট শিশুদের হাতে একটি দল অস্ত্র তুলে দিচ্ছে।",
+        "summary_en": "Inspector General of Police Md. Ali Hossain Fakir alleged that a party is handing weapons to small children in Gopalganj, Faridpur, Shariatpur and Madaripur.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T03:06:33+00:00",
+        "lead_bn": "পুলিশের মহাপরিদর্শক মো. আলী হোসেন ফকির অভিযোগ করেছেন যে গোপালগঞ্জ, ফরিদপুর, শরীয়তপুর ও মাদারীপুরে ছোট ছোট শিশুদের হাতে একটি দল অস্ত্র তুলে দিচ্ছে।",
+        "lead_en": "Inspector General of Police Md. Ali Hossain Fakir alleged that a party is handing weapons to small children in Gopalganj, Faridpur, Shariatpur and Madaripur.",
+        "bullets_bn": [
+          "নিষিদ্ধ ঘোষিত আওয়ামী লীগের পলাতক নেতাকর্মীরা সহিংসতা ও নাশকতা চালাচ্ছে বলে উল্লেখ করেন আইজিপি।",
+          "তিনি বলেন, ১ হাজার ৪০০ মানুষকে হত্যা এবং ৪০ হাজার মানুষকে পঙ্গু করার পরও তাদের রক্তপিপাসা মেটেনি।",
+          "দেশের অর্থনৈতিক অগ্রগতি ও বিনিয়োগের পরিবেশ নিশ্চিত করতে আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখার ওপর গুরুত্বারোপ করেন তিনি।"
+        ],
+        "bullets_en": [
+          "The IGP stated that fugitive leaders and activists of the banned Awami League are carrying out violence and sabotage.",
+          "He said their bloodlust has not ended even after killing ১,৪০০ people and maiming ৪০,০০০ people.",
+          "He emphasized keeping the law and order situation normal to ensure economic progress and an investment environment."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রংপুর পুলিশ লাইন্সে শীতবস্ত্র বিতরণ অনুষ্ঠানে বক্তব্য দিতে গিয়ে পুলিশপ্রধান বলেন, ব্যাংক লুট করে নিয়ে যাওয়া অর্থ জনগণের বিরুদ্ধেই ব্যবহার করা হচ্ছে। তিনি মাদকের বিরুদ্ধে সামাজিক আন্দোলন গড়ে তোলার আহ্বান জানান এবং অপরাধ দমনে সাধারণ মানুষের সহযোগিতা কামনা করেন।",
+        "details_en": "While speaking at a winter clothes distribution event at the Rangpur Police Lines, the police chief said money looted from banks is being used against the people. He called for building a social movement against drugs and sought cooperation from ordinary people to curb crime.",
+        "hook_bn": "শিশুদের হাতে অস্ত্র তুলে দিচ্ছে একটি দল",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
@@ -132,138 +274,65 @@
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T05:02:03.093498+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-12-19T06:02:52.488364+00:00"
       }
     },
     {
-      "story_id": "963f6350-04ea-5922-ba4a-9fa9a070f14a",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-19%2Fjp5kirbu%2Fmunshigonjdh071020261219img-20261219-wa0015.jpg?rect=0%2C48%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-19T03:54:40+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3445,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/uj8d01epiy",
-          "title": "ঘন কুয়াশায় তিন গাড়ির সংঘর্ষ, ট্রাকে আটকা চালকের সহকারীকে জীবিত উদ্ধার",
-          "snippet": "ঘন কুয়াশায় তিন গাড়ির সংঘর্ষ, ট্রাকে আটকা চালকের সহকারীকে জীবিত উদ্ধার"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মুন্সিগঞ্জে ঘন কুয়াশায় তিন গাড়ির সংঘর্ষে ট্রাকের সহকারী জীবিত উদ্ধার",
-        "title_en": "Three vehicles collide in thick fog in Munshiganj, truck helper rescued alive",
-        "summary_bn": "মুন্সিগঞ্জের গজারিয়া উপজেলায় ঘন কুয়াশার কারণে ঢাকা-চট্টগ্রাম মহাসড়কে পরপর তিনটি গাড়ির সংঘর্ষে ট্রাকের সহকারী জীবিত উদ্ধার হয়েছেন।",
-        "summary_en": "A truck helper was rescued alive after three vehicles collided sequentially on the Dhaka-Chattogram highway due to thick fog in Munshiganj's Gazaria upazila.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T03:54:40+00:00",
-        "lead_bn": "মুন্সিগঞ্জের গজারিয়া উপজেলায় ঘন কুয়াশার কারণে ঢাকা-চট্টগ্রাম মহাসড়কে পরপর তিনটি গাড়ির সংঘর্ষে ট্রাকের সহকারী জীবিত উদ্ধার হয়েছেন।",
-        "lead_en": "A truck helper was rescued alive after three vehicles collided sequentially on the Dhaka-Chattogram highway due to thick fog in Munshiganj's Gazaria upazila.",
-        "bullets_bn": [
-          "ফায়ার সার্ভিসের দুটি ইউনিট অভিযান চালিয়ে দুমড়েমুচড়ে যাওয়া ট্রাকের ভেতর থেকে চালকের সহকারীকে জীবিত উদ্ধার করে।",
-          "এ ঘটনায় একটি কাভার্ড ভ্যানের চালক গুরুতর আহত হন।",
-          "মুন্সিগঞ্জ ফায়ার সার্ভিসের উপসহকারী পরিচালক মুহাম্মদ সফিকুল ইসলাম শীতের সময়ে সড়ক দুর্ঘটনা এড়াতে চালকদের বিশেষ সতর্কতা অবলম্বনের পরামর্শ দিয়েছেন।"
-        ],
-        "bullets_en": [
-          "Two Fire Service units conducted an operation and rescued the truck helper alive from inside the mangled truck.",
-          "A covered van driver was seriously injured in the incident.",
-          "Munshiganj Fire Service Deputy Assistant Director Muhammad Shafikul Islam advised drivers to exercise special caution to avoid road accidents during winter."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "চট্টগ্রাম যাওয়ার পথে একটি ট্রাকের সামনের চাকা খুলে যাওয়ায় সেটি ঢাকা-চট্টগ্রাম মহাসড়কে বিকল হয়ে যায়। পরে একই পথে আসা দ্রুতগতির একটি কাভার্ড ভ্যান ঘন কুয়াশার কারণে নিয়ন্ত্রণ হারিয়ে বিকল ট্রাকটির পেছনে ধাক্কা দেয়। এর কয়েক মিনিটের মধ্যে আরেকটি ট্রাক নিয়ন্ত্রণ হারিয়ে কাভার্ড ভ্যানটির পেছনে ধাক্কা দেয়। ফায়ার সার্ভিস সদস্যরা ঘটনাস্থলে গিয়ে ১৫ থেকে ২০ মিনিটের মধ্যে আটকে পড়া চালকের সহকারীকে উদ্ধার করেন। পরে আহত দুইজনকে গজারিয়া উপজেলা স্বাস্থ্য কমপ্লেক্সে পাঠানো হয়।",
-        "details_en": "While heading to Chattogram, a truck broke down on the Dhaka-Chattogram highway after its front wheel came off. Subsequently, a speeding covered van coming from the same direction lost control due to thick fog and hit the disabled truck from behind. Within minutes, another truck lost control and hit the covered van from behind. Fire service personnel went to the spot and rescued the trapped truck helper within 15 to 20 minutes. Later, the two injured persons were sent to Gazaria Upazila Health Complex.",
-        "hook_bn": "ঘন কুয়াশায় মুন্সিগঞ্জে তিন গাড়ির সংঘর্ষ",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T05:02:03.093498+00:00"
-      }
-    },
-    {
-      "story_id": "ec0331e8-f70e-5dd5-b10d-75c7bc2e00c4",
+      "story_id": "1b508d2f-c349-5ecb-baac-98e5789d1d3d",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "economy_business"
+        "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#ChinakuriMine",
-        "#WestBengal",
-        "#EasternCoalfieldsLimited"
+        "#UnitedStates",
+        "#Israel",
+        "#JeanneShaheen"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/15/india_coal_mine_collapse.png",
+      "image_url": "https://th-i.thgim.com/public/incoming/tc4i58/article71834197.ece/alternates/LANDSCAPE_1200/Army_Drones_52948.jpg",
       "image_caption": null,
-      "published_at": "2026-12-19T04:30:00+00:00",
+      "published_at": "2026-12-19T05:44:50+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4929,
+      "rank_score": 3.5401,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/south-asia/rescuers-reach-areas-where-20-miners-are-still-trapped-34-42-bodies-recovered",
-          "title": "Rescuers reach areas where 20 miners are still trapped, 34 of 42 bodies recovered",
-          "snippet": "Rescuers reach areas where 20 miners are still trapped, 34 of 42 bodies recovered"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+          "title": "U.S. approves $6 billion in arms sales to Israel",
+          "snippet": "U.S. approves $6 billion in arms sales to Israel"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পশ্চিমবঙ্গের চিনাকুরি কয়লাখনিতে ৩৪টি মরদেহ উদ্ধার, আটকে আছেন ২০ জন",
-        "title_en": "Rescuers reach trapped miners in West Bengal coal mine after 34 bodies recovered.",
-        "summary_bn": "পশ্চিমবঙ্গের পশ্চিম বর্ধমান জেলার চিনাকুরি কয়লাখনিতে বিস্ফোরণের পর আটকে থাকা ২০ জন শ্রমিকের এলাকায় পৌঁছেছেন উদ্ধারকারীরা।",
-        "summary_en": "Rescue teams reached the areas where 20 workers are feared trapped inside the blast-hit Chinakuri coal mine.",
+        "title_bn": "ইসরায়েলের কাছে ছয় বিলিয়ন ডলারের অস্ত্র বিক্রি যুক্তরাষ্ট্রের",
+        "title_en": "U.S. approves $6 billion in arms sales to Israel",
+        "summary_bn": "যুক্তরাষ্ট্রের হোয়াইট হাউস কংগ্রেসের অনুমোদন ছাড়াই ইসরায়েলের কাছে ৬ বিলিয়ন ডলারের অস্ত্র বিক্রির অনুমোদন দিয়েছে।",
+        "summary_en": "The White House approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "economy_business"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-19T04:30:00+00:00",
-        "lead_bn": "পশ্চিমবঙ্গের পশ্চিম বর্ধমান জেলার চিনাকুরি কয়লাখনিতে বিস্ফোরণের পর আটকে থাকা ২০ জন শ্রমিকের এলাকায় পৌঁছেছেন উদ্ধারকারীরা।",
-        "lead_en": "Rescue teams reached the areas where 20 workers are feared trapped inside the blast-hit Chinakuri coal mine.",
+        "published_at": "2026-12-19T05:44:50+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের হোয়াইট হাউস কংগ্রেসের অনুমোদন ছাড়াই ইসরায়েলের কাছে ৬ বিলিয়ন ডলারের অস্ত্র বিক্রির অনুমোদন দিয়েছে।",
+        "lead_en": "The White House approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval.",
         "bullets_bn": [
-          "ওভারনাইট অভিযানে আরও ১১টি মরদেহ উদ্ধার করা হয়েছে, যার ফলে মোট উদ্ধার হওয়া মরদেহের সংখ্যা দাঁড়াল ৩৪টিতে।",
-          "ইস্টার্ন কোলফিল্ডস লিমিটেডের একটি সরকারি প্রেস বুলেটিন অনুযায়ী, খনির ভেতর থেকে এখন পর্যন্ত মোট ৪২টি মরদেহ শনাক্ত করা হয়েছে।",
-          "উদ্ধারকর্মীরা আশা করছেন যে তারা সাইটে থাকা সমস্ত ব্যক্তিকে জীবিত বা মৃত অবস্থায় দ্রুত উদ্ধার করতে সক্ষম হবেন।"
+          "ডেমোক্রেট সিনেটর জিন শাহীন এই অস্ত্র বিক্রির নিন্দা জানিয়েছেন।",
+          "মার্কিন পররাষ্ট্র দফতর জানিয়েছে যে অস্ত্র বিক্রির মাধ্যমে ইসরায়েলের সুরক্ষায় দেশটির অঙ্গীকার অপরিবর্তিত রয়েছে।",
+          "ইসরায়েল গাজা ও অন্যান্য হুমকি মোকাবেলায় খরচ হওয়া অস্ত্রভাণ্ডার পুনরায় পূর্ণ করতে এই অস্ত্র ব্যবহার করবে।"
         ],
         "bullets_en": [
-          "Eleven more bodies were brought up during overnight operations, taking the total recovered to 34.",
-          "A total of 42 bodies have been located inside the mine, according to Eastern Coalfields Limited.",
-          "Officials expressed hope to complete the rescue and recovery of all located persons by night."
+          "U.S. Senator Jeanne Shaheen condemned the sale in a press release.",
+          "The U.S. State Department stated that America's commitment to Israel's security is ironclad and unwavering.",
+          "Israel will use the arms to replenish stockpiles spent defending against Hamas, Hezbollah and other threats."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "পশ্চিম বর্ধমান জেলার বিস্ফোরণকবলিত চিনাকুরি কয়লাখনিতে সাত দিন আগে এই বিস্ফোরণ ঘটে। একটি ভেন্টিলেশন ফ্যান নষ্ট হওয়ার কারণে ১২ ঘণ্টা কাজ বন্ধ থাকায় উদ্ধার অভিযান বড় ধাক্কা খেয়েছিল, যা আটকে থাকা শ্রমিকদের স্বজনদের মধ্যে ক্ষুব্ধ বিক্ষোভের জন্ম দেয়। যান্ত্রিক ত্রুটি সমাধানের পর কাজ পুনরায় শুরু হয়।",
-        "details_en": "The explosion occurred inside the Chinakuri coal mine in West Bengal's Paschim Bardhaman district seven days prior. The rescue operation suffered a major setback due to a ventilation fan malfunction that caused a 12-hour suspension, triggering protests by relatives before search resumed.",
-        "hook_bn": "খনিতে ৩৪ মৃতদেহ উদ্ধার, আটকে আরও ২০",
+        "details_bn": "১৯ ডিসেম্বর ২০২৬ তারিখে মার্কিন হোয়াইট হাউস কংগ্রেসের অনুমোদন এড়িয়ে ইসরায়েলের কাছে ৬ বিলিয়ন ডলারের অস্ত্র বিক্রির সিদ্ধান্ত নেয়। ডেমোক্রেট সিনেটর জিন শাহীন যুদ্ধবিরতির পরও গাজায় হামলা অব্যাহত থাকা এবং পশ্চিম তীরে বসতি স্থাপন ও সহিংসতা চলার প্রেক্ষাপটে এই অস্ত্র সরবরাহকে অকালিক বলে মন্তব্য করেন। মার্কিন পররাষ্ট্র দফতর জানিয়েছে, হামাস ও হিজবুল্লাহর মতো হুমকি মোকাবেলায় ইসরায়েল এই অস্ত্র ব্যবহার করবে।",
+        "details_en": "The White House approved the $6 billion weapons sale to Israel on December 19, 2026, bypassing Congress. Senator Jeanne Shaheen condemned the move, calling the delivery premature amid ongoing strikes in Gaza and West Bank settlement violence. The State Department stated the arms will help Israel replenish stockpiles used against Hamas and Hezbollah threats.",
+        "hook_bn": "ইসরায়েলের কাছে ৬ বিলিয়ন ডলারের অস্ত্র বিক্রি",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
@@ -271,10 +340,80 @@
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T05:02:03.093498+00:00"
+        "status": "unchecked",
+        "checked_at": "2026-12-19T06:02:52.488364+00:00"
+      }
+    },
+    {
+      "story_id": "d6799988-ba49-5bae-82ee-5a35111eb056",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#UnitedNations",
+        "#SecurityCouncil",
+        "#CatherinePollard"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25e70cb082-1797646092.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-19T03:28:14+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.1039,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+          "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+          "snippet": "UN to appoint caretaker leader after failing to pick new secretary-general"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নতুন মহাসচিব চয়নে ব্যর্থ হয়ে অন্তর্বর্তীকালীন নেতা বেছে নেবে জাতিসংঘ।",
+        "title_en": "UN to choose caretaker leader after failing to pick new secretary-general.",
+        "summary_bn": "নতুন মহাসচিব চয়নে ব্যর্থ হওয়ার পর জাতিসংঘ নিরাপত্তা পরিষদ একটি অন্তর্বর্তীকালীন নেতৃত্ব নিয়োগের সিদ্ধান্ত নিয়েছে।",
+        "summary_en": "The United Nations Security Council has resolved to name a caretaker leader after failing to agree on a new secretary-general.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-19T03:28:14+00:00",
+        "lead_bn": "নতুন মহাসচিব চয়নে ব্যর্থ হওয়ার পর জাতিসংঘ নিরাপত্তা পরিষদ একটি অন্তর্বর্তীকালীন নেতৃত্ব নিয়োগের সিদ্ধান্ত নিয়েছে।",
+        "lead_en": "The United Nations Security Council has resolved to name a caretaker leader after failing to agree on a new secretary-general.",
+        "bullets_bn": [
+          "কূটনীতিকদের মতে গায়নার জ্যেষ্ঠ কর্মকর্তা ক্যাথরিন পোলার্ডের নাম এই পদের জন্য প্রস্তাব করা হয়েছে।",
+          "পানামার রাষ্ট্রদূত ইলোয় আলফারো দে আলবা জানান, অন্তর্বর্তীকালীন এই নেতা প্রথমে দুই মাস দায়িত্ব পালন করবেন।",
+          "জাতিসংঘের ১৯৩ সদস্যের সাধারণ পরিষদ এ বিষয়ে চূড়ান্ত সিদ্ধান্ত নেবে।"
+        ],
+        "bullets_en": [
+          "Catherine Pollard, a senior UN official from Guyana, has been put forward for the job, according to diplomats.",
+          "Panama’s ambassador Eloy Alfaro de Alba stated the caretaker would initially serve for two months.",
+          "The 193-member General Assembly would then make the final decision."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "অ্যান্টোনিও গুতেরেসের ১০ বছরের মেয়াদ ৩১ ডিসেম্বর শেষ হচ্ছে। ক্যাথরিন পোলার্ড ১৯৮৯ সালে জাতিসংঘে যোগ দেন এবং বর্তমানে ব্যবস্থাপনা কৌশল, নীতি ও কমপ্লায়েন্স বিষয়ক আন্ডার-সেক্রেটারি-জেনারেল হিসেবে দায়িত্ব পালন করছেন। বাজেট ও অর্থের ওপর মনোযোগ দেওয়া ৬৬ বছর বয়সী এই কর্মকর্তা তীব্র অর্থসংকট মোকাবিলায় সংস্থাকে সহায়তা করেছেন।",
+        "details_en": "Antonio Guterres’s 10-year term as secretary-general ends on December 31. Pollard, 66, joined the UN in 1989 and currently serves as under-secretary-general for management strategy, policy and compliance. Her career has focused on budgets and finance rather than peace and security, helping the organisation cope with a severe cash shortage.",
+        "hook_bn": "জাতিসংঘে নতুন অন্তর্বর্তীকালীন নেতা নিয়োগের সিদ্ধান্ত",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "unchecked",
+        "checked_at": "2026-12-19T06:02:52.488364+00:00"
       }
     }
   ]
