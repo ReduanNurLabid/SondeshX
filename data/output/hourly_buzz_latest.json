@@ -1,389 +1,83 @@
 {
-  "updated_at": "2026-12-19T21:00:49.420132",
-  "total_stories": 5,
+  "updated_at": "2026-12-19T22:00:47.332511",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "dd554439-8b00-570b-9ed5-135a2f605fd9",
-      "primary_category": "governance_law",
+      "story_id": "7faedd95-f6ad-5410-83d8-0fae839728fd",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy"
+        "world_diplomacy",
+        "climate_environment",
+        "governance_law"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Bangladesh",
-        "#SheikhHasina",
-        "#Gopalganj",
-        "#Madaripur"
+        "#Chile",
+        "#AngloAmerican",
+        "#LosBronces"
       ],
-      "image_url": "https://static.dw.com/image/80266955_6.jpg",
+      "image_url": "https://images.unsplash.com/photo-1647618920221-43306af5c58d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y2hpbGUlMjBzdXNwZW5kcyUyMGFuZ2xvJTIwYW1lcmljYW4lMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5NzcxNzY4OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-19T18:57:00+00:00",
+      "published_at": "2026-12-19T21:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.25,
-      "rank_score": 6.0383,
+      "importance_score": 5.0,
+      "rank_score": 2.4261,
       "sources": [
         {
           "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-          "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-          "snippet": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina"
+          "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+          "title": "Chile suspends Anglo American copper mine after pollution spill",
+          "snippet": "Chile suspends Anglo American copper mine after pollution spill"
         },
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/xsz6e345oy",
-          "title": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের",
-          "snippet": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191876",
-          "title": "গোপালগঞ্জ-মাদারীপুরে আ’লীগ নেতাকর্মীর সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ৬",
-          "snippet": "গোপালগঞ্জ-মাদারীপুরে আ’লীগ নেতাকর্মীর সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ৬"
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "snippet": "Anglo American copper mine in Chile ordered to suspend operations after spill"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত ছয়",
-        "title_en": "Six killed in clashes in Gopalganj and Madaripur",
-        "summary_bn": "বাংলাদেশের গোপালগঞ্জ ও মাদারীপুরে নিরাপত্তা বাহিনী ও সাবেক প্রধানমন্ত্রী শেখ হাসিনার সমর্থকদের সংঘর্ষে অন্তত ছয়জন নিহত এবং পঞ্চাশের বেশি আহত হয়েছেন।",
-        "summary_en": "At least six people were killed and more than 50 injured in clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina in Bangladesh.",
+        "title_bn": "চিলিতে এংলো আমেরিকান তামার খনি সাময়িক স্থগিত",
+        "title_en": "Chile suspends Anglo American copper mine after pollution spill",
+        "summary_bn": "দূষণের কারণে চিলি এংলো আমেরিকান কোম্পানির লস ব্রোঞ্জেস তামার খনির কার্যক্রম ১০ দিনের জন্য স্থগিত করেছে।",
+        "summary_en": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy"
+          "world_diplomacy",
+          "climate_environment",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-19T18:57:00+00:00",
-        "lead_bn": "বাংলাদেশের গোপালগঞ্জ ও মাদারীপুরে নিরাপত্তা বাহিনী ও সাবেক প্রধানমন্ত্রী শেখ হাসিনার সমর্থকদের সংঘর্ষে অন্তত ছয়জন নিহত এবং পঞ্চাশের বেশি আহত হয়েছেন।",
-        "lead_en": "At least six people were killed and more than 50 injured in clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina in Bangladesh.",
+        "published_at": "2026-12-19T21:30:00+00:00",
+        "lead_bn": "দূষণের কারণে চিলি এংলো আমেরিকান কোম্পানির লস ব্রোঞ্জেস তামার খনির কার্যক্রম ১০ দিনের জন্য স্থগিত করেছে।",
+        "lead_en": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills.",
         "bullets_bn": [
-          "মাদারীপুর ও গোপালগঞ্জের সংঘর্ষে বেশ কয়েকজন গুলিবিদ্ধ হয়েছেন এবং কিছু রোগীর অবস্থা আশঙ্কাজনক বলে জানিয়েছেন চিকিৎসকেরা।",
-          "নিষিদ্ধ আওয়ামী লীগের নেতার সম্ভাব্য প্রত্যাবর্তন ঘিরে সমর্থকেরা ঢাকা-বরিশাল মহাসড়কসহ বিভিন্ন স্থানে সড়ক অবরোধ করেন এবং নিরাপত্তা বাহিনীকে লক্ষ্য করে ইটপাটকেল নিক্ষেপ করেন।",
-          "পরিস্থিতি নিয়ন্ত্রণে বর্ডার গার্ড বাংলাদেশ বা বিজিবি বিক্ষোভকারীদের ঢাকা-বরিশাল মহাসড়ক থেকে সরে যাওয়ার আহ্বান জানিয়েছে।"
+          "দূষণের ফলে সান্তিয়াগোর নিকটবর্তী একটি নদী দূষিত হয়েছে।",
+          "চিলির পরিবেশগত নিয়ন্ত্রক সংস্থা এই খনির কাজ স্থগিতের আদেশ দিয়েছে।",
+          "এই ঘটনার জেরে খনিটির বিরুদ্ধে নিয়ন্ত্রক অভিযোগ ও একটি ফৌজদারি তদন্ত শুরু হয়েছে।"
         ],
         "bullets_en": [
-          "Several injured suffered bullet wounds, and some patients were in critical condition, according to doctors.",
-          "Supporters threw bricks at security forces and blocked highways in support of the exiled leader's planned return.",
-          "The Border Guard Bangladesh urged demonstrators to move away from the Dhaka-Barisal highway."
+          "Pollution spills contaminated a river near Santiago.",
+          "Chile's environmental watchdog ordered the mine to halt work for 10 days.",
+          "The incident prompted regulatory charges and a criminal investigation."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নির্ধারিত এই সহিংসতার ঘটনা ঘটেছে বাংলাদেশের কেন্দ্রীয় জেলা গোপালগঞ্জ এবং পার্শ্ববর্তী মাদারীপুরে। সাবেক প্রধানমন্ত্রী শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন এবং তাঁর আমলের মানবাধিকার লঙ্ঘনের অভিযোগের জবাবদিহিতার দাবিকে কেন্দ্র করে এই উত্তেজনা তৈরি হয়েছে। নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা অবরোধের ডাক দিয়ে বিভিন্ন স্থানে ব্যারিকেড তৈরি করেছিলেন এবং বিক্ষোভকারীরা নিরাপত্তা বাহিনীকে লক্ষ্য করে ইটপাটকেল নিক্ষেপ করেন।",
-        "details_en": "The violence erupted in the central districts of Gopalganj and neighboring Madaripur amid heightened tensions over Sheikh Hasina's possible return. Party activists had called for a blockade, erected barricades, and protesters threw bricks at security forces, leading to clashes.",
-        "hook_bn": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত ছয়",
-        "kicker_bn": "সংঘর্ষ",
+        "details_bn": "সান্তিয়াগোর কাছে দূষণ ছড়িয়ে পড়ার পর চিলির পরিবেশগত নিয়ন্ত্রক সংস্থা রাজধানী সংলগ্ন এই খনির ওপর কার্যক্রম বন্ধের নির্দেশ জারি করে।",
+        "details_en": "Following pollution spills near Santiago, Chile's environmental watchdog and regulatory authorities ordered the mine east of the capital to suspend operations.",
+        "hook_bn": "চিলিতে তামার খনিতে দূষণের জেরে স্থগিতাদেশ",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 8.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 9.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T21:01:44.217307+00:00"
-      }
-    },
-    {
-      "story_id": "6f9b585d-87d8-5f7d-a34b-44574067a7ae",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#DhakaBus",
-        "#DMP",
-        "#PublicTransport"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2024/11/23/bus_transport_dhaka_road_1.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-19T19:15:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.4217,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/transport/franchise-based-bus-service-expand-23-more-routes-1-january-1637806",
-          "title": "Franchise-based bus service to expand to 23 more routes from 1 January",
-          "snippet": "Franchise-based bus service to expand to 23 more routes from 1 January"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu",
-          "title": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
-          "snippet": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/company-based-bus-services-on-23-more-routes-in-dhaka-from-jan-1",
-          "title": "Company-based bus services on 23 more routes in Dhaka from Jan 1",
-          "snippet": "Company-based bus services on 23 more routes in Dhaka from Jan 1"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1191882",
-          "title": "১ জানুয়ারি থেকে আরও ২৩ রুটে চালু হচ্ছে কোম্পানিভিত্তিক বাস সেবা",
-          "snippet": "১ জানুয়ারি থেকে আরও ২৩ রুটে চালু হচ্ছে কোম্পানিভিত্তিক বাস সেবা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ঢাকার ২৩টি রুটে ১ জানুয়ারি থেকে ফ্র্যাঞ্চাইজিভিত্তিক বাস সেবা চালু হচ্ছে।",
-        "title_en": "Franchise-based bus service to expand to 23 more routes from January 1.",
-        "summary_bn": "ঢাকার গণপরিবহনে শৃঙ্খলা ফেরাতে এবং যাত্রীসেবা বাড়াতে আগামী ১ জানুয়ারি থেকে আরও ২৩টি রুটে ফ্র্যাঞ্চাইজিভিত্তিক বাস সেবা চালু করা হবে।",
-        "summary_en": "Company-based bus services will be introduced on 23 more routes in Dhaka from January 1 to restore transport discipline and improve passenger services.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T19:15:00+00:00",
-        "lead_bn": "ঢাকার গণপরিবহনে শৃঙ্খলা ফেরাতে এবং যাত্রীসেবা বাড়াতে আগামী ১ জানুয়ারি থেকে আরও ২৩টি রুটে ফ্র্যাঞ্চাইজিভিত্তিক বাস সেবা চালু করা হবে।",
-        "lead_en": "Company-based bus services will be introduced on 23 more routes in Dhaka from January 1 to restore transport discipline and improve passenger services.",
-        "bullets_bn": [
-          "ডিএমপি সদর দপ্তরে অনুষ্ঠিত সভায় এই সিদ্ধান্ত নেওয়া হয় এবং বাংলাদেশ বাস ট্রাক ওনার্স অ্যাসোসিয়েশনের নেতারা এতে উপস্থিত ছিলেন।",
-          "ডিএমপি কমিশনার মোসলেহ উদ্দিন আহমদ জানিয়েছেন, নির্ধারিত জোনের ভিত্তিতে রাজধানীর বাসগুলোকে চারটি ভিন্ন রঙে রাঙাতে হবে।",
-          "চুক্তিভিত্তিক পদ্ধতির পরিবর্তে বাস মালিকদের মাসিক বেতন ভিত্তিতে চালক নিয়োগ করতে হবে।"
-        ],
-        "bullets_en": [
-          "The decision was taken at a meeting at the DMP headquarters attended by leaders of the Bangladesh Bus Truck Owners Association.",
-          "DMP Commissioner Mosleh Uddin Ahmad stated that buses in the capital must be painted in four different colours according to designated zones.",
-          "The contract-based system will be prohibited, and bus owners must employ drivers on a monthly salary basis."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গত ১৯ ডিসেম্বর ডিএমপি সদর দপ্তরে অনুষ্ঠিত বৈঠকে এই সিদ্ধান্ত নেওয়া হয়। এর আগে গত ১ নভেম্বর সাতটি রুটে এই সেবা চালু হয়েছিল এবং নতুন ২৩টি রুট যুক্ত হওয়ায় মোট রুট হতে যাচ্ছে ৩০টি।",
-        "details_en": "The decision was taken at a meeting held at the DMP headquarters on 19 December. Previously, company-based services were launched on seven routes on 1 November, bringing the total to 30 routes.",
-        "hook_bn": "জানুয়ারি থেকে ঢাকার ২৩ রুটে নতুন বাস",
-        "kicker_bn": "নতুন সেবা",
-        "share_value": true,
-        "question_bn": "ঢাকার এই নতুন বাস পরিচালনা ব্যবস্থা গণপরিবহনের শৃঙ্খলা ফেরাতে কতটা কার্যকর ভূমিকা রাখতে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 4,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T21:01:44.217307+00:00"
-      }
-    },
-    {
-      "story_id": "444c3338-905e-5739-9d38-3519310b9f0b",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Barishal",
-        "#AwamiLeague",
-        "#Bangladesh",
-        "#Transport"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186434/19926.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-19T21:01:04.390786+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.9051,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/lockdown-halts-barishal-buses",
-          "title": "‘Lockdown’ halts Barishal buses",
-          "snippet": "‘Lockdown’ halts Barishal buses"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/506537",
-          "title": "প্রতিদিন অতিরিক্ত ৬০ টাকা সার্ভিস চার্জ, পটিয়ায় ৬ ঘণ্টা বাস চলাচল বন্ধ",
-          "snippet": "প্রতিদিন অতিরিক্ত ৬০ টাকা সার্ভিস চার্জ, পটিয়ায় ৬ ঘণ্টা বাস চলাচল বন্ধ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নিষেধাজ্ঞার মধ্যে আওয়ামী লীগের ডাকা লকডাউনে বরিশালের বাস চলাচল বন্ধ",
-        "title_en": "Barishal bus services halted by Awami League lockdown",
-        "summary_bn": "নিষিদ্ধ ঘোষিত আওয়ামী লীগের ডাকা লকডাউনের কারণে বরিশাল থেকে ঢাকা ও দেশের অন্যান্য অঞ্চলে দূরপাল্লার বাস চলাচল বন্ধ রয়েছে।",
-        "summary_en": "Long-haul buses from Barishal to Dhaka and other parts of Bangladesh remained suspended due to a lockdown called by the Awami League.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T21:01:04.390786+00:00",
-        "lead_bn": "নিষিদ্ধ ঘোষিত আওয়ামী লীগের ডাকা লকডাউনের কারণে বরিশাল থেকে ঢাকা ও দেশের অন্যান্য অঞ্চলে দূরপাল্লার বাস চলাচল বন্ধ রয়েছে।",
-        "lead_en": "Long-haul buses from Barishal to Dhaka and other parts of Bangladesh remained suspended due to a lockdown called by the Awami League.",
-        "bullets_bn": [
-          "প্রায় সাড়ে চারশত বাস চলাচল করতে পারেনি এবং মাত্র চল্লিশ থেকে পঞ্চাশটি বাস বিকল্প পথে রাজধানী পৌঁছেছে।",
-          "টেকেরহাটে একটি বাস পুড়িয়ে দেওয়া হয়েছে এবং আরও চার-পাঁচটি বাস ভাঙচুর করা হয়েছে বলে জানানো হয়েছে।",
-          "কাউন্টারগুলোতে যাত্রীরা টিকিটের টাকা ফেরত বা কোনো তথ্য না পেয়ে বিপাকে পড়েছেন।"
-        ],
-        "bullets_en": [
-          "Roughly 450 buses could not operate, and only 40 to 50 reached the capital via alternative routes.",
-          "A bus was set ablaze in Tekerhat and four or five others were vandalised, according to reports.",
-          "Passengers crowding counters received no assurance on departures or refunds for their tickets."
-        ],
-        "impact_bn": "গুরুত্বরোগী, চাকরিজীবী, শিক্ষার্থী, নারী ও শিশুরা নথুল্লাতুল ও রূপাতলী টার্মিনালে ঘণ্টার পর ঘণ্টা আটকা পড়েছেন।",
-        "impact_en": "Critically ill patients, office-goers, students, women, and children remained stranded for hours at terminals.",
-        "details_bn": "নিষিদ্ধ ঘোষিত আওয়ামী লীগের ডাকা লকডাউনের কারণে বরিশাল থেকে দূরপাল্লার বাস চলাচল বন্ধ থাকে। বরিশাল বাস ওনার্স গ্রুপের সভাপতি মোশাররফ হোসেন জানান, কিছু বাস বিকল্প রুট ব্যবহার করলেও বেশিরভাগ বাস চালাতে পারেনি। এছাড়া দক্ষিণাঞ্চলের পটুয়াখালী, বরগুনা, ঝালকাঠি, পিরোজপুর ও ভোলার সঙ্গে যাতায়াতও মারাত্মকভাবে ব্যাহত হয়।",
-        "details_en": "Long-haul buses stayed off the roads due to a lockdown called by the banned Awami League. Barishal Bus Owners' Group President Mosharraf Hossain stated that a few buses took alternative routes, while onward journeys were paralysed across the southern region including Patuakhali, Barguna, Jhalakathi, Pirojpur, and Bhola.",
-        "hook_bn": "নথুল্লাবাদ টার্মিনালে আটকে শত শত যাত্রী",
-        "kicker_bn": "লকডাউন",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 2,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-19T21:01:44.217307+00:00"
-      }
-    },
-    {
-      "story_id": "bba6e252-1d1a-532c-913a-4f4563b524d9",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Cuba",
-        "#MiguelDiazCanel",
-        "#DonaldTrump"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-19T20:56:48+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.489,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-          "snippet": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের সম্ভাব্য আক্রমণ নিয়ে কিউবার নেতার তীব্র সতর্কবার্তা",
-        "title_en": "Cuba leader warns of hell on earth if attacked by US",
-        "summary_bn": "যুক্তরাষ্ট্রের সাথে উত্তেজনা বাড়ার মধ্যে কিউবার প্রেসিডেন্ট মিগুয়েল দিয়াজ-কানেল সতর্ক করে বলেছেন, ক্যারিবীয় দ্বীপে আক্রমণ করা হলে পৃথিবীতে নরক নেমে আসবে।",
-        "summary_en": "Cuban President Miguel Diaz-Canel warned of hell on earth if the island is attacked amid rising tensions with the United States.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T20:56:48+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের সাথে উত্তেজনা বাড়ার মধ্যে কিউবার প্রেসিডেন্ট মিগুয়েল দিয়াজ-কানেল সতর্ক করে বলেছেন, ক্যারিবীয় দ্বীপে আক্রমণ করা হলে পৃথিবীতে নরক নেমে আসবে।",
-        "lead_en": "Cuban President Miguel Diaz-Canel warned of hell on earth if the island is attacked amid rising tensions with the United States.",
-        "bullets_bn": [
-          "মিগুয়েল দিয়াজ-কানেল জানিয়েছেন, কিউবা যুক্তরাষ্ট্রের সাথে যুদ্ধ চায় না তবে আক্রান্ত হলে নিজেদের রক্ষা করবে।",
-          "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, আগামী দুই বছরের মধ্যে কিউবায় খুব নাটকীয় ও ইতিবাচক কিছু ঘটবে।",
-          "যুক্তরাষ্ট্রের চাপের কারণে এ বছর কিউবার জিডিপি ১২ শতাংশ কমতে পারে বলে দেশটির সরকার জানিয়েছে।"
-        ],
-        "bullets_en": [
-          "Miguel Diaz-Canel said Cuba did not seek war with the US but would defend itself if attacked.",
-          "US President Donald Trump said something very dramatic and positive would happen in Cuba in the next two years.",
-          "Cuba's government said gross domestic product is set to shrink by 12 percent this year due to US pressure."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "কিউবার প্রধান অংশীদার ভেনেজুয়েলার প্রেসিডেন্ট নিকোলা মাদুরোকে যুক্তরাষ্ট্র ক্ষমতাচ্যুত করার পর ট্রাম্প দেশটির ওপর তেল নিষেধাজ্ঞা আরোপ করেন। এছাড়া কিউবার ওপর একাধিক নিষেধাজ্ঞা দেওয়া হয়েছে, যার ফলে দেশটির অর্থনীতি ধংসের মুখে পড়েছে এবং শিশু মৃত্যুর হার দ্বিগুণ হয়েছে।",
-        "details_en": "After the US ousted Venezuela's President Nicolas Maduro, a key partner for Havana, Trump imposed an oil blockade and additional sanctions on Cuba, bringing its economy to the brink of collapse and doubling the infant mortality rate.",
-        "hook_bn": "দ্বীপে আক্রমণ হলে পৃথিবীতে নরক নেমে আসবে",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T21:01:44.217307+00:00"
-      }
-    },
-    {
-      "story_id": "b95e01f5-2c1c-5645-8733-6800dbadd335",
-      "primary_category": "tech_innovation",
-      "interest_categories": [
-        "tech_innovation"
-      ],
-      "region": "international",
-      "tags": [
-        "#Renfe",
-        "#Spain",
-        "#Cyberattack"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26be42dbf5-1797701186.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-19T20:24:59+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4139,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-          "snippet": "Spain’s rail operator hit by cyberattack, compromising personal data"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "স্পেনের রেল অপারেটর রেনফে সাইবার হামলার শিকার হয়েছে।",
-        "title_en": "Spain rail operator Renfe hit by cyberattack compromising user data.",
-        "summary_bn": "স্পেনের রাষ্ট্রীয় রেল অপারেটর রেনফে জানিয়েছে, একটি সাইবার হামলায় তাদের ওয়েবসাইটে নিবন্ধিত ব্যবহারকারীদের ব্যক্তিগত তথ্য আপস করা হয়েছে।",
-        "summary_en": "Spanish rail operator Renfe says a cyberattack has compromised the personal information of users registered on its website.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-19T20:24:59+00:00",
-        "lead_bn": "স্পেনের রাষ্ট্রীয় রেল অপারেটর রেনফে জানিয়েছে, একটি সাইবার হামলায় তাদের ওয়েবসাইটে নিবন্ধিত ব্যবহারকারীদের ব্যক্তিগত তথ্য আপস করা হয়েছে।",
-        "lead_en": "Spanish rail operator Renfe says a cyberattack has compromised the personal information of users registered on its website.",
-        "bullets_bn": [
-          "কোম্পানিটি নিশ্চিত করেছে যে ডিসেম্বরের ১১ তারিখ থেকে শুরু হওয়া এই সাইবার হামলায় তৃতীয় পক্ষ কর্পোরেট সিস্টেমে অননুমোদিত প্রবেশ করেছে।",
-          "রেনফে ব্যবহারকারীদের পাসওয়ার্ড পরিবর্তনের মতো সতর্কতামূলক ব্যবস্থা নেওয়ার অনুরোধ জানিয়েছে।",
-          "কোম্পানিটি জানিয়েছে, সাইবার হামলায় ক্রেডিট কার্ডের ডেটা অ্যাক্সেস হওয়ার কোনো প্রমাণ পাওয়া যায়নি।"
-        ],
-        "bullets_en": [
-          "The state-owned company confirmed a third party gained unauthorised access to corporate systems starting December 11.",
-          "Renfe has asked users to take precautionary measures including changing their passwords.",
-          "Renfe said there was no evidence that credit card data was accessed during the cyberattack."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ইউরোপে সাইবার হামলার ঘটনা হঠাৎ বৃদ্ধি পেয়েছে। গত মাসে ইউরোপ মহাদেশের শত শত সুপারমার্কেটের রেফ্রিজারেটর ও ফ্রিজার লক্ষ্য করে হামলা চালানো হয়েছিল, যা প্রচুর পরিমাণে খাবার ধ্বংস করে। ফরাসি কর্মকর্তাদের এক তদন্তে জানা গেছে, এই হামলার পেছনে ইরান জড়িত ছিল, যদিও তেহরান এর দায় অস্বীকার করেছে।",
-        "details_en": "There has been a sharp rise in cyberattacks in Europe. Last month, refrigerators and freezers were targeted in hundreds of supermarkets across the continent, destroying large quantities of food. An investigation by French officials concluded that Iran was behind the attack, while Tehran denies responsibility.",
-        "hook_bn": "রেল অপারেটরে সাইবার হামলা, ফাঁস ব্যক্তিগত তথ্য",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-19T21:01:44.217307+00:00"
+        "checked_at": "2026-12-19T22:01:37.032939+00:00"
       }
     }
   ]
