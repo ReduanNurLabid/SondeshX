@@ -1,40 +1,200 @@
 {
-  "updated_at": "2026-12-20T09:00:49.880083",
-  "total_stories": 2,
+  "updated_at": "2026-12-20T10:00:50.221349",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "8d7344fb-e7f2-58bf-be46-72a64ff140a6",
+      "story_id": "d045af76-17c4-5860-9f4b-689b017939d9",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Frz6ocerd%2FPolice.jpeg?rect=95%2C0%2C1229%2C645&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-20T09:43:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.1638,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/drtv9zs5ks",
+          "title": "বড়দিন ও থার্টি ফার্স্ট নাইট ঘিরে নিরাপত্তা জোরদার করবে পুলিশ, গুজব ছড়ালে ব্যবস্থা",
+          "snippet": "বড়দিন ও থার্টি ফার্স্ট নাইট ঘিরে নিরাপত্তা জোরদার করবে পুলিশ, গুজব ছড়ালে ব্যবস্থা"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/police-step-security-christmas-new-years-eve-igp-1638211",
+          "title": "Police step up security for Christmas, New Year's Eve: IGP",
+          "snippet": "Police step up security for Christmas, New Year's Eve: IGP"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বড়দিন ও থার্টি ফার্স্ট নাইটে নিরাপত্তা জোরদার করবে পুলিশ",
+        "title_en": "Police to step up security for Christmas and New Year's Eve",
+        "summary_bn": "পুলিশ সদর দপ্তরের সভায় বড়দিন ও থার্টি ফার্স্ট নাইট ঘিরে সারা দেশে নিরাপত্তাব্যবস্থা জোরদার করার সিদ্ধান্ত নেওয়া হয়েছে।",
+        "summary_en": "Police have decided to strengthen nationwide security measures for Christmas and New Year's Eve at a police headquarters meeting.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-20T09:43:00+00:00",
+        "lead_bn": "পুলিশ সদর দপ্তরের সভায় বড়দিন ও থার্টি ফার্স্ট নাইট ঘিরে সারা দেশে নিরাপত্তাব্যবস্থা জোরদার করার সিদ্ধান্ত নেওয়া হয়েছে।",
+        "lead_en": "Police have decided to strengthen nationwide security measures for Christmas and New Year's Eve at a police headquarters meeting.",
+        "bullets_bn": [
+          "পুলিশের মহাপরিদর্শক মো. আলী হোসেন ফকির সভায় সভাপতিত্ব করেন এবং বলেন পুলিশ শান্তিপূর্ণ উৎসব নিশ্চিত করতে প্রস্তুত।",
+          "সামাজিক যোগাযোগমাধ্যমে গুজব ও সাম্প্রদায়িক সম্প্রীতি বিনষ্টের অপচেষ্টা ঠেকাতে সাইবার নজরদারি ও প্যাট্রোলিং বাড়ানো হবে।",
+          "জরুরি প্রয়োজনে জাতীয় জরুরি সেবা নম্বর ৯৯৯ বা সংশ্লিষ্ট থানার সহায়তা নেওয়ার জন্য অনুরোধ জানানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "Inspector General of Police Md. Ali Hossain Fakir presided over the meeting and said police are ready to ensure peaceful festivals.",
+          "Cyber monitoring and patrolling will be increased to prevent rumours and attempts to destroy communal harmony on social media.",
+          "People have been requested to use the national emergency service number 999 or contact relevant police stations for emergency needs."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "বড়দিন ও থার্টি ফার্স্ট নাইটে কঠোর নিরাপত্তা",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "বড়দিন ও থার্টি ফার্স্ট নাইট উদযাপনে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর এই পদক্ষেপে আপনার মতামত কী?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-20T10:02:10.208530+00:00"
+      }
+    },
+    {
+      "story_id": "a88b6631-0399-5365-afc8-603108bf832b",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/sylhet-arrest.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-20T08:55:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.5855,
+      "sources": [
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1235423/",
+          "title": "সিলেট সীমান্তে অনুপ্রবেশ, ২ নাইজেরীয় নাগরিক আটক",
+          "snippet": "সিলেট সীমান্তে অনুপ্রবেশ, ২ নাইজেরীয় নাগরিক আটক"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/two-nigerians-arrested-sylhet-border/",
+          "title": "সিলেট সীমান্তে অনুপ্রবেশের সময় দুই নাইজেরিয়ান আটক",
+          "snippet": "সিলেট সীমান্তে অনুপ্রবেশের সময় দুই নাইজেরিয়ান আটক"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সিলেট সীমান্তে অবৈধভাবে প্রবেশের সময় দুই নাইজেরীয় নাগরিক আটক",
+        "title_en": "Two Nigerian nationals detained while entering Bangladesh illegally through Sylhet border",
+        "summary_bn": "বর্ডার গার্ড বাংলাদেশ জৈন্তাপুর সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের সময় দুই নাইজেরীয় নাগরিককে আটক করেছে।",
+        "summary_en": "Border Guard Bangladesh detained two Nigerian nationals while entering Bangladesh illegally through the Jaintiapur border.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-20T08:55:00+00:00",
+        "lead_bn": "বর্ডার গার্ড বাংলাদেশ জৈন্তাপুর সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে প্রবেশের সময় দুই নাইজেরীয় নাগরিককে আটক করেছে।",
+        "lead_en": "Border Guard Bangladesh detained two Nigerian nationals while entering Bangladesh illegally through the Jaintiapur border.",
+        "bullets_bn": [
+          "শ্রীপুর বিওপির দায়িত্বপূর্ণ এলাকার আসামপাড়া নামক স্থান থেকে তাদের আটক করা হয়।",
+          "আটক ব্যক্তিরা হলেন উচেন্না ইশাইয়া এনওয়াফর এবং কিংলে।",
+          "আইনানুগ ব্যবস্থা গ্রহণের লক্ষ্যে তাদের জৈন্তাপুর থানায় হস্তান্তরের কার্যক্রম প্রক্রিয়াধীন রয়েছে।"
+        ],
+        "bullets_en": [
+          "They were detained from the Asampara area under the jurisdiction of Sreepur BOP.",
+          "The detained individuals are Uchenna Ishaiya Nwafor and Kingle.",
+          "Process is underway to hand them over to Jaintiapur Police Station for legal action."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সিলেট ব্যাটালিয়ন (৪৮ বিজিবি)-এর অধীন শ্রীপুর বিওপির দায়িত্বপূর্ণ এলাকার সীমান্ত পিলার ১২৮২/এমপি থেকে প্রায় ৫০০ গজ বাংলাদেশের অভ্যন্তরে আসামপাড়া এলাকা দিয়ে তারা প্রবেশের চেষ্টা করছিলেন। সিলেট ব্যাটালিয়ন (৪৮ বিজিবি)-এর অধিনায়ক জানান, সীমান্ত সুরক্ষা, অবৈধ অনুপ্রবেশ প্রতিরোধ এবং দেশের সার্বভৌমত্ব রক্ষায় বিজিবি সর্বদা সতর্ক ও তৎপর রয়েছে।",
+        "details_en": "They were attempting to enter through the Asampara area, approximately 500 yards inside Bangladesh from border pillar 1282/MP in the area under Sreepur BOP of Sylhet Battalion (48 BGB). The commander of Sylhet Battalion (48 BGB) stated that BGB is always alert and active in border security, preventing illegal intrusion, and protecting the country's sovereignty.",
+        "hook_bn": "সিলেট সীমান্তে দুই নাইজেরীয় নাগরিক আটক",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-20T10:02:10.208530+00:00"
+      }
+    },
+    {
+      "story_id": "6e9e16b3-59f3-56e6-9576-f23ab3ca133c",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
         "economy_business"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#ArakanArmy",
-        "#Arsa",
-        "#TumbruBorder",
-        "#Bandarban"
+        "#IndiaPakistan",
+        "#BorderInfiltration",
+        "#MinistryOfExternalAffairs",
+        "#BSF"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/gun_fight.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/01/01/india_pakistan.jpg",
       "image_caption": null,
-      "published_at": "2026-12-20T08:30:00+00:00",
+      "published_at": "2026-12-20T09:15:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.4576,
+      "importance_score": 5.0,
+      "rank_score": 2.3907,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/arakan-army-arsa-exchange-gunfire-across-tumbru-border-bgb-alert-1638126",
-          "title": "Arakan Army, Arsa exchange gunfire across Tumbru border, BGB on alert",
-          "snippet": "Arakan Army, Arsa exchange gunfire across Tumbru border, BGB on alert"
+          "url": "https://www.tbsnews.net/world/south-asia/india-summons-senior-pakistani-diplomat-over-cross-border-infiltration-1638176",
+          "title": "India summons senior Pakistani diplomat over cross-border infiltration",
+          "snippet": "India summons senior Pakistani diplomat over cross-border infiltration"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
+          "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
+          "snippet": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector"
         }
       ],
       "daily_buzz": {
-        "title_bn": "তুমব্রু সীমান্তে আরাকান আর্মি ও আরসার মধ্যে গোলাগুলি",
-        "title_en": "Arakan Army and Arsa exchange gunfire across Tumbru border",
-        "summary_bn": "বান্দরবানের নাইক্ষ্যংছড়ির তুমব্রু সীমান্তে মায়ানমারের ভেতরে আরাকান আর্মি এবং আরসার মধ্যে গোলাগুলির ঘটনা ঘটেছে।",
-        "summary_en": "Gunfire erupted between the Arakan Army and Arsa inside Myanmar across the Tumbru border in Bandarban's Naikhongchhari upazila.",
+        "title_bn": "অনুপ্রবেশের ঘটনায় ভারতীয় পররাষ্ট্র মন্ত্রণালয়ে পাকিস্তানি কূটনীতিক তলব",
+        "title_en": "India summons senior Pakistani diplomat over cross-border infiltration",
+        "summary_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় সীমান্ত এলাকায় সাম্প্রতিক অনুপ্রবেশের ঘটনায় পাকিস্তান হাইকমিশনের এক জ্যেষ্ঠ কূটনীতিককে ডেকে তীব্র প্রতিবাদ জানিয়েছে।",
+        "summary_en": "India summoned a senior diplomat of the Pakistan High Commission in New Delhi and lodged a strong diplomatic protest over a recent cross-border infiltration.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -42,106 +202,35 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-20T08:30:00+00:00",
-        "lead_bn": "বান্দরবানের নাইক্ষ্যংছড়ির তুমব্রু সীমান্তে মায়ানমারের ভেতরে আরাকান আর্মি এবং আরসার মধ্যে গোলাগুলির ঘটনা ঘটেছে।",
-        "lead_en": "Gunfire erupted between the Arakan Army and Arsa inside Myanmar across the Tumbru border in Bandarban's Naikhongchhari upazila.",
+        "published_at": "2026-12-20T09:15:00+00:00",
+        "lead_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় সীমান্ত এলাকায় সাম্প্রতিক অনুপ্রবেশের ঘটনায় পাকিস্তান হাইকমিশনের এক জ্যেষ্ঠ কূটনীতিককে ডেকে তীব্র প্রতিবাদ জানিয়েছে।",
+        "lead_en": "India summoned a senior diplomat of the Pakistan High Commission in New Delhi and lodged a strong diplomatic protest over a recent cross-border infiltration.",
         "bullets_bn": [
-          "২০ ডিসেম্বর সকাল সাতটা নাগাদ এই গোলাগুলি শুরু হয় এবং প্রায় আধা ঘণ্টা ধরে চলে।",
-          "মায়ানমারের ভেতরে মাইক পোস্ট ও মধ্যপাড়ার মধ্যবর্তী এলাকায় এই সংঘর্ষের ঘটনা ঘটে।",
-          "ঘটনার পর সীমান্ত এলাকার বাসিন্দাদের মধ্যে নতুন করে আতঙ্ক ছড়িয়ে পড়ে।"
+          "পাকিস্তান সীমান্ত থেকে বারবার অনুপ্রবেশ ও অবৈধ প্রবেশের বিষয়টি বৈঠকে তুলে ধরে ভারত।",
+          "১৭ ডিসেম্বর ভোরে একজন সশস্ত্র অনুপ্রবেশকারী ১৮০ মিটার ভেতরে ঢুকে বিএসএফ টহল দলের ওপর গুলি চালায়।",
+          "মৃত ব্যক্তির পরিচয়পত্র দেওয়ার পরও পাকিস্তান রেঞ্জার্স তাকে বা তার লাশ নিতে অস্বীকৃতি জানায়।"
         ],
         "bullets_en": [
-          "The exchange of fire began around 7am on 20 December and continued for nearly half an hour.",
-          "The clash took place in an area between the Maik Post and Madhyapara inside Myanmar.",
-          "The incident triggered fresh panic among residents of the border area."
+          "India highlighted repeated infiltration and intrusion attempts from the Pakistani side along the International Border.",
+          "An armed intruder crossed 180 metres into Indian territory on 17 December and opened fire on a BSF patrol.",
+          "Pakistan Rangers refused to identify the dead intruder or take custody of his body despite meetings."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "স্থানীয় বাসিন্দারা জানান, মায়ানমারের ভেতরের ওই এলাকায় দুই সশস্ত্র গোষ্ঠীর মধ্যে সংঘর্ষ হয় এবং বাংলাদেশের দিক থেকে বিকট গোলাগুলির শব্দ শোনা যায়। তবে এই ঘটনায় হতাহতের কোনো খবর পাওয়া যায়নি এবং বর্ডার গার্ড বাংলাদেশ বা বিজিবি সতর্ক অবস্থানে রয়েছে। ঘুমধুম ইউনিয়ন পরিষদের গ্রাম পুলিশ সদস্য ফরিদ আলম এবং সিএনজি চালক সৈয়দ নুর সীমান্তে ভারী গোলাগুলির শব্দ শোনার কথা জানিয়েছেন।",
-        "details_en": "Local residents said the clash took place between two armed groups inside Myanmar, and loud gunfire was heard from the Bangladesh side. No reports of casualties have been received, and the BGB is on alert. Farid Alam, a Village Police member, and Syed Nur, a CNG driver, reported hearing heavy gunfire across the border.",
-        "hook_bn": "তুমব্রু সীমান্তে দুই পক্ষের গোলাগুলি",
+        "details_bn": "১৭ ডিসেম্বর ভোর চারটার দিকে ঘন কুয়াশা ও অন্ধকারের মধ্যে এক সশস্ত্র অনুপ্রবেশকারী ১৮০ মিটার ভারতীয় সীমানার ভেতরে ঢুকে বর্ডার সিকিউরিটি ফোর্সের (বিএসএফ) এক টহল দলের ওপর গুলি চালায়। আত্মরক্ষার্থে বিএসএফ পাল্টা গুলিবর্ষণ করে। এ ঘটনায় নিহত ব্যক্তির কাছ থেকে অস্ত্র, গোলাবারুদ ও বড় চালান মাদক উদ্ধার করা হয়। দুটি বৈঠকের পর বিএসএফ জাতীয় পরিচয়পত্রসহ অন্যান্য জিনিসপত্র হস্তান্তর করলেও পাকিস্তান রেঞ্জার্স মৃত ব্যক্তিকে শনাক্ত বা তার লাশ গ্রহণ করতে অস্বীকার করে। ফলে লাশটি এখনো বিএসএফের হেফাজতে রয়েছে।",
+        "details_en": "An armed intruder crossed 180 metres into Indian territory around 4am on 17 December amid darkness and dense fog and opened fire on a Border Security Force patrol. The troops responded in self-defence, and the intruder was killed. The deceased carried weapons, ammunition and a large quantity of narcotics. Despite BSF sharing the national identity card and other items during two post-incident meetings, Pakistan Rangers refused to identify him or take custody of his body, leaving it in BSF custody.",
+        "hook_bn": "সীমান্তে অনুপ্রবেশের ঘটনায় পাকিস্তানি কূটনীতিক তলব",
         "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-20T09:01:53.239068+00:00"
-      }
-    },
-    {
-      "story_id": "74847fe7-ae2d-56fa-8c32-3ba74b4696c3",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#CrimeaBridge",
-        "#Ukraine",
-        "#Russia",
-        "#SergeiAksyonov"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/aeim11/article71837638.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_Shelter_Attack_3351_.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-20T08:20:55+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4624,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
-          "title": "Ukraine launches fresh attack on Crimea bridge: Russia",
-          "snippet": "Ukraine launches fresh attack on Crimea bridge: Russia"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ক্রিমিয়ার সেতুতে ইউক্রেনের নতুন হামলা",
-        "title_en": "Ukraine launches fresh attack on Crimea bridge",
-        "summary_bn": "২০ ডিসেম্বর ২০২৬ তারিখে ইউক্রেন দখলকৃত ক্রিমিয়াকে রাশিয়ার সাথে সংযোগকারী সেতুতে ড্রোন ও ক্ষেপণাস্ত্র হামলা চালায়।",
-        "summary_en": "Ukraine launched a fresh drone and missile attack on December 20, 2026, on the bridge linking occupied Crimea to Russia.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-20T08:20:55+00:00",
-        "lead_bn": "২০ ডিসেম্বর ২০২৬ তারিখে ইউক্রেন দখলকৃত ক্রিমিয়াকে রাশিয়ার সাথে সংযোগকারী সেতুতে ড্রোন ও ক্ষেপণাস্ত্র হামলা চালায়।",
-        "lead_en": "Ukraine launched a fresh drone and missile attack on December 20, 2026, on the bridge linking occupied Crimea to Russia.",
-        "bullets_bn": [
-          "রুশ কর্মকর্তা সের্গেই আকসিয়ভ জানান, ইউক্রেন এই হামলায় দুই শতাধিক ড্রোন ও ক্ষেপণাস্ত্র নিক্ষেপ করেছে।",
-          "এই হামলার ফলে সেতুটিতে ট্রেন চলাচল স্থগিত করা হয়েছে।",
-          "রুশ পরিবহন মন্ত্রণালয় জানিয়েছে, এর আগের একটি হামলার পর ট্রেন চলাচল সাময়িক স্থগিতকরণের পর তা পুনরায় চালু করা হয়েছিল।"
-        ],
-        "bullets_en": [
-          "Sergei Aksyonov, the Russian-installed head of Crimea, said Ukraine fired more than 200 drones and missiles in the assault.",
-          "The attack caused rail traffic to be suspended across the bridge.",
-          "The Russian Transport Ministry stated that train traffic had resumed after being suspended for several hours following an earlier attack."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "২০১৮ সালে রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিন এই সেতুটি উদ্বোধন করেছিলেন। এর আগে নভেম্বর মাসে ইউক্রেনীয় হামলায় সড়ক সেতুর মূল অংশ ধেসে পড়ায় কেবল ট্রেন চলাচল করছিল। রুশ প্রেসিডেন্ট পুতিন এর আগের হামলাগুলোকে বেসামরিক অবকাঠামো ওপর হামলা বলে নিন্দা জানিয়েছিলেন এবং যন্ত্রণাদায়ক জবাব দেওয়ার প্রতিশ্রুতি দিয়েছিলেন।",
-        "details_en": "The bridge, opened by Russian President Vladimir Putin in 2018, has been used only by trains since Ukrainian strikes in November collapsed the main span of the road bridge. Mr. Putin had condemned the earlier strikes on civilian infrastructure and vowed a painful response.",
-        "hook_bn": "ক্রিমিয়ার সেতুতে ইউক্রেনের নতুন হামলা",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-20T09:01:53.239068+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-20T10:02:10.208530+00:00"
       }
     }
   ]
