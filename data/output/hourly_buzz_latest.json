@@ -1,90 +1,434 @@
 {
-  "updated_at": "2026-12-20T04:01:11.854641",
-  "total_stories": 1,
+  "updated_at": "2026-12-20T05:00:51.984132",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "c44d0a11-3072-58ae-b20d-80701a6de8e1",
-      "primary_category": "world_diplomacy",
+      "story_id": "e14b540b-a10a-5def-8d0b-c6c5a1ff0cbf",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
         "governance_law",
-        "economy_business"
+        "economy_business",
+        "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#BenjaminNetanyahu",
-        "#GadiEisenkot",
-        "#TelAviv",
-        "#Israel"
+        "#DhakaAirport",
+        "#GoldSmuggling",
+        "#CIID",
+        "#BAJUS"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/img_9734.jpeg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/8654666.jpg",
       "image_caption": null,
-      "published_at": "2026-12-20T01:30:00+00:00",
+      "published_at": "2026-12-20T04:45:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.1101,
+      "importance_score": 6.75,
+      "rank_score": 4.4853,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn",
-          "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-          "snippet": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent"
+          "url": "https://www.tbsnews.net/bangladesh/two-held-tk241cr-gold-dhaka-airport-1637901",
+          "title": "Two held with Tk2.41cr gold at Dhaka airport",
+          "snippet": "Two held with Tk2.41cr gold at Dhaka airport"
         },
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-          "title": "Thousands join Israel’s biggest protest yet against new government",
-          "snippet": "Thousands join Israel’s biggest protest yet against new government"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/two-detained-at-dhaka-airport-over-suspected-tk-241-million-gold-smuggling-bid",
+          "title": "Two held at Dhaka airport with Tk 24.1m in gold paste",
+          "snippet": "Two held at Dhaka airport with Tk 24.1m in gold paste"
         },
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "snippet": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191934",
+          "title": "‘সোনার ডিম’ পাচারের চেষ্টা, শাহজালাল বিমানবন্দরে ধরা ২ যাত্রী",
+          "snippet": "‘সোনার ডিম’ পাচারের চেষ্টা, শাহজালাল বিমানবন্দরে ধরা ২ যাত্রী"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/506582",
+          "title": "যাত্রীর রেকটাম থেকে দেড় কেজি স্বর্ণপেস্ট উদ্ধার, আটক ২",
+          "snippet": "যাত্রীর রেকটাম থেকে দেড় কেজি স্বর্ণপেস্ট উদ্ধার, আটক ২"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলে নতুন সরকারের বিরুদ্ধে বিক্ষোভে সংঘর্ষ ও রাস্তা অবরোধ",
-        "title_en": "Clashes and road blocks in Israel protests against new government",
-        "summary_bn": "তেল আবিবে ইসরায়েলের নতুন সরকারের বিরুদ্ধে বিক্ষোভকারীদের সঙ্গে পুলিশের সংঘর্ষ হয়েছে এবং সাবেক প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু সরকার পতনের ডাক দিয়েছেন।",
-        "summary_en": "Demonstrators clashed with police in Tel Aviv protesting against Israel's new government, as former Prime Minister Benjamin Netanyahu called for its overthrow.",
+        "title_bn": "শাহজালাল বিমানবন্দরে আড়াই কোটি টাকার স্বর্ণসহ দুই যাত্রী আটক",
+        "title_en": "Two held with Tk2.41cr gold at Dhaka airport",
+        "summary_bn": "হরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে রেকটামে স্বর্ণের পেস্ট লুকিয়ে পাচারের চেষ্টার অভিযোগে দুই যাত্রীকে আটক করেছে শুল্ক গোয়েন্দারা।",
+        "summary_en": "Customs intelligence officials detained two passengers at Hazrat Shahjalal International Airport for attempting to smuggle gold paste concealed inside their rectums.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
           "governance_law",
-          "economy_business"
+          "economy_business",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-20T01:30:00+00:00",
-        "lead_bn": "তেল আবিবে ইসরায়েলের নতুন সরকারের বিরুদ্ধে বিক্ষোভকারীদের সঙ্গে পুলিশের সংঘর্ষ হয়েছে এবং সাবেক প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু সরকার পতনের ডাক দিয়েছেন।",
-        "lead_en": "Demonstrators clashed with police in Tel Aviv protesting against Israel's new government, as former Prime Minister Benjamin Netanyahu called for its overthrow.",
+        "published_at": "2026-12-20T04:45:00+00:00",
+        "lead_bn": "হরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে রেকটামে স্বর্ণের পেস্ট লুকিয়ে পাচারের চেষ্টার অভিযোগে দুই যাত্রীকে আটক করেছে শুল্ক গোয়েন্দারা।",
+        "lead_en": "Customs intelligence officials detained two passengers at Hazrat Shahjalal International Airport for attempting to smuggle gold paste concealed inside their rectums.",
         "bullets_bn": [
-          "বিক্ষোভকারীরা পাথর নিক্ষেপ ও আতশবাজি ফুটিয়ে সড়কে আগুন ধরিয়ে দেয় এবং তেল আবিবের প্রধান মহাসড়কে আগুন জ্বালান।",
-          "ইসরায়েলি পুলিশ জানিয়েছে যে সংঘর্ষে ছয়জন পুলিশ কর্মকর্তা আহত হয়েছেন এবং আল জাজিরার তথ্য অনুযায়ী ২৯ জন কর্মকর্তা আহত ও ২০ জনের বেশি মানুষ গ্রেপ্তার হয়েছেন।",
-          "বিক্ষোভকারীরা প্রধানমন্ত্রী গাডি আইসেনকোটের সদ্য গঠিত জোট সরকারের পতন এবং নেতানিয়াহুকে সমর্থন জানানোর ঘোষণা দেন।"
+          "দুবাই থেকে আসা ফ্লাইদুবাইয়ের একটি ফ্লাইটে রাত আটটার দিকে বিমানবন্দরে পৌঁছান ওই দুই যাত্রী।",
+          "আটক যাত্রীরা হলেন মোহাম্মদ মোবিন এবং তাপস চন্দ্র সরকার।",
+          "তল্লাশির পর উভয়ের শরীর থেকে ১ দশমিক ৬১২ কেজি ওজনের ছয়টি ডিম্বাকৃতির স্বর্ণের পেস্টের প্যাকেট উদ্ধার করা হয়।"
         ],
         "bullets_en": [
-          "Protesters hurled stones, set off fireworks, and set fire to the road and Israel's main highway in Tel Aviv.",
-          "Israeli police said six police officers were injured, while Al Jazeera reported 29 officers injured and more than 20 people arrested.",
-          "Protesters vowed to oust Prime Minister Gadi Eisenkot's newly formed coalition government and voiced support for Benjamin Netanyahu."
+          "The detainees arrived at the airport from Dubai on a Flydubai flight around 8:30pm.",
+          "The detainees were identified as Mohammed Mobin and Tapos Chandra Sarker.",
+          "Authorities recovered six oval-shaped packets of gold paste weighing a total of 1.612 kg from the two passengers."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বিক্ষোভের আগে প্রধানমন্ত্রী গাডি আইসেনকোট একটি ঘটনার নিন্দা জানান যেখানে বিক্ষোভকারীরা নেসেটের স্পিকার মাতান কাহানাকে একটি ভবন থেকে বের হতে বাধা দিয়েছিলেন। এছাড়া বেনিয়ামিন নেতানিয়াহু আইসেনকোটকে 'সন্ত্রাসীদের সমর্থক' বলে অভিযুক্ত করেছেন।",
-        "details_en": "Earlier, Prime Minister Eisenkot condemned an incident where protesters prevented Knesset speaker Matan Kahana from leaving a building. Benjamin Netanyahu also accused Eisenkot of aligning with terror supporters.",
-        "hook_bn": "'একটি মিথ্যা, প্রতারণা ও ভাঙা বিশ্বাসের সরকার'",
+        "details_bn": "গোপন তথ্যের ভিত্তিতে শুল্ক গোয়েন্দা ও তদন্ত অধিদপ্তর অভিযান চালিয়ে গ্রিন চ্যানেল অতিক্রমের সময় তাদের চ্যালেঞ্জ করে। প্রাথমিক তল্লাশির পর তাদের এক্স-রে করা হলে রেকটামে স্বর্ণ লুকানোর বিষয়টি ধরা পড়ে। বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশনের সঙ্গে যুক্ত স্বর্ণকারেরা পেস্টে ২৪ ক্যারেট স্বর্ণের উপস্থিতি নিশ্চিত করে এর বাজারমূল্য দুই কোটি একচল্লিশ লাখ সাত হাজার সাতশ টাকা নির্ধারণ করেন।",
+        "details_en": "Operating on a tip-off, Customs Intelligence and Investigation Directorate officials placed the passengers under surveillance and challenged them at the green channel. Following suspicious movements and an initial search, X-ray examinations revealed objects concealed inside their rectums. Goldsmiths associated with the Bangladesh Jewellers' Association confirmed 24-carat gold in the paste with an estimated value of Tk2,41,07,700.",
+        "hook_bn": "বিমানবন্দরে রেকটামে স্বর্ণ, আটক ২",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-20T05:01:58.935845+00:00"
+      }
+    },
+    {
+      "story_id": "758e764f-df1a-585c-b387-091edf4221ba",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1594234315737-11bf6f1aca60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Zm9ydHklMjBhY3RpdmlzdHMlMjBiYW5uZWQlMjBvcmdhbml6YXRpb24lMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTc3NDI4ODl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-20T04:51:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5654,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191937",
+          "title": "ঢাকায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মী গ্রেফতার",
+          "snippet": "ঢাকায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মী গ্রেফতার"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মী গ্রেফতার",
+        "title_en": "Forty activists of banned organization arrested in capital",
+        "summary_bn": "রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের নিয়মিত অভিযানে কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মীকে গ্রেফতার করা হয়েছে।",
+        "summary_en": "Forty activists of a banned organization were arrested during regular operations by Dhaka Metropolitan Police in the capital.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-20T04:51:17+00:00",
+        "lead_bn": "রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের নিয়মিত অভিযানে কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মীকে গ্রেফতার করা হয়েছে।",
+        "lead_en": "Forty activists of a banned organization were arrested during regular operations by Dhaka Metropolitan Police in the capital.",
+        "bullets_bn": [
+          "ঢাকা মেট্রোপলিটন পুলিশের নিয়মিত অভিযানে এই ৪০ নেতাকর্মীকে গ্রেফতার করা হয়।",
+          "গত ২৪ ঘণ্টায় রাজধানীতে এই অভিযান পরিচালনা করা হয়।",
+          "কার্যক্রম নিষিদ্ধ সংগঠনের বিরুদ্ধে এই অভিযান পরিচালিত হয়েছে।"
+        ],
+        "bullets_en": [
+          "The forty activists were arrested during regular operations by Dhaka Metropolitan Police.",
+          "This operation was conducted in the capital over the past twenty four hours.",
+          "This operation was carried out against activists of a banned organization."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাজধানীতে আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে ঢাকা মেট্রোপলিটন পুলিশের নিয়মিত অভিযান অব্যাহত রয়েছে। এই অভিযানেই গত ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মীকে গ্রেফতার করা হয়েছে।",
+        "details_en": "Regular operations by Dhaka Metropolitan Police continue to maintain law and order in the capital. During these operations, forty activists of a banned organization were arrested over the past twenty four hours.",
+        "hook_bn": "রাজধানীতে কার্যক্রম নিষিদ্ধ সংগঠনের ৪০ নেতাকর্মী গ্রেফতার",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 3,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-20T05:01:58.935845+00:00"
+      }
+    },
+    {
+      "story_id": "084217b2-8c92-567c-aa5a-992240d5e503",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.channelionline.com/2026/12/medical-2.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-20T04:20:39+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4618,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/medical-dental-admission-test-result-published-today/",
+          "title": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশ আজ",
+          "snippet": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশ আজ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষার ফল প্রকাশিত হচ্ছে রোববার",
+        "title_en": "Medical and dental admission test results to be published Sunday",
+        "summary_bn": "দেশের সরকারি ও বেসরকারি মেডিকেল এবং ডেন্টাল কলেজের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষার ফল রোববার প্রকাশ করা হবে।",
+        "summary_en": "Results of the 2026-27 academic year admission tests for government and private medical and dental colleges will be published Sunday.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-20T04:20:39+00:00",
+        "lead_bn": "দেশের সরকারি ও বেসরকারি মেডিকেল এবং ডেন্টাল কলেজের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষার ফল রোববার প্রকাশ করা হবে।",
+        "lead_en": "Results of the 2026-27 academic year admission tests for government and private medical and dental colleges will be published Sunday.",
+        "bullets_bn": [
+          "স্বাস্থ্য শিক্ষা অধিদপ্তরের মহাপরিচালক অধ্যাপক ডা. নাজমুল হোসেন ১৯ ডিসেম্বর রাতে ফল প্রকাশের এই প্রস্তুতি নিশ্চিত করেন।",
+          "এবারের ভর্তি পরীক্ষায় অংশ নিতে আবেদন করেছিলেন ৯৩ হাজার ৫১৯ জন শিক্ষার্থী।",
+          "দেশের সরকারি ও বেসরকারি মেডিকেল ও ডেন্টাল কলেজে মোট আসন রয়েছে ১৩ হাজার ১৯৬টি।"
+        ],
+        "bullets_en": [
+          "Prof Dr Nazmul Hossain, director general of the Directorate General of Medical Education, confirmed the preparations on the night of 19 December.",
+          "A total of 93,519 students applied to participate in this year's admission test.",
+          "There are a total of 13,196 seats in government and private medical and dental colleges across the country."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন ১৮ ডিসেম্বর ভর্তি পরীক্ষার কেন্দ্র পরিদর্শন শেষে দুই দিনের মধ্যে ফল প্রকাশের কথা জানিয়েছিলেন। তিনি আরও উল্লেখ করেন যে দেশের ১৮ কোটি মানুষের চাহিদার তুলনায় মেডিকেল কলেজ ও আসনসংখ্যা পর্যাপ্ত নয় এবং আগামী বছরের মধ্যে প্রতিটি মেডিকেল কলেজে পর্যাপ্ত শিক্ষক নিশ্চিত করা হবে।",
+        "details_en": "Health Minister Sardar Md Sakhawat Hossain stated after visiting an admission test center on 18 December that results would be published within two days. He also mentioned that the number of medical colleges and seats is insufficient for the country's 180 million people, and sufficient teachers will be ensured in every medical college by next year.",
+        "hook_bn": "মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ রোববার",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "এবারের মেডিকেল ভর্তি পরীক্ষায় আপনার প্রত্যাশা কেমন ছিল?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-20T05:01:58.935845+00:00"
+      }
+    },
+    {
+      "story_id": "ddd19fca-1ff7-5b6d-8f11-75c41326fbdc",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#NBR",
+        "#BondedWarehouse",
+        "#RevenueBoard"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/nbr.png",
+      "image_caption": null,
+      "published_at": "2026-12-20T04:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3937,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/rmg/over-200-businesses-under-nbr-scanner-over-bonded-warehouse-misuse-1637851",
+          "title": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
+          "snippet": "Over 200 businesses under NBR scanner over bonded warehouse misuse"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বন্ড সুবিধার অপব্যবহারের অভিযোগে দুইশটির বেশি ব্যবসা প্রতিষ্ঠানের ওপর এনবিআরের নজরদারি",
+        "title_en": "NBR puts over 200 businesses under scanner over bonded warehouse misuse",
+        "summary_bn": "বন্ড সুবিধার অপব্যবহারের সন্দেহে দুইশর বেশি রপ্তানিকারককে নজরদারির আওতায় এনেছে জাতীয় রাজস্ব বোর্ড (এনবিআর)।",
+        "summary_en": "The National Board of Revenue has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-20T04:00:00+00:00",
+        "lead_bn": "বন্ড সুবিধার অপব্যবহারের সন্দেহে দুইশর বেশি রপ্তানিকারককে নজরদারির আওতায় এনেছে জাতীয় রাজস্ব বোর্ড (এনবিআর)।",
+        "lead_en": "The National Board of Revenue has placed more than 200 exporters under scrutiny over suspected misuse of bonded warehouse facilities.",
+        "bullets_bn": [
+          "গত তিন মাসের বিশেষ অভিযানে অন্তত ত্রিশটি প্রতিষ্ঠানে প্রায় পাঁচ শ কোটি টাকার শুল ফাঁকির অভিযোগ পাওয়া গেছে।",
+          "অধিকাংশ নজরদারিতে থাকা রপ্তানিকারক তৈরি পোশাক প্রস্তুতকারক বলে জানিয়েছেন এনবিআর কর্মকর্তারা।",
+          "ঢাকা উত্তর বন্ড কমিশনারেটের কমিশনার নাহিদা ফরিদী জানিয়েছেন, তার অফিস গত তিন মাসে প্রায় তিন শ কোটি টাকার রাজস্ব ফাঁকি উদঘাটন করেছে।"
+        ],
+        "bullets_en": [
+          "A special drive over the past three months uncovered alleged duty evasion worth around Tk500 crore involving at least 30 businesses.",
+          "Most of the exporters under scrutiny are readymade garment manufacturers, according to NBR officials.",
+          "Nahida Faridy said her office uncovered alleged bond-related evasion worth nearly Tk300 crore involving at least 14 businesses over the past three months."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কর্তৃপক্ষ জানায়, শুল্কমুক্ত আমদানিকৃত কাঁচামাল রপ্তানির জন্য পণ্য তৈরির বদলে দেশীয় বাজারে বিক্রি এবং চোরাই সুতা ও কাপড় ব্যবসার অভিযোগে এই অভিযান পরিচালিত হচ্ছে। ঢাকা উত্তর ও দক্ষিণ বন্ড কমিশনারেট, শুল্ক গোয়েন্দা অধিদপ্তর, বন্দর ও ভ্যাট কর্তৃপক্ষসহ বিভিন্ন শাখা এসব অনিয়ম উদঘাটন করেছে।",
+        "details_en": "The drive targets businesses accused of diverting duty-free imported raw materials into the domestic market instead of manufacturing goods for export, as well as trading in smuggled yarn and fabrics. The irregularities have been detected by different wings including Customs Bond Commissionerates, the CIID, port customs and VAT authorities.",
+        "hook_bn": "পাঁচ শ কোটি টাকার শুল্ক ফাঁকি",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": "বন্ড সুবিধার অপব্যবহার রোধে কঠোর নজরদারি কি ব্যবসায়িক শৃঙ্খলা ফেরাতে সাহায্য করবে?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-20T04:02:11.427496+00:00"
+        "checked_at": "2026-12-20T05:01:58.935845+00:00"
+      }
+    },
+    {
+      "story_id": "91813688-cb17-5928-af14-61c072fa4387",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Petrobangla",
+        "#BPC",
+        "#SadharanBimaCorporation",
+        "#EMRD"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186441/0188105.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-20T05:01:01.054692+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4993,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/economy/petrobangla-bpc-entities-coming-under-ins-coverage",
+          "title": "Petrobangla, BPC entities coming under ins coverage",
+          "snippet": "Petrobangla, BPC entities coming under ins coverage"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পেট্রোবাংলা ও বিপিসির প্রতিষ্ঠানগুলোকে বীমা কভারেজের আওতায় আনার উদ্যোগ",
+        "title_en": "Petrobangla and BPC entities coming under insurance coverage",
+        "summary_bn": "রাজনৈতিক অস্থিরতার প্রেক্ষাপটে উচ্চ ঝুঁকি কমাতে জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন সব সংস্থাকে বীমার আওতায় আনার সরকারি উদ্যোগ নেওয়া হয়েছে।",
+        "summary_en": "Government initiative has been taken to bring all entities under the Energy and Mineral Resources Division under insurance coverage to reduce high risks amid political unrest.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-20T05:01:01.054692+00:00",
+        "lead_bn": "রাজনৈতিক অস্থিরতার প্রেক্ষাপটে উচ্চ ঝুঁকি কমাতে জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন সব সংস্থাকে বীমার আওতায় আনার সরকারি উদ্যোগ নেওয়া হয়েছে।",
+        "lead_en": "Government initiative has been taken to bring all entities under the Energy and Mineral Resources Division under insurance coverage to reduce high risks amid political unrest.",
+        "bullets_bn": [
+          "সাধারণ বিমা করপোরেশনের ব্যবস্থাপনা পরিচালক হারুন-অর-রশীদকে পেট্রোবাংলা ও বিপিসির অধীন সংস্থাগুলোর বীমার জন্য সুনির্দিষ্ট প্রস্তাব পাঠাতে অনুরোধ করেছিলেন জ্বালানি সচিব জিয়াউল হক।",
+          "সাধারণ বিমা করপোরেশন আর্থিক প্রতিষ্ঠান বিভাগের মাধ্যমে জ্বালানি ও খনিজ সম্পদ বিভাগে একটি প্রস্তাব পাঠিয়েছে।",
+          "প্রস্তাবে ঝুঁকি কমাতে জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন ২৮টি সংস্থার একটি তালিকা পাঠানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "Energy Secretary Ziaul Huq recently requested Sadharan Bima Corporation Managing Director Harun-Or-Rashid to send a specific proposal for insuring Petrobangla and BPC entities.",
+          "Sadharan Bima Corporation recently sent a proposal to the Energy and Mineral Resources Division through the Financial Institutions Division.",
+          "The proposal sent a list of 28 entities under the Energy and Mineral Resources Division that can be brought under insurance coverage to lessen risks."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাজনৈতিক অস্থিরতা ও অগ্নিসংযোগের মতো ঘটনায় বিভিন্ন রাষ্ট্রীয় প্রতিষ্ঠানের নিরাপত্তা নিয়ে উদ্বেগের সৃষ্টি হয়েছে। এর পরিপ্রেক্ষিতে জ্বালানি ও খনিজ সম্পদ বিভাগের অধীন বেশ কিছু রাষ্ট্রীয় প্রতিষ্ঠান, পাওয়ার সাবস্টেশন, অফিস এবং বিদ্যুতের ট্রান্সফর্মারে পেট্রোল বোমা নিক্ষেপ ও হামলার ঘটনা ঘটে। বীমা করপোরেশন আইন অনুযায়ী সব রাষ্ট্রীয় প্রতিষ্ঠানের ঝুঁকি কমাতে সাধারণ বিমা করপোরেশন থেকে বীমা কাভারেজ নেওয়া উচিত হলেও অধিকাংশ সংস্থাই এর বাইরে রয়েছে।",
+        "details_en": "Security concerns amid political unrest, including acts of arson, prompted the initiative as scores of state-owned entities, power substations, offices, and electricity transformers were attacked with petrol bombs. According to the Insurance Corporation Act, all state-owned entities should take insurance coverage from the corporation to lessen risks, but the majority remained out of coverage.",
+        "hook_bn": "জ্বালানি সংস্থায় বীমা কভারেজের উদ্যোগ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-20T05:01:58.935845+00:00"
+      }
+    },
+    {
+      "story_id": "8803017d-a874-59eb-9280-b29ceecc42de",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-20%2Fuq8ug8b7%2Fmadaripurdh069920261219img9860.jpg?rect=0%2C58%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-20T04:17:56+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4528,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/shinstaa-ktthor-hoyyaar-siddhaant-srkaarer",
+          "title": "সহিংসতা: কঠোর হওয়ার সিদ্ধান্ত সরকারের",
+          "snippet": "সহিংসতা: কঠোর হওয়ার সিদ্ধান্ত সরকারের"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সহিংসতা মোকাবিলায় কঠোর হওয়ার সিদ্ধান্ত নিয়েছে সরকার",
+        "title_en": "Government decides to take strict action to counter violence",
+        "summary_bn": "নিষিদ্ধ আওয়ামী লীগের সহিংসতা কঠোরভাবে মোকাবিলার সিদ্ধান্ত নিয়েছে সরকার।",
+        "summary_en": "The government has decided to firmly and strictly counter the violence by the banned Awami League.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-20T04:17:56+00:00",
+        "lead_bn": "নিষিদ্ধ আওয়ামী লীগের সহিংসতা কঠোরভাবে মোকাবিলার সিদ্ধান্ত নিয়েছে সরকার।",
+        "lead_en": "The government has decided to firmly and strictly counter the violence by the banned Awami League.",
+        "bullets_bn": [
+          "সরকারের উচ্চপর্যায়ের দায়িত্বশীল সূত্র নতুন এই নির্দেশনার কথা জানিয়েছে।",
+          "এত দিন বিষয়টি অনেকটা নমনীয়ভাবে মোকাবিলার চেষ্টা করা হয়েছিল।",
+          "জননিরাপত্তা প্রতিষ্ঠা ও আইনশৃঙ্খলা রক্ষার স্বার্থে কঠোর হওয়া ছাড়া বিকল্প নেই।"
+        ],
+        "bullets_en": [
+          "A responsible high-level source of the government informed about this new directive.",
+          "For so long, attempts were made to counter the issue somewhat flexibly.",
+          "There is no alternative to being strict now in the interest of establishing public safety and maintaining law and order."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গোপালগঞ্জসহ আশপাশের জেলাগুলোতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের একের পর এক সহিংস ঘটনার পরিপ্রেক্ষিতে এই সিদ্ধান্ত নেওয়া হয়েছে। গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘবদ্ধ নেতা-কর্মী ও সমর্থকেরা পুলিশ ও বিজিবির ওপর আক্রমণ করার পর নতুন নির্দেশনা দেওয়া হয়।",
+        "details_en": "This decision was taken in the context of successive violent incidents by the banned Awami League in Gopalganj and surrounding districts. The new directive was given after organized leaders, activists, and supporters of the banned Awami League attacked the police and BGB in Gopalganj's Muksudpur and Madaripur's Rajoir.",
+        "hook_bn": "সহিংসতা মোকাবিলায় কঠোর হওয়ার সিদ্ধান্ত সরকারের",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-20T05:01:58.935845+00:00"
       }
     }
   ]
