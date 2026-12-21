@@ -1,137 +1,217 @@
 {
-  "updated_at": "2026-12-21T13:00:54.560477",
-  "total_stories": 3,
+  "updated_at": "2026-12-21T14:00:55.518704",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "da690291-913b-560f-8a5e-430405dca569",
+      "story_id": "6c063416-7dae-5732-a97e-93cdba91d50b",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "economy_business"
+        "economy_business",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Dhaka",
-        "#BNP",
-        "#Hazaribagh",
-        "#Kafrul"
+        "#Gopalganj",
+        "#AwamiLeague",
+        "#Bangladesh"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/18/crude_bomb.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/21/gopalganj_roadblock4_0.png",
       "image_caption": null,
-      "published_at": "2026-12-21T12:10:00+00:00",
+      "published_at": "2026-12-21T13:35:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.6606,
+      "importance_score": 8.75,
+      "rank_score": 7.4636,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/crime/crude-bombs-bus-arson-incidents-reported-several-dhaka-areas-1-detained-1639291",
-          "title": "Crude bombs, bus arson incidents reported in several Dhaka areas; 1 detained",
-          "snippet": "Crude bombs, bus arson incidents reported in several Dhaka areas; 1 detained"
+          "url": "https://www.tbsnews.net/bangladesh/gopalganj-remains-cut-15-districts-al-lockdown-enters-second-day-1639351",
+          "title": "Gopalganj remains cut off from 15 districts as AL lockdown enters second day",
+          "snippet": "Gopalganj remains cut off from 15 districts as AL lockdown enters second day"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1192520",
+          "title": "নতুন শিক্ষাবর্ষে শিক্ষাপ্রতিষ্ঠানের জন্য মন্ত্রণালয়ের ৯ নির্দেশনা",
+          "snippet": "নতুন শিক্ষাবর্ষে শিক্ষাপ্রতিষ্ঠানের জন্য মন্ত্রণালয়ের ৯ নির্দেশনা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকার বিভিন্ন এলাকায় ককটেল বিস্ফোরণ ও বাস পোড়ানো হয়েছে",
-        "title_en": "Crude bombs and bus arson reported in several Dhaka areas",
-        "summary_bn": "রাজধানীর বিভিন্ন এলাকায় ককটেল বিস্ফোরণ ও বাস পোড়ানোর ঘটনায় তেজগাঁওয়ে বাস জ্বালানোর সময় একজনকে আটক করা হয়েছে।",
-        "summary_en": "Crude bomb explosions and bus arson incidents were reported in several Dhaka areas, with one man detained in Tejgaon.",
+        "title_bn": "গোপালগঞ্জে ১৫ জেলার সড়ক যোগাযোগ বিচ্ছিন্ন",
+        "title_en": "Gopalganj road connectivity with 15 districts severed",
+        "summary_bn": "নিষিদ্ধ ঘোষিত আওয়ামী লীগের ডাকা ১২০ ঘণ্টার অবরোধের দ্বিতীয় দিনে গোপালগঞ্জের সঙ্গে ঢাকা সহ কমপক্ষে ১৫টি জেলার সড়ক যোগাযোগ বন্ধ রয়েছে।",
+        "summary_en": "Road connectivity between Gopalganj and at least 15 districts including Dhaka remained severed as the Awami League blockade entered its second day.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "economy_business"
+          "economy_business",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T12:10:00+00:00",
-        "lead_bn": "রাজধানীর বিভিন্ন এলাকায় ককটেল বিস্ফোরণ ও বাস পোড়ানোর ঘটনায় তেজগাঁওয়ে বাস জ্বালানোর সময় একজনকে আটক করা হয়েছে।",
-        "lead_en": "Crude bomb explosions and bus arson incidents were reported in several Dhaka areas, with one man detained in Tejgaon.",
+        "published_at": "2026-12-21T13:35:00+00:00",
+        "lead_bn": "নিষিদ্ধ ঘোষিত আওয়ামী লীগের ডাকা ১২০ ঘণ্টার অবরোধের দ্বিতীয় দিনে গোপালগঞ্জের সঙ্গে ঢাকা সহ কমপক্ষে ১৫টি জেলার সড়ক যোগাযোগ বন্ধ রয়েছে।",
+        "lead_en": "Road connectivity between Gopalganj and at least 15 districts including Dhaka remained severed as the Awami League blockade entered its second day.",
         "bullets_bn": [
-          "মোহাম্মদপুর, আদাবর, হাজারীবাগ, তেজগাঁও ও কাফরুলে ঘটা এসব ঘটনায় কোনো হতাহতের খবর পাওয়া যায়নি।",
-          "হাজারীবাগের রায়বাজারে বিএনপির স্থায়ী কমিটির সদস্য ও ঢাকা-৩ আসনের এমপি গয়েশ্বর চন্দ্র রায়ের বাসায় পেট্রোল বোমা ছোড়া হয়।",
-          "কাফরুলে পুলিশ স্টাফ কলেজের বিপরীতে একটি পার্কড বাসে আগুন দেওয়া হয়।"
+          "আন্দোলনকারীরা ঢাকা-খুলনা ও ঢাকা-বরিশাল মহাসড়কের মূল পয়েন্টগুলোতে টায়ার জ্বালিয়ে এবং গাছ ফেলে সড়ক অবরোধ করে।",
+          "আইনশৃঙ্খলা রক্ষার জন্য গোপালগঞ্জে পুলিশ ও আনসার ব্যাটালিয়নের পাশাপাশি ৮৬ প্লাটুন বিজিবি মোতায়েন করা হয়েছে।",
+          "জেলাটিতে প্রায় ১৭০,০০০ মোবাইল ফিন্যান্সিয়াল সার্ভিস অ্যাকাউন্ট নিষ্ক্রিয় রয়েছে এবং ডিজিটাল ব্যাংকিং সেবা ব্যাহত হয়েছে।"
         ],
         "bullets_en": [
-          "No casualties were reported in Mohammadpur, Adabor, Hazaribagh, Tejgaon and Kafrul.",
-          "A petrol bomb was targeted at the residence of BNP Standing Committee Member and Dhaka-3 MP Goyeshwar Chandra Roy in Rayerbazar, Hazaribagh.",
-          "A parked bus was set on fire opposite the Police Staff College in Kafrul."
+          "Activists blocked key points on the Dhaka-Khulna and Dhaka-Barishal highways by burning tyres and felling trees.",
+          "Eighty-six platoons of Border Guard Bangladesh have been deployed across Gopalganj alongside police and Ansar members.",
+          "Around 170,000 mobile financial services accounts in the district remained inactive and digital banking services were disrupted."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ঢাকায় ককটেল বিস্ফোরণ ও বাস অগ্নিসংযোগ",
-        "kicker_bn": "সতর্কতা",
+        "impact_bn": "সড়ক যোগাযোগ বন্ধ থাকায় এবং মোবাইল ফিন্যান্সিয়াল সার্ভিস ও ডিজিটাল ব্যাংকিং সেবা ব্যাহত হওয়ায় স্থানীয় বাসিন্দারা তীব্র আর্থিক কষ্ট ও যাতায়াত সংকটে পড়েছেন।",
+        "impact_en": "Suspended transport and disrupted digital financial services caused severe financial hardship and travel distress for local residents.",
+        "details_bn": "মুকসুদুপুরে যৌথ বাহিনী ও দলটির নেতাকর্মীদের মধ্যে সংঘর্ষে হতাহতের ঘটনার প্রতিবাদে এই ৫ দিনের অবরোধ ডেকেছে নিষিদ্ধ ঘোষিত আওয়ামী লীগ।",
+        "details_en": "The party called the five-day blockade to protest casualties in a fierce clash between joint forces and its activists in Muksudpur upazila.",
+        "hook_bn": "গোপালগঞ্জে ১৫ জেলার সড়ক যোগাযোগ বন্ধ",
+        "kicker_bn": "সড়ক যোগাযোগ",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
+      "desk_importance": 8.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T14:03:25.420271+00:00"
+      }
+    },
+    {
+      "story_id": "120f2a2b-9973-5ee6-8fc3-f2df23f64f5e",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Measles",
+        "#DGHS"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186635/measles.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-21T14:01:04.626857+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.9048,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/six-more-children-die-with-measles-symptoms-in-24hrs4142428585",
+          "title": "Six more children die with measles symptoms in 24hrs",
+          "snippet": "Six more children die with measles symptoms in 24hrs"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/national/post-1236019/",
+          "title": "হামের উপসর্গে আরও ৬ শিশুর মৃত্যু",
+          "snippet": "হামের উপসর্গে আরও ৬ শিশুর মৃত্যু"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "হামের উপসর্গে আরও ছয় শিশুর মৃত্যু",
+        "title_en": "Six more children die with measles symptoms",
+        "summary_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী দেশে গত ২৪ ঘণ্টায় হামের উপসর্গে ছয় শিশুর মৃত্যু হয়েছে।",
+        "summary_en": "Six more children died with measles symptoms in the last 24 hours according to the Directorate General of Health Services.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T14:01:04.626857+00:00",
+        "lead_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী দেশে গত ২৪ ঘণ্টায় হামের উপসর্গে ছয় শিশুর মৃত্যু হয়েছে।",
+        "lead_en": "Six more children died with measles symptoms in the last 24 hours according to the Directorate General of Health Services.",
+        "bullets_bn": [
+          "গত ২৪ ঘণ্টায় ৮২৯টি সন্দেহজনক ও নিশ্চিত হামের রোগী শনাক্ত করা হয়েছে।",
+          "স্বাস্থ্য অধিদপ্তরের সংবাদ বিজ্ঞপ্তিতে এই তথ্য জানানো হয়।",
+          "সন্দেহজনক হামে মোট মৃত্যুর সংখ্যা বেড়ে ১ হাজার ৩৭৩ জনে দাঁড়িয়েছে।"
+        ],
+        "bullets_en": [
+          "A total of 829 suspected and confirmed measles cases were reported during the period.",
+          "The information was disclosed in a press release of the Directorate General of Health Services.",
+          "Total deaths from suspected measles reached 1,373 with the latest fatalities."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্বাস্থ্য অধিদপ্তরের তথ্য অনুযায়ী ১৫ মার্চ থেকে ২১ ডিসেম্বর পর্যন্ত সন্দেহজনক হামে মোট মৃত্যুর সংখ্যা ১ হাজার ৩৭৩ জন এবং নিশ্চিত হামে ১০৭ শিশুর মৃত্যু হয়েছে। এই সময়ে মোট সন্দেহজনক রোগীর সংখ্যা ছিল ২৮৮ হাজার ২৮৫ জন এবং নিশ্চিত রোগীর সংখ্যা ছিল ২৮ হাজার ২৪ জন। এছাড়া বিভিন্ন হাসপাতালে ২৫৯ হাজার ৬৬৫ জন সন্দেহজনক হামের রোগী ভর্তি হয়েছেন।",
+        "details_en": "According to the Directorate General of Health Services, total deaths from suspected measles reached 1,373 and 107 children died from confirmed measles since March 15 to December 21. During this period, total suspected measles cases stood at 288,285 and confirmed cases at 28,024, with 259,665 patients admitted to different hospitals.",
+        "hook_bn": "হামের উপসর্গে আরও ছয় শিশুর মৃত্যু",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T13:03:23.559404+00:00"
+        "checked_at": "2026-12-21T14:03:25.420271+00:00"
       }
     },
     {
-      "story_id": "9c7cde10-4423-5e20-a2ff-cd7d8ba5678a",
+      "story_id": "83d72011-14e1-5cf1-b09b-ed9c1cf9238a",
       "primary_category": "economy_business",
       "interest_categories": [
-        "economy_business",
-        "governance_law"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
         "#Economy",
         "#Finance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YnNlYyUyMGdpdmVzJTIwcHJpbmNpcGxlJTIwYXBwcm92YWwlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk3ODU4MTg0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/Pic.jpg",
       "image_caption": null,
-      "published_at": "2026-12-21T12:55:32+00:00",
+      "published_at": "2026-12-21T12:37:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5775,
+      "rank_score": 3.3188,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/economy/news/1192498",
-          "title": "২৮০০ কোটি টাকার বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন",
-          "snippet": "২৮০০ কোটি টাকার বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/financial-development/post-1236083/",
+          "title": "সাড়ে ৪ হাজার কোটি টাকার বেশি গ্যাস রাজস্ব বকেয়া; ১৫ দিনের মধ্যে প্রমাণ তলব",
+          "snippet": "সাড়ে ৪ হাজার কোটি টাকার বেশি গ্যাস রাজস্ব বকেয়া; ১৫ দিনের মধ্যে প্রমাণ তলব"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন",
-        "title_en": "BSEC gives in-principle approval to restructure Beximco Sukuk",
-        "summary_bn": "বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন বেক্সিমকো গ্রিন সুকুক আল-ইস্তিসনার ২ হাজার ৮০০ কোটি টাকার অপরিশোধিত অর্থ পুনর্গঠনের প্রস্তাবে নীতিগত অনুমোদন দিয়েছে।",
-        "summary_en": "Bangladesh Securities and Exchange Commission gave in-principle approval to the restructuring proposal of 2,800 crore taka unpaid amount of Beximco Green Sukuk Al-Istisna.",
+        "title_bn": "সাড়ে ৪ হাজার কোটি টাকার বেশি গ্যাস রাজস্ব বকেয়া নিয়ে ১৫ দিনের মধ্যে প্রমাণ তলব",
+        "title_en": "Audit objections raised over gas revenue arrears exceeding Tk 4,500 crore",
+        "summary_bn": "সংসদীয় কমিটি গ্যাস বিক্রির বকেয়া ৪ হাজার ৫৯৭ কোটি ২৯ লাখ ৮৫ হাজার ৬০০ টাকার নিরীক্ষা আপত্তির দালিলিক প্রমাণ ১৫ দিনের মধ্যে চেয়েছে।",
+        "summary_en": "A parliamentary committee has demanded documentary evidence within 15 days regarding audit objections over gas sales arrears of Tk 4,597,29,85,600.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T12:55:32+00:00",
-        "lead_bn": "বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন বেক্সিমকো গ্রিন সুকুক আল-ইস্তিসনার ২ হাজার ৮০০ কোটি টাকার অপরিশোধিত অর্থ পুনর্গঠনের প্রস্তাবে নীতিগত অনুমোদন দিয়েছে।",
-        "lead_en": "Bangladesh Securities and Exchange Commission gave in-principle approval to the restructuring proposal of 2,800 crore taka unpaid amount of Beximco Green Sukuk Al-Istisna.",
+        "published_at": "2026-12-21T12:37:00+00:00",
+        "lead_bn": "সংসদীয় কমিটি গ্যাস বিক্রির বকেয়া ৪ হাজার ৫৯৭ কোটি ২৯ লাখ ৮৫ হাজার ৬০০ টাকার নিরীক্ষা আপত্তির দালিলিক প্রমাণ ১৫ দিনের মধ্যে চেয়েছে।",
+        "lead_en": "A parliamentary committee has demanded documentary evidence within 15 days regarding audit objections over gas sales arrears of Tk 4,597,29,85,600.",
         "bullets_bn": [
-          "অনুমোদিত প্রস্তাবটি বেক্সিমকো গ্রিন সুকুক আল-ইস্তিসনার অপরিশোধিত অর্থের পুনর্গঠন সংক্রান্ত।",
-          "বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন এই নীতিগত অনুমোদন দিয়েছে।",
-          "পুনর্গঠনের প্রস্তাবটির পরিমাণ ২ হাজার ৮০০ কোটি টাকা।"
+          "জাতীয় সংসদ ভবনে কমিটির সভাপতি নূরুল ইসলাম মনির সভাপতিত্বে এই বৈঠক অনুষ্ঠিত হয়।",
+          "তিতাস গ্যাসের মাধ্যমে হুইলিং চার্জ আদায় না করায় ১৪ কোটি ৮৭ লাখ ৫৩ হাজার টাকার সম্ভাব্য ক্ষতি নিয়ে আলোচনা হয়েছে।",
+          "কমিটি ভবিষ্যতে অতিরিক্ত বোনাস বন্ধ করা এবং পূর্বে প্রদান করা অর্থ আদায়ের বিষয়ে তথ্য উপস্থাপনের নির্দেশ দিয়েছে।"
         ],
         "bullets_en": [
-          "The approved proposal relates to the restructuring of the unpaid amount of Beximco Green Sukuk Al-Istisna.",
-          "Bangladesh Securities and Exchange Commission gave this in-principle approval.",
-          "The amount of the restructuring proposal is 2,800 crore taka."
+          "The meeting was held at the Jatiya Sangsad Bhaban with committee chairman Nurul Islam Monir presiding.",
+          "Potential losses of Tk 14,87,53,000 due to non-collection of wheeling charges through Titas Gas were discussed.",
+          "The committee directed to present information regarding stopping extra bonuses in future and recovering previously paid money."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "২৮০০ কোটি টাকার সুকুক পুনর্গঠনে অনুমোদন",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "পেট্রোবাংলা ও এর অধীন বিভিন্ন কোম্পানির কার্যক্রম, পূর্ববর্তী সময়ে সম্পাদিত চুক্তি, আর্থিক ব্যবস্থাপনা এবং ২০১৮-২০১৯ অর্থবছরের কমপ্লায়েন্স অডিট প্রতিবেদনের বিভিন্ন নিরীক্ষা আপত্তি নিয়ে বৈঠকে বিস্তারিত আলোচনা করা হয়। বৈঠকে মহা হিসাব-নিরীক্ষক ও নিয়ন্ত্রক, বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ বিভাগের সচিব এবং পেট্রোবাংলার চেয়ারম্যানসহ সংশ্লিষ্ট কর্মকর্তাগণ উপস্থিত ছিলেন।",
+        "details_en": "The meeting discussed in detail the activities of Petrobangla and its subordinate companies, previously executed contracts, financial management, and audit objections from the compliance audit report of the 2018-2019 fiscal year. The Comptroller and Auditor General, the secretary of the Power, Energy and Mineral Resources Division, and the chairman of Petrobangla were present at the meeting.",
+        "hook_bn": "সাড়ে চার হাজার কোটি টাকার গ্যাস রাজস্ব বকেয়া",
+        "kicker_bn": "১৫ দিনের সময়",
+        "share_value": true,
+        "question_bn": "রাষ্ট্রীয় প্রতিষ্ঠানের বকেয়া রাজস্ব আদায়ে কর্তৃপক্ষের আরও কঠোর হওয়া উচিত কি না?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
@@ -139,74 +219,82 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T13:03:23.559404+00:00"
+        "checked_at": "2026-12-21T14:03:25.420271+00:00"
       }
     },
     {
-      "story_id": "a0e1400d-781c-5d91-b661-336f7995fe9e",
-      "primary_category": "economy_business",
+      "story_id": "1f81a9f0-6871-574c-ae9d-92315d45508f",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "economy_business"
+        "governance_law",
+        "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#ADP",
-        "#IMED"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/21/adp.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-21%2F499wk1pj%2FWhatsApp-Image-2026-10-03-at-8.46.45-PM-1.jpeg?rect=0%2C54%2C519%2C272&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-21T11:25:00+00:00",
+      "published_at": "2026-12-21T13:18:23+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2789,
+      "importance_score": 6.75,
+      "rank_score": 4.3711,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/adp-implementation-falls-record-low-965-july-nov-1639241",
-          "title": "ADP implementation falls to record low of 9.65% for July-Nov",
-          "snippet": "ADP implementation falls to record low of 9.65% for July-Nov"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/bangladesh/district/avtnb9ns2p",
+          "title": "আপাকে ফেরত দিন, ফাঁসিটা কার্যকর করি: প্রতিমন্ত্রী মীর শাহে আলম",
+          "snippet": "আপাকে ফেরত দিন, ফাঁসিটা কার্যকর করি: প্রতিমন্ত্রী মীর শাহে আলম"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/campus/506995",
+          "title": "আগামীর ছাত্ররাজনীতি কেমন হওয়া উচিত, আইডিয়া চাইলো ছাত্রদল",
+          "snippet": "আগামীর ছাত্ররাজনীতি কেমন হওয়া উচিত, আইডিয়া চাইলো ছাত্রদল"
         }
       ],
       "daily_buzz": {
-        "title_bn": "প্রথম পাঁচ মাসে এডিপি বাস্তবায়ন নেমেছে ৯.৬৫ শতাংশে",
-        "title_en": "ADP implementation falls to record low of 9.65% for July-Nov",
-        "summary_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বার্ষিক উন্নয়ন কর্মসূচি বা এডিপি বাস্তবায়নের হার রেকর্ড সর্বনিম্ন ৯.৬৫ শতাংশে নেমেছে।",
-        "summary_en": "Implementation of the Annual Development Programme (ADP) stood at just 9.65% in the first five months of the current fiscal year.",
+        "title_bn": "শেখ হাসিনাকে আইনগতভাবে ফেরত দিয়ে ফাঁসি কার্যকরের আহ্বান প্রতিমন্ত্রীর",
+        "title_en": "State Minister urges legal return of Sheikh Hasina for execution",
+        "summary_bn": "স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনাকে আইনগতভাবে দেশে ফেরত এনে ফাঁসি কার্যকরের জন্য ভারত সরকারের প্রতি আহ্বান জানিয়েছেন।",
+        "summary_en": "Local Government State Minister Mir Shahe Alam urged the Indian government to legally return ousted prime minister Sheikh Hasina for execution.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T11:25:00+00:00",
-        "lead_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বার্ষিক উন্নয়ন কর্মসূচি বা এডিপি বাস্তবায়নের হার রেকর্ড সর্বনিম্ন ৯.৬৫ শতাংশে নেমেছে।",
-        "lead_en": "Implementation of the Annual Development Programme (ADP) stood at just 9.65% in the first five months of the current fiscal year.",
+        "published_at": "2026-12-21T13:18:23+00:00",
+        "lead_bn": "স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনাকে আইনগতভাবে দেশে ফেরত এনে ফাঁসি কার্যকরের জন্য ভারত সরকারের প্রতি আহ্বান জানিয়েছেন।",
+        "lead_en": "Local Government State Minister Mir Shahe Alam urged the Indian government to legally return ousted prime minister Sheikh Hasina for execution.",
         "bullets_bn": [
-          "বাস্তবায়ন বাস্তবায়ন পর্যবেক্ষণ ও মূল্যায়ন বিভাগ বা আইএমইডি ২১ ডিসেম্বর এই প্রতিবেদন প্রকাশ করে।",
-          "আলোচ্য সময়ে সরকারি সংস্থাগুলো মোট ২৯,৮১২.২৮ কোটি টাকা ব্যয় করেছে।",
-          "চলতি অর্থশালে এডিপির জন্য ৩,০৮,৯২৪.৮৬ কোটি টাকা বরাদ্দ দিয়েছে সরকার।"
+          "প্রতিমন্ত্রী বগুড়ার মোকামতলা উপজেলার গণেশপুরে শীতবস্ত্র বিতরণ অনুষ্ঠানে এই আহ্বান জানান।",
+          "তিনি বলেন, মানবতাবিরোধী অপরাধ ও যুদ্ধাপরাধ ট্রাইব্যুনালের আদালতেই তাঁর বিচার হয়েছে এবং আদালত তাঁকে ফাঁসি দিয়েছে।",
+          "প্রতিমন্ত্রী আরও জানান, আগামী দুই বছরের মধ্যে শিবগঞ্জ উপজেলার হতদরিদ্র, নিম্নবিত্ত ও মধ্যবিত্ত পরিবারের মায়েরা ফ্যামিলি কার্ড পাবেন।"
         ],
         "bullets_en": [
-          "The Implementation Monitoring and Evaluation Division released the report on 21 December.",
-          "Government agencies spent Tk29,812.28 crore during the five-month period.",
-          "The government allocated Tk3,08,924.86 crore for the ADP in FY2026-27."
+          "The State Minister made this call at a winter clothing distribution event in Goneshpur of Mokamtola upazila in Bogura.",
+          "He stated that she was tried and sentenced to death by the crimes against humanity and war crimes tribunal court.",
+          "The State Minister also announced that mothers of ultra-poor, low-income, and middle-class families in Shibganj upazila will receive family cards within the next two years."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "পূর্ববর্তী অর্থবছরের একই সময়ে এডিপি বাস্তবায়নের হার ছিল ১১.৭৫ শতাংশ এবং মোট ব্যয় হয়েছিল ২৮,০৪৩.৬২ কোটি টাকা। এর আগের বছরগুলোতে জুলাই-নভেম্বর সময়ে বাস্তবায়নের হার ছিল ২০২৩-২৪ অর্থবছরে ১৭.০৬ শতাংশ, ২০২২-২৩ অর্থবছরে ১৮.৪১ শতাংশ এবং ২০২৪-২৫ অর্থবছরের জুলাই-নভেম্বরে ১২.২৯ শতাংশ। চলতি অর্থবছরের জন্য সরকার এডিপিতে ৩,০৮,৯২৪.৮৬ কোটি টাকা বরাদ্দ করেছে।",
-        "details_en": "During the corresponding period of the previous fiscal year, the implementation rate was 11.75%, with expenditure totalling Tk28,043.62 crore. The implementation rate stood at 12.29% in July-November of FY2024-25, 17.06% in FY2023-24 and 18.41% in FY2022-23, while the government allocated Tk3,08,924.86 crore for the ADP in FY2026-27.",
-        "hook_bn": "এডিপি বাস্তবায়ন নেমেছে ৯.৬৫ শতাংশে",
-        "kicker_bn": "রেকর্ড সর্বনিম্ন",
+        "details_bn": "বগুড়ার মোকামতলা উপজেলার গণেশপুরে শীতবস্ত্র বিতরণ অনুষ্ঠানে স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় প্রতিমন্ত্রী মীর শাহে আলম বক্তব্য দেন। এ সময় তিনি ভারতের সঙ্গে বন্দিবিনিময় চুক্তির কথা উল্লেখ করে শেখ হাসিনাকে ফেরানোর দাবি জানান এবং বিএনপি ও জিয়া পরিবারের রাজনৈতিক অবদানের কথা তুলে ধরেন। এছাড়া তিনি শিবগঞ্জ উপজেলায় ফ্যামিলি কার্ড ও কৃষক কার্ড বিতরণের পরিকল্পনার কথা জানান।",
+        "details_en": "Local Government, Rural Development and Co-operatives State Minister Mir Shahe Alam spoke at a winter clothing distribution event in Goneshpur of Mokamtola upazila, Bogura. Mentioning the extradition treaty with India, he demanded the return of Sheikh Hasina and highlighted the political contributions of the BNP and Zia family. He also announced plans to distribute family cards and farmer cards in Shibganj upazila.",
+        "hook_bn": "আপাকে ফেরত দিন, ফাঁসিটা কার্যকর করি",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T13:03:23.559404+00:00"
+        "checked_at": "2026-12-21T14:03:25.420271+00:00"
       }
     }
   ]
