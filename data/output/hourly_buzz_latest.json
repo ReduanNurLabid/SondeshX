@@ -1,9 +1,232 @@
 {
-  "updated_at": "2026-12-21T10:01:09.756867",
-  "total_stories": 3,
+  "updated_at": "2026-12-21T11:00:52.659733",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "3b5b7f05-ee16-58ea-a3af-585d250fb25c",
+      "story_id": "c4b41ea8-7e62-54e7-9df0-ef764330d2a6",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-09%2Fvm0lq2lt%2FBDBank.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-21T10:37:16+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.4,
+      "rank_score": 6.8501,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/bank/7039rtpy78",
+          "title": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক",
+          "snippet": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই বাংলাদেশ ব্যাংকের কাছে",
+        "title_en": "Bangladesh Bank has no information of customers losing money in cyber attacks",
+        "summary_bn": "সাইবার হামলায় কোনো ব্যাংকের গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য এখনো পায়নি বাংলাদেশ ব্যাংক, তবে আশঙ্কায় ব্যাংকগুলো ইন্টারনেট সেবা বন্ধ রেখেছে।",
+        "summary_en": "Bangladesh Bank has not yet received information of any bank customers losing money in cyber attacks, but banks suspended internet services due to fears.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T10:37:16+00:00",
+        "lead_bn": "সাইবার হামলায় কোনো ব্যাংকের গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য এখনো পায়নি বাংলাদেশ ব্যাংক, তবে আশঙ্কায় ব্যাংকগুলো ইন্টারনেট সেবা বন্ধ রেখেছে।",
+        "lead_en": "Bangladesh Bank has not yet received information of any bank customers losing money in cyber attacks, but banks suspended internet services due to fears.",
+        "bullets_bn": [
+          "কেন্দ্রীয় ব্যাংককে আনুষ্ঠানিকভাবে সোনালী ব্যাংক, বাংলাদেশ কৃষি ব্যাংক, বাংলাদেশ ডেভেলপমেন্ট ব্যাংক, ওয়ান ব্যাংক ও ডাচ্-বাংলা ব্যাংক সেবা বন্ধের কথা জানিয়েছে।",
+          "জাতীয় সাইবার নিরাপত্তা সংস্থার পরামর্শে গত ২৯ নভেম্বর ব্যাংকগুলোকে সতর্ক করে প্রয়োজনীয় নির্দেশনা দেওয়া হয় এবং তথ্যপ্রযুক্তি বিভাগ যোগাযোগ রাখছে।",
+          "ঝুঁকি পুরোপুরি কেটে না যাওয়া পর্যন্ত বন্ধ রাখা সেবা চালুর পরামর্শ দেওয়া হবে না এবং পরিস্থিতি স্বাভাবিক হলে ব্যাংকগুলো পরিদর্শন করা হবে।"
+        ],
+        "bullets_en": [
+          "Sonali Bank, Bangladesh Krishi Bank, Bangladesh Development Bank, One Bank and Dutch-Bangla Bank officially informed the central bank about suspending services.",
+          "Following NCSA advice, banks were warned with necessary instructions on November 29 and the IT department maintains contact.",
+          "Suspended services will not be advised to resume until risks completely clear and banks will be inspected after normalization."
+        ],
+        "impact_bn": "সাময়িকভাবে অনলাইন সেবা বন্ধ থাকায় ব্যাংকিং খাতের গ্রাহকদের ভোগান্তি হচ্ছে।",
+        "impact_en": "Temporary suspension of online services is causing suffering for banking sector customers.",
+        "details_bn": "জাতীয় সাইবার নিরাপত্তা সংস্থার পরামর্শে গত ২৯ নভেম্বর ব্যাংকগুলোকে সতর্ক করার পর বাংলাদেশ ব্যাংকের তথ্যপ্রযুক্তি বিভাগ ২৪ ঘণ্টা যোগাযোগ রাখছে। একই সফটওয়্যার ব্যবহারকারী অন্য ব্যাংকগুলোও সতর্কতামূলকভাবে অনলাইন সেবা বন্ধ রেখেছে। তৃতীয় পক্ষের সফটওয়্যার ও সফটওয়্যারের দুর্বলতা পর্যালোচনা করা হবে এবং মোবাইল আর্থিক সেবাও এই ঝুঁকিতে প্রভাবিত হতে পারে।",
+        "details_en": "Following the National Cyber Security Agency's advice, banks were warned on November 29 and Bangladesh Bank's IT department maintains round-the-clock contact. Other banks using the same software also suspended online services as a precaution. Third-party software and software vulnerabilities will be reviewed, and mobile financial services may also be affected by this risk.",
+        "hook_bn": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যায়নি",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "অনলাইন ব্যাংকিং সেবা সাময়িকভাবে বন্ধ থাকায় আপনার কী ধরনের অসুবিধা হচ্ছে?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T11:08:34.958104+00:00"
+      }
+    },
+    {
+      "story_id": "a3d1c3d9-bd8f-556d-81f3-ec32b84f496e",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law",
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#TariqueRahman",
+        "#ShamaObaed",
+        "#BangladeshIndia"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Shama-Obaed-Islam.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-21T10:24:03+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.2,
+      "rank_score": 4.9691,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-delhi-working-create-conducive-environment-pm-tariques-india-visit-shama-obaed-4366171",
+          "title": "Dhaka, Delhi working to create conducive environment for PM Tarique’s India visit: Shama Obaed",
+          "snippet": "Dhaka, Delhi working to create conducive environment for PM Tarique’s India visit: Shama Obaed"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-india-ties-bigger-hasina-al-shama-obaed-1639181",
+          "title": "Bangladesh-India ties bigger than Hasina, AL: Shama Obaed",
+          "snippet": "Bangladesh-India ties bigger than Hasina, AL: Shama Obaed"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/politics/post-1235991/",
+          "title": "বাংলাদেশ-ভারত দ্বিপা‌ক্ষিক সম্পর্ক শেখ হা‌সিনার চাইতে বড়: শামা ওবায়েদ",
+          "snippet": "বাংলাদেশ-ভারত দ্বিপা‌ক্ষিক সম্পর্ক শেখ হা‌সিনার চাইতে বড়: শামা ওবায়েদ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "তারেক রহমানের ভারত সফর নিয়ে আলোচনা চলছে",
+        "title_en": "Discussions ongoing regarding Tarique Rahman India visit",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমানের নতুন দিল্লি সফর নিয়ে অনুকূল পরিবেশ তৈরিতে কাজ করছে বাংলাদেশ ও ভারত।",
+        "summary_en": "Bangladesh and India are working to create a conducive environment for Prime Minister Tarique Rahman’s visit to New Delhi.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T10:24:03+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমানের নতুন দিল্লি সফর নিয়ে অনুকূল পরিবেশ তৈরিতে কাজ করছে বাংলাদেশ ও ভারত।",
+        "lead_en": "Bangladesh and India are working to create a conducive environment for Prime Minister Tarique Rahman’s visit to New Delhi.",
+        "bullets_bn": [
+          "দুই দেশের মধ্যে প্রচেষ্টা, সদিচ্ছা ও চলমান আলোচনা রয়েছে বলে জানিয়েছেন পররাষ্ট্র প্রতিমন্ত্রী শামা ওবায়েদ ইসলাম।",
+          "বাংলাদেশ-ভারতের দ্বিপক্ষীয় সম্পর্ক শেখ হাসিনার চাইতে বড় বলে মন্তব্য করেছেন পররাষ্ট্র প্রতিমন্ত্রী।",
+          "সফর চূড়ান্ত হলে তারিখ ঘোষণা করা হবে বলে জানিয়েছেন শামা ওবায়েদ।"
+        ],
+        "bullets_en": [
+          "State Minister for Foreign Affairs Shama Obaed Islam said there are efforts, willingness and ongoing discussions between the two countries.",
+          "The state minister remarked that the bilateral relationship between Bangladesh and India is bigger than Hasina.",
+          "Shama said the visit date would be announced once it was finalised."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গত ১২ ডিসেম্বর ত্রিশ বছরের গঙ্গা পানি বণ্টন চুক্তি নবায়ন বা নতুন চুক্তি দ্বারা প্রতিস্থাপিত না হয়ে মেয়াদোত্তীর্ণ হয়। অতীতে পানির অবিচ্ছিন্ন প্রবাহ পাওয়ার ক্ষেত্রে ত্রুটি ছিল বলে উল্লেখ করেন প্রতিমন্ত্রী শামা ওবায়েদ।",
+        "details_en": "The 30-year Ganges Water Sharing Treaty expired on December 12 without being renewed or replaced by a fresh agreement. State Minister Shama mentioned that there were lapses in the past regarding receiving an uninterrupted flow of water.",
+        "hook_bn": "বাংলাদেশ-ভারত সম্পর্ক শেখ হাসিনার চাইতে বড়",
+        "kicker_bn": "দ্বিপক্ষীয় সম্পর্ক",
+        "share_value": false,
+        "question_bn": "ভারত ও বাংলাদেশের মধ্যকার সম্পর্ক উন্নয়নে কোন বিষয়গুলোকে গুরুত্ব দেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T11:08:34.958104+00:00"
+      }
+    },
+    {
+      "story_id": "b6865de6-2605-594d-b5d1-47e65f7efa24",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#bKash",
+        "#CyberSecurity",
+        "#Bangladesh"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/bkash%20security.png",
+      "image_caption": null,
+      "published_at": "2026-12-21T08:57:41+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.2,
+      "rank_score": 4.5727,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/bkash-suspends-bank-linked-services-keeps-wallet-running-4366081",
+          "title": "bKash suspends bank-linked services, keeps wallet running",
+          "snippet": "bKash suspends bank-linked services, keeps wallet running"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/bkash-suspends-5-services-including-bank-transfers-and-remittances-amid-cyber-risks",
+          "title": "bKash suspends 5 services, including bank transfers and remittances, amid cyber risks",
+          "snippet": "bKash suspends 5 services, including bank transfers and remittances, amid cyber risks"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bkash-suspends-five-services-amid-cyber-risks",
+          "title": "bKash suspends five services amid cyber risks",
+          "snippet": "bKash suspends five services amid cyber risks"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বিকাশ ব্যাংকিং সেবা স্থগিত করেছে",
+        "title_en": "bKash suspends bank-linked services",
+        "summary_bn": "দেশের বিভিন্ন ব্যাংকের ডিজিটাল চ্যানেল সাইবার হামলার আশঙ্কায় বন্ধ থাকার মধ্যে মোবাইল আর্থিক সেবাদাতা প্রতিষ্ঠান বিকাশ তার অ্যাপে ব্যাংকিং সেবা সাময়িক স্থগিত করেছে।",
+        "summary_en": "bKash, Bangladesh's largest mobile money provider, has temporarily suspended banking services on its app as lenders pull digital channels offline amid cyberattack fears.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T08:57:41+00:00",
+        "lead_bn": "দেশের বিভিন্ন ব্যাংকের ডিজিটাল চ্যানেল সাইবার হামলার আশঙ্কায় বন্ধ থাকার মধ্যে মোবাইল আর্থিক সেবাদাতা প্রতিষ্ঠান বিকাশ তার অ্যাপে ব্যাংকিং সেবা সাময়িক স্থগিত করেছে।",
+        "lead_en": "bKash, Bangladesh's largest mobile money provider, has temporarily suspended banking services on its app as lenders pull digital channels offline amid cyberattack fears.",
+        "bullets_bn": [
+          "ব্যাংক থেকে টাকা আনা এবং বিকাশ থেকে ব্যাংক হিসাবে স্থানান্তর সেবা স্থগিত করা হয়েছে।",
+          "বিকাশ অ্যাকাউন্ট থেকে অ্যাকাউন্টে টাকা স্থানান্তর কার্যক্রম স্বাভাবিক রয়েছে।",
+          "প্রতিষ্ঠানটি গ্রাহকদের সাময়িক অসুবিধার জন্য দুঃখ প্রকাশ করেছে এবং দ্রুত পরবর্তী আপডেট জানানো হবে বলে জানিয়েছে।"
+        ],
+        "bullets_en": [
+          "Banks asked bKash to suspend adding money, transfers to bank accounts, savings, remittances, and NPSB services.",
+          "Transfers between bKash accounts remain uninterrupted for customers.",
+          "bKash apologised for the temporary inconvenience and stated further updates would be provided soon."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "দেশের বিভিন্ন ব্যাংকের পক্ষ থেকে সাইবার হামলার আশঙ্কায় তাদের ডিজিটাল চ্যানেলগুলো অফলাইনে নিয়ে যাওয়ার পর বিকাশ এই সিদ্ধান্ত নেয়। ব্যাংকগুলোর অনুরোধে ব্যাংক থেকে টাকা যোগ করা, ব্যাংক হিসাবে টাকা পাঠানো, সঞ্চয়, রেমিট্যান্স এবং ন্যাশনাল পেমেন্ট সুইচ বাংলাদেশ বা এনপিএসবি সেবা স্থগিত করা হয়েছে। তবে সেবা চালুর কোনো নির্দিষ্ট তারিখ জানায়নি প্রতিষ্ঠানটি।",
+        "details_en": "The temporary suspension came as lenders across the country pulled their digital channels offline amid fears of cyberattacks. Banks asked bKash to suspend adding money from banks, transfers from bKash to bank accounts, savings, remittances, and National Payment Switch Bangladesh services. The company did not give a date for restoration.",
+        "hook_bn": "সাইবার ঝুঁকির আশঙ্কায় বিকাশ সেবা স্থগিত",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "এই পরিস্থিতিতে আপনার লেনদেন করতে কী ধরনের সমস্যায় পড়তে হচ্ছে?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T11:08:34.958104+00:00"
+      }
+    },
+    {
+      "story_id": "1e13894b-89a5-5251-9f30-21004cf8a3f9",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
@@ -11,47 +234,28 @@
       ],
       "region": "national",
       "tags": [
-        "#MahiyaMahi",
-        "#JulyUprising",
-        "#DhakaCourt"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/21/mahiya_mahi_court_police.jpg",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/comitee-20261221164402.jpg?cid=506938",
       "image_caption": null,
-      "published_at": "2026-12-21T09:00:00+00:00",
+      "published_at": "2026-12-21T10:44:02+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.618,
+      "importance_score": 6.0,
+      "rank_score": 3.5178,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/court/mahiya-mahi-placed-5-day-remand-july-uprising-case-1639041",
-          "title": "Mahiya Mahi placed on 5-day remand in July Uprising case",
-          "snippet": "Mahiya Mahi placed on 5-day remand in July Uprising case"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1235867/",
-          "title": "হত্যাচেষ্টা মামলায় মাহিয়া মাহিকে কারাগারে রাখার আবেদন",
-          "snippet": "হত্যাচেষ্টা মামলায় মাহিয়া মাহিকে কারাগারে রাখার আবেদন"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/entertainment/news/1192405",
-          "title": "নায়িকা থেকে নিষিদ্ধ আ.লীগের এমপি প্রার্থী, যেভাবে রাজনীতিতে মাহি",
-          "snippet": "নায়িকা থেকে নিষিদ্ধ আ.লীগের এমপি প্রার্থী, যেভাবে রাজনীতিতে মাহি"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/mahiya-mahi-5-day-remand/",
-          "title": "জুলাই হত্যাচেষ্টা মামলায় চিত্রনায়িকা মাহিয়া মাহি ৫ দিনের রিমান্ডে",
-          "snippet": "জুলাই হত্যাচেষ্টা মামলায় চিত্রনায়িকা মাহিয়া মাহি ৫ দিনের রিমান্ডে"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/506938",
+          "title": "বিটিআরসির সাবেক কর্মকর্তাদের দুর্নীতির তথ্য ও হাইটেক পার্কের বাজেট তলব",
+          "snippet": "বিটিআরসির সাবেক কর্মকর্তাদের দুর্নীতির তথ্য ও হাইটেক পার্কের বাজেট তলব"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জুলাই অভ্যুত্থানে হত্যাচেষ্টা মামলায় চিত্রনায়িকা মাহিয়া মাহি ৫ দিনের রিমান্ডে",
-        "title_en": "Actress Mahiya Mahi placed on five-day remand in July uprising case",
-        "summary_bn": "২০২৪ সালের জুলাই অভ্যুত্থানে এক ব্যক্তিকে হত্যাচেষ্টার মামলায় চিত্রনায়িকা মাহিয়া মাহিকে ৫ দিনের রিমান্ডে পাঠিয়েছেন ঢাকার একটি আদালত।",
-        "summary_en": "A Dhaka court placed actress Mahiya Mahi on a five-day remand in a case filed over the attempted murder of a man during the July 2024 uprising.",
+        "title_bn": "বিটিআরসির সাবেক কর্মকর্তাদের দুর্নীতির তথ্য ও হাইটেক পার্কের বাজেট তলব করেছে সংসদীয় কমিটি",
+        "title_en": "Parliamentary committee summons BTRC corruption data and high-tech park budget",
+        "summary_bn": "সংসদীয় কমিটি বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশনের সাবেক কিছু কর্মকর্তার দুর্নীতির অভিযোগ সম্পর্কে করণীয় এবং হাইটেক পার্কের বাজেট ও কার্যক্রমের প্রতিবেদন তলব করেছে।",
+        "summary_en": "A parliamentary committee has summoned reports on corruption allegations against former BTRC officials and the high-tech park budget.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -59,183 +263,173 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T09:00:00+00:00",
-        "lead_bn": "২০২৪ সালের জুলাই অভ্যুত্থানে এক ব্যক্তিকে হত্যাচেষ্টার মামলায় চিত্রনায়িকা মাহিয়া মাহিকে ৫ দিনের রিমান্ডে পাঠিয়েছেন ঢাকার একটি আদালত।",
-        "lead_en": "A Dhaka court placed actress Mahiya Mahi on a five-day remand in a case filed over the attempted murder of a man during the July 2024 uprising.",
+        "published_at": "2026-12-21T10:44:02+00:00",
+        "lead_bn": "সংসদীয় কমিটি বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশনের সাবেক কিছু কর্মকর্তার দুর্নীতির অভিযোগ সম্পর্কে করণীয় এবং হাইটেক পার্কের বাজেট ও কার্যক্রমের প্রতিবেদন তলব করেছে।",
+        "lead_en": "A parliamentary committee has summoned reports on corruption allegations against former BTRC officials and the high-tech park budget.",
         "bullets_bn": [
-          "ইশতিয়াক মাহমুদকে হত্যাচেষ্টার মামলায় শুনানির পর ২১ ডিসেম্বর ঢাকা মেট্রোপলিটন ম্যাজিস্ট্রেট সারা পারভানা হক এই আদেশ দেন।",
-          "পুলিশ অভিযোগ করেছে, মাহি অভ্যুত্থান দমনে লোক জড়ো করা, অস্ত্রের জন্য অর্থ সরবরাহ এবং নারী কর্মীদের হামলার নির্দেশ দিয়েছিলেন।",
-          "তদন্ত কর্মকর্তা ৭ দিনের রিমান্ড চেয়ে দাবি করেন, মাহি বিগত সরকারকে সমর্থন দিয়েছিলেন এবং সরকারবিরোধী সোশ্যাল মিডিয়া পোস্ট করেছিলেন।"
+          "কমিটি পরবর্তী বৈঠকে এটুআইয়ের কার্যকারিতা সম্পর্কে বিস্তারিত তথ্য উপস্থাপনের নির্দেশনা দিয়েছে।",
+          "বৈঠকে জাতীয় সাইবার নিরাপত্তা এবং নাগরিক তথ্য সুরক্ষা নিশ্চিত করার ওপর গুরুত্বারোপ করা হয়।",
+          "জরুরি সেবা নিশ্চিত করতে ৩৩৩ কল সেন্টারের সেবার প্রচার-প্রচারণা চালানোর সুপারিশ করা হয়েছে।"
         ],
         "bullets_en": [
-          "Dhaka Metropolitan Magistrate Sarah Farzana Haque passed the order on 21 December following a hearing on the attempted murder of Ishtiaq Mahmud.",
-          "Police alleged Mahi recruited people to suppress the uprising, provided funds for weapons, and instructed female activists to carry out attacks.",
-          "The investigation officer sought a seven-day remand, claiming Mahi supported the previous government and made anti-government social media posts."
+          "The committee directed to present detailed information about a2i effectiveness in the next meeting.",
+          "The meeting emphasized ensuring national cyber security and citizen data protection.",
+          "It was recommended to publicize the 333 call center services to ensure emergency services."
+        ],
+        "impact_bn": "সমাজের বাল্যবিবাহ রোধ, ইভটিজিং প্রতিরোধ ও ভূমি সেবাসহ জরুরি সেবা নিশ্চিত করতে ৩৩৩ কল সেন্টারের প্রচার চালানোর সুপারিশ করা হয়েছে।",
+        "impact_en": "It was recommended to publicize the 333 call center to ensure emergency services including preventing child marriage and land services.",
+        "details_bn": "জাতীয় সংসদ ভবনে ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয় সম্পর্কিত স্থায়ী কমিটির প্রথম বৈঠকে এই নির্দেশনা দেওয়া হয়। কমিটির সভাপতি কলিম উদ্দিন আহমেদের সভাপতিত্বে অনুষ্ঠিত বৈঠকে মন্ত্রণালয়ের আওতাধীন দপ্তরগুলোর কার্যাবলি ও ভবিষ্যৎ পরিকল্পনা সম্পর্কে কমিটিকে অবহিত করা হয়। বৈঠকে সংশ্লিষ্ট সচিব ও ঊর্ধ্বতন কর্মকর্তারা উপস্থিত ছিলেন।",
+        "details_en": "These directives were given at the first meeting of the parliamentary standing committee on post, telecommunications and information technology at the Jatiya Sangsad Bhaban. Chaired by committee president Kalim Uddin Ahmed, the meeting briefed the committee on the activities and future plans of departments under the ministry. Relevant secretaries and senior officials were present.",
+        "hook_bn": "হাইটেক পার্কের বাজেট ও দুর্নীতির তথ্য তলব",
+        "kicker_bn": "সংসদীয় কমিটি",
+        "share_value": true,
+        "question_bn": "জরুরি সেবাসমূহে ৩৩৩ কল সেন্টার কতটা কাজে লাগছে বলে আপনার মনে হয়?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T11:08:34.958104+00:00"
+      }
+    },
+    {
+      "story_id": "6c55d126-f466-5723-ae32-aee1d7701a57",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#Thailand",
+        "#HumanTrafficking",
+        "#Bangladesh",
+        "#Rohingya"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28dc459343-1797839941.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-21T10:35:35+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 2.12,
+      "rank_score": 0.4356,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+          "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+          "snippet": "Thai authorities rescue 240 people, probe suspected trafficking network"
+        },
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+          "title": "Over 120 migrants found on Thai island in human trafficking probe",
+          "snippet": "Over 120 migrants found on Thai island in human trafficking probe"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "থাইল্যান্ডে ২৪০ জন উদ্ধার, মানব পাচার চক্রের সন্ধান",
+        "title_en": "Thai authorities rescue 240 people and probe trafficking network",
+        "summary_bn": "ক্রাবিতে দুই বাংলাদেশির সাঁতরে পালানোর পর থাই কর্তৃপক্ষ ২৪০ জনকে উদ্ধার করেছে এবং মানব পাচার চক্রের তদন্ত শুরু করেছে।",
+        "summary_en": "Thai authorities have rescued 240 people and begun unravelling a human trafficking network after two Bangladeshi men escaped.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T10:35:35+00:00",
+        "lead_bn": "ক্রাবিতে দুই বাংলাদেশির সাঁতরে পালানোর পর থাই কর্তৃপক্ষ ২৪০ জনকে উদ্ধার করেছে এবং মানব পাচার চক্রের তদন্ত শুরু করেছে।",
+        "lead_en": "Thai authorities have rescued 240 people and begun unravelling a human trafficking network after two Bangladeshi men escaped.",
+        "bullets_bn": [
+          "পুলিশ একটি পরিত্যক্ত makeshift ক্যাম্প খুঁজে পায় যেখানে বন্দীদের রাখা হয়েছিল।",
+          "থাই পুলিশ প্রধান ফিসানু আটচানাপর্নকুল জানান যে উদ্ধারকৃতদের এনআরএম সেন্টারে প্রক্রিয়াকরণ করা হচ্ছে।",
+          "কর্তৃপক্ষ তিন থাই নাগরিকের বিরুদ্ধে গ্রেপ্তারি পরোয়ানা জারি করেছে।"
+        ],
+        "bullets_en": [
+          "Police found an abandoned makeshift camp where the victims were held.",
+          "Krabi police chief Phitsanu Atchanapornkul said those rescued are being processed at the NRM centre.",
+          "Authorities have issued warrants for three Thai nationals."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "শারমিন আক্তার নিপা ওরফে মাহি বঙ্গবন্ধু সাংস্কৃতিক জোটের সাবেক কেন্দ্রীয় যুগ্ম সাধারণ সম্পাদক ও রাজশাহী বিভাগীয় আহ্বায়ক। পাবলিক প্রসিকিউটর ওমর ফারুক ফারুকী অভিযোগ করেন, মাহি জুলাই আন্দোলনের বিরোধিতাকারী অভিনয়শিল্পীদের মধ্যে ছিলেন এবং রাষ্ট্রের বিরুদ্ধে বক্তব্য দিয়েছিলেন। রিমান্ড আবেদনে আরও উল্লেখ করা হয়, মাহি হুমকি দিয়েছিলেন যে বিএনপি চেয়ারপারসন তারেক রহমান পালানোর পথ পাবেন না।",
-        "details_en": "Mahi, whose full name is Sharmin Akter Nipa, is a former central joint general secretary and Rajshahi divisional convener of the Bangabandhu Sangskritik Jote. Public prosecutor Omar Faruk Faruqi alleged she was among the actors who opposed the July movement and made statements against the state. The remand petition also cited her alleged threat that BNP Chairman Tarique Rahman would not find a way to flee.",
-        "hook_bn": "৫ দিনের রিমান্ডে চিত্রনায়িকা মাহি",
-        "kicker_bn": "রায় ঘোষণা",
+        "details_bn": "মালয়েক্ষিয়ায় কর্মসংস্থানের লোভ দেখিয়ে অভিবাসীদের থাইল্যান্ডে আনা হতো। পর্যাপ্ত অর্থ দিতে না পারলে জনপ্রতি তিন লাখ বাংলাদেশি টাকা মুক্তিপণ দাবি করা হতো এবং যারা পালাতে চেষ্টা করত তাদের মারধর করা হতো।",
+        "details_en": "Migrants were lured with the promise of employment in Malaysia. Those who could not pay were subjected to ransom demands of 300,000 Bangladesh taka per person, and those who tried to escape were beaten.",
+        "hook_bn": "থাইল্যান্ডে ২৪০ জন উদ্ধার, আটক মানব পাচারকারীরা",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 4,
-      "trending": true,
-      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T10:02:37.690567+00:00"
+        "checked_at": "2026-12-21T11:08:34.958104+00:00"
       }
     },
     {
-      "story_id": "bbc26ed0-bf7b-5379-b1a8-7397e05194da",
-      "primary_category": "economy_business",
+      "story_id": "66091399-3213-58f3-b38e-c072280b2457",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "economy_business"
+        "sports_fitness",
+        "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Dhaka",
-        "#Monorail",
-        "#ShaikhRabiulAlam",
-        "#Bangladesh"
+        "#ArefehAzimi",
+        "#JasirAsani",
+        "#NargesMohammadi",
+        "#Iran"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186611/monorail-211226.jpg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_0803-1797837289.jpeg?resize=1200%2C675",
       "image_caption": null,
-      "published_at": "2026-12-21T10:01:19.976688+00:00",
+      "published_at": "2026-12-21T10:14:05+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.9054,
+      "importance_score": 1.7,
+      "rank_score": 0.2744,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/govt-decides-to-build-monorail-on-3-routes-in-dhaka",
-          "title": "Govt decides to build monorail on 3 routes in Dhaka",
-          "snippet": "Govt decides to build monorail on 3 routes in Dhaka"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/506920",
-          "title": "ঢাকায় মনোরেলের তিন রুট চূড়ান্ত : সেতুমন্ত্রী",
-          "snippet": "ঢাকায় মনোরেলের তিন রুট চূড়ান্ত : সেতুমন্ত্রী"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+          "title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+          "snippet": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢাকায় তিন রুটে মনোরেল চালুর সিদ্ধান্ত নিয়েছে সরকার",
-        "title_en": "Govt decides to build monorail on 3 routes in Dhaka",
-        "summary_bn": "রাজধানীর গণপরিবহন ব্যবস্থার ওপর চাপ কমাতে ঢাকার তিনটি রুটে মনোরেল সিস্টেম নির্মাণের সিদ্ধান্ত নিয়েছে সরকার।",
-        "summary_en": "The government has decided to build monorail systems on three routes in Dhaka to ease pressure on the capital's public transport network.",
+        "title_bn": "ইরানে ফুটবল ম্যাচে মাঠে ঢুকে প্রিয় খেলোয়াড়কে জড়িয়ে ধরল ১৩ বছরের কিশোরী।",
+        "title_en": "Iranian 13-year-old storms football pitch to hug her favourite player.",
+        "summary_bn": "ইরানে একটি ফুটবল ম্যাচে মাঠে প্রবেশ করে প্রিয় খেলোয়াড়কে জড়িয়ে ধরে প্রশংসিত হয়েছেন ১৩ বছরের এক কিশোরী।",
+        "summary_en": "An Iranian teenage girl has been hailed after storming a football pitch to hug her favourite player.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business"
+          "sports_fitness",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T10:01:19.976688+00:00",
-        "lead_bn": "রাজধানীর গণপরিবহন ব্যবস্থার ওপর চাপ কমাতে ঢাকার তিনটি রুটে মনোরেল সিস্টেম নির্মাণের সিদ্ধান্ত নিয়েছে সরকার।",
-        "lead_en": "The government has decided to build monorail systems on three routes in Dhaka to ease pressure on the capital's public transport network.",
+        "published_at": "2026-12-21T10:14:05+00:00",
+        "lead_bn": "ইরানে একটি ফুটবল ম্যাচে মাঠে প্রবেশ করে প্রিয় খেলোয়াড়কে জড়িয়ে ধরে প্রশংসিত হয়েছেন ১৩ বছরের এক কিশোরী।",
+        "lead_en": "An Iranian teenage girl has been hailed after storming a football pitch to hug her favourite player.",
         "bullets_bn": [
-          "মোটঝিল-বাসাবো, আগারগাঁও-মোহাম্মদপুর, বসিলা এবং ফার্মগেট-মোহাম্মদপুর রুটে প্রাথমিক ডিপিপি তৈরির কাজ চলছে।",
-          "মেট্রোরেল হবে গণপরিবহন ব্যবস্থার মেরুদণ্ড এবং মনোরেল চলবে ফিডার লাইন হিসেবে।",
-          "প্রধানমন্ত্রী এই প্রকল্পের প্রক্রিয়া, অনুমোদন ও বাস্তবায়ন দ্রুত শেষ করার নির্দেশ দিয়েছেন।"
+          "মাঠে বিনা হেডস্কার্ফে প্রবেশ করে এস্তেখলালের আলবেনীয় খেলোয়াড় জাসির আসানিকে জড়িয়ে ধরেন আরিফেহ আজিমি।",
+          "নারী অধিকারকর্মী নার্গেস মোহাম্মদী তাকে হিরোইন ও নারীর অধিকারের প্রতীক হিসেবে ভূষিত করেছেন।",
+          "গ্রেপ্তার না হয়ে ভিডিও বার্তায় তিনি জানান যে তিনি ভালো আছেন এবং পুলিশ ভালো আচরণ করেছে।"
         ],
         "bullets_en": [
-          "Work is underway to prepare preliminary DPPs for the Motijheel-Basabo, Agargaon-Mohammadpur, Basila and Farmgate-Mohammadpur routes.",
-          "The government planned to develop monorail services as feeder lines, with the metro rail serving as the backbone.",
-          "The prime minister directed that the necessary processes for project formulation, approval and implementation be completed quickly."
+          "Arefeh Azimi ran onto the pitch without a headscarf and hugged Albanian player Jasir Asani of Esteghlal.",
+          "Women rights activist Narges Mohammadi hailed her as a heroine and symbol for women rights.",
+          "She was not arrested and later posted a video stating she was well and police treated her kindly."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মোট ১৮টি রুট জরিপ ও অধ্যয়ন করা হয়েছে এবং বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় এবং দেশি-বিদেশি পরামর্শক প্রতিষ্ঠানগুলো যৌথভাবে এই কাজ করেছে। প্রাথমিক ডিপিপি তৈরির জন্য ছয়টি প্রকল্প পরিকল্পনা কমিশনে পাঠানো হয়েছিল এবং পর্যালোচনার পর তিনটি রুট চূড়ান্ত করা হয়।",
-        "details_en": "A total of 18 routes have been surveyed and studied for potential monorail services, carried out jointly by BUET and local and foreign consultancy firms. Six projects were sent to the Planning Commission, and three routes were finalised after a review.",
-        "hook_bn": "ঢাকায় তিন রুটে মনোরেল নির্মাণের সিদ্ধান্ত",
-        "kicker_bn": "নতুন রুট",
+        "details_bn": "তেহরানের এস্তেখলাল ও শিরাজের ফজর সেপাসির মধ্যকার ম্যাচের সময় ঘটনাটি ঘটে। ইসলামি চাদর পরিহিত নারী নিরাপত্তা কর্মীরা তাকে দ্রুত সরিয়ে নেন। গ্যালারি থেকে নারীরা তাকে ছেড়ে দেওয়ার স্লোগান দেন।",
+        "details_en": "The incident occurred during a match between Esteghlal of Tehran and Fajr Sepasi of Shiraz. Female security personnel wearing the Islamic chador quickly moved her away while women chanted from the stands.",
+        "hook_bn": "'আমাকে স্পর্শ করো না'",
+        "kicker_bn": null,
         "share_value": false,
-        "question_bn": "ঢাকার কোন কোন এলাকায় মনোরেল চালুর এই সিদ্ধান্ত বেশি সুফল বয়ে আনবে বলে আপনার মনে হয়?"
+        "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T10:02:37.690567+00:00"
-      }
-    },
-    {
-      "story_id": "6ef5c45f-f825-5957-8e82-e491c0c3506d",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-11%2Fihp1getk%2F8ca3d65b-3d46-4d9d-ab88-0ca5d538f0b1.jfif?rect=0%2C114%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-21T09:29:14+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6718,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/chakri/employment/rrmnf8ienw",
-          "title": "ঢাকা উত্তর সিটি করপোরেশনে দৈনিক মজুরিতে নিয়োগ, পদ ১৪০৪",
-          "snippet": "ঢাকা উত্তর সিটি করপোরেশনে দৈনিক মজুরিতে নিয়োগ, পদ ১৪০৪"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/jobs/post-1235821/",
-          "title": "নিয়োগ দিচ্ছে ডিএনসিসি",
-          "snippet": "নিয়োগ দিচ্ছে ডিএনসিসি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ঢাকা উত্তর সিটি করপোরেশনে ১৪০৪ পরিচ্ছন্নতাকর্মী নিয়োগ দেওয়া হবে",
-        "title_en": "Dhaka North City Corporation will recruit 1,404 cleaning workers",
-        "summary_bn": "ঢাকা উত্তর সিটি করপোরেশন দৈনিক মজুরিতে সাময়িক ভিত্তিতে ১ হাজার ৪০৪ জন পরিচ্ছন্নতাকর্মী নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে।",
-        "summary_en": "Dhaka North City Corporation published a notice to recruit 1,404 cleaning workers temporarily on daily wages.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-21T09:29:14+00:00",
-        "lead_bn": "ঢাকা উত্তর সিটি করপোরেশন দৈনিক মজুরিতে সাময়িক ভিত্তিতে ১ হাজার ৪০৪ জন পরিচ্ছন্নতাকর্মী নিয়োগের বিজ্ঞপ্তি প্রকাশ করেছে।",
-        "lead_en": "Dhaka North City Corporation published a notice to recruit 1,404 cleaning workers temporarily on daily wages.",
-        "bullets_bn": [
-          "আবেদন করা যাবে দুটি পরিচ্ছন্নতাকর্মী পদের বিপরীতে।",
-          "আবেদনের শেষ তারিখ ৭ জানুয়ারি ২০২৭ বিকেল ৫টা।",
-          "আবেদনপত্র ডাকযোগে সচিব, ঢাকা উত্তর সিটি করপোরেশন বরাবর পাঠাতে হবে।"
-        ],
-        "bullets_en": [
-          "Applications can be made for two cleaning worker positions.",
-          "The application deadline is 7 January 2027 at 5 pm.",
-          "Applications must be sent by post to the Secretary of Dhaka North City Corporation."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ডিএনসিসিতে ১৪০৪ পরিচ্ছন্নতাকর্মী নিয়োগ",
-        "kicker_bn": "চাকরির খবর",
-        "share_value": true,
-        "question_bn": "এই পদে আবেদন করার জন্য আপনার কি প্রয়োজনীয় যোগ্যতা রয়েছে?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-21T10:02:37.690567+00:00"
+        "checked_at": "2026-12-21T11:08:34.958104+00:00"
       }
     }
   ]
