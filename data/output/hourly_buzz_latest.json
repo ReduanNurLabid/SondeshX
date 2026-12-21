@@ -1,404 +1,404 @@
 {
-  "updated_at": "2026-12-21T15:00:55.903246",
+  "updated_at": "2026-12-21T16:00:56.690739",
   "total_stories": 6,
   "stories": [
     {
-      "story_id": "7bdfa9f3-8adc-507b-b7d7-aea73f177ca6",
+      "story_id": "3fa6b9f9-653c-5bc4-b933-14344c683e7d",
       "primary_category": "economy_business",
       "interest_categories": [
-        "economy_business",
-        "tech_innovation"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshBank",
-        "#CyberSecurity",
-        "#KYC"
+        "#Economy",
+        "#Finance"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/cyberattacks%20on%20banks%20in%20bangladesh_0.png",
+      "image_url": "https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGVhZGxpbmUlMjB1cGRhdGluZyUyMG1lZGl1bSUyMHRlcm0lMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk3ODY5MjIyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-21T12:52:44+00:00",
+      "published_at": "2026-12-21T15:56:35+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 4.9658,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/bb-freezes-unverified-accounts-amid-cyber-threat-4366246",
-          "title": "Bangladesh Bank orders to freeze unverified accounts amid cyber threat",
-          "snippet": "Bangladesh Bank orders to freeze unverified accounts amid cyber threat"
-        },
-        {
-          "name": "The Business Standard Economy",
-          "url": "https://www.tbsnews.net/economy/banking/cenbank-orders-suspension-transactions-unverified-kyc-accounts-1639321",
-          "title": "Cenbank orders suspension of transactions in unverified KYC accounts",
-          "snippet": "Cenbank orders suspension of transactions in unverified KYC accounts"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "অসম্পূর্ণ তথ্যের ব্যাংক হিসাব স্থগিতের নির্দেশ দিল বাংলাদেশ ব্যাংক",
-        "title_en": "Bangladesh Bank orders freezing of accounts with unverified customer identity information",
-        "summary_bn": "গ্রাহকের পরিচয় সংক্রান্ত অসম্পূর্ণ বা যাচাইবিহীন তথ্য থাকা ব্যাংক হিসাবগুলোর লেনদেন অবিলম্বে স্থগিত করার নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক",
-        "summary_en": "The central bank has directed all financial institutions to immediately suspend transactions in accounts that lack complete or verified customer identity data",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-21T12:52:44+00:00",
-        "lead_bn": "গ্রাহকের পরিচয় সংক্রান্ত অসম্পূর্ণ বা যাচাইবিহীন তথ্য থাকা ব্যাংক হিসাবগুলোর লেনদেন অবিলম্বে স্থগিত করার নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক",
-        "lead_en": "The central bank has directed all financial institutions to immediately suspend transactions in accounts that lack complete or verified customer identity data",
-        "bullets_bn": [
-          "এই নির্দেশ সব তফসিলি ব্যাংক, আর্থিক প্রতিষ্ঠান, মোবাইল ফিন্যান্সিয়াল সার্ভিস এবং পেমেন্ট সিস্টেম অপারেটরদের জন্য প্রযোজ্য হবে",
-          "গ্রাহক পরিচয় যাচাইয়ে অনিয়ম পাওয়া গেলে সংশ্লিষ্ট আইন অনুযায়ী শাস্তিমূলক ব্যবস্থা নেওয়ার হুঁশিয়ারি দিয়েছে বাংলাদেশ ব্যাংক",
-          "সঠিক তথ্য প্রদান এবং আঙুলের ছাপ বা মুখমণ্ডল শনাক্তকরণের মতো বায়োমেট্রিক যাচাই সম্পন্ন হলে স্থগিত হিসাবগুলো পুনরায় সচল করা যাবে"
-        ],
-        "bullets_en": [
-          "The order applies to all scheduled banks, finance companies, mobile financial service providers, and payment system operators",
-          "Bangladesh Bank warned of punitive action under relevant laws for any irregularities concerning customer identity verification",
-          "Suspended accounts may be reactivated once customers provide accurate information and complete biometric checks like fingerprint or face matching"
-        ],
-        "impact_bn": "যেসব সাধারণ গ্রাহকের ব্যাংক হিসাবে অসম্পূর্ণ তথ্য রয়েছে, পরিচয় যাচাই না করা পর্যন্ত তাদের লেনদেন বন্ধ থাকবে",
-        "impact_en": "Ordinary people with incomplete account information will face transaction suspensions until they verify their identity with their respective financial institutions",
-        "details_bn": "সাইবার হুমকি এবং অননুমোদিত লেনদেনের খবরের প্রেক্ষাপটে অন্তত ২৫টি ব্যাংক তাদের ডিজিটাল সেবা সীমিত করার পর এই নির্দেশনা এল। কেন্দ্রীয় ব্যাংক জানিয়েছে, ১১ মার্চ জারি করা ই-কেওয়াইসি নীতিমালা অনেক ক্ষেত্রে সঠিকভাবে মানা হচ্ছিল না। এই নীতিমালায় গ্রাহকের জাতীয় পরিচয়পত্র যাচাই এবং বায়োমেট্রিক পরীক্ষার বাধ্যবাধকতা রয়েছে। এছাড়া উচ্চ-ঝুঁকিপূর্ণ গ্রাহকদের ঝুঁকির মাত্রা নির্ধারণ করার নিয়মও রয়েছে।",
-        "details_en": "The directive follows reports of cyber threats and unauthorized transfers, leading at least 25 banks to restrict digital services. The central bank noted that its e-KYC guidelines issued on March 11 were not being properly followed. These guidelines require institutions to verify national IDs and perform biometric checks while also grading the risk of higher-risk customers. The order aims to ensure accurate customer information across all financial platforms amid rising cybersecurity risks in the banking sector.",
-        "hook_bn": "অসম্পূর্ণ তথ্যের ব্যাংক হিসাব স্থগিতের নির্দেশ",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার ব্যাংক হিসাবের তথ্য কি হালনাগাদ করা আছে?"
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-21T15:07:02.557313+00:00"
-      }
-    },
-    {
-      "story_id": "a1538506-24c4-5953-8698-7ffd2035e6db",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1797672637978-c590326142ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z3JlZW5sYW5kJTIwcHJpbWUlMjBtaW5pc3RlciUyMG1hZGUlMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5Nzg2NTM3NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-21T14:51:06+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.6,
-      "rank_score": 4.3097,
+      "importance_score": 6.0,
+      "rank_score": 3.5641,
       "sources": [
         {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1192541",
-          "title": "অপহরণের আশঙ্কায় বিশেষ প্রস্তুতি নিয়েছিলেন গ্রিনল্যান্ডের প্রধানমন্ত্রী",
-          "snippet": "অপহরণের আশঙ্কায় বিশেষ প্রস্তুতি নিয়েছিলেন গ্রিনল্যান্ডের প্রধানমন্ত্রী"
+          "url": "https://www.jagonews24.com/economy/news/1192569",
+          "title": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদে সময় ২১ জানুয়ারি পর্যন্ত",
+          "snippet": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদে সময় ২১ জানুয়ারি পর্যন্ত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের হাতে অপহরণের আশঙ্কায় বিশেষ প্রস্তুতি নিয়েছিলেন গ্রিনল্যান্ডের প্রধানমন্ত্রী।",
-        "title_en": "Greenland Prime Minister made special preparations fearing abduction by the United States.",
-        "summary_bn": "যুক্তরাষ্ট্রের হাতে অপহৃত হওয়ার আশঙ্কায় সরকার পরিচালনা সচল রাখতে বিশেষ প্রস্তুতি নিয়েছিলেন গ্রিনল্যান্ডের প্রধানমন্ত্রী ইয়েন্স ফ্রেডেরিক নিলসেন।",
-        "summary_en": "Greenland Prime Minister Jens Frederick Nielsen made special preparations to keep government operations running fearing abduction by the United States.",
+        "title_bn": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদের সময়সীমা ২১ জানুয়ারি পর্যন্ত নির্ধারণ করা হয়েছে।",
+        "title_en": "The deadline for updating the medium-term budget framework is set for January 21.",
+        "summary_bn": "সরকারি ব্যয়ের দক্ষতা বাড়াতে মধ্যমেয়াদি বাজেট কাঠামো সংশোধন ও হালনাগাদ করে তথ্য আইবাস++-এ অন্তর্ভুক্ত করার নির্দেশ দিয়েছে অর্থ বিভাগ।",
+        "summary_en": "The Finance Division has directed to revise and update the medium-term budget framework and include information in iBAS++ to increase public expenditure efficiency.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T14:51:06+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের হাতে অপহৃত হওয়ার আশঙ্কায় সরকার পরিচালনা সচল রাখতে বিশেষ প্রস্তুতি নিয়েছিলেন গ্রিনল্যান্ডের প্রধানমন্ত্রী ইয়েন্স ফ্রেডেরিক নিলসেন।",
-        "lead_en": "Greenland Prime Minister Jens Frederick Nielsen made special preparations to keep government operations running fearing abduction by the United States.",
+        "published_at": "2026-12-21T15:56:35+00:00",
+        "lead_bn": "সরকারি ব্যয়ের দক্ষতা বাড়াতে মধ্যমেয়াদি বাজেট কাঠামো সংশোধন ও হালনাগাদ করে তথ্য আইবাস++-এ অন্তর্ভুক্ত করার নির্দেশ দিয়েছে অর্থ বিভাগ।",
+        "lead_en": "The Finance Division has directed to revise and update the medium-term budget framework and include information in iBAS++ to increase public expenditure efficiency.",
         "bullets_bn": [
-          "যুক্তরাষ্ট্রের হাতে অপহৃত হওয়ার আশঙ্কা করেছিলেন গ্রিনল্যান্ডের প্রধানমন্ত্রী ইয়েন্স ফ্রেডেরিক নিলসেন।",
-          "সরকার পরিচালনা সচল রাখার জন্য এই বিশেষ প্রস্তুতি গ্রহণ করা হয়েছিল।",
-          "গ্রিনল্যান্ডের প্রধানমন্ত্রীর এই প্রস্তুতির বিষয়টি প্রকাশ পেয়েছে।"
+          "অর্থ বিভাগ মধ্যমেয়াদি বাজেট কাঠামো সংশোধন ও হালনাগাদ করার নির্দেশ দিয়েছে।",
+          "তথ্য আগামী ২১ জানুয়ারির মধ্যে আইবাস++-এ অন্তর্ভুক্ত করতে বলা হয়েছে।",
+          "সরকারি ব্যয়ের দক্ষতা বাড়াতে এই নির্দেশনা দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "Greenland Prime Minister Jens Frederick Nielsen feared abduction by the United States.",
-          "Special preparations were taken to keep government operations running smoothly.",
-          "This preparation by the Prime Minister of Greenland has come to light."
+          "The Finance Division directed to revise and update the medium-term budget framework.",
+          "Information has been asked to be included in iBAS++ by January 21.",
+          "This directive was issued to increase the efficiency of public expenditure."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "যুক্তরাষ্ট্রের হাতে অপহরণের আশঙ্কা গ্রিনল্যান্ড প্রধানমন্ত্রীর",
+        "hook_bn": "২১ জানুয়ারির মধ্যে আইবাস++ এ তথ্য দিতে নির্দেশ",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "মধ্যমেয়াদি বাজেট কাঠামো হালনাগাদের এই সময়সীমা বাজেট ব্যবস্থাপনায় কী ধরনের প্রভাব ফেলবে বলে আপনার মনে হয়?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T16:10:54.513399+00:00"
+      }
+    },
+    {
+      "story_id": "bd212828-afd6-52bc-92ac-67dcd8842d5b",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#MedicalVisa",
+        "#Bangladesh",
+        "#India",
+        "#LokSabha"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/06/5012843.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3751,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/south-asia/bangladeshis-visiting-india-medical-visas-decline-2nd-straight-year-tourism",
+          "title": "Bangladeshis visiting India on medical visas decline for 2nd straight year: Tourism minister tells Lok Sabha",
+          "snippet": "Bangladeshis visiting India on medical visas decline for 2nd straight year: Tourism minister tells Lok Sabha"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bangladesh-india-ties-bigger-than-hasina-awami-league-shama",
+          "title": "Bangladesh, India in discussions on PM Tarique’s Delhi visit",
+          "snippet": "Bangladesh, India in discussions on PM Tarique’s Delhi visit"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারতে বাংলাদেশিদের মেডিকেল ভিসা টানা দ্বিতীয় বছর কমেছে",
+        "title_en": "Medical visas for Bangladeshis in India decline for second year",
+        "summary_bn": "ভারতের লোকসভায় উপস্থাপিত তথ্যানুযায়ী, দেশটিতে ভ্রমণকারী বাংলাদেশি নাগরিকদের সাধারণ মেডিকেল ভিসার সংখ্যা টানা দ্বিতীয় বছরের মতো কমেছে।",
+        "summary_en": "The number of Bangladeshis travelling to India on general medical visas has declined for the second consecutive year.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T15:00:00+00:00",
+        "lead_bn": "ভারতের লোকসভায় উপস্থাপিত তথ্যানুযায়ী, দেশটিতে ভ্রমণকারী বাংলাদেশি নাগরিকদের সাধারণ মেডিকেল ভিসার সংখ্যা টানা দ্বিতীয় বছরের মতো কমেছে।",
+        "lead_en": "The number of Bangladeshis travelling to India on general medical visas has declined for the second consecutive year.",
+        "bullets_bn": [
+          "ট্যুরিজম মন্ত্রী গজেন্দ্র সিং শেখওয়াত লোকসভায় এই পরিসংখ্যান তুলে ধরেন।",
+          "ভারত ২০২৩ সালে ৪,৯৯,৪৫১টি এবং ২০২৪ সালে ৪,৮২,২৫৭টি সাধারণ মেডিকেল ভিসা ইস্যু করেছে।",
+          "২০২৫ সালে ভারতে সাধারণ মেডিকেল ভিসা ইস্যু করা হয়েছে ৩,২৫,০৯০টি।"
+        ],
+        "bullets_en": [
+          "Tourism minister Gajendra Singh Shekhawat presented these figures in the Lok Sabha.",
+          "India issued general medical visas to 4,99,451 Bangladeshis in 2023 and 4,82,257 in 2024.",
+          "India issued 3,25,090 general medical visas to Bangladeshis in 2025."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মন্ত্রী জানান, ভারত ২০২৪ সালে ৭৯টি এবং ২০২৫ সালে সাতটি ই-মেডিকেল ভিসা ইস্যু করেছে। এছাড়া গত বছর ৩০ জন বাংলাদেশি আয়ুর্বেদিক চিকিৎসার জন্য ভারত ভ্রমণ করেছেন। এদিকে ভারতের স্বরাষ্ট্র মন্ত্রণালয় সম্প্রতি ই-মেডিকেল ভিসার মেয়াদ ৬০ দিন থেকে বাড়িয়ে এক বছর করেছে এবং যাতায়াতের সংখ্যা তিনবার থেকে বাড়িয়ে একাধিকবার করেছে।",
+        "details_en": "The minister also stated that India issued e-medical visas to 79 Bangladeshis in 2024 and seven in 2025, while 30 travelled for Ayurvedic treatment last year. India's Ministry of Home Affairs has recently extended e-medical visa validity from 60 days to one year and increased entries to multiple entries.",
+        "hook_bn": "ভারতে বাংলাদেশি মেডিকেল ভিসা কমেছে",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "চিকিৎসার জন্য বিদেশে যাওয়ার ক্ষেত্রে আপনারা কী ধরনের অভিজ্ঞতার মুখোমুখি হন?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T16:10:54.513399+00:00"
+      }
+    },
+    {
+      "story_id": "71879642-3d7e-5781-8b91-de37bd01cbfd",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Remittance",
+        "#BangladeshEconomy"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_4c1f31e3e633db96a8633ef1e5c8b5e8.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-21T16:01:07.922403+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.291,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/economy/remittance-inflow-reaches-1612b-so-far-in-fy27",
+          "title": "Remittance inflow reaches $16.12b so far in FY27",
+          "snippet": "Remittance inflow reaches $16.12b so far in FY27"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চলতি অর্থবছরের ২০ ডিসেম্বর পর্যন্ত ১৬.১২২ বিলিয়ন ডলার রেমিট্যান্স এসেছে",
+        "title_en": "Bangladesh receives 16.122 billion dollars in remittances during current fiscal year",
+        "summary_bn": "২০২৬ সালের জুলাই থেকে ২০ ডিসেম্বর পর্যন্ত বাংলাদেশে ১৬.১২২ বিলিয়ন মার্কিন ডলার রেমিট্যান্স এসেছে, যা গত অর্থবছরের একই সময়ের তুলনায় ৫.৯ শতাংশ বেশি।",
+        "summary_en": "Bangladesh earned 16.122 billion US dollars in remittances from July 2026 to December 20, 2026, recording a 5.9 per cent year-on-year growth.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T16:01:07.922403+00:00",
+        "lead_bn": "২০২৬ সালের জুলাই থেকে ২০ ডিসেম্বর পর্যন্ত বাংলাদেশে ১৬.১২২ বিলিয়ন মার্কিন ডলার রেমিট্যান্স এসেছে, যা গত অর্থবছরের একই সময়ের তুলনায় ৫.৯ শতাংশ বেশি।",
+        "lead_en": "Bangladesh earned 16.122 billion US dollars in remittances from July 2026 to December 20, 2026, recording a 5.9 per cent year-on-year growth.",
+        "bullets_bn": [
+          "২০২৬ সালের ডিসেম্বরের প্রথম ২০ দিনে ১.৭১ বিলিয়ন ডলার রেমিট্যান্স এসেছে, যা আগের বছরের একই সময়ের তুলনায় ২১.৩ শতাংশ কম।",
+          "২০ ডিসেম্বর একদিনেই প্রবাসীরা ১১০ মিলিয়ন ডলার পাঠিয়েছেন, যার মধ্যে সোনালী ব্যাংক ও বাংলাদেশ কৃষি ব্যাংকের হিসাব অন্তর্ভুক্ত নয়।",
+          "ডিসেম্বরের শুরুতে প্রবাহ কমলেও ২০২৬-২৭ অর্থবছরের সামগ্রিক রেমিট্যান্স আয়ে ইতিবাচক প্রবৃদ্ধি বজায় রয়েছে।"
+        ],
+        "bullets_en": [
+          "Expatriates sent 1.71 billion dollars in the first 20 days of December 2026, a 21.3 per cent decline from the previous year.",
+          "On December 20 alone, expatriate Bangladeshis sent 110 million dollars, excluding inflows through Sonali Bank and Bangladesh Krishi Bank.",
+          "Despite a slowdown in December, overall remittance earnings maintained positive growth during the ongoing fiscal year of 2026-27."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গত অর্থবছরের একই সময়ে রেমিট্যান্স প্রবাহ ছিল ১৫.২১১ বিলিয়ন ডলার। আগের বছরের ডিসেম্বরের প্রথম ২০ দিনে এই অংক ছিল ২.১৭২ বিলিয়ন ডলার। বর্তমান পরিসংখ্যানে দেখা যায়, সাম্প্রতিক মাসিক প্রবাহ কমলেও জুলাই থেকে ২০ ডিসেম্বর পর্যন্ত মোট সংগ্রহ গত বছরের তুলনায় বেশি রয়েছে।",
+        "details_en": "During the corresponding period of the previous fiscal year, remittance inflow was 15.211 billion dollars. In the first 20 days of December of the previous year, the amount was 2.172 billion dollars. The current figures show that while the monthly inflow has decreased recently, the cumulative total for the July to December 20 period remains higher than the previous year's performance.",
+        "hook_bn": "রেমিট্যান্স প্রবাহে ৫.৯ শতাংশ প্রবৃদ্ধি",
+        "kicker_bn": "রেমিট্যান্স আপডেট",
+        "share_value": false,
+        "question_bn": "রেমিট্যান্স প্রবাহের এই ধারা সম্পর্কে আপনার মতামত কী?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T16:10:54.513399+00:00"
+      }
+    },
+    {
+      "story_id": "14fa1032-99b3-5239-8f4f-f6f43d973de4",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1644088379091-d574269d422f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dGVjaG5vbG9neSUyMGlubm92YXRpb24lMjBkaWdpdGFsfGVufDF8MHx8fDE3OTc4Njk0NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-21T15:54:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.2753,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1192567",
+          "title": "এআই দিয়ে দ্রুত হচ্ছে সাইবার হামলা, ঠেকাতে হিমশিম খাচ্ছে প্রতিষ্ঠানগুলো",
+          "snippet": "এআই দিয়ে দ্রুত হচ্ছে সাইবার হামলা, ঠেকাতে হিমশিম খাচ্ছে প্রতিষ্ঠানগুলো"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এআই দিয়ে সাইবার হামলা দ্রুত হচ্ছে বলে জানিয়েছে নুকিব",
+        "title_en": "Nukib says AI is making cyber attacks faster",
+        "summary_bn": "চেক রিপাবলিকের সাইবার নিরাপত্তা সংস্থা নুকিব সতর্ক করেছে যে কৃত্রিম বুদ্ধিমত্তার সহায়তায় দ্রুত ও বড় পরিসরে সাইবার হামলা চালানো সম্ভব হচ্ছে।",
+        "summary_en": "The Czech Republic cyber security agency Nukib warned that AI is enabling faster and larger-scale cyber attacks.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T15:54:00+00:00",
+        "lead_bn": "চেক রিপাবলিকের সাইবার নিরাপত্তা সংস্থা নুকিব সতর্ক করেছে যে কৃত্রিম বুদ্ধিমত্তার সহায়তায় দ্রুত ও বড় পরিসরে সাইবার হামলা চালানো সম্ভব হচ্ছে।",
+        "lead_en": "The Czech Republic cyber security agency Nukib warned that AI is enabling faster and larger-scale cyber attacks.",
+        "bullets_bn": [
+          "এআইয়ের সহায়তায় দ্রুত ও বড় পরিসরে সাইবার হামলা চালানো সম্ভব হচ্ছে।",
+          "চেক রিপাবলিকের সাইবার নিরাপত্তা সংস্থা নুকিব এই সতর্কবার্তা দিয়েছে।",
+          "হামলা ঠেকাতে প্রতিষ্ঠানগুলোর প্রস্তুতির সময় কমে আসছে।"
+        ],
+        "bullets_en": [
+          "Cyber attacks can be launched faster and on a larger scale with AI assistance.",
+          "This warning was issued by the Czech Republic cyber security agency Nukib.",
+          "Institutions have less preparation time to prevent these attacks."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "এআই দিয়ে দ্রুত হচ্ছে সাইবার হামলা",
         "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T15:07:02.557313+00:00"
+        "checked_at": "2026-12-21T16:10:54.513399+00:00"
       }
     },
     {
-      "story_id": "2919c95a-d4a7-51fc-97d9-49c58ae7ccde",
+      "story_id": "b7f4acc9-5f9f-5dc1-8a8f-2edd60489a68",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "tech_innovation"
+      ],
+      "region": "international",
+      "tags": [
+        "#China",
+        "#Nvidia",
+        "#AI"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-21T15:54:41+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 2.12,
+      "rank_score": 0.4441,
+      "sources": [
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "snippet": "China vows measures against US laws to restrict AI chip exports"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
+          "title": "China tells WHO of first MERS cases since 2015, including death",
+          "snippet": "China tells WHO of first MERS cases since 2015, including death"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্রের এআই চিপ নিষেধাজ্ঞার বিরুদ্ধে কঠোর ব্যবস্থা নেওয়ার হুমকি চীনের",
+        "title_en": "China vows measures against US laws to restrict AI chip exports",
+        "summary_bn": "যুক্তরাষ্ট্রের এআই চিপ রপ্তানি সীমাবদ্ধ করার নতুন আইনের জবাবে চীন সংকল্পবদ্ধ ব্যবস্থা নেওয়ার ঘোষণা দিয়েছে।",
+        "summary_en": "China says it will take resolute measures as the US votes on laws to restrict AI chip exports.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T15:54:41+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের এআই চিপ রপ্তানি সীমাবদ্ধ করার নতুন আইনের জবাবে চীন সংকল্পবদ্ধ ব্যবস্থা নেওয়ার ঘোষণা দিয়েছে।",
+        "lead_en": "China says it will take resolute measures as the US votes on laws to restrict AI chip exports.",
+        "bullets_bn": [
+          "যুক্তরাষ্ট্রের আইনটিতে মার্কিন এআই চিপযুক্ত সরঞ্জাম নির্মাণকারী দেশগুলোর ওপর নিয়ন্ত্রণ আরোপের প্রস্তাব রয়েছে।",
+          "চীনের পররাষ্ট্র মন্ত্রণালয়ের একজন মুখপাত্র জানান, চীন সার্বভৌমত্ব ও নিরাপত্তা রক্ষায় দৃঢ় পদক্ষেপ নেবে।",
+          "চীন বিশ্বের বিভিন্ন পণ্যে ব্যবহৃত বিরল খনিজ পদার্থের রপ্তানি নিষিদ্ধ করেছে।"
+        ],
+        "bullets_en": [
+          "The legislation imposes controls on countries that build equipment containing US AI chips.",
+          "A spokesperson for China's Foreign Ministry stated that China will take resolute measures to safeguard its security.",
+          "China previously banned exports of rare earths that are critical for smartphones and electric vehicles."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যুক্তরাষ্ট্রের কংগ্রেস এআই চিপ রপ্তানি সীমিত করার নতুন আইন নিয়ে ভোট দিচ্ছে। এনভিডিয়ার প্রধান নির্বাহী জেনসেন হুয়াংয়ের সঙ্গে চিনা গুপ্তচর সন্দেহে থাকা এক ব্যবসায়ীর সম্পর্কের খবর প্রকাশের পর এই উদ্বেগ আরও গভীর হয়েছে। এর আগে চীন বিরল খনিজ পদার্থের মার্কিন রপ্তানি নিষিদ্ধ করেছিল।",
+        "details_en": "The US Congress is voting on laws to restrict Beijing's access to advanced AI chips following a scandal at Nvidia. Concern deepened after it emerged that Nvidia CEO Jensen Huang had an affair with a businesswoman suspected of being a Chinese spy. Last year, China banned US exports of rare earths.",
+        "hook_bn": "যুক্তরাষ্ট্রের চিপ নিষেধাজ্ঞার বিরুদ্ধে চীনের কঠোর পদক্ষেপ",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T16:10:54.513399+00:00"
+      }
+    },
+    {
+      "story_id": "4c786960-58e6-55dd-a445-5100310b80cc",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "society_education"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1577896851231-70ef18881754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aGlnaCUyMGNvdXJ0JTIwcnVsZXMlMjB0ZWFjaGVycyUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5Nzg2NTQ0NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/kishorgonj-20261221215200.jpg?cid=507014",
       "image_caption": null,
-      "published_at": "2026-12-21T14:44:42+00:00",
+      "published_at": "2026-12-21T15:52:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.6,
-      "rank_score": 4.2832,
+      "importance_score": 4.8,
+      "rank_score": 2.271,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/law-courts/news/1192538",
-          "title": "শিক্ষক-কর্মচারীকে ৬০ দিনের বেশি সাময়িক বরখাস্ত নয়: হাইকোর্ট",
-          "snippet": "শিক্ষক-কর্মচারীকে ৬০ দিনের বেশি সাময়িক বরখাস্ত নয়: হাইকোর্ট"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/507014",
+          "title": "কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যোগসাজশের অভিযোগে ছাত্রদল নেতা গ্রেপ্তার",
+          "snippet": "কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যোগসাজশের অভিযোগে ছাত্রদল নেতা গ্রেপ্তার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শিক্ষক-কর্মচারীকে ৬০ দিনের বেশি সাময়িক বরখাস্ত নয়: হাইকোর্ট",
-        "title_en": "High Court rules teachers and employees cannot be suspended for over 60 days",
-        "summary_bn": "কোনো শিক্ষক বা কর্মচারীকে ৬০ দিনের বেশি সাময়িক বরখাস্ত রাখা যাবে না বলে রায় দিয়েছেন হাইকোর্ট।",
-        "summary_en": "The High Court has ruled that no teacher or employee can be kept under temporary suspension for more than 60 days.",
+        "title_bn": "পাকুন্দিয়ায় ছাত্রদল নেতা গ্রেপ্তার",
+        "title_en": "Chhatra Dal leader arrested in Pakundia",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে যোগসাজশের অভিযোগে কিশোরগঞ্জের পাকুন্দিয়ায় রোমান মিয়া নামের এক ছাত্রদল নেতাকে গ্রেপ্তার করেছে পুলিশ।",
+        "summary_en": "Police arrested Chhatra Dal leader Roman Mia in Kishoreganj's Pakundia for allegedly colluding with the banned Awami League.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "society_education"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T14:44:42+00:00",
-        "lead_bn": "কোনো শিক্ষক বা কর্মচারীকে ৬০ দিনের বেশি সাময়িক বরখাস্ত রাখা যাবে না বলে রায় দিয়েছেন হাইকোর্ট।",
-        "lead_en": "The High Court has ruled that no teacher or employee can be kept under temporary suspension for more than 60 days.",
+        "published_at": "2026-12-21T15:52:00+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে যোগসাজশের অভিযোগে কিশোরগঞ্জের পাকুন্দিয়ায় রোমান মিয়া নামের এক ছাত্রদল নেতাকে গ্রেপ্তার করেছে পুলিশ।",
+        "lead_en": "Police arrested Chhatra Dal leader Roman Mia in Kishoreganj's Pakundia for allegedly colluding with the banned Awami League.",
         "bullets_bn": [
-          "আদালত ঘোষণা করেছে যে কোনো শিক্ষক বা কর্মচারীর সাময়িক বরখাস্তের মেয়াদ ৬০ দিনের বেশি হতে পারবে না।",
-          "হাইকোর্ট উল্লেখ করেছে যে দীর্ঘদিন বেতন-ভাতা ও এমপিও বন্ধ রাখা দেশের সংবিধানের পরিপন্থী।",
-          "শিক্ষা প্রতিষ্ঠানের কর্মীদের আর্থিক সুবিধা ও বরখাস্তের সময়সীমা নিয়ে এই রায় দিয়েছে উচ্চ আদালত।"
+          "রোমান মিয়া উপজেলার হোসেন্দী ইউনিয়ন ছাত্রদলের সাধারণ সম্পাদক ছিলেন।",
+          "পাকুন্দিয়া থানার ভারপ্রাপ্ত কর্মকর্তা মো. হেলাল উদ্দিন গ্রেপ্তarın বিষয়টি নিশ্চিত করেছেন।",
+          "গ্রেপ্তারকৃত রোমান মিয়াকে আদালতের মাধ্যমে কারাগারে পাঠানো হয়েছে।"
         ],
         "bullets_en": [
-          "The court declared that the duration of temporary suspension for any teacher or employee must not exceed 60 days.",
-          "The High Court noted that stopping salary, allowances, and MPO for a long period is against the constitution.",
-          "The court provided this ruling regarding the suspension and financial benefits of educational institution staff."
+          "Roman Mia was the general secretary of Hossaindi Union Chhatra Dal in the upazila.",
+          "Pakundia police station officer-in-charge Md. Helal Uddin confirmed the arrest.",
+          "The arrested Roman Mia was sent to jail through the court."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "৬০ দিনের বেশি সাময়িক বরখাস্ত নয়",
-        "kicker_bn": "রায় ঘোষণা",
-        "share_value": true,
-        "question_bn": "এই রায়ের ফলে শিক্ষা প্রতিষ্ঠানের কর্মপরিবেশে কী ধরনের পরিবর্তন আসবে বলে আপনি মনে করেন?"
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-21T15:07:02.557313+00:00"
-      }
-    },
-    {
-      "story_id": "1a826473-926a-5d1b-8400-ba66f07fbb78",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "tech_innovation"
-      ],
-      "region": "national",
-      "tags": [
-        "#NBR",
-        "#TaxReturns",
-        "#Bangladesh"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/16/unf8rq1f.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-21T14:50:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.558,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/nbr/nbr-server-glitches-disrupt-tax-returns-field-offices-propose-deadline-extension-1639406",
-          "title": "NBR server glitches disrupt tax returns; field offices propose deadline extension",
-          "snippet": "NBR server glitches disrupt tax returns; field offices propose deadline extension"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জাতীয় রাজস্ব বোর্ডের সার্ভার ত্রুটিতে রিটার্ন জমা ব্যাহত হচ্ছে",
-        "title_en": "NBR server glitches disrupt income tax returns and payment services",
-        "summary_bn": "জাতীয় রাজস্ব বোর্ডের অনলাইন সেবায় ত্রুটির কারণে গত এক সপ্তাহ ধরে আয়কর রিটার্ন দাখিল ও পেমেন্ট করতে গিয়ে বিপাকে পড়েছেন করদাতারা।",
-        "summary_en": "Taxpayers faced difficulties filing returns and making payments over the past week due to NBR online service glitches.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-21T14:50:00+00:00",
-        "lead_bn": "জাতীয় রাজস্ব বোর্ডের অনলাইন সেবায় ত্রুটির কারণে গত এক সপ্তাহ ধরে আয়কর রিটার্ন দাখিল ও পেমেন্ট করতে গিয়ে বিপাকে পড়েছেন করদাতারা।",
-        "lead_en": "Taxpayers faced difficulties filing returns and making payments over the past week due to NBR online service glitches.",
-        "bullets_bn": [
-          "অনলাইন পেমেন্ট বন্ধ থাকায় বারবার চেষ্টা করেও রিটার্ন জমা দিতে পারছেন না করদাতারা।",
-          "বিআরটিএ-এর সিস্টেম নয়, এনবিআরের টিআইএন সার্ভারের সমস্যার কারণে এই জটিলতা তৈরি হয়েছে বলে জানিয়েছেন বিআরটিএর সিস্টেম অ্যানালিস্ট হোসেন মমতাজ।",
-          "ফিল্ড অফিসগুলো কর জমার সময়সীমা বাড়ানোর প্রস্তাব করেছে।"
-        ],
-        "bullets_en": [
-          "Stalled online payments prevented many taxpayers from completing transactions and submitting returns despite repeated attempts.",
-          "BRTA system analyst Hossain Momtaz said the problem lay with the NBR TIN server rather than the BRTA system.",
-          "Field offices of the National Board of Revenue have proposed a possible extension of the filing deadline."
-        ],
-        "impact_bn": "অনলাইন সেবা ব্যাহত হওয়ায় করদাতারা ৩১ ডিসেম্বরের পেনাল্টিবিহীন রিটার্ন জমা দেওয়ার সময়সীমা নিয়ে উদ্বেগে পড়েছেন।",
-        "impact_en": "Taxpayers faced difficulties meeting transactions and raising concerns ahead of the 31 December deadline without penalties.",
-        "details_bn": "গত ২১ ডিসেম্বর পর্যন্ত সেবা উন্নত হওয়ার আশা করা হলেও এই সমস্যা অব্যাহত রয়েছে। করদাতা সোলাইমান পার্সি ফয়সাল জানান, তিনি গাড়ির ফিটনেস সনদ নবায়নের সময় ট্যাক্স টোকেন ফি দিতে ৩০ বার চেষ্টা করেছেন। এনবিআরের সিনিয়র সিস্টেম অ্যানালিস্ট কাজী জিয়াউদ্দিন এই সমস্যার জন্য এনবিআরের নিজস্ব সিস্টেমের পরিবর্তে অনলাইন এ-চালান পেমেন্ট সিস্টেমকে দায়ী করেছেন।",
-        "details_en": "The disruption persisted on 21 December despite earlier hopes for improvement. Taxpayer Solaiman Parsee Faisal struggled to pay his vehicle tax token fee after trying around 30 times. NBR Senior System Analyst Kazi Ziauddin attributed the problem to the online A-Challan payment system rather than NBR's system.",
-        "hook_bn": "সার্ভার ত্রুটিতে আটকে আছে আয়কর রিটার্ন জমা",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "অনলাইনে কর দিতে গিয়ে আপনি কি ধরনের সমস্যার মুখোমুখি হয়েছেন?"
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-21T15:07:02.557313+00:00"
-      }
-    },
-    {
-      "story_id": "24681cbf-fb2d-5976-a1c4-98d11feec1a7",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Russia",
-        "#Serbia",
-        "#EU"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b291ede22d6-1797856990.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-21T14:34:22+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 2.12,
-      "rank_score": 0.4376,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-          "snippet": "Russia rejects links to Serbia blast as EU investigators launch probe"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সার্বিয়ার কারখানায় বিস্ফোরণে রাশিয়ার হাত থাকার অভিযোগ অস্বীকার মস্কোর",
-        "title_en": "Russia rejects links to Serbia blast as EU investigators launch probe",
-        "summary_bn": "সার্বিয়ার একটি বিস্ফোরক কারখানায় বিস্ফোরণের ঘটনায় রাশিয়ার জড়িত থাকার প্রতিবেদনগুলো খারিজ করে দিয়েছে মস্কো।",
-        "summary_en": "Russia has dismissed reports that it was behind the December 12 explosions at a Serbian explosives factory that killed at least 16 people.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-21T14:34:22+00:00",
-        "lead_bn": "সার্বিয়ার একটি বিস্ফোরক কারখানায় বিস্ফোরণের ঘটনায় রাশিয়ার জড়িত থাকার প্রতিবেদনগুলো খারিজ করে দিয়েছে মস্কো।",
-        "lead_en": "Russia has dismissed reports that it was behind the December 12 explosions at a Serbian explosives factory that killed at least 16 people.",
-        "bullets_bn": [
-          "মস্কোর অর্থনৈতিক উন্নয়নমন্ত্রী ম্যাকসিম রেশেতনিকভ সার্বিয়ার সঙ্গে রাশিয়ার সম্পর্ক তথাকথিত তথ্য হামলার মুখে পড়েছে বলে মন্তব্য করেছেন।",
-          "সার্বিয়ার প্রভা ইসক্রা বারিক কারখানায় ধারাবাহিক বিস্ফোরণে অন্তত ১৬ জন নিহত এবং ১,৭০০ জনের বেশি মানুষ আহত হয়েছেন।",
-          "তদন্তে যুক্ত হতে ইউরোজাটের একটি বিশেষজ্ঞ দল সার্বিয়ায় পৌঁছানোর কথা রয়েছে এবং রাশিয়াও এতে আমন্ত্রণ চেয়েছে।"
-        ],
-        "bullets_en": [
-          "Moscow's Economic Development Minister Maxim Reshetnikov said bilateral relations were under an information attack.",
-          "The explosions at the Prva Iskra Baric factory killed at least 16 people and injured more than 1,700.",
-          "A European Union expert team is set to investigate, and Russia has called to be included."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মার্কিন সংবাদমাধ্যম নিউইয়র্ক টাইমস জানিয়েছে, যুক্তরাষ্ট্রের গোয়েন্দা সংস্থাগুলোর বিশ্বাস এই বিস্ফোরণের পেছনে রাশিয়ার গোয়েন্দা সংস্থা জিআরইউ থাকতে পারে। সার্বিয়ার প্রসিকিউটরদের অনুরোধে ভারপ্রাপ্ত রাষ্ট্রপতি আলেকজান্দার কাপিচ আন্তর্জাতিক সহায়তার ঘোষণা দেওয়ার পর ইউরোপীয় ইউনিয়নের একটি তদন্ত দল কাজ শুরু করতে যাচ্ছে। যুক্তরাজ্য ও যুক্তরাষ্ট্রও সহযোগিতার প্রস্তাব দিয়েছে এবং ইউরোপীয় কমিশন মার্কিন গোয়েন্দা প্রতিবেদনের বিষয়ে গভীর উদ্বেগ প্রকাশ করেছে।",
-        "details_en": "The New York Times reported that US intelligence believes the incident may have been the work of Russia's intelligence service, the GRU. Acting President Aleksandar Cupic announced that Serbia asked for international assistance at the request of prosecutors, while the UK and US also offered help. The European Commission stated it was deeply concerned by the US intelligence reports.",
-        "hook_bn": "সার্বিয়ার কারখানায় বিস্ফোরণে ১৬ জনের মৃত্যু",
+        "details_bn": "দলীয় শৃঙ্খলাপরিপন্থী কর্মকাণ্ডে জড়িত থাকার অভিযোগে গত ১০ ডিসেম্বর রোমান মিয়াকে কারণ দর্শানোর নোটিশ দেওয়া হয়েছিল। পরে ১৬ ডিসেম্বর তাকে দল থেকে বহিষ্কার করা হয়।",
+        "details_en": "Roman Mia was given a show-cause notice on December 10 for involvement in activities contrary to party discipline. Later, he was expelled from the party on December 16.",
+        "hook_bn": "পাকুন্দিয়ায় ছাত্রদল নেতা গ্রেপ্তার",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T15:07:02.557313+00:00"
-      }
-    },
-    {
-      "story_id": "fcab0fc5-35a9-5112-b4eb-d8028c3ccdaa",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#India",
-        "#SriLanka",
-        "#T20Series",
-        "#Cricket"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261027__D4JK77Z__v1__HighRes__CricketNzlInd-1793098399-1797747213.jpg?resize=1200%2C630&quality=80",
-      "image_caption": null,
-      "published_at": "2026-12-21T12:49:40+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 1.7,
-      "rank_score": 0.2544,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
-          "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-          "snippet": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারত ও শ্রীলঙ্কার মধ্যকার টি-টোয়েন্টি সিরিজ শুরু হচ্ছে",
-        "title_en": "India and Sri Lanka T20 series begins on Tuesday.",
-        "summary_bn": "ওয়ানডে সিরিজে জয়ের পর স্বাগতিক ভারত ও শ্রীলঙ্কা তিন ম্যাচের টি-টোয়েন্টি সিরিজে মুখোমুখি হচ্ছে।",
-        "summary_en": "Hosts India take on Sri Lanka in a three-match Twenty20 series after winning the one-day internationals.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-21T12:49:40+00:00",
-        "lead_bn": "ওয়ানডে সিরিজে জয়ের পর স্বাগতিক ভারত ও শ্রীলঙ্কা তিন ম্যাচের টি-টোয়েন্টি সিরিজে মুখোমুখি হচ্ছে।",
-        "lead_en": "Hosts India take on Sri Lanka in a three-match Twenty20 series after winning the one-day internationals.",
-        "bullets_bn": [
-          "খেলার অ্যাকশন শুরু হবে রাজকোটের নিরাঞ্জন শাহ স্টেডিয়ামে।",
-          "ভারতের টি-টোয়েন্টি স্কোয়াডের নেতৃত্ব দেবেন অধিনায়ক শ্রেয়াস আয়ার।",
-          "সব ম্যাচ স্থানীয় সময় সন্ধ্যা ৭টায় বা ১৩:৩০ জিএমটিতে শুরু হবে।"
-        ],
-        "bullets_en": [
-          "The action begins at Niranjan Shah Stadium in Rajkot.",
-          "Captain Shreyas Iyer headlines India's T20 squad for the series.",
-          "All matches start at 7pm local time, which is 13:30 GMT."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ভারত ও শ্রীলঙ্কা টি-টোয়েন্টি সিরিজ শুরু",
-        "kicker_bn": "নতুন সিরিজ",
-        "share_value": false,
-        "question_bn": "এই টি-টোয়েন্টি সিরিজে কোন দল জয়ী হবে বলে আপনার মনে হয়?"
-      },
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-21T15:07:02.557313+00:00"
+        "checked_at": "2026-12-21T16:10:54.513399+00:00"
       }
     }
   ]
