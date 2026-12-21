@@ -1,414 +1,400 @@
 {
-  "updated_at": "2026-12-21T18:00:53.431701",
-  "total_stories": 5,
+  "updated_at": "2026-12-21T19:00:56.527565",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "3eb27090-db56-52ce-80e4-75e263503b7a",
-      "primary_category": "tech_innovation",
+      "story_id": "4c9db210-312e-54e3-aaeb-86b7b88f2b00",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "tech_innovation",
+        "economy_business",
+        "governance_law",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Cabinet",
+        "#CashewNuts",
+        "#YouthPolicy",
+        "#TariqueRahman"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/06/21/cashew_nuts.png",
+      "image_caption": null,
+      "published_at": "2026-12-21T18:40:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.6,
+      "rank_score": 4.2672,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/cabinet-approves-tax-cut-imported-raw-cashew-nuts-national-youth-policy-2026-1639576",
+          "title": "Cabinet approves tax cut on imported raw cashew nuts, National Youth Policy 2026",
+          "snippet": "Cabinet approves tax cut on imported raw cashew nuts, National Youth Policy 2026"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কাঁচা কাজুবাদামের আমদানি শুল্ক কমানোর প্রস্তাব মন্ত্রিসভায় অনুমোদিত হয়েছে।",
+        "title_en": "Cabinet approves tax cut on imported raw cashew nuts.",
+        "summary_bn": "বাংলাদেশ সচিবালয়ে প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে অনুষ্ঠিত মন্ত্রিসভার বৈঠকে কাঁচা কাজুবাদামের আমদানি কর কমানোর প্রস্তাব অনুমোদিত হয়েছে।",
+        "summary_en": "The Cabinet approved a proposal to reduce the overall tax burden on imported raw cashew nuts at a meeting chaired by Prime Minister Tarique Rahman at the Bangladesh Secretariat.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T18:40:00+00:00",
+        "lead_bn": "বাংলাদেশ সচিবালয়ে প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে অনুষ্ঠিত মন্ত্রিসভার বৈঠকে কাঁচা কাজুবাদামের আমদানি কর কমানোর প্রস্তাব অনুমোদিত হয়েছে।",
+        "lead_en": "The Cabinet approved a proposal to reduce the overall tax burden on imported raw cashew nuts at a meeting chaired by Prime Minister Tarique Rahman at the Bangladesh Secretariat.",
+        "bullets_bn": [
+          "আমদানিকৃত কাঁচা কাজুবাদামের মোট করভার ২৭.৮৫ শতাংশ থেকে কমিয়ে ৮.০২ শতাংশ করা হয়েছে।",
+          "মন্ত্রিসভার বৈঠকে জাতীয় যুব নীতি ২০২৬-এর খসড়াও অনুমোদন করা হয়েছে।",
+          "সরকারি কর্মকর্তাদের বিদেশি কূটনীতিকদের সাথে বৈঠক পররাষ্ট্র মন্ত্রণালয়ের মাধ্যমে সমন্বয় করার নির্দেশ দেওয়া হয়েছে।"
+        ],
+        "bullets_en": [
+          "The overall tax burden on imported raw cashew nuts was reduced to 8.02% from 27.85%.",
+          "The draft National Youth Policy 2026 was also approved at the Cabinet meeting.",
+          "Government officials were directed to coordinate meetings with foreign diplomats through the Ministry of Foreign Affairs."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্থানীয় কাজুবাদাম প্রক্রিয়াজাতকরণ শিল্পের বিকাশ ও প্রতিযোগিতামূলক সক্ষমতা বাড়াতে এই সিদ্ধান্ত নেওয়া হয়েছে। প্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা, শ্রমবাজার এবং জলবায়ু পরিবর্তনের নতুন চ্যালেঞ্জ মোকাবিলায় এই নতুন যুব নীতি প্রণয়ন করা হয়েছে।",
+        "details_en": "The decision aims to help develop the domestic cashew processing industry and enhance its competitiveness. The new youth policy was formulated to address emerging challenges from rapid developments in technology, artificial intelligence, the labour market, and climate risks.",
+        "hook_bn": "কাজুবাদামের আমদানি কর ৮.০২ শতাংশে নামল",
+        "kicker_bn": "কর হ্রাস",
+        "share_value": true,
+        "question_bn": "কাজুবাদামের শুল্ক কমানোয় স্থানীয় প্রক্রিয়াজাতকরণ শিল্প কতটা লাভবান হবে বলে আপনি মনে করেন?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T19:02:04.890489+00:00"
+      }
+    },
+    {
+      "story_id": "96d8564c-fccb-512b-bb33-0df95fc32b6e",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "world_diplomacy",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Microsoft",
-        "#SatyaNadella",
-        "#Cybersecurity"
+        "#CabinetBangladesh",
+        "#ForeignMinistry",
+        "#TariqueRahman"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Microsoft_Satya.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/21/pm_cabinet.jpg",
       "image_caption": null,
-      "published_at": "2026-12-21T18:00:00+00:00",
+      "published_at": "2026-12-21T16:05:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.75,
-      "rank_score": 7.6451,
+      "importance_score": 6.6,
+      "rank_score": 3.6757,
       "sources": [
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/economy/news/ai-making-cyberattacks-easier-4366471",
-          "title": "AI is making cyberattacks easier",
-          "snippet": "AI is making cyberattacks easier"
-        },
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/only-pm-fm-make-foreign-policy-statements-without-consultation-cabinet-decides-1639516",
+          "title": "Only PM, FM to make foreign policy statements without consultation, Cabinet decides",
+          "snippet": "Only PM, FM to make foreign policy statements without consultation, Cabinet decides"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "প্রধানমন্ত্রী ও পররাষ্ট্রমন্ত্রী ছাড়া কেউ পররাষ্ট্র নীতি নিয়ে বক্তব্য দিতে পারবেন না",
+        "title_en": "Only PM and FM can make foreign policy statements without consultation.",
+        "summary_bn": "বাংলাদেশ সচিবালয়ে অনুষ্ঠিত মন্ত্রিসভার বৈঠকে প্রধানমন্ত্রী ও পররাষ্ট্রমন্ত্রী ছাড়া অন্যদের পররাষ্ট্র নীতি নিয়ে বক্তব্য দিতে নিষেধ করা হয়েছে।",
+        "summary_en": "The Cabinet decided that only the prime minister and foreign minister should make foreign policy statements without prior consultation.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-21T16:05:00+00:00",
+        "lead_bn": "বাংলাদেশ সচিবালয়ে অনুষ্ঠিত মন্ত্রিসভার বৈঠকে প্রধানমন্ত্রী ও পররাষ্ট্রমন্ত্রী ছাড়া অন্যদের পররাষ্ট্র নীতি নিয়ে বক্তব্য দিতে নিষেধ করা হয়েছে।",
+        "lead_en": "The Cabinet decided that only the prime minister and foreign minister should make foreign policy statements without prior consultation.",
+        "bullets_bn": [
+          "পররাষ্ট্র মন্ত্রণালয়ের প্রস্তাব অনুযায়ী ২১ ডিসেম্বর এই সিদ্ধান্ত নেওয়া হয়।",
+          "বৈঠকে সভাপতিত্ব করেন প্রধানমন্ত্রী তারিক রহমান।",
+          "মন্ত্রীদের সাথে বিদেশি কূটনীতিকদের বৈঠক পররাষ্ট্র মন্ত্রণালয়ের মাধ্যমে সমন্বয় করতে হবে।"
+        ],
+        "bullets_en": [
+          "The decision was taken on 21 December following a proposal initiated by the Ministry of Foreign Affairs.",
+          "The 30th Cabinet meeting was chaired by Prime Minister Tarique Rahman at the Bangladesh Secretariat.",
+          "Meetings of officials with foreign ambassadors and visiting delegations must be coordinated through the Foreign Ministry."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এই নির্দেশনাগুলো ভিয়েনা কনভেনশন অন ডিপ্লোম্যাটিক রিলেশনস ১৯৬১-এর ধারা ৪১(২) এবং ১৯৯৬ সালের রুলস অফ বিজুসের সাথে সামঞ্জস্য রেখে দেওয়া হয়েছে।",
+        "details_en": "The directives are intended to ensure compliance with Article 41(2) of the Vienna Convention on Diplomatic Relations, 1961, and the Rules of Business, 1996.",
+        "hook_bn": "পররাষ্ট্র নীতি নিয়ে শুধু প্রধানমন্ত্রী ও পররাষ্ট্রমন্ত্রী কথা বলবেন",
+        "kicker_bn": "নতুন নিয়ম",
+        "share_value": true,
+        "question_bn": "সরকারের এই নতুন সিদ্ধান্ত বৈদেশিক যোগাযোগ ব্যবস্থাপনায় কতটা শৃঙ্খলা আনতে পারে বলে আপনার মনে হয়?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-21T19:02:04.890489+00:00"
+      }
+    },
+    {
+      "story_id": "8435c922-d13b-553f-a9a7-fdf5f969a455",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Fcv8wh9ek%2Fcyber-attack.Reuters.png?rect=0%2C0%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-21T17:30:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.1099,
+      "sources": [
         {
           "name": "প্রথম আলো",
           "url": "https://www.prothomalo.com/business/bank/c66pvmrsuq",
           "title": "হামলার ঝুঁকি এড়াতে গ্রাহকদের ৫ পরামর্শ দিল সাইবার সুরক্ষা এজেন্সি, পরামর্শগুলো কী",
           "snippet": "হামলার ঝুঁকি এড়াতে গ্রাহকদের ৫ পরামর্শ দিল সাইবার সুরক্ষা এজেন্সি, পরামর্শগুলো কী"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/banks-cant-shift-cybersecurity-burden-onto-customers-bmpca",
-          "title": "Banks can’t shift cybersecurity burden onto customers: BMPCA",
-          "snippet": "Banks can’t shift cybersecurity burden onto customers: BMPCA"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/economy/news/1192576",
-          "title": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা",
-          "snippet": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কৃত্রিম বুদ্ধিমত্তার কারণে সাইবার হামলা সহজ হয়েছে",
-        "title_en": "Artificial intelligence is making cyberattacks easier",
-        "summary_bn": "মাইক্রোসফটের প্রধান নির্বাহী কর্মকর্তা সত্য নাদেলা সতর্ক করে বলেছেন যে কৃত্রিম বুদ্ধিমত্তার অগ্রগতি সাইবার হামলাকে দ্রুত এবং সহজ করে তুলছে।",
-        "summary_en": "Microsoft CEO Satya Nadella has warned that advances in artificial intelligence are making cyberattacks faster and easier to carry out.",
+        "title_bn": "জাতীয় সাইবার সুরক্ষা এজেন্সি ব্যাংক ও আর্থিক খাতের জন্য পাঁচটি পরামর্শ দিয়েছে",
+        "title_en": "National Cyber Security Agency issues five recommendations for financial sector",
+        "summary_bn": "দেশের ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলোর সাইবার নিরাপত্তা জোরদারে পাঁচটি বিশেষ পরামর্শ দিয়েছে জাতীয় সাইবার সুরক্ষা এজেন্সি।",
+        "summary_en": "The National Cyber Security Agency has given five special recommendations to strengthen cyber security in banks and financial institutions.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "economy_business"
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T18:00:00+00:00",
-        "lead_bn": "মাইক্রোসফটের প্রধান নির্বাহী কর্মকর্তা সত্য নাদেলা সতর্ক করে বলেছেন যে কৃত্রিম বুদ্ধিমত্তার অগ্রগতি সাইবার হামলাকে দ্রুত এবং সহজ করে তুলছে।",
-        "lead_en": "Microsoft CEO Satya Nadella has warned that advances in artificial intelligence are making cyberattacks faster and easier to carry out.",
+        "published_at": "2026-12-21T17:30:00+00:00",
+        "lead_bn": "দেশের ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলোর সাইবার নিরাপত্তা জোরদারে পাঁচটি বিশেষ পরামর্শ দিয়েছে জাতীয় সাইবার সুরক্ষা এজেন্সি।",
+        "lead_en": "The National Cyber Security Agency has given five special recommendations to strengthen cyber security in banks and financial institutions.",
         "bullets_bn": [
-          "কৃত্রিম বুদ্ধিমত্তার মডেলগুলো নিরাপত্তা ত্রুটিগুলো চিহ্নিত করছে, যার ফলে আক্রমণকারীরা সেগুলো দ্রুত কাজে লাগাতে পারছে।",
-          "কৃত্রিম বুদ্ধিমত্তার অগ্রগতির কারণে ব্যবসা প্রতিষ্ঠানগুলোকে সুরক্ষার জন্য আরও বেশি অর্থ ব্যয় করতে হতে পারে।",
-          "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে সতর্কতা জোরদারের আহ্বান জানানো হয়েছে।"
+          "সাইবার হামলা বা নিরাপত্তা লঙ্ঘনের লক্ষণ দেখলে সর্বোচ্চ ২৪ ঘণ্টার মধ্যে সংশ্লিষ্ট কর্তৃপক্ষকে জানাতে হবে।",
+          "সাধারণ ব্যবহারকারীদের গুরুত্বপূর্ণ অ্যাকাউন্টে শক্তিশালী পাসওয়ার্ড ও দুই স্তরের নিরাপত্তাব্যবস্থা চালুর পরামর্শ দেওয়া হয়েছে।",
+          "অপরিচিত লিংক ও সন্দেহজনক ফাইল এড়িয়ে চলতে হবে এবং পিন বা ওটিপি কাউকে দেওয়া যাবে না।"
         ],
         "bullets_en": [
-          "AI models are identifying security vulnerabilities, allowing attackers to exploit them faster than they can be fixed.",
-          "Advances in AI could force businesses to spend more on cybersecurity just to maintain existing levels of protection.",
-          "Financial institutions and banks have been urged to strengthen precautions to tackle cyber attack risks."
+          "Authorities must be notified within a maximum of 24 hours if signs of cyber attacks or security breaches are identified.",
+          "General users are advised to use strong passwords and multi-factor authentication on important accounts.",
+          "Unfamiliar links and suspicious files must be avoided, and pins or OTPs must never be shared."
         ],
-        "impact_bn": "কৃষি ব্যাংকের গ্রাহকদের প্রায় তিন কোটি টাকা সাইবার হামলায় চুরি হয়েছে।",
-        "impact_en": "About Tk 3 crore has been stolen from customers of Krishi Bank in a cyberattack.",
-        "details_bn": "মাইক্রোসফটের প্রধান নির্বাহী কর্মকর্তা সত্য নাদেলা জানান, কৃত্রিম বুদ্ধিমত্তার কারণে হামলাকারীরা এমন সব হামলা চালাতে পারে যা একসময় কেবল রাষ্ট্রীয় পর্যায়ে সম্ভব ছিল। পাশাপাশি, জাতীয় সাইবার নিরাপত্তা এজেন্সি সাইবার হামলার ঝুঁকি মোকাবিলায় বিভিন্ন নির্দেশনা দিয়েছে।",
-        "details_en": "Microsoft CEO Satya Nadella stated that AI enables individuals to unleash attackers with capabilities that once required a nation-state. Meanwhile, national cybersecurity authorities have issued directives to address cyber threats.",
-        "hook_bn": "কৃত্রিম বুদ্ধিমত্তায় সহজ হচ্ছে সাইবার হামলা",
+        "impact_bn": "সাধারণ ব্যবহারকারীরা শক্তিশালী পাসওয়ার্ড ব্যবহার এবং সন্দেহজনক লিংক এড়িয়ে চলার মাধ্যমে সাইবার হামলা ও প্রতারণা থেকে সুরক্ষিত থাকতে পারবেন।",
+        "impact_en": "General users can stay protected from cyber attacks and fraud by using strong passwords and avoiding suspicious links.",
+        "details_bn": "বিশ্বব্যাপী ব্যাংক ও আর্থিক খাতে সাইবার হামলার ঝুঁকি বাড়ছে এবং বাংলাদেশও এর বাইরে নয়। এ পরিস্থিতি মোকাবিলায় ব্যাংক খাতের সাইবার নিরাপত্তা জোরদারে জাতীয় সাইবার সুরক্ষা এজেন্সি, বিজিডি ই-গভ সার্ট, বাংলাদেশ কম্পিউটার কাউন্সিল এবং বাংলাদেশ ব্যাংক সমন্বিতভাবে কাজ করছে। সরকারি প্রতিষ্ঠানে সাইবার হামলার ঘটনা তদন্তেও সংশ্লিষ্ট সংস্থাগুলো যৌথভাবে কাজ করছে।",
+        "details_en": "Cyber attack risks are increasing globally in the banking and financial sector, and Bangladesh is no exception. To tackle this, the National Cyber Security Agency, BGD e-GOV CIRT, Bangladesh Computer Council, and Bangladesh Bank are working coordinately to strengthen cyber security in the banking sector. Related agencies are also working jointly to investigate cyber attacks on government institutions.",
+        "hook_bn": "সাইবার হামলা এড়াতে ৫ পরামর্শ দিল এনসিএসএ",
         "kicker_bn": "সতর্কতা",
         "share_value": true,
-        "question_bn": "সাইবার নিরাপত্তা ঝুঁকি কমাতে ব্যাংকগুলোর কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনার মনে হয়?"
+        "question_bn": "আপনার অনলাইন অ্যাকাউন্ট সুরক্ষিত রাখতে আপনি কী ধরনের সতর্কতা অবলম্বন করেন?"
       },
-      "desk_importance": 8.0,
-      "outlet_count": 4,
-      "trending": false,
-      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T18:03:15.710527+00:00"
+        "checked_at": "2026-12-21T19:02:04.890489+00:00"
       }
     },
     {
-      "story_id": "074bbe1e-7ea7-5a6c-a43f-9f87d99356f5",
-      "primary_category": "economy_business",
+      "story_id": "641f667b-5386-5816-8470-fa1cec02acdd",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "economy_business",
-        "governance_law"
+        "tech_innovation"
       ],
       "region": "national",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#Technology",
+        "#Innovation"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-01-18%2Ftygzg016%2FUntitled-1.png?rect=0%2C0%2C580%2C305&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-08-11%2F64tsevp7%2FWhatsApp-Image-2026-08-11-at-10.02.40-PM.jpeg?rect=0%2C70%2C898%2C471&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-21T17:50:00+00:00",
+      "published_at": "2026-12-21T17:21:47+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.563,
+      "importance_score": 4.8,
+      "rank_score": 2.0933,
       "sources": [
         {
           "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/bank/ydc27gwus8",
-          "title": "সরকারি ব্যাংকের ৭০ জন উপমহাব্যবস্থাপক পদোন্নতি পেয়ে মহাব্যবস্থাপক হলেন",
-          "snippet": "সরকারি ব্যাংকের ৭০ জন উপমহাব্যবস্থাপক পদোন্নতি পেয়ে মহাব্যবস্থাপক হলেন"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/70-officials-promoted-to-gm-in-banks-financial-institutions",
-          "title": "70 officials promoted to GM in banks, financial institutions",
-          "snippet": "70 officials promoted to GM in banks, financial institutions"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/economy/news/1192573",
-          "title": "রাষ্ট্রায়ত্ত ব্যাংকের ৭০ কর্মকর্তা পেলেন জিএম পদে পদোন্নতি",
-          "snippet": "রাষ্ট্রায়ত্ত ব্যাংকের ৭০ কর্মকর্তা পেলেন জিএম পদে পদোন্নতি"
+          "url": "https://www.prothomalo.com/business/analysis/r8a5ejvxad",
+          "title": "সাইবার হামলার ঝুঁকি শুধু প্রযুক্তিগত অবকাঠামোতেই সীমাবদ্ধ থাকে না",
+          "snippet": "সাইবার হামলার ঝুঁকি শুধু প্রযুক্তিগত অবকাঠামোতেই সীমাবদ্ধ থাকে না"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাষ্ট্রায়ত্ত ব্যাংকের ৭০ জন উপমহাব্যবস্থাপক মহাব্যবস্থাপক পদে পদোন্নতি পেয়েছেন।",
-        "title_en": "Seventy deputy general managers of state-owned banks have been promoted to general managers.",
-        "summary_bn": "সরকার রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক, বিশেষায়িত ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলোর ৭০ জন উপমহাব্যবস্থাপককে মহাব্যবস্থাপক পদে পদোন্নতি দিয়েছে।",
-        "summary_en": "The government has promoted seventy deputy general managers of state-owned commercial banks, specialized banks, and financial institutions to general managers.",
+        "title_bn": "সিটি ব্যাংক সাইবার হামলার ঝুঁকি মোকাবিলায় কিছু ডিজিটাল সেবা সীমিত করেছে।",
+        "title_en": "City Bank limits some digital services to tackle cyber attack risks.",
+        "summary_bn": "সাম্প্রতিক পরিস্থিতিতে গ্রাহকের অর্থ ও তথ্যের নিরাপত্তা নিশ্চিত করতে সিটি ব্যাংক কিছু ডিজিটাল সেবা সাময়িকভাবে সীমিত করেছে।",
+        "summary_en": "City Bank has temporarily limited some digital services to ensure the security of customer money and information in the recent situation.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "governance_law"
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T17:50:00+00:00",
-        "lead_bn": "সরকার রাষ্ট্রায়ত্ত বাণিজ্যিক ব্যাংক, বিশেষায়িত ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলোর ৭০ জন উপমহাব্যবস্থাপককে মহাব্যবস্থাপক পদে পদোন্নতি দিয়েছে।",
-        "lead_en": "The government has promoted seventy deputy general managers of state-owned commercial banks, specialized banks, and financial institutions to general managers.",
+        "published_at": "2026-12-21T17:21:47+00:00",
+        "lead_bn": "সাম্প্রতিক পরিস্থিতিতে গ্রাহকের অর্থ ও তথ্যের নিরাপত্তা নিশ্চিত করতে সিটি ব্যাংক কিছু ডিজিটাল সেবা সাময়িকভাবে সীমিত করেছে।",
+        "lead_en": "City Bank has temporarily limited some digital services to ensure the security of customer money and information in the recent situation.",
         "bullets_bn": [
-          "অর্থ মন্ত্রণালয়ের আর্থিক প্রতিষ্ঠান বিভাগ এ বিষয়ে একটি প্রজ্ঞাপন জারি করেছে।",
-          "সোনালী, জনতা, অগ্রণী, রূপালী, বেসিক ব্যাংকসহ বিভিন্ন ব্যাংকের ডিজিএমরা পদোন্নতি পেয়েছেন।",
-          "পদোন্নতি পাওয়া কর্মকর্তারা নিজ নিজ ব্যাংক ও আর্থিক প্রতিষ্ঠানে যোগদান করবেন।"
+          "এটিএম ও পিওএসের মতো গুরুত্বপূর্ণ সেবাগুলো সচল রাখার ওপর গুরুত্ব দেওয়া হয়েছে।",
+          "সিটি ব্যাংকের ব্যবস্থাপনা পরিচালক ও সিইও মাসরুর আরেফিন এই তথ্য জানিয়েছেন।",
+          "ভবিষ্যতে সাইবার হামলা প্রতিরোধে ব্যাংকটি বিভিন্ন ক্ষেত্রে বিনিয়োগ ও সক্ষমতা বৃদ্ধির উদ্যোগ নিয়েছে।"
         ],
         "bullets_en": [
-          "The Financial Institutions Division of the Ministry of Finance issued a notification in this regard.",
-          "DGMs from Sonali, Janata, Agrani, Rupali, Basic Bank, and other institutions received promotions.",
-          "Promoted officials will join their respective banks and financial institutions."
+          "Importance has been given to keeping important services like ATM and POS operational.",
+          "City Bank Managing Director and CEO Masrur Arefin provided this information.",
+          "The bank has taken initiatives to invest and increase capabilities in various fields to prevent future cyber attacks."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ব্যাংকগুলোর খেলাপি ঋণ, ঋণ অনিয়ম ও আর্থিক দুর্বলতার এই সময়ে পদোন্নতি পাওয়া কর্মকর্তাদের অতীত কর্মদক্ষতা ও জবাবদিহি যাচাই করা হয়েছে কি না, তা নিয়ে প্রশ্ন তুলেছেন দেশের শীর্ষস্থানীয় ব্যাংকারদের কেউ কেউ।",
-        "details_en": "Amid non-performing loans, loan irregularities, and financial weakness in banks, some top bankers raised questions on whether past performance and accountability of the promoted officials were verified.",
-        "hook_bn": "রাষ্ট্রায়ত্ত ব্যাংকের ৭০ কর্মকর্তার জিএম পদে পদোন্নতি",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "রাষ্ট্রায়ত্ত ব্যাংকে সুশাসন প্রতিষ্ঠায় পদোন্নতির পাশাপাশি কর্মকর্তাদের আর কী ধরনের জবাবদিহিতার আওতায় আনা উচিত বলে আপনি মনে করেন?"
+        "impact_bn": "সাইবার হামলার ঝুঁকির কারণে মোবাইল ব্যাংকিং, ইন্টারনেট ব্যাংকিং, অনলাইন ফান্ড ট্রান্সফার, কার্ড পেমেন্ট ও ই-কমার্সের মতো ডিজিটাল সেবাগুলো প্রভাবিত হতে পারে।",
+        "impact_en": "Digital services such as mobile banking, internet banking, online fund transfers, card payments, and e-commerce may be affected due to cyber attack risks.",
+        "details_bn": "সাইবার হামলার ঝুঁকি কেবল প্রযুক্তিগত অবকাঠামোতেই সীমাবদ্ধ থাকে না বরং এটি ব্যক্তিগত তথ্য ও লেনদেনের স্বাভাবিক গতিকে প্রভাবিত করতে পারে। ঝুঁকি মূল্যায়ন ও নিরাপত্তা নিশ্চিত করতে ব্যাংকটি কৃত্রিম বুদ্ধিমত্তা ও উন্নত বিশ্লেষণভিত্তিক প্রযুক্তির ব্যবহার বাড়াচ্ছে। পাশাপাশি তৃতীয় পক্ষের সেবা প্রদানকারীদের নিরাপত্তা সক্ষমতাও যাচাই করা হচ্ছে।",
+        "details_en": "Cyber attack risks are not limited only to technological infrastructure but can affect personal information and the normal pace of transactions. To assess risk and ensure security, the bank is increasing the use of artificial intelligence and advanced analytics-based technology. Additionally, the security capabilities of third-party service providers are being verified.",
+        "hook_bn": "সাইবার হামলার ঝুঁকিতে সীমিত হলো ডিজিটাল সেবা",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "ডিজাইন সেবার এই সাময়িক সীমাবদ্ধতার কারণে আপনার দৈনন্দিন লেনদেনে কেমন প্রভাব পড়ছে?"
       },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T18:03:15.710527+00:00"
+        "checked_at": "2026-12-21T19:02:04.890489+00:00"
       }
     },
     {
-      "story_id": "dfc2d090-0ab2-5829-9b76-e74e47208cc5",
-      "primary_category": "governance_law",
+      "story_id": "1f103f07-49f5-5fc1-b26b-11f317b1f07d",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Chattogram",
-        "#ShahadatHossain",
-        "#BangladeshPolice",
-        "#AwamiLeague"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/971042348_29507639535511708_1282248536082067998_n.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-21T17:21:05+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.4102,
-      "sources": [
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/crude-bomb-hurled-ctg-administrator-shahadats-house-4366426",
-          "title": "Crude bomb hurled at Ctg Administrator Shahadat's house",
-          "snippet": "Crude bomb hurled at Ctg Administrator Shahadat's house"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/zy5lozz06s",
-          "title": "চট্টগ্রাম সিটি করপোরেশনের প্রশাসকের বাসার সামনে ককটেল বিস্ফোরণ",
-          "snippet": "চট্টগ্রাম সিটি করপোরেশনের প্রশাসকের বাসার সামনে ককটেল বিস্ফোরণ"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/507028",
-          "title": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত",
-          "snippet": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চট্টগ্রাম সিটি করপোরেশন প্রশাসকের বাসায় ককটেল নিক্ষেপ",
-        "title_en": "Crude bomb hurled at Chattogram City Corporation administrator house",
-        "summary_bn": "দুর্বৃত্তরা চট্টগ্রাম সিটি করপোরেশন প্রশাসক শাহাদাত হোসেনের বাসার প্রধান গেট টার্গেট করে একটি ককটেল নিক্ষেপ করেছে।",
-        "summary_en": "Arsonists hurled a crude bomb targeting the main gate of Chattogram City Corporation Administrator Shahadat Hossain's residence.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-21T17:21:05+00:00",
-        "lead_bn": "দুর্বৃত্তরা চট্টগ্রাম সিটি করপোরেশন প্রশাসক শাহাদাত হোসেনের বাসার প্রধান গেট টার্গেট করে একটি ককটেল নিক্ষেপ করেছে।",
-        "lead_en": "Arsonists hurled a crude bomb targeting the main gate of Chattogram City Corporation Administrator Shahadat Hossain's residence.",
-        "bullets_bn": [
-          "ঘটনাটি ঘটে বাদশাহ মিয়া রোডের চকবাজার এলাকার বাসার গেটের সামনে।",
-          "পুলিশ জানিয়েছে অপরাধীরা ককটেল নিক্ষেপ করে তাৎক্ষণিকভাবে ঘটনাস্থল থেকে পালিয়ে যায়।",
-          "সিসিটিভি ফুটেজ পরীক্ষা করে হামলাকারীদের শনাক্ত করার চেষ্টা চালাচ্ছে পুলিশ।"
-        ],
-        "bullets_en": [
-          "The incident took place in front of the gate of the residence on Badsha Mia Road in Chawkbazar.",
-          "Police said the attackers hurled the crude bomb and fled immediately.",
-          "Police are trying to identify the attackers by examining CCTV footage."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশ জানিয়েছে, সাবেক প্রধানমন্ত্রী শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন নিয়ে অনুমানের মধ্যে, কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর অঙ্গসংগঠনের নেতাকর্মীরা চট্টগ্রাম শহরের বিভিন্ন স্থানে ককটেল ও পেট্রল বোমা নিক্ষেপ করছে। তারা ঘটনার ভিডিও রেকর্ড করে সামাজিক যোগাযোগমাধ্যমেও প্রচার করছে।",
-        "details_en": "Police said that amid speculation over ousted prime minister Sheikh Hasina's possible return to Bangladesh, the leaders and activists of the activity-banned Awami League and its affiliated organisations have been hurling crude and petrol bombs at different locations across Chattogram city, and recording videos of the incidents to circulate on social media.",
-        "hook_bn": "চট্টগ্রামে প্রশাসকের বাসায় ককটেল বিস্ফোরণ",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-21T18:03:15.710527+00:00"
-      }
-    },
-    {
-      "story_id": "063f9611-14e3-5f51-b3f7-d12e896460e2",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
+        "world_diplomacy",
         "economy_business"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Mirpur",
-        "#RoadAccident",
-        "#BenarasiPalli"
+        "#DonaldTrump",
+        "#Iran",
+        "#Pentagon",
+        "#USSenate"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/21/958274765_1496851082641009_4391411380657151172_n.jpg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b29596f9189-1797871983.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-21T15:50:00+00:00",
+      "published_at": "2026-12-21T18:26:21+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.2919,
+      "importance_score": 1.7,
+      "rank_score": 0.2794,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/woman-killed-2-injured-car-rams-mirpur-saree-shop-1639481",
-          "title": "Woman killed, 2 injured as car rams into Mirpur saree shop",
-          "snippet": "Woman killed, 2 injured as car rams into Mirpur saree shop"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/xfbynzzyqp",
-          "title": "দুই তরুণীকে ধাক্কা দিয়ে দোকানে ঢুকে পড়ল প্রাইভেট কার, প্রাণ গেল একজনের",
-          "snippet": "দুই তরুণীকে ধাক্কা দিয়ে দোকানে ঢুকে পড়ল প্রাইভেট কার, প্রাণ গেল একজনের"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/capital/post-1236121/",
-          "title": "বেনারসি পল্লীর শাড়ির দোকানে ঢুকে গেল প্রাইভেটকার, স্কুলছাত্রী নিহত",
-          "snippet": "বেনারসি পল্লীর শাড়ির দোকানে ঢুকে গেল প্রাইভেটকার, স্কুলছাত্রী নিহত"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/mirpur-benarasi-village-student-killed-car/",
-          "title": "মিরপুরের বেনারসি পল্লীতে গাড়ির ধাক্কায় ঘটনাস্থলেই স্কুলছাত্রী নিহত",
-          "snippet": "মিরপুরের বেনারসি পল্লীতে গাড়ির ধাক্কায় ঘটনাস্থলেই স্কুলছাত্রী নিহত"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+          "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+          "snippet": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মিরপুরে শাড়ির দোকানে প্রাইভেট কারের ধাক্কায় তরুণী নিহত এবং আহত ২",
-        "title_en": "Woman killed and two injured as car crashes into Mirpur saree shop",
-        "summary_bn": "২১ ডিসেম্বর মিরপুরের বেনারসি পল্লীতে একটি প্রাইভেট কার নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে ঢুকে পড়লে ১৭ বছর বয়সী এক তরুণী নিহত এবং দুইজন আহত হন।",
-        "summary_en": "A 17-year-old girl died and two others were injured when a private car crashed into a saree shop in Mirpur's Benarasi Palli on 21 December.",
+        "title_bn": "মার্কিন প্রতিরক্ষা বিল পাস না হওয়ায় ইরান লাভবান হয়েছে বলে মন্তব্য ট্রাম্পের।",
+        "title_en": "Trump says Iran given hope certificate after Pentagon funding bill fails.",
+        "summary_bn": "মার্কিন সিনেটে বার্ষিক প্রতিরক্ষা তহবিল বিল পাস না হওয়ায় ইরান লাভবান হয়েছে বলে মন্তব্য করেছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প।",
+        "summary_en": "US President Donald Trump described the failure to pass the annual Pentagon funding bill as a boost to Iran.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
+          "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T15:50:00+00:00",
-        "lead_bn": "২১ ডিসেম্বর মিরপুরের বেনারসি পল্লীতে একটি প্রাইভেট কার নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে ঢুকে পড়লে ১৭ বছর বয়সী এক তরুণী নিহত এবং দুইজন আহত হন।",
-        "lead_en": "A 17-year-old girl died and two others were injured when a private car crashed into a saree shop in Mirpur's Benarasi Palli on 21 December.",
+        "published_at": "2026-12-21T18:26:21+00:00",
+        "lead_bn": "মার্কিন সিনেটে বার্ষিক প্রতিরক্ষা তহবিল বিল পাস না হওয়ায় ইরান লাভবান হয়েছে বলে মন্তব্য করেছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প।",
+        "lead_en": "US President Donald Trump described the failure to pass the annual Pentagon funding bill as a boost to Iran.",
         "bullets_bn": [
-          "নিয়ন্ত্রণ হারানো গাড়িটি দ্রুতগতিতে জামদানি কুঠি দোকানে ঢুকে পড়ে এবং সামনে থাকা দুই পথচারী ও ভেতরের এক ক্রেতাকে আঘাত করে।",
-          "পল্লবী থানার ভারপ্রাপ্ত কর্মকর্তা জালাল উদ্দিন নিশ্চিত করেছেন যে দুর্ঘটনার সময় গাড়ির মালিক নিজেই সেটি চালাচ্ছিলেন।",
-          "নিহত তরুণীর নাম আকসা এবং আহতদের চিকিৎসার জন্য হাসপাতালে পাঠানো হয়েছে বলে পুলিশ জানিয়েছে।"
+          "ডেমোক্র্যাটদের বিরোধিতার মুখে ৫৬ থেকে ৪২ ভোটে বিলটি ব্যর্থ হয়।",
+          "ইরান আত্মসমর্পণের জন্য মরিয়া হয়ে আছে বলে দাবি করেন ট্রাম্প।",
+          "যুদ্ধের অবসান কাছাকাছি নয় বলে জানিয়েছেন মার্কিন পররাষ্ট্রমন্ত্রী মার্কো রুবিও।"
         ],
         "bullets_en": [
-          "The vehicle lost control and entered the Jamdani Kuthi shop at high speed, hitting two pedestrians and a customer inside.",
-          "Pallabi Police Station Officer-in-Charge Jalal Uddin confirmed that the car's owner was driving the vehicle during the accident.",
-          "The deceased was identified as Aksa, while the injured were taken to the hospital for treatment, according to police."
+          "The bill failed in a 56-to-42 procedural vote amid Democratic opposition.",
+          "Trump claimed that Iran is losing badly and desperate to surrender or make a deal.",
+          "US Secretary of State Marco Rubio dismissed the prospect that the war was close to a resolution."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "পল্লবীর বেনারসি পল্লী এলাকায় বিকেল ৩টা ৩২ মিনিটে এই দুর্ঘটনা ঘটে। পুলিশের তথ্যমতে, ঘটনার পর গাড়ির মালিককে হেফাজতে নেওয়া হয়েছে। মিরপুর ১০ নম্বরের বাসিন্দা আবু হানিফের মেয়ে আকসাকে হাসপাতালে নেওয়ার পর তার মৃত্যু হয়। বর্তমানে তার মরদেহ হাসপাতালের মর্গে রাখা হয়েছে।",
-        "details_en": "The accident occurred at approximately 3:32 pm in the Benarasi Palli area of Pallabi. According to police, the car's owner has been taken into custody following the incident. Aksa, a resident of Mirpur 10 and daughter of Abu Hanif, died after being taken to the hospital. Her body was kept at the hospital morgue for further procedures.",
-        "hook_bn": "বেনারসি পল্লীর শাড়ির দোকানে প্রাইভেট কার",
-        "kicker_bn": null,
+        "details_bn": "সেনেটে ১.১ ট্রিলিয়ন ডলারের ন্যাশনাল ডিফেন্স অথরাইজেশন অ্যাক্ট পাস করতে ব্যর্থ হওয়ার পর ডোনাল্ড ট্রাম্প সামাজিক মাধ্যমে এই মন্তব্য করেন। ডেমোক্র্যাটরা ইউএস-ইসরায়েল যুদ্ধ তহবিলের বিরোধিতা করায় বিগত ৬৫ বছরে এই প্রথম কংগ্রেস বার্ষিক প্রতিরক্ষা তহবিল পাস করতে ব্যর্থ হলো। এদিকে মার্কো রুবিও জানিয়েছেন হরমুজ প্রণালীতে তেলের চালান পুনরায় শুরু হয়েছে।",
+        "details_en": "The $1.1tn National Defense Authorization Act failed to advance in a 56-to-42 procedural vote amid Democratic opposition to continued funding for the US-Israeli war with Iran. This marked the first time in 65 years Congress had not passed annual defence funding. Meanwhile, US Secretary of State Marco Rubio noted that oil flows had largely returned to the Strait of Hormuz.",
+        "hook_bn": "ইরান যুদ্ধের পরিণতি নিয়ে যা বললেন ট্রাম্প",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 4,
-      "trending": false,
-      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T18:03:15.710527+00:00"
+        "checked_at": "2026-12-21T19:02:04.890489+00:00"
       }
     },
     {
-      "story_id": "493a62a6-4ab6-5300-b09c-4b775ef223b4",
-      "primary_category": "climate_environment",
+      "story_id": "cc7355ae-0f18-58c9-97ef-1db6f1bdb42a",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "climate_environment",
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Sudan",
-        "#GoldMine",
-        "#Kassala",
-        "#MiningAccident"
+        "#India",
+        "#Egypt",
+        "#DefenceMinister",
+        "#RajnathSingh"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2025/11/2013-04-28T120000Z_1173112254_GM1E94S0Z3701_RTRMADP_3_SUDAN-1763975900.jpg?resize=1920%2C1440",
+      "image_url": "https://th-i.thgim.com/public/incoming/y5awn3/article71842486.ece/alternates/LANDSCAPE_1200/20261221712L.jpg",
       "image_caption": null,
-      "published_at": "2026-12-21T17:32:06+00:00",
+      "published_at": "2026-12-21T16:10:44+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4994,
+      "importance_score": 1.7,
+      "rank_score": 0.2452,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-          "title": "Sudan gold mine collapse kills at least 30 people",
-          "snippet": "Sudan gold mine collapse kills at least 30 people"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/national/india-egypt-explore-joint-defence-production-and-supply-chain-integration/article71842230.ece",
+          "title": "India, Egypt explore joint defence production and supply chain integration",
+          "snippet": "India, Egypt explore joint defence production and supply chain integration"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সুদানের কাসালা রাজ্যে স্বর্ণখনি ধসে অন্তত ৩০ জনের মৃত্যু",
-        "title_en": "Sudan gold mine collapse kills dozens of people in Kassala state",
-        "summary_bn": "পূর্ব সুদানের কাসালা রাজ্যে একটি স্বর্ণখনি ধসে পড়ার ঘটনায় অন্তত ৩০ থেকে ৪৩ জন প্রাণ হারিয়েছেন বলে বিভিন্ন সংবাদ সংস্থা জানিয়েছে।",
-        "summary_en": "A gold mine shaft collapsed in eastern Sudan's Kassala state, with reports indicating that between 30 and 43 people have been killed.",
+        "title_bn": "ভারত ও মিশর প্রতিরক্ষা সহযোগিতা বাড়াতে সম্মত হয়েছে",
+        "title_en": "India and Egypt agreed to expand defence cooperation",
+        "summary_bn": "ভারত ও মিশর যৌথ উৎপাদন এবং সরবরাহ শৃঙ্খল সংহতকরণের ওপর জোর দিয়ে প্রতিরক্ষা শিল্প সহযোগিতা প্রসারিত করতে সম্মত হয়েছে।",
+        "summary_en": "India and Egypt agreed to expand defence industrial collaboration with a focus on joint production and integration of supply chains.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-21T17:32:06+00:00",
-        "lead_bn": "পূর্ব সুদানের কাসালা রাজ্যে একটি স্বর্ণখনি ধসে পড়ার ঘটনায় অন্তত ৩০ থেকে ৪৩ জন প্রাণ হারিয়েছেন বলে বিভিন্ন সংবাদ সংস্থা জানিয়েছে।",
-        "lead_en": "A gold mine shaft collapsed in eastern Sudan's Kassala state, with reports indicating that between 30 and 43 people have been killed.",
+        "published_at": "2026-12-21T16:10:44+00:00",
+        "lead_bn": "ভারত ও মিশর যৌথ উৎপাদন এবং সরবরাহ শৃঙ্খল সংহতকরণের ওপর জোর দিয়ে প্রতিরক্ষা শিল্প সহযোগিতা প্রসারিত করতে সম্মত হয়েছে।",
+        "lead_en": "India and Egypt agreed to expand defence industrial collaboration with a focus on joint production and integration of supply chains.",
         "bullets_bn": [
-          "সুদান মিনারেল রিসোর্সেস কোম্পানি জানিয়েছে, আল-কারকারা খনির ভেতরে একটি মই ভেঙে যাওয়ায় এই দুর্ঘটনা ঘটে।",
-          "রয়টার্স সরকারি কর্মকর্তাদের বরাতে ৩০ জনের বেশি এবং এএফপি অন্তত ৪৩ জনের মৃত্যুর খবর দিয়েছে।",
-          "খনি কর্তৃপক্ষ জানিয়েছে, আটকে পড়া সব শ্রমিককে উদ্ধার করা হয়েছে এবং ঘটনাটি তদন্তে একটি দল পাঠানো হয়েছে।"
+          "উভয় পক্ষ সাইবার সিকিউরিটি ও মিলিটারি মেডিসিনসহ নতুন ক্ষেত্রে সামরিক সম্পর্ক সম্প্রসারণের আলোচনা করেছে।",
+          "প্রতিরক্ষা মন্ত্রী রাজনাথ সিং মিশরের সঙ্গে ভারতের প্রতিরক্ষা উৎপাদন অভিজ্ঞতার ভাগ করে নেওয়ার কথা জানিয়েছেন।",
+          "দুই দেশের নৌবাহিনীর মধ্যে হাইড্রোগ্রাফি সংক্রান্ত ইমপ্লিমেন্টিং অ্যারেঞ্জমেন্ট বিনিময় হয়েছে।"
         ],
         "bullets_en": [
-          "The Sudanese Mineral Resources Company stated the incident at the Al-Karkara mine occurred after a ladder inside the shaft broke.",
-          "Reuters reported over 30 deaths citing government officials, while AFP reported that at least 43 people died in the collapse.",
-          "The mining company said all trapped miners have been rescued and a team has been dispatched to investigate the incident."
+          "Both sides discussed expanding military engagements into new domains including cybersecurity and military medicine.",
+          "Defence Minister Rajnath Singh expressed New Delhi's readiness to share its defence manufacturing experience with Egypt.",
+          "The two navies exchanged Implementing Arrangements on Hydrography to strengthen maritime cooperation."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সুদান আফ্রিকার অন্যতম বৃহৎ স্বর্ণ উৎপাদনকারী দেশ হলেও এখানকার খনি শিল্প অত্যন্ত ঝুঁকিপূর্ণ ও অনিয়ন্ত্রিত। অধিকাংশ স্বর্ণই কারিগরী পদ্ধতিতে আহরণ করা হয়, যা বিশ্বজুড়ে পারদ দূষণের অন্যতম বড় উৎস। তিন মাস আগে পশ্চিম কর্ডোফান রাজ্যে খনি ধসে অন্তত ৭০ জন নিহত হয়েছিলেন। ২০২৩ সালের এপ্রিলে গৃহযুদ্ধ শুরুর পর সুদানের অর্থনীতির অবনতি হওয়ায় স্বর্ণের বাণিজ্য দেশটির আয়ের একটি গুরুত্বপূর্ণ উৎস হয়ে দাঁড়িয়েছে।",
-        "details_en": "Sudan is one of Africa’s largest producers of gold, but its mining industry is poorly regulated and dangerous. Most gold is extracted through artisanal mining, which is a significant source of mercury pollution. This accident follows a similar collapse in West Kordofan state three months ago that killed at least 70 people. Sudan’s economy has worsened since a civil war began in April 2023, making the gold trade a vital source of income for the country.",
-        "hook_bn": "সুদানে স্বর্ণখনি ধসে অন্তত ৪৩ জনের মৃত্যু",
+        "details_bn": "দিল্লিতে ভারতের প্রতিরক্ষা মন্ত্রী রাজনাথ সিং এবং মিশরের প্রতিরক্ষা মন্ত্রী ও সামরিক উৎপাদন মন্ত্রী এবং সশস্ত্র বাহিনীর কমান্ডার-ইন-চিফ লেফটেন্যান্ট জেনারেল আশরাফ সালেম জাহেরের মধ্যে দ্বিপক্ষীয় বৈঠক অনুষ্ঠিত হয়। বৈঠকে উভয় মন্ত্রী দুই দেশের কৌশলগত অংশীদারত্ব আরও জোরদার করার উদ্যোগগুলো পর্যালোচনা করেন।",
+        "details_en": "India's Defence Minister Rajnath Singh and Egypt's Minister of Defence and Military Production and Commander-in-Chief of the Armed Forces Lieutenant General Ashraf Salem Zaher held bilateral talks in New Delhi, where the two ministers reviewed ongoing defence cooperation and strategic partnership.",
+        "hook_bn": "ভারত ও মিশরের নতুন প্রতিরক্ষা সহযোগিতা",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-21T18:03:15.710527+00:00"
+        "checked_at": "2026-12-21T19:02:04.890489+00:00"
       }
     }
   ]
