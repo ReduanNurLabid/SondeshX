@@ -1,376 +1,458 @@
 {
-  "updated_at": "2026-12-22T17:00:56.914253",
-  "total_stories": 5,
+  "updated_at": "2026-12-22T18:01:01.861157",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "f6a1dcf7-d8d4-565c-8f68-91b9c64f54ac",
+      "story_id": "00143592-5343-5fbd-a10a-7e6a50a43137",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business",
-        "governance_law"
+        "governance_law",
+        "tech_innovation"
       ],
       "region": "national",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#DhakaStockExchange",
+        "#CyberSecurity"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-04-30%2Fsm6kn3jt%2FNilphamariEpz.jpg?rect=0%2C96%2C5120%2C2688&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/10/05/stocks.jpg",
       "image_caption": null,
-      "published_at": "2026-12-22T16:24:38+00:00",
+      "published_at": "2026-12-22T15:45:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.0723,
+      "importance_score": 7.0,
+      "rank_score": 4.2803,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/industry/kj4lys677m",
-          "title": "ইপিজেডের শ্রমিকদের জন্য নতুন মজুরি বোর্ড গঠন",
-          "snippet": "ইপিজেডের শ্রমিকদের জন্য নতুন মজুরি বোর্ড গঠন"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/govt-forms-wage-board-for-epz-workers",
-          "title": "Govt forms wage board for EPZ workers",
-          "snippet": "Govt forms wage board for EPZ workers"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/stocks/stocks-rebound-after-cyber-related-banking-disruption-turnover-rises-18-1640441",
+          "title": "Stocks rebound after cyber-related banking disruption, turnover rises 18%",
+          "snippet": "Stocks rebound after cyber-related banking disruption, turnover rises 18%"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইপিজেডের শ্রমিকদের নতুন মজুরি নির্ধারণে ১১ সদস্যের বোর্ড গঠন",
-        "title_en": "Govt forms 11-member board to fix EPZ workers wages",
-        "summary_bn": "রপ্তানি প্রক্রিয়াকরণ অঞ্চলের শ্রমিকদের নতুন ন্যূনতম মজুরি নির্ধারণের জন্য সরকার ১১ সদস্যের একটি নিম্নতম মজুরি বোর্ড গঠন করেছে।",
-        "summary_en": "The government has formed an 11-member minimum wage board to determine new minimum wages for export processing zone workers.",
+        "title_bn": "সাইবার বাধার পর ডিএসইর সূচক ও লেনদেন বেড়েছে",
+        "title_en": "DSE index and turnover rise after cyber-related banking disruption",
+        "summary_bn": "সাইবার হামলার আশঙ্কায় ডিজিটাল ব্যাংকিং সেবায় নিষেধাজ্ঞার কারণে পতনের পর ঢাকা স্টক এক্সচেঞ্জের সূচক ও লেনদেন বেড়েছে।",
+        "summary_en": "Stocks rebounded on 22 December after restrictions on digital banking services disrupted fund transfers by investors.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business",
-          "governance_law"
+          "governance_law",
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T16:24:38+00:00",
-        "lead_bn": "রপ্তানি প্রক্রিয়াকরণ অঞ্চলের শ্রমিকদের নতুন ন্যূনতম মজুরি নির্ধারণের জন্য সরকার ১১ সদস্যের একটি নিম্নতম মজুরি বোর্ড গঠন করেছে।",
-        "lead_en": "The government has formed an 11-member minimum wage board to determine new minimum wages for export processing zone workers.",
+        "published_at": "2026-12-22T15:45:00+00:00",
+        "lead_bn": "সাইবার হামলার আশঙ্কায় ডিজিটাল ব্যাংকিং সেবায় নিষেধাজ্ঞার কারণে পতনের পর ঢাকা স্টক এক্সচেঞ্জের সূচক ও লেনদেন বেড়েছে।",
+        "lead_en": "Stocks rebounded on 22 December after restrictions on digital banking services disrupted fund transfers by investors.",
         "bullets_bn": [
-          "বেপজার নির্বাহী চেয়ারম্যান মেজর জেনারেল মোহাম্মদ মোয়াজ্জেম হোসেনকে এই মজুরি বোর্ডের চেয়ারম্যান করা হয়েছে।",
-          "বোর্ডে বিনিয়োগকারীদের প্রতিনিধি হিসেবে রয়েছেন শাহাদাত মোশাররফ খান ও শরীফ জহির।",
-          "শ্রমিক প্রতিনিধি হিসেবে বোর্ডে আছেন জাহাঙ্গীর আলম ও রেশমা বেগম।"
+          "ডিএসইর প্রধান সূচক ডিএসইএক্স পয়েন্ট বেড়ে ৫,৬১৯.২৪ পয়েন্টে দাঁড়িয়েছে।",
+          "বাজারের লেনদেন ১৮.৩৫ শতাংশ বেড়ে ৯১১ কোটি টাকায় উন্নীত হয়েছে।",
+          "প্রধানমন্ত্রী আইসিটি উপদেষ্টা জানিয়েছেন, সাম্প্রতিক সাইবার হামলায় বিদেশে কোনো অর্থ স্থানান্তর হয়নি।"
         ],
         "bullets_en": [
-          "BEPZA Executive Chairman Major General Mohammad Moazzem Hossain has been appointed as the chairman of the wage board.",
-          "Shahadat Mosharraf Khan and Sharif Zahir are included in the board as investor representatives.",
-          "Jahangir Alam and Reshma Begum serve as the worker representatives on the board."
+          "The benchmark DSEX index gained 27.89 points to close at 5,619.24.",
+          "Market turnover increased 18.35% to Tk911 crore from Tk770 crore in the previous session.",
+          "The Prime Minister's ICT adviser stated that no money was transferred abroad in recent cyberattacks."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বর্তমানে ইপিজেডের শ্রমিকদের ন্যূনতম মাসিক মজুরি ১২ হাজার ৮০০ টাকা। সম্প্রতি ইপিজেডের বাইরের তৈরি পোশাকশিল্পের শ্রমিকদের ন্যূনতম মাসিক মজুরি ১৭ হাজার টাকা নির্ধারণ করার পরিপ্রেক্ষিতে ইপিজেডের শ্রমিকদের জন্য এই নতুন মজুরি কাঠামো নির্ধারণের উদ্যোগ নেওয়া হয়েছে।",
-        "details_en": "Currently, the minimum monthly wage for EPZ workers is 12,800 Taka. This initiative to set a new wage structure for EPZ workers comes after the minimum monthly wage for garment workers outside EPZs was recently set at 17,000 Taka.",
-        "hook_bn": "ইপিজেড শ্রমিকদের নতুন মজুরি বোর্ড গঠন",
-        "kicker_bn": null,
+        "details_bn": "এর আগের সেশনে অনলাইন ব্যাংকিং সেবার মাধ্যমে বেনিফিশিয়ারি ওনার্স বা বিও অ্যাকাউন্টে তহবিল স্থানান্তরে সমস্যার কারণে সূচক কমেছিল। মিডওয়ে সিকিউরিটিজের ব্যবস্থাপনা পরিচালক আশিকুর রহমান জানিয়েছেন, ব্রোকারেজের প্রায় ৯০ শতাংশ ক্লায়েন্ট অনলাইন স্থানান্তরের মাধ্যমে তাদের বিও অ্যাকাউন্টে জমা করতে পারেননি। পরবর্তীতে ইবিএল সিকিউরিটিজের বিশ্লেষণে বলা হয়েছে, সম্ভাব্য নিয়ন্ত্রক সিদ্ধান্ত নিয়ে নতুন আশাবাদ এবং কিছু ব্যাংকে ডিজিটাল ব্যাংকিং লেনদেন পুনরায় চালুর ফলে বাজার পুনরুদ্ধার হয়েছে।",
+        "details_en": "The previous session's decline was triggered by difficulties faced by investors in transferring funds to their beneficiary owners' accounts through online banking services. Ashikur Rahman of Midway Securities stated that around 90% of clients were unable to deposit funds through online transfers. EBL Securities later noted that renewed optimism over potential regulatory decisions and the resumption of digital banking transactions at some banks supported the recovery.",
+        "hook_bn": "সাইবার হামলার পর ডিএসইর লেনদেন বেড়েছে",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
-        "question_bn": "ইপিজেডের শ্রমিকদের জন্য নতুন মজুরি কাঠামো কেমন হওয়া উচিত বলে আপনি মনে করেন?"
+        "question_bn": "ডিজিটাল ব্যাংকিং সেবায় এই বিঘ্ন কি আপনার বিনিয়োগের সিদ্ধান্তেও প্রভাব ফেলেছিল?"
       },
       "desk_importance": 7.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T17:02:32.919132+00:00"
+        "checked_at": "2026-12-22T18:06:50.393877+00:00"
       }
     },
     {
-      "story_id": "65be7dee-0f67-5a74-bbfd-51ab6082cee8",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#ChittagongUniversity",
-        "#DependentQuota",
-        "#StudentProtest"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/09/01/whatsapp_image_2025-09-01_at_12.56.45.jpeg",
-      "image_caption": null,
-      "published_at": "2026-12-22T16:10:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.0014,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/cu-drops-dependent-quota-year-students-hunger-strike-seek-abolition-1640486",
-          "title": "CU drops dependent quota for this year; students on hunger strike seek abolition",
-          "snippet": "CU drops dependent quota for this year; students on hunger strike seek abolition"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/a7nr62uy0p",
-          "title": "অবশেষে ভর্তিতে পোষ্য কোটা বাতিলের ঘোষণা, সিন্ডিকেটের সিদ্ধান্ত চান অনশনরত শিক্ষার্থীরা",
-          "snippet": "অবশেষে ভর্তিতে পোষ্য কোটা বাতিলের ঘোষণা, সিন্ডিকেটের সিদ্ধান্ত চান অনশনরত শিক্ষার্থীরা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চট্টগ্রাম বিশ্ববিদ্যালয় ২০২৬-২৭ সেশনের ভর্তিতে পোষ্য কোটা বাতিল করেছে",
-        "title_en": "Chittagong University cancels dependent quota for 2026-27 admission tests",
-        "summary_bn": "চট্টগ্রাম বিশ্ববিদ্যালয় ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি পরীক্ষায় পোষ্য কোটা বাতিল করলেও অনশনরত তিন শিক্ষার্থী স্থায়ীভাবে তা বাতিলের দাবিতে অনশন চালিয়ে যাচ্ছেন।",
-        "summary_en": "Chittagong University has cancelled the dependent quota for its 2026-27 undergraduate admission tests, but three protesting students continue their hunger strike.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-22T16:10:00+00:00",
-        "lead_bn": "চট্টগ্রাম বিশ্ববিদ্যালয় ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি পরীক্ষায় পোষ্য কোটা বাতিল করলেও অনশনরত তিন শিক্ষার্থী স্থায়ীভাবে তা বাতিলের দাবিতে অনশন চালিয়ে যাচ্ছেন।",
-        "lead_en": "Chittagong University has cancelled the dependent quota for its 2026-27 undergraduate admission tests, but three protesting students continue their hunger strike.",
-        "bullets_bn": [
-          "উপাচার্য অধ্যাপক মোহাম্মদ আল-ফরকান ২২ ডিসেম্বর সন্ধ্যা সাড়ে সাতটায় সেনেট রুমে আয়োজিত সংবাদ সম্মেলনে এই বাতিলের ঘোষণা দেন।",
-          "তিন শিক্ষার্থী প্রশাসনিক ভবনের সামনে অন্তত রাত নয়টা পর্যন্ত অনশন চালিয়ে যান, যা তখন ৫৩ ঘণ্টার বেশি সময় ধরে চলছিল।",
-          "প্রথমে ছাত্রদল, ছাত্রশিবির ও ছাত্রশক্তি প্রশাসনের কাছে কোটা শূন্যে নামানোর দাবি জানিয়ে বৈঠক থেকে ওয়াকআউট করে।"
-        ],
-        "bullets_en": [
-          "Vice-Chancellor Professor Mohammad Al-Forkan announced the cancellation at a press conference in the Senate Room on 22 December.",
-          "The three students continued their hunger strike in front of the administrative building until at least 9pm, lasting over 53 hours.",
-          "Earlier, Chhatra Dal, Chhatra Shibir and Chhatra Shakti demanded the quota be reduced to zero and walked out of a meeting."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আন্দোলনরত শিক্ষার্থীরা হলেন ইতিহাস বিভাগের এমফিল গবেষক ও বিপ্লব ছাত্র ঐক্যের বিশ্ববিদ্যালয় শাখার আহ্বায়ক তাহসান হাবিব, চারুকলা ইনস্টিটিউটের তৃতীয় বর্ষের শিক্ষার্থী ও সংগঠনের যুগ্ম সদস্য সচিব শাহরিয়ার হাসান এবং ইসলামিক ইতিহাস ও সংস্কৃতি বিভাগের তৃতীয় বর্ষের শিক্ষার্থী মানিক প্রামাণিক।",
-        "details_en": "The protesting students are Tahsan Habib, convener of Biplabi Chhatra Oikya's university unit and an MPhil student in history; Shahriar Hasan, joint member secretary and a fine arts student; and Manik Pramanik, an islamic history and culture student.",
-        "hook_bn": "চবিতে পোষ্য কোটা বাতিল, অনশন চলছে",
-        "kicker_bn": "কোটা আন্দোলন",
-        "share_value": false,
-        "question_bn": "বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় কোটা ব্যবস্থা নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 9.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-22T17:02:32.919132+00:00"
-      }
-    },
-    {
-      "story_id": "e19b06de-ae22-5daf-a8e6-4a3c738f6e0d",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1758002466985-374dd65d2e76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFzc2VuZ2VyJTIwYnVzJTIwY2F0Y2hlcyUyMGZpcmUlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTc5NTg5MTh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-22T16:45:59+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8478,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1192964",
-          "title": "মিরপুরে যাত্রীবাহী বাসে আগুন",
-          "snippet": "মিরপুরে যাত্রীবাহী বাসে আগুন"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/507288",
-          "title": "মিরপুরে যাত্রীবাহী বাসে আগুন",
-          "snippet": "মিরপুরে যাত্রীবাহী বাসে আগুন"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মিরপুরে যাত্রীবাহী বাসে আগুন",
-        "title_en": "Passenger bus catches fire in Mirpur",
-        "summary_bn": "রাজধানীর মিরপুর ১০ নম্বর এলাকায় রাজধানী সুপার সার্ভিস নামের একটি যাত্রীবাহী বাসে আগুনের ঘটনা ঘটেছে।",
-        "summary_en": "A passenger bus named Rajdhani Super Service has caught fire in the Mirpur 10 area of the capital.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-22T16:45:59+00:00",
-        "lead_bn": "রাজধানীর মিরপুর ১০ নম্বর এলাকায় রাজধানী সুপার সার্ভিস নামের একটি যাত্রীবাহী বাসে আগুনের ঘটনা ঘটেছে।",
-        "lead_en": "A passenger bus named Rajdhani Super Service has caught fire in the Mirpur 10 area of the capital.",
-        "bullets_bn": [
-          "আগুন লাগার ঘটনায় যাত্রীবাহী বাসটি ক্ষতিগ্রস্ত হয়েছে।",
-          "ঘটনাটি ঘটেছে মিরপুর ১০ নম্বর এলাকায়।",
-          "আগুন লাগা বাসটির নাম রাজধানী সুপার সার্ভিস।"
-        ],
-        "bullets_en": [
-          "The passenger bus was damaged in the fire incident.",
-          "The incident took place in the Mirpur 10 area.",
-          "The bus that caught fire is named Rajdhani Super Service."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "মিরপুরে যাত্রীবাহী বাসে আগুন",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-22T17:02:32.919132+00:00"
-      }
-    },
-    {
-      "story_id": "fb24b9f5-131b-5ed9-9f76-88e8fa07c3a3",
+      "story_id": "2eb53a6a-2490-5fbe-82eb-c3511ea37ecb",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#ChattogramCentralJail",
-        "#AwamiLeague",
-        "#MansurRashidChowdhury"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/21/dead_2.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-22T16:05:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.699,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/al-leader-dies-after-falling-ill-chattogram-central-jail-1640476",
-          "title": "AL leader dies after falling ill at Chattogram central jail",
-          "snippet": "AL leader dies after falling ill at Chattogram central jail"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/politics/post-1236624/",
-          "title": "কারাগারে অসুস্থ হয়ে কার্যক্রম নিষিদ্ধ আ.লীগ নেতার মৃত্যু",
-          "snippet": "কারাগারে অসুস্থ হয়ে কার্যক্রম নিষিদ্ধ আ.লীগ নেতার মৃত্যু"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চট্টগ্রাম কারাগারে অসুস্থ হয়ে আওয়ামী লীগ নেতার মৃত্যু",
-        "title_en": "Awami League leader dies in Chattogram jail",
-        "summary_bn": "চট্টগ্রাম কেন্দ্রীয় কারাগারে অসুস্থ হয়ে পড়ার পর হাসপাতালে চিকিৎসাধীন অবস্থায় মনসুর রশীদ চৌধুরী নামের এক আওয়ামী লীগ নেতা মারা গেছেন।",
-        "summary_en": "Awami League leader Mansur Rashid Chowdhury died at a hospital after falling ill inside Chattogram Central Jail.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-22T16:05:00+00:00",
-        "lead_bn": "চট্টগ্রাম কেন্দ্রীয় কারাগারে অসুস্থ হয়ে পড়ার পর হাসপাতালে চিকিৎসাধীন অবস্থায় মনসুর রশীদ চৌধুরী নামের এক আওয়ামী লীগ নেতা মারা গেছেন।",
-        "lead_en": "Awami League leader Mansur Rashid Chowdhury died at a hospital after falling ill inside Chattogram Central Jail.",
-        "bullets_bn": [
-          "দুপুরে কারাগারের ভেতরে অসুস্থ হয়ে মাটিতে পড়ে যান মনসুর রশীদ চৌধুরী।",
-          "তাকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে নেওয়া হলে চিকিৎসক মৃত ঘোষণা করেন।",
-          "মৃত্যুর পর একটি সুরতহাল প্রতিবেদন তৈরি করা হয়েছে বলে জানিয়েছেন জ্যেষ্ঠ জেল সুপার মো. ইকবাল হোসেন।"
-        ],
-        "bullets_en": [
-          "Mansur Rashid Chowdhury collapsed on the jail premises around noon.",
-          "He was rushed to Chattogram Medical College Hospital where doctors declared him dead.",
-          "Senior Jail Superintendent Md Iqbal Hossain said an inquest report was prepared following his death."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "চকবাজার থানায় দায়ের করা একটি মামলায় গ্রেফতার হয়ে গত ২১ নভেম্বর চট্টগ্রাম কেন্দ্রীয় কারাগারে যান মনসুর রশীদ চৌধুরী। তিনি রাউজান উপজেলার ৭ নম্বর রাউজান সদর ইউনিয়ন ইউনিটের সহকারী দফতর সম্পাদক ছিলেন।",
-        "details_en": "Mansur Rashid Chowdhury was taken to Chattogram Central Jail on 21 November after being arrested in a case filed with Chawkbazar Police Station. He was the assistant office secretary of the Awami League's No. 7 Raozan Sadar Union unit in Raozan upazila.",
-        "hook_bn": "চট্টগ্রাম কারাগারে আওয়ামী লীগ নেতার মৃত্যু",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-22T17:02:32.919132+00:00"
-      }
-    },
-    {
-      "story_id": "bdcbeafc-6815-5610-9f70-e89c28c987c7",
-      "primary_category": "economy_business",
-      "interest_categories": [
         "economy_business",
         "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshBank",
-        "#MerchantBanks",
-        "#ForeignInvestors",
-        "#StockMarket"
+        "#SabrinaAmin",
+        "#NationalBoardOfRevenue",
+        "#InternalResourcesDivision",
+        "#GovernmentServiceAct"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/03/22/tax-money-budget-tbs.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/22/sabrina-amin.jpg",
       "image_caption": null,
-      "published_at": "2026-12-22T15:35:00+00:00",
+      "published_at": "2026-12-22T15:05:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3119,
+      "importance_score": 7.0,
+      "rank_score": 4.1186,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/stocks/merchant-banks-can-now-handle-foreign-investors-share-accounts-1640436",
-          "title": "Merchant banks can now handle foreign investors' share accounts",
-          "snippet": "Merchant banks can now handle foreign investors' share accounts"
+          "url": "https://www.tbsnews.net/bangladesh/govt-suspends-nbr-deputy-commissioner-over-alleged-foreign-intelligence-links-1640391",
+          "title": "Govt suspends NBR deputy commissioner over alleged foreign intelligence links",
+          "snippet": "Govt suspends NBR deputy commissioner over alleged foreign intelligence links"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মার্চেন্ট ব্যাংকগুলো এখন বৈদেশিক বিনিয়োগকারীদের শেয়ার হিসাব পরিচালনা করতে পারবে।",
-        "title_en": "Merchant banks can now handle foreign investors share accounts.",
-        "summary_bn": "স্থানীয় মার্চেন্ট ব্যাংকগুলো বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশনের লাইসেন্স নিয়ে নিতে অ্যাকাউন্টের মাধ্যমে বিদেশি বিনিয়োগকারীদের শেয়ারবাজার লেনদেন পরিচালনা করতে পারবে।",
-        "summary_en": "Local merchant banks licensed by the BSEC can now handle share market transactions for foreign investors through Nitas.",
+        "title_bn": "এনবিআরের উপপরিচালক সাবরিনা আমিনকে সাময়িক বরখাস্ত করেছে সরকার",
+        "title_en": "Govt suspends NBR deputy commissioner Sabrina Amin over alleged foreign intelligence links",
+        "summary_bn": "সামাজিক যোগাযোগমাধ্যমে বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগ ওঠায় জাতীয় রাজস্ব বোর্ডের ঢাকা উত্তরের কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেটের উপপরিচালক সাবরিনা আমিনকে সাময়িক বরখাস্ত করা হয়েছে।",
+        "summary_en": "The government temporarily suspended Sabrina Amin, deputy commissioner of the Customs, Excise and VAT Commissionerate, Dhaka (North), amid allegations of foreign intelligence links.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "governance_law",
           "economy_business",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T15:35:00+00:00",
-        "lead_bn": "স্থানীয় মার্চেন্ট ব্যাংকগুলো বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশনের লাইসেন্স নিয়ে নিতে অ্যাকাউন্টের মাধ্যমে বিদেশি বিনিয়োগকারীদের শেয়ারবাজার লেনদেন পরিচালনা করতে পারবে।",
-        "lead_en": "Local merchant banks licensed by the BSEC can now handle share market transactions for foreign investors through Nitas.",
+        "published_at": "2026-12-22T15:05:00+00:00",
+        "lead_bn": "সামাজিক যোগাযোগমাধ্যমে বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগ ওঠায় জাতীয় রাজস্ব বোর্ডের ঢাকা উত্তরের কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেটের উপপরিচালক সাবরিনা আমিনকে সাময়িক বরখাস্ত করা হয়েছে।",
+        "lead_en": "The government temporarily suspended Sabrina Amin, deputy commissioner of the Customs, Excise and VAT Commissionerate, Dhaka (North), amid allegations of foreign intelligence links.",
         "bullets_bn": [
-          "বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রা বিনিয়োগ বিভাগ ২২ ডিসেম্বর এই সিদ্ধান্ত জানায় এবং নতুন নিয়ম অবিলম্বে কার্যকর হয়।",
-          "বিদেশি বিনিয়োগকারীরা স্থানীয় মার্চেন্ট ব্যাংককে আনুষ্ঠানিকভাবে নিয়োগ দিলেই ব্যাংকগুলো এই লেনদেন করতে পারবে।",
-          "আইডিএলসি ইনভেস্টমেন্টস লিমিটেডের ব্যবস্থাপনা পরিচালক মেসবাহ উদ্দিন আহমেদ বলেন এটি তাদের জন্য নতুন ব্যবসার সুযোগ তৈরি করবে।"
+          "অর্থ মন্ত্রণালয়ের অভ্যন্তরীণ সম্পদ বিভাগ গত ২১ ডিসেম্বর সরকারের সরকারি চাকরি আইন, ২০১৮ এর ধারা ৩৯(১) অনুযায়ী এই বরখাস্তের প্রজ্ঞাপন জারি করে।",
+          "অভ্যন্তরীণ সম্পদ বিভাগের সচিব ও রাষ্ট্রপতির পক্ষে আহ্‌সান হাবীব বরখাস্তের এই প্রজ্ঞাপনে স্বাক্ষর করেন।",
+          "বরখাস্তের এই আদেশ অবিলম্বে কার্যকর হয়েছে এবং তিনি বিদ্যমান বিধি অনুযায়ী খোরাকি ভাতা পাবেন।"
         ],
         "bullets_en": [
-          "Bangladesh Bank announced the decision on 22 December and the new rule takes effect immediately.",
-          "Banks can carry out transactions through merchant banks when foreign investors officially appoint them.",
-          "Mesbah Uddin Ahmed of IDLC Investments Limited said this will open up a new business opportunity."
+          "The Internal Resources Division of the Ministry of Finance issued the suspension notification on 21 December under Section 39(1) of the Government Service Act, 2018.",
+          "Ahsan Habib, secretary of the Internal Resources Division, signed the notification on behalf of the president.",
+          "The suspension took effect immediately and she will be entitled to a subsistence allowance in accordance with existing rules."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নিতা হলো একটি বিশেষ টাকা অ্যাকাউন্ট যা প্রবাসী বাংলাদেশি ও বিদেশি বিনিয়োগকারীরা বাংলাদেশের শেয়ারবাজারে শেয়ার কেনাবেচার জন্য ব্যবহার করেন। এতদিন কেবল নিবন্ধিত স্টকব্রোকাররাই তাদের পক্ষে এই লেনদেন পরিচালনা করতে পারতেন। এই নির্দেশিকাটি গত ১২ নভেম্বর ২০২৬ তারিখে বাংলাদেশ ব্যাংক কর্তৃক জারি করা নিতা লেনদেনের নিয়মের ওপর ভিত্তি করে তৈরি হয়েছে।",
-        "details_en": "A Nita is a special taka account used by non-resident Bangladeshis and foreign investors to buy and sell shares in Bangladesh. Until now, only registered stockbrokers could handle these transactions. The directive builds on an earlier Bangladesh Bank circular issued on 12 November 2026.",
-        "hook_bn": "মার্চেন্ট ব্যাংকগুলো এখন বিদেশি বিনিয়োগকারীদের তহবিল পরিচালনা করতে পারবে",
-        "kicker_bn": "নতুন নিয়ম",
-        "share_value": true,
-        "question_bn": "বিদেশি বিনিয়োগকারীদের জন্য মার্চেন্ট ব্যাংকগুলোর শেয়ার হিসাব পরিচালনার সুযোগ দেশের পুঁজিবাজারে কেমন প্রভাব ফেলবে বলে আপনার মনে হয়?"
+        "details_bn": "গত দুই দিন ধরে সামাজিক যোগাযোগমাধ্যমে সাবরিনা আমিনকে একটি প্রতিবেশী দেশের গোয়েন্দা সংস্থার স্থানীয় এজেন্ট হিসেবে দাবি করে বিভিন্ন অভিযোগ ও তার বিপুল সম্পত্তির তথ্য ছড়িয়ে পড়ে। বিভিন্ন গণমাধ্যমে এই অভিযোগ প্রকাশিত হওয়ার পর অভ্যন্তরীণ সম্পদ বিভাগের এক কর্মকর্তার ভাষ্য অনুযায়ী এই সিদ্ধান্ত নেওয়া হয়। তবে এই বিষয়ে বক্তব্য নেওয়ার জন্য ফোন করা হলেও তার মোবাইল ফোন বন্ধ থাকায় যোগাযোগ করা সম্ভব হয়নি।",
+        "details_en": "Claims surfaced online over two days alleging Amin was a local agent of a neighbouring country's intelligence agency alongside reports of substantial assets. An internal resources division official said the decision followed allegations published in various media outlets. Attempts to contact Sabrina by phone were unsuccessful as her phone was switched off.",
+        "hook_bn": "এনবিআর কর্মকর্তা সাবরিনা আমিন সাময়িক বরখাস্ত",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T18:06:50.393877+00:00"
+      }
+    },
+    {
+      "story_id": "35b171e6-f942-5e16-96ce-1a58acc2b436",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2023-12%2F12416d16-110a-42d8-a0b7-8dcffe45edb6%2Fprothomalo_hiv_aids.webp?rect=0%2C12%2C640%2C336&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-22T17:06:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4007,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/c5l9olgzje",
+          "title": "দেশে প্রায় ২০ হাজার মানুষ এইচআইভি আক্রান্ত, অর্ধেকই চিকিৎসার বাইরে: তথ্য উপদেষ্টা",
+          "snippet": "দেশে প্রায় ২০ হাজার মানুষ এইচআইভি আক্রান্ত, অর্ধেকই চিকিৎসার বাইরে: তথ্য উপদেষ্টা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশে এইচআইভি আক্রান্ত প্রায় ২০ হাজার মানুষ, অর্ধেকই চিকিৎসার বাইরে",
+        "title_en": "Nearly twenty thousand people have HIV in Bangladesh, half untreated",
+        "summary_bn": "বাংলাদেশে আনুমানিক ১৯ হাজার ৮৪৩ জন এইচআইভিতে আক্রান্ত এবং তাঁদের মধ্যে প্রায় অর্ধেক মানুষ এখনো চিকিৎসার আওতার বাইরে রয়েছেন।",
+        "summary_en": "An estimated 19,843 people have HIV in Bangladesh and nearly half of them are still outside treatment.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T17:06:17+00:00",
+        "lead_bn": "বাংলাদেশে আনুমানিক ১৯ হাজার ৮৪৩ জন এইচআইভিতে আক্রান্ত এবং তাঁদের মধ্যে প্রায় অর্ধেক মানুষ এখনো চিকিৎসার আওতার বাইরে রয়েছেন।",
+        "lead_en": "An estimated 19,843 people have HIV in Bangladesh and nearly half of them are still outside treatment.",
+        "bullets_bn": [
+          "তথ্য উপদেষ্টা জাহেদ উর রহমান জানান যে প্রায় ১০ হাজার মানুষ সরকারিভাবে বিনা মূল্যে এআরটি পাচ্ছেন।",
+          "স্বাস্থ্য প্রতিমন্ত্রী এম এ মুহিতের দেওয়া তথ্যে জানানো হয় যে চলতি বছর এইডস-সম্পর্কিত জটিলতায় ২৮৫ জনের মৃত্যু হয়েছে।",
+          "চলতি বছর শনাক্ত হওয়া এইচআইভি আক্রান্ত ব্যক্তিদের প্রায় ১৭ শতাংশ ছিলেন শিক্ষার্থী।"
+        ],
+        "bullets_en": [
+          "Information Adviser Zahed Ur Rahman stated that about 10,000 people are receiving free ART from the government.",
+          "Health State Minister M A Muhit provided information that 285 people died from AIDS-related complications this year.",
+          "About 17 percent of HIV-positive individuals identified this year were students."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্বাস্থ্য প্রতিমন্ত্রীর দেওয়া তথ্যের বরাতে জানানো হয়, চলতি বছর শনাক্ত হওয়া ব্যক্তিদের প্রায় এক-চতুর্থাংশের বয়স ২০ থেকে ২৪ বছরের মধ্যে। আধুনিক চিকিৎসার মাধ্যমে এইডস-সম্পর্কিত জটিলতায় হওয়া মৃত্যুগুলো প্রতিরোধ করা সম্ভব ছিল। এছাড়া প্রাথমিক স্বাস্থ্যসেবায় কর্মরত তিনটি ভিন্ন শ্রেণির কর্মীকে একীভূত করা এবং এক লাখ নতুন স্বাস্থ্যকর্মী নিয়োগ দেওয়ার পরিকল্পনার কথা জানানো হয়েছে, যাঁরা এইচআইভি নিয়ন্ত্রণে কাজ করবেন।",
+        "details_en": "Based on information provided by the state minister for health, nearly a quarter of individuals identified this year were between 20 and 24 years old. Deaths from AIDS-related complications could have been prevented through modern treatment. Additionally, plans were announced to integrate three different classes of primary healthcare workers and recruit one hundred thousand new health workers who will also work on HIV control.",
+        "hook_bn": "এইচআইভি আক্রান্ত প্রায় ২০ হাজার, অর্ধেকই চিকিৎসার বাইরে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T18:06:50.393877+00:00"
+      }
+    },
+    {
+      "story_id": "ed253f02-0aef-5a5b-b6d2-cc6202d6f00a",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "tech_innovation",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#ElonMusk",
+        "#SpaceX",
+        "#DonaldTrump",
+        "#TrumpAccounts"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Elon-Musk.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-22T18:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 3.0092,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/global-economy/news/musk-begins-giving-spacex-shares-millions-children-4367271",
+          "title": "Musk begins giving SpaceX shares to millions of children",
+          "snippet": "Musk begins giving SpaceX shares to millions of children"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এলন মাস্ক আমেরিকান শিশুদের বিনিয়োগ হিসাবে স্পেসএক্স শেয়ার দেওয়া শুরু করেছেন।",
+        "title_en": "Elon Musk begins depositing SpaceX shares into American children investment accounts.",
+        "summary_bn": "এলন মাস্ক এবং তার প্রতিষ্ঠান স্পেসএক্স আমেরিকান শিশুদের বিনিয়োগ অ্যাকাউন্টে প্রায় দুইশ আশির কোটি ডলার মূল্যের শেয়ার জমা দেওয়া শুরু করেছে।",
+        "summary_en": "Elon Musk and his company SpaceX began depositing shares worth roughly $2.8 billion into the investment accounts of American children.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T18:00:00+00:00",
+        "lead_bn": "এলন মাস্ক এবং তার প্রতিষ্ঠান স্পেসএক্স আমেরিকান শিশুদের বিনিয়োগ অ্যাকাউন্টে প্রায় দুইশ আশির কোটি ডলার মূল্যের শেয়ার জমা দেওয়া শুরু করেছে।",
+        "lead_en": "Elon Musk and his company SpaceX began depositing shares worth roughly $2.8 billion into the investment accounts of American children.",
+        "bullets_bn": [
+          "স্পেসএক্স ট্রাম্প অ্যাকাউন্টে এক শেয়ার এবং মাস্ক ব্যক্তিগতভাবে একটি শেয়ার মিলিয়ে দুটি শেয়ারের মোট মূল্য ছিল প্রায় তিনশ চার ডলার।",
+          "ট্রেজারি সেক্রেটারি স্কট বেসেন্ট এবং সিনেটর টেড ক্রুজ ফ্লোরিডার মার-এ-লাগো রিসোর্টে একটি গোলটেবিল বৈঠকে যোগ দেন।",
+          "মাস্ক এক্স প্ল্যাটফর্মে বাবা-মায়েদের শেয়ার প্রাপ্তিতে কোনো সমস্যা হলে তা রিপোর্ট করার জন্য অনুরোধ জানিয়েছেন।"
+        ],
+        "bullets_en": [
+          "The two shares from SpaceX and Musk combined had a value of about $304 in midday trading.",
+          "Treasury Secretary Scott Bessent and Senator Ted Cruz joined a roundtable at the Mar-a-Lago resort in Florida.",
+          "Musk urged parents on X to report any problems receiving the shares and promised to address them right away."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ট্যাক্স এবং স্পেন্ডিং আইনের অধীনে তৈরি ট্রাম্প অ্যাকাউন্টগুলিতে আমেরিকান শিশুদের সম্পদ গড়ে তুলতে সাহায্য করার কথা। এই প্রোগ্রাম চালুর প্রায় ছয় মাস পর হোয়াইট হাউসের তথ্য অনুযায়ী অধিকাংশ অ্যাকাউন্ট এখনও দাবি করা হয়নি। আইএসআর সিইও ফ্রাঙ্ক বিসিগন্যানো জানান যে এ পর্যন্ত অ্যাকাউন্টগুলিতে তেরো বিলিয়ন ডলারের বেশি জমা হয়েছে।",
+        "details_en": "The tax-advantaged accounts are designed to help American children under 18 build wealth through stock market investments. Nearly six months after the program launch, most of the more than 70 million accounts remain unclaimed, according to White House figures. IRS CEO Frank Bisignano said more than $13 billion had been deposited into the accounts to date.",
+        "hook_bn": "আমেরিকান শিশুদের অ্যাকাউন্টে স্পেসএক্স শেয়ার জমা",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T18:06:50.393877+00:00"
+      }
+    },
+    {
+      "story_id": "6dfda49c-3483-5d6d-8927-98ca544af7d0",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness",
+        "governance_law",
+        "society_education",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#DiegoMaradona",
+        "#Argentina",
+        "#LeopoldoLuque"
+      ],
+      "image_url": "https://static.dw.com/image/78656561_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-22T16:46:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3159,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+          "title": "Maradona death trial: Doctor sentenced to 10 years prison",
+          "snippet": "Maradona death trial: Doctor sentenced to 10 years prison"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
+          "title": "Maradona doctors convicted of criminal responsibility for his death",
+          "snippet": "Maradona doctors convicted of criminal responsibility for his death"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+          "title": "Maradona doctors given prison terms of up to 10 years over his death",
+          "snippet": "Maradona doctors given prison terms of up to 10 years over his death"
+        },
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "snippet": "Six members of Maradona's medical team guilty of contributing to his death"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ম্যারাডোনার মৃত্যুর ঘটনায় চিকিৎসকদের কারাদণ্ড দিয়েছে আদালত।",
+        "title_en": "Court sentences Maradona medical team over his death.",
+        "summary_bn": "আর্জেন্টিনার একটি আদালত দিয়েগো ম্যারাডোনার মৃত্যুর ঘটনায় তার চিকিৎসা দলের সদস্যদের কারাদণ্ড দিয়েছে।",
+        "summary_en": "An Argentine court convicted and sentenced members of Diego Maradona's medical team for his 2020 death.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "governance_law",
+          "society_education",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T16:46:00+00:00",
+        "lead_bn": "আর্জেন্টিনার একটি আদালত দিয়েগো ম্যারাডোনার মৃত্যুর ঘটনায় তার চিকিৎসা দলের সদস্যদের কারাদণ্ড দিয়েছে।",
+        "lead_en": "An Argentine court convicted and sentenced members of Diego Maradona's medical team for his 2020 death.",
+        "bullets_bn": [
+          "ব্যক্তিগত চিকিৎসক লিওপোলদো লুকেকে সর্বোচ্চ ১০ বছরের কারাদণ্ড ও ১০ বছরের জন্য পেশাগত নিষেধাজ্ঞা দেওয়া হয়েছে।",
+          "চিকিৎসকদের বিরুদ্ধে নরহত্যার অভিযোগ এনেছিলেন প্রসিকিউটররা।",
+          "ম্যারাডোনার চিকিৎসা দলের আইনজীবীরা জানিয়েছেন যে তারা এই রায়ের বিরুদ্ধে আপিল করবেন।"
+        ],
+        "bullets_en": [
+          "Personal physician Leopoldo Luque received the stiffest sentence of 10 years and a 10-year practice ban.",
+          "Prosecutors had alleged they acted or failed to act despite knowing actions could lead to death.",
+          "Lawyers for the late football star's medical team said they would appeal the sentences."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "২০২০ সালের ২৫ নভেম্বর মস্তিষ্কে রক্ত জমাট বাঁধার অস্ত্রোপচারের পর বাড়ি ফিরে হৃদরোগে আক্রান্ত হয়ে মারা যান ৬০ বছর বয়সী দিয়েগো ম্যারাডোনা। ব্যক্তিগত চিকিৎসক লিওপোলদো লুকে, মনোরোগ বিশেষজ্ঞ অগাস্টিনা কোসাচোভ এবং চিকিৎসা সেবাদাতা প্রতিষ্ঠানের সমন্বয়ক ন্যান্সি ফোরলিনিসহ ছয় সদস্যকে এই ঘটনায় দোষী সাব্যস্ত করা হয়। প্রসিকিউটর প্যাট্রিসিও ফেরারি বলেন, তারকা ফুটবলারকে অত্যন্ত অপ্রতুল ও বেপরোয়া চিকিৎসা ব্যবস্থায় বাড়িতে রাখা হয়েছিল।",
+        "details_en": "Diego Maradona died at the age of 60 on November 25, 2020, from a heart attack and pulmonary edema while recovering at home after surgery to remove a blood clot from his brain. Personal physician Leopoldo Luque, psychiatrist Agustina Cosachov, and medical provider coordinator Nancy Forlini were among those convicted. Prosecutor Patricio Ferrari said the star was left to recuperate in the most inadequate and reckless arrangement for medical care ever.",
+        "hook_bn": "ম্যারাডোনার মৃত্যুর ঘটনায় চিকিৎসকদের কারাদণ্ড",
+        "kicker_bn": "রায় ঘোষণা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 5,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T18:06:50.393877+00:00"
+      }
+    },
+    {
+      "story_id": "402f42a5-963d-5c90-9eaa-ddd9f4e774b1",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Russia",
+        "#Ukraine",
+        "#Zaporizhzhia",
+        "#Crimea"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-22T15:18:27+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.1287,
+      "sources": [
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "snippet": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+          "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+          "snippet": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুদ্ধবিরতির আগে রাশিয়া ও ইউক্রেনের মধ্যে সেতুতে হামলা বৃদ্ধি",
+        "title_en": "Russia and Ukraine step up attacks on bridges ahead of ceasefires",
+        "summary_bn": "ক্রিসমাসের প্রথম যুদ্ধবিরতির আগে রাশিয়া ও ইউক্রেন সেতুগুলোতে আক্রমণ জোরদার করেছে।",
+        "summary_en": "Russia and Ukraine have stepped up attacks on bridges ahead of the first of three ceasefires.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T15:18:27+00:00",
+        "lead_bn": "ক্রিসমাসের প্রথম যুদ্ধবিরতির আগে রাশিয়া ও ইউক্রেন সেতুগুলোতে আক্রমণ জোরদার করেছে।",
+        "lead_en": "Russia and Ukraine have stepped up attacks on bridges ahead of the first of three ceasefires.",
+        "bullets_bn": [
+          "১০টি ড্রোন আঘাত হানার পর মূল ভূখণ্ড ও ক্রিমিয়ার সংযোগকারী একটি সেতুর ওপর যান চলাচল স্থগিত করা হয়েছে।",
+          "শহরের সেতুগুলো প্রধান লক্ষ্য হওয়ায় জাপোরিঝিয়ায় গাড়ি ও জনপরিবহন চলাচলের অনুপযোগী হওয়ার ঝুঁকি তৈরি হয়েছে।",
+          "জাপোরিঝিয়া ও দ্নিপ্রো শহরে অতিরিক্ত বিমান প্রতিরক্ষা ব্যবস্থা, গান টেরেট ও মিসাইল মোতায়েন করা হচ্ছে।"
+        ],
+        "bullets_en": [
+          "Traffic was suspended across a bridge connecting mainland Ukraine to Crimea after 10 drones struck it.",
+          "Zaporizhzhia authorities warned cars and public transport risk no longer being able to travel on the city's bridges.",
+          "Additional air defence systems, gun turrets and missiles are being deployed to Zaporizhzhia and Dnipro."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "'শত্রুরা সব সেতু ধ্বংস করতে চায়'",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T17:02:32.919132+00:00"
+        "checked_at": "2026-12-22T18:06:50.393877+00:00"
       }
     }
   ]
