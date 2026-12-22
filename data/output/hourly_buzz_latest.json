@@ -1,223 +1,92 @@
 {
-  "updated_at": "2026-12-22T10:00:50.954576",
-  "total_stories": 3,
+  "updated_at": "2026-12-22T11:00:54.227964",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "d193f369-fe9b-5fb0-8803-a0497bcbd79b",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Chuadanga",
-        "#BorderGuardBangladesh",
-        "#India"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/22/bgb_drone_india.jpeg",
-      "image_caption": null,
-      "published_at": "2026-12-22T08:30:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.8145,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/bgb-fires-indian-drone-along-chuadanga-border-1639951",
-          "title": "BGB fires at Indian drone along Chuadanga border",
-          "snippet": "BGB fires at Indian drone along Chuadanga border"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/pfgtjpswcg",
-          "title": "দর্শনা সীমান্তে বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলি",
-          "snippet": "দর্শনা সীমান্তে বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চুয়াডাঙ্গা সীমান্তে ভারতীয় ড্রোনে বিজিবির গুলি",
-        "title_en": "BGB fires at Indian drone along Chuadanga border",
-        "summary_bn": "বাংলাদেশি সীমানায় প্রবেশ করার পর গত ২১ ডিসেম্বর চুয়াডাঙ্গার দর্শনা-জয়নগর সীমান্তে একটি ভারতীয় ড্রোনে তিন রাউন্ড গুলি চালায় বিজিবি।",
-        "summary_en": "Border Guard Bangladesh personnel fired three rounds at an Indian drone after it entered Bangladeshi territory in the Chuadanga border area.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-22T08:30:00+00:00",
-        "lead_bn": "বাংলাদেশি সীমানায় প্রবেশ করার পর গত ২১ ডিসেম্বর চুয়াডাঙ্গার দর্শনা-জয়নগর সীমান্তে একটি ভারতীয় ড্রোনে তিন রাউন্ড গুলি চালায় বিজিবি।",
-        "lead_en": "Border Guard Bangladesh personnel fired three rounds at an Indian drone after it entered Bangladeshi territory in the Chuadanga border area.",
-        "bullets_bn": [
-          "গুলি চালানোর পর ড্রোনটি দ্রুত ভারতীয় ভূখণ্ডে ফিরে যায়।",
-          "চুয়াডাঙ্গা-৬ বিজিবির পরিচালক লেফটেন্যান্ট কর্নেল নাজমুল হাসান এই ঘটনা নিশ্চিত করেছেন।",
-          "বিজিবি সীমান্ত নিরাপত্তা নিশ্চিত করতে এবং যেকোনো অপ্রীতিকর পরিস্থিতি মোকাবিলায় প্রস্তুত রয়েছে।"
-        ],
-        "bullets_en": [
-          "The drone quickly returned to Indian territory following the firing by the border guards.",
-          "Lieutenant Colonel Nazmul Hasan, director of Chuadanga-6 BGB, confirmed the incident.",
-          "The BGB is working to ensure security along the border and remains prepared to deal with any untoward incident."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এর আগে গত ১৭ ডিসেম্বর মেহেরপুরের গাংনী সীমান্ত এলাকা দিয়ে ভারতীয় ভূখণ্ড থেকে বাংলাদেশের আকাশসীমায় প্রবেশ করা একটি ড্রোনে এক রাউন্ড গুলি চালায় বিজিবি। সেসময় ড্রোনটি ভারতের দিকে উড়ে গিয়ে অদৃশ্য হয়ে যায়।",
-        "details_en": "Earlier on 17 December, BGB fired a shot at a drone that entered Bangladesh's airspace from Indian territory near the Gangni border in Meherpur, which then flew back towards India.",
-        "hook_bn": "দর্শনা সীমান্তে ভারতীয় ড্রোনে বিজিবির গুলি",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-22T10:01:50.213559+00:00"
-      }
-    },
-    {
-      "story_id": "6e792412-43bd-55d7-aeac-f1df93fd45c5",
+      "story_id": "df1d9784-ca8c-503e-a47e-c0324af118c9",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/22/og_1797933052_6b2a47fc7b056.jpeg?w=1200&q=75",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fvsqea7mr%2Fgazipurdh061520261222img-20261222-wa0020.jpg?rect=0%2C67%2C759%2C398&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-22T09:50:52+00:00",
+      "published_at": "2026-12-22T09:54:54+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.1832,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1192785",
-          "title": "শরীয়তপুরে সড়কে গাছ ফেলে অবরোধ, আড়াই ঘণ্টা পর যান চলাচল স্বাভাবিক",
-          "snippet": "শরীয়তপুরে সড়কে গাছ ফেলে অবরোধ, আড়াই ঘণ্টা পর যান চলাচল স্বাভাবিক"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "শরীয়তপুরে সড়কে গাছ ফেলে অবরোধ করেছেন নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা",
-        "title_en": "Banned Awami League activists block roads with trees in Shariatpur",
-        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা শরীয়তপুরের জাজিরায় সড়কে গাছ ফেলে অবরোধ সৃষ্টি করেন, যার ফলে দীর্ঘ সময় যান চলাচল বন্ধ থাকে।",
-        "summary_en": "Activists of the banned Awami League created blockades by placing trees on roads in Shariatpur's Jajira, disrupting traffic for hours.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-22T09:50:52+00:00",
-        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা শরীয়তপুরের জাজিরায় সড়কে গাছ ফেলে অবরোধ সৃষ্টি করেন, যার ফলে দীর্ঘ সময় যান চলাচল বন্ধ থাকে।",
-        "lead_en": "Activists of the banned Awami League created blockades by placing trees on roads in Shariatpur's Jajira, disrupting traffic for hours.",
-        "bullets_bn": [
-          "শরীয়তপুর-ঢাকা মহাসড়ক ও কাজিরহাট-রূপবাবুর হাট সড়কে যান চলাচল বন্ধ হয়ে যায়।",
-          "গণির মোড় এলাকায় একটি যাত্রীবাহী বাসে ভাঙচুরের অভিযোগ উঠেছে।",
-          "আইনশৃঙ্খলা রক্ষাকারী বাহিনী ও ফায়ার সার্ভিসের সদস্যদের না পেয়ে যাত্রীরা নিজেরাই গাছ সরিয়ে নেন।"
-        ],
-        "bullets_en": [
-          "Traffic movement came to a halt on the Shariatpur-Dhaka highway and the Kazirhat-Rupbabur Hat road.",
-          "A passenger bus was reportedly vandalized in the Ganier Mor area during the blockade.",
-          "Passengers removed the trees themselves after failing to find law enforcement and fire service personnel."
-        ],
-        "impact_bn": "সড়ক অবরোধের কারণে ঢাকা ও শরীয়তপুরগামী যাত্রীরা চরম ভোগান্তিতে পড়েন এবং দীর্ঘ সময় যানজটে আটকে থাকেন।",
-        "impact_en": "Passengers traveling to and from Dhaka and Shariatpur faced severe suffering and remained stuck in long traffic jams due to the road blockades.",
-        "details_bn": "২২ ডিসেম্বর ২০২৬ তারিখে সকালে জাজিরা উপজেলার বিকেনগর আনন্দবাজার এলাকায় শরীয়তপুর-ঢাকা মহাসড়কে গাছের গুঁড়ি ফেলে ও টায়ার জ্বালিয়ে অবরোধ শুরু হয়। এরপর উত্তর ডুবলদিয়া ও মিরাশার চাষী বাজার এলাকায় বিকল্প সড়কে গাছ ফেলে ফের অবরোধ সৃষ্টি করা হয়। দীর্ঘ আড়াই ঘণ্টা পর ভুক্তভোগী যাত্রী ও চালকেরা নিজেরাই গাছ সরিয়ে যান চলাচল স্বাভাবিক করেন।",
-        "details_en": "On 22 December 2026, the blockade began in the morning by placing tree trunks and burning tires on the Shariatpur-Dhaka highway in the Bikenagar Anandabazar area of Jajira upazila. Later, blockades were newly created by cutting trees on alternative roads in the North Dubaldia and Mirashar Chashi Bazar areas. After being stuck for about two and a half hours, victimized passengers and drivers removed the trees themselves to normalize traffic.",
-        "hook_bn": "রাস্তায় আটকে থেকে মূল্যবান সময় নষ্ট হচ্ছে",
-        "kicker_bn": "সড়ক অবরোধ",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-22T10:01:50.213559+00:00"
-      }
-    },
-    {
-      "story_id": "53fcfdd5-44aa-52f0-bd54-0d69f458d005",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fcv94ry6r%2FGrameenphone-Academy.jpg?rect=0%2C157%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-22T09:13:39+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6329,
+      "importance_score": 8.0,
+      "rank_score": 6.0043,
       "sources": [
         {
           "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/technology/906nfpjsq9",
-          "title": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ",
-          "snippet": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ"
+          "url": "https://www.prothomalo.com/bangladesh/district/lwouba246g",
+          "title": "গাজীপুরে ঝুট ব্যবসা নিয়ে দুই পক্ষের সংঘর্ষ, গুলিতে শ্রমিক দল নেতা নিহত",
+          "snippet": "গাজীপুরে ঝুট ব্যবসা নিয়ে দুই পক্ষের সংঘর্ষ, গুলিতে শ্রমিক দল নেতা নিহত"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/govt-take-action-restore-normalcy-gopalganj-zahed-1639976",
+          "title": "Govt to take action to restore normalcy in Gopalganj: Zahed",
+          "snippet": "Govt to take action to restore normalcy in Gopalganj: Zahed"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961",
+          "title": "2 killed, 30 injured in Gopalganj factional clash",
+          "snippet": "2 killed, 30 injured in Gopalganj factional clash"
         },
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/two-mobile-operators-acquire-44mhz-spectrum-for-tk-257b",
-          "title": "Two mobile operators acquire 4.4MHz spectrum for Tk 2.57b",
-          "snippet": "Two mobile operators acquire 4.4MHz spectrum for Tk 2.57b"
+          "url": "https://thefinancialexpress.com.bd/national/2-dead-15-injured-in-clash-between-rival-groups-in-gopalganj",
+          "title": "2 die in Gopalganj ‘turf war’",
+          "snippet": "2 die in Gopalganj ‘turf war’"
         }
       ],
       "daily_buzz": {
-        "title_bn": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ",
-        "title_en": "Grameenphone Academy and National University take initiative to upskill 100,000 students",
-        "summary_bn": "গ্রামীণফোন একাডেমি এবং জাতীয় বিশ্ববিদ্যালয় যৌথভাবে ১ লাখ শিক্ষার্থীকে শিল্প খাতের উপযোগী দক্ষতায় গড়ে তুলবে।",
-        "summary_en": "Grameenphone Academy and National University will jointly develop industry-ready skills for 100,000 students.",
+        "title_bn": "গাজীপুরে ঝুট ব্যবসা নিয়ে সংঘর্ষে শ্রমিক দল নেতা নিহত",
+        "title_en": "Sramik Dal leader killed in clash over jute business in Gazipur",
+        "summary_bn": "গাজীপুর মহানগরীর ভোগড়া বাইপাস এলাকায় ঝুট ব্যবসার নিয়ন্ত্রণ নিয়ে বিএনপির দুই পক্ষের সংঘর্ষে শ্রমিক দলের এক নেতা নিহত হয়েছেন।",
+        "summary_en": "A local Sramik Dal leader was killed in a clash between two BNP factions over controlling the jute business in Gazipur.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "economy_business"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T09:13:39+00:00",
-        "lead_bn": "গ্রামীণফোন একাডেমি এবং জাতীয় বিশ্ববিদ্যালয় যৌথভাবে ১ লাখ শিক্ষার্থীকে শিল্প খাতের উপযোগী দক্ষতায় গড়ে তুলবে।",
-        "lead_en": "Grameenphone Academy and National University will jointly develop industry-ready skills for 100,000 students.",
+        "published_at": "2026-12-22T09:54:54+00:00",
+        "lead_bn": "গাজীপুর মহানগরীর ভোগড়া বাইপাস এলাকায় ঝুট ব্যবসার নিয়ন্ত্রণ নিয়ে বিএনপির দুই পক্ষের সংঘর্ষে শ্রমিক দলের এক নেতা নিহত হয়েছেন।",
+        "lead_en": "A local Sramik Dal leader was killed in a clash between two BNP factions over controlling the jute business in Gazipur.",
         "bullets_bn": [
-          "জাতীয় বিশ্ববিদ্যালয়ের অধিভুক্ত ১০টি কলেজের শিক্ষার্থীদের জন্য গ্রামীণফোনের বিনা মূল্যের অনলাইন লার্নিং প্ল্যাটফর্মের কোর্সগুলো বাধ্যতামূলক করা হবে।",
-          "রাজধানীর বসুন্ধরায় জিপি হাউসে গ্রামীণফোনের সিইও ইয়াসির আজমান এবং জাতীয় বিশ্ববিদ্যালয়ের উপাচার্য অধ্যাপক এ এস এম আমানুল্লাহ সমঝোতা স্মারকে সই করেছেন।",
-          "প্রথম বর্ষ থেকে চতুর্থ বর্ষ পর্যন্ত শিক্ষার্থীদের ক্যারিয়ার পরিকল্পনা, পেশাগত নেটওয়ার্কিং, এআই দক্ষতা এবং এআই-চালিত ইন্টারভিউ সিমুলেশনের প্রস্তুতি দেওয়া হবে।"
+          "নিহত জাহাঙ্গীর হোসেন গাজীপুর মহানগরীর ১৮ নম্বর ওয়ার্ড শ্রমিক দলের যুগ্ম আহ্বায়ক।",
+          "স্থানীয় সূত্রে জানা যায়, প্যানোরামা অ্যাপারেলস লিমিটেড কারখানার সামনে দুই পক্ষের মধ্যে পাল্টাপাল্টি ধাওয়া ও গুলির ঘটনা ঘটে।",
+          "উভয় পক্ষের সংঘর্ষে আরও ১০ থেকে ১২ জন আহত হয়েছেন বলে জানা গেছে।"
         ],
         "bullets_en": [
-          "Courses from Grameenphone's free online learning platform will be made compulsory for students of 10 colleges affiliated with the National University.",
-          "Grameenphone CEO Yasir Azman and National University Vice-Chancellor Prof ASM Amanullah signed a MoU at GP House in Bashundhara, Dhaka.",
-          "Students from first to fourth year will receive preparation in career planning, professional networking, AI skills, and AI-driven interview simulations."
+          "The victim, Jahangir Hossain, was the joint convenor of ward 18 Sramik Dal in the city.",
+          "A chase and gunfire occurred between the two groups in front of Panorama Apparel Limited factory.",
+          "Ten to twelve other people from both sides were injured in the clash."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নতুন এই উদ্যোগের আওতায় প্রথম বর্ষে শিক্ষার্থীরা ক্যারিয়ার প্রস্তুতির পরিকল্পনা তৈরি করবেন এবং দ্বিতীয় বর্ষে যোগাযোগ ও পেশাগত নেটওয়ার্কিং দক্ষতা গড়ে তুলবেন। তৃতীয় বর্ষে ভবিষ্যতের কর্মক্ষেত্রের উপযোগী কৃত্রিম বুদ্ধিমত্তানির্ভর দক্ষতা এবং চতুর্থ বর্ষে এআই-চালিত ইন্টারভিউ সিমুলেশনের মাধ্যমে শিক্ষার্থীরা চাকরির জন্য প্রস্তুত হবেন। এ ছাড়া শিক্ষার্থীরা প্রতি মাসে কুইজে অংশ নেওয়া, আন্তঃকলেজ প্রতিযোগিতায় অংশগ্রহণ এবং জিপি হাউস পরিদর্শনের সুযোগ পাবেন। গ্রামীণফোনের প্রধান নির্বাহী কর্মকর্তা ইয়াসির আজমান এবং জাতীয় বিশ্ববিদ্যালয়ের উপাচার্য অধ্যাপক এ এস এম আমানুল্লাহ এই সমঝোতা স্মারকে সই করেন।",
-        "details_en": "Under this new initiative, students will create career preparation plans in their first year and develop communication and professional networking skills in the second year. In the third year, students will acquire workplace-suitable artificial intelligence skills, and in the fourth year, prepare for jobs through AI-driven interview simulations. Additionally, students will get the opportunity to participate in monthly quizzes, inter-college competitions, and visit GP House. Grameenphone CEO Yasir Azman and National University Vice-Chancellor Prof ASM Amanullah signed this memorandum of understanding.",
-        "hook_bn": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে যৌথ উদ্যোগ",
-        "kicker_bn": "নতুন উদ্যোগ",
-        "share_value": true,
-        "question_bn": "শিল্প খাতের উপযোগী দক্ষ হয়ে উঠতে এই ধরনের অনলাইন কোর্স কতটা সাহায্য করবে বলে আপনার মনে হয়?"
+        "details_bn": "২০২৪ সালের ৫ আগস্টের পর থেকে গাজীপুর মহানগরীর বাসন, ভোগড়া, চান্দনা চৌরাস্তাসহ আশপাশের এলাকায় ঝুট ব্যবসার নিয়ন্ত্রণ নেন স্থানীয় বিএনপির দুই নেতা তানভীর সিরাজ ও আবদুল হালিম মোল্লা। এর জেরে তাঁদের সমর্থকদের মধ্যে আগেও একাধিকবার মারামারির ঘটনা ঘটেছে।",
+        "details_en": "Since August 5, 2024, local BNP leaders Tanvir Siraj and Abdul Halim Molla took control of the jute business in areas including Bashon, Bogra, and Chandana Chowrasta, leading to multiple previous clashes between their supporters.",
+        "hook_bn": "গাজীপুরে ঝুট ব্যবসা নিয়ে সংঘর্ষে নিহত ১",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T10:01:50.213559+00:00"
+        "checked_at": "2026-12-22T11:02:26.870694+00:00"
       }
     }
   ]
