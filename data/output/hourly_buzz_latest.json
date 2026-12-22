@@ -1,224 +1,296 @@
 {
-  "updated_at": "2026-12-22T06:00:48.434125",
-  "total_stories": 3,
+  "updated_at": "2026-12-22T07:00:55.971383",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "55e35824-7808-58d5-bd41-034be3758d43",
+      "story_id": "e687d836-7151-5b0e-9959-175de3ab06f6",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#AmirKhosruMahmudChowdhury",
+        "#BangladeshBank",
+        "#CyberSecurity"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/06/24/amir_khosru.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-22T06:15:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.0985,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/no-need-panic-over-cyberattacks-banks-says-finance-minister-1639836",
+          "title": "No need to panic over cyberattacks on banks, says finance minister",
+          "snippet": "No need to panic over cyberattacks on banks, says finance minister"
+        },
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/government-taking-extra-precautions-against-cyberattacks-finance-minister-4366831",
+          "title": "Government taking extra precautions against cyberattacks: finance minister",
+          "snippet": "Government taking extra precautions against cyberattacks: finance minister"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/financial-development/post-1236242/",
+          "title": "সাইবার ঝুঁকি মোকাবিলায় নতুন নির্দেশনা সরকারের",
+          "snippet": "সাইবার ঝুঁকি মোকাবিলায় নতুন নির্দেশনা সরকারের"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/opinion/507120",
+          "title": "বাংলাদেশের ব্যাংকিং খাতের ঝুঁকি, নিরাপত্তা ও কৃত্রিম বুদ্ধিমত্তার ভূমিকা",
+          "snippet": "বাংলাদেশের ব্যাংকিং খাতের ঝুঁকি, নিরাপত্তা ও কৃত্রিম বুদ্ধিমত্তার ভূমিকা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ব্যাংকে সাইবার হামলা নিয়ে আতঙ্কের কিছু নেই বলে জানিয়েছেন অর্থমন্ত্রী।",
+        "title_en": "Finance minister says no need to panic over cyberattacks on banks.",
+        "summary_bn": "অর্থমন্ত্রী আমীর খসরু মাহমুদ চৌধুরী ব্যাংক খাতের সাইবার হামলা নিয়ে আতঙ্কিত না হওয়ার আহ্বান জানিয়ে বলেছেন সব সরকারি কার্যক্রম স্বাভাবিক রয়েছে।",
+        "summary_en": "Finance Minister Amir Khosru Mahmud Chowdhury has urged the public not to panic over cyberattacks on banks, stating all government operations run normally.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T06:15:00+00:00",
+        "lead_bn": "অর্থমন্ত্রী আমীর খসরু মাহমুদ চৌধুরী ব্যাংক খাতের সাইবার হামলা নিয়ে আতঙ্কিত না হওয়ার আহ্বান জানিয়ে বলেছেন সব সরকারি কার্যক্রম স্বাভাবিক রয়েছে।",
+        "lead_en": "Finance Minister Amir Khosru Mahmud Chowdhury has urged the public not to panic over cyberattacks on banks, stating all government operations run normally.",
+        "bullets_bn": [
+          "পরিকল্পনা মন্ত্রণালয়ে সাইবার হামলা প্রতিরোধের বৈঠক শেষে মন্ত্রী এই মন্তব্য করেন।",
+          "বৈঠকে বাংলাদেশ ব্যাংকের গভর্নর মোস্তাকুর রহমানসহ সংশ্লিষ্ট কর্মকর্তারা উপস্থিত ছিলেন।",
+          "কর্তৃপক্ষ বিকেলে এক বিবৃতিতে পরিস্থিতি সম্পর্কে বিস্তারিত ব্যাখ্যা দেবে বলে জানানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "The minister made the remarks following a meeting at the Ministry of Planning to prevent cyberattacks.",
+          "Bangladesh Bank Governor Md Mostakur Rahman and relevant officials attended the meeting.",
+          "Authorities will provide a detailed explanation of the situation through a statement later in the afternoon."
+        ],
+        "impact_bn": "ডিজিটাল সেবা সাময়িক স্থগিত থাকায় গ্রাহকেরা লেনদেন করতে গিয়ে নানা ভোগান্তির মুখে পড়েছেন।",
+        "impact_en": "Customers have faced inconvenience and inability to carry out necessary transactions due to temporary suspension of digital services.",
+        "details_bn": "সাম্প্রতিক সাইবার হামলার আশঙ্কায় দেশের বেশ কয়েকটি বাণিজ্যিক ব্যাংক ইন্টারনেট ব্যাংকিংসহ বিভিন্ন ডিজিটাল সেবা সাময়িকভাবে স্থগিত বা সীমিত করেছে। পূর্বঘোষণা ছাড়াই সেবা হঠাৎ বন্ধ হওয়ায় গ্রাহকেরা সমস্যায় পড়েন। পরিস্থিতি নিয়ে পরিকল্পনা মন্ত্রণালয়ে বৈঠক হয় এবং সরকার অতিরিক্ত সতর্কতা গ্রহণ করছে বলে জানানো হয়।",
+        "details_en": "Several commercial banks temporarily suspended or restricted digital services including internet banking amid fears of cyberattacks. The sudden suspension without prior notice inconvenienced customers. A meeting was held at the Planning Ministry to discuss these disruptions, and the government noted it is taking additional precautions.",
+        "hook_bn": "আতঙ্কের কিছু নেই, সব কার্যক্রম স্বাভাবিক চলছে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "ব্যাংকের অনলাইন সেবা বন্ধ থাকায় আপনি কি কোনো সমস্যায় পড়েছেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T07:06:02.209804+00:00"
+      }
+    },
+    {
+      "story_id": "b704ad22-990d-5194-9d7f-3a073b039673",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-21%2Fq71rpjer%2FFile-Documents-3.jpg?rect=0%2C25%2C368%2C193&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-22T06:05:50+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.0449,
+      "sources": [
+        {
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/acnzbcpls4",
+          "title": "তত্ত্বাবধায়ক সরকারের প্রধান বাছাইয়ে নতুন পদ্ধতির প্রস্তাব",
+          "snippet": "তত্ত্বাবধায়ক সরকারের প্রধান বাছাইয়ে নতুন পদ্ধতির প্রস্তাব"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "তত্ত্বাবধায়ক সরকারের প্রধান উপদেষ্টা বাছাইয়ে নতুন পদ্ধতির প্রস্তাব করা হয়েছে",
+        "title_en": "New method proposed for selecting the chief adviser of caretaker government",
+        "summary_bn": "সংবিধান সংশোধন-সম্পর্কিত বিশেষ কমিটি সাত সদস্যের বাছাই কমিটি গঠনের মাধ্যমে তত্ত্বাবধায়ক সরকারের প্রধান উপদেষ্টা নিয়োগের একটি খসড়া প্রস্তাব পর্যালোচনা করছে।",
+        "summary_en": "The special committee on constitutional amendment is reviewing a draft proposal to appoint the caretaker government's chief adviser through a seven-member selection committee.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T06:05:50+00:00",
+        "lead_bn": "সংবিধান সংশোধন-সম্পর্কিত বিশেষ কমিটি সাত সদস্যের বাছাই কমিটি গঠনের মাধ্যমে তত্ত্বাবধায়ক সরকারের প্রধান উপদেষ্টা নিয়োগের একটি খসড়া প্রস্তাব পর্যালোচনা করছে।",
+        "lead_en": "The special committee on constitutional amendment is reviewing a draft proposal to appoint the caretaker government's chief adviser through a seven-member selection committee.",
+        "bullets_bn": [
+          "কমিটির সভাপতি হবেন স্পিকার এবং সদস্য হিসেবে থাকবেন প্রধানমন্ত্রী, বিরোধীদলীয় নেতা ও অন্যান্যরা।",
+          "বাছাই কমিটি একমত না হলে প্রাথমিকভাবে বাছাই করা চারজনের তালিকা রাষ্ট্রপতির কাছে পাঠানো হবে।",
+          "বিশেষ কমিটির খসড়া প্রস্তাবে জুলাই সনদের কিছু ধাপ বাদ দেওয়া হয়েছে।"
+        ],
+        "bullets_en": [
+          "The speaker will chair the committee with the prime minister, opposition leader and others as members.",
+          "If the selection committee fails to agree, a list of four primarily selected persons will be sent to the president.",
+          "Some steps of the July charter have been omitted in the special committee draft proposal."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "অন্তর্বর্তী সরকারের আমলে ৩০টি দলের সঙ্গে আলোচনা করে ভিন্নমতসহ জুলাই সনদ তৈরি করা হয় এবং সনদ বাস্তবায়নে গণভোট হয়। সনদ বাস্তবায়ন আদেশ অনুযায়ী সংবিধান সংস্কার পরিষদ গঠন না করে সংবিধান সংশোধনের লক্ষ্যে গত ১৩ জুলাই বিশেষ কমিটি গঠন করে জাতীয় সংসদ।",
+        "details_en": "During the interim government, the July charter was formed with dissent after discussions with 30 parties, and a referendum was held to implement the charter. Instead of forming a constitution reform council under the charter implementation order, the national parliament formed a special committee on July 13 to amend the constitution.",
+        "hook_bn": "প্রধান উপদেষ্টা বাছাইয়ে নতুন পদ্ধতির প্রস্তাব",
+        "kicker_bn": "নতুন প্রস্তাব",
+        "share_value": false,
+        "question_bn": "তত্ত্বাবধায়ক সরকারের প্রধান উপদেষ্টা নিয়োগের এই নতুন পদ্ধতি নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T07:06:02.209804+00:00"
+      }
+    },
+    {
+      "story_id": "9a38fe21-bd80-5dbb-8f58-91cd062ec821",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#Petrobangla",
+        "#JatiyaSangsad",
+        "#NurulIslamMoni"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-10-30%2Fiqhvbyun%2FGold.jpg?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_9a0c2174544996f424c8215a0176af94.jpg",
       "image_caption": null,
-      "published_at": "2026-12-22T05:31:24+00:00",
+      "published_at": "2026-12-22T07:01:11.945978+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.1067,
+      "importance_score": 7.0,
+      "rank_score": 4.8815,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/industry/nx7uty8y6s",
-          "title": "সোনার দাম এখন ভরিপ্রতি ২ লাখ, এ সপ্তাহে কমল দুবার",
-          "snippet": "সোনার দাম এখন ভরিপ্রতি ২ লাখ, এ সপ্তাহে কমল দুবার"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/economy/507099",
-          "title": "সোনার দাম ভরিতে কমলো ৩ হাজার টাকা",
-          "snippet": "সোনার দাম ভরিতে কমলো ৩ হাজার টাকা"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/tk-4597b-anomaly-found-in-petrobangla-audit",
+          "title": "Tk 45.97b anomaly found in Petrobangla audit",
+          "snippet": "Tk 45.97b anomaly found in Petrobangla audit"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দেশের বাজারে টানা দ্বিতীয় দফায় কমল সোনার দাম",
-        "title_en": "Gold prices fall for the second consecutive time in the domestic market.",
-        "summary_bn": "বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশন দেশের বাজারে সোনার দাম কমানোর ঘোষণা দিয়েছে।",
-        "summary_en": "Bangladesh Jeweller Association has announced a reduction in gold prices in the domestic market.",
+        "title_bn": "পেট্রোবাংলার নিরীক্ষায় ৪৬ বিলিয়ন টাকার বেশি অনিয়ম পাওয়া গেছে",
+        "title_en": "Tk 45.97b anomaly found in Petrobangla audit",
+        "summary_bn": "সংসদীয় কমিটি পেট্রোবাংলা ও এর সহযোগী প্রতিষ্ঠানের গ্যাস বিক্রির ভ্যাট ও কর জমা না দেওয়ার বিষয়ে আলোচনা করেছে।",
+        "summary_en": "A parliamentary committee discussed audit objections involving over Tk 45.97 billion over non-deposit of taxes, duties and VAT.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T05:31:24+00:00",
-        "lead_bn": "বাংলাদেশ জুয়েলার্স অ্যাসোসিয়েশন দেশের বাজারে সোনার দাম কমানোর ঘোষণা দিয়েছে।",
-        "lead_en": "Bangladesh Jeweller Association has announced a reduction in gold prices in the domestic market.",
+        "published_at": "2026-12-22T07:01:11.945978+00:00",
+        "lead_bn": "সংসদীয় কমিটি পেট্রোবাংলা ও এর সহযোগী প্রতিষ্ঠানের গ্যাস বিক্রির ভ্যাট ও কর জমা না দেওয়ার বিষয়ে আলোচনা করেছে।",
+        "lead_en": "A parliamentary committee discussed audit objections involving over Tk 45.97 billion over non-deposit of taxes, duties and VAT.",
         "bullets_bn": [
-          "নতুন দর অনুযায়ী ২২ ক্যারেটের প্রতি ভরি সোনা বিক্রি হবে ২ লাখ ৫০৪ টাকায়।",
-          "২১ ক্যারেটের প্রতি ভরি সোনার দাম ১ লাখ ৯১ হাজার ৫২৩ টাকা নির্ধারণ করা হয়েছে।",
-          "সনাতন পদ্ধতির সোনার প্রতি ভরির দাম কমে দাঁড়িয়েছে ১ লাখ ৩৪ হাজার ৭৮ টাকায়।"
+          "কমিটি সংশ্লিষ্ট কর্তৃপক্ষকে ১৫ দিনের মধ্যে তহবিল লুকানোর অভিযোগের সহায়ক কাগজপত্র জমা দিতে নির্দেশ দিয়েছে।",
+          "সংসদ ভবনে অনুষ্ঠিত বৈঠকে সভাপতিত্ব করেন কমিটির চেয়ারম্যান ও জাতীয় সংসদের চিফ হুইপ নুরুল ইসলাম মনি।",
+          "দীর্ঘদিনের নিরীক্ষা আপত্তি নিষ্পত্তির জন্য একটি ত্রিমুখী সভা আয়োজনের নির্দেশ দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "According to the new rates, per bhori of 22-karat gold will be sold at 2,00,504 taka.",
-          "The price of 21-karat gold has been fixed at 1,91,523 taka per bhori.",
-          "The price of traditional method gold has decreased to 1,34,078 taka per bhori."
+          "The committee directed authorities to submit supporting documents on the alleged fund hideaway within 15 days.",
+          "The meeting was held at the Jatiya Sangsad Bhaban with committee chairman and Chief Whip Nurul Islam Moni in the chair.",
+          "Authorities were directed to arrange a tripartite meeting to resolve the long-standing audit objection."
         ],
-        "impact_bn": "নির্ধারিত এই দামের সঙ্গে অলংকার তৈরির ৮ শতাংশ মজুরি যুক্ত হবে।",
-        "impact_en": "An 8 percent ornament making wage will be added with this fixed price.",
-        "details_bn": "এর আগে ১৯ ডিসেম্বর সোনার দাম কমানো হয়েছিল। এই নিয়ে টানা দুই দফায় ২২ ক্যারেটের সোনার দাম ভরিতে কমেছে ৬ হাজার ২৯৭ টাকা। আন্তর্জাতিক বাজারেও সোনার দাম কমেছে। আন্তর্জাতিক বাজার পর্যবেক্ষণকারী ওয়েবসাইট গোল্ডপ্রাইস ডট অর্গের তথ্য অনুযায়ী আন্তর্জাতিক বাজারেও দাম কমেছে। দিনের লেনদেন শেষে প্রতি আউন্স সোনার দাম কমে দাঁড়িয়েছে ৩ হাজার ৫৯৬ দশমিক ৫৯ ডলারে।",
-        "details_en": "Gold prices were previously reduced on December 19. With this, the price of 22-karat gold has decreased by 6,297 taka per bhori in two consecutive phases. Gold prices have also decreased in the international market. According to information from the international market monitoring website Goldprice.org, prices have fallen internationally. At the end of trading the price of gold decreased to 3,596.59 dollars per ounce.",
-        "hook_bn": "ভরিতে কমল সোনার দাম",
-        "kicker_bn": "দাম কমছে",
-        "share_value": true,
-        "question_bn": "সোনার দাম কমার এই প্রবণতা বাজারে কী প্রভাব ফেলবে বলে আপনার মনে হয়?"
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বৈঠকে পেট্রোবাংলা ও এর সহযোগী কোম্পানির কার্যক্রম, বিগত বছরের চুক্তি, আর্থিক ব্যবস্থাপনা এবং ২০১৮-১৯ অর্থবছরের কমপ্লায়েন্স নিরীক্ষা প্রতিবেদনের বিভিন্ন আপত্তি পর্যালোচনা করা হয়। শক্তির খাতের সিদ্ধান্ত ও চুক্তির আর্থিক ন্যায্যতা, সরকারি রাজস্ব সংগ্রহ এবং সরকারি অর্থের সম্ভাব্য ক্ষতি নিয়ে আলোচনা ফোকাস করা হয়েছে।",
+        "details_en": "The committee reviewed activities of Petrobangla and subsidiary companies, contracts signed in previous years, financial management, and audit objections for the 2018-19 financial year. Discussions focused on financial justification for decisions, government revenue collection, and potential public money losses.",
+        "hook_bn": "পেট্রোবাংলার ৪৬ বিলিয়ন টাকার আর্থিক অনিয়ম",
+        "kicker_bn": "নিরীক্ষা আপত্তি",
+        "share_value": false,
+        "question_bn": "সরকারি কোষাগারে রাজস্ব জমা না দেওয়ার বিষয়ে আপনার মতামত কী?"
       },
       "desk_importance": 7.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T06:02:06.539125+00:00"
+        "checked_at": "2026-12-22T07:06:02.209804+00:00"
       }
     },
     {
-      "story_id": "b340fa7f-41de-5a84-b769-5dd63a039532",
-      "primary_category": "climate_environment",
+      "story_id": "b5c9360d-bf67-5386-9266-053810d51e2a",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "climate_environment",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Climate",
-        "#Environment"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/winter-5.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fot2c1lw4%2Fnatoredh060420261222fc5f0dd9-e855-4079-9763-ce1107d36372.jpg?rect=0%2C180%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-22T04:36:09+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.75,
-      "rank_score": 4.1973,
-      "sources": [
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1236232/",
-          "title": "চুয়াডাঙ্গায় বাড়ছে শীতের প্রকোপ, তাপমাত্রা ১০.৮ ডিগ্রি",
-          "snippet": "চুয়াডাঙ্গায় বাড়ছে শীতের প্রকোপ, তাপমাত্রা ১০.৮ ডিগ্রি"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1192671",
-          "title": "পঞ্চগড়ে তাপমাত্রা নামল ৭.৭ ডিগ্রিতে",
-          "snippet": "পঞ্চগড়ে তাপমাত্রা নামল ৭.৭ ডিগ্রিতে"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চুয়াডাঙ্গায় তাপমাত্রা কমে ১০.৮ ডিগ্রি সেলসিয়াসে নেমেছে",
-        "title_en": "Temperature drops to 10.8 degrees Celsius in Chuadanga",
-        "summary_bn": "চুয়াডাঙ্গায় মৃদু শৈত্যপ্রবাহের মধ্যে সর্বনিম্ন তাপমাত্রা ১০ দশমিক ৮ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
-        "summary_en": "The minimum temperature was recorded at 10.8 degrees Celsius amid a mild cold wave in Chuadanga.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-22T04:36:09+00:00",
-        "lead_bn": "চুয়াডাঙ্গায় মৃদু শৈত্যপ্রবাহের মধ্যে সর্বনিম্ন তাপমাত্রা ১০ দশমিক ৮ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
-        "lead_en": "The minimum temperature was recorded at 10.8 degrees Celsius amid a mild cold wave in Chuadanga.",
-        "bullets_bn": [
-          "চুয়াডাঙ্গা প্রথম শ্রেণির আবহাওয়া পর্যবেক্ষণাগার জানিয়েছে, সকাল ৯টায় বাতাসের আর্দ্রতা ছিল ৯৭ শতাংশ।",
-          "সকাল ৬টায় জেলার সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয় ১১ ডিগ্রি সেলসিয়াস এবং বাতাসের আর্দ্রতা ছিল ৯৬ শতাংশ।",
-          "ঘন কুয়াশা ও হিমশিতল বাতাসে জনজীবন বিপর্যস্ত হয়ে পড়েছে এবং শীতজনিত রোগীর সংখ্যা বেড়েছে।"
-        ],
-        "bullets_en": [
-          "The Chuadanga first-class meteorological observatory stated that the air humidity was 97 percent at 9 am.",
-          "The minimum temperature was recorded at 11 degrees Celsius with 96 percent humidity at 6 am.",
-          "Dense fog and freezing winds disrupted public life, and the number of cold-related patients increased."
-        ],
-        "impact_bn": "শীত বাড়ার কারণে খেটে-খাওয়া মানুষের প্রাত্যহিক জীবনযাপন কষ্টকর হয়ে পড়েছে এবং সদর হাসপাতালসহ উপজেলা স্বাস্থ্য কমপ্লেক্সগুলোতে শিশু ও বয়স্ক রোগীদের সংখ্যা বাড়ছে।",
-        "impact_en": "Increased cold has made daily life difficult for working people, and the number of child and elderly patients is rising in sadar and upazila health complexes.",
-        "details_bn": "টানা মৃদু শৈত্যপ্রবাহে দক্ষিণ-পশ্চিমাঞ্চলের সীমান্তবর্তী জেলা চুয়াডাঙ্গায় শীতের প্রকোপ বাড়ছে। আবহাওয়া পর্যবেক্ষণাগারের তথ্য অনুযায়ী, এর আগের দিনগুলোতে তাপমাত্রা আরও ভিন্ন ছিল এবং আগামী কয়েক দিন তাপমাত্রা আরও কমতে পারে।",
-        "details_en": "The severity of winter is increasing in the southwestern border district of Chuadanga amid a continuous mild cold wave. According to meteorological data, temperatures varied on previous days and may drop further in the coming days.",
-        "hook_bn": "চুয়াডাঙ্গায় তাপমাত্রা ১০ দশমিক ৮ ডিগ্রি",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার এলাকায় শীতের তীব্রতা কেমন অনুভূত হচ্ছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-22T06:02:06.539125+00:00"
-      }
-    },
-    {
-      "story_id": "0757a6af-898d-51a5-9b28-759876ea0793",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Faridpur",
-        "#AwamiLeague",
-        "#HighwayBlockade"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/22/your_paragraph_text_18.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-22T03:55:00+00:00",
+      "published_at": "2026-12-22T06:00:50+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.5,
-      "rank_score": 3.741,
+      "rank_score": 3.9714,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/al-activist-crushed-death-tree-during-highway-blockade-faridpur-1639701",
-          "title": "AL activist crushed to death by tree during highway blockade in Faridpur",
-          "snippet": "AL activist crushed to death by tree during highway blockade in Faridpur"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/man-found-dead-beside-felled-tree-faridpur-highway-4366756",
-          "title": "Man found dead beside felled tree on Faridpur highway",
-          "snippet": "Man found dead beside felled tree on Faridpur highway"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/rkhd9zt5hq",
+          "title": "নাটোরে স্লোগান দিয়ে সড়কে আগুন দেওয়ার চেষ্টা, স্থানীয়রা বাধা দিলে ছোড়া হয় গুলি",
+          "snippet": "নাটোরে স্লোগান দিয়ে সড়কে আগুন দেওয়ার চেষ্টা, স্থানীয়রা বাধা দিলে ছোড়া হয় গুলি"
         },
         {
           "name": "Channel i",
-          "url": "https://www.channelionline.com/tree-falls-young-man-killed/",
-          "title": "গাছ ফেলে মহাসড়ক অবরোধের চেষ্টা, চাপা পড়ে যুবকের মৃত্যু",
-          "snippet": "গাছ ফেলে মহাসড়ক অবরোধের চেষ্টা, চাপা পড়ে যুবকের মৃত্যু"
+          "url": "https://www.channelionline.com/nator-midnight-shooting-3-injured/",
+          "title": "নাটোরে মধ্যরাতে এলোপাতাড়ি গুলি, বিএনপি নেতাসহ গুলিবিদ্ধ ৩",
+          "snippet": "নাটোরে মধ্যরাতে এলোপাতাড়ি গুলি, বিএনপি নেতাসহ গুলিবিদ্ধ ৩"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/507116",
+          "title": "নাটোরে ট্রাকে আগুন দিতে এসে গুলি, বিএনপি ২ সমর্থক গুলিবিদ্ধ",
+          "snippet": "নাটোরে ট্রাকে আগুন দিতে এসে গুলি, বিএনপি ২ সমর্থক গুলিবিদ্ধ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ফরিদপুরে মহাসড়ক অবরোধের সময় গাছচাপায় এক ব্যক্তি নিহত হয়েছেন।",
-        "title_en": "A man was killed by a falling tree during a highway blockade in Faridpur.",
-        "summary_bn": "ঢাকা-খুলনা মহাসড়ক অবরোধের সময় গাছ কেটে ফেলার সময় চাপা পড়ে নিষিদ্ধ ঘোষিত আওয়ামী লীগের এক কর্মী নিহত হয়েছেন।",
-        "summary_en": "An activist of the now-banned Awami League was killed after being crushed by a tree while party activists were blocking the Dhaka-Khulna Highway.",
+        "title_bn": "নাটোরে সড়কে আগুন দেওয়ার চেষ্টার সময় গুলিতে আহত ৩",
+        "title_en": "Three injured in shooting during attempt to set fire on Natore road",
+        "summary_bn": "নাটোরের বড়াইগ্রাম উপজেলায় মহাসড়কে অগ্নিসংযোগের চেষ্টার সময় স্থানীয়রা বাধা দিলে দুর্বৃত্তদের গুলিতে তিনজন আহত হয়েছেন।",
+        "summary_en": "Three people were injured in gunfire by miscreants when locals obstructed an attempt to set fire on the highway in Natore's Baraigram upazila.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T03:55:00+00:00",
-        "lead_bn": "ঢাকা-খুলনা মহাসড়ক অবরোধের সময় গাছ কেটে ফেলার সময় চাপা পড়ে নিষিদ্ধ ঘোষিত আওয়ামী লীগের এক কর্মী নিহত হয়েছেন।",
-        "lead_en": "An activist of the now-banned Awami League was killed after being crushed by a tree while party activists were blocking the Dhaka-Khulna Highway.",
+        "published_at": "2026-12-22T06:00:50+00:00",
+        "lead_bn": "নাটোরের বড়াইগ্রাম উপজেলায় মহাসড়কে অগ্নিসংযোগের চেষ্টার সময় স্থানীয়রা বাধা দিলে দুর্বৃত্তদের গুলিতে তিনজন আহত হয়েছেন।",
+        "lead_en": "Three people were injured in gunfire by miscreants when locals obstructed an attempt to set fire on the highway in Natore's Baraigram upazila.",
         "bullets_bn": [
-          "ঘটনাটি ঘটে ফরিদপুর সদর উপজেলার মল্লিকপুর এলাকায় রাত ১০টার দিকে।",
-          "নিহত ব্যক্তি অবরোধের সঙ্গে জড়িত ছিলেন নাকি পথচারী, তা এখনো নিশ্চিত করতে পারেনি পুলিশ।",
-          "পুলিশ মরদেহ উদ্ধার করে ময়নাতদন্তের জন্য হাসপাতালে পাঠিয়েছে এবং এ ঘটনায় আইনি কার্যক্রম চলছে।"
+          "ঘটনাস্থল থেকে পুলিশ তাজা গুলি ও বিস্ফোরিত গুলির খোসা উদ্ধার করেছে।",
+          "আহত ব্যক্তিদের মধ্যে রওশন মোল্লা ও সনিক মোল্লা এবং সাজ্জাদের নাম জানা গেছে।",
+          "পুলিশ অপরাধীদের ধরতে কাজ করছে বলে জানিয়েছে।"
         ],
         "bullets_en": [
-          "The incident took place around 10pm in Mallikpur, under Faridpur Sadar upazila.",
-          "Police are unsure whether the victim was involved in tree-felling or was a passer-by.",
-          "Police recovered the body, sent it for an autopsy, and stated that legal proceedings are underway."
+          "Police recovered live bullets and spent cartridge cases from the scene.",
+          "Injured individuals include Roushan Mollah, Sonik Mollah, and Sajjad.",
+          "Police stated they are working to catch the criminals."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "স্থানীয় ও প্রত্যক্ষদর্শীদের মতে, একদল লোক মহাসড়ক অবরোধ করার জন্য রাস্তার পাশের একটি গাছ কাটছিল। এ সময় গাছটি এক ব্যক্তির ওপর পড়ে যায় এবং ঘটনাস্থলেই তার মৃত্যু হয় বলে ধারণা করা হচ্ছে। খবর পেয়ে আইনপ্রয়োগকারী সংস্থার লোকজন ঘটনাস্থলে পৌঁছে মহাসড়ক থেকে গাছ সরিয়ে যান চলাচল স্বাভাবিক করে।",
-        "details_en": "According to locals and eyewitnesses, a group was cutting down a roadside tree to block the highway when it accidentally fell on the individual, trapping him underneath. He is believed to have died at the scene. Law enforcement personnel later reached the spot, removed the tree, and restored traffic movement.",
-        "hook_bn": "মহাসড়ক অবরোধের সময় গাছচাপায় মৃত্যু",
+        "details_bn": "উপজেলার গড়মাটি মুচিপাড়া এলাকায় নাটোর-পাবনা মহাসড়কে ৩০ থেকে ৪০ জন অজ্ঞাতপরিচয় ব্যক্তি মোটরসাইকেলে এসে আগুন জ্বালানোর চেষ্টা করেন। স্থানীয় বাসিন্দারা বাধা দিলে দুর্বৃত্তরা এলোপাতাড়ি গুলি ছুড়তে ছুড়তে চলে যায় এবং যানবাহন ভাঙচুর করে। পরে পুলিশ ও সংসদ সদস্য ঘটনাস্থল পরিদর্শন করেন।",
+        "details_en": "Thirty to forty unidentified persons on motorcycles came to the Natore-Pabna highway in the Garmati Muchipara area and tried to light a fire. When local residents intervened, the miscreants fled while firing indiscriminately and vandalized vehicles. Police and a member of parliament later inspected the scene.",
+        "hook_bn": "নাটোরে সড়কে আগুন ও এলোপাতাড়ি গুলি",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
@@ -229,7 +301,153 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T06:02:06.539125+00:00"
+        "checked_at": "2026-12-22T07:06:02.209804+00:00"
+      }
+    },
+    {
+      "story_id": "8d036857-d8c1-5ca0-b496-957ba7c61bac",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fx5b23kp6%2FMoses-Muyela.jpg?rect=0%2C85%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-22T06:40:53+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4423,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/usa/bpszj80bz9",
+          "title": "এআই দিয়ে চাকরির ফাঁদ পেতে বিদেশিদের যুদ্ধে টানছে রাশিয়ার কিছু চক্র",
+          "snippet": "এআই দিয়ে চাকরির ফাঁদ পেতে বিদেশিদের যুদ্ধে টানছে রাশিয়ার কিছু চক্র"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এআই ব্যবহার করে বিদেশিদের ইউক্রেন যুদ্ধে টানছে রাশিয়ার চক্র",
+        "title_en": "Russian rings use AI to lure foreigners into Ukraine war",
+        "summary_bn": "কৃত্রিম বুদ্ধিমত্তা ও ভুয়া চাকরির বিজ্ঞাপন ব্যবহার করে জিম্বাবুয়ে থেকে ইকুয়েডর পর্যন্ত বিভিন্ন দেশের তরুণদের ইউক্রেন যুদ্ধের ফ্রন্টলাইনে টানছে রাশিয়ার কিছু চক্র।",
+        "summary_en": "Russian rings are luring young people from various countries from Zimbabwe to Ecuador to Ukraine's war frontlines using artificial intelligence and fake job ads.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T06:40:53+00:00",
+        "lead_bn": "কৃত্রিম বুদ্ধিমত্তা ও ভুয়া চাকরির বিজ্ঞাপন ব্যবহার করে জিম্বাবুয়ে থেকে ইকুয়েডর পর্যন্ত বিভিন্ন দেশের তরুণদের ইউক্রেন যুদ্ধের ফ্রন্টলাইনে টানছে রাশিয়ার কিছু চক্র।",
+        "lead_en": "Russian rings are luring young people from various countries from Zimbabwe to Ecuador to Ukraine's war frontlines using artificial intelligence and fake job ads.",
+        "bullets_bn": [
+          "বিজ্ঞাপনে পাইপমিস্ত্রি বা গাড়িচালক পদে আকর্ষণীয় বেতন ও প্রায় ১৫ হাজার ডলার বা তার বেশি এককালীন বোনাসের প্রস্তাব দেওয়া হয়েছিল।",
+          "অ্যানথ্রপিক, ওপেনএআই ও মেটার প্ল্যাটফর্মসহ ডজনখানেক প্রযুক্তি প্ল্যাটফর্মে এ কার্যক্রম চালিয়ে ১৫ ডিসেম্বর গবেষণার তথ্য প্রকাশ করা হয়েছে।",
+          "চ্যাটবট, কোড লেখার এআই এজেন্ট, নজরদারির অ্যাপ ও ভুয়া ওয়েবসাইটসহ অন্তত ১০টি এআইনির্ভর প্রযুক্তি ব্যবহার করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "The ads offered attractive salaries for plumbers or drivers and a one-time bonus of about 15,000 dollars or more.",
+          "Research data on this activity across dozens of tech platforms including Anthropic, OpenAI, and Meta was published on December 15.",
+          "At least 10 AI-based technologies were used, including chatbots, coding AI agents, surveillance apps, and fake websites."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এক দশকের বেশি সময় ধরে রাশিয়া ও দেশটির হয়ে কাজ করা বিভিন্ন গোষ্ঠী যুক্তরাষ্ট্রের সামাজিক যোগাযোগমাধ্যম ব্যবহার করে বিদেশি জনগোষ্ঠীকে নিশানা করে আসছে। তবে এআই ও ইন্টারনেট প্রযুক্তি ব্যবহার করে তরুণদের রক্তক্ষয়ী যুদ্ধে পাঠানোর এ চেষ্টা অপতথ্য ছড়ানোর নতুন এক কৌশল, যা আরও প্রাণঘাতী হতে পারে বলে মনে করছেন সংশ্লিষ্ট ব্যক্তিরা।",
+        "details_en": "For over a decade, Russia and groups working for it have targeted foreign populations using US social media. However, experts believe this attempt to send youths to a bloody war using AI and internet technology is a new disinformation tactic that could be more lethal.",
+        "hook_bn": "এআই দিয়ে বিদেশিদের যুদ্ধে টানছে রাশিয়ার চক্র",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T07:06:02.209804+00:00"
+      }
+    },
+    {
+      "story_id": "ac31aaae-b78f-5e8f-860f-2322d5961fe3",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#DonaldTrump",
+        "#GadiEisenkot",
+        "#Iran",
+        "#Gaza"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/jj9b4s/article71844017.ece/alternates/LANDSCAPE_1200/2026-12-14T135018Z_322864552_RC2P7PA9HLW1_RTRMADP_3_ISRAEL-POLITICS.JPG",
+      "image_caption": null,
+      "published_at": "2026-12-22T06:13:44+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3793,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+          "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+          "snippet": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+          "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+          "snippet": "Trump to meet Israel’s Eisenkot in Florida: What to expect"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইসরায়েলের প্রধানমন্ত্রী আইসেনকোটের সঙ্গে বৈঠকে বসছেন মার্কিন প্রেসিডেন্ট ট্রাম্প।",
+        "title_en": "U.S. President Trump to meet Israeli Prime Minister Gadi Eisenkot.",
+        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের যুদ্ধ এবং গাজা, সিরিয়া ও লেবাননের পরিস্থিতি নিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইসেনকোটের সঙ্গে প্রথম মুখোমুখি বৈঠকে বসছেন।",
+        "summary_en": "U.S. President Donald Trump is set to meet new Israeli Prime Minister Gadi Eisenkot face to face to discuss Iran, Gaza, Syria and Lebanon.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T06:13:44+00:00",
+        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের যুদ্ধ এবং গাজা, সিরিয়া ও লেবাননের পরিস্থিতি নিয়ে ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইসেনকোটের সঙ্গে প্রথম মুখোমুখি বৈঠকে বসছেন।",
+        "lead_en": "U.S. President Donald Trump is set to meet new Israeli Prime Minister Gadi Eisenkot face to face to discuss Iran, Gaza, Syria and Lebanon.",
+        "bullets_bn": [
+          "আইসেনকোট রাষ্ট্রপতির মার-এ-লাগো বাসভবনে এই বৈঠকে অংশ নিচ্ছেন।",
+          "ইরানের পরমাণু অস্ত্র অর্জন রোধ করার বিষয়ে আইসেনকোটের দৃষ্টিভঙ্গি বুঝতে চান ট্রাম্প।",
+          "ট্রাম্পের ২০ দফা শান্তি পরিকল্পনা মেনে নেওয়ার বিষয়ে নতুন সরকারের সদিচ্ছা যাচাই করবেন ট্রাম্প।"
+        ],
+        "bullets_en": [
+          "Eisenkot is attending the sit-down at the President's Mar-a-Lago residence.",
+          "Trump plans to get a better understanding of Eisenkot's vision on preventing Iran from obtaining a nuclear weapon.",
+          "Trump will gauge the new Israeli government's willingness to accept his 20-point peace plan for Gaza."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গত ১০ ডিসেম্বর দায়িত্ব গ্রহণকারী গাদি আইসেনকোট মধ্যপন্থী ইয়াশার পার্টির নেতৃত্ব দিচ্ছেন এবং তিনি সাবেক প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহুর তুলনায় কম কঠোর অবস্থান ইঙ্গিত দিয়েছেন। নেতানিয়াহু মার্কিন প্রেসিডেন্ট ট্রাম্পের দীর্ঘদিনের মিত্র হওয়া সত্ত্বেও মাঝে মধ্যে রিপাবলিকান প্রেসিডেন্টকে হতাশ করেছিলেন এবং গাজায় নতুন শাসন ব্যবস্থা গঠনে মাসের পর মাস সিদ্ধান্ত বিলম্বিত করেছিলেন। ট্রাম্প অক্টোবরের ইসরায়েলি নির্বাচনে নেতানিয়াহুকে সমর্থন করলেও ইরানের বিষয়ে আইসেনকোটের সঙ্গে একই তরঙ্গের মিল রয়েছে বলে জানিয়েছেন।",
+        "details_en": "Gadi Eisenkot, who took office on December 10 and leads the Yashar party, has signalled a less hard-line tone than former Prime Minister Benjamin Netanyahu. Netanyahu had delayed decisions on establishing a new governance mechanism in Gaza and at times frustrated Trump, though Trump endorsed him in the October election and noted he is on the same wavelength with Eisenkot on Iran.",
+        "hook_bn": "ট্রাম্প ও আইসেনকোটের প্রথম মুখোমুখি বৈঠক",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T07:06:02.209804+00:00"
       }
     }
   ]
