@@ -1,296 +1,376 @@
 {
-  "updated_at": "2026-12-22T16:00:58.500519",
-  "total_stories": 4,
+  "updated_at": "2026-12-22T17:00:56.914253",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "3b655c22-733a-5611-b0a4-fba3afd8236a",
+      "story_id": "f6a1dcf7-d8d4-565c-8f68-91b9c64f54ac",
       "primary_category": "economy_business",
       "interest_categories": [
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-04-30%2Fsm6kn3jt%2FNilphamariEpz.jpg?rect=0%2C96%2C5120%2C2688&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-22T16:24:38+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.0723,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/industry/kj4lys677m",
+          "title": "ইপিজেডের শ্রমিকদের জন্য নতুন মজুরি বোর্ড গঠন",
+          "snippet": "ইপিজেডের শ্রমিকদের জন্য নতুন মজুরি বোর্ড গঠন"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/govt-forms-wage-board-for-epz-workers",
+          "title": "Govt forms wage board for EPZ workers",
+          "snippet": "Govt forms wage board for EPZ workers"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইপিজেডের শ্রমিকদের নতুন মজুরি নির্ধারণে ১১ সদস্যের বোর্ড গঠন",
+        "title_en": "Govt forms 11-member board to fix EPZ workers wages",
+        "summary_bn": "রপ্তানি প্রক্রিয়াকরণ অঞ্চলের শ্রমিকদের নতুন ন্যূনতম মজুরি নির্ধারণের জন্য সরকার ১১ সদস্যের একটি নিম্নতম মজুরি বোর্ড গঠন করেছে।",
+        "summary_en": "The government has formed an 11-member minimum wage board to determine new minimum wages for export processing zone workers.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T16:24:38+00:00",
+        "lead_bn": "রপ্তানি প্রক্রিয়াকরণ অঞ্চলের শ্রমিকদের নতুন ন্যূনতম মজুরি নির্ধারণের জন্য সরকার ১১ সদস্যের একটি নিম্নতম মজুরি বোর্ড গঠন করেছে।",
+        "lead_en": "The government has formed an 11-member minimum wage board to determine new minimum wages for export processing zone workers.",
+        "bullets_bn": [
+          "বেপজার নির্বাহী চেয়ারম্যান মেজর জেনারেল মোহাম্মদ মোয়াজ্জেম হোসেনকে এই মজুরি বোর্ডের চেয়ারম্যান করা হয়েছে।",
+          "বোর্ডে বিনিয়োগকারীদের প্রতিনিধি হিসেবে রয়েছেন শাহাদাত মোশাররফ খান ও শরীফ জহির।",
+          "শ্রমিক প্রতিনিধি হিসেবে বোর্ডে আছেন জাহাঙ্গীর আলম ও রেশমা বেগম।"
+        ],
+        "bullets_en": [
+          "BEPZA Executive Chairman Major General Mohammad Moazzem Hossain has been appointed as the chairman of the wage board.",
+          "Shahadat Mosharraf Khan and Sharif Zahir are included in the board as investor representatives.",
+          "Jahangir Alam and Reshma Begum serve as the worker representatives on the board."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বর্তমানে ইপিজেডের শ্রমিকদের ন্যূনতম মাসিক মজুরি ১২ হাজার ৮০০ টাকা। সম্প্রতি ইপিজেডের বাইরের তৈরি পোশাকশিল্পের শ্রমিকদের ন্যূনতম মাসিক মজুরি ১৭ হাজার টাকা নির্ধারণ করার পরিপ্রেক্ষিতে ইপিজেডের শ্রমিকদের জন্য এই নতুন মজুরি কাঠামো নির্ধারণের উদ্যোগ নেওয়া হয়েছে।",
+        "details_en": "Currently, the minimum monthly wage for EPZ workers is 12,800 Taka. This initiative to set a new wage structure for EPZ workers comes after the minimum monthly wage for garment workers outside EPZs was recently set at 17,000 Taka.",
+        "hook_bn": "ইপিজেড শ্রমিকদের নতুন মজুরি বোর্ড গঠন",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": "ইপিজেডের শ্রমিকদের জন্য নতুন মজুরি কাঠামো কেমন হওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T17:02:32.919132+00:00"
+      }
+    },
+    {
+      "story_id": "65be7dee-0f67-5a74-bbfd-51ab6082cee8",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Ecnec",
-        "#TariqueRahman"
+        "#ChittagongUniversity",
+        "#DependentQuota",
+        "#StudentProtest"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/22/ecnec_meeting.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/09/01/whatsapp_image_2025-09-01_at_12.56.45.jpeg",
       "image_caption": null,
-      "published_at": "2026-12-22T15:35:00+00:00",
+      "published_at": "2026-12-22T16:10:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.1185,
+      "importance_score": 7.25,
+      "rank_score": 5.0014,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/ecnec-okays-14-projects-worth-tk14032cr-1640426",
-          "title": "Ecnec okays 14 projects worth Tk14,032cr",
-          "snippet": "Ecnec okays 14 projects worth Tk14,032cr"
+          "url": "https://www.tbsnews.net/bangladesh/cu-drops-dependent-quota-year-students-hunger-strike-seek-abolition-1640486",
+          "title": "CU drops dependent quota for this year; students on hunger strike seek abolition",
+          "snippet": "CU drops dependent quota for this year; students on hunger strike seek abolition"
         },
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/bb-bring-all-banks-under-asset-quality-review-4367156",
-          "title": "BB to review asset quality of eight more banks",
-          "snippet": "BB to review asset quality of eight more banks"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/14-thousand-crore-projects-approved/",
-          "title": "একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন",
-          "snippet": "একনেকে ১৪ হাজার কোটি টাকার ১৪ প্রকল্প অনুমোদন"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/a7nr62uy0p",
+          "title": "অবশেষে ভর্তিতে পোষ্য কোটা বাতিলের ঘোষণা, সিন্ডিকেটের সিদ্ধান্ত চান অনশনরত শিক্ষার্থীরা",
+          "snippet": "অবশেষে ভর্তিতে পোষ্য কোটা বাতিলের ঘোষণা, সিন্ডিকেটের সিদ্ধান্ত চান অনশনরত শিক্ষার্থীরা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "একনেক সভায় ১৪ হাজার ৩২ কোটি টাকার ১৪টি প্রকল্প অনুমোদন",
-        "title_en": "Ecnec approves 14 projects involving Tk14,032 crore",
-        "summary_bn": "জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির সভায় মোট ১৪ হাজার ৩২ কোটি ২৯ লাখ টাকা ব্যয়ের ১৪টি প্রকল্প অনুমোদন দেওয়া হয়েছে।",
-        "summary_en": "The Executive Committee of the National Economic Council approved 14 projects involving a total cost of Tk14,032.29 crore.",
+        "title_bn": "চট্টগ্রাম বিশ্ববিদ্যালয় ২০২৬-২৭ সেশনের ভর্তিতে পোষ্য কোটা বাতিল করেছে",
+        "title_en": "Chittagong University cancels dependent quota for 2026-27 admission tests",
+        "summary_bn": "চট্টগ্রাম বিশ্ববিদ্যালয় ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি পরীক্ষায় পোষ্য কোটা বাতিল করলেও অনশনরত তিন শিক্ষার্থী স্থায়ীভাবে তা বাতিলের দাবিতে অনশন চালিয়ে যাচ্ছেন।",
+        "summary_en": "Chittagong University has cancelled the dependent quota for its 2026-27 undergraduate admission tests, but three protesting students continue their hunger strike.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T15:35:00+00:00",
-        "lead_bn": "জাতীয় অর্থনৈতিক পরিষদের নির্বাহী কমিটির সভায় মোট ১৪ হাজার ৩২ কোটি ২৯ লাখ টাকা ব্যয়ের ১৪টি প্রকল্প অনুমোদন দেওয়া হয়েছে।",
-        "lead_en": "The Executive Committee of the National Economic Council approved 14 projects involving a total cost of Tk14,032.29 crore.",
+        "published_at": "2026-12-22T16:10:00+00:00",
+        "lead_bn": "চট্টগ্রাম বিশ্ববিদ্যালয় ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি পরীক্ষায় পোষ্য কোটা বাতিল করলেও অনশনরত তিন শিক্ষার্থী স্থায়ীভাবে তা বাতিলের দাবিতে অনশন চালিয়ে যাচ্ছেন।",
+        "lead_en": "Chittagong University has cancelled the dependent quota for its 2026-27 undergraduate admission tests, but three protesting students continue their hunger strike.",
         "bullets_bn": [
-          "অনুমোদিত প্রকল্পের মধ্যে নয়টি নতুন প্রকল্প এবং পাঁচটি সংশোধিত প্রকল্প রয়েছে।",
-          "প্রকল্প ব্যয়ের মধ্যে ১১ হাজার ৯৯৮ কোটি ৭৯ লাখ টাকা সরকারি তহবিল থেকে আসবে।",
-          "সভায় প্রধানমন্ত্রী ও একনেক চেয়ারপারসন তারিক রহমান সভাপতিত্ব করেন।"
+          "উপাচার্য অধ্যাপক মোহাম্মদ আল-ফরকান ২২ ডিসেম্বর সন্ধ্যা সাড়ে সাতটায় সেনেট রুমে আয়োজিত সংবাদ সম্মেলনে এই বাতিলের ঘোষণা দেন।",
+          "তিন শিক্ষার্থী প্রশাসনিক ভবনের সামনে অন্তত রাত নয়টা পর্যন্ত অনশন চালিয়ে যান, যা তখন ৫৩ ঘণ্টার বেশি সময় ধরে চলছিল।",
+          "প্রথমে ছাত্রদল, ছাত্রশিবির ও ছাত্রশক্তি প্রশাসনের কাছে কোটা শূন্যে নামানোর দাবি জানিয়ে বৈঠক থেকে ওয়াকআউট করে।"
         ],
         "bullets_en": [
-          "The approved projects include nine new projects and five revised ones.",
-          "Of the total cost, Tk11,998.79 crore will come from government funds.",
-          "Prime Minister and Ecnec Chairperson Tarique Rahman chaired the meeting."
+          "Vice-Chancellor Professor Mohammad Al-Forkan announced the cancellation at a press conference in the Senate Room on 22 December.",
+          "The three students continued their hunger strike in front of the administrative building until at least 9pm, lasting over 53 hours.",
+          "Earlier, Chhatra Dal, Chhatra Shibir and Chhatra Shakti demanded the quota be reduced to zero and walked out of a meeting."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রাজধানীর সচিবালয়ে অনুষ্ঠিত একনেক সভায় পানি সম্পদ মন্ত্রণালয়, স্থানীয় সরকার বিভাগ এবং কৃষি মন্ত্রণালয়ের বিভিন্ন প্রকল্প অনুমোদন পায়। এর মধ্যে পানি সম্পদ মন্ত্রণালয়ের তিনটি এবং স্থানীয় সরকার বিভাগের ছয়টি প্রকল্প রয়েছে। এছাড়া বাংলাদেশ ব্যাংক এশীয় উন্নয়ন ব্যাংকের সহায়তায় নয়টি ব্যাংকের এয়ার কিউআর ইতোমধ্যে সম্পন্ন করেছে এবং আরও আটটি ব্যাংকের সম্পদ গুণগত মান পর্যালোচনা করবে।",
-        "details_en": "The Ecnec meeting held at the capital's Secretariat approved projects under the Ministry of Water Resources, the Local Government Division, and the Ministry of Agriculture. These include three projects from the water resources ministry and six under the local government division. Meanwhile, Bangladesh Bank has completed AQRs of nine banks with ADB support and will review asset quality of eight more banks.",
-        "hook_bn": "একনেকে ১৪ হাজার কোটি টাকার প্রকল্প অনুমোদন",
+        "details_bn": "আন্দোলনরত শিক্ষার্থীরা হলেন ইতিহাস বিভাগের এমফিল গবেষক ও বিপ্লব ছাত্র ঐক্যের বিশ্ববিদ্যালয় শাখার আহ্বায়ক তাহসান হাবিব, চারুকলা ইনস্টিটিউটের তৃতীয় বর্ষের শিক্ষার্থী ও সংগঠনের যুগ্ম সদস্য সচিব শাহরিয়ার হাসান এবং ইসলামিক ইতিহাস ও সংস্কৃতি বিভাগের তৃতীয় বর্ষের শিক্ষার্থী মানিক প্রামাণিক।",
+        "details_en": "The protesting students are Tahsan Habib, convener of Biplabi Chhatra Oikya's university unit and an MPhil student in history; Shahriar Hasan, joint member secretary and a fine arts student; and Manik Pramanik, an islamic history and culture student.",
+        "hook_bn": "চবিতে পোষ্য কোটা বাতিল, অনশন চলছে",
+        "kicker_bn": "কোটা আন্দোলন",
+        "share_value": false,
+        "question_bn": "বিশ্ববিদ্যালয় ভর্তি পরীক্ষায় কোটা ব্যবস্থা নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T17:02:32.919132+00:00"
+      }
+    },
+    {
+      "story_id": "e19b06de-ae22-5daf-a8e6-4a3c738f6e0d",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1758002466985-374dd65d2e76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFzc2VuZ2VyJTIwYnVzJTIwY2F0Y2hlcyUyMGZpcmUlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTc5NTg5MTh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-22T16:45:59+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.8478,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1192964",
+          "title": "মিরপুরে যাত্রীবাহী বাসে আগুন",
+          "snippet": "মিরপুরে যাত্রীবাহী বাসে আগুন"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/507288",
+          "title": "মিরপুরে যাত্রীবাহী বাসে আগুন",
+          "snippet": "মিরপুরে যাত্রীবাহী বাসে আগুন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মিরপুরে যাত্রীবাহী বাসে আগুন",
+        "title_en": "Passenger bus catches fire in Mirpur",
+        "summary_bn": "রাজধানীর মিরপুর ১০ নম্বর এলাকায় রাজধানী সুপার সার্ভিস নামের একটি যাত্রীবাহী বাসে আগুনের ঘটনা ঘটেছে।",
+        "summary_en": "A passenger bus named Rajdhani Super Service has caught fire in the Mirpur 10 area of the capital.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T16:45:59+00:00",
+        "lead_bn": "রাজধানীর মিরপুর ১০ নম্বর এলাকায় রাজধানী সুপার সার্ভিস নামের একটি যাত্রীবাহী বাসে আগুনের ঘটনা ঘটেছে।",
+        "lead_en": "A passenger bus named Rajdhani Super Service has caught fire in the Mirpur 10 area of the capital.",
+        "bullets_bn": [
+          "আগুন লাগার ঘটনায় যাত্রীবাহী বাসটি ক্ষতিগ্রস্ত হয়েছে।",
+          "ঘটনাটি ঘটেছে মিরপুর ১০ নম্বর এলাকায়।",
+          "আগুন লাগা বাসটির নাম রাজধানী সুপার সার্ভিস।"
+        ],
+        "bullets_en": [
+          "The passenger bus was damaged in the fire incident.",
+          "The incident took place in the Mirpur 10 area.",
+          "The bus that caught fire is named Rajdhani Super Service."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "মিরপুরে যাত্রীবাহী বাসে আগুন",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 3,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T16:03:32.756134+00:00"
+        "checked_at": "2026-12-22T17:02:32.919132+00:00"
       }
     },
     {
-      "story_id": "c244bf17-2ef4-57f8-b17a-4adae5f86483",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#GPHIspat",
-        "#BangladeshBank",
-        "#DhakaStockExchange"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z3BoJTIwaXNwYXQlMjBpc3N1ZSUyMGJvbmQlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk3OTU1Mzc5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-22T15:45:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5432,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/stocks/gph-ispat-issue-tk14010cr-bond-sukuk-refinance-bank-loans-1640451",
-          "title": "GPH Ispat to issue Tk14,010cr bond, Sukuk to refinance bank loans",
-          "snippet": "GPH Ispat to issue Tk14,010cr bond, Sukuk to refinance bank loans"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জিপিট এইচ ইস্পাত ঋণ পরিশোধের জন্য ১৪,০১০ কোটি টাকার বন্ড ও সুকুক ছাড়বে।",
-        "title_en": "GPH Ispat to issue Tk14,010cr bond and Sukuk to refinance bank loans.",
-        "summary_bn": "তালিকায় থাকা ইস্পাত প্রস্তুতকারক প্রতিষ্ঠান জিপিট এইচ ইস্পাত লিমিটেড ব্যাংক ঋণ পরিশোধের জন্য ১৪,০১০ কোটি টাকা পর্যন্ত তোলার পরিকল্পনা করেছে।",
-        "summary_en": "Listed steelmaker GPH Ispat Limited plans to raise up to Tk14,010 crore to refinance its existing bank loans.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-22T15:45:00+00:00",
-        "lead_bn": "তালিকায় থাকা ইস্পাত প্রস্তুতকারক প্রতিষ্ঠান জিপিট এইচ ইস্পাত লিমিটেড ব্যাংক ঋণ পরিশোধের জন্য ১৪,০১০ কোটি টাকা পর্যন্ত তোলার পরিকল্পনা করেছে।",
-        "lead_en": "Listed steelmaker GPH Ispat Limited plans to raise up to Tk14,010 crore to refinance its existing bank loans.",
-        "bullets_bn": [
-          "প্রতিষ্ঠানটি ১৩,৩১০ কোটি টাকার জিপিট এইচ ইস্পাত টেকসই শিল্প উন্নয়ন বন্ড এবং ৭০০ কোটি টাকার সুকুক ইস্যু করবে।",
-          "বন্ড ও সুকুক উভয়ের মেয়াদ হবে তিন বছর এবং এগুলো প্রাইভেট প্লেসমেন্টের মাধ্যমে ইস্যু করা হবে।",
-          "ঢাকা স্টক এক্সচেঞ্জে কোম্পানিটির শেয়ারের দাম দশমিক ৬৩ শতাংশ কমে ১৫ টাকা ৭০ পয়সায় দাঁড়িয়েছে।"
-        ],
-        "bullets_en": [
-          "The company will issue a zero-coupon bond worth up to Tk13,310 crore and a sukuk worth up to Tk700 crore.",
-          "Both instruments will have a tenure of three years and will be issued through private placement.",
-          "The share price edged down 0.63% to close at Tk15.70 at the Dhaka Stock Exchange."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "কোম্পানিটির বর্তমান ব্যাংক ঋণ পুনর্গঠনের জন্য প্রায় ৩৬টি ঋণদাতা ব্যাংকের সমন্বয়ে গঠিত বাংলাদেশ ব্যাংকের একটি কমিটি গত ২৪ নভেম্বর গভর্নর বরাবর একটি প্রস্তাব পেশ করে। ব্যাংকারদের প্রস্তাব অনুযায়ী, অংশগ্রহণকারী ব্যাংকগুলো তাদের বিদ্যমান ঋণ এক্সপোজারের বিপরীতে বন্ডগুলো কিনবে এবং তিন বছর পর বন্ডগুলো ১২ বছর মেয়াদী অগ্রাধিকার শেয়ারে রূপান্তরিত হবে।",
-        "details_en": "A committee formed by Bangladesh Bank comprising lending banks proposed converting GPH Ispat's loans of approximately Tk10,500 crore into three-year zero-coupon bonds. Under the proposal, participating banks would purchase the bonds against their exposure, which would be converted into preference shares after three years.",
-        "hook_bn": "১৪ হাজার কোটি টাকার বন্ড ছাড়ছে জিপিট এইচ ইস্পাত",
-        "kicker_bn": "বন্ড ইস্যু",
-        "share_value": false,
-        "question_bn": "ব্যাংক ঋণ পরিশোধে করপোরেট বন্ড বা সুকুক চালুর এই উদ্যোগকে আপনি কীভাবে দেখেন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-22T16:03:32.756134+00:00"
-      }
-    },
-    {
-      "story_id": "03408bf7-f3a0-5d7d-933f-480d59e33985",
+      "story_id": "fb24b9f5-131b-5ed9-9f76-88e8fa07c3a3",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "economy_business"
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Chauddagram",
-        "#BangladeshPolice",
-        "#ChhatraLeague",
-        "#Cumilla"
+        "#ChattogramCentralJail",
+        "#AwamiLeague",
+        "#MansurRashidChowdhury"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/22/oc_arif.png",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/21/dead_2.jpg",
       "image_caption": null,
-      "published_at": "2026-12-22T15:35:00+00:00",
+      "published_at": "2026-12-22T16:05:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.437,
+      "importance_score": 6.25,
+      "rank_score": 3.699,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/chauddagram-oc-withdrawn-after-audio-clip-bcl-leader-goes-viral-1640421",
-          "title": "Chauddagram OC withdrawn after audio clip with BCL leader goes viral",
-          "snippet": "Chauddagram OC withdrawn after audio clip with BCL leader goes viral"
+          "url": "https://www.tbsnews.net/bangladesh/al-leader-dies-after-falling-ill-chattogram-central-jail-1640476",
+          "title": "AL leader dies after falling ill at Chattogram central jail",
+          "snippet": "AL leader dies after falling ill at Chattogram central jail"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/politics/post-1236624/",
+          "title": "কারাগারে অসুস্থ হয়ে কার্যক্রম নিষিদ্ধ আ.লীগ নেতার মৃত্যু",
+          "snippet": "কারাগারে অসুস্থ হয়ে কার্যক্রম নিষিদ্ধ আ.লীগ নেতার মৃত্যু"
         }
       ],
       "daily_buzz": {
-        "title_bn": "চৌদ্দগ্রাম থানার ওসি মুহাম্মদ Arif Hossain প্রত্যাহার",
-        "title_en": "Chauddagram police station OC Muhammad Arif Hossain withdrawn",
-        "summary_bn": "চৌদ্দগ্রাম মডেল থানার ভারপ্রাপ্ত কর্মকর্তা মুহাম্মদ Arif Hossainকে প্রত্যাহার করে পুলিশ লাইন্সে সংযুক্ত করা হয়েছে।",
-        "summary_en": "Officer-in-charge of Chauddagram Model Police Station Muhammad Arif Hossain has been withdrawn and attached to the Police Lines.",
+        "title_bn": "চট্টগ্রাম কারাগারে অসুস্থ হয়ে আওয়ামী লীগ নেতার মৃত্যু",
+        "title_en": "Awami League leader dies in Chattogram jail",
+        "summary_bn": "চট্টগ্রাম কেন্দ্রীয় কারাগারে অসুস্থ হয়ে পড়ার পর হাসপাতালে চিকিৎসাধীন অবস্থায় মনসুর রশীদ চৌধুরী নামের এক আওয়ামী লীগ নেতা মারা গেছেন।",
+        "summary_en": "Awami League leader Mansur Rashid Chowdhury died at a hospital after falling ill inside Chattogram Central Jail.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "economy_business"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T15:35:00+00:00",
-        "lead_bn": "চৌদ্দগ্রাম মডেল থানার ভারপ্রাপ্ত কর্মকর্তা মুহাম্মদ Arif Hossainকে প্রত্যাহার করে পুলিশ লাইন্সে সংযুক্ত করা হয়েছে।",
-        "lead_en": "Officer-in-charge of Chauddagram Model Police Station Muhammad Arif Hossain has been withdrawn and attached to the Police Lines.",
+        "published_at": "2026-12-22T16:05:00+00:00",
+        "lead_bn": "চট্টগ্রাম কেন্দ্রীয় কারাগারে অসুস্থ হয়ে পড়ার পর হাসপাতালে চিকিৎসাধীন অবস্থায় মনসুর রশীদ চৌধুরী নামের এক আওয়ামী লীগ নেতা মারা গেছেন।",
+        "lead_en": "Awami League leader Mansur Rashid Chowdhury died at a hospital after falling ill inside Chattogram Central Jail.",
         "bullets_bn": [
-          "নিষিদ্ধ ঘোষিত বাংলাদেশ ছাত্রলীগের এক নেতার সঙ্গে কথোপকথনের অডিও সামাজিক যোগাযোগ মাধ্যমে ছড়িয়ে পড়ার পর এই সিদ্ধান্ত নেওয়া হয়।",
-          "অতিরিক্ত পুলিশ সুপার Md Lutfar Rahman (২২ ডিসেম্বর) বিষয়টি নিশ্চিত করেছেন।",
-          "কথোপকথনের ওই অডিও রেকর্ডটি এডিট করা হয়েছে বলে দাবি করেছেন অভিযুক্ত ওসি।"
+          "দুপুরে কারাগারের ভেতরে অসুস্থ হয়ে মাটিতে পড়ে যান মনসুর রশীদ চৌধুরী।",
+          "তাকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে নেওয়া হলে চিকিৎসক মৃত ঘোষণা করেন।",
+          "মৃত্যুর পর একটি সুরতহাল প্রতিবেদন তৈরি করা হয়েছে বলে জানিয়েছেন জ্যেষ্ঠ জেল সুপার মো. ইকবাল হোসেন।"
         ],
         "bullets_en": [
-          "The development followed the circulation of an audio clip of a phone conversation between him and a BCL leader.",
-          "Additional superintendent of police Md Lutfar Rahman confirmed the development today (22 December).",
-          "The OC claimed that the audio recording appeared to have been edited."
+          "Mansur Rashid Chowdhury collapsed on the jail premises around noon.",
+          "He was rushed to Chattogram Medical College Hospital where doctors declared him dead.",
+          "Senior Jail Superintendent Md Iqbal Hossain said an inquest report was prepared following his death."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সামাজিক যোগাযোগ মাধ্যমে ছড়িয়ে পড়া দুই মিনিট তিন সেকেন্ডের অডিও ক্লিপটিতে চৌদ্দগ্রাম পৌরসভা শাখা ছাত্রলীগের সাধারণ সম্পাদক Jamshed Alam Noyon ও ওসির কথোপকথন শোনা যায়। রেকর্ডে কুমিল্গাকে আওয়ামী লীগের ঘাঁটি হিসেবে উল্লেখ করা এবং স্থানীয় সংসদ সদস্য Dr Syed Abdullah Mohammed Taher সম্পর্কে মন্তব্য করার অভিযোগ রয়েছে। এছাড়া ১৭ নভেম্বর দাতা এলাকায় Mehedi-র নেতৃত্বে হওয়া মিছিল নিয়ে কোনো মামলা বা গ্রেপ্তার না করার আশ্বাসের বিষয়টিও অডিওতে উঠে আসে।",
-        "details_en": "A two-minute-and-three-second audio clip of a phone conversation between Arif and Jamshed Alam Noyon, general secretary of the Chauddagram municipal unit of the BCL, went viral on social media. In the recording, the OC allegedly discussed Cumilla as an Awami League stronghold and mentioned local MP Dr Syed Abdullah Mohammed Taher, alongside assuring no arrests or cases over a 17 November procession led by Mehedi in the Datma area.",
-        "hook_bn": "ফাঁস হওয়া অডিওর পর চৌদ্দগ্রামের ওসি প্রত্যাহার",
+        "details_bn": "চকবাজার থানায় দায়ের করা একটি মামলায় গ্রেফতার হয়ে গত ২১ নভেম্বর চট্টগ্রাম কেন্দ্রীয় কারাগারে যান মনসুর রশীদ চৌধুরী। তিনি রাউজান উপজেলার ৭ নম্বর রাউজান সদর ইউনিয়ন ইউনিটের সহকারী দফতর সম্পাদক ছিলেন।",
+        "details_en": "Mansur Rashid Chowdhury was taken to Chattogram Central Jail on 21 November after being arrested in a case filed with Chawkbazar Police Station. He was the assistant office secretary of the Awami League's No. 7 Raozan Sadar Union unit in Raozan upazila.",
+        "hook_bn": "চট্টগ্রাম কারাগারে আওয়ামী লীগ নেতার মৃত্যু",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
+      "desk_importance": 6.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T16:03:32.756134+00:00"
+        "checked_at": "2026-12-22T17:02:32.919132+00:00"
       }
     },
     {
-      "story_id": "16810ad8-88e3-5d65-a4cf-b94f5401c55a",
-      "primary_category": "world_diplomacy",
+      "story_id": "bdcbeafc-6815-5610-9f70-e89c28c987c7",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "economy_business"
+        "economy_business",
+        "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#AnwarIbrahim",
-        "#Malaysia",
-        "#UMNO",
-        "#BarisanNasional"
+        "#BangladeshBank",
+        "#MerchantBanks",
+        "#ForeignInvestors",
+        "#StockMarket"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Malaysia-PM-Anwar-Ibrahim-final_0.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/03/22/tax-money-budget-tbs.jpg",
       "image_caption": null,
-      "published_at": "2026-12-22T13:16:59+00:00",
+      "published_at": "2026-12-22T15:35:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.1338,
+      "importance_score": 6.0,
+      "rank_score": 3.3119,
       "sources": [
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/global-economy/south-east-asia/news/malaysia-pm-anwar-rejects-calls-dissolve-parliament-4367071",
-          "title": "Malaysia PM Anwar rejects calls to dissolve parliament",
-          "snippet": "Malaysia PM Anwar rejects calls to dissolve parliament"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/stocks/merchant-banks-can-now-handle-foreign-investors-share-accounts-1640436",
+          "title": "Merchant banks can now handle foreign investors' share accounts",
+          "snippet": "Merchant banks can now handle foreign investors' share accounts"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিম সংসদ ভেঙে দেওয়ার আহ্বান প্রত্যাখ্যান করেছেন।",
-        "title_en": "Malaysia PM Anwar Ibrahim rejects calls to dissolve parliament.",
-        "summary_bn": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিম সংসদ ভেঙে দেওয়ার আহ্বান প্রত্যাখ্যান করে জানিয়েছেন যে তার সরকার পুরো পাঁচ বছরের মেয়াদেই ক্ষমতায় থাকবে।",
-        "summary_en": "Malaysia Prime Minister Anwar Ibrahim rejected calls to dissolve parliament, insisting his government will remain in place for the full five-year term.",
+        "title_bn": "মার্চেন্ট ব্যাংকগুলো এখন বৈদেশিক বিনিয়োগকারীদের শেয়ার হিসাব পরিচালনা করতে পারবে।",
+        "title_en": "Merchant banks can now handle foreign investors share accounts.",
+        "summary_bn": "স্থানীয় মার্চেন্ট ব্যাংকগুলো বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশনের লাইসেন্স নিয়ে নিতে অ্যাকাউন্টের মাধ্যমে বিদেশি বিনিয়োগকারীদের শেয়ারবাজার লেনদেন পরিচালনা করতে পারবে।",
+        "summary_en": "Local merchant banks licensed by the BSEC can now handle share market transactions for foreign investors through Nitas.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "economy_business"
+          "economy_business",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T13:16:59+00:00",
-        "lead_bn": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিম সংসদ ভেঙে দেওয়ার আহ্বান প্রত্যাখ্যান করে জানিয়েছেন যে তার সরকার পুরো পাঁচ বছরের মেয়াদেই ক্ষমতায় থাকবে।",
-        "lead_en": "Malaysia Prime Minister Anwar Ibrahim rejected calls to dissolve parliament, insisting his government will remain in place for the full five-year term.",
+        "published_at": "2026-12-22T15:35:00+00:00",
+        "lead_bn": "স্থানীয় মার্চেন্ট ব্যাংকগুলো বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশনের লাইসেন্স নিয়ে নিতে অ্যাকাউন্টের মাধ্যমে বিদেশি বিনিয়োগকারীদের শেয়ারবাজার লেনদেন পরিচালনা করতে পারবে।",
+        "lead_en": "Local merchant banks licensed by the BSEC can now handle share market transactions for foreign investors through Nitas.",
         "bullets_bn": [
-          "বারিসান ন্যাশনাল জোট এবং এর প্রধান দল ইউএমএনও আনোয়ারের ঐক্যের সরকারের ওপর থেকে সমর্থন প্রত্যাহার করেছে।",
-          "সাবেক মিত্ররা আনোয়ারকে ক্ষমতা আনা চুক্তির বরখেলাফের অভিযোগ তুলে আগাম নির্বাচনের আহ্বান জানায়।",
-          "আনোয়ারের মনোনীত উপপ্রধান হিসেবে শপথ গ্রহণ অনুষ্ঠানে মোহামেদ খালেদ নর্ডিন অংশ নেননি।"
+          "বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রা বিনিয়োগ বিভাগ ২২ ডিসেম্বর এই সিদ্ধান্ত জানায় এবং নতুন নিয়ম অবিলম্বে কার্যকর হয়।",
+          "বিদেশি বিনিয়োগকারীরা স্থানীয় মার্চেন্ট ব্যাংককে আনুষ্ঠানিকভাবে নিয়োগ দিলেই ব্যাংকগুলো এই লেনদেন করতে পারবে।",
+          "আইডিএলসি ইনভেস্টমেন্টস লিমিটেডের ব্যবস্থাপনা পরিচালক মেসবাহ উদ্দিন আহমেদ বলেন এটি তাদের জন্য নতুন ব্যবসার সুযোগ তৈরি করবে।"
         ],
         "bullets_en": [
-          "Former allies from the Barisan Nasional coalition and UMNO withdrew support for Anwar's unity government.",
-          "The allies accused Anwar of violating an agreement and urged him to dissolve parliament and call early elections.",
-          "UMNO stalwart Mohamed Khaled Nordin, picked by Anwar as his deputy, snubbed a swearing-in ceremony."
+          "Bangladesh Bank announced the decision on 22 December and the new rule takes effect immediately.",
+          "Banks can carry out transactions through merchant banks when foreign investors officially appoint them.",
+          "Mesbah Uddin Ahmed of IDLC Investments Limited said this will open up a new business opportunity."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "২০২২ সালে ঝুলন্ত সংসদের পর একটি রাজনৈতিক সমঝোতা চুক্তির মাধ্যমে আনোয়ার ইব্রাহিম ক্ষমতায় আসেন। সাবেক মিত্ররা অভিযোগ করেছে যে আনোয়ার তাদের সেই চুক্তি লঙ্ঘন করেছেন এবং মন্ত্রিসভার সকল সদস্য পদত্যাগ করেছেন বলে গণ্য করা হবে। তবে আনোয়ার ফেসবুক পোস্টে জানান যে সরকার অর্থনীতি শক্তিশালী করা এবং জনগণের স্বার্থ রক্ষায় মনোযোগ বজায় রাখবে।",
-        "details_en": "Anwar Ibrahim came to power in 2022 following a hung parliament through a political cooperation agreement. Former allies accused him of violating the agreement and said all cabinet members were deemed to have resigned. Anwar stated in a Facebook post that his focus remains on strengthening the economy and safeguarding the people's interests.",
-        "hook_bn": "'সরকার পুরো পাঁচ বছর ক্ষমতায় থাকবে'",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "নিতা হলো একটি বিশেষ টাকা অ্যাকাউন্ট যা প্রবাসী বাংলাদেশি ও বিদেশি বিনিয়োগকারীরা বাংলাদেশের শেয়ারবাজারে শেয়ার কেনাবেচার জন্য ব্যবহার করেন। এতদিন কেবল নিবন্ধিত স্টকব্রোকাররাই তাদের পক্ষে এই লেনদেন পরিচালনা করতে পারতেন। এই নির্দেশিকাটি গত ১২ নভেম্বর ২০২৬ তারিখে বাংলাদেশ ব্যাংক কর্তৃক জারি করা নিতা লেনদেনের নিয়মের ওপর ভিত্তি করে তৈরি হয়েছে।",
+        "details_en": "A Nita is a special taka account used by non-resident Bangladeshis and foreign investors to buy and sell shares in Bangladesh. Until now, only registered stockbrokers could handle these transactions. The directive builds on an earlier Bangladesh Bank circular issued on 12 November 2026.",
+        "hook_bn": "মার্চেন্ট ব্যাংকগুলো এখন বিদেশি বিনিয়োগকারীদের তহবিল পরিচালনা করতে পারবে",
+        "kicker_bn": "নতুন নিয়ম",
+        "share_value": true,
+        "question_bn": "বিদেশি বিনিয়োগকারীদের জন্য মার্চেন্ট ব্যাংকগুলোর শেয়ার হিসাব পরিচালনার সুযোগ দেশের পুঁজিবাজারে কেমন প্রভাব ফেলবে বলে আপনার মনে হয়?"
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T16:03:32.756134+00:00"
+        "checked_at": "2026-12-22T17:02:32.919132+00:00"
       }
     }
   ]
