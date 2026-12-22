@@ -1,76 +1,223 @@
 {
-  "updated_at": "2026-12-22T09:00:52.028492",
-  "total_stories": 1,
+  "updated_at": "2026-12-22T10:00:50.954576",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "4421d1d2-9476-5429-8769-49f8cde95448",
+      "story_id": "d193f369-fe9b-5fb0-8803-a0497bcbd79b",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Chuadanga",
+        "#BorderGuardBangladesh",
+        "#India"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/22/bgb_drone_india.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-22T08:30:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 4.8145,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/bgb-fires-indian-drone-along-chuadanga-border-1639951",
+          "title": "BGB fires at Indian drone along Chuadanga border",
+          "snippet": "BGB fires at Indian drone along Chuadanga border"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/pfgtjpswcg",
+          "title": "দর্শনা সীমান্তে বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলি",
+          "snippet": "দর্শনা সীমান্তে বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলি"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চুয়াডাঙ্গা সীমান্তে ভারতীয় ড্রোনে বিজিবির গুলি",
+        "title_en": "BGB fires at Indian drone along Chuadanga border",
+        "summary_bn": "বাংলাদেশি সীমানায় প্রবেশ করার পর গত ২১ ডিসেম্বর চুয়াডাঙ্গার দর্শনা-জয়নগর সীমান্তে একটি ভারতীয় ড্রোনে তিন রাউন্ড গুলি চালায় বিজিবি।",
+        "summary_en": "Border Guard Bangladesh personnel fired three rounds at an Indian drone after it entered Bangladeshi territory in the Chuadanga border area.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T08:30:00+00:00",
+        "lead_bn": "বাংলাদেশি সীমানায় প্রবেশ করার পর গত ২১ ডিসেম্বর চুয়াডাঙ্গার দর্শনা-জয়নগর সীমান্তে একটি ভারতীয় ড্রোনে তিন রাউন্ড গুলি চালায় বিজিবি।",
+        "lead_en": "Border Guard Bangladesh personnel fired three rounds at an Indian drone after it entered Bangladeshi territory in the Chuadanga border area.",
+        "bullets_bn": [
+          "গুলি চালানোর পর ড্রোনটি দ্রুত ভারতীয় ভূখণ্ডে ফিরে যায়।",
+          "চুয়াডাঙ্গা-৬ বিজিবির পরিচালক লেফটেন্যান্ট কর্নেল নাজমুল হাসান এই ঘটনা নিশ্চিত করেছেন।",
+          "বিজিবি সীমান্ত নিরাপত্তা নিশ্চিত করতে এবং যেকোনো অপ্রীতিকর পরিস্থিতি মোকাবিলায় প্রস্তুত রয়েছে।"
+        ],
+        "bullets_en": [
+          "The drone quickly returned to Indian territory following the firing by the border guards.",
+          "Lieutenant Colonel Nazmul Hasan, director of Chuadanga-6 BGB, confirmed the incident.",
+          "The BGB is working to ensure security along the border and remains prepared to deal with any untoward incident."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এর আগে গত ১৭ ডিসেম্বর মেহেরপুরের গাংনী সীমান্ত এলাকা দিয়ে ভারতীয় ভূখণ্ড থেকে বাংলাদেশের আকাশসীমায় প্রবেশ করা একটি ড্রোনে এক রাউন্ড গুলি চালায় বিজিবি। সেসময় ড্রোনটি ভারতের দিকে উড়ে গিয়ে অদৃশ্য হয়ে যায়।",
+        "details_en": "Earlier on 17 December, BGB fired a shot at a drone that entered Bangladesh's airspace from Indian territory near the Gangni border in Meherpur, which then flew back towards India.",
+        "hook_bn": "দর্শনা সীমান্তে ভারতীয় ড্রোনে বিজিবির গুলি",
+        "kicker_bn": "সতর্কতা",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T10:01:50.213559+00:00"
+      }
+    },
+    {
+      "story_id": "6e792412-43bd-55d7-aeac-f1df93fd45c5",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/22/og_1797933052_6b2a47fc7b056.jpeg?w=1200&q=75",
+      "image_caption": null,
+      "published_at": "2026-12-22T09:50:52+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.1832,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192785",
+          "title": "শরীয়তপুরে সড়কে গাছ ফেলে অবরোধ, আড়াই ঘণ্টা পর যান চলাচল স্বাভাবিক",
+          "snippet": "শরীয়তপুরে সড়কে গাছ ফেলে অবরোধ, আড়াই ঘণ্টা পর যান চলাচল স্বাভাবিক"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শরীয়তপুরে সড়কে গাছ ফেলে অবরোধ করেছেন নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা",
+        "title_en": "Banned Awami League activists block roads with trees in Shariatpur",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা শরীয়তপুরের জাজিরায় সড়কে গাছ ফেলে অবরোধ সৃষ্টি করেন, যার ফলে দীর্ঘ সময় যান চলাচল বন্ধ থাকে।",
+        "summary_en": "Activists of the banned Awami League created blockades by placing trees on roads in Shariatpur's Jajira, disrupting traffic for hours.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-22T09:50:52+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা শরীয়তপুরের জাজিরায় সড়কে গাছ ফেলে অবরোধ সৃষ্টি করেন, যার ফলে দীর্ঘ সময় যান চলাচল বন্ধ থাকে।",
+        "lead_en": "Activists of the banned Awami League created blockades by placing trees on roads in Shariatpur's Jajira, disrupting traffic for hours.",
+        "bullets_bn": [
+          "শরীয়তপুর-ঢাকা মহাসড়ক ও কাজিরহাট-রূপবাবুর হাট সড়কে যান চলাচল বন্ধ হয়ে যায়।",
+          "গণির মোড় এলাকায় একটি যাত্রীবাহী বাসে ভাঙচুরের অভিযোগ উঠেছে।",
+          "আইনশৃঙ্খলা রক্ষাকারী বাহিনী ও ফায়ার সার্ভিসের সদস্যদের না পেয়ে যাত্রীরা নিজেরাই গাছ সরিয়ে নেন।"
+        ],
+        "bullets_en": [
+          "Traffic movement came to a halt on the Shariatpur-Dhaka highway and the Kazirhat-Rupbabur Hat road.",
+          "A passenger bus was reportedly vandalized in the Ganier Mor area during the blockade.",
+          "Passengers removed the trees themselves after failing to find law enforcement and fire service personnel."
+        ],
+        "impact_bn": "সড়ক অবরোধের কারণে ঢাকা ও শরীয়তপুরগামী যাত্রীরা চরম ভোগান্তিতে পড়েন এবং দীর্ঘ সময় যানজটে আটকে থাকেন।",
+        "impact_en": "Passengers traveling to and from Dhaka and Shariatpur faced severe suffering and remained stuck in long traffic jams due to the road blockades.",
+        "details_bn": "২২ ডিসেম্বর ২০২৬ তারিখে সকালে জাজিরা উপজেলার বিকেনগর আনন্দবাজার এলাকায় শরীয়তপুর-ঢাকা মহাসড়কে গাছের গুঁড়ি ফেলে ও টায়ার জ্বালিয়ে অবরোধ শুরু হয়। এরপর উত্তর ডুবলদিয়া ও মিরাশার চাষী বাজার এলাকায় বিকল্প সড়কে গাছ ফেলে ফের অবরোধ সৃষ্টি করা হয়। দীর্ঘ আড়াই ঘণ্টা পর ভুক্তভোগী যাত্রী ও চালকেরা নিজেরাই গাছ সরিয়ে যান চলাচল স্বাভাবিক করেন।",
+        "details_en": "On 22 December 2026, the blockade began in the morning by placing tree trunks and burning tires on the Shariatpur-Dhaka highway in the Bikenagar Anandabazar area of Jajira upazila. Later, blockades were newly created by cutting trees on alternative roads in the North Dubaldia and Mirashar Chashi Bazar areas. After being stuck for about two and a half hours, victimized passengers and drivers removed the trees themselves to normalize traffic.",
+        "hook_bn": "রাস্তায় আটকে থেকে মূল্যবান সময় নষ্ট হচ্ছে",
+        "kicker_bn": "সড়ক অবরোধ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-22T10:01:50.213559+00:00"
+      }
+    },
+    {
+      "story_id": "53fcfdd5-44aa-52f0-bd54-0d69f458d005",
       "primary_category": "society_education",
       "interest_categories": [
         "society_education",
-        "climate_environment",
-        "governance_law"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
         "#NationalAffairs"
       ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/lama.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2Fcv94ry6r%2FGrameenphone-Academy.jpg?rect=0%2C157%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-22T07:04:12+00:00",
+      "published_at": "2026-12-22T09:13:39+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.216,
+      "importance_score": 5.25,
+      "rank_score": 2.6329,
       "sources": [
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/bangladesh/post-1236266/",
-          "title": "লামার দুর্গম এলাকায় হামে ২ শিশুর মৃত্যু",
-          "snippet": "লামার দুর্গম এলাকায় হামে ২ শিশুর মৃত্যু"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/technology/906nfpjsq9",
+          "title": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ",
+          "snippet": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/two-mobile-operators-acquire-44mhz-spectrum-for-tk-257b",
+          "title": "Two mobile operators acquire 4.4MHz spectrum for Tk 2.57b",
+          "snippet": "Two mobile operators acquire 4.4MHz spectrum for Tk 2.57b"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বান্দরবানের লামার দুর্গম পাড়ায় হামে দুই শিশুর মৃতু্য",
-        "title_en": "Two children died from measles in a remote area of Lama, Bandarban",
-        "summary_bn": "বান্দরবানের লামার নতুন লাইল্যা পাড়ায় হামে আক্রান্ত হয়ে দুই শিশুর মৃতু্য হয়েছে এবং পাড়ার আরও ৩৫ জন মানুষ অসুস্থ রয়েছেন।",
-        "summary_en": "Two children died from measles in the remote new Lailya Para of Lama in Bandarban, and 35 other people in the hamlet are ill.",
+        "title_bn": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ",
+        "title_en": "Grameenphone Academy and National University take initiative to upskill 100,000 students",
+        "summary_bn": "গ্রামীণফোন একাডেমি এবং জাতীয় বিশ্ববিদ্যালয় যৌথভাবে ১ লাখ শিক্ষার্থীকে শিল্প খাতের উপযোগী দক্ষতায় গড়ে তুলবে।",
+        "summary_en": "Grameenphone Academy and National University will jointly develop industry-ready skills for 100,000 students.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "society_education",
-          "climate_environment",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-22T07:04:12+00:00",
-        "lead_bn": "বান্দরবানের লামার নতুন লাইল্যা পাড়ায় হামে আক্রান্ত হয়ে দুই শিশুর মৃতু্য হয়েছে এবং পাড়ার আরও ৩৫ জন মানুষ অসুস্থ রয়েছেন।",
-        "lead_en": "Two children died from measles in the remote new Lailya Para of Lama in Bandarban, and 35 other people in the hamlet are ill.",
+        "published_at": "2026-12-22T09:13:39+00:00",
+        "lead_bn": "গ্রামীণফোন একাডেমি এবং জাতীয় বিশ্ববিদ্যালয় যৌথভাবে ১ লাখ শিক্ষার্থীকে শিল্প খাতের উপযোগী দক্ষতায় গড়ে তুলবে।",
+        "lead_en": "Grameenphone Academy and National University will jointly develop industry-ready skills for 100,000 students.",
         "bullets_bn": [
-          "মৃত শিশু দুটি হচ্ছে দুই বছরের রিয়ং ম্রো ও তিন বছরের রিংরাও ম্রো।",
-          "খবর পেয়ে স্বাস্থ্য বিভাগের একটি বিশেষ মেডিকেল টিম ছয় ঘণ্টা হেঁটে ঘটনাস্থলে পৌঁছেছে।",
-          "নতুন লাইল্যা পাড়ার ১৯টি পরিবারের মোট ১২৭ জন পাড়াবাসীকে চিকিৎসাসেবা দেওয়া হয়েছে।"
+          "জাতীয় বিশ্ববিদ্যালয়ের অধিভুক্ত ১০টি কলেজের শিক্ষার্থীদের জন্য গ্রামীণফোনের বিনা মূল্যের অনলাইন লার্নিং প্ল্যাটফর্মের কোর্সগুলো বাধ্যতামূলক করা হবে।",
+          "রাজধানীর বসুন্ধরায় জিপি হাউসে গ্রামীণফোনের সিইও ইয়াসির আজমান এবং জাতীয় বিশ্ববিদ্যালয়ের উপাচার্য অধ্যাপক এ এস এম আমানুল্লাহ সমঝোতা স্মারকে সই করেছেন।",
+          "প্রথম বর্ষ থেকে চতুর্থ বর্ষ পর্যন্ত শিক্ষার্থীদের ক্যারিয়ার পরিকল্পনা, পেশাগত নেটওয়ার্কিং, এআই দক্ষতা এবং এআই-চালিত ইন্টারভিউ সিমুলেশনের প্রস্তুতি দেওয়া হবে।"
         ],
         "bullets_en": [
-          "The two deceased children are two-year-old Riyong Mro and three-year-old Ringrao Mro.",
-          "A special medical team from the health department walked for six hours to reach the spot after receiving the news.",
-          "Medical services were provided to all 127 residents across 19 families in the new Lailya Para."
+          "Courses from Grameenphone's free online learning platform will be made compulsory for students of 10 colleges affiliated with the National University.",
+          "Grameenphone CEO Yasir Azman and National University Vice-Chancellor Prof ASM Amanullah signed a MoU at GP House in Bashundhara, Dhaka.",
+          "Students from first to fourth year will receive preparation in career planning, professional networking, AI skills, and AI-driven interview simulations."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বান্দরবানের লামার দুর্গম নতুন লাইল্যা পাড়ায় হামে আক্রান্ত হয়ে সকালেই রিয়ং ম্রো এবং সন্ধ্যায় রিংরাও ম্রো মারা যায়। স্থানীয়দের কাছ থেকে খবর পাওয়ার পর লামা উপজেলা স্বাস্থ্য কমপ্লেক্সের মেডিকেল টিম প্রয়োজনীয় ওষুধপত্র ও চিকিৎসা সরঞ্জাম নিয়ে পায়ে হেঁটে ঘটনাস্থলে পৌঁছায়। পাড়ার কারবারী মিন্নী ম্রো জানান, মেডিকেল টিম পৌঁছানোর পর ১৯টি পরিবারের ১২৭ জন পাড়াবাসীকে চিকিৎসা দেওয়া হয়েছে। লামা সদর ইউনিয়নের ভারপ্রাপ্ত চেয়ারম্যান শহীদুল ইসলাম জানান, প্রয়োজনে আক্রান্ত সবাইকে ট্রাক্টর বা ট্রলিতে করে লামায় আনার ব্যবস্থা করা হবে। লামা উপজেলা স্বাস্থ্য কর্মকর্তা ডা. গোলাম মোস্তফা নাদিম জানিয়েছেন, জীবনের ঝুঁকি নিয়ে মেডিকেল টিম ঘটনাস্থলে পৌঁছেছে এবং পাড়ার অধিকাংশ লোকজন আক্রান্ত হয়েছে।",
-        "details_en": "In the remote new Lailya Para of Lama, Bandarban, Riyong Mro died in the morning and Ringrao Mro died in the evening due to measles. After receiving information from locals, a medical team from the Lama Upazila Health Complex walked to the site with necessary medicines and equipment. Para karbari Minny Mro stated that after the medical team arrived, treatment was provided to 127 residents of 19 families. Lama Sadar Union acting chairman Shahidul Islam stated that if needed, all affected people will be arranged to be brought to Lama by tractor or trolley. Lama Upazila Health Officer Dr. Golam Mostafa Nadim stated that the medical team reached the spot risking their lives and the majority of the villagers are infected.",
-        "hook_bn": "লামার দুর্গম পাড়ায় হামে ২ শিশুর মৃতু্য",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
+        "details_bn": "নতুন এই উদ্যোগের আওতায় প্রথম বর্ষে শিক্ষার্থীরা ক্যারিয়ার প্রস্তুতির পরিকল্পনা তৈরি করবেন এবং দ্বিতীয় বর্ষে যোগাযোগ ও পেশাগত নেটওয়ার্কিং দক্ষতা গড়ে তুলবেন। তৃতীয় বর্ষে ভবিষ্যতের কর্মক্ষেত্রের উপযোগী কৃত্রিম বুদ্ধিমত্তানির্ভর দক্ষতা এবং চতুর্থ বর্ষে এআই-চালিত ইন্টারভিউ সিমুলেশনের মাধ্যমে শিক্ষার্থীরা চাকরির জন্য প্রস্তুত হবেন। এ ছাড়া শিক্ষার্থীরা প্রতি মাসে কুইজে অংশ নেওয়া, আন্তঃকলেজ প্রতিযোগিতায় অংশগ্রহণ এবং জিপি হাউস পরিদর্শনের সুযোগ পাবেন। গ্রামীণফোনের প্রধান নির্বাহী কর্মকর্তা ইয়াসির আজমান এবং জাতীয় বিশ্ববিদ্যালয়ের উপাচার্য অধ্যাপক এ এস এম আমানুল্লাহ এই সমঝোতা স্মারকে সই করেন।",
+        "details_en": "Under this new initiative, students will create career preparation plans in their first year and develop communication and professional networking skills in the second year. In the third year, students will acquire workplace-suitable artificial intelligence skills, and in the fourth year, prepare for jobs through AI-driven interview simulations. Additionally, students will get the opportunity to participate in monthly quizzes, inter-college competitions, and visit GP House. Grameenphone CEO Yasir Azman and National University Vice-Chancellor Prof ASM Amanullah signed this memorandum of understanding.",
+        "hook_bn": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে যৌথ উদ্যোগ",
+        "kicker_bn": "নতুন উদ্যোগ",
+        "share_value": true,
+        "question_bn": "শিল্প খাতের উপযোগী দক্ষ হয়ে উঠতে এই ধরনের অনলাইন কোর্স কতটা সাহায্য করবে বলে আপনার মনে হয়?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-22T09:01:53.213928+00:00"
+        "checked_at": "2026-12-22T10:01:50.213559+00:00"
       }
     }
   ]
