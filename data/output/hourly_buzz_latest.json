@@ -1,364 +1,218 @@
 {
-  "updated_at": "2026-12-23T21:00:57.756796",
-  "total_stories": 5,
+  "updated_at": "2026-12-23T22:00:54.992775",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "bac7406a-a86c-5481-9aca-523e1647f254",
-      "primary_category": "world_diplomacy",
+      "story_id": "d5b3c75f-68cd-5a58-9e46-2928b16e25df",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
+        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#AjitDoval",
-        "#WakerUzZaman",
-        "#India",
-        "#Bangladesh"
+        "#Narayanganj",
+        "#Siddhirganj",
+        "#Police"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186971/21066.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186974/21071.jpg",
       "image_caption": null,
-      "published_at": "2026-12-23T21:01:10.353466+00:00",
+      "published_at": "2026-12-23T22:01:05.974621+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4992,
+      "importance_score": 6.0,
+      "rank_score": 3.5991,
       "sources": [
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/india-rejects-claims-of-doval-waker-meeting",
-          "title": "India rejects claims of Doval-Waker meeting",
-          "snippet": "India rejects claims of Doval-Waker meeting"
+          "url": "https://thefinancialexpress.com.bd/national/housewife-found-with-throat-slit-in-narayanganj",
+          "title": "Housewife found with throat slit in Narayanganj",
+          "snippet": "Housewife found with throat slit in Narayanganj"
         }
       ],
       "daily_buzz": {
-        "title_bn": "অজিত দোভাল ও ওয়াকার-উজ-জামানের বৈঠকের দাবি নাকচ করেছে ভারত।",
-        "title_en": "India rejects claims of Doval-Waker meeting.",
-        "summary_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় অজিত দোভালের সঙ্গে বাংলাদেশের সেনাপ্রধান জেনারেল ওয়াকার-উজ-জামানের সিঙ্গাপুরে বৈঠকের সামাজিক যোগাযোগমাধ্যমের দাবি খারিজ করে দিয়েছে।",
-        "summary_en": "India's foreign ministry has dismissed social media claims of a meeting between NSA Ajit Doval and Bangladesh Army Chief Gen Waker-Uz-Zaman in Singapore.",
+        "title_bn": "নারায়ণগঞ্জে ফ্ল্যাট থেকে নারীর গলাকাটা মরদেহ উদ্ধার করেছে পুলিশ।",
+        "title_en": "Police recovered a woman's throat-slit body from a Narayanganj flat.",
+        "summary_bn": "নারায়ণগঞ্জের সিদ্ধিরগঞ্জে একটি ভাড়া ফ্ল্যাট থেকে নাসরিন আক্তার নামের ৩৫ বছর বয়সী এক গৃহবধূর গলাকাটা মরদেহ উদ্ধার করেছে পুলিশ।",
+        "summary_en": "Police recovered the throat-slit body of a 35-year-old housewife named Nasrin Akter from a rented flat in Siddhirganj, Narayanganj.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
+          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-23T21:01:10.353466+00:00",
-        "lead_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় অজিত দোভালের সঙ্গে বাংলাদেশের সেনাপ্রধান জেনারেল ওয়াকার-উজ-জামানের সিঙ্গাপুরে বৈঠকের সামাজিক যোগাযোগমাধ্যমের দাবি খারিজ করে দিয়েছে।",
-        "lead_en": "India's foreign ministry has dismissed social media claims of a meeting between NSA Ajit Doval and Bangladesh Army Chief Gen Waker-Uz-Zaman in Singapore.",
+        "published_at": "2026-12-23T22:01:05.974621+00:00",
+        "lead_bn": "নারায়ণগঞ্জের সিদ্ধিরগঞ্জে একটি ভাড়া ফ্ল্যাট থেকে নাসরিন আক্তার নামের ৩৫ বছর বয়সী এক গৃহবধূর গলাকাটা মরদেহ উদ্ধার করেছে পুলিশ।",
+        "lead_en": "Police recovered the throat-slit body of a 35-year-old housewife named Nasrin Akter from a rented flat in Siddhirganj, Narayanganj.",
         "bullets_bn": [
-          "ভারতের পররাষ্ট্র মন্ত্রণালয় জানায়, সামাজিক যোগাযোগমাধ্যমে প্রচারিত ছবি ও ভিডিও কৃত্রিম বুদ্ধিমত্তা দিয়ে তৈরি করা হয়েছে।",
-          "এক বিবৃতিতে মন্ত্রণালয় ভুয়া ও প্রোপাগান্ডামূলক তথ্য ছড়ানো সন্দেহজনক অ্যাকাউন্টগুলোর বিষয়ে সতর্ক করেছে।",
-          "মন্ত্রণালয়ের পক্ষ থেকে লোকজনকে যাচাইহীন পোস্ট বিশ্বাস না করার আহ্বান জানানো হয়েছে।"
+          "নিহত নাসরিন আক্তারের বাড়ি কুমিল্লা জেলার দাউদকান্দি উপজেলার বাজার খোলা গ্রামে।",
+          "ঘটনার পর থেকে নিহতের স্বামী রুহুল আমিন শেখ ও ছেলে আবু সুফিয়ান মাহাদি আত্মগোপনে রয়েছেন এবং তাদের মুঠোফোন বন্ধ পাওয়া গেছে।",
+          "সিদ্ধিরগঞ্জ থানার উপপরিদর্শক মিজানুর রহমানের নেতৃত্বে পুলিশের একটি দল ঘটনাস্থলে গিয়ে মরদেহের সুরতহাল প্রতিবেদন তৈরি করে।"
         ],
         "bullets_en": [
-          "The Indian foreign ministry stated that images and videos circulating as evidence were generated using artificial intelligence.",
-          "In a statement, the ministry warned against false information and propaganda spread by dubious social media accounts.",
-          "The ministry urged people not to believe unverified posts."
+          "The deceased Nasrin Akter hailed from Bazar Khola village in Daudkandi upazila of Cumilla district.",
+          "Following the incident, the victim's husband Ruhul Amin Sheikh and son Abu Sufian Mahadi have gone into hiding with their mobile phones switched off.",
+          "A police team led by Siddhirganj Police Station Sub-Inspector Mizanur Rahman visited the scene and prepared an inquest report."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রতিবেদনে বলা হয়, ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন নিয়ে অনুমানের মধ্যেই এই মিথ্যা তথ্য ছড়ানো হয়। এক্স প্ল্যাটফর্মে দাবি করা হয়েছিল যে ২১ ডিসেম্বর সিঙ্গাপুরে সিনিয়র ভারতীয় ও বাংলাদেশি কর্মকর্তারা বৈঠক করেছেন। এছাড়া ভারতের পররাষ্ট্র মন্ত্রণালয় এর বাইরেও তাদের মুখপাত্র রণধীর জয়সওয়ালকে লক্ষ্য করে তৈরি একটি কৃত্রিম বুদ্ধিমত্তার ভিডিও ভুয়া বলে প্রমাণ করেছে।",
-        "details_en": "The reports emerged amid speculation over the possible return of ousted prime minister Sheikh Hasina. Posts on X alleged that senior Indian and Bangladeshi officials held a meeting in Singapore on Dec 21. The MEA also debunked a separate AI-generated video targeting its spokesperson Randhir Jaiswal.",
-        "hook_bn": "দোভাল ও ওয়াকার বৈঠকের দাবি ভুয়া",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "সামাজিক যোগাযোগমাধ্যমে এ ধরনের ভুয়া তথ্য ছড়ানো রোধে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T21:02:22.253828+00:00"
-      }
-    },
-    {
-      "story_id": "b260e77e-4c5e-5fd9-b5d0-db6d20a33c83",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#NationalCitizenParty",
-        "#JulyCharter",
-        "#CaretakerGovernment"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1760872646618-13594fc00567?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bmF0aW9uYWwlMjBjaXRpemVuJTIwcGFydHklMjBjYXJldGFrZXIlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTgwNTk3MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-23T18:25:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.3708,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/politics/ncp-says-caretaker-govt-proposal-deviates-july-charter-consensus-1641591",
-          "title": "NCP says caretaker govt proposal deviates from July Charter consensus",
-          "snippet": "NCP says caretaker govt proposal deviates from July Charter consensus"
-        },
-        {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/politics/5i5847s5v0",
-          "title": "বিএনপি আবারও সেই তত্ত্বাবধায়ক সরকার ইস্যুতেই নয়-ছয় করা শুরু করেছে: ইসলামী আন্দোলন",
-          "snippet": "বিএনপি আবারও সেই তত্ত্বাবধায়ক সরকার ইস্যুতেই নয়-ছয় করা শুরু করেছে: ইসলামী আন্দোলন"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জুলাই সনদ পরিবর্তনের প্রস্তাব জাতীয় ঐকমত্যের পরিপন্থী বলে অভিযোগ ন্যাশনাল সিটিজেন পার্টির।",
-        "title_en": "National Citizen Party says caretaker govt proposal deviates from July Charter consensus.",
-        "summary_bn": "ন্যাশনাল সিটিজেন পার্টি জানিয়েছে, তত্ত্বাবধায়ক সরকার গঠনের প্রক্রিয়ায় প্রস্তাবিত পরিবর্তন জুলাই জাতীয় সনদ চুক্তির পরিপন্থী এবং নির্বাচনের নিরপেক্ষতা নষ্ট করতে পারে।",
-        "summary_en": "The National Citizen Party accused the government of deviating from the July National Charter consensus through proposed changes to the caretaker government formation mechanism.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T18:25:00+00:00",
-        "lead_bn": "ন্যাশনাল সিটিজেন পার্টি জানিয়েছে, তত্ত্বাবধায়ক সরকার গঠনের প্রক্রিয়ায় প্রস্তাবিত পরিবর্তন জুলাই জাতীয় সনদ চুক্তির পরিপন্থী এবং নির্বাচনের নিরপেক্ষতা নষ্ট করতে পারে।",
-        "lead_en": "The National Citizen Party accused the government of deviating from the July National Charter consensus through proposed changes to the caretaker government formation mechanism.",
-        "bullets_bn": [
-          "প্রস্তাবে প্রধান উপদেষ্টা নির্বাচনের জন্য গঠিত পাঁচ সদস্যের কমিটি সাত সদস্যে উন্নীত করার কথা বলা হয়েছে।",
-          "প্রস্তাবিত কাঠামো থেকে বিচার বিভাগের প্রতিনিধির অন্তর্ভুক্তি এবং পছন্দক্রম ভোটদান পদ্ধতি বাদ দেওয়া হয়েছে।",
-          "সরকার রাষ্ট্রপতির মাধ্যমে নির্বাচনকালীন সরকারের প্রধান হিসেবে রাজনৈতিকভাবে সংশ্লিষ্ট ব্যক্তিকে নিয়োগের সুযোগ তৈরি করতে চাইছে।"
-        ],
-        "bullets_en": [
-          "The draft proposes increasing the caretaker government chief selection committee membership from five to seven.",
-          "Provisions involving a judiciary representative during a deadlock and the ranked-choice voting system were dropped from the framework.",
-          "The party claimed the government seeks to appoint a politically affiliated person as the head of the election-time government."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ন্যাশনাল সিটিজেন পার্টি জানিয়েছে, সংবিধান সংস্কার কাউন্সিলের পরিবর্তে বিশেষ কমিটি গঠন এবং জুলাই সনদের শর্ত পরিবর্তনের এই উদ্যোগ জাতীয় ঐকমত্যকে ক্ষতিগ্রস্ত ও রাজনৈতিক আস্থার ঘাটতি বাড়াতে পারে।",
-        "details_en": "The party said the formation of a special committee instead of a Constitution Reform Council and attempts to alter agreed provisions constituted a clear departure from the national consensus, potentially deepening the political trust deficit.",
-        "hook_bn": "জুলাই সনদের ঐকমত্য থেকে সরকারের সরে যাওয়ার অভিযোগ",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T21:02:22.253828+00:00"
-      }
-    },
-    {
-      "story_id": "ab09ef1b-9e45-52ac-97c8-17732f2d0131",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#Basra",
-        "#Iraq",
-        "#Iran",
-        "#AliAlZaidi"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-23T19:50:40+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3627,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-          "snippet": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইরাকের বসরায় ড্রোন হামলায় তেল ট্যাংকার ক্ষতিগ্রস্ত, তেল রপ্তানি বন্ধ",
-        "title_en": "Drone attacks target oil tankers near Basra, halting Iraq oil exports",
-        "summary_bn": "ইরাকের দক্ষিণাঞ্চলের বসরা বন্দরের কাছে তিনটি তেল ট্যাংকারে ড্রোন হামলা হয়েছে এবং এর ফলে তেল রপ্তানি বন্ধ রয়েছে।",
-        "summary_en": "Three oil tankers were attacked by drones near the Basra port in southern Iraq, halting oil exports.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T19:50:40+00:00",
-        "lead_bn": "ইরাকের দক্ষিণাঞ্চলের বসরা বন্দরের কাছে তিনটি তেল ট্যাংকারে ড্রোন হামলা হয়েছে এবং এর ফলে তেল রপ্তানি বন্ধ রয়েছে।",
-        "lead_en": "Three oil tankers were attacked by drones near the Basra port in southern Iraq, halting oil exports.",
-        "bullets_bn": [
-          "ইরাকের প্রধানমন্ত্রী আলী আল-জাইদির গঠিত একটি তদন্ত কমিটি নিশ্চিত করেছে যে হামলাগুলো ইরাকি ভূখণ্ডের ভেতর থেকে হয়নি।",
-          "প্রধানমন্ত্রী আলী আল-জাইদি কারণ ও উদ্দেশ্য তদন্তের জন্য কর্মকর্তাদের ইরানে যাওয়ার নির্দেশ দিয়েছেন।",
-          "তদন্তের অংশ হিসেবে প্রধানমন্ত্রী সমসাময়িক ঘটনার ফলোআপ করতে দুটি কমিটি গঠনের নির্দেশ দিয়েছেন।"
-        ],
-        "bullets_en": [
-          "An investigative committee established by Iraqi Prime Minister Ali al-Zaidi confirmed the attacks did not originate from within Iraqi territory.",
-          "Al-Zaidi has ordered officials to travel to Iran to investigate causes and motives.",
-          "The prime minister directed the formation of two committees to follow up on similar incidents."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ইরানের ইসলামিক রেভল্যুগার্ড কর্পসের সদস্যদের হত্যার পর এই জাহাজগুলোতে হামলা তীব্র হয়েছে। তেহরান এই হত্যার জন্য যুক্তরাষ্ট্রকে দায়ী করেছে এবং প্রধানমন্ত্রী আল-জাইদি একে আন্তর্জাতিক আইনের লঙ্ঘন বলে নিন্দা করেছেন। এর আগে গত ১৫ ও ১৬ ডিসেম্বর অজ্ঞাত ড্রোন তিনটি তেল ট্যাংকারে হামলা চালিয়েছিল।",
-        "details_en": "The intensified shipping attacks followed the killing of members of Iran's Islamic Revolutionary Guard Corps in Iraq. Tehran blamed the United States, and al-Zaidi condemned the killings as a violation of international law. Previously, three oil tankers were attacked by unidentified drones on December 15 and 16.",
-        "hook_bn": "বসরায় তেল ট্যাংকারে ড্রোন হামলা, বন্ধ রপ্তানি",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "স্থানীয় সূত্র জানায়, নিহত নাসরিন ও তার স্বামীর প্রায় তিন বছর আগে তালাক হয়েছিল। তিনি ভাড়াবাসায় ছেলে ও পুত্রবধূকে নিয়ে বসবাস করতেন এবং তার সাবেক স্বামী মাঝে মাঝে ফ্ল্যাটে এসে তার সঙ্গে ঝগড়া করতেন। নিহতের ভাইয়ের স্ত্রী ফোনে যোগাযোগ করতে না পেরে ফ্ল্যাটে গিয়ে বাইরে থেকে দরজা বন্ধ পান এবং দরজা খুলে বিছানায় রক্তমাখা মরদেহ দেখে পুলিশকে খবর দেন।",
+        "details_en": "Local sources said Nasrin and her husband had divorced about three years ago, and she lived in the rented flat with her son and daughter-in-law while her former husband visited occasionally and quarrelled with her. her brother's wife failed to contact her by phone, went to the flat, found the door locked from outside, and discovered the bloodied body on a bed.",
+        "hook_bn": "সিদ্ধিরগঞ্জে ফ্ল্যাট থেকে গৃহবধূর মরদেহ উদ্ধার",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-23T21:02:22.253828+00:00"
+        "checked_at": "2026-12-23T22:02:13.169988+00:00"
       }
     },
     {
-      "story_id": "6f4a15ad-8d24-57a9-9cc5-61242e20bbe2",
-      "primary_category": "climate_environment",
+      "story_id": "870a4ca9-b953-50c3-9375-d856d5012a3c",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "climate_environment",
-        "world_diplomacy"
+        "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Peru",
-        "#ElNino",
-        "#SanGaban"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://static.dw.com/image/80289794_6.jpg",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/awamilig-20261224035816.jpg?cid=507597",
       "image_caption": null,
-      "published_at": "2026-12-23T20:33:00+00:00",
+      "published_at": "2026-12-23T21:54:36+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4324,
+      "importance_score": 6.0,
+      "rank_score": 3.5767,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
-          "title": "El Nino fueled mudslides kill dozens in Peru",
-          "snippet": "El Nino fueled mudslides kill dozens in Peru"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/507597",
+          "title": "শামীম ওসমানের শ্যালক ও ঘনিষ্ঠ বন্ধু গ্রেপ্তার",
+          "snippet": "শামীম ওসমানের শ্যালক ও ঘনিষ্ঠ বন্ধু গ্রেপ্তার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পেরুতে এল নিনোর প্রভাবে ভূমিধসে ৫৪ জনের মৃত্যু",
-        "title_en": "El Nino fueled mudslides kill dozens in Peru",
-        "summary_bn": "পেরুর আন্দিজ পর্বতমালা অঞ্চলে ভূমিধসে কমপক্ষে ৫৪ জন নিহত হয়েছেন এবং আরও ৬০ জন নিখোঁজ রয়েছেন।",
-        "summary_en": "At least 54 people have been killed and another 60 remain unaccounted for in mudslides in Peru's Andes mountains.",
+        "title_bn": "নারায়ণগঞ্জে শামীম ওসমানের শ্যালক ও চন্দন শীল গ্রেপ্তার",
+        "title_en": "Shamim Osman's brother-in-law and Chandan Shil arrested in Narayanganj",
+        "summary_bn": "ফতুল্লা মডেল থানা পুলিশ নারায়ণগঞ্জের জামতলা এলাকা থেকে এ কে এম শামীম ওসমানের শ্যালক আদিয়াত ও চন্দন শীলকে গ্রেপ্তার করেছে।",
+        "summary_en": "Fatullah Model Police Station police arrested Adiyat, brother-in-law of AKM Shamim Osman, and Chandan Shil from the Jamtala area of Narayanganj.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-23T20:33:00+00:00",
-        "lead_bn": "পেরুর আন্দিজ পর্বতমালা অঞ্চলে ভূমিধসে কমপক্ষে ৫৪ জন নিহত হয়েছেন এবং আরও ৬০ জন নিখোঁজ রয়েছেন।",
-        "lead_en": "At least 54 people have been killed and another 60 remain unaccounted for in mudslides in Peru's Andes mountains.",
+        "published_at": "2026-12-23T21:54:36+00:00",
+        "lead_bn": "ফতুল্লা মডেল থানা পুলিশ নারায়ণগঞ্জের জামতলা এলাকা থেকে এ কে এম শামীম ওসমানের শ্যালক আদিয়াত ও চন্দন শীলকে গ্রেপ্তার করেছে।",
+        "lead_en": "Fatullah Model Police Station police arrested Adiyat, brother-in-law of AKM Shamim Osman, and Chandan Shil from the Jamtala area of Narayanganj.",
         "bullets_bn": [
-          "ভূমিধসে প্রায় ১২০ জন আহত হয়েছেন এবং বাস ও গাড়ি ভেসে গেছে।",
-          "স্যান গাবান জেলার স্থানীয় কমিউনিটি সেন্টারকে একটি অস্থায়ী মর্গে রূপান্তর করা হয়েছে।",
-          "সরকার দেশের বৈদ্যুতিক গ্রিডের জন্য জাতীয় জরুরি অবস্থা ঘোষণা করার প্রস্তুতি নিচ্ছে।"
+          "পুলিশ দিবাগত রাত ১২টা ৫০ মিনিটের দিকে হায়দার আলী রোডের একটি বাসায় অভিযান চালিয়ে আদিয়াতকে গ্রেপ্তার করে।",
+          "চন্দন শীল নারায়ণগঞ্জ জেলা পরিষদের সাবেক চেয়ারম্যান ও মহানগর আওয়ামী লীগের সিনিয়র সহ-সভাপতি এবং বৈষম্যবিরোধী আন্দোলনে দায়ের হওয়া একাধিক হত্যা মামলার আসামি।",
+          "ফতুল্লা মডেল থানার ভারপ্রাপ্ত কর্মকর্তা সাহেদ আল মামুন গ্রেপ্তারের বিষয়টি নিশ্চিত করেছেন।"
         ],
         "bullets_en": [
-          "About 120 people have been injured and buses and cars were swept away by mudslides.",
-          "The local community center is reportedly serving as a makeshift morgue in San Gaban district.",
-          "The government is preparing to declare a national emergency for the country's electrical grid."
+          "Police arrested Adiyat by raiding a house on Haider Ali Road at around 12:50 AM on Wednesday night.",
+          "Chandan Shil is the former chairman of Narayanganj Zilla Parishad, senior vice-president of city Awami League, and an accused in multiple murder cases filed over the anti-discrimination movement.",
+          "Fatullah Model Police Station Officer-in-Charge Sahed Al Mamun confirmed the arrests."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "পেরুতে ভূমিধসে নিহত ৫৪",
-        "kicker_bn": "সতর্কতা",
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T21:02:22.253828+00:00"
-      }
-    },
-    {
-      "story_id": "7ecd3c63-7fd8-5e99-a385-aeb2e307134e",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "tech_innovation"
-      ],
-      "region": "international",
-      "tags": [
-        "#ElonMusk",
-        "#Forbes",
-        "#SpaceX",
-        "#Oxfam"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c104e731b-1798049870.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-23T18:55:34+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2146,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-          "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-          "snippet": "World’s richest man Elon Musk increases his wealth by $203bn in 2026"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "এলন মাস্কের সম্পদ এক বছরে ২০৩ বিলিয়ন ডলার বৃদ্ধি পেয়েছে",
-        "title_en": "Elon Musk increases his wealth by $203bn in 2026",
-        "summary_bn": "বিশ্বের সবচেয়ে ধনী ব্যক্তি এলন মাস্ক এই বছর রেকর্ড ভাঙা ২০৩ বিলিয়ন ডলার সম্পদ বাড়িয়েছেন বলে জানা গেছে।",
-        "summary_en": "The world’s richest man, Elon Musk, increased his net worth by a record-breaking $203bn this year.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T18:55:34+00:00",
-        "lead_bn": "বিশ্বের সবচেয়ে ধনী ব্যক্তি এলন মাস্ক এই বছর রেকর্ড ভাঙা ২০৩ বিলিয়ন ডলার সম্পদ বাড়িয়েছেন বলে জানা গেছে।",
-        "lead_en": "The world’s richest man, Elon Musk, increased his net worth by a record-breaking $203bn this year.",
-        "bullets_bn": [
-          "যুক্তরাষ্ট্রের ব্যবসায়িক ম্যাগাজিন ফোর্বসের হিসাব অনুযায়ী মাস্কের মোট সম্পদ প্রায় ৯৩০ বিলিয়ন ডলারে দাঁড়িয়েছে।",
-          "অক্সফাম জিবি-র প্রধান ইনফ্লুয়েন্সিং অফিসার জিন ম্যাকলিন বলেছেন যে প্রায় অর্ধেক মানবতা দারিদ্র্যের মধ্যে বসবাস করছে।",
-          "ফোর্বসের মতে এই বছর প্রায় ১,৭০০ জন ধনকুবেরের সম্পদ বৃদ্ধি পেয়েছে এবং মাস্ক সবার চেয়ে এগিয়ে আছেন।"
-        ],
-        "bullets_en": [
-          "US business magazine Forbes estimated that Musk’s wealth stands at about $930bn.",
-          "Jean McLean, chief influencing officer at Oxfam GB, said that almost half of humanity live in poverty.",
-          "According to Forbes, almost 1,700 billionaires saw their wealth grow this year, with Musk leading the pack."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বিশ্বের সবচেয়ে ধনী ব্যক্তির সম্পদ বৃদ্ধি",
+        "details_bn": "পুলিশ জানিয়েছে, গোপন সংবাদের ভিত্তিতে রাতে জামতলার হায়দার আলী রোডে অভিযান চালিয়ে আদিয়াতকে গ্রেপ্তার করা হয়। স্থানীয় সূত্রে জানা গেছে, পুলিশ অভিযানে যাওয়ার আগে একদল উচ্ছৃঙ্খল যুবক আদিয়াতের বাসায় হামলা চালিয়ে ভাঙচুর ও লুটপাট করে। পরে পুলিশ ঘটনাস্থলে গিয়ে তাকে আটক করে থানায় নিয়ে যায়। এর কিছুক্ষণ পর রাত ১টার দিকে একই এলাকার নুরুদ্দিন টাওয়ারের একটি ফ্ল্যাট থেকে চন্দন শীলকে গ্রেপ্তার করা হয়। আদিয়াত নারায়ণগঞ্জ-৪ আসনের সাবেক সংসদ সদস্য এ কে এম শামীম ওসমানের স্ত্রীর খালাতো ভাই।",
+        "details_en": "Police stated that Adiyat was arrested during a night raid on Haider Ali Road in Jamtala based on secret information. According to local sources, before the police operation, a group of unruly youths attacked, vandalized, and looted Adiyat's house. Police later went to the scene and took him to the police station. Shortly after, at around 1:00 AM, Chandan Shil was arrested from a flat in Nuruddin Tower in the same area. Adiyat is the maternal cousin of the wife of former Member of Parliament for Narayanganj-4 AKM Shamim Osman.",
+        "hook_bn": "নারায়ণগঞ্জে শামীম ওসমানের শ্যালক ও চন্দন শীল গ্রেপ্তার",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-23T22:02:13.169988+00:00"
+      }
+    },
+    {
+      "story_id": "e7eca945-5ece-5f01-9241-02d60b20409d",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#AshiyanCity",
+        "#Dakshinkhan",
+        "#DhakaCourt"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/24/ashiyan_city_manager.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-23T19:15:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.3484,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/court/land-grabbing-extortion-case-ashiyan-city-manager-gets-bail-after-being-shown",
+          "title": "Land-grabbing, extortion case: Ashiyan City manager gets bail after being shown arrested",
+          "snippet": "Land-grabbing, extortion case: Ashiyan City manager gets bail after being shown arrested"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/law-courts/news/1193296",
+          "title": "কারাগারে থাকা অবস্থায় আরেক মামলায় গ্রেফতার, শুনানির পরই জামিন জহিরের",
+          "snippet": "কারাগারে থাকা অবস্থায় আরেক মামলায় গ্রেফতার, শুনানির পরই জামিন জহিরের"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আশিয়ান সিটির ম্যানেজার জহির জামিন পেয়েছেন",
+        "title_en": "Ashiyan City manager Jahir gets bail",
+        "summary_bn": "ঢাকার একটি আদালত ২৩ ডিসেম্বর আশিয়ান সিটির ম্যানেজার জহিরুল ইসলাম খানকে ভূমি দখল ও extortion মামলায় জামিন দিয়েছেন।",
+        "summary_en": "A Dhaka court on 23 December granted bail to Ashiyan City manager Jahirul Islam Khan in a land-grabbing case.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-23T19:15:00+00:00",
+        "lead_bn": "ঢাকার একটি আদালত ২৩ ডিসেম্বর আশিয়ান সিটির ম্যানেজার জহিরুল ইসলাম খানকে ভূমি দখল ও extortion মামলায় জামিন দিয়েছেন।",
+        "lead_en": "A Dhaka court on 23 December granted bail to Ashiyan City manager Jahirul Islam Khan in a land-grabbing case.",
+        "bullets_bn": [
+          "মহানগর হাকিম মনিরুল ইসলাম ১০,০০০ টাকার বন্ডে জামিন মঞ্জুর করেন।",
+          "মামলার তদন্ত কর্মকর্তা নূরুল ইসলাম তাকে গ্রেফতার দেখানোর আবেদন করেন।",
+          "মামলার বাদী মনোয়ারা বেগম কাওলার শিয়ালডাঙ্গা এলাকায় জমি কেনার দাবি করেন।"
+        ],
+        "bullets_en": [
+          "Metropolitan Magistrate Monirul Islam granted bail on a bond of Tk10,000.",
+          "Investigation officer Nurul Islam applied to show him arrested in the case.",
+          "Plaintiff Monowara Begum claimed she bought land in the Shialdanga area of Kawla."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মনোয়ারা বেগমের করা মামলায় আশিয়ান সিটির চেয়ারম্যান নজরুল ইসলাম ভূঁইয়া, পরিচালক সাইফুল ইসলাম, জাহিদুল ইসলাম ও ম্যানেজার জহিরের বিরুদ্ধে জমি দখল, ভাঙচুর ও চাঁদাবাজির অভিযোগ আনা হয়।",
+        "details_en": "Monowara Begum filed the case against Ashiyan City Chairman Nazrul Islam Bhuiyan, directors Saiful Islam and Zahidul Islam, and manager Jahir for alleged land grabbing, vandalism and extortion.",
+        "hook_bn": "আশিয়ান সিটি ম্যানেজার জহিরের জামিন",
+        "kicker_bn": "আদালত",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-23T21:02:22.253828+00:00"
+        "checked_at": "2026-12-23T22:02:13.169988+00:00"
       }
     }
   ]
