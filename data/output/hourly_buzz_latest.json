@@ -1,444 +1,75 @@
 {
-  "updated_at": "2026-12-23T09:00:52.873402",
-  "total_stories": 6,
+  "updated_at": "2026-12-23T10:00:48.155282",
+  "total_stories": 1,
   "stories": [
     {
-      "story_id": "824dfb20-e93f-59db-9a81-d3ee8977bf04",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Economy",
-        "#Finance"
-      ],
-      "image_url": "https://media.channelionline.com/2026/12/Untitled-2-2.jpg?w=1200",
-      "image_caption": null,
-      "published_at": "2026-12-23T08:25:46+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.7352,
-      "sources": [
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/bangladesh-bank-makes-kyc-mandatory-all-accounts/",
-          "title": "সব ব্যাংক হিসাবে কেওয়াইসি যাচাই বাধ্যতামূলক করল বাংলাদেশ ব্যাংক",
-          "snippet": "সব ব্যাংক হিসাবে কেওয়াইসি যাচাই বাধ্যতামূলক করল বাংলাদেশ ব্যাংক"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সব ব্যাংক হিসাবে কেওয়াইসি যাচাই বাধ্যতামূলক করল বাংলাদেশ ব্যাংক",
-        "title_en": "Bangladesh Bank made KYC verification mandatory for all bank accounts",
-        "summary_bn": "বাংলাদেশ ব্যাংক ব্যাংক হিসাব খোলার ক্ষেত্রে গ্রাহকের পরিচিতি যাচাই, জাতীয় পরিচয়পত্রের সত্যতা নিশ্চিত করা এবং বায়োমেট্রিক অথেনটিকেশন বাধ্যতামূলক করেছে।",
-        "summary_en": "Bangladesh Bank has made customer identity verification, NID verification, and biometric authentication mandatory for opening bank accounts.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T08:25:46+00:00",
-        "lead_bn": "বাংলাদেশ ব্যাংক ব্যাংক হিসাব খোলার ক্ষেত্রে গ্রাহকের পরিচিতি যাচাই, জাতীয় পরিচয়পত্রের সত্যতা নিশ্চিত করা এবং বায়োমেট্রিক অথেনটিকেশন বাধ্যতামূলক করেছে।",
-        "lead_en": "Bangladesh Bank has made customer identity verification, NID verification, and biometric authentication mandatory for opening bank accounts.",
-        "bullets_bn": [
-          "নির্দেশনাটি দেশের সব তফসিলি ব্যাংক, ফাইন্যান্স কোম্পানি, এমএফএস প্রদানকারী, পিএসপি এবং পিএসওদের জন্য প্রযোজ্য হবে।",
-          "অসম্পূর্ণ ও অযাচাইকৃত কেওয়াইসি-সংবলিত হিসাবের লেনদেন অবিলম্বে স্থগিত করার নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক।",
-          "নির্দেশনা পরিপালনে ব্যর্থ হলে ব্যাংক কোম্পানি আইন, ফাইন্যান্স কোম্পানি আইন এবং পরিশোধ ও নিষ্পত্তি ব্যবস্থা আইন অনুযায়ী ব্যবস্থা নেওয়া হবে।"
-        ],
-        "bullets_en": [
-          "The directive applies to all scheduled banks, finance companies, MFS providers, PSPs, and PSOs in the country.",
-          "The central bank has ordered the immediate suspension of transactions in accounts with incomplete and unverified KYC.",
-          "Failure to comply with the directives will result in action under the Bank Company Act, Finance Company Act, and Payment Systems Act."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বাংলাদেশ ব্যাংকের ব্যাংকিং প্রবিধি ও নীতি বিভাগ-১ ২১ ডিসেম্বর এই সার্কুলার লেটার জারি করে। এর আগে ১১ মার্চ জারি করা সার্কুলার অনুযায়ী ই-কেওয়াইসি সম্পাদন এবং অধিক ঝুঁকিপূর্ণ গ্রাহকের রিস্ক গ্রেডিং বাধ্যতামূলক করা হয়েছিল। কতিপয় ক্ষেত্রে এর ব্যত্যয় পরিলক্ষিত হওয়ায় কেন্দ্রীয় ব্যাংক এই নতুন পদক্ষেপ নিয়েছে। প্রয়োজনীয় যাচাইপ্রক্রিয়া সম্পন্ন করার পর স্থগিত করা হিসাবগুলো পুনরায় চালু করা যাবে।",
-        "details_en": "The Banking Regulation and Policy Department-1 of Bangladesh Bank issued this circular letter on December 21. According to a previous circular issued on March 11, e-KYC execution and risk grading of high-risk customers were made mandatory. The central bank took this new step as deviations were observed in certain cases. Suspended accounts can be reopened after completing the necessary verification process.",
-        "hook_bn": "অসম্পূর্ণ কেওয়াইসি হিসাবের লেনদেন স্থগিতের নির্দেশ",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": "আপনার ব্যাংক অ্যাকাউন্টে কি কেওয়াইসি ও বায়োমেট্রিক তথ্য যাচাই করা হয়েছে?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T09:02:00.516842+00:00"
-      }
-    },
-    {
-      "story_id": "3afd8ba4-ae50-5077-89fe-16e4d918ce18",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#JahangirnagarUniversity",
-        "#Odommo24",
-        "#JulyUprising"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/23/odommo_24.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-23T08:40:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8269,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/masked-individual-sets-fire-july-uprising-memorial-jahangirnagar-university-1640896",
-          "title": "Masked individual sets fire to July Uprising Memorial at Jahangirnagar University",
-          "snippet": "Masked individual sets fire to July Uprising Memorial at Jahangirnagar University"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/owtwwq4vq1",
-          "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’-এ আগুন",
-          "snippet": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’-এ আগুন"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে অগ্নিসংযোগ করা হয়েছে",
-        "title_en": "July Uprising Memorial set on fire at Jahangirnagar University",
-        "summary_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে একজন মুখোশধারী ব্যক্তি জুলাই অভ্যুত্থানের প্রথম স্মৃতিস্তম্ভ অদম্য ২৪-এ আগুন দিয়েছেন।",
-        "summary_en": "A masked individual set fire to Odommo 24, the July Uprising Memorial at Jahangirnagar University.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T08:40:00+00:00",
-        "lead_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে একজন মুখোশধারী ব্যক্তি জুলাই অভ্যুত্থানের প্রথম স্মৃতিস্তম্ভ অদম্য ২৪-এ আগুন দিয়েছেন।",
-        "lead_en": "A masked individual set fire to Odommo 24, the July Uprising Memorial at Jahangirnagar University.",
-        "bullets_bn": [
-          "সিসিটিভি ফুটেজে দেখা যায় ওই ব্যক্তি স্মৃতিস্তম্ভের সামনে রাখা পাতা ও কাঠের টুকরোয় আগুন দিচ্ছেন।",
-          "বিশ্ববিদ্যালয়ের নিরাপত্তা বিভাগের কর্মকর্তা মো. জেফরুল হাসান চৌধুরী অগ্নিসংযোগের বিষয়টি নিশ্চিত করেছেন।",
-          "নিরাপত্তা বিভাগ ঘটনার সিসিটিভি ফুটেজ পর্যালোচনা করছে এবং বিষয়টি তদন্ত করছে।"
-        ],
-        "bullets_en": [
-          "CCTV footage shows the individual setting fire to leaves and pieces of wood placed in front of the memorial.",
-          "Md Jefrul Hasan Chowdhury, an official of the university's security department, confirmed the incident.",
-          "The security department is reviewing CCTV footage and investigating the incident."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের পুরনো ফজিলাতুন্নেছা হলের সামনে অবস্থিত অদম্য ২৪ দেশের প্রথম জুলাই অভ্যুত্থানের স্মৃতিস্তম্ভ। ২৩ ডিসেম্বর ভোর তিনটার দিকে Savar-এর এই বিশ্ববিদ্যালয়ে এ ঘটনা ঘটে। সিকিউরিটি কন্ট্রোল রুমের দিকে নিরাপত্তা কর্মীরা যাওয়ার সুযোগ নিয়ে ওই ব্যক্তি আল বেরুনী হলের খেলার মাঠ দিয়ে এলাকায় প্রবেশ করেন বলে নিরাপত্তা বিভাগ জানিয়েছে। ঘটনার ভিডিও সোশ্যাল মিডিয়ায় ছড়িয়ে পড়েছে।",
-        "details_en": "Located in front of the university's old Fazilatunnesa Hall, Odommo 24 is the country's first memorial dedicated to the July Uprising. The incident took place at Jahangirnagar University in Savar around 3am on 23 December. The security department stated that the person may have entered through the playground of Al Beruni Hall while security personnel had gone towards the control room. Videos of the incident have surfaced on social media.",
-        "hook_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T09:02:00.516842+00:00"
-      }
-    },
-    {
-      "story_id": "6d08a1aa-7e46-5a78-b4c4-5a5f11e077bf",
+      "story_id": "ca48afdf-9bc0-586f-b973-0478faa219c7",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Fxnsyzpwl%2FRaju.jpg?rect=0%2C0%2C900%2C473&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-23T08:10:12+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7187,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/crime/z65ztph8f4",
-          "title": "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সংশ্লিষ্টতার অভিযোগে মৎস্যজীবী লীগ নেতা গ্রেপ্তার",
-          "snippet": "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সংশ্লিষ্টতার অভিযোগে মৎস্যজীবী লীগ নেতা গ্রেপ্তার"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/awami-matsyajibi-league-leader-arrested-dhaka-1640871",
-          "title": "Awami Matsyajibi League leader arrested in Dhaka",
-          "snippet": "Awami Matsyajibi League leader arrested in Dhaka"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মৎস্যজীবী লীগ নেতা রাজু লাল রাউত গ্রেপ্তার",
-        "title_en": "Matsyajibi League leader Raju Lal Raut arrested",
-        "summary_bn": "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সংশ্লিষ্টতা ও অগ্নিসংযোগে অর্থায়নের অভিযোগে নিষিদ্ধ আওয়ামী মৎস্যজীবী লীগের নেতা রাজু লাল রাউতকে গ্রেপ্তার করেছে ডিএমপি।",
-        "summary_en": "DMP arrested banned Awami Matsyajibi League leader Raju Lal Raut over foreign intelligence ties and arson funding.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T08:10:12+00:00",
-        "lead_bn": "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সংশ্লিষ্টতা ও অগ্নিসংযোগে অর্থায়নের অভিযোগে নিষিদ্ধ আওয়ামী মৎস্যজীবী লীগের নেতা রাজু লাল রাউতকে গ্রেপ্তার করেছে ডিএমপি।",
-        "lead_en": "DMP arrested banned Awami Matsyajibi League leader Raju Lal Raut over foreign intelligence ties and arson funding.",
-        "bullets_bn": [
-          "ডিএমপির স্পেশাল রেসপন্স ইউনিটের টিম যৌথভাবে মাতুয়াইল এলাকা থেকে তাঁকে গ্রেপ্তার করে।",
-          "তাঁর বিরুদ্ধে সামাজিক যোগাযোগমাধ্যমে উসকানিমূলক কর্মকাণ্ডের অভিযোগ রয়েছে বলে জানায় ডিএমপি।",
-          "গ্রেপ্তারের পর রাজু লালকে যাত্রাবাড়ী থানায় হস্তান্তর করা হয়।"
-        ],
-        "bullets_en": [
-          "DMP Special Response Unit teams jointly arrested him from the Matuail area.",
-          "DMP stated he faces allegations of provocative activities on social media.",
-          "The arrestee was later handed over to Jatrabari Police Station."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গোপন সংবাদের ভিত্তিতে অভিযান চালিয়ে রাজু লাল রাউতকে গ্রেপ্তার করা হয়। গ্রেপ্তারের পর পরবর্তী আইনগত ব্যবস্থা নেওয়ার প্রক্রিয়া চলছে বলে পুলিশ জানায়।",
-        "details_en": "Raju Lal Raut was arrested following a raid based on secret information. Police stated that a process is underway to take further legal action against him.",
-        "hook_bn": "মাতুয়াইল থেকে মৎস্যজীবী লীগ নেতা গ্রেপ্তার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T09:02:00.516842+00:00"
-      }
-    },
-    {
-      "story_id": "6f2f92ba-3e39-5ca2-8b78-afd41f6eb867",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
         "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Libya",
-        "#HumanTrafficking",
-        "#Bangladesh",
-        "#Misrata"
+        "#Teknaf",
+        "#CoastGuard",
+        "#HumanTrafficking"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186885/libya-231226-01.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/23/76_malaysian.jpeg",
       "image_caption": null,
-      "published_at": "2026-12-23T09:01:04.148389+00:00",
+      "published_at": "2026-12-23T09:20:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5991,
+      "rank_score": 3.46,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/seven-arrested-in-libya-on-human-trafficking-charges-9-bangladeshis-among-the-victims",
-          "title": "Seven arrested in Libya on human trafficking charges, 9 Bangladeshis among the victims",
-          "snippet": "Seven arrested in Libya on human trafficking charges, 9 Bangladeshis among the victims"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/76-malaysia-bound-trafficking-victims-rescued-teknaf-21-brokers-held-4-trawlers-seized",
+          "title": "76 Malaysia-bound trafficking victims rescued in Teknaf; 21 brokers held, 4 trawlers seized",
+          "snippet": "76 Malaysia-bound trafficking victims rescued in Teknaf; 21 brokers held, 4 trawlers seized"
         }
       ],
       "daily_buzz": {
-        "title_bn": "লিবিয়ায় মানবপাচারের অভিযোগে সাতজনকে আটক করা হয়েছে।",
-        "title_en": "Seven arrested in Libya on human trafficking charges.",
-        "summary_bn": "লিবিয়ার একটি আদালত নয়জন বাংলাদেশি অভিবাসীকে আটকে রেখে মানবপাচারকারীদের হাতে তুলে দেওয়ার অভিযোগে সাতজনকে আটকের নির্দেশ দিয়েছে।",
-        "summary_en": "A court in Libya ordered the detention of seven individuals for detaining nine Bangladeshi migrants and handing them over to traffickers.",
+        "title_bn": "টেকনাফ থেকে ৭৬ মালয়েশিয়াগামী পাচারের শিকার ব্যক্তি উদ্ধার",
+        "title_en": "76 Malaysia-bound trafficking victims rescued in Teknaf",
+        "summary_bn": "কোস্ট গার্ড ও বাংলাদেশ নৌবাহিনী ২৩ ডিসেম্বর টেকনাফের পৃথক অভিযানে ৭৬ জন মালয়েশিয়াগামী পাচারের শিকার ব্যক্তিকে উদ্ধার করেছে।",
+        "summary_en": "The Coast Guard and Bangladesh Navy rescued 76 people being trafficked to Malaysia in separate operations in Teknaf on 23 December.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
           "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-23T09:01:04.148389+00:00",
-        "lead_bn": "লিবিয়ার একটি আদালত নয়জন বাংলাদেশি অভিবাসীকে আটকে রেখে মানবপাচারকারীদের হাতে তুলে দেওয়ার অভিযোগে সাতজনকে আটকের নির্দেশ দিয়েছে।",
-        "lead_en": "A court in Libya ordered the detention of seven individuals for detaining nine Bangladeshi migrants and handing them over to traffickers.",
+        "published_at": "2026-12-23T09:20:00+00:00",
+        "lead_bn": "কোস্ট গার্ড ও বাংলাদেশ নৌবাহিনী ২৩ ডিসেম্বর টেকনাফের পৃথক অভিযানে ৭৬ জন মালয়েশিয়াগামী পাচারের শিকার ব্যক্তিকে উদ্ধার করেছে।",
+        "lead_en": "The Coast Guard and Bangladesh Navy rescued 76 people being trafficked to Malaysia in separate operations in Teknaf on 23 December.",
         "bullets_bn": [
-          "আটক ব্যক্তিদের মধ্যে পাঁচজন লিবিয়ার নিরাপত্তা বাহিনীর সদস্য, একজন লিবিয়ার নাগরিক এবং একজন বাংলাদেশি নাগরিক।",
-          "লিবিয়ার অ্যাটর্নি জেনারেলের অফিস জানিয়েছে, পাচারকারী চক্রটি এই কাজের বিনিময়ে ৯৫,০০০ লিবিয়ান দিনার গ্রহণ করেছে।",
-          "বিচার বিভাগীয় পুলিশ চক্রের অন্যান্য সদস্যদের ধরতে এবং বাংলাদেশি নাগরিকদের খুঁজে বের করতে অভিযান চালিয়ে যাচ্ছে।"
+          "অভিযানে ২১ জন সন্দেহভাজন পাচারকারীকে আটক করা হয়েছে এবং চারটি ট্রলার জব্দ করা হয়েছে।",
+          "কোস্ট গার্ড বাহারছড়া-কাছপিয়া এলাকা থেকে তিনটি ট্রলার থেকে ৫২ জনকে উদ্ধার ও ১৯ জনকে আটক করে।",
+          "লেফটেন্যান্ট কমান্ডার আরাফাত জানান, একটি পাচারকারী সিন্ডিকেট অন্ধকারে পাহাড় থেকে ভুক্তভোগীদের ট্রলারে তুলেছিল।"
         ],
         "bullets_en": [
-          "The detainees include five members of the Libyan security forces, one Libyan national, and one Bangladeshi citizen.",
-          "The Libyan attorney general's office stated that the trafficking ring received 95,000 Libyan dinars in exchange for these actions.",
-          "Judicial police are continuing operations to apprehend other members of the trafficking ring and locate the migrants."
+          "Twenty-one suspected traffickers were detained and four trawlers were seized during the operations.",
+          "The Coast Guard rescued 52 people from three trawlers and detained 19 people off Baharchhara-Kacchapia.",
+          "Lieutenant Commander Arafat said a trafficking syndicate brought the victims down from the hills in darkness."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "লিবিয়ার দ্য লিবিয়া অবজারভার ও ডিএনই আফ্রিকা প্রকাশিত প্রতিবেদন অনুযায়ী, পশ্চিম মিসরাতা প্রাইমারি প্রিকিউশন অফিস মিসরাতা শহরে বাংলাদেশি নাগরিকদের আটকের বিষয়ে একটি তদন্ত শুরু করেছিল। প্রাথমিক তদন্তে জানা যায় যে ২৭৭তম সাপোর্ট ইউনিটের কয়েকজন সদস্য একটি মানবপাচার চক্রের সাথে জড়িত। যৌথ অপারেশন ফোর্স ছয়জন সন্দেহভাজনকে এবং স্পেশাল টাস্কফোর্স অন্য দুজনকে আটক করেছে। তবে অ্যাটর্নি জেনারেলের অফিসের বিবৃতিতে জনানো সংখ্যায় কিছুটা অসঙ্গতি রয়েছে।",
-        "details_en": "According to reports by The Libya Observer and DNE Africa, the West Misrata Primary Prosecution Office launched an investigation after receiving information regarding the detention of nine Bangladeshi migrants in Misrata. Preliminary investigations revealed that members of the 277th Support Unit were linked to the trafficking ring. The Joint Operations Force handed over six suspects, while the Special Tasks Force arrested two others, though the attorney general's statement noted a slight discrepancy in the total number.",
-        "hook_bn": "লিবিয়ায় বাংলাদেশি অভিবাসী আটকের ঘটনায় সাতজন গ্রেপ্তার",
-        "kicker_bn": null,
+        "details_bn": "প্রাথমিক জিজ্ঞাসাবাদে জানা যায়, বেশ কয়েকটি সংঘবদ্ধ পাচারকারী সিন্ডিকেট কক্সবাজার, টেকনাফ ও দেশের অন্যান্য এলাকার মানুষ এবং রোহিঙ্গাদের লক্ষ্যবস্তু করছে।",
+        "details_en": "Preliminary questioning revealed that several organised trafficking syndicates had been targeting Bangladeshi and Rohingya nationals from Cox's Bazar, Teknaf and other parts of the country.",
+        "hook_bn": "টেকনাফে ৭৬ মালয়েশিয়াগামী যাত্রী উদ্ধার",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-23T09:02:00.516842+00:00"
-      }
-    },
-    {
-      "story_id": "d4f0dd6a-0d0b-5adc-897c-2203e8e5bca6",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Russia",
-        "#Ukraine",
-        "#VolodymyrZelenskyy",
-        "#Kyiv"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/gj97ul/article71848004.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000008B.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-23T08:08:51+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4227,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-          "title": "Russian attacks kill 10 in Ukraine hours before Christmas truce",
-          "snippet": "Russian attacks kill 10 in Ukraine hours before Christmas truce"
-        },
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-          "snippet": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইউক্রেনে রাশিয়ার হামলায় নিহত অন্তত ১০",
-        "title_en": "Russian attacks kill at least 10 in Ukraine",
-        "summary_bn": "বড়দিনের যুদ্ধবিরতি শুরুর ঠিক আগে ইউক্রেনে রুশ ব্যালিস্টিক ক্ষেপণাস্ত্র হামলায় অন্তত ১০ জন নিহত হয়েছেন বলে জানিয়েছে ইউক্রেনীয় কর্তৃপক্ষ।",
-        "summary_en": "Russian ballistic missile attacks in Ukraine killed at least 10 people hours before a Christmas truce, Ukrainian authorities said.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T08:08:51+00:00",
-        "lead_bn": "বড়দিনের যুদ্ধবিরতি শুরুর ঠিক আগে ইউক্রেনে রুশ ব্যালিস্টিক ক্ষেপণাস্ত্র হামলায় অন্তত ১০ জন নিহত হয়েছেন বলে জানিয়েছে ইউক্রেনীয় কর্তৃপক্ষ।",
-        "lead_en": "Russian ballistic missile attacks in Ukraine killed at least 10 people hours before a Christmas truce, Ukrainian authorities said.",
-        "bullets_bn": [
-          "কিয়েভে রাতের দফার হামলায় দুটি মরদেহ উদ্ধার করা হয়েছে এবং ১৮ জন আহত হয়েছেন।",
-          "ইউক্রেনের দক্ষিণাঞ্চলীয় শহর জাপোরিজিয়ায় হামলায় সাতজন নিহত এবং অন্তত পাঁচজন আহত হয়েছেন।",
-          "রাশিয়ার হামলায় একজন নারী নিহত ও একজন পুরুষ আহত হয়েছেন বলে জানিয়েছেন দনিপ্রোপেত্রভস্কের আঞ্চলিক গভর্নর।"
-        ],
-        "bullets_en": [
-          "Rescuers found two bodies at Kyiv nighttime strike sites, and 18 people were wounded.",
-          "An attack on Zaporizhzhia killed seven people and wounded at least five, according to Kyiv.",
-          "A Russian strike killed a woman and wounded a man in Dnipropetrovsk, the regional governor said."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ডিসেম্বর ২৩, ২০২৬ সালের এই হামলার ঘটনায় কিয়েভের মেয়র জানান যে বোমা হামলায় অবকাঠামো ক্ষতিগ্রস্ত হয়েছে এবং তাপমাত্রা হিমাঙ্কের ওপরে থাকায় বিদ্যুৎ ও গরম পানির সরবরাহ ব্যাহত হয়েছে। এছাড়া ইউক্রেনীয় প্রেসিডেন্ট ভলোদিমির জেলেনস্কি সতর্ক করে বলেন যে মস্কো শহরটিকে দুই ভাগ করতে চেয়েছিল।",
-        "details_en": "Following the December 23, 2026 attacks, Kyiv's mayor stated that bombs damaged infrastructure and disrupted power and heating as temperatures hovered above freezing. Ukrainian President Volodymyr Zelenskyy warned that Moscow wanted to split the city in half.",
-        "hook_bn": "বড়দিনের যুদ্ধবিরতির আগে ইউক্রেনে হামলা, নিহত ১০",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T09:02:00.516842+00:00"
-      }
-    },
-    {
-      "story_id": "0d3671ca-1fe4-5470-86f7-fa8ee40d2c38",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Cumilla",
-        "#Police",
-        "#Chauddagram",
-        "#ChhatraLeague"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/23/955633057_1520520669956654_3261273831027001631_n.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-23T06:40:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.4094,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/3-policemen-injured-attack-banned-bcl-patrol-team-cumilla-1640781",
-          "title": "3 policemen injured in attack by banned BCL on patrol team in Cumilla",
-          "snippet": "3 policemen injured in attack by banned BCL on patrol team in Cumilla"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/bangladesh/post-1236750/",
-          "title": "কুমিল্লায় টহল পুলিশের ওপর ছাত্রলীগের হামলার অভিযোগ, আহত ৪",
-          "snippet": "কুমিল্লায় টহল পুলিশের ওপর ছাত্রলীগের হামলার অভিযোগ, আহত ৪"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "কুমিল্লায় টহল পুলিশের ওপর হামলায় আহত ৩ পুলিশ সদস্য",
-        "title_en": "Three police personnel injured in attack by banned BCL in Cumilla",
-        "summary_bn": "কুমিল্লার চৌদ্দগ্রাম পৌরসভায় টহল পুলিশের ওপর অতর্কিত হামলায় তিন পুলিশ সদস্য আহত হয়েছেন।",
-        "summary_en": "Three police personnel were injured in a sudden attack on a police patrol team in Cumilla.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T06:40:00+00:00",
-        "lead_bn": "কুমিল্লার চৌদ্দগ্রাম পৌরসভায় টহল পুলিশের ওপর অতর্কিত হামলায় তিন পুলিশ সদস্য আহত হয়েছেন।",
-        "lead_en": "Three police personnel were injured in a sudden attack on a police patrol team in Cumilla.",
-        "bullets_bn": [
-          "হামলার সময় হামলাকারীরা পুলিশের ব্যবহৃত সিএনজিচালিত অটোরিকশা ভাঙচুর করে এবং গুরুত্বপূর্ণ নথিপত্রে আগুন দেয়।",
-          "আহত পুলিশ সদস্যরা হলেন এএসআই সাইদুর এবং কনস্টেবল রনি ও আবদুল হক।",
-          "হামলার ঘটনায় জড়িতদের শনাক্ত ও গ্রেপ্তারে পুলিশের অভিযান চলছে।"
-        ],
-        "bullets_en": [
-          "The attackers vandalised the patrol team auto-rickshaw and set fire to important police documents.",
-          "The injured police personnel are ASI Saidur and constables Rony and Abdul Haque.",
-          "Police drives are underway to identify and arrest those involved in the attack."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "কুমিল্লায় টহল পুলিশের ওপর হামলা",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-23T09:02:00.516842+00:00"
+        "checked_at": "2026-12-23T10:01:53.236043+00:00"
       }
     }
   ]
