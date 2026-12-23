@@ -1,84 +1,431 @@
 {
-  "updated_at": "2026-12-23T17:00:58.182532",
-  "total_stories": 1,
+  "updated_at": "2026-12-23T18:00:51.264179",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "32333fe7-309a-5022-afb2-de3deeb4b383",
-      "primary_category": "world_diplomacy",
+      "story_id": "42eaaf50-8550-5ebb-9324-8e73c1717900",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy"
+        "economy_business",
+        "tech_innovation",
+        "governance_law"
       ],
       "region": "national",
+      "tags": [
+        "#BangladeshBank",
+        "#CyberSecurity",
+        "#MFS"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/22/cyberattack_tbs_illustration.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-23T17:45:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.75,
+      "rank_score": 7.5279,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/bb-traces-cyber-stolen-bank-money-4000-mfs-accounts-1641546",
+          "title": "BB traces cyber-stolen bank money to 4,000 MFS accounts",
+          "snippet": "BB traces cyber-stolen bank money to 4,000 MFS accounts"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1193286",
+          "title": "সাইবার হামলায় ক্ষতির হিসাব দিতে ব্যাংকগুলোকে দুই দিনের সময়",
+          "snippet": "সাইবার হামলায় ক্ষতির হিসাব দিতে ব্যাংকগুলোকে দুই দিনের সময়"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশ ব্যাংক সাইবার হামলায় খোয়া যাওয়া অর্থ চার হাজার এমএফএস অ্যাকাউন্টে পেয়েছে।",
+        "title_en": "Bangladesh Bank traces cyber-stolen bank money to 4,000 MFS accounts.",
+        "summary_bn": "বাংলাদেশ ব্যাংকের প্রাথমিক অনুসন্ধানে দেখা গেছে, একাধিক বাণিজ্যিক ব্যাংকের গ্রাহক অ্যাকাউন্ট থেকে সাইবার হামলার মাধ্যমে অর্থ এমএফএস অ্যাকাউন্টে স্থানান্তরিত হয়েছে।",
+        "summary_en": "Bangladesh Bank preliminary findings show money was transferred from customer accounts at commercial banks to MFS accounts after cyberattacks.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-23T17:45:00+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংকের প্রাথমিক অনুসন্ধানে দেখা গেছে, একাধিক বাণিজ্যিক ব্যাংকের গ্রাহক অ্যাকাউন্ট থেকে সাইবার হামলার মাধ্যমে অর্থ এমএফএস অ্যাকাউন্টে স্থানান্তরিত হয়েছে।",
+        "lead_en": "Bangladesh Bank preliminary findings show money was transferred from customer accounts at commercial banks to MFS accounts after cyberattacks.",
+        "bullets_bn": [
+          "তদন্তে দেখা গেছে, অর্থ স্থানান্তরের পর বিভিন্ন জেলার গ্রাহকদের এমএফএস অ্যাকাউন্ট থেকে তা নগদ তোলা হয়েছে।",
+          "কেন্দ্রীয় ব্যাংকের একজন নির্বাহী পরিচালক জানিয়েছেন, হামলাগুলো বাংলাদেশ ও দেশের বাইরে উভয় স্থান থেকেই হতে পারে।",
+          "বাংলাদেশ ব্যাংকের সহকারী মুখপাত্র ও পরিচালক শাহরিয়ার সিদ্দিকী বলেছেন, কেন্দ্রীয় ব্যাংকের তদন্ত দলগুলো টার্গেটেড প্রতিষ্ঠানগুলোতে কাজ করছে।"
+        ],
+        "bullets_en": [
+          "The investigation showed the money was transferred to MFS accounts of customers in different districts and withdrawn in cash.",
+          "A central bank executive director said the attacks could have originated both inside and outside Bangladesh.",
+          "Shahriar Siddiqui, assistant spokesperson and director of Bangladesh Bank, said investigation teams were working at targeted institutions."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাংলাদেশ ব্যাংক ২১ ডিসেম্বর একটি সার্কুলার জারি করে ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলোকে অসম্পূর্ণ বা অপর্যালোচিত কেওয়াইসি তথ্যযুক্ত সমস্ত অ্যাকাউন্টে লেনদেন অবিলম্বে স্থগিত করার নির্দেশ দেয়। সার্কুলারে গ্রাহক পরিচয় যাচাইয়ের সমস্ত প্রয়োজনীয়তা পূরণ নিশ্চিত করতে বলা হয়। পাশাপাশি সেন্ট্রাল ব্যাংক ব্যাংকগুলোর কাছে সাইবার হামলার ক্ষতির বিবরণ চেয়েছে এবং রিপোর্ট করার জন্য দুই দিন সময় দিয়েছে।",
+        "details_en": "Bangladesh Bank issued a circular on 21 December instructing banks and financial institutions to immediately suspend transactions in all accounts with incomplete or unverified know-your-customer information. The circular directed compliance with customer identity verification requirements. Cenbank also sought loss details from banks and gave two days to report.",
+        "hook_bn": "সাইবার হামলায় ৪ হাজার এমএফএস অ্যাকাউন্টে অর্থ স্থানান্তর",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "মোবাইল আর্থিক সেবায় নিরাপত্তা বাড়াতে গ্রাহক হিসেবে আপনার আর কী করা উচিত বলে মনে করেন?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-23T18:03:24.355834+00:00"
+      }
+    },
+    {
+      "story_id": "f0c0c825-5450-5dc2-8e51-8dcb805d34da",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "tech_innovation",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#RooppurNuclearPowerPlant",
+        "#NPCBL",
+        "#Bangladesh"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_4866b4f4d85badffc6e6bc4ad887e4ba.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-23T18:01:04.612030+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.893,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/rooppurs-first-reactor-awaits-clearance-for-full-scale-trial-run",
+          "title": "Rooppur’s first reactor awaits clearance for full-scale trial run",
+          "snippet": "Rooppur’s first reactor awaits clearance for full-scale trial run"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের প্রথম ইউনিট পূর্ণাঙ্গ ট্রায়ালের অপেক্ষায় আছে।",
+        "title_en": "Rooppur nuclear plant first unit awaits full scale trial run clearance.",
+        "summary_bn": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের প্রথম ইউনিট পূর্ণাঙ্গ ট্রায়ালের অনুমোদনের অপেক্ষায় রয়েছে, যা বাণিজ্যিক উৎপাদনের আগের একটি গুরুত্বপূর্ণ ধাপ।",
+        "summary_en": "Rooppur Nuclear Power Plant's first unit is being prepared for a trial, a key step before commercial generation.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-23T18:01:04.612030+00:00",
+        "lead_bn": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের প্রথম ইউনিট পূর্ণাঙ্গ ট্রায়ালের অনুমোদনের অপেক্ষায় রয়েছে, যা বাণিজ্যিক উৎপাদনের আগের একটি গুরুত্বপূর্ণ ধাপ।",
+        "lead_en": "Rooppur Nuclear Power Plant's first unit is being prepared for a trial, a key step before commercial generation.",
+        "bullets_bn": [
+          "এনপিসিবিএল বাংলাদেশ পরমাণু শক্তি নিয়ন্ত্রণ কর্তৃপক্ষের কাছে অনুমোদনের জন্য আবেদন জমা দিয়েছে।",
+          "ব্যবস্থাপনা পরিচালক জাহিদুল হাসান জানিয়েছেন যে কোম্পানি অনুমোদনের জন্য অপেক্ষা করছে।",
+          "পরীক্ষামূলক চলার সময় প্ল্যান্টের প্রধান সরঞ্জাম এবং সহায়ক সিস্টেমগুলি কর্মক্ষমতা পরীক্ষার জন্য একত্রে চলবে।"
+        ],
+        "bullets_en": [
+          "The Nuclear Power Plant Company Bangladesh Ltd has submitted an application to the Bangladesh Atomic Energy Regulatory Authority.",
+          "Managing Director Zahedul Hasan said that the company was waiting for approval.",
+          "During the trial, the plant's main equipment and supporting systems will run together to test its performance."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রাক-পরীক্ষায় ইউনিটটি ইতিমধ্যে জাতীয় গ্রিডে বিদ্যুৎ সরবরাহ করেছে। ১৭ নভেম্বর এটি ৩৭৫ মেগাওয়াট পর্যন্ত সরবরাহ করে এবং পরে আট ও আধা ঘণ্টার জন্য উৎপাদন ৩০০ মেগাওয়াটে নামিয়ে আনে। ২৩ নভেম্বর এটি প্রায় ৩০ ঘণ্টার জন্য ৩২০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে।",
+        "details_en": "The unit has already sent electricity to the national grid in two preliminary tests. It supplied up to 375MW on Nov 17, then reduced output to 300MW for eight and a half hours. On Nov 23, it supplied 320MW for around 30 hours.",
+        "hook_bn": "পূর্ণাঙ্গ ট্রায়ালের অপেক্ষায় রূপপুরের প্রথম ইউনিট",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-23T18:03:24.355834+00:00"
+      }
+    },
+    {
+      "story_id": "41ba925d-d0b6-5f5c-ae91-109f0858a38b",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#MigrantWorkers",
+        "#RMMRU",
+        "#SaudiArabia"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186972/21068.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-23T18:01:04.612030+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.893,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/over-5000-migrant-workers-bodies-return-home",
+          "title": "Over 5,000 migrant workers' bodies return home",
+          "snippet": "Over 5,000 migrant workers' bodies return home"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "এবছর ৫ হাজারের বেশি প্রবাসী কর্মীর মরদেহ দেশে ফিরেছে",
+        "title_en": "Over 5,000 migrant workers bodies return home this year",
+        "summary_bn": "আরএমএমআরইউর বার্ষিক প্রতিবেদন অনুযায়ী, এ বছর ৫ হাজার ১৯ জন বাংলাদেশি migrant কর্মীর মরদেহ দেশে আনা হয়েছে।",
+        "summary_en": "According to an RMMRU annual report, 5,019 bodies of Bangladeshi migrant workers were brought home this year.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-23T18:01:04.612030+00:00",
+        "lead_bn": "আরএমএমআরইউর বার্ষিক প্রতিবেদন অনুযায়ী, এ বছর ৫ হাজার ১৯ জন বাংলাদেশি migrant কর্মীর মরদেহ দেশে আনা হয়েছে।",
+        "lead_en": "According to an RMMRU annual report, 5,019 bodies of Bangladeshi migrant workers were brought home this year.",
+        "bullets_bn": [
+          "রিপোর্টে বলা হয়েছে, নভেম্বরের মধ্যে ৫ হাজার ১৯টি মরদেহ দেশে আনা হয়েছে।",
+          "সৌদি আরব থেকে প্রায় ২ হাজার মরদেহ এসেছে, এরপরের অবস্থানে রয়েছে মালয়েশিয়া।",
+          "মোট মৃত্যুর ৬৬ শতাংশ স্বাভাবিক এবং বাকি ৩৪ শতাংশ দুর্ঘটনা ও অন্যান্য কারণে ঘটেছে।"
+        ],
+        "bullets_en": [
+          "The report says 5,019 bodies had been brought home by November.",
+          "Nearly 2,000 came from Saudi Arabia, followed by Malaysia.",
+          "Sixty-six percent of the deaths were recorded as natural while 34 percent resulted from accidents and other causes."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "জাতীয় প্রেস ক্লাবে প্রকাশিত এই বার্ষিক প্রতিবেদনে বলা হয়, সৌদি আরবের রিয়াদে একটি সোফা কারখানায় আগুন লেগে অন্তত ১৬ জন বাংলাদেশি মারা গেছেন এবং আগস্ট মাসে ১০ দিনের মধ্যে মালদ্বীপে আটজন বাংলাদেশি মারা গেছেন। এছাড়া গত তিন বছরে রাশিয়া-ইউক্রেন যুদ্ধে লিপ্ত হয়ে অন্তত ৫৪ জন বাংলাদেশির মৃত্যুর খবর পাওয়া গেছে যাদের মরদেহ ফেরেনি।",
+        "details_en": "The annual report released at the National Press Club said a fire at a sofa factory in Riyadh killed at least 16 Bangladeshis and eight died in the Maldives within 10 days in August. It added that at least 54 Bangladeshis died after being lured into fighting in the Russia-Ukraine war over the past three years.",
+        "hook_bn": "বিদেশ থেকে ফিরল ৫ হাজার ১৯ জনের মরদেহ",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-23T18:03:24.355834+00:00"
+      }
+    },
+    {
+      "story_id": "1e6d694b-0e30-5d36-8ec6-e37bc211ee10",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/01-edu-20261223231221.jpg?cid=507575",
+      "image_caption": null,
+      "published_at": "2026-12-23T17:12:21+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.6687,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/education/507575",
+          "title": "মাধ্যমিক শিক্ষায় সমন্বয়ের উদ্যোগ, সারা দেশে এক রুটিনে চলবে ক্লাস",
+          "snippet": "মাধ্যমিক শিক্ষায় সমন্বয়ের উদ্যোগ, সারা দেশে এক রুটিনে চলবে ক্লাস"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সারা দেশের মাধ্যমিক বিদ্যালয়ে অভিন্ন রুটিন ও পাঠপরিকল্পনা চালুর উদ্যোগ সরকারের।",
+        "title_en": "Government initiates uniform routine and lesson plans for secondary schools nationwide.",
+        "summary_bn": "দেশের মাধ্যমিক শিক্ষাব্যবস্থায় শৃঙ্খলা ও জবাবদিহি নিশ্চিত করতে আগামী ২০২৭ শিক্ষাবর্ষ থেকে সারা দেশে অভিন্ন বার্ষিক পাঠপরিকল্পনা ও সমন্বিত ক্লাস রুটিন চালুর প্রস্তুতি নিচ্ছে সরকার।",
+        "summary_en": "The government is preparing to introduce a uniform annual lesson plan and integrated class routine nationwide from the 2027 academic year.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-23T17:12:21+00:00",
+        "lead_bn": "দেশের মাধ্যমিক শিক্ষাব্যবস্থায় শৃঙ্খলা ও জবাবদিহি নিশ্চিত করতে আগামী ২০২৭ শিক্ষাবর্ষ থেকে সারা দেশে অভিন্ন বার্ষিক পাঠপরিকল্পনা ও সমন্বিত ক্লাস রুটিন চালুর প্রস্তুতি নিচ্ছে সরকার।",
+        "lead_en": "The government is preparing to introduce a uniform annual lesson plan and integrated class routine nationwide from the 2027 academic year.",
+        "bullets_bn": [
+          "এর আওতায় প্রতিটি বিষয়ের মাসভিত্তিক ক্লাসসংখ্যা, পাঠ্যসূচি শেষ করার সময়সীমা, মূল্যায়ন ও পরীক্ষার তারিখ নির্ধারণ করা হবে।",
+          "অনলাইন মনিটরিং, সিসিটিভি ক্যামেরা এবং সরাসরি ভিডিও কলের মাধ্যমে শিক্ষাপ্রতিষ্ঠানের সার্বিক কার্যক্রম নজরদারির উদ্যোগ নেওয়া হয়েছে।",
+          "নতুন ছুটির তালিকা ও শিক্ষাপঞ্জিতে আগের বছরের তুলনায় ছুটি ১৩ দিন কমানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "This will determine monthly class counts, syllabus completion deadlines, evaluations, and exam dates for each subject.",
+          "Initiatives have been taken to monitor overall institutional activities through online monitoring, CCTV cameras, and direct video calls.",
+          "Holidays have been reduced by ১৩ days in the new calendar compared to the previous year."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "শিক্ষা মন্ত্রণালয়, মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর এবং জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ডের এসব উদ্যোগের মূল লক্ষ্য হলো শিক্ষাপ্রতিষ্ঠানগুলোর মধ্যে পাঠদানের অসামঞ্জস্য দূর করা এবং শিখন ঘাটতি কমিয়ে আনা। মাধ্যমিক পর্যায়ের ৯৮টি বিষয়ের জন্য আলাদা পরিকল্পনা তৈরির এ কাজে শিক্ষাক্রম বিশেষজ্ঞ ও শিক্ষকদের মতামত নেওয়া হয়েছে এবং অংশীজনদের নিয়ে দুই দিনব্যাপী কর্মশালা হয়েছে।",
+        "details_en": "The main goal of these initiatives by the Ministry of Education, Directorate of Secondary and Higher Education, and National Curriculum and Textbook Board is to eliminate teaching disparities among institutions and reduce learning gaps. Curriculum experts and teachers were consulted, and a two-day workshop with stakeholders was held to create separate plans for ৯৮ secondary-level subjects.",
+        "hook_bn": "সারা দেশে মাধ্যমিক ক্লাসে অভিন্ন রুটিন",
+        "kicker_bn": "নতুন নিয়ম",
+        "share_value": true,
+        "question_bn": "সারা দেশে মাধ্যমিক শিক্ষায় অভিন্ন রুটিন চালুর এই সিদ্ধান্ত শিক্ষার্থীদের পড়াশোনায় কতখানি প্রভাব ফেলবে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-23T18:03:24.355834+00:00"
+      }
+    },
+    {
+      "story_id": "700419bf-cdc2-5ca2-a1ff-211f2e750deb",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "tech_innovation"
+      ],
+      "region": "international",
       "tags": [
         "#Geopolitics",
         "#Diplomacy"
       ],
-      "image_url": "https://static.dw.com/image/62238096_6.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo%2Fimport%2Fmedia%2F2016%2F10%2F22%2Fe9cba41fd42348578d56dd6bbacf9311-hackers.jpg?rect=0%2C40%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-23T14:23:00+00:00",
+      "published_at": "2026-12-23T17:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.0,
-      "rank_score": 5.4925,
+      "importance_score": 5.0,
+      "rank_score": 2.4228,
       "sources": [
         {
-          "name": "DW বাংলা",
-          "url": "https://www.dw.com/bn/বিজিবির-গুলি-বিএসএফের-অস্বীকার-সীমান্তে-থামছে-না-ড্রোন-বিতর্ক/a-80288086?maca=ben-rss-ben-all-3197-rdf",
-          "title": "বিজিবির গুলি, বিএসএফের অস্বীকার: সীমান্তে থামছে না ড্রোন-বিতর্ক",
-          "snippet": "বিজিবির গুলি, বিএসএফের অস্বীকার: সীমান্তে থামছে না ড্রোন-বিতর্ক"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1193284",
-          "title": "মুজিবনগর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলি",
-          "snippet": "মুজিবনগর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলি"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/507568",
-          "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, দুই রাউন্ড গুলি ছুড়ল বিজিবি",
-          "snippet": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, দুই রাউন্ড গুলি ছুড়ল বিজিবি"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/world-business/f2q8qnq1or",
+          "title": "আরও সাইবার হামলার শঙ্কা, ঘরে নগদ অর্থ রাখার পরামর্শ ইউরোপে",
+          "snippet": "আরও সাইবার হামলার শঙ্কা, ঘরে নগদ অর্থ রাখার পরামর্শ ইউরোপে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দর্শনা সীমান্তে ভারতীয় ড্রোন লক্ষ্য করে বিজিবির গুলি",
-        "title_en": "BGB fires at Indian drone at Darshana border",
-        "summary_bn": "চুয়াডাঙ্গার দর্শনা সীমান্তে বাংলাদেশের আকাশসীমা লঙ্ঘন করে অনুপ্রবেশকারী একটি ভারতীয় ড্রোন লক্ষ্য করে গুলি চালিয়েছে বিজিবি।",
-        "summary_en": "BGB fired at an Indian drone that crossed the Bangladesh airspace at the Darshana border in Chuadanga.",
+        "title_bn": "ইউরোপে ব্যাংক ও আর্থিক প্রতিষ্ঠানে সাইবার হামলা দ্বিগুণ হয়েছে",
+        "title_en": "Cyber attacks on European banks and financial institutions doubled",
+        "summary_bn": "সাইবার হামলার শঙ্কা বাড়ায় জরুরি প্রয়োজনে বাড়িতে নগদ অর্থ রাখার পরামর্শ দিয়েছে ইউরোপীয় কেন্দ্রীয় ব্যাংক।",
+        "summary_en": "Amid fears of cyber attacks, the European Central Bank advised keeping cash at home for emergencies.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-23T17:30:00+00:00",
+        "lead_bn": "সাইবার হামলার শঙ্কা বাড়ায় জরুরি প্রয়োজনে বাড়িতে নগদ অর্থ রাখার পরামর্শ দিয়েছে ইউরোপীয় কেন্দ্রীয় ব্যাংক।",
+        "lead_en": "Amid fears of cyber attacks, the European Central Bank advised keeping cash at home for emergencies.",
+        "bullets_bn": [
+          "চলতি ২০২৬ সালে ইউরোপের ব্যাংকগুলো ইসিবিকে ৯০টি সাইবার হামলার কথা জানিয়েছে",
+          "২০২৫ সালে সাইবার হামলার সংখ্যা ছিল ৪৫টি",
+          "কানাডা সরকারও বড় ধরনের সাইবার হামলার ঝুঁকি মোকাবিলায় নাগরিকদের জরুরি প্রস্তুতি রাখার পরামর্শ দিয়েছে"
+        ],
+        "bullets_en": [
+          "European banks reported ninety cyber attacks to the ECB so far in the year ২০২৬",
+          "The number of cyber attacks was forty five in the year ২০২৫",
+          "The Canadian government also advised citizens to make emergency preparations to face cyber attack risks"
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "জার্মানির ব্যবসাবিষয়ক সংবাদমাধ্যম হ্যান্ডেলসব্লাটকে দেওয়া সাক্ষাৎকারে ইসিবির সুপারভাইজারি বোর্ডের সদস্য আনেলি তুওমিনেন জানান, এআই ব্যবহার করে দ্রুতগতিতে ব্যাপক পরিসরে হামলা চালানো হচ্ছে। কানাডার প্রধানমন্ত্রী মার্ক কার্নি বলেছেন, বড় ধরনের সাইবার হামলায় বড় শহরসহ অনেক এলাকা সাময়িকভাবে অচল হয়ে যেতে পারে। কানাডা সরকার শক্তিশালী পাসওয়ার্ড ব্যবহার, একাধিক ধাপে পরিচয় যাচাই এবং ভুয়া ফোনকল ও প্রতারণামূলক বার্তা থেকে সতর্ক থাকতে বলেছে।",
+        "details_en": "In an interview with German business media Handelsblatt, ECB supervisory board member Anneli Tuominen stated that attacks are being carried out rapidly and on a large scale using AI. Canadian Prime Minister Mark Carney said large cyber attacks could temporarily paralyze major cities and areas. The Canadian government advised using strong passwords, multi-factor authentication, and staying alert against fake phone calls and fraudulent messages.",
+        "hook_bn": "ঘরে নগদ অর্থ রাখার পরামর্শ ইউরোপে",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": "ডিজিটাল লেনদেন বন্ধ থাকলে জরুরি পরিস্থিতি মোকাবিলায় আপনি কতটা প্রস্তুত?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-23T18:03:24.355834+00:00"
+      }
+    },
+    {
+      "story_id": "c84f9136-8fa0-563e-8af3-b691f6a595fd",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Finland",
+        "#Russia",
+        "#Nato"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-23T16:54:36+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3416,
+      "sources": [
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "snippet": "Finland says unmanned object shot down after crossing eastern border with Russia"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ফিনল্যান্ডের আকাশসীমায় অজ্ঞাত বস্তুর গুলি করে ভূপাতিত",
+        "title_en": "Finland shoots down unidentified aerial object over airspace",
+        "summary_bn": "ফিনল্যান্ডের বিমান বাহিনী জানিয়েছে, দেশটির পূর্ব সীমান্তে রাশিয়ার কাছ থেকে আসা একটি অজ্ঞাত আকাশযান বা ক্ষেপণাস্ত্র গুলি করে ভূপাতিত করা হয়েছে।",
+        "summary_en": "Finland's Air Force says it has shot down an aerial object that crossed the country's eastern border with Russia.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-23T14:23:00+00:00",
-        "lead_bn": "চুয়াডাঙ্গার দর্শনা সীমান্তে বাংলাদেশের আকাশসীমা লঙ্ঘন করে অনুপ্রবেশকারী একটি ভারতীয় ড্রোন লক্ষ্য করে গুলি চালিয়েছে বিজিবি।",
-        "lead_en": "BGB fired at an Indian drone that crossed the Bangladesh airspace at the Darshana border in Chuadanga.",
+        "published_at": "2026-12-23T16:54:36+00:00",
+        "lead_bn": "ফিনল্যান্ডের বিমান বাহিনী জানিয়েছে, দেশটির পূর্ব সীমান্তে রাশিয়ার কাছ থেকে আসা একটি অজ্ঞাত আকাশযান বা ক্ষেপণাস্ত্র গুলি করে ভূপাতিত করা হয়েছে।",
+        "lead_en": "Finland's Air Force says it has shot down an aerial object that crossed the country's eastern border with Russia.",
         "bullets_bn": [
-          "ঘটনার পর বিজিবি ও বিএসএফের কোম্পানি কমান্ডার পর্যায়ে পতাকা বৈঠক অনুষ্ঠিত হয়।",
-          "ড্রোন অনুপ্রবেশের তীব্র প্রতিবাদ জানালেও বিএসএফ তা সম্পূর্ণ অস্বীকার করেছে।",
-          "পুশইন ঠেকানোসহ আইনশৃঙ্খলা নিয়ন্ত্রণে সীমান্ত এলাকায় বাড়তি সতর্কতা জারি করা হয়েছে।"
+          "এফ/এ-১৮ হর্নেট যুদ্ধবিমানগুলো বস্তুটিকে সীমান্ত থেকে অনুসরণ করে এবং ১১:৫৫ মিনিটে ভূপাতিত করে।",
+          "কেন্দ্রীয় ফিনল্যান্ডের একটি জনবিরল এলাকায় বস্তুটি ধ্বংস করা হয় এবং এতে কোনো হতাহতের ঘটনা ঘটেনি।",
+          "কর্তৃপক্ষ হাভুকামাকি এলাকার ঘটনাস্থল কর্ডন করে রেখেছে এবং স্থানীয় পুলিশ পরিস্থিতি পর্যবেক্ষণ করছে।"
         ],
         "bullets_en": [
-          "A flag meeting was held between the company commanders of BGB and BSF following the incident.",
-          "BGB strongly protested the drone intrusion, but BSF completely denied the matter.",
-          "Additional security alerts have been issued in border areas to prevent push-ins and control law and order."
+          "F/A-18 Hornet fighter jets tracked the object from the border and shot it down at 11:55.",
+          "The object was destroyed in a sparsely populated area in central Finland and there were no injuries.",
+          "Authorities have cordoned off the area in Havukkamäki and local police have been patrolling the scene."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এর আগে মেহেরপুরের গাংনী উপজেলার রংমহল সীমান্তে ভারত থেকে আসা একটি ড্রোন লক্ষ্য করে গুলি ছুড়েছিল বিজিবি। এছাড়া ৭ ডিসেম্বর বাংলাদেশের আকাশসীমায় ৯টি ভারতীয় আনম্যানড এরিয়েল ভেহিকেল প্রবেশের ঘটনা শনাক্ত করে বাংলাদেশ বিমানবাহিনী এবং পররাষ্ট্র মন্ত্রণালয় ভারতের হাইকমিশনারকে তলব করে প্রতিবাদ জানায়।",
-        "details_en": "Earlier, the BGB fired at a drone coming from India at the Rangmahal border in Gangni upazila of Meherpur. Besides, on December 7, the Bangladesh Air Force detected nine Indian unmanned aerial vehicles entering Bangladesh airspace, and the Ministry of Foreign Affairs summoned the Indian High Commissioner to lodge a protest.",
-        "hook_bn": "দর্শনা সীমান্তে ড্রোন লক্ষ্য করে বিজিবির গুলি",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "দ্বিতীয় বিশ্বযুদ্ধের পর ফিনল্যান্ডের আকাশসীমায় এই প্রথম কোনো অজ্ঞাত বস্তু ভূপাতিত করা হলো। চলতি বছর বেশ কয়েকটি ড্রোন ফিনল্যান্ডের দিকে চলে এলেও সেগুলোর উৎস রাশিয়া ছিল না। ফিনল্যান্ড একটি ন্যাটো সদস্য রাষ্ট্র এবং ইউক্রেনের কড়া সমর্থক।",
+        "details_en": "It is thought to be the first time an unidentified object has been shot down over Finnish airspace since World War Two. Several drones have strayed into Finland this year, though not from Russia. Finland is a Nato member and strong supporter of Ukraine.",
+        "hook_bn": "ফিনল্যান্ডে অজ্ঞাত আকাশযান ভূপাতিত",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": true,
-      "social_appeal": 8.0,
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-23T17:02:13.238068+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-23T18:03:24.355834+00:00"
       }
     }
   ]
