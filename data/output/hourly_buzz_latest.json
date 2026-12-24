@@ -1,78 +1,218 @@
 {
-  "updated_at": "2026-12-24T03:00:59.822906",
-  "total_stories": 3,
+  "updated_at": "2026-12-24T04:00:55.553651",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "66c253c4-fbdd-581a-bf76-5224debb0006",
-      "primary_category": "society_education",
+      "story_id": "8d22688a-ad3e-5d49-abe8-720c1b8b9811",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
-        "governance_law"
+        "governance_law",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
-        "#NationalAffairs"
+        "#Governance"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/nator-23-20261224085808.jpg?cid=507623",
+      "image_url": "https://images.unsplash.com/photo-1738927844186-ad8854cbfa1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMHB1cmNoYXNpbmclMjBmaWdodGVyJTIwamV0cyUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5ODA4NDg4OXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-24T02:58:08+00:00",
+      "published_at": "2026-12-24T03:20:07+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.0,
-      "rank_score": 4.8845,
+      "rank_score": 4.7093,
       "sources": [
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/507623",
-          "title": "দ্রুতযান এক্সপ্রেসের ৬ বগি লাইনচ্যুত, উত্তরাঞ্চলের রেল যোগাযোগ বন্ধ",
-          "snippet": "দ্রুতযান এক্সপ্রেসের ৬ বগি লাইনচ্যুত, উত্তরাঞ্চলের রেল যোগাযোগ বন্ধ"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193322",
+          "title": "চীন থেকে জে-১০সিই যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই আজ",
+          "snippet": "চীন থেকে জে-১০সিই যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই আজ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দ্রুতযান এক্সপ্রেসের ছয় বগি লাইনচ্যুত, উত্তরাঞ্চলের রেল যোগাযোগ বন্ধ",
-        "title_en": "Drutojan Express derails, halting northern railway communication",
-        "summary_bn": "নাটোরের বীরকুটসা ও নওগাঁর আহসানগঞ্জ স্টেশনের মাঝামাঝি এলাকায় দ্রুতযান এক্সপ্রেস ট্রেনের ছয়টি বগি লাইনচ্যুত হয়েছে।",
-        "summary_en": "Six coaches of the Drutojan Express have derailed between Birkutsa and Ahsanganj stations in Natore and Naogaon.",
+        "title_bn": "চীন থেকে জে-১০সিই যুদ্ধবিমান কিনছে বাংলাদেশ",
+        "title_en": "Bangladesh is purchasing J-10CE fighter jets from China",
+        "summary_bn": "চীন থেকে অত্যাধুনিক জে-১০সিই মাল্টি-রোল যুদ্ধবিমান কিনছে বাংলাদেশ এবং এ সংক্রান্ত চুক্তি স্বাক্ষরিত হতে যাচ্ছে।",
+        "summary_en": "Bangladesh is purchasing advanced J-10CE multi-role fighter jets from China, with the contract signing scheduled.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-24T02:58:08+00:00",
-        "lead_bn": "নাটোরের বীরকুটসা ও নওগাঁর আহসানগঞ্জ স্টেশনের মাঝামাঝি এলাকায় দ্রুতযান এক্সপ্রেস ট্রেনের ছয়টি বগি লাইনচ্যুত হয়েছে।",
-        "lead_en": "Six coaches of the Drutojan Express have derailed between Birkutsa and Ahsanganj stations in Natore and Naogaon.",
+        "published_at": "2026-12-24T03:20:07+00:00",
+        "lead_bn": "চীন থেকে অত্যাধুনিক জে-১০সিই মাল্টি-রোল যুদ্ধবিমান কিনছে বাংলাদেশ এবং এ সংক্রান্ত চুক্তি স্বাক্ষরিত হতে যাচ্ছে।",
+        "lead_en": "Bangladesh is purchasing advanced J-10CE multi-role fighter jets from China, with the contract signing scheduled.",
         "bullets_bn": [
-          "রেললাইন উপড়ে ফেলায় ২৩ ডিসেম্বর রাত ৩টার দিকে এই দুর্ঘটনা ঘটে।",
-          "পশ্চিমাঞ্চল রেলওয়ের সহকারী চিফ অপারেটিং সুপারিনটেনডেন্ট আব্দুল আওয়াল দুর্ঘটনার বিষয়টি নিশ্চিত করেছেন।",
-          "এ ঘটনায় রাজশাহী ছাড়া উত্তরাঞ্চলের সঙ্গে সারাদেশের রেলযোগাযোগ বন্ধ রয়েছে।"
+          "চীন থেকে অত্যাধুনিক জে-১০সিই মাল্টি-রোল যুদ্ধবিমান কেনা হচ্ছে।",
+          "আইএসপিআর জানিয়েছে যে এ সংক্রান্ত চুক্তি স্বাক্ষরিত হতে যাচ্ছে।",
+          "চুক্তি স্বাক্ষরের বিষয়টি আইএসপিআর নিশ্চিত করেছে।"
         ],
         "bullets_en": [
-          "The accident occurred around 3 am on December 23 after the railway track was uprooted.",
-          "Western Railway Assistant Chief Operating Superintendent Abdul Awal confirmed the accident.",
-          "Railway communication between the northern region and the rest of the country, except Rajshahi, remains suspended."
+          "Advanced J-10CE multi-role fighter jets are being purchased from China.",
+          "ISPR stated that the related agreement is going to be signed.",
+          "The signing of the agreement was confirmed by ISPR."
         ],
-        "impact_bn": "রাজশাহী ছাড়া উত্তরাঞ্চলের সঙ্গে সারাদেশের রেলযোগাযোগ বন্ধ রয়েছে।",
-        "impact_en": "Railway communication between the northern region and the rest of the country, except Rajshahi, remains suspended.",
-        "details_bn": "নাটোরের বীরকুটসা ও নওগাঁর আহসানগঞ্জ স্টেশনের মাঝামাঝি এলাকায় পরিকল্পিতভাবে ব্রডগেজ ও মিটারগেজ ট্রেন চলাচলের মূল লাইন তিনটি অংশে কেটে ফেলা হয়। এতে কাটা অংশ দিয়ে ট্রেনের ইঞ্জিন পার হয়ে গেলেও ছয়টি বগি লাইনচ্যুত হয়। দুর্ঘটনায় গার্ডসহ কমপক্ষে পাঁচ থেকে ছয়জন আহত হয়েছেন।",
-        "details_en": "The main railway line for broad-gauge and meter-gauge trains was deliberately cut into three parts between Birkutsa and Ahsanganj stations. Although the engine passed through the cut section, six coaches derailed. At least five to six people, including the guard, were injured in the incident.",
-        "hook_bn": "উত্তরাঞ্চলের রেল যোগাযোগ বন্ধ",
-        "kicker_bn": "রেল দুর্ঘটনা",
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ",
+        "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-24T03:02:06.421220+00:00"
+        "checked_at": "2026-12-24T04:02:02.156738+00:00"
       }
     },
     {
-      "story_id": "898c6f24-dcd3-5ffd-9b7b-9ffb0ed6d2d6",
+      "story_id": "c85bcbcb-f34d-5399-b05a-8a0729394e94",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "governance_law",
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/oil-20261224095750.jpg?cid=507633",
+      "image_caption": null,
+      "published_at": "2026-12-24T03:57:51+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5878,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/economy/507633",
+          "title": "২০২৭ সালে জ্বালানি তেল ও ডিজেল আমদানি করবে সরকার",
+          "snippet": "২০২৭ সালে জ্বালানি তেল ও ডিজেল আমদানি করবে সরকার"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সরকার ২০২৭ সালের জানুয়ারি থেকে জুন পর্যন্ত জ্বালানি তেল ও ডিজেল আমদানি করবে।",
+        "title_en": "Government will import fuel oil and diesel from January to June 2027.",
+        "summary_bn": "সরকারি ক্রয়সংক্রান্ত মন্ত্রিসভা কমিটি ২০২৭ সালের জানুয়ারি থেকে জুন পর্যন্ত বিভিন্ন দেশ থেকে জ্বালানি তেল এবং ভারত থেকে ডিজেল আমদানির সুপারিশ করেছে।",
+        "summary_en": "The Cabinet Committee on Government Purchase recommended importing fuel oil from various countries and diesel from India from January to June 2027.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-24T03:57:51+00:00",
+        "lead_bn": "সরকারি ক্রয়সংক্রান্ত মন্ত্রিসভা কমিটি ২০২৭ সালের জানুয়ারি থেকে জুন পর্যন্ত বিভিন্ন দেশ থেকে জ্বালানি তেল এবং ভারত থেকে ডিজেল আমদানির সুপারিশ করেছে।",
+        "lead_en": "The Cabinet Committee on Government Purchase recommended importing fuel oil from various countries and diesel from India from January to June 2027.",
+        "bullets_bn": [
+          "অর্থ ও পরিকল্পনামন্ত্রী আমির খসরু মাহমুদ চৌধুরীর সভাপতিত্বে ২০২৬ সালের সিসিজিপির ৫৭তম সভা অনুষ্ঠিত হয়।",
+          "সংযুক্ত আরব আমিরাত, ওমান, ভারত, চীন, থাইল্যান্ড ও ইন্দোনেশিয়ার রাষ্ট্রীয় প্রতিষ্ঠান থেকে পরিশোধিত জ্বালানি তেল আমদানি করা হবে।",
+          "ভারত থেকে বাংলাদেশ-ভারত মৈত্রী পাইপলাইনের মাধ্যমে শূন্য দশমিক শূন্য শূন্য পাঁচ শতাংশ সালফারযুক্ত এক লাখ টন ডিজেল আমদানি করা হবে।"
+        ],
+        "bullets_en": [
+          "The 57th CCGP meeting of 2026 was held with Finance and Planning Minister Amir Khosru Mahmud Chowdhury in the chair.",
+          "Refined fuel oil will be imported from state-owned entities of UAE, Oman, India, China, Thailand, and Indonesia.",
+          "One lakh tonnes of diesel containing 0.005 percent sulfur will be imported from India via the Bangladesh-India Friendship Pipeline."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "জ্বালানি ও খনিজ সম্পদ বিভাগ ২০২৭ সালের প্রথম ছয় মাসে দেশের জ্বালানি তেলের চাহিদা মেটাতে এবং নিরবচ্ছিন্ন সরবরাহ নিশ্চিত করতে এই প্রস্তাবগুলো উপস্থাপন করে। প্রস্তাবিত সরবরাহকারী প্রতিষ্ঠানগুলোর মধ্যে রয়েছে সংযুক্ত আরব আমিরাতের ইএনওসি, ওমানের ওকিউটি, ভারতের আইওসিএল, চীনের পেট্রোচায়না, থাইল্যান্ডের পিটিটি, ইন্দোনেশিয়ার বিএসপি এবং ভারতের নুমালীগড় রিফাইনারি লিমিটেড।",
+        "details_en": "The Energy and Mineral Resources Division placed these proposals to meet the country's fuel oil demand and ensure uninterrupted supply in the first six months of 2027. The proposed supplying organizations include ENOC of UAE, OQT of Oman, IOCL of India, PetroChina of China, PTT of Thailand, BSP of Indonesia, and Numaligarh Refinery Limited of India.",
+        "hook_bn": "২০২৭ সালে জ্বালানি তেল আমদানি করবে সরকার",
+        "kicker_bn": "নতুন সিদ্ধান্ত",
+        "share_value": true,
+        "question_bn": "২০২৭ সালের প্রথমার্ধে জ্বালানি আমদানির এই সিদ্ধান্ত দেশের জ্বালানি নিরাপত্তায় কতটা ভূমিকা রাখবে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-24T04:02:02.156738+00:00"
+      }
+    },
+    {
+      "story_id": "8ddd40f3-2cda-53e0-9d4a-f577f18477be",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Climate",
+        "#Environment"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/ponchogor-876-20261224094249.jpg?cid=507629",
+      "image_caption": null,
+      "published_at": "2026-12-24T03:42:49+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5363,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/507629",
+          "title": "টানা আটদিন পর পঞ্চগড়ে কাটল শৈত্যপ্রবাহ, বাড়ল তাপমাত্রা",
+          "snippet": "টানা আটদিন পর পঞ্চগড়ে কাটল শৈত্যপ্রবাহ, বাড়ল তাপমাত্রা"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "টানা আট দিন পর পঞ্চগড়ে শৈত্যপ্রবাহ কাটলেও শীতের দাপট অব্যাহত",
+        "title_en": "Cold wave ends in Panchagarh after eight days, but intense cold persists",
+        "summary_bn": "টানা আট দিন পর পঞ্চগড়ে শৈত্যপ্রবাহ কেটে গেলেও কুয়াশা ও উত্তরের হিমেল বাতাসে শীতের দাপট ও দুর্ভোগ কমেনি।",
+        "summary_en": "The cold wave has ended in Panchagarh after eight days, but dense fog and cold northern winds sustain suffering.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-24T03:42:49+00:00",
+        "lead_bn": "টানা আট দিন পর পঞ্চগড়ে শৈত্যপ্রবাহ কেটে গেলেও কুয়াশা ও উত্তরের হিমেল বাতাসে শীতের দাপট ও দুর্ভোগ কমেনি।",
+        "lead_en": "The cold wave has ended in Panchagarh after eight days, but dense fog and cold northern winds sustain suffering.",
+        "bullets_bn": [
+          "২৪ ডিসেম্বর সকাল ৯টায় তেঁতুলিয়ায় সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে ১১ দশমিক ৩ ডিগ্রি সেলসিয়াস।",
+          "তেঁতুলিয়া আবহাওয়া পর্যবেক্ষণ কেন্দ্রের ভারপ্রাপ্ত কর্মকর্তা জিতেন্দ্রনাথ রায় জানান যে বাতাসে জলীয় বাষ্পের পরিমাণ ছিল ৯৯ শতাংশ।",
+          "ঘন কুয়াশার কারণে সড়কগুলোতে যানবাহন চলাচল বিঘ্নিত হয় এবং চালকদের হেডলাইট জ্বালিয়ে চলাচল করতে হয়।"
+        ],
+        "bullets_en": [
+          "The lowest temperature in Tetulia was recorded at 11.3 degrees Celsius at 9 am on 24 December.",
+          "Jitendranath Roy, acting officer of the Tetulia meteorological observatory, stated that relative humidity was 99 percent.",
+          "Dense fog disrupted vehicle movement on roads, forcing drivers to use headlights during travel."
+        ],
+        "impact_bn": "কনকনে ঠান্ডায় রিকশা ও ভ্যানচালক, দিনমজুর এবং চা শ্রমিকসহ নিম্ন আয়ের খেটে খাওয়া মানুষ সবচেয়ে বেশি দুর্ভোগ পোহাচ্ছেন।",
+        "impact_en": "Low-income working people, including rickshaw and van pullers, day labourers, and tea workers, suffer the most from the biting cold.",
+        "details_bn": "এর আগে জেলার ওপর দিয়ে চলতি মৌসুমের প্রথম মাঝারি শৈত্যপ্রবাহ বয়ে যাওয়ার পর টানা আট দিন বিভিন্ন মাত্রার শৈত্যপ্রবাহ ছিল। ২৩ ডিসেম্বর সকাল ৯টায় সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছিল ৯ দশমিক ৩ ডিগ্রি সেলসিয়াস এবং ২০ ডিসেম্বর তাপমাত্রা নেমে এসেছিল ৭ দশমিক ১ ডিগ্রিতে, যা চলতি মৌসুমে দেশের সর্বনিম্ন তাপমাত্রা ছিল। তাপমাত্রা ১০ ডিগ্রি সেলসিয়াসের ওপরে ওঠায় ২৪ ডিসেম্বর শৈত্যপ্রবাহ বয়ে যাচ্ছে না।",
+        "details_en": "Earlier, Panchagarh experienced various intensities of cold waves for eight consecutive days after the season's first moderate cold wave. The lowest temperature was recorded at 9.3 degrees Celsius at 9 am on 23 December and dropped to 7.1 degrees on 20 December, which was the season's lowest in the country. As the temperature rose above 10 degrees Celsius, no cold wave swept over Panchagarh on 24 December.",
+        "hook_bn": "পঞ্চগড়ে শৈত্যপ্রবাহ কাটলেও শীতের দাপট অব্যাহত",
+        "kicker_bn": "আবহাওয়া",
+        "share_value": false,
+        "question_bn": "আপনার এলাকায় শীতের অনুভূতি কেমন এবং কুয়াশা কেমন ভোগাচ্ছে?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-24T04:02:02.156738+00:00"
+      }
+    },
+    {
+      "story_id": "6e47d722-882f-5c82-bad2-73eaea779f71",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
@@ -80,30 +220,35 @@
       ],
       "region": "international",
       "tags": [
-        "#Sahel",
-        "#ECOWAS",
-        "#BurkinaFaso",
-        "#Mali"
+        "#Hezbollah",
+        "#Beirut",
+        "#Lebanon"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2025/12/AP25357451476873-1766555210.jpg?resize=1200%2C675",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/24/your_paragraph_text_22.jpg",
       "image_caption": null,
-      "published_at": "2026-12-24T02:33:44+00:00",
+      "published_at": "2026-12-24T03:40:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4342,
+      "importance_score": 5.5,
+      "rank_score": 2.9635,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-          "title": "Can West Africa stay economically united after the Sahel split?",
-          "snippet": "Can West Africa stay economically united after the Sahel split?"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/christmas-tree-torched-beirut-hezbollah-supporters-block-roads-1641701",
+          "title": "Christmas tree torched in Beirut as Hezbollah supporters block roads",
+          "snippet": "Christmas tree torched in Beirut as Hezbollah supporters block roads"
+        },
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "snippet": "Hezbollah supporters disrupt Beirut airport access as protests intensify"
         }
       ],
       "daily_buzz": {
-        "title_bn": "স Sahel বিভক্ত হলেও পশ্চিম আফ্রিকার বাণিজ্য ও অর্থনৈতিক করিডোর সচল রয়েছে।",
-        "title_en": "West African trade and economic corridors remain active despite the Sahel split.",
-        "summary_bn": "বুরকিনা ফাসো, মালি ও নাইজার আঞ্চলিক জোট ছাড়লেও তাদের ব্যবসা ও অর্থনৈতিক করিডোর প্রতিবেশীদের সঙ্গে যুক্ত রয়েছে।",
-        "summary_en": "Even though Burkina Faso, Mali and Niger left the regional bloc, their trade and economic corridors remain connected to neighbours.",
+        "title_bn": "হিজবুল্লাহ সমর্থকদের সড়ক অবরোধ ও বৈরুতে ক্রিসমাস ট্রিতে অগ্নিসংযোগ",
+        "title_en": "Hezbollah supporters block roads in Beirut and torch Christmas tree",
+        "summary_bn": "লেবাননের রাজধানী বৈরুত ও এর আশেপাশে হিজবুল্লাহ সমর্থকরা সড়ক অবরোধ করে বিক্ষোভ করায় নিরাপত্তা বাহিনীর সঙ্গে সংঘর্ষের ঘটনা ঘটেছে।",
+        "summary_en": "Hezbollah supporters blocked roads in and around the Lebanese capital Beirut, triggering clashes with security forces as protests intensified.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -111,106 +256,102 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-24T02:33:44+00:00",
-        "lead_bn": "বুরকিনা ফাসো, মালি ও নাইজার আঞ্চলিক জোট ছাড়লেও তাদের ব্যবসা ও অর্থনৈতিক করিডোর প্রতিবেশীদের সঙ্গে যুক্ত রয়েছে।",
-        "lead_en": "Even though Burkina Faso, Mali and Niger left the regional bloc, their trade and economic corridors remain connected to neighbours.",
+        "published_at": "2026-12-24T03:40:00+00:00",
+        "lead_bn": "লেবাননের রাজধানী বৈরুত ও এর আশেপাশে হিজবুল্লাহ সমর্থকরা সড়ক অবরোধ করে বিক্ষোভ করায় নিরাপত্তা বাহিনীর সঙ্গে সংঘর্ষের ঘটনা ঘটেছে।",
+        "lead_en": "Hezbollah supporters blocked roads in and around the Lebanese capital Beirut, triggering clashes with security forces as protests intensified.",
         "bullets_bn": [
-          "জোটের তিন সামরিক নেতা উয়াগুদুগুতে তৃতীয় সাধারণ অধিবেশনে মিলিত হয়ে নিরাপত্তা ও অর্থনীতি নিয়ে আলোচনা করেন।",
-          "জোটটি ৪৫ সদস্যের সংসদ, বায়োমেট্রিক আইডি কার্ড, পাসপোর্ট এবং ৫০০ বিলিয়ন সিএফএ ফ্রাঁ মূলধনের ব্যাংক গঠন করেছে।",
-          "স্থলবেষ্টিত তিন দেশ জ্বালানি, পণ্য ও খনিজ রপ্তানির জন্য উপকূলীয় দেশগুলোর সমুদ্রবন্দরের ওপর নির্ভর করে।"
+          "বিক্ষোভকারীরা টায়ার ও ময়লার স্তূপ পুড়িয়ে বৈরুত ও এর আশেপাশের রাস্তাগুলো বন্ধ করে দেয়।",
+          "হিজবুল্লাহর নিরস্ত্রীকরণ প্রচেষ্টার প্রতিবাদে গত তিন সপ্তাহের বেশি সময় ধরে এই বিক্ষোভ চলছে।",
+          "বিক্ষোভের কারণে বৈরুতের প্রধান আন্তর্জাতিক বিমানবন্দরের যাতায়াত ব্যাহত হয় এবং যাত্রীদের হেঁটে মহাসড়ক পার হতে হয়।"
         ],
         "bullets_en": [
-          "The three military leaders met in Ouagadougou for their third ordinary session to discuss security and economy.",
-          "The alliance established a 45-member parliament, biometric IDs, passports and a bank with 500 billion CFA francs capital.",
-          "The three landlocked countries rely on coastal states and ports for fuel, goods and mineral exports."
+          "Protesters used burning tyres and piles of dirt to block roads in and around Beirut.",
+          "The demonstrations have been ongoing for more than three weeks against efforts to disarm Hezbollah.",
+          "Roads leading to Beirut's main international airport were blocked, disrupting traffic and forcing arriving passengers to walk along the highway."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "জানুয়ারি মাসে তিন দেশ আনুষ্ঠানিকভাবে ইকোওয়াস ত্যাগ করে। তবে মালি, বুরকিনা ফাসো ও নাইজার ঘানা, টোগো, আইভরি কোস্ট ও সেনেগালের মতো উপকূলীয় প্রতিবেশীদের ওপর সমুদ্রবন্দর ব্যবহারের জন্য নির্ভরশীল।",
-        "details_en": "In January, the three countries formally withdrew from ECOWAS. However, Mali, Burkina Faso and Niger rely on coastal neighbours including Ghana, Togo, Ivory Coast and Senegal for seaport access.",
-        "hook_bn": "জোট ছাড়ল বুরকিনা ফাসো মালি ও নাইজার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": "আঞ্চলিক জোট ছাড়ার পর এই দেশগুলোর অর্থনীতি কীভাবে পরিচালিত হতে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 3.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-24T03:02:06.421220+00:00"
-      }
-    },
-    {
-      "story_id": "90dcb165-4c9a-59fd-9e67-69bd16ac621b",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#AnwarIbrahim",
-        "#Malaysia",
-        "#BarisanNasional",
-        "#KualaLumpur"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&quality=80",
-      "image_caption": null,
-      "published_at": "2026-12-24T00:01:20+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.1021,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-          "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-          "snippet": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিম জোট অংশীদারের প্রস্থান সত্ত্বেও সংসদীয় সংখ্যাবেলা ধরে রেখেছেন।",
-        "title_en": "Malaysia PM Anwar holds parliamentary majority despite coalition partner exit.",
-        "summary_bn": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিম একটি গুরুত্বপূর্ণ জোট অংশীদারের প্রস্থান সত্ত্বেও বোর্নিও রাজ্যের মিত্রদের সহায়তায় তাঁর সংসদীয় সংখ্যাবেলা ধরে রেখেছেন।",
-        "summary_en": "Malaysian Prime Minister Anwar Ibrahim has retained his parliamentary majority with support from Borneo allies despite a key coalition partner exiting.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-24T00:01:20+00:00",
-        "lead_bn": "মালয়েশিয়ার প্রধানমন্ত্রী আনোয়ার ইব্রাহিম একটি গুরুত্বপূর্ণ জোট অংশীদারের প্রস্থান সত্ত্বেও বোর্নিও রাজ্যের মিত্রদের সহায়তায় তাঁর সংসদীয় সংখ্যাবেলা ধরে রেখেছেন।",
-        "lead_en": "Malaysian Prime Minister Anwar Ibrahim has retained his parliamentary majority with support from Borneo allies despite a key coalition partner exiting.",
-        "bullets_bn": [
-          "বারিসান ন্যাশনাল জোট আস্থা হারিয়ে মন্ত্রীদের পদত্যাগ করিয়েছে এবং আগাম নির্বাচনের দাবি জানিয়েছে।",
-          "আনোয়ার ইব্রাহিম জানিয়েছেন যে ২১৮ জন আইনপ্রণেতার মধ্যে ১২৬ জন তাঁকে সমর্থন দিয়েছেন।",
-          "বিশ্লেষকরা আশঙ্কা করছেন যে আগামী মাসগুলোতে রাজনৈতিক অস্থিরতা চলতে পারে।"
-        ],
-        "bullets_en": [
-          "Barisan Nasional withdrew confidence, announced ministers would resign, and called for an early election.",
-          "Anwar stated that 126 of the 218 sitting lawmakers had assured him of their support.",
-          "Analysts expect the months ahead to be turbulent due to the political developments."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বারিসান ন্যাশনাল জোটের চেয়ারম্যান আহমাদ জাহিদ হামিদি অভিযোগ করেছেন যে আনোয়ার ইউনাইটেড মালয়স ন্যাশনাল অর্গানাইজেশনের অন্য নেতাকে উপপ্রধানমন্ত্রী করতে চেয়েছেন। আনোয়ার দাবি করেছিলেন যে তাঁর সরকার ফেলে দেওয়ার একটি ষড়যন্ত্র ব্যর্থ হয়েছে। আনোয়ার ২০২২ সালের নভেম্বর মাসে একটি ঐক্যের সরকারের প্রধান হিসেবে দায়িত্ব গ্রহণ করেছিলেন এবং ২০২৮ সালের ফেব্রুয়ারির মধ্যে পরবর্তী নির্বাচন হওয়ার কথা রয়েছে।",
-        "details_en": "Barisan Nasional chairman Ahmad Zahid Hamidi accused Anwar of trying to replace him as deputy prime minister with another UMNO leader. Anwar had claimed a plot to bring down his government failed. Anwar took office in November 2022 leading a unity government, with the next election due by February 2028.",
-        "hook_bn": "মালয়েশিয়ায় সরকারের সংখ্যাবেলা ও রাজনৈতিক সংকট",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "বৈরুতে সড়ক অবরোধ ও ক্রিসমাস ট্রিতে আগুন",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 3.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-24T03:02:06.421220+00:00"
+        "checked_at": "2026-12-24T04:02:02.156738+00:00"
+      }
+    },
+    {
+      "story_id": "15bc7955-38c7-5363-869c-32b0d3b0afda",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-23%2Foe4b323d%2FWhatsApp-Image-2026-12-23-at-3.57.23-PM-1.jpeg?rect=0%2C24%2C1280%2C672&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-24T03:30:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.493,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/i7ljj1w2j6",
+          "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নাশকতা, ২০ কিলোমিটারে কমপক্ষে ১২৭টি গাছ কেটে লুট",
+          "snippet": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নাশকতা, ২০ কিলোমিটারে কমপক্ষে ১২৭টি গাছ কেটে লুট"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকা-খুলনা মহাসড়কের গোপালগঞ্জ অংশে গাছ কেটে লুট",
+        "title_en": "Trees cut down and looted on Gopalganj section of Dhaka-Khulna highway",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের অবরোধ চলাকালে ঢাকা–খুলনা মহাসড়কের গোপালগঞ্জ অংশে ২০ কিলোমিটার এলাকায় কমপক্ষে ১২৭টি গাছ কাটা হয়েছে।",
+        "summary_en": "At least 127 trees were cut down along a 20-kilometre stretch of the Dhaka-Khulna highway in Gopalganj during the blockade by the banned Awami League.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-24T03:30:00+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের অবরোধ চলাকালে ঢাকা–খুলনা মহাসড়কের গোপালগঞ্জ অংশে ২০ কিলোমিটার এলাকায় কমপক্ষে ১২৭টি গাছ কাটা হয়েছে।",
+        "lead_en": "At least 127 trees were cut down along a 20-kilometre stretch of the Dhaka-Khulna highway in Gopalganj during the blockade by the banned Awami League.",
+        "bullets_bn": [
+          "১৯ নভেম্বর থেকে ২২ ডিসেম্বর পর্যন্ত বিভিন্ন সময়ে ইলেকট্রিক করাত দিয়ে গাছগুলো কাটা হয়।",
+          "কাটা গাছের বেশির ভাগ অংশ পরে লুট করা হয়েছে বলে জানা গেছে।",
+          "ঘটনার সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা জড়িত বলে জানানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "The trees were cut using electric saws at various times between 19 November and 22 December.",
+          "Most of the cut trees were subsequently looted according to reports.",
+          "Leaders and activists of the banned Awami League are involved in the incident."
+        ],
+        "impact_bn": "কাটাসংক্রান্ত ও লুট হওয়া গাছের গুঁড়ি ও ডালপালা মহাসড়কের ওপর পড়ে থাকায় যানবাহন চলাচলে প্রতিবন্ধকতা সৃষ্টি হয়েছে।",
+        "impact_en": "Cut tree trunks and branches left on the highway have created obstructions for vehicular movement.",
+        "details_bn": "বাগেরহাটের মোল্লাহাট সেতুর টোলপ্লাজা থেকে মুকসুদপুর উপজেলার কুমারনদ সেতু পর্যন্ত ৬৭ কিলোমিটার অংশ গোপালগঞ্জ সওজের আওতাধীন। ২০০৫ সালে মহাসড়ক চালুর পর সামাজিক বনায়ন কর্মসূচির আওতায় বন বিভাগ সেখানে অন্তত ২৫ হাজার গাছ লাগিয়েছিল।",
+        "details_en": "The 67-kilometre section from the Mollahat bridge toll plaza in Bagerhat to the Kumarnad bridge in Muksudpur upazila is under the Gopalganj Roads and Highways Department. Following the highway's opening in 2005, the forest department planted at least 25,000 trees under a social afforestation programme.",
+        "hook_bn": "মহাসড়কে ১২৭টি গাছ কেটে লুট",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-24T04:02:02.156738+00:00"
       }
     }
   ]
