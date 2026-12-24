@@ -1,68 +1,64 @@
 {
-  "updated_at": "2026-12-24T00:01:16.641426",
-  "total_stories": 6,
+  "updated_at": "2026-12-24T01:00:52.153660",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "e3c812bb-1d72-5c54-9a45-73561a81ad3c",
-      "primary_category": "governance_law",
+      "story_id": "08385da6-e9ff-54a5-ad23-0eff27a9f009",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "governance_law",
-        "world_diplomacy",
-        "economy_business"
+        "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Gopalganj",
-        "#HumaiunKobir",
-        "#MinistryOfForeignAffairs",
-        "#AwamiLeague"
+        "#Houthi",
+        "#Riyadh",
+        "#Hormuz",
+        "#Iran"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186925/state-minister-for-foreign-affairs-humaiun-kobir.jpg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2N64BU__v2__HighRes__TopshotIranUsIsraelWarDailyLife-1798063282.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-24T00:01:25.222382+00:00",
+      "published_at": "2026-12-24T00:00:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5991,
+      "rank_score": 3.3936,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/govt-briefs-foreign-diplomats-on-gopalganj-situation",
-          "title": "Govt briefs foreign diplomats on Gopalganj situation",
-          "snippet": "Govt briefs foreign diplomats on Gopalganj situation"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+          "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+          "snippet": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সরকার গোপালগঞ্জের পরিস্থিতি নিয়ে বিদেশি কূটনীতিকদের ব্রিফ করেছে",
-        "title_en": "Govt briefs foreign diplomats on Gopalganj situation",
-        "summary_bn": "পররাষ্ট্র মন্ত্রণালয়ে বিদেশি কূটনীতিকদের গোপালগঞ্জ ও পার্শ্ববর্তী জেলার নিরাপত্তা পরিস্থিতি সম্পর্কে অবহিত করেছেন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির।",
-        "summary_en": "State Minister for Foreign Affairs Humaiun Kobir briefed foreign diplomats on the security situation in Gopalganj and neighboring districts at the Ministry of Foreign Affairs.",
+        "title_bn": "সৌদি আরবে ড্রোন হামলা এবং হরমুজে তেল ট্যাংকার ক্ষতিগ্রস্ত হয়েছে।",
+        "title_en": "Houthi drones target Riyadh and tankers blaze in Hormuz.",
+        "summary_bn": "সৌদি আরব নেতৃত্বাধীন জোট রিয়াদকে লক্ষ্য করে চালানো চারটি হুথি ড্রোন ভূপাতিত করেছে এবং হরমুজে চারটি তেল ট্যাংকার ক্ষতিগ্রস্ত হয়েছে।",
+        "summary_en": "The Saudi-led coalition downed four Houthi drones launched at Riyadh while four oil tankers were hit in Hormuz.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "world_diplomacy",
-          "economy_business"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-24T00:01:25.222382+00:00",
-        "lead_bn": "পররাষ্ট্র মন্ত্রণালয়ে বিদেশি কূটনীতিকদের গোপালগঞ্জ ও পার্শ্ববর্তী জেলার নিরাপত্তা পরিস্থিতি সম্পর্কে অবহিত করেছেন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির।",
-        "lead_en": "State Minister for Foreign Affairs Humaiun Kobir briefed foreign diplomats on the security situation in Gopalganj and neighboring districts at the Ministry of Foreign Affairs.",
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "lead_bn": "সৌদি আরব নেতৃত্বাধীন জোট রিয়াদকে লক্ষ্য করে চালানো চারটি হুথি ড্রোন ভূপাতিত করেছে এবং হরমুজে চারটি তেল ট্যাংকার ক্ষতিগ্রস্ত হয়েছে।",
+        "lead_en": "The Saudi-led coalition downed four Houthi drones launched at Riyadh while four oil tankers were hit in Hormuz.",
         "bullets_bn": [
-          "প্রতিমন্ত্রী হুমায়ুন কবির জানান যে পরিস্থিতি সারা দেশে নয় বরং কয়েকটি জেলায় সীমাবদ্ধ রয়েছে।",
-          "স্বরাষ্ট্র মন্ত্রণালয় কয়েকটি জেলায় ঘটে যাওয়া এসব ঘটনা সামাল দিচ্ছে বলে জানানো হয়।",
-          "নিষেধাজ্ঞাপ্রাপ্ত আওয়ামী লীগ নেতাদের বিমান টিকিট কেনার খবরকে নাটক ও প্রহসন বলে উড়িয়ে দেন প্রতিমন্ত্রী।"
+          "সৌদি আরব নেতৃত্বাধীন জোট রিয়াদের দিকে উৎক্ষেপিত চারটি হুথি ড্রোন ভূপাতিত করেছে।",
+          "ইরান জানিয়েছে যে হরমুজে চারটি তেল ট্যাংকার সমুদ্র মাইন দ্বারা আক্রান্ত হয়েছে।",
+          "এই ঘটনাগুলোর বিষয়ে আর কোনো বিস্তারিত তথ্য সূত্র প্রতিবেদনে প্রকাশ করা হয়নি।"
         ],
         "bullets_en": [
-          "State Minister Humaiun Kobir stated that the situation was not widespread across the country but confined to a few districts.",
-          "It was stated that the Ministry of Home Affairs is handling these incidents reported in a few districts.",
-          "The state minister dismissed reports of banned Awami League leaders purchasing air tickets as drama and farce."
+          "The Saudi-led coalition downed four Houthi drones launched at Riyadh.",
+          "Iran states that four oil tankers were hit by sea mines in Hormuz.",
+          "No further detailed information was released in the source report."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "গোপালগঞ্জের পরিস্থিতি নিয়ে কূটনীতিকদের ব্রিফ করল সরকার",
-        "kicker_bn": null,
+        "hook_bn": "হরমুজে চারটি তেল ট্যাংকার ক্ষতিগ্রস্ত",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
@@ -71,359 +67,150 @@
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-24T00:02:27.990382+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-24T01:02:11.664058+00:00"
       }
     },
     {
-      "story_id": "9afe63eb-9536-5995-8dc3-82713434a8d9",
-      "primary_category": "economy_business",
+      "story_id": "f651494d-d6fc-540d-8fea-7e66a3f44a4b",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#MatarbariPort",
-        "#ChittagongPortAuthority",
-        "#ShippingMinistry"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_0bdd4d7383aff768b5b16b20b04d419a.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-24T00:01:25.222382+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5991,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/matarbari-operator-plan-withdrawn-for-second-time",
-          "title": "Matarbari operator plan withdrawn for second time",
-          "snippet": "Matarbari operator plan withdrawn for second time"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মাতারবাড়ী গভীর সমুদ্রবন্দর অপারেটর নিয়োগ পরিকল্পনা দ্বিতীয়বার প্রত্যাহার করা হয়েছে।",
-        "title_en": "Matarbari deep-sea port operator plan has been withdrawn for a second time.",
-        "summary_bn": "বিদেশি অপারেটর নিয়োগের প্রস্তাবটি দ্বিতীয়বারের মতো প্রত্যাহার করায় মাতারবাড়ী গভীর সমুদ্রবন্দরের পাবলিক-পিপল পার্টনারশিপ ব্যবস্থা অনিশ্চয়তায় পড়েছে।",
-        "summary_en": "The public-private partnership arrangement for the Matarbari Deep-sea Port is in limbo after a foreign operator plan was withdrawn for a second time.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-24T00:01:25.222382+00:00",
-        "lead_bn": "বিদেশি অপারেটর নিয়োগের প্রস্তাবটি দ্বিতীয়বারের মতো প্রত্যাহার করায় মাতারবাড়ী গভীর সমুদ্রবন্দরের পাবলিক-পিপল পার্টনারশিপ ব্যবস্থা অনিশ্চয়তায় পড়েছে।",
-        "lead_en": "The public-private partnership arrangement for the Matarbari Deep-sea Port is in limbo after a foreign operator plan was withdrawn for a second time.",
-        "bullets_bn": [
-          "চট্টগ্রাম বন্দর কর্তৃপক্ষ প্রস্তাবটি দাখিল করেছিল এবং এটি অর্থনৈতিক বিষয়ে মন্ত্রিসভা কমিটির সামনে ওঠার কথা ছিল।",
-          "শিপিং মন্ত্রণালয়ের অনুরোধে প্রস্তাবটি এজেন্ডা থেকে সরানো হয়েছে বলে অর্থ মন্ত্রণালয়ের এক বিবৃতিতে জানানো হয়েছে।",
-          "একই প্রস্তাব এর আগে ৯ ডিসেম্বরও মন্ত্রণালয়ের অনুরোধে প্রত্যাহার করা হয়েছিল।"
-        ],
-        "bullets_en": [
-          "The proposal was submitted by the Chittagong Port Authority and was due before the Cabinet Committee on Economic Affairs.",
-          "It was removed from the agenda at the shipping ministry's request, according to a finance ministry statement.",
-          "The same proposal was previously withdrawn on Dec 9 at the ministry's request."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "প্রস্তাবটিতে উন্মুক্ত টেন্ডারের মাধ্যমে একজন আন্তর্জাতিক টার্মিনাল অপারেটর নিয়োগের পরিকল্পনা ছিল। বন্দর কর্তৃপক্ষ যুক্তি দিয়েছিল যে নিজস্ব কর্মী ও ব্যবস্থাপনা দিয়ে টার্মিনাল চালানো কঠিন ও ব্যয়বহুল হবে। এদিকে প্রকল্পটি চালুর অংশ হিসেবে ২০২৫ সালের এপ্রিল মাসে জাপানের পেন্টা-ওসান কনস্ট্রাকশন ও টোয়া কর্পোরেশনের সঙ্গে একটি চুক্তি সই হয়। ২৪৩.৮১ বিলিয়ন টাকার এই প্রকল্পে জাপানের জাইকার ১৭৯.৬৯ বিলিয়ন টাকার ঋণ রয়েছে।",
-        "details_en": "It envisaged appointing an international terminal operator through open tender, as the port authority argued running it with its own staff would be difficult and costly. In April 2025, the authority signed a contract with Japan's Penta-Ocean Construction and TOA Corporation for the first package. The Tk 243.81 billion project includes a Tk 179.69 billion loan from Japan's JICA.",
-        "hook_bn": "মাতারবাড়ী বন্দর অপারেটর পরিকল্পনা ফের প্রত্যাহার",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-24T00:02:27.990382+00:00"
-      }
-    },
-    {
-      "story_id": "b33bf8f3-dd4e-5e6e-891e-32d7753cb1b3",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
+        "tech_innovation",
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#SheikhHasina",
-        "#Bangladesh",
-        "#Dhaka",
-        "#India"
+        "#SpaceX",
+        "#Starlink",
+        "#Ukraine",
+        "#ElonMusk"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
       "image_caption": null,
-      "published_at": "2026-12-23T23:00:48+00:00",
+      "published_at": "2026-12-23T23:54:02+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.395,
+      "importance_score": 5.5,
+      "rank_score": 2.8352,
       "sources": [
         {
           "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-          "snippet": "Why Sheikh Hasina's vow to return is dividing Bangladesh"
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "snippet": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশে ফেরার ঘোষণা দিয়েছেন সাবেক প্রধানমন্ত্রী শেখ হাসিনা।",
-        "title_en": "Ousted Prime Minister Sheikh Hasina has announced plans to return to Bangladesh.",
-        "summary_bn": "২০২৪ সালে ক্ষমতাচ্যুত হওয়ার পর ভারতে অবস্থানরত ৭৯ বছর বয়সী সাবেক প্রধানমন্ত্রী শেখ হাসিনা ২৫ থেকে ২৭ ডিসেম্বরের মধ্যে দেশে ফেরার ঘোষণা দিয়েছেন।",
-        "summary_en": "Ousted 79-year-old Prime Minister Sheikh Hasina, currently in India, has announced she will return to Bangladesh between 25-27 December.",
+        "title_bn": "ইউক্রেনে স্টারলিংকের গতি সীমিত করেছে স্পেসএক্স",
+        "title_en": "SpaceX restricted Starlink speed in Ukraine over drone use",
+        "summary_bn": "ইউক্রেন চুক্তি লঙ্ঘন করেছে এমন দাবিতে অক্টোবরে স্টারলিংক ইন্টারনেট সেবার গতি সীমিত করার কথা জানিয়েছে ইলন মাস্কের স্পেসএক্স।",
+        "summary_en": "Elon Musk's SpaceX said it imposed speed limits on Starlink in Ukraine in October, claiming contract violations.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
+          "tech_innovation",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-23T23:00:48+00:00",
-        "lead_bn": "২০২৪ সালে ক্ষমতাচ্যুত হওয়ার পর ভারতে অবস্থানরত ৭৯ বছর বয়সী সাবেক প্রধানমন্ত্রী শেখ হাসিনা ২৫ থেকে ২৭ ডিসেম্বরের মধ্যে দেশে ফেরার ঘোষণা দিয়েছেন।",
-        "lead_en": "Ousted 79-year-old Prime Minister Sheikh Hasina, currently in India, has announced she will return to Bangladesh between 25-27 December.",
+        "published_at": "2026-12-23T23:54:02+00:00",
+        "lead_bn": "ইউক্রেন চুক্তি লঙ্ঘন করেছে এমন দাবিতে অক্টোবরে স্টারলিংক ইন্টারনেট সেবার গতি সীমিত করার কথা জানিয়েছে ইলন মাস্কের স্পেসএক্স।",
+        "lead_en": "Elon Musk's SpaceX said it imposed speed limits on Starlink in Ukraine in October, claiming contract violations.",
         "bullets_bn": [
-          "ঢাকায় কর্তৃপক্ষ জানিয়েছে যে দেশে পৌঁছানোর পর তাকে গ্রেপ্তার করা হবে।",
-          "২০২৪ সালে বিক্ষোভ দমনের চেষ্টার জেরে তার বিরুদ্ধে মৃত্যুর রায় রয়েছে।",
-          "তার এই ঘোষণাকে কেন্দ্র করে দেশে ব্যাপক অস্থিরতার আশঙ্কা করা হচ্ছে।"
+          "যুদ্ধ চলাকালীন ইউক্রেন ব্যাপক মাত্রায় অননুমোদিত ড্রোন কার্যক্রম চালিয়েছে বলে জানিয়েছে কোম্পানিটি।",
+          "ইউক্রেনের দখলকৃত অঞ্চলে এই গতি সীমিত রাখার সিদ্ধান্ত এখনো বহাল রয়েছে।",
+          "মার্কিন বিমান বাহিনী নিশ্চিত করেছে যে গতি সীমিত করার এই পদক্ষেপ চুক্তির বাধ্যবাধকতার সাথে সঙ্গতিপূর্ণ।"
         ],
         "bullets_en": [
-          "Authorities in Dhaka have warned she will be arrested upon arrival.",
-          "She faces the death sentence over her deadly crackdown on protesters in 2024.",
-          "Widespread unrest is expected in the country if she returns."
-        ],
-        "impact_bn": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তনকে কেন্দ্র করে দেশে ব্যাপক অস্থিরতা দেখা দিতে পারে বলে আশঙ্কা করা হচ্ছে।",
-        "impact_en": "Widespread unrest is expected in the country if she returns, as supporters root for her and opponents call for her execution.",
-        "details_bn": "১৯৪৭ সালে পূর্ব বাংলায় জন্ম নেওয়া শেখ হাসিনা ছিলেন বাংলাদেশের প্রথম রাষ্ট্রপতি শেখ মুজিবুর রহমানের কন্যা। ১৯৭৫ সালে এক সামরিক অভ্যুত্থানে তার পিতাসহ পরিবারের অধিকাংশ সদস্য নিহত হন, যে সময় বিদেশে থাকায় তিনি ও তার বোন বেঁচে যান। পরে দেশের দীর্ঘতম মেয়াদের এই প্রধানমন্ত্রী ২০২৪ সালে ছাত্র-নেতৃত্বাধীন গণঅভ্যুত্থানের মুখে পদত্যাগ করে ভারতে পালিয়ে যান।",
-        "details_en": "Born in 1947 in East Bengal, Sheikh Hasina is the daughter of Bangladesh's first president Sheikh Mujibur Rahman. He and most of her family were assassinated in a 1975 military coup, while Hasina and her sister survived by being abroad. She later became Bangladesh's longest-serving prime minister before fleeing to India in 2024 following a mass uprising.",
-        "hook_bn": "দেশে ফিরবেন সাবেক প্রধানমন্ত্রী শেখ হাসিনা",
-        "kicker_bn": "সতর্কতা",
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-24T00:02:27.990382+00:00"
-      }
-    },
-    {
-      "story_id": "afa17c0c-fa9c-5ba1-8e16-d73dc2b7d378",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#USChinaTrade",
-        "#DonaldTrump",
-        "#XiJinping"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/gniea7/article71850521.ece/alternates/LANDSCAPE_1200/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP.JPG",
-      "image_caption": null,
-      "published_at": "2026-12-23T22:04:31+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2159,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
-          "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-          "snippet": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্র ও চীন তাদের বাণিজ্য যুদ্ধবিরতির মেয়াদ ৬ মাস বাড়িয়েছে",
-        "title_en": "U.S. and China extend trade truce by 6 months",
-        "summary_bn": "যুক্তরাষ্ট্র ও চীন তাদের বাণিজ্য যুদ্ধবিরতির মেয়াদ ছয় মাস বাড়িয়ে আগামী ১০ জুলাই ২০২৭ সাল পর্যন্ত বহাল রেখেছে।",
-        "summary_en": "The U.S. and China will extend their trade truce by six months until July 10, 2027.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T22:04:31+00:00",
-        "lead_bn": "যুক্তরাষ্ট্র ও চীন তাদের বাণিজ্য যুদ্ধবিরতির মেয়াদ ছয় মাস বাড়িয়ে আগামী ১০ জুলাই ২০২৭ সাল পর্যন্ত বহাল রেখেছে।",
-        "lead_en": "The U.S. and China will extend their trade truce by six months until July 10, 2027.",
-        "bullets_bn": [
-          "উভয় পক্ষ কম শুল্ক হার বজায় রাখতে এবং রপ্তানি নিষেধাজ্ঞা শিথিল করতে সম্মত হয়েছে।",
-          "যুদ্ধবিরতির মেয়াদ বাড়ানোয় অর্থনৈতিক অপ্রয়োজনীয় ব্যাহত হওয়া এড়ানো যাবে বলে জানিয়েছে মার্কিন প্রশাসন।",
-          "মার্কিন কংগ্রেস সম্প্রতি চীনের ওপর নিষেধাজ্ঞা বাড়ানোর একটি বিল পাস করেছে।"
-        ],
-        "bullets_en": [
-          "The two sides agreed to keep the tariff rate low and ease export restrictions.",
-          "Extending the truce avoids unnecessary disruption to the economy, the Trump administration said.",
-          "The U.S. Congress recently passed a Bill that would ramp up restrictions against China."
+          "The company justified its decision by claiming Ukraine engaged in extensive unauthorized drone activity during the war.",
+          "The restrictions remain in place in Ukrainian territories occupied by Russia.",
+          "The US Air Force confirmed that imposing speed caps was consistent with contractual obligations."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প চীনের আমদানির ওপর শুল্ক ১৪৫ শতাংশ পর্যন্ত বাড়ানোর পর ২০২৫ সালের শুরুর দিকে এই বাণিজ্য যুদ্ধ শুরু হয়েছিল। পরে দুই দেশের বাণিজ্য দলের আলোচনার পর দক্ষিণ কোরিয়ার বুসানে নেতারা এক বছরের বাণিজ্য যুদ্ধবিরতিতে সম্মত হন, যা ইতিপূর্বে ১০ জানুয়ারি ২০২৭ পর্যন্ত বাড়ানো হয়েছিল।",
-        "details_en": "After Mr. Trump waged a tariff war in early 2025 with China, pushing up the tariff on Chinese imports to as high as 145%, the two leaders met in Busan, South Korea, and agreed to a one-year trade truce.",
-        "hook_bn": "চীন ও যুক্তরাষ্ট্রের বাণিজ্য যুদ্ধবিরতির মেয়াদ বৃদ্ধি",
-        "kicker_bn": "নতুন তারিখ",
-        "share_value": true,
-        "question_bn": "যুক্তরাষ্ট্র ও চীনের এই বাণিজ্য চুক্তির প্রভাব বিশ্ববাজারে কেমন পড়তে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-24T00:02:27.990382+00:00"
-      }
-    },
-    {
-      "story_id": "fbcdd115-7c7d-5030-867e-062aa0ed90bb",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#Afghanistan",
-        "#Pakistan",
-        "#NorthWaziristan"
-      ],
-      "image_url": "https://www.thehindu.com/theme/images/og-image.png",
-      "image_caption": null,
-      "published_at": "2026-12-23T21:04:58+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.0368,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece",
-          "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
-          "snippet": "Afghanistan says it carried out airstrikes in northern Pakistan"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "উত্তর পাকিস্তানে আফগানিস্তানের বিমান হামলা",
-        "title_en": "Afghanistan carries out airstrikes in northern Pakistan",
-        "summary_bn": "আফগান প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে, তাদের বাহিনী পাকিস্তানের উত্তর ওয়াজিরিস্তান জেলার একটি ঘাঁটিতে বিমান হামলা চালিয়েছে।",
-        "summary_en": "Afghanistan’s Defence Ministry said its forces had carried out airstrikes on a facility in Pakistan’s North Waziristan district.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T21:04:58+00:00",
-        "lead_bn": "আফগান প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে, তাদের বাহিনী পাকিস্তানের উত্তর ওয়াজিরিস্তান জেলার একটি ঘাঁটিতে বিমান হামলা চালিয়েছে।",
-        "lead_en": "Afghanistan’s Defence Ministry said its forces had carried out airstrikes on a facility in Pakistan’s North Waziristan district.",
-        "bullets_bn": [
-          "হামলার লক্ষ্যবস্তু হওয়া ওইfacility পাকিস্তানে খাইবার পখতুনখাওয়া প্রদেশের দত্ত খেল জেলার দাতোই এলাকায় অবস্থিত।",
-          "আফগানিস্তানের পাকতিকা প্রদেশে পাকিস্তানি বিমান হামলার জবাবে এই অভিযান চালানো হয়েছে বলে মন্ত্রণালয় জানিয়েছে।",
-          "ঘাঁটিতে উপস্থিত প্রায় ৬০ জনের বেশির ভাগই নিহত বা আহত হয়েছেন বলে ধারণা করা হচ্ছে।"
-        ],
-        "bullets_en": [
-          "The strikes targeted a facility in the Datoi area of Datta Khel district in Pakistan’s Khyber Pakhtunkhwa province.",
-          "The ministry said the strikes were in response to Pakistani airstrikes on Afghanistan’s Paktika province.",
-          "Around 60 personnel and militants were present at the facility, with most believed killed or wounded."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আফগানিস্তানের প্রতিরক্ষা মন্ত্রণালয়ের ভাষ্য অনুযায়ী, এই ঘাঁটিতে পাকিস্তানি গোয়েন্দা কর্মী, ইসলামিক স্টেট বা আইএস এবং অন্যান্য গোষ্ঠীর সদস্যরা অবস্থান করছিলেন। গত ২৩ ডিসেম্বর ২০২৬ তারিখে এই বিমান হামলার ঘটনা ঘটে।",
-        "details_en": "According to Afghanistan’s Defence Ministry, the targeted facility was used by Pakistani intelligence personnel and Islamic State militants. The strikes occurred on December 23, 2026.",
-        "hook_bn": "উত্তর পাকিস্তানে আফগানিস্তানের বিমান হামলা",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-24T00:02:27.990382+00:00"
-      }
-    },
-    {
-      "story_id": "f2cb0a0f-bd70-570c-bd24-2b5176768d61",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#FrankWalterSteinmeier",
-        "#Germany",
-        "#GermanDemocracy"
-      ],
-      "image_url": "https://static.dw.com/image/80287758_6.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-23T23:04:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3649,
-      "sources": [
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
-          "title": "Steinmeier: German democracy 'stronger than some believe'",
-          "snippet": "Steinmeier: German democracy 'stronger than some believe'"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জার্মানির গণতন্ত্র অনেকের ধারণার চেয়েও শক্তিশালী, বলেছেন প্রেসিডেন্ট স্টেইনমায়ার।",
-        "title_en": "German democracy is stronger than some believe, says President Steinmeier.",
-        "summary_bn": "তার শেষ বড়দিনের ভাষণে জার্মান প্রেসিডেন্ট ফ্রাঙ্ক-ওয়াল্টার স্টেইনমায়ার সমাজের সহায়তাকারীদের প্রতি কৃতজ্ঞতা প্রকাশ করেন এবং দেশের গণতন্ত্রের শক্তির প্রশংসা করেন।",
-        "summary_en": "In his final Christmas address, German President Frank-Walter Steinmeier expressed gratitude to societal helpers and praised the strength of the nation's democracy.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-23T23:04:00+00:00",
-        "lead_bn": "তার শেষ বড়দিনের ভাষণে জার্মান প্রেসিডেন্ট ফ্রাঙ্ক-ওয়াল্টার স্টেইনমায়ার সমাজের সহায়তাকারীদের প্রতি কৃতজ্ঞতা প্রকাশ করেন এবং দেশের গণতন্ত্রের শক্তির প্রশংসা করেন।",
-        "lead_en": "In his final Christmas address, German President Frank-Walter Steinmeier expressed gratitude to societal helpers and praised the strength of the nation's democracy.",
-        "bullets_bn": [
-          "স্টেইনমায়ার পরিবার, বন্ধু এবং বিভিন্ন সম্প্রদায়ের মানুষের পারস্পরিক সহযোগিতার কথা তুলে ধরেন।",
-          "প্রেসিডেন্ট ডক্টরস, কেয়ার ওয়ার্কার, শিক্ষক, পুলিশ অফিসার এবং ফায়ারফাইটারদের কাজের প্রশংসা করেন।",
-          "মার্চ মাসে তার দ্বিতীয় এবং শেষ প্রেসিডেন্ট পদের মেয়াদ শেষ হতে চলেছে।"
-        ],
-        "bullets_en": [
-          "Steinmeier highlighted the support of family members, friends, and various community groups.",
-          "The president praised doctors, care workers, teachers, police officers, and firefighters.",
-          "His second and final term as president is set to come to an end in March."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "জার্মানিতে ফেডারেল প্রেসিডেন্ট রাষ্ট্রপ্রধান হলেও তার ভূমিকা মূলত আলংকারিক, যেখানে চ্যান্সেলর সরকার প্রধান। সোশ্যাল ডেমোক্র্যাট পার্টির এই রাজনীতিবিদ চ্যান্সেলর আঙ্গেলা ম্যকেলের অধীনে জার্মান পররাষ্ট্রমন্ত্রী হিসেবে দায়িত্ব পালন করেছিলেন এবং তার দশ বছরের presidency শেষের পথে রয়েছে।",
-        "details_en": "In Germany, the federal president is the official head of state with a largely ceremonial role, unlike the chancellor. The Social Democrat politician previously served as German foreign minister under former Chancellor Angela Merkel, and his ten-year presidency is nearing its end.",
-        "hook_bn": "জার্মানির গণতন্ত্র অনেকের ধারণার চেয়েও শক্তিশালী",
+        "details_bn": "রাশিয়া ২০২২ সালের ফেব্রুয়ারি মাসে ইউক্রেনে পূর্ণাঙ্গ আগ্রাসন শুরু করে। এরপর থেকে স্টারলিংক ইউক্রেনের প্রতিরক্ষার জন্য একটি গুরুত্বপূর্ণ হাতিয়ার হয়ে উঠেছে এবং দেশটি রাশিয়ার ড্রোন মোকাবেলায় এই প্রযুক্তি ব্যবহার করছে। ইউক্রেনীয় দূতাবাসের এক কর্মকর্তা জানান, চুক্তি অনুযায়ী কম গতির আকাশ প্ল্যাটফর্মের ব্যবহার অনুমোদিত ছিল এবং অপব্যবহারের বিষয়ে আগে কোনো যোগাযোগ করা হয়নি। ইউক্রেন এ বিষয়ে স্পেসএক্স ও মার্কিন সামরিক বাহিনীর কাছে স্পষ্টতা চেয়েছে।",
+        "details_en": "Russia launched its full-scale invasion of Ukraine in February 2022. Starlink has become a vital tool for Ukraine's defense, allowing it to fight Russia's jet-powered drones. A Ukrainian embassy official said their understanding was that low-speed aerial platforms were permitted and no prior warning of misuse was given. Ukraine has asked SpaceX and the US military for clarity.",
+        "hook_bn": "ইউক্রেনে স্টারলিংকের গতি সীমিত করেছে স্পেসএক্স",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 3.0,
+      "trending": true,
+      "social_appeal": 4.0,
       "fact_check": {
-        "status": "unchecked",
-        "checked_at": "2026-12-24T00:02:27.990382+00:00"
+        "status": "passed",
+        "checked_at": "2026-12-24T01:02:11.664058+00:00"
+      }
+    },
+    {
+      "story_id": "a864cc95-6995-5725-a012-2c8cd062771f",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Chile",
+        "#LosBronces",
+        "#AngloAmerican",
+        "#Environment"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c29b6d1b3-1798056374.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-23T22:32:54+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.1671,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "snippet": "Chile shuts down major copper mine amid environmental contamination crisis"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চিলিতে পরিবেশ দূষণের অভিযোগে অ্যাংলো আমেরিকান কোম্পানির লস ব্রোঞ্জেস তামা খনি বন্ধ",
+        "title_en": "Chile shuts down Anglo American Los Bronces copper mine over environmental contamination",
+        "summary_bn": "পরিবেশ দূষণের সংকটের কারণে চিলির কর্তৃপক্ষ অ্যাংলো আমেরিকান কোম্পানির লস ব্রোঞ্জেস তামা খনির কার্যক্রম বন্ধের নির্দেশ দিয়েছে।",
+        "summary_en": "Authorities in Chile have ordered the closure of Anglo American’s Los Bronces copper mine amid an environmental contamination crisis.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-23T22:32:54+00:00",
+        "lead_bn": "পরিবেশ দূষণের সংকটের কারণে চিলির কর্তৃপক্ষ অ্যাংলো আমেরিকান কোম্পানির লস ব্রোঞ্জেস তামা খনির কার্যক্রম বন্ধের নির্দেশ দিয়েছে।",
+        "lead_en": "Authorities in Chile have ordered the closure of Anglo American’s Los Bronces copper mine amid an environmental contamination crisis.",
+        "bullets_bn": [
+          "চিলির খনি নিয়ন্ত্রক সংস্থাগুলো খনিটি নিরাপদভাবে পরিচালনা নিশ্চিত করার ব্যবস্থা না নেওয়া পর্যন্ত কার্যক্রম স্থগিত রাখতে বলেছে।",
+          "কম্পানির নির্বাহীদের বিরুদ্ধে দায়ের করা এক ফৌজদারি অভিযোগে গুরুতর পরিবেশগত ক্ষতি ও তথ্য গোপনের কথা বলা হয়েছে।",
+          "অ্যাংলো আমেরিকান কোম্পানির প্রধান নির্বাহী ডানকান ওয়ানব্লাড চিলিতে পৌঁছে খনির খাতের মন্ত্রীর সঙ্গে বৈঠক করেছেন।"
+        ],
+        "bullets_en": [
+          "Chile’s mining regulator ordered operations to shutter until measures are implemented to ensure the facility operates safely.",
+          "A criminal complaint filed against company executives alleges serious environmental damage and failure to provide complete accounts.",
+          "Anglo American CEO Duncan Wanblad arrived in Chile and met with the mining minister to help contain the issue."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ম্যাপোচো নদীর একটি উপনদীতে তরল বর্জ্য নিষ্কাশনের কারণে স্থানীয় পানির মান ক্ষতিগ্রস্ত হওয়ার অভিযোগে পরিবেশ নিয়ন্ত্রক সংস্থা প্রথমে খনিটির কার্যক্রম ১০ দিনের জন্য স্থগিত করেছিল। গত ২৫ নভেম্বর থেকে ১৯ ডিসেম্বরের মধ্যে তামা উত্তোলনে ব্যবহৃত এসিডযুক্ত তরল এবং বর্জ্য পানি সান ফ্রান্সিসকো স্ট্রিমে প্রবাহিত হয়েছে বলে অভিযোগে উল্লেখ করা হয়েছে। এ ঘটনায় কোম্পানির প্রধান নির্বাহী প্রসিকিউটরদের সামনে হাজির হন এবং ক্ষতিগ্রস্তদের জন্য ক্ষতিপূরণের বিষয়ে সহযোগিতার মনোভাব প্রকাশ করেন।",
+        "details_en": "The environmental regulator previously ordered a 10-day suspension after discharges into a tributary of the Mapocho River allegedly compromised local water quality. A complaint outlined discharges between November 25 and December 19 of acidic, metal-laden liquids and wastewater into the San Francisco stream. The CEO appeared before prosecutors and expressed willingness to cooperate on reparations for those affected.",
+        "hook_bn": "চিলিতে পরিবেশ দূষণে তামা খনি বন্ধ",
+        "kicker_bn": "পরিবেশ সংকট",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-24T01:02:11.664058+00:00"
       }
     }
   ]
