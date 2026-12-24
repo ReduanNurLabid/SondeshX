@@ -1,146 +1,76 @@
 {
-  "updated_at": "2026-12-24T11:00:53.968034",
+  "updated_at": "2026-12-24T12:00:55.400798",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "a221875c-9649-5d7a-958b-b0836c483eb6",
+      "story_id": "95dd904e-8a9b-57e1-8f1b-6646af6537fb",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#BoroProcurement",
-        "#FoodMinistry",
-        "#BangladeshGovt"
+        "#Economy",
+        "#Finance"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_fc68c822792414c79cd07f13975dc527.jpg",
+      "image_url": "https://images.unsplash.com/photo-1722871514484-0dc5ef084ecc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMGJhbmslMjByZWxheGVzJTIwY2FzaCUyMGJ1c2luZXNzfGVufDF8MHx8fDE3OTgxMTM3MTh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-24T11:01:07.502274+00:00",
+      "published_at": "2026-12-24T11:35:51+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5988,
+      "importance_score": 6.5,
+      "rank_score": 4.1215,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/govt-caps-paddy-sales-at-3-tonnes-per-farmer-under-boro-procurement-plan",
-          "title": "Govt caps paddy sales per farmer under Boro procurement plan",
-          "snippet": "Govt caps paddy sales per farmer under Boro procurement plan"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1193534",
+          "title": "পাটপণ্য রপ্তানিতে নগদ সহায়তার শর্ত শিথিল করলো বাংলাদেশ ব্যাংক",
+          "snippet": "পাটপণ্য রপ্তানিতে নগদ সহায়তার শর্ত শিথিল করলো বাংলাদেশ ব্যাংক"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বোরো সংগ্রহ কার্যক্রমে ধান বিক্রির পরিমাণ নির্ধারণ করেছে সরকার।",
-        "title_en": "Government sets paddy sales limits under Boro procurement plan.",
-        "summary_bn": "২০২৬-২৭ মৌসুমের বোরো সংগ্রহ কার্যক্রমে প্রতি কৃষকের জন্য ন্যূনতম তিন মণ এবং সর্বোচ্চ তিন টন ধান বিক্রির সীমা নির্ধারণ করেছে সরকার।",
-        "summary_en": "The government has set a minimum paddy sale limit of three maunds and a maximum of three tonnes per farmer under its Boro procurement programme for the 2026-27 season.",
+        "title_bn": "পাটপণ্য রপ্তানিতে নগদ সহায়তার শর্ত শিথিল করলো বাংলাদেশ ব্যাংক",
+        "title_en": "Bangladesh Bank relaxes cash assistance conditions for jute goods export",
+        "summary_bn": "বাংলাদেশ ব্যাংক পাটজাত পণ্য রপ্তানির নগদ সহায়তা পাওয়ার ক্ষেত্রে আমদানিকারকের দেশ থেকে অর্থ আনার আগের বাধ্যবাধকতা শিথিল করেছে।",
+        "summary_en": "Bangladesh Bank relaxed the previous obligation of bringing export earnings from the importer's country to get cash assistance for jute goods.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-24T11:01:07.502274+00:00",
-        "lead_bn": "২০২৬-২৭ মৌসুমের বোরো সংগ্রহ কার্যক্রমে প্রতি কৃষকের জন্য ন্যূনতম তিন মণ এবং সর্বোচ্চ তিন টন ধান বিক্রির সীমা নির্ধারণ করেছে সরকার।",
-        "lead_en": "The government has set a minimum paddy sale limit of three maunds and a maximum of three tonnes per farmer under its Boro procurement programme for the 2026-27 season.",
+        "published_at": "2026-12-24T11:35:51+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংক পাটজাত পণ্য রপ্তানির নগদ সহায়তা পাওয়ার ক্ষেত্রে আমদানিকারকের দেশ থেকে অর্থ আনার আগের বাধ্যবাধকতা শিথিল করেছে।",
+        "lead_en": "Bangladesh Bank relaxed the previous obligation of bringing export earnings from the importer's country to get cash assistance for jute goods.",
         "bullets_bn": [
-          "খাদ্য মন্ত্রণালয় প্রতিটি উপজেলার সংগ্রহের কোটাকে কোনো ऊपरी সীমা ছাড়াই সর্বনিম্ন লক্ষ্যমাত্রা হিসেবে বিবেচনা করার নির্দেশ দিয়েছে।",
-          "খাদ্য মন্ত্রণালয়ের যুগ্ম সচিব মোহাম্মদ কামরুল ইসলাম চৌধুরীর স্বাক্ষরিত চিঠিতে এই নির্দেশনা জারি করা হয়েছে।",
-          "কৃষি সম্প্রসারণ অধিদপ্তর কর্তৃক তালিকাভুক্ত ও যাচাইকৃত কৃষকেরাই কেবল সরকারি খাদ্য গুদামে ধান বিক্রি করতে পারবেন।"
+          "তৃতীয় কোনো দেশ থেকে ব্যাংকিং চ্যানেলে রপ্তানিমূল্য দেশে এলে নির্দিষ্ট শর্ত পূরণ সাপেক্ষে নগদ সহায়তা পাওয়া যাবে।",
+          "বাংলাদেশ ব্যাংক নগদ সহায়তার শর্ত শিথিল করার এই সিদ্ধান্ত নিয়েছে।",
+          "এতদিন পাটজাত পণ্য রপ্তানির অর্থ আমদানিকারকের দেশ থেকেই দেশে আনতে হতো।"
         ],
         "bullets_en": [
-          "The food ministry instructed authorities to treat each upazila quota as a minimum target with no upper limit.",
-          "The instructions were issued in a letter signed by food ministry joint secretary Mohammad Kamrul Islam Chowdhury.",
-          "Only farmers listed and verified by the Department of Agricultural Extension will be eligible to sell paddy."
+          "Cash assistance can be received subject to fulfilling specific conditions if export proceeds come to the country through banking channels from a third country.",
+          "Bangladesh Bank took this decision to relax the conditions for cash assistance.",
+          "Until now, export earnings of jute products had to be brought into the country from the importer's country."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "তিন মণ থেকে তিন টন ধান বিক্রি",
-        "kicker_bn": "নতুন নিয়ম",
+        "hook_bn": "পাটপণ্য রপ্তানিতে নগদ সহায়তার শর্ত শিথিল",
+        "kicker_bn": "ব্যাংক নিউজ",
         "share_value": true,
-        "question_bn": "বোরো সংগ্রহ কার্যক্রমে ধান বিক্রির এই নতুন সীমা নির্ধারণে কৃষকদের কেমন প্রভাব পড়বে বলে আপনার মনে হয়?"
+        "question_bn": "পাটপণ্য রপ্তানির শর্ত শিথিল হওয়ায় রপ্তানি ব্যবসায় কী প্রভাব পড়তে পারে বলে আপনি মনে করেন?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
-      "trending": false,
+      "trending": true,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-24T11:02:01.203884+00:00"
+        "checked_at": "2026-12-24T12:02:26.678680+00:00"
       }
     },
     {
-      "story_id": "2166cbef-d52a-58b2-a8fa-3da800d26b6c",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cHNjJTIwcHJlcGFyaW5nJTIwcHVibGlzaCUyMGJjcyUyMGVkdWNhdGlvbnxlbnwxfDB8fHwxNzk4MTEwMTAxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-24T10:57:42+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5869,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/education/news/1193508",
-          "title": "ডিসেম্বরেই আসছে ৫২তম বিসিএসের বিজ্ঞপ্তি, শূন্যপদ যাচাই করছে পিএসসি",
-          "snippet": "ডিসেম্বরেই আসছে ৫২তম বিসিএসের বিজ্ঞপ্তি, শূন্যপদ যাচাই করছে পিএসসি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চলতি ডিসেম্বরেই ৫২তম বিসিএসের বিজ্ঞপ্তি প্রকাশের প্রস্তুতি নিচ্ছে পিএসসি।",
-        "title_en": "PSC is preparing to publish the 52nd BCS circular this December.",
-        "summary_bn": "বাংলাদেশ সরকারি কর্ম কমিশন চলতি ডিসেম্বরেই ৫২তম বিসিএসের বিজ্ঞপ্তি প্রকাশের প্রস্তুতি নিচ্ছে।",
-        "summary_en": "The Bangladesh Public Service Commission is preparing to publish the 52nd BCS circular this December.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-24T10:57:42+00:00",
-        "lead_bn": "বাংলাদেশ সরকারি কর্ম কমিশন চলতি ডিসেম্বরেই ৫২তম বিসিএসের বিজ্ঞপ্তি প্রকাশের প্রস্তুতি নিচ্ছে।",
-        "lead_en": "The Bangladesh Public Service Commission is preparing to publish the 52nd BCS circular this December.",
-        "bullets_bn": [
-          "জনপ্রশাসন মন্ত্রণালয় থেকে পাওয়া শূন্যপদের চাহিদাপত্র এখন যাচাই-বাছাই চলছে।",
-          "পিএসসি শূন্যপদ যাচাইয়ের কাজ করছে।",
-          "বিজ্ঞপ্তি প্রকাশের জন্য প্রস্তুতি নেওয়া হচ্ছে।"
-        ],
-        "bullets_en": [
-          "Scrutiny of the vacancy requisition received from the Ministry of Public Administration is currently underway.",
-          "The PSC is performing the vacancy verification work.",
-          "Preparation is being taken for publishing the circular."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "৫২তম বিসিএসের বিজ্ঞপ্তি চলতি ডিসেম্বরে",
-        "kicker_bn": "নতুন বিজ্ঞপ্তি",
-        "share_value": true,
-        "question_bn": "৫২তম বিসিএস পরীক্ষার প্রস্তুতি আপনি কেমন নিচ্ছেন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-24T11:02:01.203884+00:00"
-      }
-    },
-    {
-      "story_id": "98be610b-ed44-565d-bdd8-d69eeeb7e45d",
+      "story_id": "bc45e725-e7c6-5c89-b31f-12ec96ada3b0",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business",
@@ -151,25 +81,31 @@
         "#Economy",
         "#Finance"
       ],
-      "image_url": "https://media.channelionline.com/2026/12/s.alam_.jpg?w=1200",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2Fmclkvmw5%2FCapture.PNG?rect=0%2C55%2C985%2C517&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-24T10:53:34+00:00",
+      "published_at": "2026-12-24T11:26:20+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5727,
+      "importance_score": 6.25,
+      "rank_score": 3.7759,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/alam-66-bank-accounts-unfrozen/",
-          "title": "এস আলমের ৬৬৩ ব্যাংক হিসাব অবমুক্ত, ১ হাজার ৪৪৬ কোটি টাকা স্থানান্তরের নির্দেশ",
-          "snippet": "এস আলমের ৬৬৩ ব্যাংক হিসাব অবমুক্ত, ১ হাজার ৪৪৬ কোটি টাকা স্থানান্তরের নির্দেশ"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/capital/o2vujjyin3",
+          "title": "এক সপ্তাহে তৃতীয় টার্মিনাল ব্যবহার করলেন ৩৪০৯ যাত্রী",
+          "snippet": "এক সপ্তাহে তৃতীয় টার্মিনাল ব্যবহার করলেন ৩৪০৯ যাত্রী"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/third-terminal-3409-passengers-travel-on-22-flights-in-first-week",
+          "title": "Third terminal: 3,409 passengers travel on 22 flights in first week",
+          "snippet": "Third terminal: 3,409 passengers travel on 22 flights in first week"
         }
       ],
       "daily_buzz": {
-        "title_bn": "এস আলম গ্রুপের ৬৬৩ ব্যাংক হিসাব অবমুক্ত করার নির্দেশ আদালতের",
-        "title_en": "Court orders unfreezing of 663 bank accounts of S Alam Group",
-        "summary_bn": "আদালত এস আলম গ্রুপের ৬৬৩টি ব্যাংক হিসাব অবমুক্ত করার এবং হিসাবের প্রায় ১ হাজার ৪৪৬ কোটি টাকা জনতা ব্যাংকে স্থানান্তরের নির্দেশ দিয়েছেন।",
-        "summary_en": "A court ordered the unfreezing of 663 bank accounts of S Alam Group and the transfer of nearly 1,446 crore taka to Janata Bank.",
+        "title_bn": "তৃতীয় টার্মিনালে এক সপ্তাহে যাতায়াত করেছেন ৩৪০৯ যাত্রী",
+        "title_en": "Third terminal serves 3,409 passengers in first week",
+        "summary_bn": "ঢাকার হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল দিয়ে প্রথম এক সপ্তাহে ২২টি ফ্লাইট ওঠানামা করেছে এবং ৩ হাজার ৪০৯ যাত্রী যাতায়াত করেছেন।",
+        "summary_en": "Hazrat Shahjalal International Airport in Dhaka handled 22 flights and 3,409 passengers through its third terminal in the first week.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -177,92 +113,242 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-24T10:53:34+00:00",
-        "lead_bn": "আদালত এস আলম গ্রুপের ৬৬৩টি ব্যাংক হিসাব অবমুক্ত করার এবং হিসাবের প্রায় ১ হাজার ৪৪৬ কোটি টাকা জনতা ব্যাংকে স্থানান্তরের নির্দেশ দিয়েছেন।",
-        "lead_en": "A court ordered the unfreezing of 663 bank accounts of S Alam Group and the transfer of nearly 1,446 crore taka to Janata Bank.",
+        "published_at": "2026-12-24T11:26:20+00:00",
+        "lead_bn": "ঢাকার হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল দিয়ে প্রথম এক সপ্তাহে ২২টি ফ্লাইট ওঠানামা করেছে এবং ৩ হাজার ৪০৯ যাত্রী যাতায়াত করেছেন।",
+        "lead_en": "Hazrat Shahjalal International Airport in Dhaka handled 22 flights and 3,409 passengers through its third terminal in the first week.",
         "bullets_bn": [
-          "দুদকের আইনজীবী তরিকুল ইসলাম ২৩ ডিসেম্বর বিষয়টি নিশ্চিত করেছেন।",
-          "ঢাকার মহানগর সিনিয়র স্পেশাল জজ মো. শাহজাহান কবির গত ৯ ডিসেম্বর এ আদেশ দেন।",
-          "টাকাগুলো জনতা ব্যাংক পিএলসির চট্টগ্রামের সাধারণ বীমা করপোরেশন শাখায় চারটি হিসাবে জমা দিতে হবে।"
+          "হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দর কর্তৃপক্ষের হিসাব অনুযায়ী, ১৬ থেকে ২২ ডিসেম্বর পর্যন্ত ১২টি আগমনী ফ্লাইটে ১ হাজার ৯৪০ জন যাত্রী ছিলেন।",
+          "এই সময়ে ১০টি বহির্গামী ফ্লাইটে ১ হাজার ৪৬৯ যাত্রী যাতায়াত করেছেন।",
+          "২০২৮ সালের ফেব্রুয়ারি থেকে মার্চের মধ্যে নতুন টার্মিনালের পূর্ণাঙ্গ কার্যক্রম শুরুর লক্ষ্যমাত্রা নির্ধারণ করেছে বেসামরিক বিমান চলাচল কর্তৃপক্ষ।"
         ],
         "bullets_en": [
-          "ACC lawyer Tarikul Islam confirmed the matter on 23 December.",
-          "Dhaka Metropolitan Senior Special Judge Md Shahjahan Kabir gave this order on 9 December.",
-          "The money must be deposited into four accounts at Janata Bank PLC's Chattogram Sadharan Bima Corporation branch."
+          "According to Hazrat Shahjalal International Airport authority data, 1,940 passengers arrived on 12 flights between 16 and 22 December.",
+          "During the same period, 1,469 passengers departed on 10 outbound flights.",
+          "The Civil Aviation Authority aims to start full operations of the new terminal between February and March 2028."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "২০২৫ সালের ২৭ মার্চ, ৯ এপ্রিল, ১৭ এপ্রিল, ২৯ মে, ৯ জুলাই ও ৬ অক্টোবর পৃথক আদেশে এসব ব্যাংক হিসাব জব্দ করা হয়েছিল। দীর্ঘদিন হিসাবগুলো জব্দ থাকায় কারখানাগুলো বন্ধ হওয়ার উপক্রম হয় এবং কর্মচারীরা কারখানা চালু রাখার দাবিতে স্মারকলিপি দেন। আসন্ন রমজান সামনে রেখে উৎপাদন সচল রাখতে বিদেশ থেকে পণ্য আমদানি ও বেতন পরিশোধের প্রয়োজন রয়েছে।",
-        "details_en": "These bank accounts were seized in separate orders on 27 March, 9 April, 17 April, 29 May, 9 July and 6 October 2025. Due to the prolonged seizure, the factories faced closure, prompting employees to submit a memorandum demanding factory operations resume. Ahead of the upcoming Ramadan, there is a need to import goods from abroad and pay salaries to keep production running.",
-        "hook_bn": "অবমুক্ত হলো এস আলম গ্রুপের ৬৬৩ হিসাব",
-        "kicker_bn": "আদালতের নির্দেশ",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "তৃতীয় টার্মিনালে প্রথম সপ্তাহে ৩৪০৯ যাত্রী",
+        "kicker_bn": "বিমানবন্দর",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-24T12:02:26.678680+00:00"
+      }
+    },
+    {
+      "story_id": "a1a1b5d4-6667-5e03-92c1-980a9b2cf313",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Dengue",
+        "#Health",
+        "#DGHS"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187052/dengue.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-24T12:01:11.153136+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5985,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/225-hospitalised-with-dengue-in-24hrs",
+          "title": "225 hospitalised with dengue in 24hrs",
+          "snippet": "225 hospitalised with dengue in 24hrs"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ডেঙ্গুতে নতুন করে ২২৫ জন হাসপাতালে ভর্তি",
+        "title_en": "225 hospitalised with dengue in 24hrs",
+        "summary_bn": "গত ২৪ ঘণ্টায় ডেঙ্গুতে কোনো মৃত্যুর খবর পাওয়া যায়নি এবং এই সময়ে নতুন করে ২২৫ জন হাসপাতালে ভর্তি হয়েছেন।",
+        "summary_en": "No deaths from dengue were reported in the last 24 hours while 225 were hospitalised with the disease.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-24T12:01:11.153136+00:00",
+        "lead_bn": "গত ২৪ ঘণ্টায় ডেঙ্গুতে কোনো মৃত্যুর খবর পাওয়া যায়নি এবং এই সময়ে নতুন করে ২২৫ জন হাসপাতালে ভর্তি হয়েছেন।",
+        "lead_en": "No deaths from dengue were reported in the last 24 hours while 225 were hospitalised with the disease.",
+        "bullets_bn": [
+          "নতুন রোগীদের মধ্যে ৭০ জন ঢাকা বিভাগে এবং বাকিরা বিভিন্ন বিভাগে ভর্তি হয়েছেন।",
+          "স্বাস্থ্য অধিদপ্তর জানিয়েছে যে এ বছর দেশে মোট ৫৬৫ জন ডেঙ্গুতে মারা গেছেন।",
+          "এ বছর এখন পর্যন্ত ১৯৫,০১১ জন ডেঙ্গু রোগী শনাক্ত হয়েছে এবং ১৯২,৯৫১ জন সুস্থ হয়ে বাড়ি ফিরেছেন।"
+        ],
+        "bullets_en": [
+          "Of the newly hospitalised patients, 70 were in Dhaka division and others in various divisions.",
+          "The Directorate General of Health Services reported 565 dengue deaths in the country this year.",
+          "A total of 195,011 dengue cases and 192,951 recoveries have been recorded this year."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ডেঙ্গুতে নতুন করে হাসপাতালে ভর্তি ২২৫",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-24T11:02:01.203884+00:00"
+        "checked_at": "2026-12-24T12:02:26.678680+00:00"
       }
     },
     {
-      "story_id": "d9a813c7-9278-512a-a628-88c30fa9898c",
-      "primary_category": "sports_fitness",
+      "story_id": "b40adc09-0096-5223-9f81-01b583d44e8c",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "sports_fitness"
+        "world_diplomacy",
+        "governance_law"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Sports",
-        "#BangladeshCricket"
+        "#SheikhHasina",
+        "#UnitedNations",
+        "#BangladeshIndia",
+        "#FarhanHaq"
       ],
-      "image_url": "https://media.channelionline.com/2026/12/78.jpg?w=1200",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/08/16/untitled.jpg",
       "image_caption": null,
-      "published_at": "2026-12-24T10:38:46+00:00",
+      "published_at": "2026-12-24T09:05:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5222,
+      "importance_score": 6.25,
+      "rank_score": 3.2955,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/shantor-fifty-fortune-wins/",
-          "title": "শান্তর ফিফটি, জয়ে শুরু ফরচুনের",
-          "snippet": "শান্তর ফিফটি, জয়ে শুরু ফরচুনের"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/un-urges-bangladesh-and-india-resolve-hasina-return-issue-1641996",
+          "title": "UN urges Bangladesh and India to resolve Hasina return issue",
+          "snippet": "UN urges Bangladesh and India to resolve Hasina return issue"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/politics/post-1237200/",
+          "title": "‘সুপ্রতিবেশীসুলভ সম্পর্কের চেতনায়’ সামাল দেওয়ার আহ্বান জাতিসংঘের",
+          "snippet": "‘সুপ্রতিবেশীসুলভ সম্পর্কের চেতনায়’ সামাল দেওয়ার আহ্বান জাতিসংঘের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নাজমুল হোসেন শান্তর ফিফটিতে ফরচুনের জয়",
-        "title_en": "Fortune wins opening match with Nazmul Hossain Shanto half-century",
-        "summary_bn": "ডি থ্রি টি-টুয়েন্টিতে নিজেদের প্রথম ম্যাচে ওয়ালটনকে ৫ উইকেটে হারিয়েছে ফরচুন।",
-        "summary_en": "Fortune defeated Walton by 5 wickets in their opening D3 T20 match.",
+        "title_bn": "শেখ হাসিনার ফেরা নিয়ে ভারত ও বাংলাদেশকে সুপ্রতিবেশীসুলভ সম্পর্ক বজায় রাখার আহ্বান জাতিসংঘের।",
+        "title_en": "UN urges Bangladesh and India to resolve Hasina return issue.",
+        "summary_bn": "জাতিসংঘের মহাসচিব আন্তোনিও গুতেরেসের উপ-মুখপাত্র ফারহান হক ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণা নিয়ে সৃষ্ট পরিস্থিতি সুপ্রতিবেশীসুলভ সম্পর্কের চেতনায় সামাল দেওয়ার আহ্বান জানিয়েছেন।",
+        "summary_en": "The United Nations has urged India and Bangladesh to resolve the issue of former Prime Minister Sheikh Hasina's proposed return in a spirit of good neighbourly relations.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness"
+          "world_diplomacy",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-24T10:38:46+00:00",
-        "lead_bn": "ডি থ্রি টি-টুয়েন্টিতে নিজেদের প্রথম ম্যাচে ওয়ালটনকে ৫ উইকেটে হারিয়েছে ফরচুন।",
-        "lead_en": "Fortune defeated Walton by 5 wickets in their opening D3 T20 match.",
+        "published_at": "2026-12-24T09:05:00+00:00",
+        "lead_bn": "জাতিসংঘের মহাসচিব আন্তোনিও গুতেরেসের উপ-মুখপাত্র ফারহান হক ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণা নিয়ে সৃষ্ট পরিস্থিতি সুপ্রতিবেশীসুলভ সম্পর্কের চেতনায় সামাল দেওয়ার আহ্বান জানিয়েছেন।",
+        "lead_en": "The United Nations has urged India and Bangladesh to resolve the issue of former Prime Minister Sheikh Hasina's proposed return in a spirit of good neighbourly relations.",
         "bullets_bn": [
-          "মিরপুর শের-ই-বাংলা জাতীয় ক্রিকেট স্টেডিয়ামে টসে হেরে আগে ব্যাটে নামে মেহেদী হাসান মিরাজের দল ওয়ালটন।",
-          "ওয়الটন নির্ধারিত ২০ ওভারে ৯ উইকেট হারিয়ে ১৪০ রান তোলে।",
-          "জوابে নেমে ১ ওভার হাতে রেখে জয়ের বন্দরে নোঙর করে ফরচুন।"
+          "জাতিসংঘের উপ-মুখপাত্র ফারহান হক শেখ হাসিনার সীমান্ত অতিক্রম বা ভ্রমণ নথিপত্র থাকা-না থাকা নিয়ে কোনো মন্তব্য করতে অস্বীকৃতি জানিয়েছেন।",
+          "ফারহান হক জানান যে তিনি অনুমানের ওপর ভিত্তি করে কোনো মন্তব্য করতে চান না এবং দুই দেশকে বিষয়টি নিয়ে কাজ করার আহ্বান জানান।",
+          "এক সাংবাদিক দাবি করেন যে বাংলাদেশের রাজনৈতিক সহিংসতায় আওয়ামী লীগ-সংযুক্ত বিক্ষোভে দশ বছরের কম বয়সী শিশুদের হাতে দেশীয় অস্ত্র তুলে দেওয়া হচ্ছে।"
         ],
         "bullets_en": [
-          "Mehedi Hasan Miraz team Walton batted first after losing the toss at Sher-e-Bangla National Cricket Stadium in Mirpur.",
-          "Walton scored 140 runs for the loss of 9 wickets in their allotted 20 overs.",
-          "In reply, Fortune reached the target with 1 over to spare."
+          "UN Deputy Spokesperson Farhan Haq declined to speculate on hypothetical scenarios involving border crossings or missing travel documents.",
+          "Farhan stated that he did not want to speculate and called for the two neighbouring countries to work this out.",
+          "A journalist alleged that political violence in Bangladesh involved children under the age of 10 being armed with locally made weapons."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রানতাড়ায় ফরচুনের হয়ে উদ্বোধনীতে নামেন শান্ত। ৬ চারে ৫৮ বলে ৬৩ রান করেন। ওয়ালটনের হয়ে তাসকিন আহমেদ ও নাসুম আহমেদ দুটি করে উইকেট নেন।",
-        "details_en": "Chasing the target, Shanto opened the innings for Fortune and scored 63 runs off 58 balls with 6 fours. For Walton, Taskin Ahmed and Nasum Ahmed took two wickets each.",
-        "hook_bn": "ফরচুনের সহজ জয়",
-        "kicker_bn": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "সুপ্রতিবেশীসুলভ সম্পর্কের চেতনায় সমস্যা সমাধানের আহ্বান জাতিসংঘের",
+        "kicker_bn": "জাতিসংঘ",
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-24T12:02:26.678680+00:00"
+      }
+    },
+    {
+      "story_id": "19bae2de-a7bd-5a3e-b3fa-0d1c3e3ec09d",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Canada",
+        "#India",
+        "#Immigration"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/lamai4/article71852184.ece/alternates/LANDSCAPE_1200/iStock-1093161848.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-24T09:14:44+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.0657,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/national/nearly-11000-indians-face-removal-proceedings-in-canada-this-year/article71852168.ece",
+          "title": "Nearly 11,000 Indians face removal proceedings in Canada this year",
+          "snippet": "Nearly 11,000 Indians face removal proceedings in Canada this year"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কানাডায় এ বছর প্রায় ১১ হাজার ভারতীয় নাগরিক অপসারণ প্রক্রিয়ার মুখে",
+        "title_en": "Nearly 11,000 Indians face removal proceedings in Canada this year",
+        "summary_bn": "অফিসিয়াল তথ্য অনুযায়ী, কানাডায় এ বছর প্রায় ১১ হাজার ভারতীয় নাগরিক অপসারণ প্রক্রিয়ার মুখোমুখি হয়েছেন।",
+        "summary_en": "Nearly 11,000 Indians are facing removal proceedings in Canada this year, according to official data.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-24T09:14:44+00:00",
+        "lead_bn": "অফিসিয়াল তথ্য অনুযায়ী, কানাডায় এ বছর প্রায় ১১ হাজার ভারতীয় নাগরিক অপসারণ প্রক্রিয়ার মুখোমুখি হয়েছেন।",
+        "lead_en": "Nearly 11,000 Indians are facing removal proceedings in Canada this year, according to official data.",
+        "bullets_bn": [
+          "কানাডা বর্ডার সার্ভিসেস এজেন্সির প্রকাশিত মাসিক পরিসংখ্যান অনুযায়ী, চলতি বছরের অক্টোবর ৩১ পর্যন্ত ৪,৯৭০ জন ভারতীয় দেশ ছেড়ে চলে গেছেন।",
+          "চলতি বছরের প্রথম ১০ মাসের এই সংখ্যা গত বছরের মোট সংখ্যার তুলনায় ৩২ শতাংশ বেশি।",
+          "বেশিরভাগ অপসারণের ঘটনায় দেখা গেছে যে শরণার্থী প্রার্থীরা কানাডার অভিবাসন আইন লঙ্ঘন করেছেন।"
+        ],
+        "bullets_en": [
+          "According to monthly statistics released by the Canada Border Services Agency, 4,970 Indians have already left the country till October 31.",
+          "The figure for the first 10 months of this year is already 32 per cent higher than last year's total.",
+          "Most removals involved refugee claimants found to have violated Canadian immigration laws."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সাম্প্রতিক বছরগুলোতে কানাডায় ভারতীয়দের অপসারণের সংখ্যা দ্রুত বৃদ্ধি পেয়েছে। ২০২০ সালে এই সংখ্যা ছিল ১,৪২৪, যা ২০২৪ সালে বেড়ে ২,০০৪ এবং ২০২৫ সালে ৩,৭৭৯ জনে দাঁড়ায়। আবাসন সংকট ও জনসেবার ওপর চাপ কমাতে কানাডা সরকার অভিবাসনের বিরুদ্ধে কঠোর অবস্থান নিয়েছে এবং এর অংশ হিসেবে এই অপসারণের পদক্ষেপগুলো নেওয়া হচ্ছে। অপসারণ হওয়া ব্যক্তিদের মধ্যে শরণার্থী আবেদনকারী ছাড়াও ভিসা বা অন্যান্য অভিবাসন নিয়ম পালনে ব্যর্থ ব্যক্তি এবং অপরাধমূলক কারণে বহিষ্কৃত বিদেশি নাগরিকরা রয়েছেন।",
+        "details_en": "The number of Indians removed has risen sharply in recent years, from 1,424 in 2020 to 2,004 in 2024 and 3,779 in 2025. The removals come as Canada has been cracking down on immigration as the government has sought to curb the housing crisis and the strain on their public services. Most removals involved refugee claimants who violated immigration laws, along with those failing to comply with visa requirements and foreign nationals removed on grounds of criminality.",
+        "hook_bn": "কানাডায় এ বছর ১১ হাজার ভারতীয়ের অপসারণ",
+        "kicker_bn": "সতর্কতা",
         "share_value": false,
         "question_bn": null
       },
@@ -272,78 +358,7 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-24T11:02:01.203884+00:00"
-      }
-    },
-    {
-      "story_id": "c94c4fb7-4071-5b5b-ab8d-db887dfd607c",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "society_education"
-      ],
-      "region": "international",
-      "tags": [
-        "#Gaza",
-        "#Israel",
-        "#KhanYounis",
-        "#AlRantisiHospital"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T075523Z_1563241756_RC27EPAZRSGN_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1798109529.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-24T10:46:42+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4647,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-          "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-          "snippet": "Israeli strike kills two in Gaza as children’s hospital generator fails"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "গাজায় ইসরায়েলি হামলায় নিহত ২, বন্ধ শিশুদের হাসপাতালের জেনারেটর",
-        "title_en": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-        "summary_bn": "দক্ষিণ গাজার খান ইউনিস শরণার্থী শিবিরে ইসরায়েলি হামলায় এক ফিলিস্তিনি দম্পতি নিহত হয়েছেন এবং একটি শিশু হাসপাতালের জেনারেটর বন্ধ হয়ে গেছে।",
-        "summary_en": "An Israeli strike on a house in the Khan Younis refugee camp has killed two people.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-24T10:46:42+00:00",
-        "lead_bn": "দক্ষিণ গাজার খান ইউনিস শরণার্থী শিবিরে ইসরায়েলি হামলায় এক ফিলিস্তিনি দম্পতি নিহত হয়েছেন এবং একটি শিশু হাসপাতালের জেনারেটর বন্ধ হয়ে গেছে।",
-        "lead_en": "An Israeli strike on a house in the Khan Younis refugee camp has killed two people.",
-        "bullets_bn": [
-          "আল-বারাবখা স্ট্রিটে হামলায় ওয়ায়েল ইউসুফ মোহাম্মদ হামদান এবং রিদা মাহমুদ হামদান নিহত হন এবং তাদের সন্তানেরা আহত হয়।",
-          "ইসরায়েলি সামরিক বাহিনী জানিয়েছে, তারা একজন হামাস যোদ্ধাকে লক্ষ্য করে হামলা চালিয়েছে।",
-          "তেল ও ফিল্টার সংকটে আল-রান্তিসি বিশেষায়িত শিশু হাসপাতালের দ্বিতীয় প্রধান জেনারেটরটি বন্ধ হয়ে গেছে।"
-        ],
-        "bullets_en": [
-          "Wael Youssef Mohammed Hamdan and Rida Mahmoud Hamdan were killed on al-Barabkha Street and their children were wounded.",
-          "The Israeli military said it struck a Hamas fighter.",
-          "The second main generator at al-Rantisi Specialised Hospital for Children stopped because of a lack of oil and filters."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আল-রান্তিসি ও উত্তর গাজার গাজা আই হাসপাতালের অক্সিজেন স্টেশনটি বিদ্যুৎ ফেইল করার কারণে বন্ধ হয়ে গেছে। এর ফলে ইনকিউবেটর, নিবিড় পরিচর্যা কেন্দ্র, শিশুদের ডায়ালাইসিস ও জরুরি সেবাগুলো মারাত্মকভাবে ব্যাহত হবে বলে আশঙ্কা করা হচ্ছে। আল-মাওয়াশিতে বাস্তুচ্যুতদের একটি তাঁবুতে ড্রোন হামলায় ছয়জন আহত হন।",
-        "details_en": "The power failure shut an oxygen station supplying al-Rantisi and the Gaza Eye Hospital in the north of the Strip. Incubators, intensive care, children's dialysis and emergency services are expected to be severely affected. Separately, six wounded people reached Nasser Medical Complex after a drone hit a tent in al-Mawasi.",
-        "hook_bn": "গাজায় ইসরায়েলি হামলায় নিহত দুই",
-        "kicker_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-24T11:02:01.203884+00:00"
+        "checked_at": "2026-12-24T12:02:26.678680+00:00"
       }
     }
   ]
