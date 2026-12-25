@@ -1,80 +1,306 @@
 {
-  "updated_at": "2026-12-25T08:00:55.291040",
-  "total_stories": 2,
+  "updated_at": "2026-12-25T09:00:49.762392",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "58298a01-147c-582b-866e-105bb372a612",
-      "primary_category": "world_diplomacy",
+      "story_id": "c43b3413-d399-5bb9-8189-edec2ff8c5cf",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
+        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#SheikhHasina",
-        "#IndiaBangladeshBorder",
-        "#BSF",
-        "#BGB"
+        "#Dhaka",
+        "#Gopalganj",
+        "#PadmaBridge"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/05/13/indian_border.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/25/unnamed.jpg",
       "image_caption": null,
-      "published_at": "2026-12-25T06:45:00+00:00",
+      "published_at": "2026-12-25T08:45:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3446,
+      "importance_score": 9.0,
+      "rank_score": 7.9735,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/india-steps-security-along-bangladesh-border-amid-reports-hasinas-possible-return-1642711",
-          "title": "India steps up security along Bangladesh border amid reports of Hasina's possible return",
-          "snippet": "India steps up security along Bangladesh border amid reports of Hasina's possible return"
+          "url": "https://www.tbsnews.net/bangladesh/passengers-crowd-bus-terminals-road-links-between-dhaka-and-21-southern-districts",
+          "title": "Passengers crowd bus terminals as road links between Dhaka and 21 southern districts restored after six days",
+          "snippet": "Passengers crowd bus terminals as road links between Dhaka and 21 southern districts restored after six days"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/road-transport-resumes-through-gopalganj-after-six-day-halt",
+          "title": "Road transport resumes via Gopalganj after six-day halt",
+          "snippet": "Road transport resumes via Gopalganj after six-day halt"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/transport-services-11-districts-resume-via-gopalganj-crow/",
+          "title": "গোপালগঞ্জ দিয়ে ১১ জেলায় যান চলাচল শুরু, বাস কাউন্টারে যাত্রীদের ভিড়",
+          "snippet": "গোপালগঞ্জ দিয়ে ১১ জেলায় যান চলাচল শুরু, বাস কাউন্টারে যাত্রীদের ভিড়"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন নিয়ে বাংলাদেশে সীমান্তে নিরাপত্তা বাড়িয়েছে ভারত।",
-        "title_en": "India steps up security along Bangladesh border amid reports of Hasina's possible return.",
-        "summary_bn": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন নিয়ে খবরের মধ্যে ভারত তার বাংলাদেশ সীমান্তে নিরাপত্তা বাড়িয়েছে।",
-        "summary_en": "India has stepped up security along its border with Bangladesh amid reports that ousted prime minister Sheikh Hasina may return.",
+        "title_bn": "ঢাকা ও দক্ষিণাঞ্চলের মধ্যে সড়ক যোগাযোগ ছয় দিন পর স্বাভাবিক হয়েছে",
+        "title_en": "Road links between Dhaka and southern districts restored after six days",
+        "summary_bn": "ঢাকা এবং ২১টি দক্ষিণ জেলার মধ্যে সড়ক যোগাযোগ ছয় দিনের ব্যবধানে স্বাভাবিক হয়েছে এবং যাত্রীরা টার্মিনালে ভিড় করছেন।",
+        "summary_en": "Road communication between Dhaka and 21 southern districts has returned to normal after a six-day disruption, with passengers crowding terminals.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
+          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-25T06:45:00+00:00",
-        "lead_bn": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন নিয়ে খবরের মধ্যে ভারত তার বাংলাদেশ সীমান্তে নিরাপত্তা বাড়িয়েছে।",
-        "lead_en": "India has stepped up security along its border with Bangladesh amid reports that ousted prime minister Sheikh Hasina may return.",
+        "published_at": "2026-12-25T08:45:00+00:00",
+        "lead_bn": "ঢাকা এবং ২১টি দক্ষিণ জেলার মধ্যে সড়ক যোগাযোগ ছয় দিনের ব্যবধানে স্বাভাবিক হয়েছে এবং যাত্রীরা টার্মিনালে ভিড় করছেন।",
+        "lead_en": "Road communication between Dhaka and 21 southern districts has returned to normal after a six-day disruption, with passengers crowding terminals.",
         "bullets_bn": [
-          "উত্তরবঙ্গের জেলাগুলোতে প্রায় ১,৫০০ কিলোমিটার সীমান্ত কঠোর নজরদারির আওতায় রয়েছে।",
-          "সীমান্ত সুরক্ষা বাহিনী (বিএসএফ) অতিরিক্ত কর্মী মোতায়েন করেছে এবং ড্রোন ও থার্মাল ইমেজিং ডিভাইস ব্যবহার করছে।",
-          "বাংলাদেশি গোয়েন্দা তথ্যের ভিত্তিতে ভোমরা সীমান্ত সিল করার কারণে দক্ষিণ বাংলায় আন্তঃসীমান্ত চলাচল ব্যাহত হয়েছে।"
+          "গত ২৫ ডিসেম্বর সকালে দূরপাল্লার বাস ও মালবাহী যান চলাচল পুরোপুরি শুরু হয়।",
+          "গোপালগঞ্জ সদর পুলিশ স্টেশনের অফিসার ইনচার্জ আনিসুর রহমান জানান, আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সহায়তায় মহাসড়কের সব বাধা অপসারণ করা হয়।",
+          "যাত্রী নিরাপত্তা ও সড়কে শৃঙ্খলা বজায় রাখতে প্রধান পয়েন্টগুলোতে আইনশৃঙ্খলা বাহিনীর অতিরিক্ত টহল মোতায়েন করা হয়েছে।"
         ],
         "bullets_en": [
-          "Nearly 1,500km of the border across districts in north Bengal is under heightened surveillance.",
-          "The Border Security Force (BSF) has deployed additional personnel and is using drones and thermal imaging devices.",
-          "Cross-border movement in south Bengal has been disrupted after the Bhomra border was sealed based on intelligence inputs."
+          "Long-distance buses and freight vehicles resumed full operations on 25 December morning.",
+          "Gopalganj Sadar Police Station Officer-in-Charge Anisur Rahman said all obstructions on the highway were cleared with the help of law enforcement personnel.",
+          "Additional patrols by law enforcement agencies had been deployed at key points to maintain road discipline and ensure passenger safety."
         ],
-        "impact_bn": "ভোমরা সীমান্ত সিল করায় এবং পণ্যবাহী ও মালবাহী ট্রেন চলাচল স্থগিত হওয়ায় শত শত ট্রাক আটকে গেছে এবং সীমান্ত পারাপার ব্যাহত হয়েছে।",
-        "impact_en": "Cross-border movement and import-export operations have been disrupted, leaving hundreds of trucks carrying perishable goods stranded.",
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বাংলাদেশ সীমান্তে নিরাপত্তা বাড়িয়েছে ভারত",
-        "kicker_bn": "সতর্কতা",
+        "impact_bn": "দীর্ঘ অপেক্ষার পর ফরিদপুরের ভাঙ্গা ইন্টারচেঞ্জ এবং দক্ষিণাঞ্চলের বিভিন্ন বাস টার্মিনালে যাত্রীরা ভিড় করেছেন।",
+        "impact_en": "Following the long wait, a large number of passengers gathered at the Bhanga interchange and various bus terminals across the southern region.",
+        "details_bn": "নিষিদ্ধ ঘোষিত দল বাংলাদেশ আওয়ামী লীগের ডাকা চলমান লকডাউন কর্মসূচির অংশ হিসেবে মাদারীপুরের টেকেরহাট ও গোপালগঞ্জের মুকসুদপুরে মহাসড়ক অবরোধ করা হয়েছিল। এর ফলে পদ্মা সেতুর মাধ্যমে ঢাকা এবং বরিশাল ও খুলনা বিভাগের জেলাগুলোর সরাসরি সড়ক যোগাযোগ ব্যাহত হয়।",
+        "details_en": "Highways were blocked at Tekerhat in Madaripur and Muksudpur in Gopalganj as part of a continuous lockdown programme called by the Awami League, whose activities are banned. The blockades disrupted direct road links through the Padma Bridge between Dhaka and districts in the Barishal and Khulna divisions.",
+        "hook_bn": "সড়ক যোগাযোগ স্বাভাবিক, বাস টার্মিনালে যাত্রীদের ভিড়",
+        "kicker_bn": null,
         "share_value": true,
-        "question_bn": null
+        "question_bn": "ঢাকা ও দক্ষিণাঞ্চলের মধ্যে যাতায়াতে আপনাদের কেমন ভোগান্তি পোহাতে হয়েছে?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-25T09:02:01.623823+00:00"
+      }
+    },
+    {
+      "story_id": "fea55fa4-e04c-51d9-bcc6-1a318ced1c69",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#HatikumrulInterchange",
+        "#Sirajganj",
+        "#RoadTransport"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_28bfcd9c6f270f766910132e590f00ee.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-25T09:01:06.423472+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.255,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/hatikumrul-interchange-set-to-open-before-eid-easing-travel-for-22-districts",
+          "title": "Hatikumrul interchange set to open before Eid",
+          "snippet": "Hatikumrul interchange set to open before Eid"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193746",
+          "title": "ঈদের আগেই খুলছে হাটিকুমরুল ক্লোভারলিফ ইন্টারচেঞ্জ",
+          "snippet": "ঈদের আগেই খুলছে হাটিকুমরুল ক্লোভারলিফ ইন্টারচেঞ্জ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঈদের আগে চালু হচ্ছে সিরাজগঞ্জের হাটিকুমরুল ইন্টারচেঞ্জ",
+        "title_en": "Hatikumrul interchange in Sirajganj set to open before Eid",
+        "summary_bn": "সিরাজগঞ্জের হাটিকুমরুল ইন্টারচেঞ্জের মূল কাঠামো ঈদুল ফিতরের আগে চালুর পরিকল্পনা করেছে কর্তৃপক্ষ।",
+        "summary_en": "Authorities aim to open the main structure of the Hatikumrul interchange in Sirajganj before Eid-ul-Fitr.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-25T09:01:06.423472+00:00",
+        "lead_bn": "সিরাজগঞ্জের হাটিকুমরুল ইন্টারচেঞ্জের মূল কাঠামো ঈদুল ফিতরের আগে চালুর পরিকল্পনা করেছে কর্তৃপক্ষ।",
+        "lead_en": "Authorities aim to open the main structure of the Hatikumrul interchange in Sirajganj before Eid-ul-Fitr.",
+        "bullets_bn": [
+          "প্রকল্পটির প্রায় ৭৯.৫ শতাংশ কাজ ইতোমধ্যে সম্পন্ন হয়েছে।",
+          "এটি ৭৪৩ কোটি টাকা ব্যয়ে নির্মিত একটি ক্লোভারলিফ ইন্টারচেঞ্জ।",
+          "চালু হলে ২২ জেলার মানুষের যাতায়াত ও যোগাযোগ সহজ হবে।"
+        ],
+        "bullets_en": [
+          "Around 79.5 percent of the project has been completed.",
+          "The cloverleaf interchange is being built at a cost of Tk 7.43 billion.",
+          "Opening it will ease travel and road links for 22 districts."
+        ],
+        "impact_bn": "রাজধানীর সাথে উত্তর ও দক্ষিণ-পশ্চিমাঞ্চলের যাতায়াত সহজ হবে এবং যাত্রা সময় ও পরিবহন খরচ কমবে।",
+        "impact_en": "It will ease travel between the capital and the northern and southwestern regions, reducing journey times and transport costs.",
+        "details_bn": "ঢাকা-বগুড়া, ঢাকা-রাজশাহী এবং ঢাকা-পাবনা মহাসড়কের সংযোগস্থলে এই ইন্টারচেঞ্জ নির্মিত হচ্ছে। প্রতিদিন এই জংশনে প্রচুর দীর্ঘপাল্লার বাস, লরি ও ব্যক্তিগত যান চলাচল করায় তীব্র যানজট সৃষ্টি হয়। নির্মাণ কাজের সময় যান চলাচল স্বাভাবিক রাখতে ইতোমধ্যে ছয়টি সার্ভিস লেন চালু করা হয়েছে।",
+        "details_en": "The interchange is being built at a junction connecting the Dhaka-Bogura, Dhaka-Rajshahi and Dhaka-Pabna highways, which handles large numbers of vehicles leading to traffic jams. Six service lanes have already been opened to keep traffic moving during construction.",
+        "hook_bn": "ঈদের আগেই খুলছে হাটিকুমরুল ইন্টারচেঞ্জ",
+        "kicker_bn": "নতুন তারিখ",
+        "share_value": true,
+        "question_bn": "ঈদের যাতায়াতে এই ইন্টারচেঞ্জ কতটা সুফল আনতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-25T09:02:01.623823+00:00"
+      }
+    },
+    {
+      "story_id": "5ee24b6a-a1e3-5d1f-a581-94a752a4e3d0",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Economy",
+        "#Finance"
+      ],
+      "image_url": "https://media.channelionline.com/2026/12/maldive-remittance.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-25T08:14:45+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.442,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/maldives-remittance-111-million-dollars/",
+          "title": "মালদ্বীপের রেমিট্যান্সের ৬৯ শতাংশই আসছে বাংলাদেশে",
+          "snippet": "মালদ্বীপের রেমিট্যান্সের ৬৯ শতাংশই আসছে বাংলাদেশে"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মালদ্বীপের রেমিট্যান্সের প্রায় ৬৯ শতাংশ আসছে বাংলাদেশে",
+        "title_en": "Nearly 69 percent of remittances from Maldives are coming to Bangladesh.",
+        "summary_bn": "মালদ্বীপ থেকে বৈধ পথে বিদেশে পাঠানো রেমিট্যান্সের প্রায় ৬৯ শতাংশই আসছে বাংলাদেশে।",
+        "summary_en": "Nearly 69 percent of remittances sent abroad legally from the Maldives are coming to Bangladesh.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-25T08:14:45+00:00",
+        "lead_bn": "মালদ্বীপ থেকে বৈধ পথে বিদেশে পাঠানো রেমিট্যান্সের প্রায় ৬৯ শতাংশই আসছে বাংলাদেশে।",
+        "lead_en": "Nearly 69 percent of remittances sent abroad legally from the Maldives are coming to Bangladesh.",
+        "bullets_bn": [
+          "২০২৫ সালে মালদ্বীপ থেকে অনুমোদিত রেমিট্যান্স প্রতিষ্ঠানের মাধ্যমে মোট ১৬১.০১ মিলিয়ন ডলার পাঠানো হয়।",
+          "এর মধ্যে বাংলাদেশ একাই পেয়েছে ১১১.১১ মিলিয়ন মার্কিন ডলার।",
+          "মালদ্বীপ মনিটারি অথরিটির ফিন্যান্সিয়াল ইন্টেলিজেন্স ইউনিটের বার্ষিক প্রতিবেদনে এই তথ্য উঠে এসেছে।"
+        ],
+        "bullets_en": [
+          "A total of 161.01 million dollars was sent from the Maldives through authorized remittance institutions in 2025.",
+          "Bangladesh alone received 111.11 million US dollars out of this total amount.",
+          "This information was revealed in the annual report of the Financial Intelligence Unit of the Maldives Monetary Authority."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রতিবেদনের তথ্য অনুযায়ী, ২০২৫ সালে অনুমোদিত রেমিট্যান্স প্রতিষ্ঠানের মাধ্যমে মোট ১ লাখ ৩৯ হাজার ৩৫টি আন্তর্জাতিক লেনদেন সম্পন্ন হয়েছে। এসব লেনদেনের মাধ্যমে পাঠানো অর্থের সবচেয়ে বড় অংশ আসছে বাংলাদেশে। রেমিট্যান্স গ্রহণে বাংলাদেশের পর দ্বিতীয় অবস্থানে থাকা নেপাল পেয়েছে ১১.৪ মিলিয়ন ডলার। এছাড়া ফিলিপাইন ৭.৬৪ মিলিয়ন, মিসর ৫.৯৮ মিলিয়ন, ভারত ৪.৮৭ মিলিয়ন, পাকিস্তান ২.২২ মিলিয়ন এবং শ্রীলঙ্কা ২.১৭ মিলিয়ন ডলার পেয়েছে।",
+        "details_en": "According to the report, a total of 139,035 international transactions were completed through authorized remittance institutions in 2025. The largest share of money sent through these transactions is coming to Bangladesh. Nepal, in second position after Bangladesh in receiving remittances, received 11.4 million dollars. Additionally, the Philippines received 7.64 million, Egypt 5.98 million, India 4.87 million, Pakistan 2.22 million, and Sri Lanka 2.17 million dollars.",
+        "hook_bn": "মালদ্বীপ থেকে রেমিট্যান্স আসছে বাংলাদেশে",
+        "kicker_bn": "রেমিট্যান্স প্রবাহ",
+        "share_value": false,
+        "question_bn": "মালদ্বীপ থেকে বৈধ উপায়ে রেমিট্যান্স পাঠানোর ক্ষেত্রে বাংলাদেশের এই অবস্থানকে আপনি কীভাবে দেখেন?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-25T08:02:11.506680+00:00"
+        "checked_at": "2026-12-25T09:02:01.623823+00:00"
       }
     },
     {
-      "story_id": "b4e4a1d9-c3ae-51e0-9e9d-faa968e8d034",
+      "story_id": "4e1c283c-d29f-5f06-979f-e57e7c4828ce",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#Canada",
+        "#India",
+        "#TravelAdvisory"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/3z0yew/article71855893.ece/alternates/LANDSCAPE_1200/iStock-1089930284.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-25T08:06:01+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3703,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+          "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+          "snippet": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারতে সরকারবিরোধী বিক্ষovে অংশ নিলে কানাডার নাগরিকদের deportation-এর সতর্কতা",
+        "title_en": "Canada warns citizens against joining India protests",
+        "summary_bn": "কানাডা সরকার ভারত ভ্রমণে নিজেদের নতুন ভ্রমণ নির্দেশিকা জারি করেছে এবং নাগরিকদের সরকারবিরোধী বিক্ষোভে অংশ না নেওয়ার সতর্কতা জানিয়েছে।",
+        "summary_en": "Canada has updated its travel advisory for India, warning citizens that participating in anti-government demonstrations could lead to deportation.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-25T08:06:01+00:00",
+        "lead_bn": "কানাডা সরকার ভারত ভ্রমণে নিজেদের নতুন ভ্রমণ নির্দেশিকা জারি করেছে এবং নাগরিকদের সরকারবিরোধী বিক্ষোভে অংশ না নেওয়ার সতর্কতা জানিয়েছে।",
+        "lead_en": "Canada has updated its travel advisory for India, warning citizens that participating in anti-government demonstrations could lead to deportation.",
+        "bullets_bn": [
+          "বিক্ষোভে অংশ নেওয়া ভিসা বা অভিবাসন আইন লঙ্ঘন বলে গণ্য হবে।",
+          "অধিবেশন বা সমাবেশে শান্তিপূর্ণ প্রতিবাদও যেকোনো সময় সহিংস হয়ে উঠতে পারে বলে জানানো হয়েছে।",
+          "ওসিসির কার্ডধারীদের জন্যও ভারতের সরকারি প্রকল্প বা সরকারের বিরুদ্ধে বিক্ষোভে অংশ নেওয়া অবৈধ।"
+        ],
+        "bullets_en": [
+          "Participating in demonstrations could be treated as a visa or immigration violation.",
+          "Even peaceful protests could turn violent at any time, according to the government.",
+          "It is illegal for Overseas Citizen of India cardholders to protest against the government."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নতুন নির্দেশিকায় বলা হয়েছে যে ভারতে বিক্ষোভ, গণসমাবেশ এবং সাধারণ ধর্মঘট প্রায়ই হয়ে থাকে। এছাড়া ধর্মীয় ও রাজনৈতিক জমায়েতে পদদলিত হয়ে প্রাণহানির ঝুঁকি রয়েছে এবং স্থানীয় কর্তৃপক্ষ নোটিশ দিয়ে কারফিউ বা ইন্টারনেট সেবা বন্ধ করতে পারে।",
+        "details_en": "The advisory noted that demonstrations, mass gatherings, and general strikes happen frequently in India. It added that local authorities might impose curfews at short notice and suspend internet services during unrest.",
+        "hook_bn": "ভারতে বিক্ষোভে অংশ নিলে কানাডীয়দের deportation",
+        "kicker_bn": "সতর্কতা",
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-25T09:02:01.623823+00:00"
+      }
+    },
+    {
+      "story_id": "4f473a18-74d0-56d6-ac30-9c3375d2fea2",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -84,60 +310,136 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/Untitled-1-2.png-cumilla-2.png",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-15%2Fl0ooo34v%2F01.jpg?rect=0%2C354%2C6625%2C3478&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2022-01%2F5a36c819-05a2-4bfb-ac50-57dd67355acb%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-25T06:04:25+00:00",
+      "published_at": "2026-12-25T08:13:09+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2165,
+      "importance_score": 7.0,
+      "rank_score": 4.6778,
       "sources": [
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/capital/post-1237462/",
-          "title": "আ.লীগের ৬০ জনসহ একদিনে গ্রেফতার ৫৩৩",
-          "snippet": "আ.লীগের ৬০ জনসহ একদিনে গ্রেফতার ৫৩৩"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/xii95gk2o3",
+          "title": "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে",
+          "snippet": "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাজধানীতে ৫৩৩ জন গ্রেফতার, আ.লীগের ৬০ জন রয়েছে",
-        "title_en": "Dhaka police arrest 533 people including 60 Awami League members",
-        "summary_bn": "রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের নিয়মিত অভিযানে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের ৬০ জনসহ ৫৩৩ জনকে গ্রেফতার করা হয়েছে।",
-        "summary_en": "Dhaka Metropolitan Police arrested 533 people, including 60 from the banned Awami League and associate organisations, during regular operations in the capital.",
+        "title_bn": "প্রধানমন্ত্রী পদে সর্বোচ্চ মেয়াদ দশ বছর করার প্রস্তাব বিশেষ কমিটির",
+        "title_en": "Special committee proposes maximum ten-year term for prime minister",
+        "summary_bn": "সংবিধান সংশোধন–সংক্রান্ত বিশেষ কমিটি এক ব্যক্তি প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর থাকার বিধান সংবিধানে যুক্ত করার প্রস্তাব পর্যালোচনা করছে।",
+        "summary_en": "The special committee on constitutional amendment is reviewing a proposal to limit a person to a maximum 10 years as prime minister.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-25T06:04:25+00:00",
-        "lead_bn": "রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের নিয়মিত অভিযানে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের ৬০ জনসহ ৫৩৩ জনকে গ্রেফতার করা হয়েছে।",
-        "lead_en": "Dhaka Metropolitan Police arrested 533 people, including 60 from the banned Awami League and associate organisations, during regular operations in the capital.",
+        "published_at": "2026-12-25T08:13:09+00:00",
+        "lead_bn": "সংবিধান সংশোধন–সংক্রান্ত বিশেষ কমিটি এক ব্যক্তি প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর থাকার বিধান সংবিধানে যুক্ত করার প্রস্তাব পর্যালোচনা করছে।",
+        "lead_en": "The special committee on constitutional amendment is reviewing a proposal to limit a person to a maximum 10 years as prime minister.",
         "bullets_bn": [
-          "অভিযানে ৪৯টি মামলা দায়ের করা হয়েছে এবং বিভিন্ন আলামত ও মাদকদ্রব্য উদ্ধার করা হয়েছে।",
-          "ডিএমপির উপ-পুলিশ কমিশনার মো. মফিজুল ইসলাম ২৫ ডিসেম্বর সকালে এই তথ্য জানিয়েছেন।",
-          "গ্রেফতারকৃতদের বিরুদ্ধে আইনগত ব্যবস্থা গ্রহণ প্রক্রিয়াধীন রয়েছে।"
+          "চার কমিশনের চেয়ারম্যান ও সদস্যদের নিয়োগের ক্ষেত্রে রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়ানোর প্রস্তাব খসড়া প্রতিবেদনে রাখা হয়েছে।",
+          "সংসদ ও সিনেটের সমন্বয়ে দ্বিকক্ষবিশিষ্ট আইনসভা এবং উপরাষ্ট্রপতি পদ তৈরির প্রস্তাব আছে খসড়ায়।",
+          "রাষ্ট্রপতি ও উপরাষ্ট্রপতি দুজনই নির্বাচিত হবেন সংসদ ও সিনেট সদস্যদের গোপন ভোটে।"
         ],
         "bullets_en": [
-          "Police filed 49 cases and recovered various pieces of evidence and narcotics during the drives.",
-          "DMP Deputy Police Commissioner Md Mofizul Islam shared this information on the morning of 25 December.",
-          "Legal proceedings against the arrested individuals are currently under process."
+          "The draft report proposes slightly increasing the president's power in appointing chairmen and members of four commissions.",
+          "The draft proposes a bicameral legislature combining parliament and senate, and creating the post of vice-president.",
+          "Both the president and vice-president will be elected through secret ballots by members of parliament and the senate."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "রাজধানীতে একদিনে গ্রেফতার ৫৩৩ জন",
-        "kicker_bn": null,
+        "details_bn": "বিদ্যমান সংবিধান অনুযায়ী প্রধানমন্ত্রী এবং প্রধান বিচারপতি পদে নিয়োগ ছাড়া অন্য সব দায়িত্ব পালনে রাষ্ট্রপতিকে প্রধানমন্ত্রীর পরামর্শ অনুযায়ী কাজ করতে হয়। অন্তর্বর্তী সরকারের আমলে জুলাই সনদ তৈরির লক্ষ্যে জাতীয় ঐকমত্য কমিশনের আলোচনায় বিএনপির পক্ষ থেকে প্রধানমন্ত্রীর মেয়াদ সর্বোচ্চ ১০ বছর করার এ প্রস্তাব করা হয়েছিল এবং এতে ৩০টি দল একমত হয়েছিল।",
+        "details_en": "Under the existing constitution, the president must act on the advice of the prime minister for all duties except the appointments of the prime minister and the chief justice. During the interim government, BNP proposed limiting the prime minister's term to a maximum of 10 years during discussions of the National Consensus Commission to formulate the July Charter, and 30 parties agreed to it.",
+        "hook_bn": "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর থাকার প্রস্তাব",
+        "kicker_bn": "সংবিধান সংশোধন",
         "share_value": false,
-        "question_bn": null
+        "question_bn": "প্রধানমন্ত্রী পদের মেয়াদ সর্বোচ্চ ১০ বছর নির্ধারণের এই প্রস্তাব নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-25T08:02:11.506680+00:00"
+        "checked_at": "2026-12-25T09:02:01.623823+00:00"
+      }
+    },
+    {
+      "story_id": "14039eec-1b83-5b4b-a3e3-be1a128408ad",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Dhaka",
+        "#Banani",
+        "#Purbachal"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-09/arrest_3%20%281%29%20%281%29_0_0.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-25T08:44:04+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.8417,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-rape-madrasa-student-after-posing-police-officer-dhaka-4369341",
+          "title": "Man arrested over rape of madrasa student after posing as police officer in Dhaka",
+          "snippet": "Man arrested over rape of madrasa student after posing as police officer in Dhaka"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/capital/post-1237466/",
+          "title": "বনানীতে পুলিশ পরিচয়ে মাদরাসাছাত্রীকে ধর্ষণ: মূল অভিযুক্ত গ্রেফতার",
+          "snippet": "বনানীতে পুলিশ পরিচয়ে মাদরাসাছাত্রীকে ধর্ষণ: মূল অভিযুক্ত গ্রেফতার"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পুলিশ পরিচয়ে মাদরাসাছাত্রীকে অপহরণ ও ধর্ষণের অভিযোগে একজন গ্রেফতার",
+        "title_en": "Man arrested for allegedly raping madrasa student after posing as police",
+        "summary_bn": "পুলিশ সদস্যের পরিচয় দিয়ে ১৭ বছরের এক মাদরাসাছাত্রীকে অপহরণ ও ধর্ষণের অভিযোগে রুবেল ওরফে শাকিলকে উত্তরা থেকে গ্রেফতার করা হয়েছে।",
+        "summary_en": "Rubel alias Shakil has been arrested from Uttara for allegedly abducting and raping a 17-year-old madrasa student after posing as a police officer.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-25T08:44:04+00:00",
+        "lead_bn": "পুলিশ সদস্যের পরিচয় দিয়ে ১৭ বছরের এক মাদরাসাছাত্রীকে অপহরণ ও ধর্ষণের অভিযোগে রুবেল ওরফে শাকিলকে উত্তরা থেকে গ্রেফতার করা হয়েছে।",
+        "lead_en": "Rubel alias Shakil has been arrested from Uttara for allegedly abducting and raping a 17-year-old madrasa student after posing as a police officer.",
+        "bullets_bn": [
+          "এসআরবি-১ জানিয়েছে, প্রাথমিক জিজ্ঞাসাবাদে সন্দেহভাজন ব্যক্তি ধর্ষণের কথা স্বীকার করেছেন।",
+          "অভিযুক্ত ব্যক্তি বনানী পুলিশ আউটপোস্টের সামনে অটোরিকশা থামিয়ে তল্লাশির কথা বলে ছাত্রীকে মোটরসাইকেলে তোলেন।",
+          "বনানী থানায় একটি মামলা দায়ের করা হয়েছে এবং ভুক্তভোগী শিক্ষার্থীকে হাসপাতালে নেওয়া হয়েছে।"
+        ],
+        "bullets_en": [
+          "SRB-1 stated that the suspect confessed to the rape during preliminary interrogation.",
+          "The suspect stopped the auto-rickshaw in front of the Banani Police Outpost and asked the student to get down for a search.",
+          "A case has been filed at Banani Police Station and the student was taken to hospital."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মামলার বিবরণ অনুযায়ী, গত ২১ ডিসেম্বর শিক্ষার্থীটি সিএনজিচালিত অটোরিকশায় আাপ্তাবনগর থেকে দক্ষিণখান নিজ বাড়িতে ফিরছিলেন। বনানী পুলিশ আউটপোস্টের সামনে পৌঁছালে এক ব্যক্তি মোটরসাইকেলে এসে গাড়ি থামান এবং নিজেকে পুলিশ কর্মকর্তা পরিচয় দিয়ে অবৈধ পণ্য বহনের কথা বলে তাকে নামান। পরে বনানী পুলিশ আউটপোস্টে নেওয়ার কথা বলে তাকে পূর্বাচলের ২১ নম্বর সেক্টরের একটি নির্জন এলাকায় নিয়ে ধর্ষণ করা হয় এবং তার মোবাইল ফোন, ব্যাগ ও টাকা ছিনিয়ে নেওয়া হয়। পরে অটোরিকশা চালকের মোবাইল থেকে পরিবারের সাথে যোগাযোগ করে তাকে উদ্ধার করা হয়।",
+        "details_en": "According to the case statement, the student was returning home to Dakkhinkhan from Aftabnagar in an auto-rickshaw on December 21 when a man on a motorcycle stopped the vehicle in front of Banani Police Outpost. Introducing himself as a police officer, he claimed the auto-rickshaw carried illegal goods, took her on his motorcycle, and drove to an isolated area near Sector 21 of Purbachal where he allegedly raped her and stole her belongings. She later contacted her family using a borrowed phone and was rescued.",
+        "hook_bn": "পুলিশ পরিচয়ে মাদরাসাছাত্রীকে অপহরণ ও ধর্ষণ",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-25T09:02:01.623823+00:00"
       }
     }
   ]
