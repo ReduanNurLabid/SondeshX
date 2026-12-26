@@ -202,5 +202,52 @@ class Team(Base):
         self.assertIn("a", tgc.rejected_stories(self.db))
         self.assertIn("Rimi", self.said(CHAT)[-1]["text"])
 
+    # permanent buttons
+    def labels(self, chat):
+        menus = [m["reply_markup"]["keyboard"] for m in self.said(chat) if "keyboard" in m.get("reply_markup", {})]
+        return [[b["text"] for row in m for b in row] for m in menus]
+
+    def test_everyone_gets_their_own_buttons_once(self):
+        self.join("photo")
+        tgc.show_menus(self.db)
+        tgc.show_menus(self.db)
+        self.assertEqual(self.labels(CHAT), [["🎯 রিলের খবর", "👥 টিম", "❓ সাহায্য"]])
+        self.assertEqual(self.labels(RIMI), [["🎯 রিলের খবর", "❓ সাহায্য"]])
+        self.assertEqual(self.labels(STRANGER), [])
+
+    def test_buttons_do_what_the_commands_do(self):
+        self.write(CHAT, "👥 টিম")
+        self.assertIn("t:add", self.buttons(self.said(CHAT)[-1]))
+        with mock.patch.object(tgc, "send_digest", return_value=True) as digest:
+            self.write(CHAT, "🎯 রিলের খবর")
+        digest.assert_called_once()
+        self.write(CHAT, "❓ সাহায্য")
+        self.assertIn("/reels", self.said(CHAT)[-1]["text"])
+        self.join("post")
+        self.write(RIMI, "👥 টিম")                                # typed by a member: still refused
+        self.assertEqual(self.buttons(self.said(RIMI)[-1]), [])
+
+    def test_removed_member_loses_the_buttons_and_gets_them_back_on_return(self):
+        self.join("post")
+        tgc.show_menus(self.db)
+        self.press(CHAT, f"t:del:{RIMI}")
+        self.assertEqual(self.said(RIMI)[-1]["reply_markup"], {"remove_keyboard": True})
+        self.join("post")
+        tgc.show_menus(self.db)
+        self.assertEqual(len(self.labels(RIMI)), 2)
+
+    def test_a_blocked_member_is_not_retried_but_an_outage_is(self):
+        self.join("post")
+        self.blocked = {str(RIMI)}
+        tgc.show_menus(self.db)
+        before = len(self.calls)
+        tgc.show_menus(self.db)
+        self.assertEqual(len(self.calls), before)
+        self.db.collection("admin_config").document("telegram").set({"menus": {CHAT: ""}}, merge=True)
+        with mock.patch.object(tgc, "tg", side_effect=tgc.TelegramUnavailable("down")):
+            tgc.show_menus(self.db)
+        tgc.show_menus(self.db)
+        self.assertEqual(len(self.labels(CHAT)), 2)
+
 
 del Base     # its own tests already run in test_reel_timing
