@@ -34,6 +34,7 @@ WHAT TO WRITE
     d. what changes for ordinary people, e.g. "জানুয়ারি থেকে নতুন মজুরি পাবেন শ্রমিকেরা"
   Never start with who said something ("মন্ত্রী বলেছেন..."), never a question, never a vague teaser. Every word must be supported by the source.
 - kicker_bn: a 1 to 3 word label shown above the hook, only if it is true and adds urgency or use: "নতুন তারিখ", "দাম বাড়ছে", "সতর্কতা", "রায় ঘোষণা". Null otherwise. Never "ব্রেকিং" unless the source reports it as just happening.
+- beats_bn: hook_bn retold as exactly three flashes for the video's first two seconds, 1 to 3 Bangla words each: what happened, then who or where, then the most striking figure or result. E.g. hook "উখিয়ায় আশ্রয়শিবিরে আগুনে পুড়ে ছাই ১২০ বসতি" becomes ["আগুনে ছাই", "আশ্রয়শিবির", "১২০ বসতি"]. Each flash must be true when read alone: an allegation stays an allegation ("দুর্নীতির অভিযোগ", never just "দুর্নীতি"), and nothing that is not in hook_bn or the source. Null if the hook cannot be split this way.
 - share_value: true if a reader would forward this to family or friends because it is useful to act on (a date, a price, a closure, a deadline, a rule, a warning). Otherwise false.
 - question_bn: one short, genuine question inviting readers to share their own experience or view of this news, in Bangla. Null for deaths, violence, disasters or other tragedies, and never a yes/no prompt like "comment yes".
 - primary_category: exactly one of
@@ -66,6 +67,7 @@ Return one JSON object with exactly these keys:
   "tags": ["#...", "#..."],
   "hook_bn": "...",
   "kicker_bn": "... or null",
+  "beats_bn": ["...", "...", "..."],
   "share_value": false,
   "question_bn": "... or null"<<BCS_KEYS>>
 }

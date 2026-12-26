@@ -19,7 +19,7 @@ from pipeline.processing.llm import generate_json
 SOURCE_CHAR_LIMIT = 6000
 BATCH_SOURCE_CHAR_LIMIT = 4000
 CORE_FIELDS = ("title", "lead", "bullets")
-TRIMMABLE_FIELDS = ("impact", "details", "hook", "kicker")
+TRIMMABLE_FIELDS = ("impact", "details", "hook", "kicker", "beats")
 
 CHECK_INSTRUCTIONS = """List every claim in a STORY that its SOURCE REPORTING does not support. Check in particular:
 - names, titles and roles of people and organisations
@@ -53,6 +53,7 @@ def _story_fields(buzz) -> dict:
         "details_en": buzz.details_en, "details_bn": buzz.details_bn,
         "hook_bn": getattr(buzz, "hook_bn", None),
         "kicker_bn": getattr(buzz, "kicker_bn", None),
+        "beats_bn": getattr(buzz, "beats_bn", None),
     }
 
 
@@ -77,6 +78,9 @@ def _apply_issues(story: CapsuleStory, raw_issues, checked_at: str) -> dict:
             for attr in (f"{prefix}_en", f"{prefix}_bn"):
                 if hasattr(buzz, attr):
                     setattr(buzz, attr, None)
+
+    if getattr(buzz, "hook_bn", None) is None and hasattr(buzz, "beats_bn"):
+        buzz.beats_bn = None      # the beats restate the hook, so they go with it
 
     return {"status": "passed", "issues": issues, "checked_at": checked_at}
 

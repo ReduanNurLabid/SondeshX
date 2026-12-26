@@ -19,6 +19,17 @@ export interface ReelSegment {
   index?: number; // point number, 0-based
 }
 
+/** Quick-cut opening, planned by pipeline/social/reel_opening.py. Boxes are shares (0..1)
+ *  of the photo, so they hold whatever size the photo is loaded at. */
+export interface ReelOpening {
+  shots: { image: number; x: number; y: number; w: number; h: number; frameH: number }[];
+  wide: { image: number; h: number; focus: number; face: boolean }; // h: photo height without a logo bar
+  imageCount: number;
+  beats: string[]; // three flashes of 1-3 words; empty = the full hook from the first frame
+  cuts: number[]; // seconds: first shot, second shot, wide view
+  fullAt: number; // the full hook line is on screen from here
+}
+
 export interface AutoReelInput {
   headline: string; // the hook: short, shown from the first frame
   points: string[];
@@ -28,6 +39,7 @@ export interface AutoReelInput {
   kicker?: string; // optional 1-2 word label above the hook, e.g. "নতুন তারিখ"
   image: HTMLImageElement | null;
   images?: HTMLImageElement[]; // editor photos: a different one behind each beat (hook, points)
+  opening?: ReelOpening | null; // quick cuts during the hook; without it, one slow push in
   overlayOnly?: boolean; // draw only the text layer, on a transparent canvas (video-clip Reels)
   logo: HTMLImageElement | null;
   segments: ReelSegment[];
@@ -204,6 +216,96 @@ function drawBeatFlash(ctx: CanvasRenderingContext2D, input: AutoReelInput, t: n
   ctx.fillRect(0, 0, W, H);
 }
 
+// ---------------------------------------------------------------- quick-cut opening
+const WIDE_H = 1180;
+const SWEEP = 1.9; // seconds the wide view takes to come to rest
+
+/** The photos the opening's plan refers to, or null if any is missing (old opening then). */
+function openingImages(input: AutoReelInput): HTMLImageElement[] | null {
+  if (!input.opening || input.overlayOnly) return null;
+  const list = input.images?.length ? input.images : input.image ? [input.image] : [];
+  return list.length === input.opening.imageCount ? list : null;
+}
+
+function drawOpeningPicture(ctx: CanvasRenderingContext2D, input: AutoReelInput, images: HTMLImageElement[], t: number, end: number) {
+  const { shots, wide, cuts } = input.opening!;
+  const wideAt = shots.length ? cuts[shots.length] : 0;
+  ctx.fillStyle = C.ink;
+  ctx.fillRect(0, 0, W, H);
+  let bottom: number;
+  if (t < wideAt) {
+    // Close-up: starts tight and settles fast, so the picture moves most right at the cut.
+    const n = shots.length > 1 && t >= cuts[1] ? 1 : 0;
+    const age = t - cuts[n];
+    const s = shots[n];
+    const img = images[s.image];
+    const zoom = Math.min(1.2, 1 + 0.12 * (1 - ease(age / 0.3)) + 0.05 * age);
+    const bw = s.w * img.naturalWidth;
+    const bh = s.h * img.naturalHeight;
+    const w = bw / zoom;
+    const h = bh / zoom;
+    bottom = s.frameH;
+    ctx.drawImage(img, s.x * img.naturalWidth + (bw - w) / 2, s.y * img.naturalHeight + (bh - h) / 2, w, h, 0, 0, W, bottom);
+  } else {
+    // Wide view: sweeps in from the farther side, rests on the subject, then keeps drifting.
+    // After close-ups of a person it pulls back from them instead: a sweep would start on
+    // whoever stands at the edge of the photo.
+    const img = images[wide.image];
+    const iw = img.naturalWidth;
+    const ih = img.naturalHeight * wide.h;
+    bottom = WIDE_H;
+    const age = t - wideAt;
+    const pullBack = wide.face && shots.length > 0;
+    const zoom = 1.03 + 0.05 * clamp01(age / Math.max(1, end - wideAt)) + (pullBack ? 0.16 * (1 - ease(age / 0.6)) : 0);
+    const scale = Math.max(W / iw, bottom / ih) * zoom;
+    const w = W / scale;
+    const h = bottom / scale;
+    const rest = Math.min(iw - w, Math.max(0, wide.focus * iw - w / 2));
+    const edge = rest > (iw - w) / 2 ? 0 : iw - w;
+    // With no close-up before it, this is the first frame: keep the subject mostly in view.
+    const reach = pullBack ? 0 : shots.length ? iw : 0.3 * w;
+    const from = rest + Math.max(-reach, Math.min(reach, edge - rest));
+    const x = from + (rest - from) * ease(age / SWEEP);
+    ctx.drawImage(img, x, (ih - h) * 0.4, w, h, 0, 0, W, bottom);
+  }
+  const fadeTop = bottom - 560;
+  const fade = ctx.createLinearGradient(0, fadeTop, 0, bottom);
+  const strength = bottom === H ? 0.75 : 1;
+  for (let i = 0; i <= 8; i++) {
+    const u = i / 8;
+    fade.addColorStop(u, `rgba(11,11,12,${(strength * u * u * (3 - 2 * u)).toFixed(3)})`);
+  }
+  ctx.fillStyle = fade;
+  ctx.fillRect(0, fadeTop, W, bottom - fadeTop + 1);
+  const top = ctx.createLinearGradient(0, 0, 0, 300);
+  top.addColorStop(0, 'rgba(0,0,0,0.5)');
+  top.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = top;
+  ctx.fillRect(0, 0, W, 300);
+}
+
+/** One big flash of words, popping slightly as it lands. */
+function drawBeat(ctx: CanvasRenderingContext2D, text: string, age: number, red: boolean) {
+  const { size, lines } = fitText(ctx, text, 700, 150, 84, 1, 740);
+  const lineH = Math.round(size * 1.42);
+  const top = Math.min(1090, H - SAFE_BOTTOM - lines.length * lineH - 40);
+  const pop = 1 + 0.06 * (1 - ease(age / 0.18));
+  ctx.save();
+  ctx.translate(PAD_L, top);
+  ctx.scale(pop, pop);
+  ctx.translate(-PAD_L, -top);
+  drawSticker(ctx, lines, size, top, () => (red ? { bg: C.red, fg: C.paper } : { bg: C.paper, fg: C.ink }));
+  ctx.restore();
+}
+
+function drawOpeningWords(ctx: CanvasRenderingContext2D, input: AutoReelInput, t: number, seg: ReelSegment) {
+  const { beats, cuts, fullAt } = input.opening!;
+  if (beats.length !== 3) return drawHook(ctx, input, t, seg);
+  if (t >= fullAt) return drawHook(ctx, input, t, { ...seg, start: fullAt });
+  const n = t >= cuts[2] ? 2 : t >= cuts[1] ? 1 : 0;
+  drawBeat(ctx, beats[n], t - cuts[n], n !== 1);
+}
+
 // ---------------------------------------------------------------- text
 
 /** Lines in tight boxes, one box per line, like a news sticker. */
@@ -335,6 +437,7 @@ function drawOutro(ctx: CanvasRenderingContext2D, input: AutoReelInput, t: numbe
 
 export function drawAutoReelFrame(ctx: CanvasRenderingContext2D, input: AutoReelInput, t: number) {
   const seg = input.segments.find((s) => t >= s.start && t < s.end) || input.segments[input.segments.length - 1];
+  const cutting = seg.kind === 'headline' && seg.start === 0 ? openingImages(input) : null;
   if (input.overlayOnly) {
     // Text layer for a real video clip (ffmpeg puts it over the footage): transparent,
     // with a soft shade at the top and bottom so the text reads over any picture.
@@ -349,6 +452,8 @@ export function drawAutoReelFrame(ctx: CanvasRenderingContext2D, input: AutoReel
     low.addColorStop(1, 'rgba(0,0,0,0.7)');
     ctx.fillStyle = low;
     ctx.fillRect(0, 860, W, H - 860);
+  } else if (cutting) {
+    drawOpeningPicture(ctx, input, cutting, t, seg.end);
   } else {
     drawPicture(ctx, input, t);
   }
@@ -357,7 +462,8 @@ export function drawAutoReelFrame(ctx: CanvasRenderingContext2D, input: AutoReel
     return;
   }
   drawCorners(ctx, input);
-  if (seg.kind === 'headline' || seg.kind === 'intro') drawHook(ctx, input, t, seg);
+  if (cutting) drawOpeningWords(ctx, input, t, seg);
+  else if (seg.kind === 'headline' || seg.kind === 'intro') drawHook(ctx, input, t, seg);
   else if (seg.kind === 'point') drawPoint(ctx, input, t, seg);
   if (!input.overlayOnly) drawBeatFlash(ctx, input, t);
 }

@@ -2,7 +2,7 @@
 // Served at /__reel: instead of the app, it exposes
 //   window.renderReel(req)       records the reel and returns the video as base64
 //   window.previewReelFrame(req, t)  draws one frame on screen (for checking the layout)
-import { drawAutoReelFrame, renderAutoReel, ReelSegment } from './services/reelAutoEngine';
+import { drawAutoReelFrame, renderAutoReel, ReelOpening, ReelSegment } from './services/reelAutoEngine';
 import { loadSafeCanvasImage } from './services/imageLoader';
 import { CARD_H, CARD_W, drawPhotoCard, PhotoCardLayout } from './services/photoCardEngine';
 
@@ -15,6 +15,7 @@ export interface ReelRequest {
   kicker?: string;
   imageUrl?: string | null;
   imageUrls?: string[]; // editor photos, one per beat
+  opening?: ReelOpening | null; // quick-cut opening (reel_opening.py), or none
   segments: ReelSegment[];
   duration: number;
 }
