@@ -201,6 +201,39 @@ HELP_TEXT = ("ভিডিও (২০ এমবির কম) অথবা ১-�
              "একাধিক ছবি দিলে প্রতিটি মূল তথ্যের সঙ্গে আলাদা ছবি দেখাবে। "
              "/reels পাঠালে এখনই রিলের সম্ভাবনাময় খবরের তালিকা পাঠাব।")
 TEAM_HELP = "\n/team পাঠালে টিমের সেটিংস: কাউকে যোগ করা, কে পোস্ট করতে পারবে, কাউকে বাদ দেওয়া।"
+# Buttons that stay at the bottom of the chat. Telegram sends their label as a normal message.
+MENU = {"🎯 রিলের খবর": "reels", "👥 টিম": "team", "❓ সাহায্য": "help"}
+MENU_VERSION = "1"      # raise it when the buttons change, so everyone gets the new ones
+
+
+def menu_keyboard(who: str) -> dict:
+    labels = [label for label, command in MENU.items() if command != "team" or who == team.OWNER]
+    return {"keyboard": [[{"text": label} for label in labels]], "resize_keyboard": True, "is_persistent": True}
+
+
+def show_menus(db):
+    """Gives the owner and every member their buttons: once, and again if their role changes."""
+    owner = team.owner_id()
+    if not owner:
+        return
+    state_ref = db.collection("admin_config").document("telegram")
+    shown = (state_ref.get().to_dict() or {}).get("menus") or {}
+    people = team.load(db)["people"]
+    for uid, who in {**{u: team.PUBLISHER if p.get("publish") else team.HELPER for u, p in people.items()},
+                     owner: team.OWNER}.items():
+        want = f"{MENU_VERSION}:{who}"
+        if shown.get(uid) == want:
+            continue
+        try:
+            tg("sendMessage", chat_id=uid, text="নিচের বোতামগুলো ব্যবহার করুন, আর কিছু লিখতে হবে না।",
+               reply_markup=menu_keyboard(who))
+        except TelegramUnavailable:
+            continue                       # try again on the next run
+        except RuntimeError as err:        # they blocked the bot: do not try every five minutes
+            print(f"Buttons not sent to a team member: {err}")
+        state_ref.set({"menus": {uid: want}}, merge=True)
+
+
 MAX_PHOTOS = 4   # hook + three key points
 
 
@@ -229,7 +262,7 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
         return handle_invite(db, msg, text)    # strangers are ignored unless they bring an invite
     media = _media(msg)
     if not media:
-        command = text.strip().lstrip("/／").lower()
+        command = MENU.get(text.strip()) or text.strip().lstrip("/／").lower()
         if command.startswith(("reels", "candidates", "রিল")):
             # asking for the list again starts over: forget any "I'll send media" choice
             set_pending(db, chat_id, None)
@@ -241,7 +274,8 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
             else:
                 send(chat_id, "টিমের সেটিংস শুধু অ্যাডমিন বদলাতে পারেন।")
         elif command.startswith(("start", "help")):
-            send(chat_id, HELP_TEXT + (TEAM_HELP if who == team.OWNER else ""))
+            tg("sendMessage", chat_id=chat_id, text=HELP_TEXT + (TEAM_HELP if who == team.OWNER else ""),
+               disable_web_page_preview=True, reply_markup=menu_keyboard(who))
         return
     kind, file_id, size = media
     if size > MAX_BYTES:
@@ -336,7 +370,12 @@ def handle_team(db, chat_id, message_id, action: str, uid: str = ""):
     elif action == "del":
         if team.remove(db, uid):
             set_pending(db, uid, None)
-            tell(uid, "আপনাকে টিম থেকে বাদ দেওয়া হয়েছে।")
+            db.collection("admin_config").document("telegram").set({"menus": {uid: ""}}, merge=True)
+            try:
+                tg("sendMessage", chat_id=uid, text="আপনাকে টিম থেকে বাদ দেওয়া হয়েছে।",
+                   reply_markup={"remove_keyboard": True})
+            except RuntimeError as err:
+                print(f"Message to a removed member failed: {err}")
         show_team(db, chat_id, message_id)
 
 
@@ -794,6 +833,10 @@ def poll():
                 awake_until = time.time() + AWAKE_SECONDS
         except Exception as err:  # noqa: BLE001
             print(f"Studio requests failed: {err}")
+        try:
+            show_menus(db)
+        except Exception as err:  # noqa: BLE001
+            print(f"Showing the buttons failed: {err}")
         try:
             start_due_reel(db)
         except Exception as err:  # noqa: BLE001
