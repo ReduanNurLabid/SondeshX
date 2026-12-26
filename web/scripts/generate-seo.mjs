@@ -13,7 +13,8 @@ import { fileURLToPath } from 'node:url';
 const SITE_URL = 'https://sondesh.web.app';
 const SITE_NAME = 'সন্দেশ এক্সপ্রেস';
 const PROJECT = 'dorpon-a99a6';
-const MAX_STORIES = 200;   // story pages + front-page feed
+const MAX_STORIES = 600;   // stories with their own page and sitemap entry (about a week)
+const FEED_STORIES = 200;  // stories in the front-page feed, which every visitor downloads
 const MAX_WIRES = 60;      // hourly wire items in the snapshot
 const NEWS_WINDOW_HOURS = 48;
 
@@ -209,7 +210,7 @@ const [wires, affairs, bcs] = await Promise.all([
 await mkdir(path.join(dist, 'data'), { recursive: true });
 await writeFile(path.join(dist, 'data', 'site-feed.json'), JSON.stringify({
   generated_at: new Date().toISOString(),
-  daily_buzz: stories,
+  daily_buzz: stories.slice(0, FEED_STORIES),
   hourly_buzz: wires,
   current_affairs: [...affairs, ...bcs],
 }));
