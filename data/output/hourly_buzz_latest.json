@@ -1,75 +1,162 @@
 {
-  "updated_at": "2026-12-26T08:00:51.983671",
-  "total_stories": 2,
+  "updated_at": "2026-12-26T09:00:51.380505",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "98be271e-769a-5fb7-9b75-2cf21d7a2e42",
-      "primary_category": "society_education",
+      "story_id": "8b90aad1-9ee3-5c41-b19f-e9893556d8ad",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
-        "economy_business"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Barishal",
-        "#PlanetWorldChildrensPark"
+        "#Bhanga",
+        "#Faridpur",
+        "#AwamiLeague",
+        "#BangladeshPolice"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/26/barishal-planet-park.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Bhanga.jpeg",
       "image_caption": null,
-      "published_at": "2026-12-26T07:20:00+00:00",
+      "published_at": "2026-12-26T06:45:37+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0605,
+      "importance_score": 8.75,
+      "rank_score": 6.7183,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/one-child-dead-3-injured-ride-cable-snaps-barishal-park-1643231",
-          "title": "One child dead, 3 injured as ride cable snaps at Barishal park",
-          "snippet": "One child dead, 3 injured as ride cable snaps at Barishal park"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/al-activists-vandalise-torch-bnp-offices-toll-plaza-bhanga-during-lockdown-4369841",
+          "title": "BGB member injured, AL supporter shot during Bhanga lockdown",
+          "snippet": "BGB member injured, AL supporter shot during Bhanga lockdown"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/bhaanggaayy-aa-liiger-lkddaaune-shinstaa-yogaayog-bndh",
+          "title": "ভাঙ্গায় আ.লীগের লকডাউনে সহিংসতা, যোগাযোগ বন্ধ",
+          "snippet": "ভাঙ্গায় আ.লীগের লকডাউনে সহিংসতা, যোগাযোগ বন্ধ"
         },
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/one-of-four-children-injured-in-barishal-park-ride-accident-dies",
-          "title": "Child dies after falling from park ride in Barishal",
-          "snippet": "Child dies after falling from park ride in Barishal"
+          "url": "https://thefinancialexpress.com.bd/national/al-blockade-halts-traffic-in-bhanga-amid-reports-of-violence",
+          "title": "AL blockade halts traffic in Bhanga amid reports of violence",
+          "snippet": "AL blockade halts traffic in Bhanga amid reports of violence"
         },
         {
           "name": "Channel i",
-          "url": "https://www.channelionline.com/barisal-child-dies-after-ride-accident/",
-          "title": "পার্কের খেলনা বিমান ভেঙে আহত এক শিশুর মৃত্যু",
-          "snippet": "পার্কের খেলনা বিমান ভেঙে আহত এক শিশুর মৃত্যু"
+          "url": "https://www.channelionline.com/bgb-vehicle-vandalized-bnp-office-21-districts/",
+          "title": "ভাঙ্গায় বিজিবির গাড়ি-বিএনপি কার্যালয়ে ভাঙচুর, রাজধানী থেকে বিচ্ছিন্ন ২১ জেলা",
+          "snippet": "ভাঙ্গায় বিজিবির গাড়ি-বিএনপি কার্যালয়ে ভাঙচুর, রাজধানী থেকে বিচ্ছিন্ন ২১ জেলা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বরিশালের পার্কে কেবল ছিঁড়ে শিশু নিহত ও তিনজন আহত হয়েছে",
-        "title_en": "One child died and three were injured after a ride cable snapped in Barishal",
-        "summary_bn": "বরিশালের প্লানেট ওয়ার্ল্ড শিশু পার্কে একটি রাইডের কেবল ছিঁড়ে যাওয়ার ঘটনায় এক শিশু নিহত এবং অন্তত তিনজন আহত হয়েছে।",
-        "summary_en": "One child died and at least three others sustained serious injuries after a cable snapped on an amusement ride at a Barishal park.",
+        "title_bn": "ফরিদপুরের ভাঙ্গায় লকডাউনে সহিংসতা ও সংঘর্ষ",
+        "title_en": "Violence and clashes during lockdown in Faridpur's Bhanga",
+        "summary_bn": "ফরিদপুরের ভাঙ্গায় আওয়ামী লীগের নেতাকর্মীদের দেশব্যাপী লকডাউন পালনের সময় সংঘটিত সহিংসতায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্যসহ বেশ কয়েকজন আহত হয়েছেন।",
+        "summary_en": "Several people, including law enforcement members, were injured in violence as Awami League activists enforced a nationwide lockdown in Faridpur's Bhanga.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-26T07:20:00+00:00",
-        "lead_bn": "বরিশালের প্লানেট ওয়ার্ল্ড শিশু পার্কে একটি রাইডের কেবল ছিঁড়ে যাওয়ার ঘটনায় এক শিশু নিহত এবং অন্তত তিনজন আহত হয়েছে।",
-        "lead_en": "One child died and at least three others sustained serious injuries after a cable snapped on an amusement ride at a Barishal park.",
+        "published_at": "2026-12-26T06:45:37+00:00",
+        "lead_bn": "ফরিদপুরের ভাঙ্গায় আওয়ামী লীগের নেতাকর্মীদের দেশব্যাপী লকডাউন পালনের সময় সংঘটিত সহিংসতায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্যসহ বেশ কয়েকজন আহত হয়েছেন।",
+        "lead_en": "Several people, including law enforcement members, were injured in violence as Awami League activists enforced a nationwide lockdown in Faridpur's Bhanga.",
         "bullets_bn": [
-          "নিহত ১০ বছর বয়সী ইকরা ঢাকায় নেওয়ার পথে ভাঙায় একটি অ্যাম্বুলেন্সের ভেতরে মারা যায়।",
-          "আহত অন্য তিন শিশুকে ঢাকার ন্যাশনাল ইনস্টিটিউট অব নিউরোসায়েন্সেস অ্যান্ড হাসপাতালে ভর্তি করা হয়েছে।",
-          "পরিবারের সদস্যদের মতে, শিশুরা বিকেলে পার্কে গিয়ে একটি উড়োজাহাজ রাইডে চড়ার সময় এর একটি অংশ ভেঙে পড়ে।"
+          "ভাঙ্গায় সংঘটিত এই সহিংসতায় একটি বিজিবি সদস্য ও একজন আনসার সদস্য আহত হয়েছেন।",
+          "আওয়ামী লীগের এক কর্মী গলায় গুলিবিদ্ধ হয়ে ফরিদপুর মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন রয়েছেন।",
+          "দক্ষিণাঞ্চলের ২১ জেলার সঙ্গে রাজধানী ঢাকার যান চলাচল বন্ধ রয়েছে।"
         ],
         "bullets_en": [
-          "Ten-year-old Ikra died inside an ambulance in Bhanga while being taken to Dhaka.",
-          "The three other injured children were admitted to the National Institute of Neurosciences and Hospital in Dhaka.",
-          "According to family members, the children were riding an aeroplane ride when part of it broke away."
+          "A BGB member and an Ansar member were injured during the violence in Bhanga.",
+          "An Awami League supporter was shot in the neck and sent to Faridpur Medical College Hospital.",
+          "Road communication between the capital Dhaka and 21 southern districts has been cut off."
+        ],
+        "impact_bn": "ফরিদপুর, মাদারীপুর ও গোপালগঞ্জের বিভিন্ন স্থানে বিক্ষোভ, ভাঙচুর ও সড়ক অবরোধের ঘটনায় দক্ষিণাঞ্চলের ২১ জেলার সঙ্গে রাজধানী ঢাকার যান চলাচল বন্ধ রয়েছে।",
+        "impact_en": "Traffic between Dhaka and 21 southern districts remains halted due to protests, vandalism, and road blockades in various parts of Faridpur, Madaripur, and Gopalganj.",
+        "details_bn": "ফরিদপুরের ভাঙ্গায় ভোর ৫টার দিকে হামেরদী বাসস্ট্যান্ড এলাকায় আওয়ামী লীগের নেতাকর্মীরা লকডাউন কার্যকর করতে গিয়ে সড়ক অবরোধ করেন এবং বিভিন্ন স্থানে ভাঙচুর ও অগ্নিসংযোগ চালান। পুলিশ জানিয়েছে, প্রায় ১০ হাজার নেতাকর্মী লাঠিসোঁটাসহ বিভিন্ন দেশীয় অস্ত্র নিয়ে মহাসড়ক ও মোড়গুলো দখল করে নেন।",
+        "details_en": "Awami League activists enforced the lockdown by blocking roads, vandalising properties, and setting fires starting around 5:00 am on Saturday in the Hamirdi bus stand area of Bhanga in Faridpur. Police stated that over 10,000 activists carrying locally made weapons occupied highways and intersections.",
+        "hook_bn": "ভাঙ্গায় লকডাউনে সহিংসতা ও যান চলাচল বন্ধ",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 4,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T09:02:22.749488+00:00"
+      }
+    },
+    {
+      "story_id": "3c212adb-30c3-57a0-9b83-b6cdb41d3e95",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-26%2Fiig7itzl%2F166ff42a583148f8b3a580f2e25d87d6.jpg?rect=0%2C89%2C788%2C414&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-26T08:19:26+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.0578,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/d0o05ekl9v",
+          "title": "অসুস্থ স্বজনকে দেখতে হাসপাতালে যাচ্ছিলেন, বাসের ধাক্কায় প্রাণ গেল তরুণের",
+          "snippet": "অসুস্থ স্বজনকে দেখতে হাসপাতালে যাচ্ছিলেন, বাসের ধাক্কায় প্রাণ গেল তরুণের"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/4-killed-bus-hits-van-bicycle-kushtia-1643291",
+          "title": "4 killed as bus hits van, bicycle in Kushtia",
+          "snippet": "4 killed as bus hits van, bicycle in Kushtia"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/uncategorized/post-1237802/",
+          "title": "কুষ্টিয়ায় বাসচাপায় ২ শিশুসহ নিহত ৪",
+          "snippet": "কুষ্টিয়ায় বাসচাপায় ২ শিশুসহ নিহত ৪"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চট্টগ্রামে বাসের ধাক্কায় এক তরুণ নিহত হয়েছেন",
+        "title_en": "A young man was killed in a bus collision in Chattogram",
+        "summary_bn": "চট্টগ্রাম নগরের শাহ আমানত সেতু এলাকায় একটি বাসের ধাক্কায় মোহাম্মদ আরিফ নামের এক তরুণ নিহত ও তাঁর দুই বন্ধু আহত হয়েছেন।",
+        "summary_en": "A young man named Mohammad Arif was killed and two of his friends were injured when a bus hit them in Chattogram's Shah Amanat Bridge area.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T08:19:26+00:00",
+        "lead_bn": "চট্টগ্রাম নগরের শাহ আমানত সেতু এলাকায় একটি বাসের ধাক্কায় মোহাম্মদ আরিফ নামের এক তরুণ নিহত ও তাঁর দুই বন্ধু আহত হয়েছেন।",
+        "lead_en": "A young man named Mohammad Arif was killed and two of his friends were injured when a bus hit them in Chattogram's Shah Amanat Bridge area.",
+        "bullets_bn": [
+          "আহত মো. বাদশা ও মো. ফাহিমকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের ২৬ নম্বর ওয়ার্ডে ভর্তি করা হয়েছে।",
+          "অসুস্থ স্বজনকে দেখতে হাসপাতালে যাওয়ার সময় যানবাহন থেকে নেমে রাস্তা পার হওয়ার সময় বাসটি তাঁদের ধাক্কা দেয়।",
+          "বাকলিয়া থানার ভারপ্রাপ্ত কর্মকর্তা শাহীনূর আলম জানিয়েছেন, ঘাতক বাসটি শনাক্ত করা হয়েছে এবং আইনি ব্যবস্থা নেওয়া হবে।"
+        ],
+        "bullets_en": [
+          "Injured Md Badsha and Md Fahim were admitted to ward 26 of Chattogram Medical College Hospital.",
+          "The bus hit them as they were crossing the road after getting off a vehicle to visit a sick relative.",
+          "Bakalia police station officer-in-charge Shahinoor Alam stated that the killer bus has been identified and legal action will be taken."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঘটনার পর শিশুদের প্রথমে বরিশালের শের-ই-বাংলা মেডিকেল কলেজ হাসপাতালে নেওয়া হয়। পরে অবস্থার অবনতি হলে চিকিৎসকদের পরামর্শে তাদের উন্নত চিকিৎসার জন্য ঢাকায় স্থানান্তরিত করা হয়। নিহত ইকরা বরিশাল কেন্দ্রীয় কারাগারের কারারক্ষী মো. আক্তার হোসেনের মেয়ে এবং তারা সবাই জেলখানা মোড় এলাকার বাসিন্দা ছিল।",
-        "details_en": "The children were initially taken to Sher-e-Bangla Medical College Hospital in Barishal before being transferred to Dhaka as their conditions deteriorated. Ikra was the daughter of a prison guard at Barishal Central Jail, and all four children lived in the Jailkhana Mor area.",
-        "hook_bn": "বরিশালের পার্কে রাইডের কেবল ছিঁড়ে শিশু নিহত",
+        "details_bn": "নিহত আরিফ কর্ণফুলী উপজেলার চরপাথরঘাটা ইউনিয়নের জহুর আহমদের ছেলে এবং একটি পোশাক কারখানার কর্মী ছিলেন। পরিবারের আবেদনের পরিপ্রেক্ষিতে ময়নাতদন্ত ছাড়াই তাঁর লাশ হস্তান্তর করা হয়।",
+        "details_en": "Deceased Arif was the son of Zahur Ahmed from Charpatharghata union in Karnaphuli upazila and worked as a garment factory employee. His body was handed over without an autopsy upon the family's application.",
+        "hook_bn": "শাহ আমানত সেতু এলাকায় বাসের ধাক্কায় তরুণ নিহত",
         "kicker_bn": null,
         "share_value": false,
         "question_bn": null
@@ -77,75 +164,69 @@
       "desk_importance": 6.0,
       "outlet_count": 3,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-26T08:01:38.128268+00:00"
+        "checked_at": "2026-12-26T09:02:22.749488+00:00"
       }
     },
     {
-      "story_id": "ac55b5a4-fcb4-5004-b4fb-3416801a5494",
-      "primary_category": "society_education",
+      "story_id": "cc9d9e41-20ce-5a03-b012-f147aabb473f",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "society_education",
-        "economy_business",
         "world_diplomacy",
-        "governance_law",
-        "climate_environment"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://images.unsplash.com/photo-1580837119756-563d608dd119?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmlmdHklMjBvbmUlMjBydXNzaWFuJTIwbmF0aW9uYWxzJTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTgyNzIwODR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://cdn.jagonews24.com/media/og-image/2026/12/26/og_1798275072_6b2f80006dfb3.jpeg?w=1200&q=75",
       "image_caption": null,
-      "published_at": "2026-12-26T07:57:32+00:00",
+      "published_at": "2026-12-26T08:51:12+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5871,
+      "rank_score": 3.5649,
       "sources": [
         {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1193998",
-          "title": "রূপপুরে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু, নেপথ্যে কী?",
-          "snippet": "রূপপুরে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু, নেপথ্যে কী?"
+          "url": "https://www.jagonews24.com/country/news/1194023",
+          "title": "খাগড়াছড়িতে ভারতীয় আধিপত্যবাদের বিরুদ্ধে বিক্ষোভ",
+          "snippet": "খাগড়াছড়িতে ভারতীয় আধিপত্যবাদের বিরুদ্ধে বিক্ষোভ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু হয়েছে",
-        "title_en": "Fifty-one Russian nationals died in Rooppur over nine years",
-        "summary_bn": "পুলিশ জানিয়েছে যে রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ২০১৭ সাল থেকে ৫১ রুশ নাগরিকের মৃত্যু হয়েছে।",
-        "summary_en": "Police stated that 51 Russian nationals have died at the Rooppur Nuclear Power Plant since 2017.",
+        "title_bn": "খাগড়াছড়িতে ভারতীয় আধিপত্যবাদের বিরুদ্ধে মানববন্ধন ও বিক্ষোভ অনুষ্ঠিত হয়েছে",
+        "title_en": "Protest rally held in Khagrachari against Indian hegemony",
+        "summary_bn": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন উড্ডয়ন এবং বান্দরবানে সেনা ও বিজিবি সদস্য হত্যার প্রতিবাদে খাগড়াছড়িতে মানববন্ধন ও বিক্ষোভ অনুষ্ঠিত হয়েছে।",
+        "summary_en": "A human chain and protest rally was held in Khagrachari protesting the flight of Indian drones in Bangladesh airspace and the killing of army and BGB members in Bandarban.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "economy_business",
           "world_diplomacy",
-          "governance_law",
-          "climate_environment"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-26T07:57:32+00:00",
-        "lead_bn": "পুলিশ জানিয়েছে যে রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ২০১৭ সাল থেকে ৫১ রুশ নাগরিকের মৃত্যু হয়েছে।",
-        "lead_en": "Police stated that 51 Russian nationals have died at the Rooppur Nuclear Power Plant since 2017.",
+        "published_at": "2026-12-26T08:51:12+00:00",
+        "lead_bn": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন উড্ডয়ন এবং বান্দরবানে সেনা ও বিজিবি সদস্য হত্যার প্রতিবাদে খাগড়াছড়িতে মানববন্ধন ও বিক্ষোভ অনুষ্ঠিত হয়েছে।",
+        "lead_en": "A human chain and protest rally was held in Khagrachari protesting the flight of Indian drones in Bangladesh airspace and the killing of army and BGB members in Bandarban.",
         "bullets_bn": [
-          "পুলিশ জানিয়েছে ২০১৭ সাল থেকে এই বিদ্যুৎকেন্দ্রে ৫১ রুশ নাগরিকের মৃত্যু হয়েছে।",
-          "কর্মীদের স্বাস্থ্যঝুঁকি, কাজের চাপ ও আবাসন পরিবেশ নিয়ে নানা প্রশ্ন উঠেছে।",
-          "মৃত্যুর এই নেপথ্য কারণ নিয়ে বিভিন্ন প্রশ্ন সামনে এসেছে।"
+          "২৬ ডিসেম্বর খাগড়াছড়ি জেলা শহরের শাপলা চত্বরের মুক্তমঞ্চ সংলগ্ন এলাকায় এ কর্মসূচি পালিত হয়।",
+          "কর্মসূচি থেকে অপহৃত বিজিবি সদস্য ও বেসামরিক নাগরিকদের নিঃশর্ত মুক্তি এবং ভারতীয় পণ্য বয়কটের আহ্বান জানানো হয়।",
+          "পার্বত্য চট্টগ্রাম সমঅধিকার আন্দোলন খাগড়াছড়ি জেলা শাখার সহসভাপতি কাবিল মেম্বারের সভাপতিত্বে এ কর্মসূচি অনুষ্ঠিত হয়।"
         ],
         "bullets_en": [
-          "Police reported that 51 Russian nationals have died at this power plant since 2017.",
-          "Various questions have been raised regarding workers health risks, work pressure, and housing environments.",
-          "Different questions have come to the forefront regarding the background reasons behind these deaths."
+          "The program was held on Saturday 26 December near the open stage of Shapla Chattar in Khagrachari district town.",
+          "The program called for the unconditional release of kidnapped BGB members and civilians and the boycott of Indian products.",
+          "The program was held under the chairmanship of Kabil Member, vice-president of the Parbatya Chattagram Somodhikar Andolan Khagrachari district branch."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে ২০১৭ সাল থেকে ৫১ রুশ নাগরিকের মৃত্যু হয়েছে বলে জানিয়েছে পুলিশ। এই মৃত্যুর নেপথ্যে কর্মীদের স্বাস্থ্যঝুঁকি, কাজের চাপ ও আবাসন পরিবেশ নিয়ে নানা প্রশ্ন উঠেছে।",
-        "details_en": "Police stated that 51 Russian nationals have died at the Rooppur Nuclear Power Plant since 2017. Amidst these deaths, various questions have arisen regarding workers health risks, work pressure, and housing environments.",
-        "hook_bn": "রূপপুরে ৫১ রুশ নাগরিকের মৃত্যু",
-        "kicker_bn": "সতর্কতা",
+        "impact_bn": "দীর্ঘদিন ধরে সাজেক পর্যটনকেন্দ্র বন্ধ থাকায় পর্যটন ব্যবসায়ী, পরিবহণশ্রমিক ও স্থানীয় বাসিন্দারা আর্থিক সংকটে পড়েছেন।",
+        "impact_en": "Tourism businessmen, transport workers and local residents have fallen into financial crisis due to the prolonged closure of Sajek tourist center.",
+        "details_bn": "খাগড়াছড়ির শাপলা চত্বরের মুক্তমঞ্চ সংলগ্ন এলাকায় ‘খাগড়াছড়ির সর্বস্তরের জনগণ’ এর ব্যানারে এ কর্মসূচি পালিত হয়। বক্তারা বান্দরবানে সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের বিরুদ্ধে ওঠা সেনা ও বিজিবি সদস্য হত্যার অভিযোগের বিষয়ে কার্যকর পদক্ষেপ নেওয়ার দাবি জানান এবং সাজেক পর্যটনকেন্দ্র অবিলম্বে খুলে দেওয়ার আহ্বান জানান।",
+        "details_en": "The program was held under the banner of general people of Khagrachari near the open stage of Shapla Chattar in the district town. Speakers demanded effective steps regarding allegations of army and BGB member killings against armed group Kuki-Chin National Front in Bandarban and called for the immediate reopening of Sajek tourist center.",
+        "hook_bn": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে খাগড়াছড়িতে বিক্ষোভ",
+        "kicker_bn": "বিক্ষোভ",
         "share_value": false,
         "question_bn": null
       },
@@ -155,7 +236,74 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-26T08:01:38.128268+00:00"
+        "checked_at": "2026-12-26T09:02:22.749488+00:00"
+      }
+    },
+    {
+      "story_id": "444e7cfc-b6bd-596e-afab-3c6608e7f34f",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-26%2F61dgzshh%2FAsad.jpg?rect=0%2C0%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_caption": null,
+      "published_at": "2026-12-26T08:05:21+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.411,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/061ca9p8u0",
+          "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণে নিষিদ্ধ ছাত্রলীগের আরেক কর্মী নিহত",
+          "snippet": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণে নিষিদ্ধ ছাত্রলীগের আরেক কর্মী নিহত"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণে নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত হয়েছেন।",
+        "title_en": "Two banned Chhatra League activists died in bomb-making blasts in Madaripur.",
+        "summary_bn": "মাদারীপুরের কালকিনি উপজেলায় হাতবোমা তৈরির সময় পৃথক দুটি বিস্ফোরণের ঘটনায় নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত হয়েছেন।",
+        "summary_en": "Two banned Chhatra League activists died in separate bomb-making explosions in Madaripur's Kalkini upazila.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T08:05:21+00:00",
+        "lead_bn": "মাদারীপুরের কালকিনি উপজেলায় হাতবোমা তৈরির সময় পৃথক দুটি বিস্ফোরণের ঘটনায় নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত হয়েছেন।",
+        "lead_en": "Two banned Chhatra League activists died in separate bomb-making explosions in Madaripur's Kalkini upazila.",
+        "bullets_bn": [
+          "মো. আসাদ সরদার ও সজীব হাসান নামে নিষিদ্ধ ছাত্রলীগের দুই কর্মী চিকিৎসাধীন অবস্থায় মারা গেছেন।",
+          "কালকিনি থানার ভারপ্রাপ্ত কর্মকর্তা সোলায়মান মাহমুদ দুজনের মৃত্যুর বিষয়টি নিশ্চিত করেছেন।",
+          "নিহত ব্যক্তিরা নাশকতার পরিকল্পনা করছিলেন বলে স্থানীয় সূত্রে জানা গেছে এবং এ ব্যাপারে আইনগত ব্যবস্থা নেওয়া হবে।"
+        ],
+        "bullets_en": [
+          "Two banned Chhatra League activists named Md Asad Sardar and Sajib Hasan died while undergoing treatment.",
+          "Kalkini police station officer-in-charge Solaiman Mahmud confirmed the deaths of the two individuals.",
+          "Locals reported the deceased were planning sabotage, and legal action will be taken in this regard."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কালকিনি উপজেলার রামনগর এলাকায় হাতবোমা তৈরির সময় বিস্ফোরণে আসাদ সরদার ও কাবিল সরদার আহত হন এবং ঢাকায় চিকিৎসাধীন অবস্থায় আসাদ মারা যান। এর আগে খাসেরহাট বন্দরের ছয়গা গ্রামে বোমা বানানোর সময় অন্য একটি বিস্ফোরণে সজীব হাসানসহ তিনজন আহত হন এবং চিকিৎসাধীন অবস্থায় সজীব মারা যান। নিহত সজীবের বিরুদ্ধে বিস্ফোরক আইনে একাধিক মামলা রয়েছে।",
+        "details_en": "Asad Sardar and Kabil Sardar were injured in a blast while making hand bombs in Kalkini's Ramnagar area, and Asad later died in Dhaka. Earlier, Sajib Hasan and two others were injured in another bomb-making blast in Khaserhat Bandar's Chhaygaon village, and Sajib died during treatment. Sajib faced multiple cases under the Explosives Act.",
+        "hook_bn": "বোমা বানানোর সময় বিস্ফোরণে নিহত দুই",
+        "kicker_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T09:02:22.749488+00:00"
       }
     }
   ]
