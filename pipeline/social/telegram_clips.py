@@ -22,7 +22,7 @@ from typing import Optional
 
 import requests
 
-from pipeline.social import reel_slot
+from pipeline.social import reel_slot, team
 from pipeline.storage.firebase_service import get_firestore_client
 
 API = "https://api.telegram.org"
@@ -109,6 +109,39 @@ def notify_editor(text: str):
         print(f"Telegram alert failed: {err}")
 
 
+def tell(chat_id, text: str, buttons: Optional[list] = None):
+    """Message a team member. Someone who blocked the bot must not stop anyone else's work."""
+    try:
+        send(chat_id, text, buttons)
+    except Exception as err:  # noqa: BLE001
+        print(f"Message to a team member failed: {err}")
+
+
+def tell_about_clip(db, clip: dict, text: str):
+    """News about a Reel, to whoever sent it and, if that was a team member, to the owner."""
+    if str(clip["chat_id"]) == team.owner_id():
+        send(clip["chat_id"], text)
+        return
+    tell(clip["chat_id"], text)
+    title = story_title(db, clip.get("story_id") or "") or ""
+    notify_editor(f"{team.name_of(db, clip['chat_id'])} এর রিল: {title}\n{text}")
+
+
+def deliver_preview(db, clip: dict, path: str, caption: str) -> str:
+    """Sends the preview to whoever may approve it; returns Telegram's id of the video.
+    A helper sees their Reel too, but the buttons go to the owner."""
+    chat, owner, buttons = clip["chat_id"], team.owner_id(), approval_buttons(clip["clip_id"])
+    if not owner or team.can_publish(team.role(db, chat)):
+        return send_video(chat, path, caption, buttons)["video"]["file_id"]
+    sender = team.name_of(db, chat)
+    file_id = send_video(owner, path, f"{sender} এর পাঠানো ছবি/ভিডিও দিয়ে তৈরি।\n{caption}", buttons)["video"]["file_id"]
+    try:
+        tg("sendVideo", chat_id=chat, video=file_id, caption=f"{caption}\n\nঅ্যাডমিন অনুমোদন দিলে পোস্ট হবে।"[:1000])
+    except Exception as err:  # noqa: BLE001 - the owner already has it
+        print(f"Preview to a team member failed: {err}")
+    return file_id
+
+
 def approval_buttons(clip_id: str) -> list:
     return [[{"text": "✅ Post now", "callback_data": f"a:{clip_id}:now"},
              {"text": "🕒 Next slot", "callback_data": f"a:{clip_id}:slot"}],
@@ -167,6 +200,7 @@ HELP_TEXT = ("ভিডিও (২০ এমবির কম) অথবা ১-�
              "লিংক না দিলে সাম্প্রতিক খবর থেকে বেছে নিতে বলব। লিংকের পাশে লেখা থাকলে সেটা সূত্র হিসেবে দেখাবে। "
              "একাধিক ছবি দিলে প্রতিটি মূল তথ্যের সঙ্গে আলাদা ছবি দেখাবে। "
              "/reels পাঠালে এখনই রিলের সম্ভাবনাময় খবরের তালিকা পাঠাব।")
+TEAM_HELP = "\n/team পাঠালে টিমের সেটিংস: কাউকে যোগ করা, কে পোস্ট করতে পারবে, কাউকে বাদ দেওয়া।"
 MAX_PHOTOS = 4   # hook + three key points
 
 
@@ -189,19 +223,25 @@ def _media(msg: dict):
 
 def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
     chat_id = msg["chat"]["id"]
-    if str(chat_id) != allowed:
-        return  # only the editor's own chat is served
     text = msg.get("caption") or msg.get("text") or ""
+    who = team.role(db, chat_id, allowed)
+    if not who:
+        return handle_invite(db, msg, text)    # strangers are ignored unless they bring an invite
     media = _media(msg)
     if not media:
         command = text.strip().lstrip("/／").lower()
         if command.startswith(("reels", "candidates", "রিল")):
             # asking for the list again starts over: forget any "I'll send media" choice
-            db.collection("admin_config").document("telegram").set({"pending_story": {}}, merge=True)
-            if not send_digest(db, chat_id):
+            set_pending(db, chat_id, None)
+            if not send_digest(db, chat_id, team.can_publish(who)):
                 send(chat_id, "এখন রিলের মতো নতুন কোনো খবর নেই।")
+        elif command.startswith(("team", "টিম")):
+            if who == team.OWNER:
+                show_team(db, chat_id)
+            else:
+                send(chat_id, "টিমের সেটিংস শুধু অ্যাডমিন বদলাতে পারেন।")
         elif command.startswith(("start", "help")):
-            send(chat_id, HELP_TEXT)
+            send(chat_id, HELP_TEXT + (TEAM_HELP if who == team.OWNER else ""))
         return
     kind, file_id, size = media
     if size > MAX_BYTES:
@@ -209,15 +249,120 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
         return
 
     # An album arrives as one message per photo/video: gather them, start once per album.
+    # Telegram numbers messages per chat, so a member's clip also carries their chat id.
+    clip_id = str(msg["message_id"]) if who == team.OWNER else f"{chat_id}-{msg['message_id']}"
     gid = msg.get("media_group_id")
     if gid and groups is not None:
-        g = groups.setdefault(gid, {"chat_id": chat_id, "clip_id": str(msg["message_id"]),
+        g = groups.setdefault(gid, {"chat_id": chat_id, "clip_id": clip_id,
                                     "items": [], "text": ""})
         g["items"].append((kind, file_id))
         if text and not g["text"]:
             g["text"] = text
         return
-    start_clip(db, chat_id, str(msg["message_id"]), [(kind, file_id)], text)
+    start_clip(db, chat_id, clip_id, [(kind, file_id)], text)
+
+
+# ---------------------------------------------------------------- the team
+def handle_invite(db, msg: dict, text: str):
+    """/start <code> from the invite link: ask the owner to confirm this person."""
+    words = text.split()
+    chat, sender = msg["chat"], msg.get("from") or {}
+    if len(words) != 2 or words[0] != "/start" or chat.get("type") != "private":
+        return
+    name = " ".join(filter(None, (sender.get("first_name"), sender.get("last_name"))))[:40] or "নাম নেই"
+    if not team.use_invite(db, words[1], chat["id"], name):
+        send(chat["id"], "এই লিংকটি আর কাজ করছে না। নতুন লিংক চেয়ে নিন।")
+        return
+    handle = f" (@{sender['username']})" if sender.get("username") else ""
+    uid = chat["id"]
+    send(team.owner_id(), f"👤 {name}{handle} টিমে যোগ দিতে চান। কী করতে পারবেন?",
+         [[{"text": "📷 শুধু ছবি দেবেন", "callback_data": f"t:photo:{uid}"}],
+          [{"text": "✅ ছবি দেবেন ও পোস্ট করবেন", "callback_data": f"t:post:{uid}"}],
+          [{"text": "✖ না", "callback_data": f"t:no:{uid}"}]])
+    send(uid, "অনুরোধ পাঠানো হয়েছে। অ্যাডমিন অনুমোদন দিলে জানাব।")
+
+
+def show_team(db, chat_id, message_id=None):
+    people = sorted(team.load(db)["people"].items(), key=lambda p: p[1].get("added_at") or "")
+    lines, buttons = ["👥 টিম", "", "অ্যাডমিন: আপনি"], []
+    for uid, p in people:
+        lines.append(f"{p['name']}: {'ছবি দেন ও পোস্ট করেন' if p.get('publish') else 'শুধু ছবি দেন'}")
+        buttons.append([{"text": f"{p['name'][:20]}: {'📷 শুধু ছবি' if p.get('publish') else '✅ পোস্ট করতে দিন'}",
+                         "callback_data": f"t:flip:{uid}"},
+                        {"text": "✖ বাদ দিন", "callback_data": f"t:del:{uid}"}])
+    if not people:
+        lines.append("এখনো আর কেউ নেই।")
+    buttons.append([{"text": "➕ নতুন কাউকে যোগ করুন", "callback_data": "t:add"}])
+    if message_id:
+        try:
+            tg("editMessageText", chat_id=chat_id, message_id=message_id, text="\n".join(lines),
+               reply_markup={"inline_keyboard": buttons})
+            return
+        except RuntimeError:
+            pass
+    send(chat_id, "\n".join(lines), buttons)
+
+
+ROLE_TEXT = {True: "আপনি এখন ছবি দিতে এবং রিল পোস্ট করতে পারবেন।",
+             False: "আপনি এখন ছবি ও ভিডিও দিতে পারবেন। অ্যাডমিন অনুমোদন দিলে রিল পোস্ট হবে।"}
+
+
+def handle_team(db, chat_id, message_id, action: str, uid: str = ""):
+    """The owner's taps on the /team settings and on join requests."""
+    if action == "add":
+        code = team.new_invite(db)
+        link = f"https://t.me/{tg('getMe')['username']}?start={code}"
+        send(chat_id, f"এই লিংকটি তাকে পাঠান। তিনি লিংক খুলে Start চাপলে আপনার অনুমোদন চাইব।\n{link}\n\n"
+                      f"লিংকটি একবার কাজ করবে, {str(team.INVITE_HOURS).translate(BN_NUM)} ঘণ্টা পর্যন্ত।")
+    elif action in ("photo", "post", "no"):
+        publish = None if action == "no" else action == "post"
+        request = team.answer_request(db, uid, publish)
+        try:
+            tg("editMessageReplyMarkup", chat_id=chat_id, message_id=message_id, reply_markup={"inline_keyboard": []})
+        except RuntimeError:
+            pass
+        if not request:
+            send(chat_id, "এই অনুরোধের উত্তর আগেই দেওয়া হয়েছে।")
+        elif publish is None:
+            send(chat_id, f"ঠিক আছে, {request['name']} যোগ হননি।")
+        else:
+            tell(uid, f"আপনি সন্দেশ এক্সপ্রেস টিমে যোগ হয়েছেন। {ROLE_TEXT[publish]}\n\n{HELP_TEXT}")
+            show_team(db, chat_id)
+    elif action == "flip":
+        person = team.switch_publish(db, uid)
+        if person:
+            tell(uid, ROLE_TEXT[person["publish"]])
+        show_team(db, chat_id, message_id)
+    elif action == "del":
+        if team.remove(db, uid):
+            set_pending(db, uid, None)
+            tell(uid, "আপনাকে টিম থেকে বাদ দেওয়া হয়েছে।")
+        show_team(db, chat_id, message_id)
+
+
+# "I'll send photos for this story", remembered separately for each person
+def pending_story(db, chat_id) -> Optional[str]:
+    state = db.collection("admin_config").document("telegram").get().to_dict() or {}
+    choice = (state.get("pending_by") or {}).get(str(chat_id)) or {}
+    return choice["id"] if choice.get("id") and (choice.get("at") or "") > _hours_ago(3) else None
+
+
+def set_pending(db, chat_id, story_id: Optional[str]):
+    choice = {"id": story_id, "at": _now()} if story_id else {}
+    db.collection("admin_config").document("telegram").set({"pending_by": {str(chat_id): choice}}, merge=True)
+
+
+def others_note(db, chat_id, story_id: str) -> str:
+    """A line saying who else is already working on this story ('' if nobody)."""
+    state = db.collection("admin_config").document("telegram").get().to_dict() or {}
+    busy = {c for c in (state.get("pending_by") or {}) if pending_story(db, c) == story_id}
+    busy |= {str(c["chat_id"]) for c in story_clips(db, story_id) if c.get("status") not in ("cancelled", "failed")}
+    names = [team.name_of(db, c) for c in sorted(busy - {str(chat_id)})]
+    return f"\n⚠️ এই খবর নিয়ে কাজ করছেন: {', '.join(names)}" if names else ""
+
+
+def story_clips(db, story_id: str) -> list:
+    return [d.to_dict() or {} for d in db.collection(COLLECTION).where("story_id", "==", story_id).stream()]
 
 
 def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Optional[str] = None):
@@ -232,17 +377,16 @@ def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Opti
     m = STORY_RE.search(text or "")
     story_id = m.group(1) if m else None
     if not story_id:
-        state_ref = db.collection("admin_config").document("telegram")
-        pending = (state_ref.get().to_dict() or {}).get("pending_story") or {}
-        if pending.get("id") and (pending.get("at") or "") > _hours_ago(3):
-            story_id = pending["id"]
-            state_ref.set({"pending_story": {}}, merge=True)
+        story_id = pending_story(db, chat_id)
+        if story_id:
+            set_pending(db, chat_id, None)
     if story_id and story_title(db, story_id):
+        note = others_note(db, chat_id, story_id)
         clip.update(story_id=story_id, status="rendering")
         db.collection(COLLECTION).document(clip_id).set(clip)
         reel_slot.cancel(db, story_id)     # the editor's Reel replaces the automatic one
         dispatch({"telegram_clip": clip_id, "dry_run": "true"})
-        send(chat_id, f"পেয়েছি ({noun})। খবর: {story_title(db, story_id)}\nরিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।")
+        send(chat_id, f"পেয়েছি ({noun})। খবর: {story_title(db, story_id)}\nরিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।{note}")
         return
 
     choices = latest_top_stories(db)
@@ -263,28 +407,39 @@ def handle_callback(db, cb: dict, allowed: str):
         tg("answerCallbackQuery", callback_query_id=cb["id"])
     except RuntimeError:
         pass
-    if str(chat_id) != allowed:
+    who = team.role(db, chat_id, allowed)
+    if not who:
         return
     parts = (cb.get("data") or "").split(":")
+    if parts[0] == "t":
+        if who == team.OWNER:
+            handle_team(db, chat_id, cb["message"]["message_id"], *parts[1:3])
+        return
+    if parts[0] in ("m", "n", "a") and not team.can_publish(who):   # also old buttons, after a change
+        send(chat_id, "আপনি ছবি দিতে পারবেন, তবে রিল বানানো, পোস্ট বা বন্ধ করা অ্যাডমিনের কাজ।")
+        return
     if parts[0] in ("m", "w") and len(parts) > 1:
         return handle_candidate(db, chat_id, parts[0], parts[1])
     if parts[0] == "n" and len(parts) > 1:
         return handle_reject(db, chat_id, cb["message"]["message_id"], parts[1])
     if parts[0] == "c":  # cancel "I'll send media" and show the candidates again
-        db.collection("admin_config").document("telegram").set({"pending_story": {}}, merge=True)
+        set_pending(db, chat_id, None)
         try:
             tg("editMessageReplyMarkup", chat_id=chat_id, message_id=cb["message"]["message_id"],
                reply_markup={"inline_keyboard": []})
         except RuntimeError:
             pass
         send(chat_id, "বাতিল করা হয়েছে।")
-        if not send_digest(db, chat_id):
+        if not send_digest(db, chat_id, team.can_publish(who)):
             send(chat_id, "এখন রিলের মতো নতুন কোনো খবর নেই।")
         return
     ref = db.collection(COLLECTION).document(parts[1]) if len(parts) > 1 else None
     clip = ref.get().to_dict() if ref and ref.get().exists else None
     if not clip:
         send(chat_id, "এই ভিডিওটি আর তালিকায় নেই।")
+        return
+    mine = str(clip["chat_id"]) == str(chat_id)
+    if not mine and not team.can_publish(who):
         return
     try:  # remove the buttons that were just used
         tg("editMessageReplyMarkup", chat_id=chat_id, message_id=cb["message"]["message_id"],
@@ -296,12 +451,18 @@ def handle_callback(db, cb: dict, allowed: str):
     if kind == "x":
         ref.set({"status": "cancelled", "updated_at": _now()}, merge=True)
         send(chat_id, "বাতিল করা হয়েছে।")
+        if not mine:
+            tell(clip["chat_id"], f"অ্যাডমিন আপনার রিলটি বাতিল করেছেন: {story_title(db, clip.get('story_id') or '') or ''}")
     elif kind == "s" and clip.get("status") == "need_story":
         story_id = clip["choices"][int(parts[2])]
         ref.set({"story_id": story_id, "status": "rendering", "updated_at": _now()}, merge=True)
         reel_slot.cancel(db, story_id)
         dispatch({"telegram_clip": clip["clip_id"], "dry_run": "true"})
         send(chat_id, f"খবর: {story_title(db, story_id)}\nরিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।")
+    elif kind == "a" and clip.get("status") == "preview_sent" and any(
+            str(c["chat_id"]) != str(clip["chat_id"]) and c.get("status") in ("approved_now", "approved_slot", "posting", "posted")
+            for c in story_clips(db, clip["story_id"])):
+        send(chat_id, "এই খবরের আরেকজনের রিল আগেই অনুমোদন পেয়েছে, তাই এটি পোস্ট হবে না।")
     elif kind == "a" and clip.get("status") == "preview_sent":
         if parts[2] == "now":
             ref.set({"status": "approved_now", "updated_at": _now()}, merge=True)
@@ -373,7 +534,7 @@ def _age_bn(published_at) -> str:
     return text.translate(BN_NUM)
 
 
-def send_digest(db, chat_id) -> bool:
+def send_digest(db, chat_id, can_publish: bool = True) -> bool:
     stories = reel_candidates(db)
     if not stories:
         return False
@@ -383,9 +544,9 @@ def send_digest(db, chat_id) -> bool:
         buzz = st["daily_buzz"]
         extra = " • কাজের খবর" if buzz.get("share_value") else ""
         lines.append(f"\n{n}. {buzz['title_bn']}{extra} ({_age_bn(st.get('published_at'))})\n{SITE}/story/{st['story_id']}/")
-        buttons.append([{"text": f"🎬 {n} রিল বানাও", "callback_data": f"m:{st['story_id']}"},
-                        {"text": f"📷 {n} ছবি/ভিডিও দেব", "callback_data": f"w:{st['story_id']}"}])
-    lines.append("\n🎬 = সাধারণ রিলের প্রিভিউ পাঠাব। 📷 = এরপর যে ছবি/ভিডিও পাঠাবেন তা এই খবরের হবে।")
+        make = [{"text": f"🎬 {n} রিল বানাও", "callback_data": f"m:{st['story_id']}"}] if can_publish else []
+        buttons.append([*make, {"text": f"📷 {n} ছবি/ভিডিও দেব", "callback_data": f"w:{st['story_id']}"}])
+    lines.append(("\n🎬 = সাধারণ রিলের প্রিভিউ পাঠাব। " if can_publish else "\n") + "📷 = এরপর যে ছবি/ভিডিও পাঠাবেন তা এই খবরের হবে।")
     send(chat_id, "\n".join(lines), buttons)
     return True
 
@@ -395,21 +556,21 @@ def handle_candidate(db, chat_id, kind: str, story_id: str):
     if not title:
         send(chat_id, "খবরটি পাওয়া যায়নি।")
         return
+    note = others_note(db, chat_id, story_id)
     if kind == "w":
-        db.collection("admin_config").document("telegram").set(
-            {"pending_story": {"id": story_id, "at": _now()}}, merge=True)
+        set_pending(db, chat_id, story_id)
         rec = reel_slot.extend(db, story_id)
         wait = f"\n{_clock_bn(rec['due_at'])} এর মধ্যে না পাঠালে আগের ছবি দিয়েই রিল পোস্ট হবে।" if rec else ""
-        send(chat_id, f"ঠিক আছে। এখন ছবি (১-৪টি) বা ভিডিও পাঠান, লিংক লাগবে না।\nখবর: {title}{wait}",
+        send(chat_id, f"ঠিক আছে। এখন ছবি (১-৪টি) বা ভিডিও পাঠান, লিংক লাগবে না।\nখবর: {title}{wait}{note}",
              [[{"text": "✖ বাতিল, তালিকায় ফিরুন", "callback_data": "c:pending"}]])
         return
-    clip_id = "a" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    clip_id = "a" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S%f")
     db.collection(COLLECTION).document(clip_id).set({
         "clip_id": clip_id, "chat_id": chat_id, "media_type": "auto", "story_id": story_id,
         "credit": "", "status": "rendering", "created_at": _now()})
     reel_slot.cancel(db, story_id)
     dispatch({"telegram_clip": clip_id, "dry_run": "true"})
-    send(chat_id, f"রিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।\nখবর: {title}")
+    send(chat_id, f"রিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।\nখবর: {title}{note}")
 
 
 def _clock_bn(when) -> str:
@@ -438,6 +599,8 @@ def handle_reject(db, chat_id, message_id, story_id: str):
         send(chat_id, "দেরি হয়ে গেছে, এই রিলটি পোস্ট হয়ে গেছে বা হচ্ছে।")
     else:
         send(chat_id, "ঠিক আছে, এই খবরের রিল হবে না।")
+        if str(chat_id) != team.owner_id():
+            notify_editor(f"{team.name_of(db, chat_id)} এই খবরের রিল বন্ধ করেছেন: {story_title(db, story_id) or ''}")
 
 
 def start_due_reel(db) -> bool:
@@ -505,11 +668,14 @@ def ask_for_photos(db, story: dict, post_at: Optional[datetime] = None) -> bool:
     else:
         why = "📷 এই খবরের রিলের জন্য কোনো ছবি পাওয়া যায়নি। ছবি ছাড়া রিল ভালো চলে না।"
         skip = "🎬 ছবি ছাড়াই রিল বানাও"
-    send(chat, f"{why}\nখবর: {title}\n{SITE}/story/{sid}/\n\n"
-               "১-৪টি ছবি পাঠান (প্রতিটি মূল তথ্যের সঙ্গে আলাদা ছবি দেখাবে)। নিচের বোতামে চাপ দিন, তারপর ছবি পাঠান।",
-         [[{"text": "📷 ছবি দেব", "callback_data": f"w:{sid}"}],
-          [{"text": skip, "callback_data": f"m:{sid}"}],
-          [{"text": "✖ এই খবর নয়", "callback_data": f"n:{sid}"}]])
+    text = (f"{why}\nখবর: {title}\n{SITE}/story/{sid}/\n\n"
+            "১-৪টি ছবি পাঠান (প্রতিটি মূল তথ্যের সঙ্গে আলাদা ছবি দেখাবে)। নিচের বোতামে চাপ দিন, তারপর ছবি পাঠান।")
+    photos = [[{"text": "📷 ছবি দেব", "callback_data": f"w:{sid}"}]]
+    decide = [[{"text": skip, "callback_data": f"m:{sid}"}],
+              [{"text": "✖ এই খবর নয়", "callback_data": f"n:{sid}"}]]
+    send(chat, text, photos + decide)
+    for uid, person in team.load(db)["people"].items():
+        tell(uid, text, photos + (decide if person.get("publish") else []))
     db.collection("admin_config").document("telegram").set({"photo_asked": {sid: _now()}}, merge=True)
     return True
 
@@ -553,7 +719,7 @@ def handle_updates(db, updates: list, allowed: str) -> int:
             print(f"Update {u['update_id']} failed: {err}")
             try:
                 chat_id = (msg or cb["message"])["chat"]["id"]
-                if str(chat_id) == allowed:
+                if team.role(db, chat_id, allowed):
                     send(chat_id, f"সমস্যা হয়েছে: {str(err)[:300]}")
             except Exception:  # noqa: BLE001
                 pass
@@ -562,7 +728,7 @@ def handle_updates(db, updates: list, allowed: str) -> int:
             start_clip(db, g["chat_id"], g["clip_id"], g["items"], g["text"], group_id=gid)
         except Exception as err:  # noqa: BLE001
             print(f"Album {gid} failed: {err}")
-            send(g["chat_id"], f"সমস্যা হয়েছে: {str(err)[:300]}")
+            tell(g["chat_id"], f"সমস্যা হয়েছে: {str(err)[:300]}")
     return offset
 
 
