@@ -33,6 +33,7 @@ from firebase_admin import firestore
 
 from pipeline.config import INTEREST_CATEGORIES
 from pipeline.storage.firebase_service import get_firestore_client
+from pipeline.social import reel_opening
 from pipeline.social.hashtags import build_hashtags
 
 GRAPH = "https://graph.facebook.com/v23.0"
@@ -59,10 +60,6 @@ def _parse_time(value) -> Optional[datetime]:
         return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
     except ValueError:
         return None
-
-
-def _minutes_ago(m: float) -> str:
-    return (datetime.now(timezone.utc) - timedelta(minutes=m)).isoformat()
 
 
 def bn_date(dt: datetime) -> str:
@@ -147,7 +144,8 @@ def focus_tags(tags: List[str]) -> set:
     return {t.lower() for t in tags if t.lower() not in shared}
 
 
-def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos: bool = False) -> Optional[dict]:
+def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos: bool = False,
+               voiced: bool = True) -> Optional[dict]:
     if story_id:
         snap = db.collection("daily_buzz").document(story_id).get()
         if not snap.exists:
@@ -160,6 +158,8 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
     for d in db.collection("social_posts").select(["story_id"]).stream():
         posted.add(d.id)
         posted.add((d.to_dict() or {}).get("story_id"))
+    from pipeline.social.telegram_clips import rejected_stories
+    posted |= rejected_stories(db)             # the editor said no to these
     cutoff = datetime.now(timezone.utc) - timedelta(hours=LOOKBACK_HOURS)
     docs = (
         db.collection("daily_buzz")
@@ -226,29 +226,33 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
             return next((s for s in pool if photo_usable(reel_image(s))), None)
         # Ask the editor on Telegram for more photos before an automatic Reel goes out,
         # even when the story has a publisher photo: a different photo behind each key
-        # point holds viewers longer. Once asked, the slot waits AUTO_WAIT_MIN minutes;
-        # if the editor sent nothing, a story with a publisher photo posts as it is.
-        # A story with no usable photo never posts on its own; it waits for the editor.
-        from pipeline.social.telegram_clips import (AUTO_WAIT_MIN, ask_for_photos,
-                                                    clip_in_progress, photo_asked_at)
-        asked_now = False
+        # point holds viewers longer. The story is held (reel_slot.py) and the Telegram job
+        # posts it WAIT_MIN minutes later if the editor sends nothing. A story with no usable
+        # photo never posts on its own: the editor is asked once, and the next best takes the slot.
+        from pipeline.social import reel_slot
+        from pipeline.social import telegram_clips as tgc
+
+        def ask(s, post_at=None) -> bool:
+            try:
+                return tgc.ask_for_photos(db, s, post_at)
+            except RuntimeError as err:        # Telegram is down: the slot carries on without it
+                print(f"Could not ask the editor for photos: {err}")
+                return False
+        asked_without_photo = False
         for s in pool:
-            if clip_in_progress(db, s["story_id"]):
+            if tgc.clip_in_progress(db, s["story_id"]):
                 continue                       # the editor's own Reel for it is on its way
-            has_photo = photo_usable(reel_image(s))
-            asked = photo_asked_at(db, s["story_id"])
-            if asked:
-                if has_photo and asked <= _minutes_ago(AUTO_WAIT_MIN):
-                    return s                   # waited long enough: post with the publisher photo
-                if asked > _minutes_ago(AUTO_WAIT_MIN):
-                    asked_now = True           # one open request at a time: no new asks yet
-                continue                       # still waiting for the editor's photos
-            if not asked_now and ask_for_photos(db, s, has_photo):
-                asked_now = True
-                print(f"Asked the editor on Telegram for photos: {s['daily_buzz']['title_bn']}")
-            if has_photo and not asked_now:
-                return s                       # Telegram not set up: post as before
-        print("Waiting for the editor's photos (or no story has a usable photo); skipping this Reel slot.")
+            if not photo_usable(reel_image(s)):
+                if not asked_without_photo and not tgc.photo_asked_at(db, s["story_id"]):
+                    asked_without_photo = ask(s)
+                continue
+            if not tgc.telegram_ready():
+                return s                       # nobody to ask: post right away
+            rec = reel_slot.hold(db, s, voiced)
+            ask(s, datetime.fromisoformat(rec["due_at"]))
+            print(f"Holding for the editor's photos until {rec['due_at']}: {rec['title']}")
+            return None
+        print("No story with a usable photo for this Reel slot.")
         return None
     pool.sort(key=photo_score, reverse=True)
     return pool[0]
@@ -511,6 +515,12 @@ def _whoosh(path: str):
         "volume=0.55,aresample=48000,aformat=channel_layouts=stereo", path)
 
 
+def _soft_hit(path: str):
+    """A short low thump for the opening's cuts, made here (no licence needed)."""
+    _ff("-f", "lavfi", "-i", "aevalsrc='0.22*sin(2*PI*70*t)*exp(-16*t)+0.06*sin(2*PI*190*t)*exp(-40*t)':d=0.35:s=48000",
+        "-af", "afade=t=out:st=0.25:d=0.1,aformat=channel_layouts=stereo", path)
+
+
 def _page_turn(path: str) -> bool:
     if not os.path.exists(PAGE_SFX):
         return False
@@ -556,8 +566,9 @@ def _mix(voices: list, sfx: list, bed: str, total: float, out: str):
     _ff(*inputs, "-filter_complex", ";".join(chains), "-map", "[m]", "-ac", "2", "-ar", "48000", out)
 
 
-def build_voiceover(story: dict, workdir: str, use_voice: bool = True):
-    """Builds the whole soundtrack. Returns (audio_wav, segments, total_duration)."""
+def build_voiceover(story: dict, workdir: str, use_voice: bool = True, opening: Optional[dict] = None):
+    """Builds the whole soundtrack. Returns (audio_wav, segments, total_duration).
+    opening: a quick-cut plan (reel_opening.py); its cuts are fitted to the hook's length here."""
     parts = _script_parts(story)              # hook, key point
     texts = [t for _, _, t in parts]
     raw = os.path.join(workdir, "voice_raw.wav")
@@ -597,6 +608,13 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True):
         if index is not None:
             seg["index"] = index
         segments.append(seg)
+        if n == 0 and opening:
+            reel_opening.fit_to_hook(opening, clock)
+            times = reel_opening.hit_times(opening)
+            if times:
+                hit = os.path.join(workdir, "hit.wav")
+                _soft_hit(hit)
+                sfx += [(hit, at) for at in times]
 
     sfx.append((whoosh, max(0.0, clock - 0.15)))
     segments.append({"kind": "outro", "start": round(clock, 3), "end": round(clock + OUTRO_LEN, 3)})
@@ -612,8 +630,10 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True):
 
 # ---------------------------------------------------------------- video
 def render_video(story: dict, segments: list, duration: float, base_url: str, workdir: str,
-                 image_urls: Optional[list] = None, source_line: Optional[str] = None) -> str:
-    """image_urls: editor photos (a different one behind each beat) instead of the publisher photo."""
+                 image_urls: Optional[list] = None, source_line: Optional[str] = None,
+                 photo: Optional[str] = None, opening: Optional[dict] = None) -> str:
+    """image_urls: editor photos (a different one behind each beat) instead of the publisher photo.
+    photo: a larger copy of the publisher photo. opening: a quick-cut plan, or None for the old opening."""
     from playwright.sync_api import sync_playwright
 
     buzz = story["daily_buzz"]
@@ -625,8 +645,9 @@ def render_video(story: dict, segments: list, duration: float, base_url: str, wo
         "category": INTEREST_CATEGORIES.get(story.get("primary_category") or "", {}).get("bn", "খবর"),
         "dateLine": bn_date(_parse_time(story.get("published_at")) or datetime.now(timezone.utc)),
         "kicker": (story.get("daily_buzz") or {}).get("kicker_bn") or "",
-        "imageUrl": None if image_urls else reel_image(story),
+        "imageUrl": None if image_urls else (photo or reel_image(story)),
         "imageUrls": image_urls or [],
+        "opening": opening,
         "segments": segments,
         "duration": duration,
     }
@@ -772,6 +793,52 @@ def upload_photo(png_path: str, caption: str) -> dict:
     return r.json()   # {"id": photo_id, "post_id": page-post id}
 
 
+def slot_plan(db, min_gap: int, now: Optional[datetime] = None) -> tuple:
+    """What an automatic Reel slot should do now: ("skip", why), ("clip", the editor's approved
+    clip), ("held", a held story that never got posted) or ("pick", None). The gap to the
+    last Reel is measured to when this one would go out, not to the start of the slot."""
+    from pipeline.social import reel_slot
+    from pipeline.social.telegram_clips import next_slot_clip, telegram_ready
+    now = now or datetime.now(timezone.utc)
+    clip = next_slot_clip(db)
+    reel_slot.expire(db, now)
+    held = None if clip else reel_slot.get(db)
+    if held and not reel_slot.is_open(held):
+        held = None
+    if held and held["status"] == "waiting" and not reel_slot.is_ready(held, now):
+        return "skip", f"already holding a story until {held['due_at']}"
+    waits = not clip and not held and telegram_ready()
+    planned = now + timedelta(minutes=reel_slot.WAIT_MIN if waits else 0)
+    last = recent_posts(db, 1, "facebook_reel")
+    last_at = _parse_time(last[0].get("posted_at")) if last else None
+    if last_at and planned - last_at < timedelta(minutes=min_gap):
+        return "skip", f"last Reel posted at {last_at.isoformat()} (minimum gap {min_gap} min)"
+    if clip:
+        return "clip", clip
+    if held:
+        held = reel_slot.claim(db, now, takeover=True)
+        return ("held", held) if held else ("skip", "the held story was just taken or cancelled")
+    return "pick", None
+
+
+def held_problem(db, story: dict) -> Optional[str]:
+    """Why a held story must not be posted after all, or None if it still may."""
+    from pipeline.social import reel_slot
+    from pipeline.social.telegram_clips import clip_in_progress
+    sid = story["story_id"]
+    rec = reel_slot.get(db)
+    if rec.get("story_id") != sid or rec.get("status") != "claimed":
+        return f"the held story is now {rec.get('status') if rec.get('story_id') == sid else 'a different one'}"
+    posts = db.collection("social_posts")
+    if posts.document(sid).get().exists or any(True for _ in posts.where("story_id", "==", sid).stream()):
+        return "already posted"
+    if clip_in_progress(db, sid):
+        return "the editor is making this Reel"
+    if not photo_usable(reel_image(story)):
+        return "its photo no longer loads"
+    return None
+
+
 def main():
     if sys.stdout:
         sys.stdout.reconfigure(encoding="utf-8")
@@ -782,6 +849,8 @@ def main():
     parser.add_argument("--out", default="reel.mp4", help="where to keep the rendered video")
     parser.add_argument("--min-gap-minutes", type=int, default=0,
                         help="skip if the last post of this format went out less than this many minutes ago")
+    parser.add_argument("--held", action="store_true",
+                        help="--story-id is the story held for this slot: check it may still be posted")
     parser.add_argument("--no-voice", action="store_true",
                         help="music-only Reel: on-screen text, no voiceover (saves the Gemini voice limit)")
     parser.add_argument("--format", choices=["reel", "photo"], default="reel",
@@ -804,23 +873,38 @@ def main():
         return telegram_post(db, args.telegram_post)
     if args.retry_instagram:
         return retry_instagram(db, args.retry_instagram)
-    if args.min_gap_minutes and not args.story_id:
+    slot = args.min_gap_minutes and not args.story_id
+    if slot and args.format == "reel" and not args.dry_run:
+        action, info = slot_plan(db, args.min_gap_minutes)
+        if action == "skip":
+            print(f"Skipping this slot: {info}.")
+            return
+        if action == "clip":
+            print(f"Posting the editor's approved video clip {info['clip_id']} in this slot.")
+            return telegram_post(db, info["clip_id"])
+        if action == "held":
+            args.story_id, args.held, args.no_voice = info["story_id"], True, not info.get("voiced", True)
+    elif slot:
         last = recent_posts(db, 1, platform)
         last_at = _parse_time(last[0].get("posted_at")) if last else None
         if last_at and datetime.now(timezone.utc) - last_at < timedelta(minutes=args.min_gap_minutes):
             print(f"Last {args.format} posted at {last_at.isoformat()}; skipping this slot (minimum gap {args.min_gap_minutes} min).")
             return
-    if args.min_gap_minutes and not args.story_id and not args.dry_run and args.format == "reel":
-        from pipeline.social.telegram_clips import next_slot_clip
-        clip = next_slot_clip(db)
-        if clip:
-            print(f"Posting the editor's approved video clip {clip['clip_id']} in this slot.")
-            return telegram_post(db, clip["clip_id"])
-    story = pick_story(db, args.story_id, args.format, ask_photos=not args.dry_run)
+    story = pick_story(db, args.story_id, args.format, ask_photos=not args.dry_run, voiced=not args.no_voice)
     if not story:
         print(f"No eligible story this slot (fact-checked, importance >= {MIN_IMPORTANCE}, appeal >= {MIN_APPEAL}, last {LOOKBACK_HOURS} hours, not yet posted).")
         return
     print(f"Story: {story['daily_buzz']['title_bn']} (importance {story.get('importance_score')}, appeal {story.get('social_appeal')}, reel score {reel_score(story):.2f})")
+
+    from pipeline.social import reel_slot
+    held = args.held and not args.dry_run
+    if held:
+        problem = held_problem(db, story)
+        if problem:
+            print(f"Not posting the held story: {problem}.")
+            if "photo" in problem:
+                reel_slot.finish(db, story["story_id"], "failed", problem)
+            return
 
     if args.format == "photo":
         out = os.path.splitext(args.out)[0] + ".png"
@@ -856,9 +940,11 @@ def main():
         return
 
     with tempfile.TemporaryDirectory() as workdir:
-        voice, segments, duration = build_voiceover(story, workdir, use_voice=not args.no_voice)
+        opening = reel_opening.prepare(db, story, voiced=not args.no_voice, photo_url=reel_image(story))
+        voice, segments, duration = build_voiceover(story, workdir, use_voice=not args.no_voice, opening=opening["plan"])
         print(f"Soundtrack: {duration:.1f}s, {len(segments)} segments")
-        video = render_video(story, segments, duration, args.base_url, workdir)
+        video = render_video(story, segments, duration, args.base_url, workdir,
+                             photo=opening["photo"], opening=opening["plan"])
         mux(video, voice, duration, args.out)
     print(f"Rendered {args.out} ({os.path.getsize(args.out) // 1024} KB)")
 
@@ -868,9 +954,17 @@ def main():
               + "\n--- instagram caption ---\n" + instagram_caption(story))
         return
 
+    # The editor may have sent photos or said no while this was rendering.
+    if held:
+        problem = held_problem(db, story)
+        if problem or not reel_slot.start_posting(db, story["story_id"]):
+            print(f"Not posting the held story: {problem or 'taken by another job or cancelled'}.")
+            return
     try:
         video_id = upload_reel(args.out, caption)
     except requests.HTTPError as err:
+        if held:
+            reel_slot.finish(db, story["story_id"], "failed", "Facebook upload failed")
         print(f"Facebook upload failed: {_graph_error_text(err.response)}")
         from pipeline.social.telegram_clips import notify_editor
         notify_editor(f"⚠️ রিল পোস্ট হয়নি: {story['daily_buzz']['title_bn']}\n{_graph_error_text(err.response)[:300]}")
@@ -892,9 +986,12 @@ def main():
         "reel_score": round(reel_score(story), 2),
         "duration_s": duration,
         "voiced": not args.no_voice,
+        **opening["record"],
         "hashtags": build_hashtags(story),
         "story_published_at": story.get("published_at"),
     })
+    if held:
+        reel_slot.finish(db, story["story_id"], "posted")
     if comment_id:
         print(f"Link comment added: {comment_id}")
 
@@ -1127,18 +1224,23 @@ def render_footage_reel(story: dict, clip_path: str, credit: str, base_url: str,
     return total
 
 
-def render_photo_reel(story: dict, file_ids: list, credit: str, base_url: str, workdir: str, out_path: str) -> float:
-    """Reel from the editor's photos: the usual design, one photo behind each beat."""
+def render_photo_reel(db, story: dict, file_ids: list, credit: str, base_url: str, workdir: str,
+                      out_path: str) -> tuple:
+    """Reel from the editor's photos: the usual design, one photo behind each beat.
+    Returns (seconds, what to record about the opening)."""
     from pipeline.social import telegram_clips as tgc
-    urls = []
+    urls, raw = [], []
     for n, fid in enumerate(file_ids):
         path = tgc.download_file(fid, os.path.join(workdir, f"photo{n}.jpg"))
         with open(path, "rb") as f:
-            urls.append("data:image/jpeg;base64," + base64.b64encode(f.read()).decode())
-    audio, segments, total = build_voiceover(story, workdir)
-    video = render_video(story, segments, total, base_url, workdir, image_urls=urls, source_line=f"ছবি: {credit}")
+            raw.append(f.read())
+            urls.append("data:image/jpeg;base64," + base64.b64encode(raw[-1]).decode())
+    opening = reel_opening.prepare(db, story, voiced=True, editor_photos=raw)
+    audio, segments, total = build_voiceover(story, workdir, opening=opening["plan"])
+    video = render_video(story, segments, total, base_url, workdir, image_urls=urls, source_line=f"ছবি: {credit}",
+                         opening=opening["plan"])
     mux(video, audio, total, out_path)
-    return total
+    return total, opening["record"]
 
 
 def _studio_status(db, clip: dict, status: str, **extra):
@@ -1159,6 +1261,8 @@ def apply_studio_edits(story: dict, clip: dict) -> dict:
     st = copy.deepcopy(story)
     buzz = st.setdefault("daily_buzz", {})
     if (edits.get("hook") or "").strip():
+        if edits["hook"].strip() != (buzz.get("hook_bn") or "").strip():
+            buzz["beats_bn"] = None          # the short words belonged to the old hook
         buzz["hook_bn"] = edits["hook"].strip()
     if "kicker" in edits:
         buzz["kicker_bn"] = (edits.get("kicker") or "").strip() or None
@@ -1186,6 +1290,7 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
     from pipeline.social import telegram_clips as tgc
     ref, clip, story = _clip_and_story(db, clip_id)
     try:
+        opening = {}
         with tempfile.TemporaryDirectory() as workdir:
             credit = clip.get("credit") or "সংগৃহীত"
             if clip.get("media_type") == "studio_photo":
@@ -1198,7 +1303,7 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
                 audio, segments, total = build_voiceover(story, workdir, use_voice=clip.get("voice", True))
                 mux(render_video(story, segments, total, base_url, workdir), audio, total, out_path)
             elif clip.get("media_type") == "photo":
-                total = render_photo_reel(story, clip.get("file_ids") or [clip["file_id"]], credit,
+                total, opening = render_photo_reel(db, story, clip.get("file_ids") or [clip["file_id"]], credit,
                                           base_url, workdir, out_path)
             else:
                 src = tgc.download_file(clip["file_id"], os.path.join(workdir, "clip_src"))
@@ -1209,7 +1314,7 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
                               + (f"\nসূত্র দেখাবে: {clip.get('credit')}" if clip.get("credit") else ""),
                               tgc.approval_buttons(clip_id))
         ref.set({"status": "preview_sent", "preview_file_id": sent["video"]["file_id"],
-                 "duration_s": total, "updated_at": datetime.now(timezone.utc).isoformat()}, merge=True)
+                 "duration_s": total, "opening": opening, "updated_at": datetime.now(timezone.utc).isoformat()}, merge=True)
         _studio_status(db, clip, "rendered")
         # Studio "Publish" requests were already previewed in the Studio: post without a tap.
         if clip.get("auto_approve") == "now":
@@ -1255,6 +1360,7 @@ def telegram_post(db, clip_id: str):
         "category": story.get("primary_category"), "region": story.get("region"),
         "importance_score": story.get("importance_score"), "social_appeal": story.get("social_appeal"),
         "duration_s": clip.get("duration_s"), "voiced": clip.get("voice", True), "hashtags": build_hashtags(story),
+        **(clip.get("opening") or {}),
         "story_published_at": story.get("published_at"),
     }
     note = f"ফেসবুকে পোস্ট হয়েছে: https://www.facebook.com/reel/{video_id}" if video_id else "ফেসবুকে দেওয়া হয়নি (স্টুডিওতে বাছাই করা হয়নি)।"

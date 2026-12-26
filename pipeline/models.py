@@ -73,6 +73,7 @@ class DailyBuzzItem(BaseModel):
     # Social: spoken opening line for Reels and an optional question for readers
     hook_bn: Optional[str] = None
     kicker_bn: Optional[str] = None     # 1-3 word label above the Reel hook
+    beats_bn: Optional[List[str]] = None  # the hook as three flashes of 1-3 words (Reel opening)
     share_value: bool = False           # useful enough to forward (dates, prices, closures)
     question_bn: Optional[str] = None
 

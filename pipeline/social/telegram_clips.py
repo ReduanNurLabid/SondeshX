@@ -22,6 +22,7 @@ from typing import Optional
 
 import requests
 
+from pipeline.social import reel_slot
 from pipeline.storage.firebase_service import get_firestore_client
 
 API = "https://api.telegram.org"
@@ -91,6 +92,10 @@ def send_video(chat_id, path: str, caption: str, buttons: Optional[list] = None)
         params["reply_markup"] = json.dumps({"inline_keyboard": buttons})
     with open(path, "rb") as f:
         return tg("sendVideo", files={"video": ("reel.mp4", f, "video/mp4")}, **params)
+
+
+def telegram_ready() -> bool:
+    return bool(os.getenv("TELEGRAM_CHAT_ID", "").strip() and os.getenv("TELEGRAM_BOT_TOKEN"))
 
 
 def notify_editor(text: str):
@@ -235,6 +240,7 @@ def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Opti
     if story_id and story_title(db, story_id):
         clip.update(story_id=story_id, status="rendering")
         db.collection(COLLECTION).document(clip_id).set(clip)
+        reel_slot.cancel(db, story_id)     # the editor's Reel replaces the automatic one
         dispatch({"telegram_clip": clip_id, "dry_run": "true"})
         send(chat_id, f"পেয়েছি ({noun})। খবর: {story_title(db, story_id)}\nরিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।")
         return
@@ -262,6 +268,8 @@ def handle_callback(db, cb: dict, allowed: str):
     parts = (cb.get("data") or "").split(":")
     if parts[0] in ("m", "w") and len(parts) > 1:
         return handle_candidate(db, chat_id, parts[0], parts[1])
+    if parts[0] == "n" and len(parts) > 1:
+        return handle_reject(db, chat_id, cb["message"]["message_id"], parts[1])
     if parts[0] == "c":  # cancel "I'll send media" and show the candidates again
         db.collection("admin_config").document("telegram").set({"pending_story": {}}, merge=True)
         try:
@@ -291,6 +299,7 @@ def handle_callback(db, cb: dict, allowed: str):
     elif kind == "s" and clip.get("status") == "need_story":
         story_id = clip["choices"][int(parts[2])]
         ref.set({"story_id": story_id, "status": "rendering", "updated_at": _now()}, merge=True)
+        reel_slot.cancel(db, story_id)
         dispatch({"telegram_clip": clip["clip_id"], "dry_run": "true"})
         send(chat_id, f"খবর: {story_title(db, story_id)}\nরিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।")
     elif kind == "a" and clip.get("status") == "preview_sent":
@@ -333,6 +342,7 @@ def reel_candidates(db, n: int = DIGEST_SIZE) -> list:
     for d in db.collection("social_posts").select(["story_id"]).stream():
         posted.add(d.id)
         posted.add((d.to_dict() or {}).get("story_id"))
+    posted |= rejected_stories(db)
     since = _hours_ago(CANDIDATE_HOURS)
     stories = []
     for d in (db.collection("daily_buzz").order_by("published_at", direction=firestore.Query.DESCENDING)
@@ -388,18 +398,79 @@ def handle_candidate(db, chat_id, kind: str, story_id: str):
     if kind == "w":
         db.collection("admin_config").document("telegram").set(
             {"pending_story": {"id": story_id, "at": _now()}}, merge=True)
-        send(chat_id, f"ঠিক আছে। এখন ছবি (১-৪টি) বা ভিডিও পাঠান, লিংক লাগবে না।\nখবর: {title}",
+        rec = reel_slot.extend(db, story_id)
+        wait = f"\n{_clock_bn(rec['due_at'])} এর মধ্যে না পাঠালে আগের ছবি দিয়েই রিল পোস্ট হবে।" if rec else ""
+        send(chat_id, f"ঠিক আছে। এখন ছবি (১-৪টি) বা ভিডিও পাঠান, লিংক লাগবে না।\nখবর: {title}{wait}",
              [[{"text": "✖ বাতিল, তালিকায় ফিরুন", "callback_data": "c:pending"}]])
         return
     clip_id = "a" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
     db.collection(COLLECTION).document(clip_id).set({
         "clip_id": clip_id, "chat_id": chat_id, "media_type": "auto", "story_id": story_id,
         "credit": "", "status": "rendering", "created_at": _now()})
+    reel_slot.cancel(db, story_id)
     dispatch({"telegram_clip": clip_id, "dry_run": "true"})
     send(chat_id, f"রিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।\nখবর: {title}")
 
 
-AUTO_WAIT_MIN = 20    # after asking, the automatic Reel waits this long for the editor's photos
+def _clock_bn(when) -> str:
+    """A time as the editor reads it: Bangladesh time, 12-hour, Bangla digits."""
+    from datetime import timedelta
+    t = (when if isinstance(when, datetime) else datetime.fromisoformat(when)).astimezone(timezone.utc) + timedelta(hours=6)
+    part = ("রাত" if t.hour < 4 else "ভোর" if t.hour < 6 else "সকাল" if t.hour < 12 else "দুপুর" if t.hour < 15
+            else "বিকেল" if t.hour < 18 else "সন্ধ্যা" if t.hour < 20 else "রাত")
+    return f"{part} {t.hour % 12 or 12}:{t.minute:02d}".translate(BN_NUM)
+
+
+def rejected_stories(db) -> set:
+    """Stories the editor said no to; they are never picked or suggested again."""
+    return set((db.collection("admin_config").document("telegram").get().to_dict() or {}).get("rejected") or {})
+
+
+def handle_reject(db, chat_id, message_id, story_id: str):
+    db.collection("admin_config").document("telegram").set({"rejected": {story_id: _now()}}, merge=True)
+    stopped = reel_slot.cancel(db, story_id)
+    rec = reel_slot.get(db)
+    try:
+        tg("editMessageReplyMarkup", chat_id=chat_id, message_id=message_id, reply_markup={"inline_keyboard": []})
+    except RuntimeError:
+        pass
+    if not stopped and rec.get("story_id") == story_id and rec.get("status") in ("posting", "posted"):
+        send(chat_id, "দেরি হয়ে গেছে, এই রিলটি পোস্ট হয়ে গেছে বা হচ্ছে।")
+    else:
+        send(chat_id, "ঠিক আছে, এই খবরের রিল হবে না।")
+
+
+def start_due_reel(db) -> bool:
+    """Starts the Reel job for the held story once its waiting time is over. Runs after the
+    editor's new messages were handled, so photos sent in time always win."""
+    from datetime import timedelta
+    from pipeline.social.post_reel import _parse_time, recent_posts
+    now = datetime.now(timezone.utc)
+    rec = reel_slot.get(db)
+    if reel_slot.is_expired(rec, now):
+        if reel_slot.expire(db, now):
+            notify_editor(f"⚠️ রিল সময়মতো পোস্ট করা যায়নি, বাদ দেওয়া হয়েছে: {rec['title']}")
+        return False
+    if not reel_slot.is_ready(rec, now):
+        return False
+    sid = rec["story_id"]
+    if clip_in_progress(db, sid):
+        reel_slot.cancel(db, sid)
+        return False
+    last = recent_posts(db, 1, "facebook_reel")
+    last_at = _parse_time(last[0].get("posted_at")) if last else None
+    if last_at and now - last_at < timedelta(minutes=reel_slot.GAP_MIN):
+        return False                           # another Reel just went out: a little later
+    if not reel_slot.claim(db, now):
+        return False
+    try:
+        dispatch({"story_id": sid, "auto": "true", "dry_run": "false", "format": "reel",
+                  "voice": "true" if rec.get("voiced", True) else "false"})
+    except Exception:
+        reel_slot.release(db, sid)             # the next run tries again
+        raise
+    print(f"Started the held Reel: {rec['title']}")
+    return True
 
 
 def photo_asked_at(db, story_id: str) -> str:
@@ -417,18 +488,19 @@ def clip_in_progress(db, story_id: str) -> bool:
     return False
 
 
-def ask_for_photos(db, story: dict, has_photo: bool = False) -> bool:
+def ask_for_photos(db, story: dict, post_at: Optional[datetime] = None) -> bool:
     """Ask the editor on Telegram for photos of the story the next automatic Reel would use:
     more photos (a different one behind each key point) hold viewers longer. Returns True
-    if a request went out (False: no Telegram set up)."""
-    chat = os.getenv("TELEGRAM_CHAT_ID", "").strip()
-    if not chat or not os.getenv("TELEGRAM_BOT_TOKEN"):
+    if a request went out (False: no Telegram set up). post_at: when the Reel is due to go
+    out with the photo it has; None for a story with no usable photo, which never posts alone."""
+    if not telegram_ready():
         return False
+    chat = os.environ["TELEGRAM_CHAT_ID"].strip()
     sid = story["story_id"]
     title = story["daily_buzz"]["title_bn"]
-    if has_photo:
+    if post_at:
         why = (f"📷 পরের রিলের জন্য এই খবরটি বাছা হয়েছে। এর একটি ছবি আছে, তবে আরও ছবি দিলে রিল ভালো চলে।\n"
-               f"ছবি না পাঠালে {AUTO_WAIT_MIN} মিনিট পর এই ছবি দিয়েই রিল পোস্ট হবে।")
+               f"{_clock_bn(post_at)} এর মধ্যে ছবি না পাঠালে এই ছবি দিয়েই রিল পোস্ট হবে (আরও কয়েক মিনিট লাগতে পারে)।")
         skip = "🎬 এই ছবি দিয়েই রিল বানাও"
     else:
         why = "📷 এই খবরের রিলের জন্য কোনো ছবি পাওয়া যায়নি। ছবি ছাড়া রিল ভালো চলে না।"
@@ -436,7 +508,8 @@ def ask_for_photos(db, story: dict, has_photo: bool = False) -> bool:
     send(chat, f"{why}\nখবর: {title}\n{SITE}/story/{sid}/\n\n"
                "১-৪টি ছবি পাঠান (প্রতিটি মূল তথ্যের সঙ্গে আলাদা ছবি দেখাবে)। নিচের বোতামে চাপ দিন, তারপর ছবি পাঠান।",
          [[{"text": "📷 ছবি দেব", "callback_data": f"w:{sid}"}],
-          [{"text": skip, "callback_data": f"m:{sid}"}]])
+          [{"text": skip, "callback_data": f"m:{sid}"}],
+          [{"text": "✖ এই খবর নয়", "callback_data": f"n:{sid}"}]])
     db.collection("admin_config").document("telegram").set({"photo_asked": {sid: _now()}}, merge=True)
     return True
 
@@ -514,6 +587,7 @@ def handle_studio_requests(db, allowed: str) -> int:
             "platforms": req.get("platforms") or ["facebook", "instagram"],
             "status": "rendering", "created_at": _now()})
         d.reference.set({"status": "rendering", "clip_id": clip_id, "updated_at": _now()}, merge=True)
+        reel_slot.cancel(db, req["story_id"])
         dispatch({"telegram_clip": clip_id, "dry_run": "true"})
         if allowed:
             when = "এখনই" if req.get("mode", "now") == "now" else "পরের স্লটে"
@@ -554,6 +628,10 @@ def poll():
                 awake_until = time.time() + AWAKE_SECONDS
         except Exception as err:  # noqa: BLE001
             print(f"Studio requests failed: {err}")
+        try:
+            start_due_reel(db)
+        except Exception as err:  # noqa: BLE001
+            print(f"Starting the held Reel failed: {err}")
         if time.time() >= awake_until or time.time() - started > RUN_LIMIT:
             break
     state_ref.set({"offset": offset, "checked_at": _now()}, merge=True)

@@ -43,6 +43,10 @@ on:
         type: choice
         options: [reel, photo]
         default: reel
+      opening:
+        description: 'Reel opening for this run: classic, test or quick (empty = the REEL_OPENING variable)'
+        required: false
+        default: ''
       voice:
         description: 'Reel with Gemini voiceover (off = music only)'
         type: boolean
@@ -85,7 +89,7 @@ jobs:
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt playwright edge-tts
+          pip install -r requirements.txt playwright edge-tts opencv-python-headless==5.0.0.93   # opencv: finds the close-ups
           python -m playwright install --with-deps chromium
           sudo apt-get install -y --no-install-recommends ffmpeg fonts-beng
           cd web && pnpm install --frozen-lockfile
@@ -126,6 +130,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           IG_POSTING: ${{ vars.IG_POSTING || 'on' }}   # set the repo variable to "off" to stop Instagram posts
+          REEL_OPENING: ${{ inputs.opening || vars.REEL_OPENING || 'classic' }}   # classic, test (old and new share the Reels) or quick
           PYTHONPATH: .
         run: |
           ARGS="--base-url http://localhost:4173 --out reel.mp4 --format ${{ inputs.format || 'reel' }}"
@@ -143,6 +148,8 @@ jobs:
           fi
           if [ -z "${{ inputs.story_id }}" ] && { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.auto }}" = "true" ]; }; then
             ARGS="$ARGS --min-gap-minutes 45"
+          elif [ -n "${{ inputs.story_id }}" ] && [ "${{ inputs.auto }}" = "true" ]; then
+            ARGS="$ARGS --held"   # the story held for a slot, started by the Telegram job
           fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             ARGS="$ARGS --dry-run"

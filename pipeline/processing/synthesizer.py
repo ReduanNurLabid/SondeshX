@@ -15,6 +15,7 @@ from pipeline.config import INTEREST_CATEGORIES
 from pipeline.processing.llm import generate_json, gemini_api_keys
 from pipeline.processing.prompts import build_story_prompt
 from pipeline.processing.fact_check import build_source_text
+from pipeline.social.reel_opening import usable_beats
 
 # Load seed PYQs
 PYQS_FILE = os.path.join(os.path.dirname(__file__), "..", "..", "data", "pyqs.json")
@@ -354,6 +355,7 @@ def synthesize_story_with_ai(
                 details_en=details_en,
                 hook_bn=clean_editorial_text(data.get("hook_bn")) or None,
                 kicker_bn=clean_editorial_text(data.get("kicker_bn")) or None,
+                beats_bn=usable_beats([clean_editorial_text(b) for b in data.get("beats_bn") or [] if isinstance(b, str)]),
                 share_value=data.get("share_value") is True,
                 question_bn=clean_editorial_text(data.get("question_bn")) or None,
             )
