@@ -1,243 +1,418 @@
 {
-  "updated_at": "2026-12-26T18:00:48.317886",
-  "total_stories": 3,
+  "updated_at": "2026-12-26T19:01:09.899382",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "fd48bab4-682a-5621-abd4-3302b45fcdb4",
-      "primary_category": "economy_business",
+      "story_id": "cd18815f-ae6b-520f-8004-387cb15e0951",
+      "primary_category": "governance_law",
       "interest_categories": [
+        "governance_law",
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#SheikhHasina",
+        "#BangladeshIndia",
+        "#Extradition"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1751358017137-e4f8ab57c319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8aGFzaW5hJTIwd2lsbCUyMGJyb3VnaHQlMjBiYWNrJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk4MzExNzAxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-26T18:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.0317,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/extradition-or-no-entry-hasina-4370556",
+          "title": "Extradition or no entry for Hasina",
+          "snippet": "Extradition or no entry for Hasina"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/k1ky3s51xf",
+          "title": "সুবিচারের জন্যই শেখ হাসিনাকে ফিরিয়ে আনতে হবে: জামায়াত নেতা জুবায়ের",
+          "snippet": "সুবিচারের জন্যই শেখ হাসিনাকে ফিরিয়ে আনতে হবে: জামায়াত নেতা জুবায়ের"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/hasina-not-travelling-to-kolkata-today-indian-media",
+          "title": "Hasina not travelling to Kolkata today: Indian media",
+          "snippet": "Hasina not travelling to Kolkata today: Indian media"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শেখ হাসিনাকে কেবল প্রত্যর্পণের মাধ্যমেই ফিরিয়ে নেওয়া হবে",
+        "title_en": "Hasina will be brought back only through extradition",
+        "summary_bn": "ঢাকা দিল্লিকে জানিয়েছে যে বাংলাদেশ ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনাকে অন্য কোনো উপায়ে নয়, কেবল প্রত্যর্পণের মাধ্যমেই ফিরিয়ে নেবে।",
+        "summary_en": "Dhaka has told New Delhi that Bangladesh will take back deposed prime minister Sheikh Hasina only through extradition.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T18:00:00+00:00",
+        "lead_bn": "ঢাকা দিল্লিকে জানিয়েছে যে বাংলাদেশ ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনাকে অন্য কোনো উপায়ে নয়, কেবল প্রত্যর্পণের মাধ্যমেই ফিরিয়ে নেবে।",
+        "lead_en": "Dhaka has told New Delhi that Bangladesh will take back deposed prime minister Sheikh Hasina only through extradition.",
+        "bullets_bn": [
+          "শেখ হাসিনা ভারতের পররাষ্ট্র মন্ত্রণালয়ে চিঠি পাঠিয়ে বাংলাদেশে ফিরে আসার ইচ্ছা প্রকাশ করার পর এই কূটনৈতিক চিঠি পাঠানো হয়।",
+          "বাংলাদেশের পররাষ্ট্র মন্ত্রণালয় জানিয়েছে, ভারতের পররাষ্ট্র মন্ত্রণালয় সেই চিঠি ঢাকার সংশ্লিষ্ট মন্ত্রণালয়ে পাঠিয়েছিল।",
+          "বাংলাদেশ একটি নোট ভার্বেল পাঠাতে পারে যাতে হাসিনাকে অবাধে চলাফেরা করা থেকে বিরত রাখা হয়।"
+        ],
+        "bullets_en": [
+          "The diplomatic letter was sent after Hasina wrote to India’s Ministry of External Affairs expressing her willingness to return.",
+          "The Indian ministry forwarded the letter to its counterpart in Dhaka, according to foreign ministry officials.",
+          "Bangladesh is likely to send a note verbale asking India to bar Hasina from moving freely."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রধানমন্ত্রী তারিক রহমান এবং স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ পরিস্থিতি মূল্যায়নের জন্য প্রধানমন্ত্রী কার্যালয় ও জাতীয় সংসদ ভবনে দুটি উচ্চ পর্যায়ের বৈঠক করেছেন। জাতীয় সংসদ ভবনে অনুষ্ঠিত জরুরি বৈঠকে স্বরাষ্ট্রমন্ত্রী আইনশৃঙ্খলা রক্ষাকারী বাহিনীকে হাসিনাসহ কার্যক্রম নিষিদ্ধ আওয়ামী লীগের অন্য নেতাদের অবৈধভাবে দেশে প্রবেশ রোধে কঠোর ব্যবস্থা নেওয়ার নির্দেশ দেন। এছাড়া জামায়াত নেতা জুবায়ের ঝিনাইদহের মহেশপুরের বাঘাডাঙ্গা স্কুল মাঠে আয়োজিত সমাবেশে সুবিচারের জন্যই শেখ হাসিনাকে ফিরিয়ে আনার কথা বলেন।",
+        "details_en": "Prime Minister Tarique Rahman and Home Minister Salahuddin Ahmed held two high-level meetings to evaluate the situation. Salahuddin instructed law enforcement agencies to prevent Hasina and other leaders of the banned Awami League from entering the country illegally. Meanwhile, Jamaat leader Zubayer spoke on bringing Hasina back for justice at a rally in Jhenaidah.",
+        "hook_bn": "শেখ হাসিনাকে ফেরাতে হবে কেবল প্রত্যর্পণের মাধ্যমে",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "প্রত্যর্পণ দাবি",
+          "ঢাকা ও দিল্লি",
+          "আইনি প্রক্রিয়া"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T19:02:13.212886+00:00"
+      }
+    },
+    {
+      "story_id": "62775ea2-0ce0-524a-8d47-35d5f3cc828f",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Agriculture",
-        "#Pesticides",
-        "#FoodSafety",
-        "#Bangladesh"
+        "#BangladeshRailway",
+        "#Khulna",
+        "#TrainService"
       ],
-      "image_url": "https://images.unsplash.com/photo-1578048421563-9aa187e12baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZXhwZXJ0cyUyMHVyZ2UlMjBzaGlmdCUyMHJlc3BvbnNpYmxlJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5ODMwODEwMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2020/11/22/train.jpg",
       "image_caption": null,
-      "published_at": "2026-12-26T18:00:00+00:00",
+      "published_at": "2026-12-26T18:20:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.901,
+      "importance_score": 7.5,
+      "rank_score": 5.4043,
       "sources": [
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/economy/news/experts-urge-shift-responsible-pesticide-use-4370376",
-          "title": "Experts urge shift to responsible pesticide use",
-          "snippet": "Experts urge shift to responsible pesticide use"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/transport/several-khulna-train-services-cancelled-until-31-dec-over-security-concerns",
+          "title": "Several Khulna train services cancelled until 31 Dec over security concerns, Mongla commuter rerouted",
+          "snippet": "Several Khulna train services cancelled until 31 Dec over security concerns, Mongla commuter rerouted"
         },
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/vwmpxszfly",
-          "title": "তিন বিঘা করিডর দিয়ে যাতায়াতে এনআইডি দেখাতে হবে বিজিবিকে",
-          "snippet": "তিন বিঘা করিডর দিয়ে যাতায়াতে এনআইডি দেখাতে হবে বিজিবিকে"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/operations-of-several-intercity-commuter-trains-suspended-in-khulna-region",
+          "title": "Operations of several intercity, commuter trains suspended in Khulna region",
+          "snippet": "Operations of several intercity, commuter trains suspended in Khulna region"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194216",
+          "title": "বাতিল হওয়া ট্রেনের টিকিটের পুরো টাকা ফেরত পাবেন যাত্রীরা",
+          "snippet": "বাতিল হওয়া ট্রেনের টিকিটের পুরো টাকা ফেরত পাবেন যাত্রীরা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কৃষিতে কীটনাশকের দায়িত্বশীল ব্যবহারের আহ্বান বিশেষজ্ঞদের",
-        "title_en": "Experts urge shift to responsible pesticide use",
-        "summary_bn": "কৃষি বিশেষজ্ঞরা খাদ্য সরবরাহ শৃঙ্খল থেকে বিষাক্ত রাসায়নিক অবশেষ দূর করতে কীটনাশক ব্যবস্থাপনায় পরিবর্তনের আহ্বান জানিয়েছেন।",
-        "summary_en": "Agricultural experts and policymakers called for an urgent national shift from conventional pesticide management to responsible practices in Bangladesh.",
+        "title_bn": "নিরাপত্তাজনিত কারণে খুলনা অঞ্চলের বেশ কয়েকটি ট্রেন চলাচল স্থগিত",
+        "title_en": "Several train services in Khulna region suspended over security concerns",
+        "summary_bn": "নিরাপত্তাজনিত কারণে ৩১ ডিসেম্বর পর্যন্ত খুলনা অঞ্চলের বেশ কয়েকটি আন্তঃনগর ও কমিউটার ট্রেন চলাচল স্থগিত করেছে বাংলাদেশ রেলওয়ে।",
+        "summary_en": "Bangladesh Railway has suspended several intercity and commuter train services in the Khulna region until 31 December over security concerns.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "governance_law",
+          "society_education",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-26T18:00:00+00:00",
-        "lead_bn": "কৃষি বিশেষজ্ঞরা খাদ্য সরবরাহ শৃঙ্খল থেকে বিষাক্ত রাসায়নিক অবশেষ দূর করতে কীটনাশক ব্যবস্থাপনায় পরিবর্তনের আহ্বান জানিয়েছেন।",
-        "lead_en": "Agricultural experts and policymakers called for an urgent national shift from conventional pesticide management to responsible practices in Bangladesh.",
+        "published_at": "2026-12-26T18:20:00+00:00",
+        "lead_bn": "নিরাপত্তাজনিত কারণে ৩১ ডিসেম্বর পর্যন্ত খুলনা অঞ্চলের বেশ কয়েকটি আন্তঃনগর ও কমিউটার ট্রেন চলাচল স্থগিত করেছে বাংলাদেশ রেলওয়ে।",
+        "lead_en": "Bangladesh Railway has suspended several intercity and commuter train services in the Khulna region until 31 December over security concerns.",
         "bullets_bn": [
-          "বক্তারা অর্থায়ন, কৃষি অবকাঠামো উন্নয়ন এবং সুশাসনের ওপর গুরুত্বারোপ করেন।",
-          "সংসদীয় প্যানেলের চেয়ারম্যান ১৪টি নিষিদ্ধ কীটনাশক আমদানির বিষয়ে উদ্বেগ প্রকাশ করেন।",
-          "রাসায়নিক ব্যবহারের সঠিক বিধিমালা না থাকলে স্বাস্থ্যের ক্ষতি এবং রপ্তানি ব্যাহত হবে।"
+          "গোয়েন্দা সংস্থাগুলোর তথ্যের ভিত্তিতে যাত্রীদের নিরাপত্তা নিশ্চিত করতে ২৬ ডিসেম্বর পশ্চিমাঞ্চল রেলওয়ের এক নিয়ন্ত্রণ আদেশে এই সিদ্ধান্ত জানানো হয়।",
+          "বাতিল হওয়া ট্রেনের মধ্যে রয়েছে চিত্রা এক্সপ্রেস, সুন্দরবন এক্সপ্রেস, বেনাপোল এক্সপ্রেস, জাহানাবাদ অলটারনেটিভ এক্সপ্রেস, নকশীকাঁথা ও বেতনা কমিউটার।",
+          "২৬ ডিসেম্বর থেকে ১ জানুয়ারি পর্যন্ত বাতিল হওয়া এসব ট্রেনের টিকিটের পুরো টাকা যাত্রীরা রিফান্ড পাবেন।"
         ],
         "bullets_en": [
-          "Speakers underscored the need for financing, agricultural infrastructure development, and better coordination among stakeholders.",
-          "Parliamentary panel Chairman Md Shahadat Hossain expressed alarm over the import of 14 banned pesticide compounds.",
-          "Failing to introduce proper regulations would damage soil health, hamper agricultural exports, and lead to fatal diseases."
-        ],
-        "impact_bn": "রাসায়নিকের সঠিক নিয়ন্ত্রণ না থাকলে গ্রামীণ কৃষক পরিবারগুলোতে মারাত্মক রোগের হার বেড়ে যেতে পারে।",
-        "impact_en": "Failing to introduce proper regulations would lead to rising rates of fatal diseases, especially among rural farming families.",
-        "details_bn": "দ্য ফিনান্সিয়াল এক্সপ্রেসের আয়োজনে একটি গোলটেবিল বৈঠকে কৃষি বিশেষজ্ঞ ও নীতিনির্ধারকরা এই আহ্বান জানান। অনুষ্ঠানে সংসদীয় কমিটির চেয়ারম্যান মো. শাহাদাত হোসেনসহ সংশ্লিষ্ট ব্যক্তিরা বক্তব্য রাখেন এবং সুইসকন্টাক্ট বাংলাদেশ ও অন্যান্য প্রতিষ্ঠান এটি সমর্থন করে।",
-        "details_en": "The Financial Express organised a roundtable on sustainable agriculture and the responsible use of pesticides at a city hotel. Key figures including Parliamentary Standing Committee Chairman Md Shahadat Hossain and experts from PKSF and Swisscontact joined the event.",
-        "hook_bn": "নিষিদ্ধ কীটনাশক আমদানি নিয়ে সংসদীয় প্যানেলের উদ্বেগ",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "নিষিদ্ধ কীটনাশক",
-          "আমদানি উদ্বেগ",
-          "সংসদীয় প্যানেল"
-        ],
-        "share_value": true,
-        "question_bn": "খাদ্য নিরাপদ রাখতে কীটনাশক ব্যবহারে কী ধরনের কড়াকড়ি দরকার বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-26T18:02:00.859132+00:00"
-      }
-    },
-    {
-      "story_id": "6088a91d-67bc-556e-9722-2a5aa29b7bff",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk4MzA4MTA0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-26T17:38:19+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8204,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1194218",
-          "title": "ঢাকায় কৃষক দল নেতাকে কুপিয়ে হত্যা",
-          "snippet": "ঢাকায় কৃষক দল নেতাকে কুপিয়ে হত্যা"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/508257",
-          "title": "রাজধানীতে কৃষক দল নেতাকে হাত-পায়ের রগ ও গলাকেটে হত্যা",
-          "snippet": "রাজধানীতে কৃষক দল নেতাকে হাত-পায়ের রগ ও গলাকেটে হত্যা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রাজধানীর শেরেবাংলা নগরে কৃষক দল নেতাকে কুপিয়ে হত্যা",
-        "title_en": "Krishak Dal leader hacked to death in capital's Sher-e-Bangla Nagar",
-        "summary_bn": "রাজধানীর শেরেবাংলা নগর এলাকায় পূর্ব শত্রুতার জেরে কৃষক দলের নেতা আলমগীর হোসেন লিটনকে কুপিয়ে হত্যা করা হয়েছে।",
-        "summary_en": "Krishak Dal leader Alamgir Hossain Liton was hacked to death over prior enmity in the capital's Sher-e-Bangla Nagar area.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-26T17:38:19+00:00",
-        "lead_bn": "রাজধানীর শেরেবাংলা নগর এলাকায় পূর্ব শত্রুতার জেরে কৃষক দলের নেতা আলমগীর হোসেন লিটনকে কুপিয়ে হত্যা করা হয়েছে।",
-        "lead_en": "Krishak Dal leader Alamgir Hossain Liton was hacked to death over prior enmity in the capital's Sher-e-Bangla Nagar area.",
-        "bullets_bn": [
-          "নিহত কৃষক দল নেতার নাম আলমগীর হোসেন লিটন ওরফে চশমা লিটন।",
-          "তার বয়স ৫৫ বছর।",
-          "ঢাকা পোস্টে তার হাত-পায়ের রগ ও গলা কেটে হত্যার কথা জানানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "The deceased Krishak Dal leader is named Alamgir Hossain Liton alias Choshma Liton.",
-          "He was fifty-five years old.",
-          "Dhaka Post reported that his hands, legs tendons and throat were slit."
+          "The decision was announced in a control order issued by the Western Zone of Bangladesh Railway on 26 December based on intelligence information.",
+          "Affected services include the Chitra Express, Sundarban Express, Benapole Express, Jahnabad Alternative Express, Nakshikantha Commuter, and Betna Commuter.",
+          "Passengers will receive a full refund for tickets of the cancelled trains for trips scheduled between 26 December and 1 January."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রাজধানীর শেরেবাংলা নগর এলাকায় পূর্ব শত্রুতার জেরে এই হত্যাকাণ্ডের ঘটনা ঘটে।",
-        "details_en": "This murder took place in the Sher-e-Bangla Nagar area of the capital due to prior enmity.",
-        "hook_bn": "শেরেবাংলা নগরে কৃষক দল নেতাকে কুপিয়ে হত্যা",
+        "details_bn": "আদেশের তথ্য অনুযায়ী, ২৬ ডিসেম্বর জাহানাবাদ অলটারনেটিভ এক্সপ্রেসের ট্রিপ নম্বর ২০০০৪, চিত্রা এক্সপ্রেসের ট্রিপ নম্বর ৭৬৪, সুন্দরবন এক্সপ্রেসের ট্রিপ নম্বর ৭২৫ এবং নকশীকাঁথা কমিউটারের ট্রিপ নম্বর ১৫ বাতিল করা হয়। এছাড়া চিত্রা এক্সপ্রেসের ৭৬৪/৭৬৩ এবং জাহানাবাদ অলটারনেটিভ এক্সপ্রেসের ২০০০৩/২০০০০৪ নম্বর ট্রিপ ২৭ থেকে ৩১ ডিসেম্বর পর্যন্ত বন্ধ থাকবে। সুন্দরবন এক্সপ্রেসের ৭২৫ নম্বর ট্রিপ ২৬ থেকে ৩১ ডিসেম্বর এবং ৭২৬ নম্বর ট্রিপ ২৭ ডিসেম্বর থেকে ১ জানুয়ারি পর্যন্ত বাতিল থাকবে। নকশীকাঁথা কমিউটারের ২৫ নম্বর ট্রিপ ২৬ থেকে ৩১ ডিসেম্বর এবং ২৬ নম্বর ট্রিপ ২৭ ডিসেম্বর থেকে ১ জানুয়ারি পর্যন্ত স্থগিত থাকবে। বেনাপোল এক্সপ্রেসের ৭৯৫/৭৯৬ এবং বেতনা কমিউটারের ৫৩/৫৪ নম্বর ট্রিপ ২৮ থেকে ৩১ ডিসেম্বর পর্যন্ত বাতিল থাকবে। অন্যদিকে, মংলা কমিউটার চার দিন বিকল্প রুটে চলাচল করবে।",
+        "details_en": "According to the order, the Jahnabad Alternative Express's trip No 20004, Chitra Express's trip No 764, Sundarban Express's trip No 725 and Nakshikantha Commuter's trip No 15 were cancelled on 26 December. The Chitra Express's trips No 764/763 will remain cancelled from 27 to 31 December, while the Jahnabad Alternative Express's trips No 20003/20004 will also remain suspended during the same period. The Sundarban Express's trip No 725 has been cancelled from 26 to 31 December, and its trip No 726 from 27 December to 1 January 2027. The Nakshikantha Commuter's trip No 25 has been cancelled from 26 to 31 December, while trip No 26 will remain suspended from 27 December to 1 January. The Benapole Express's trips No 795/796 and Betna Commuter's trips No 53/54 will remain cancelled from 28 to 31 December, extending earlier cancellation instructions. Meanwhile, the Mongla commuter will operate on an alternative route for four days.",
+        "hook_bn": "খুলনা অঞ্চলে ট্রেন চলাচল স্থগিত",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "ট্রেন চলাচল স্থগিত",
+          "খুলনা অঞ্চল",
+          "নিরাপত্তাজনিত কারণ"
+        ],
+        "share_value": true,
+        "question_bn": "আপনাদের কি এই সময়ে খুলনা অঞ্চলে কোনো ট্রেন যাত্রার পরিকল্পনা ছিল?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 9.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T19:02:13.212886+00:00"
+      }
+    },
+    {
+      "story_id": "845f454a-6a65-5696-bd45-7d3c87b148cd",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#ChattogramPort",
+        "#CyberSecurity",
+        "#SyedRefayetHamim"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1722871513349-45c61ed6aa5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmluYW5jZSUyMGVjb25vbXklMjBiYW5nbGFkZXNofGVufDF8MHx8fDE3OTgzMTE3MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-26T18:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.3561,
+      "sources": [
+        {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/economy/news/ctg-port-remains-secure-operational-amid-cyber-risks-cpa-official-says-4370396",
+          "title": "Ctg port remains secure, operational amid cyber risks, CPA official says",
+          "snippet": "Ctg port remains secure, operational amid cyber risks, CPA official says"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চট্টগ্রাম বন্দরের ডিজিটাল সেবা সাইবার ঝুঁকির মধ্যেও সচল রয়েছে",
+        "title_en": "Ctg port remains secure, operational amid cyber risks, CPA official says",
+        "summary_bn": "চট্টগ্রাম বন্দরের ডিজিটাল সেবাগুলো বিশ্বব্যাপী সাইবার হামলার ঝুঁকির মধ্যেও আধুনিক প্রযুক্তি ও কড়া নজরদারির কারণে নিরাপদ ও সচল রয়েছে।",
+        "summary_en": "Chattogram port continues to operate its digital services securely and without disruption despite rising global cyberattack risks, thanks to modern technology.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T18:00:00+00:00",
+        "lead_bn": "চট্টগ্রাম বন্দরের ডিজিটাল সেবাগুলো বিশ্বব্যাপী সাইবার হামলার ঝুঁকির মধ্যেও আধুনিক প্রযুক্তি ও কড়া নজরদারির কারণে নিরাপদ ও সচল রয়েছে।",
+        "lead_en": "Chattogram port continues to operate its digital services securely and without disruption despite rising global cyberattack risks, thanks to modern technology.",
+        "bullets_bn": [
+          "বন্দর কর্তৃপক্ষের সচিব সৈয়দ রেফায়েত হামিম জানান, বিশ্বজুড়ে বিভিন্ন প্রতিষ্ঠানে সাইবার হামলা হলেও বন্দরের কার্যক্রমে কোনো প্রভাব পড়েনি।",
+          "আমদানিকারক, রপ্তানিকারক ও শিপিং এজেন্টসহ অংশীজনেরা নিরবচ্ছিন্ন ডিজিটাল সেবা পাচ্ছেন এবং নিজস্ব প্ল্যাটফর্ম 'সিপিএ স্কাই' সচল রয়েছে।",
+          "নিরাপত্তা বাড়াতে বাংলাদেশ নৌবাহিনী পরিচালিত ডকইয়ার্ডের সঙ্গে চুক্তির মাধ্যমে জুন মাসে একটি উন্নত সাইবার প্রতিরক্ষা ব্যবস্থা চালু করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "CPA secretary Syed Refayet Hamim said global cyberattacks had not affected the port's operations.",
+          "Stakeholders are receiving uninterrupted digital services and the CPA Sky platform is running smoothly.",
+          "An advanced cyber-defence system was introduced in June under an agreement with the Bangladesh Navy-run Dockyard."
+        ],
+        "impact_bn": "আমদানিকারক, রপ্তানিকারক, শিপিং এজেন্ট ও সিঅ্যান্ডএফ এজেন্টরা বন্দরের মাধ্যমে নিরবচ্ছিন্ন ডিজিটাল সেবা পাচ্ছেন।",
+        "impact_en": "Importers, exporters, shipping agents and C&F agents are receiving uninterrupted digital services.",
+        "details_bn": "বিশ্বের বিভিন্ন বন্দরে সাইবার হামলার প্রেক্ষাপটে চট্টগ্রাম বন্দর কর্তৃপক্ষ সাইবার নিরাপত্তাকে সর্বোচ্চ অগ্রাধিকার দিচ্ছে। গত নভেম্বর মাসে ব্রাজিলের সান্তোস বন্দরে সাইবার হামলায় ১৭টি ভার্চুয়াল সার্ভার অচল হয়ে গিয়েছিল। এই পরিস্থিতিতে বন্দরের কৌশলগত গুরুত্ব বিবেচনা করে সরকার একে সেপ্টেম্বর মাসে ক্রিটিক্যাল ইনফরমেশন ইনফ্রাস্ট্রাকচার বা সিআইআই হিসেবে ঘোষণা করে।",
+        "details_en": "The CPA is treating cybersecurity as a top priority following a November cyberattack on Brazil's Port of Santos that disabled 17 virtual servers. Given its strategic importance, the government designated the port as Critical Information Infrastructure in September.",
+        "hook_bn": "সাইবার ঝুঁকির মধ্যেও সচল চট্টগ্রাম বন্দর",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "সচল বন্দর",
+          "চট্টগ্রাম",
+          "সাইবার ঝুঁকি"
+        ],
+        "share_value": false,
+        "question_bn": "গুরুত্বপূর্ণ জাতীয় প্রতিষ্ঠানে সাইবার নিরাপত্তা জোরদারে কী ধরনের ব্যবস্থা নেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T19:02:13.212886+00:00"
+      }
+    },
+    {
+      "story_id": "fe5defbc-13ff-536c-a3f9-18e47fdc440b",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#IqbalBaharChowdhury",
+        "#VoiceOfAmerica",
+        "#BangladeshTelevision"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/IqbalBaharChowdhury_.PNG",
+      "image_caption": null,
+      "published_at": "2026-12-26T16:15:23+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.1304,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/obituary/news/iqbal-bahar-chowdhury-pioneering-broadcaster-and-former-voa-bangla-chief-dies-4370306",
+          "title": "Iqbal Bahar Chowdhury, pioneering broadcaster and former VOA Bangla chief, dies",
+          "snippet": "Iqbal Bahar Chowdhury, pioneering broadcaster and former VOA Bangla chief, dies"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্রে মারা গেছেন প্রবীণ সম্প্রচারক ইকবাল বাহার চৌধুরী।",
+        "title_en": "Pioneering broadcaster Iqbal Bahar Chowdhury dies in the US.",
+        "summary_bn": "যুক্তরাষ্ট্রের হাওয়াইয়ে মারা গেছেন ভয়েস অব আমেরিকার বাংলা সেবার সাবেক প্রধান এবং বিটিভির অন্যতম প্রথম সংবাদ উপস্থাপক ইকবাল বাহার চৌধুরী।",
+        "summary_en": "Iqbal Bahar Chowdhury, former chief of the Bangla service of Voice of America and early BTV news presenter, died in Hawaii, US.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T16:15:23+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের হাওয়াইয়ে মারা গেছেন ভয়েস অব আমেরিকার বাংলা সেবার সাবেক প্রধান এবং বিটিভির অন্যতম প্রথম সংবাদ উপস্থাপক ইকবাল বাহার চৌধুরী।",
+        "lead_en": "Iqbal Bahar Chowdhury, former chief of the Bangla service of Voice of America and early BTV news presenter, died in Hawaii, US.",
+        "bullets_bn": [
+          "তার বয়স হয়েছিল ৮৬ বছর এবং তিনি যুক্তরাষ্ট্রের হাওয়াইয়ে মারা যান।",
+          "তার ছেলে আসিফ বাহার চৌধুরী দ্য ডেইলি স্টারকে তার মৃত্যুর খবরটি জানান।",
+          "তিনি ১৯৪০ সালে জন্মগ্রহণ করেন এবং ১৯৪৯ সালে সম্প্রচার জীবন শুরু করেন।"
+        ],
+        "bullets_en": [
+          "He was 86 years old and passed away in Hawaii, US.",
+          "His son Asif Bahar Chowdhury informed The Daily Star of his death.",
+          "He was born in 1940 and began his broadcasting career in 1949."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ইকবাল বাহার চৌধুরী ঢাকা বিশ্ববিদ্যালয় থেকে অর্থনীতিতে পড়াশোনা করেন এবং ১৯৬০ সালে রেডিওর সংবাদ পড়া শুরু করেন। ১৯৬৪ সালে ডিআইটি ভবন থেকে ঢাকার প্রথম টেলিভিশন সম্প্রচার শুরু হলে তিনি অন্যতম প্রথম সংবাদ উপস্থাপক হন। ১৯৭১ সালের মার্চ মাসে অসহযোগ আন্দোলনের সময় তিনি পাকিস্তানি কর্তৃপক্ষের চাপের মুখেও স্বাধীনতার সংগ্রামের খবর প্রচার করেছিলেন। ১৯৭২ সালে তিনি ভয়েস অব আমেরিকায় যোগ দেন এবং ১৯৯৪ থেকে ২০১০ সাল পর্যন্ত এর প্রধান হিসেবে দায়িত্ব পালন করেন। ২০০৩ সালে তিনি ব্রডকাস্টিং বোর্ড অব গভর্নরসের গোল্ড মেডেল লাভ করেন।",
+        "details_en": "Iqbal Bahar Chowdhury studied economics at Dhaka University and began reading radio news in 1960. He became one of the first television news presenters when broadcasting began in Dhaka in 1964 from the DIT building. During the non-cooperation movement in March 1971, he gave prominence to independence struggle news despite pressure from Pakistani authorities. He joined VOA in 1972 and served as its chief from 1994 until his retirement in 2010. In 2003, he received the Broadcasting Board of Governors Gold Medal.",
+        "hook_bn": "যুক্তরাষ্ট্রে মারা গেছেন ইকবাল বাহার চৌধুরী",
         "kicker_bn": null,
         "beats_bn": [
-          "কুপিয়ে হত্যা",
-          "শেরেবাংলা নগর",
-          "কৃষক দল নেতা"
+          "মারা গেছেন",
+          "ইকবাল বাহার চৌধুরী",
+          "যুক্তরাষ্ট্রে"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T19:02:13.212886+00:00"
+      }
+    },
+    {
+      "story_id": "0a624382-436f-5eea-8846-0468c64cf627",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#Gaza",
+        "#Israel",
+        "#Hamas"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/22lj5f/article71859508.ece/alternates/LANDSCAPE_1200/AFP_E3F36T4.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-26T15:40:25+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 3.4811,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+          "snippet": "Israeli strikes in Gaza kill eight people, Palestinian officials say"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+          "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+          "snippet": "Israeli attacks on Gaza kill at least four Palestinians, wound girl"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গাজায় ইসরায়েলি হামলায় শিশুসহ আটজন নিহত",
+        "title_en": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+        "summary_bn": "ডিসেম্বর ২৬, ২০২৬ তারিখে গাজায় ইসরায়েলি হামলায় এক শিশুসহ আটজন ফিলিস্তিনি নিহত হয়েছেন বলে জানিয়েছে ফিলিস্তিনি সিভিল ডিফেন্স।",
+        "summary_en": "Israeli strikes killed eight Palestinians, including one child, in Gaza on December 26, 2026, according to the Palestinian Civil Defense in Gaza.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T15:40:25+00:00",
+        "lead_bn": "ডিসেম্বর ২৬, ২০২৬ তারিখে গাজায় ইসরায়েলি হামলায় এক শিশুসহ আটজন ফিলিস্তিনি নিহত হয়েছেন বলে জানিয়েছে ফিলিস্তিনি সিভিল ডিফেন্স।",
+        "lead_en": "Israeli strikes killed eight Palestinians, including one child, in Gaza on December 26, 2026, according to the Palestinian Civil Defense in Gaza.",
+        "bullets_bn": [
+          "ডিসেম্বর ২৬ তারিখে গাজায় জঙ্গিদের বিরুদ্ধে বেশ কয়েকটি হামলা চালানোর কথা জানিয়েছে ইসরায়েলি সেনাবাহিনী।",
+          "সিভিল ডিফেন্সের মুখপাত্র মাহমুদ বাছাল জানিয়েছেন, ডিসেম্বরের ২৬ তারিখের শুরুর দিক থেকে পাঁচটির বেশি লক্ষ্যবস্তুতে হামলা চালানো হয়েছে।",
+          "ইসরায়েলি প্রধানমন্ত্রী গাদি আইজেনকোট ক্ষমতা গ্রহণের পর থেকে এই হামলায় নিহত ফিলিস্তিনির সংখ্যা অন্তত ৫৭ জনে পৌঁছেছে।"
+        ],
+        "bullets_en": [
+          "The Israeli military said it had conducted several strikes on December 26 against militants in Gaza.",
+          "Mahmoud Basal, spokesperson for the Civil Defense, said there were possibly more than five targeting operations since the early hours on December 26.",
+          "At least 57 Palestinians have been killed in attacks since Mr. Eisenkot took office, according to Palestinian health officials."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ডিসেম্বর ১০ তারিখে ইসরায়েলি প্রধানমন্ত্রী গাদি আইজেনকোট ক্ষমতা গ্রহণের পর থেকে গাজায় প্রায় প্রতিদিন হামলা অব্যাহত রয়েছে। একই সঙ্গে ওয়াশিংটন ও মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের বোর্ড অব পিস হামাসকে নিরস্ত্রীকরণের জন্য চাপ প্রয়োগ করছে। ফিলিস্তিনি স্বাস্থ্য কর্মকর্তাদের তথ্য অনুযায়ী, এই সময়ে নিহতদের মধ্যে অন্তত সাতজন শিশু ও চারজন নারী রয়েছেন।",
+        "details_en": "Near-daily Israeli attacks in Gaza have continued since Israeli Prime Minister Gadi Eisenkot took office on December 10, as Washington and U.S. President Donald Trump’s Board of Peace push for Hamas to disarm. At least 57 Palestinians have been killed in attacks since Mr. Eisenkot took office, among them at least seven children and four women, according to Palestinian health officials.",
+        "hook_bn": "গাজায় হামলায় শিশুসহ নিহত আট",
+        "kicker_bn": "গাজা সংঘাত",
+        "beats_bn": [
+          "নিহত আট",
+          "গাজায় হামলা",
+          "শিশুসহ নিহত"
         ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
+      "trending": true,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-26T18:02:00.859132+00:00"
-      }
-    },
-    {
-      "story_id": "7fc1ac12-d66e-5870-91ff-7e74e82664b1",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness"
-      ],
-      "region": "national",
-      "tags": [
-        "#Sports",
-        "#BangladeshCricket"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-26%2F9rrrcbtw%2FN-Rana-of-BlueStar-reacts-during-D3-Match1.jpg?rect=0%2C0%2C5472%2C2873&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-26T15:31:12+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.6562,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/cricket/6rj1qjxp62",
-          "title": "ফেরার রাতে কেমন খেললেন নাহিদ রানা",
-          "snippet": "ফেরার রাতে কেমন খেললেন নাহিদ রানা"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/sports/cricket/1194214",
-          "title": "ইংল্যান্ড সিরিজে খেলতে ফিটনেস পরীক্ষায় পাস করতে হবে ক্রিকেটারদের",
-          "snippet": "ইংল্যান্ড সিরিজে খেলতে ফিটনেস পরীক্ষায় পাস করতে হবে ক্রিকেটারদের"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/sports/508254",
-          "title": "প্রত্যাবর্তনে খরুচে রানা, শান্তর আক্ষেপ, ফিফটিতে জয়ের নায়ক হৃদয়",
-          "snippet": "প্রত্যাবর্তনে খরুচে রানা, শান্তর আক্ষেপ, ফিফটিতে জয়ের নায়ক হৃদয়"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "প্রত্যাবর্তনের ম্যাচে নাহিদ রানা চার ওভারে দিলেন ৪২ রান",
-        "title_en": "Nahid Rana concedes 42 runs in four overs in return match",
-        "summary_bn": "দীর্ঘদিন পর মাঠে ফিরে ব্লুস্টার ও ফরচুনের ম্যাচে চার ওভার বোলিং করে ৪২ রান দিয়ে এক উইকেট শিকার করেছেন নাহিদ রানা।",
-        "summary_en": "Returning to the field after a long break, Nahid Rana took one wicket while conceding 42 runs in four overs during the match between Bluestar and Fortune.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-26T15:31:12+00:00",
-        "lead_bn": "দীর্ঘদিন পর মাঠে ফিরে ব্লুস্টার ও ফরচুনের ম্যাচে চার ওভার বোলিং করে ৪২ রান দিয়ে এক উইকেট শিকার করেছেন নাহিদ রানা।",
-        "lead_en": "Returning to the field after a long break, Nahid Rana took one wicket while conceding 42 runs in four overs during the match between Bluestar and Fortune.",
-        "bullets_bn": [
-          "আইপিএল নিলাম থেকে ১৫ কোটি রুপি পাওয়ার পর এটি ছিল তাঁর প্রথম ম্যাচ।",
-          "ফরচুনের বিপক্ষে ম্যাচের প্রথম বল করার সময় শেরেবাংলার দর্শকেরা তাঁর নামে স্লোগান দেন।",
-          "ব্যাটসম্যানদের জন্য তাঁর গতি অস্বস্তি তৈরি করলেও ডিআরএস কাজ না করায় একটি আউটের সিদ্ধান্ত পাওয়া যায়নি।"
-        ],
-        "bullets_en": [
-          "This was his first match after fetching 15 crore rupees from the IPL auction.",
-          "Sher-e-Bangla spectators chanted his name while he bowled the first ball of the match against Fortune.",
-          "Although his pace caused discomfort for batsmen, an out decision could not be reviewed as the DRS was not working."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সাইড স্ট্রেন, নিতম্বে ব্যথা এবং ডেঙ্গুতে আক্রান্ত হয়ে আইসিইউতে থাকার পর দীর্ঘ ১৬২ দিন বা প্রায় পাঁচ মাস পর মাঠে ফেরেন নাহিদ রানা। এর আগে সর্বশেষ তিনি জিম্বাবুয়েতে বল করেছিলেন।",
-        "details_en": "Nahid Rana returned to the field after 162 days, or nearly five months, following a side strain, hip pain, and being in the ICU with dengue. He last bowled in Zimbabwe.",
-        "hook_bn": "মাঠে ফিরে চার ওভারে ৪২ রান দিলেন নাহিদ রানা",
-        "kicker_bn": "ক্রিকেট",
-        "beats_bn": null,
-        "share_value": false,
-        "question_bn": "নাহিদ রানার দীর্ঘ প্রতীক্ষিত প্রত্যাবর্তন ম্যাচটি আপনি কীভাবে দেখেছেন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-26T18:02:00.859132+00:00"
+        "checked_at": "2026-12-26T19:02:13.212886+00:00"
       }
     }
   ]
