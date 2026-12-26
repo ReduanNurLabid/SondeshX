@@ -1,382 +1,490 @@
 {
-  "updated_at": "2026-12-26T15:00:51.003963",
-  "total_stories": 5,
+  "updated_at": "2026-12-26T16:00:54.303775",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "7ad3bfd8-aa35-5f2f-91d5-6ae8b4bd9da7",
+      "story_id": "4bdf1664-0643-5e4b-aa52-ed21ad35bca8",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "economy_business",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#Gopalganj",
+        "#AwamiLeague"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-06-10%2Fzz8ngxxe%2FPrison.avif?rect=0%2C44%2C622%2C327&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-09-22%2F5lwyn5je%2Fdefaultog.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/26/gopalganj_blockade.jpg",
       "image_caption": null,
-      "published_at": "2026-12-26T14:49:06+00:00",
+      "published_at": "2026-12-26T15:10:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8601,
+      "importance_score": 9.0,
+      "rank_score": 7.7085,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/india/gney2qr910",
-          "title": "সাজার মেয়াদ শেষ, তবু পশ্চিমবঙ্গের কারাগারে ৫৩২ বাংলাদেশি",
-          "snippet": "সাজার মেয়াদ শেষ, তবু পশ্চিমবঙ্গের কারাগারে ৫৩২ বাংলাদেশি"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/gopalganj-gripped-fresh-tension-activities-banned-al-men-block-roads-1643611",
+          "title": "Gopalganj gripped by fresh tension as activities-banned AL men block roads",
+          "snippet": "Gopalganj gripped by fresh tension as activities-banned AL men block roads"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/probash/news/1194186",
-          "title": "মালয়েশিয়ার পাঁচ কারাগার-আটককেন্দ্রে ৪৩৩ বাংলাদেশির খোঁজ নিল হাইকমিশন",
-          "snippet": "মালয়েশিয়ার পাঁচ কারাগার-আটককেন্দ্রে ৪৩৩ বাংলাদেশির খোঁজ নিল হাইকমিশন"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/ezmk3e680f",
+          "title": "বাস–প্রাইভেট কার–ফেরিতে আগুন, গাছ কেটে সড়ক অবরোধ—আট জেলায় নাশকতা",
+          "snippet": "বাস–প্রাইভেট কার–ফেরিতে আগুন, গাছ কেটে সড়ক অবরোধ—আট জেলায় নাশকতা"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/education/508232",
+          "title": "১৫ বিষয়ে ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্ট, চাকরি পেয়েছেন শতাধিক শিক্ষার্থী",
+          "snippet": "১৫ বিষয়ে ইন্ডাস্ট্রিয়াল অ্যাটাচমেন্ট, চাকরি পেয়েছেন শতাধিক শিক্ষার্থী"
         }
       ],
       "daily_buzz": {
-        "title_bn": "পশ্চিমবঙ্গের কারাগারে সাজার মেয়াদ শেষ হওয়া ৫৩২ বাংলাদেশিকে হোল্ডিং সেন্টারে স্থানান্তরের নির্দেশ",
-        "title_en": "Calcutta High Court orders transfer of 532 Bangladeshis to holding centres",
-        "summary_bn": "সাজার মেয়াদ শেষ হওয়ার পরও পশ্চিমবঙ্গের কারাগারে বাংলাদেশি বন্দীদের আটকে রাখা নিয়ে প্রশ্ন তুলেছেন কলকাতা হাইকোর্ট।",
-        "summary_en": "The Calcutta High Court questioned keeping Bangladeshi prisoners in West Bengal jails after their sentences ended.",
+        "title_bn": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাকর্মীদের সড়ক অবরোধ ও বিক্ষোভ",
+        "title_en": "Activities-banned AL men block roads and hold demonstrations in Gopalganj",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সড়ক অবরোধ ও বিক্ষোভের কারণে গোপালগঞ্জে তীব্র যানজট এবং সাধারণ মানুষের চরম দুর্ভোগ সৃষ্টি হয়েছে।",
+        "summary_en": "Activities-banned Awami League protesters blocked roads at several key points in Gopalganj, causing severe hardship for commuters and local residents.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "governance_law",
+          "economy_business",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-26T14:49:06+00:00",
-        "lead_bn": "সাজার মেয়াদ শেষ হওয়ার পরও পশ্চিমবঙ্গের কারাগারে বাংলাদেশি বন্দীদের আটকে রাখা নিয়ে প্রশ্ন তুলেছেন কলকাতা হাইকোর্ট।",
-        "lead_en": "The Calcutta High Court questioned keeping Bangladeshi prisoners in West Bengal jails after their sentences ended.",
+        "published_at": "2026-12-26T15:10:00+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সড়ক অবরোধ ও বিক্ষোভের কারণে গোপালগঞ্জে তীব্র যানজট এবং সাধারণ মানুষের চরম দুর্ভোগ সৃষ্টি হয়েছে।",
+        "lead_en": "Activities-banned Awami League protesters blocked roads at several key points in Gopalganj, causing severe hardship for commuters and local residents.",
         "bullets_bn": [
-          "বিচারপতি কৃষ্ণ রাও আগামী ১৫ ফেব্রুয়ারির মধ্যে বন্দীদের রাজ্যের বিভিন্ন হোল্ডিং সেন্টারে স্থানান্তরের নির্দেশ দিয়েছেন।",
-          "পশ্চিমবঙ্গ সরকার ও রাজ্যের কারা বিভাগের মহাপরিদর্শকের প্রতিবেদন পর্যালোচনার পর এই নির্দেশ দেওয়া হয়।",
-          "শিশু বন্দীদের বিষয়ে শিশু কল্যাণ কমিটি ও জুভেনাইল জাস্টিস বোর্ডকে আইন অনুযায়ী পদক্ষেপ নেওয়ার নির্দেশ দেওয়া হয়েছে।"
+          "সদর উপজেলার বিভিন্ন এলাকা থেকে ছোট ছোট দল এসে শহরের লঞ্চ টার্মিনাল এলাকায় জড়ো হয়ে বিক্ষোভ ও সমাবেশ করেছে।",
+          "বেড়গ্রাম, পুলিশ লাইনস, ঘোনাপাড়া, চন্দ্র দিঘলিয়া, হরিদাপুর ও সোনাকুরে গাছের গুঁড়ি ফেলে এবং আগুন জ্বালিয়ে সড়ক অবরোধ করা হয়েছে।",
+          "ঢাকা-খুলনা, পিরোজপুর-গোপালগঞ্জ ও ঢাকা-বরিশাল মহাসড়কে এবং অভ্যন্তরীণ সড়কে ভারী যান চলাচল বন্ধ রয়েছে।"
         ],
         "bullets_en": [
-          "Justice Krishna Rao ordered the transfer of prisoners to various state holding centres by 15 February.",
-          "The directive followed a review of reports provided by the West Bengal government and the state inspector general of prisons.",
-          "Regarding child prisoners, the child welfare committee and juvenile justice board were directed to take steps according to law."
+          "Small groups of protesters gathered near the town's launch terminal to hold demonstrations and rallies.",
+          "Protesters placed tree trunks across roads and set fires in Bedgram, Police Lines, Ghonapara, Chandra Dighalia, Haridaspur and Sonakur.",
+          "The movement of heavy vehicles on major highways and internal roads across the district has remained suspended."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পশ্চিমবঙ্গের বিভিন্ন কারাগারে সাজার মেয়াদ শেষ হওয়ার পরও ৫৩২ বাংলাদেশি ও ৩২ রোহিঙ্গা বন্দী রয়েছেন। বিভিন্ন আইনি জটিলতায় তাঁরা মুক্তি পাননি। রাজ্যের স্বরাষ্ট্র ও পার্বত্যবিষয়ক দপ্তরের প্রতিবেদনে জানানো হয়, হোল্ডিং সেন্টারগুলোতে ২ হাজার ৬৬৭ জনকে রাখার ব্যবস্থা রয়েছে। তবে কয়েকটি জেলায় এখনো হোল্ডিং সেন্টার স্থাপন করা হয়নি।",
-        "details_en": "A total of 532 Bangladeshis and 32 Rohingyas remain imprisoned in various West Bengal jails despite finishing their sentences. They were not released due to various legal complications. A report by the state home and hill affairs department stated that holding centres have the capacity to accommodate 2,667 people, though some districts have not yet established holding centres.",
-        "hook_bn": "কারাগারে ৫৩২ বাংলাদেশি বন্দি",
-        "kicker_bn": "কলকাতা হাইকোর্ট",
+        "impact_bn": "সড়ক অবরোধ ও যাতায়াত বন্ধ থাকায় সাধারণ মানুষ ও যাত্রীরা চরম দুর্ভোগে পড়েছেন এবং জরুরি সেবার প্রবেশাধিকার ব্যাহত হয়েছে।",
+        "impact_en": "Road blockades and suspended transport services have caused severe hardship for commuters and raised concerns over access to emergency services.",
+        "details_bn": "২৬ ডিসেম্বর সকালে সদর উপজেলার বিভিন্ন এলাকা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা এসে শহরের লঞ্চ টার্মিনাল ও বিভিন্ন গুরুত্বপূর্ণ পয়েন্টে সড়ক অবরোধ করেন। এর আগে বাসিন্দারা কিছুটা স্বস্তি পেলেও এই ঘটনায় নতুন করে আতঙ্ক ও উদ্বেগ ছড়িয়ে পড়েছে। এছাড়া নরসিংদী, বাগেরহাট, চাঁপাইনবাবগঞ্জ, সিরাজগঞ্জ, ফরিদপুর, টাঙ্গাইল ও মানিকগঞ্জে বাস, প্রাইভেট কার ও ফেরিতে আগুন এবং গাছ কেটে সড়ক অবরোধের মতো নাশকতার ঘটনা ঘটেছে।",
+        "details_en": "On 26 December morning, activities-banned Awami League protesters gathered from various parts of Sadar Upazila to block roads at key points. Although residents experienced a brief lull in tensions, the latest developments renewed anxiety. Meanwhile, separate incidents of sabotage including arson on buses, private cars and ferries, and road blockades by cutting trees were reported in Narsingdi, Bagerhat, Chapainawabganj, Sirajganj, Gopalganj, Faridpur, Tangail and Manikganj.",
+        "hook_bn": "গোপালগঞ্জে সড়ক অবরোধ ও বিক্ষোভ",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "কারাগারে",
-          "৫৩২ বাংলাদেশি",
-          "বন্দি"
+          "সড়ক অবরোধ",
+          "গোপালগঞ্জ",
+          "বিক্ষোভ মিছিল"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
+      "desk_importance": 8.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-26T15:02:15.751591+00:00"
+        "checked_at": "2026-12-26T16:01:55.283091+00:00"
       }
     },
     {
-      "story_id": "971ec4ce-daec-5a69-b252-305c95e5a3d4",
-      "primary_category": "climate_environment",
+      "story_id": "fa061a6e-5135-57f2-8595-ad93c0ff8feb",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "climate_environment",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#BenapoleCustoms",
+        "#ImportExport",
+        "#Benapole"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2021/09/20/benapole_port_truck_traffic.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-26T13:25:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 5.5051,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/import-export-benapole-remain-suspended-two-days-1643526",
+          "title": "Import-export via Benapole to remain suspended for two days",
+          "snippet": "Import-export via Benapole to remain suspended for two days"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/ocmjnjby68",
+          "title": "বেনাপোল স্থলবন্দরে আমদানি-রপ্তানি বন্ধের ঘোষণা সিঅ্যান্ডএফ অ্যাসোসিয়েশনের, জানে না কর্তৃপক্ষ",
+          "snippet": "বেনাপোল স্থলবন্দরে আমদানি-রপ্তানি বন্ধের ঘোষণা সিঅ্যান্ডএফ অ্যাসোসিয়েশনের, জানে না কর্তৃপক্ষ"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/benapole-customs-to-suspend-operations-for-two-days",
+          "title": "Benapole Customs to suspend operations for two days",
+          "snippet": "Benapole Customs to suspend operations for two days"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/benapole-land-port-import-export-halted-2/",
+          "title": "বেনাপোল স্থলবন্দরে আমদানি-রফতানি সাময়িক বন্ধ",
+          "snippet": "বেনাপোল স্থলবন্দরে আমদানি-রফতানি সাময়িক বন্ধ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বেনাপোল কাস্টমসে দুই দিন আমদানি-রপ্তানি কার্যক্রম বন্ধ থাকবে",
+        "title_en": "Import and export activities at Benapole Customs to remain suspended for two days",
+        "summary_bn": "দেশের সার্বিক পরিস্থিতি বিবেচনা করে আগামী ২৭ ও ২৮ ডিসেম্বর বেনাপোল কাস্টমস হাউসের আমদানি-রপ্তানি কার্যক্রম বন্ধ রাখার ঘোষণা দেওয়া হয়েছে।",
+        "summary_en": "Import and export activities at Benapole Customs House will remain suspended for two days on 27 and 28 December citing the prevailing situation.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T13:25:00+00:00",
+        "lead_bn": "দেশের সার্বিক পরিস্থিতি বিবেচনা করে আগামী ২৭ ও ২৮ ডিসেম্বর বেনাপোল কাস্টমস হাউসের আমদানি-রপ্তানি কার্যক্রম বন্ধ রাখার ঘোষণা দেওয়া হয়েছে।",
+        "lead_en": "Import and export activities at Benapole Customs House will remain suspended for two days on 27 and 28 December citing the prevailing situation.",
+        "bullets_bn": [
+          "বেনাপোল সিঅ্যান্ডএফ এজেন্ট অ্যাসোসিয়েশন মাইকিং ও বিজ্ঞপ্তির মাধ্যমে এই সিদ্ধান্তের কথা জানিয়েছে।",
+          "অ্যাসোসিয়েশনের সাধারণ সম্পাদক এমদাদুল হক লতা সামগ্রিক পরিস্থিতি বিবেচনায় এই দুই দিন কার্যক্রম বন্ধ থাকার কথা বলেছেন।",
+          "পরিস্থিতি স্বাভাবিক হলে কার্যক্রম পুনরায় শুরু হবে বলে জানানো হয়েছে।"
+        ],
+        "bullets_en": [
+          "The Benapole C&F Agents Association announced the suspension through a microphone campaign and notices.",
+          "Md Emdadul Haque Lata, general secretary of the association, cited the overall situation for the two-day suspension.",
+          "Operations would resume once the situation returned to normal."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সংগঠনের পক্ষ থেকে সদস্যদের পণ্য ছাড়করণ, বুকিং ও দাপ্তরিক কাগজপত্রের কাজে যাতে কোনো অসুবিধা না হয়, সে জন্য আগে থেকেই প্রয়োজনীয় প্রস্তুতি নিতে বলা হয়েছে। পাশাপাশি বন্ধের সময় কাস্টমস অফিসের কার্যক্রম ও পণ্য ছাড়করণের বিষয়ে প্রয়োজনীয় ব্যবস্থা নেওয়া হবে বলে জানানো হয়েছে।",
+        "details_en": "Members have been asked to make necessary preparations in advance to avoid inconvenience in goods clearance, booking and official paperwork. The association said it would make necessary arrangements regarding customs office activities and goods clearance during the closure.",
+        "hook_bn": "২৭ ও ২৮ ডিসেম্বর বেনাপোলে আমদানি-রপ্তানি বন্ধ",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "আমদানি-রপ্তানি বন্ধ",
+          "বেনাপোল কাস্টমস",
+          "দুই দিন স্থগিত"
+        ],
+        "share_value": true,
+        "question_bn": "বেনাপোলে আমদানি-রপ্তানি দুই দিন বন্ধ থাকার বিষয়ে ব্যবসায়ীদের প্রস্তুতি কেমন হওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T16:01:55.283091+00:00"
+      }
+    },
+    {
+      "story_id": "cdc41fa4-74ae-501c-8bc6-9cb0cdf9c2ad",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#PesticideManagement",
-        "#BangladeshAgriculture",
-        "#SafeFood"
+        "#Chapainawabganj",
+        "#AwamiLeague",
+        "#GrameenBank",
+        "#BangladeshPolice"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/FE%20roundtable.jpeg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/26/chapai_grameen_bank.jpeg",
       "image_caption": null,
-      "published_at": "2026-12-26T14:21:08+00:00",
+      "published_at": "2026-12-26T15:25:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4048,
+      "importance_score": 7.25,
+      "rank_score": 5.075,
       "sources": [
         {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/experts-call-national-shift-towards-responsible-pesticide-management-4370206",
-          "title": "Experts call for a national shift towards responsible pesticide management",
-          "snippet": "Experts call for a national shift towards responsible pesticide management"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/7-cops-injured-al-activists-clash-police-chapainawabganj-grameen-bank-office-set-fire",
+          "title": "7 cops injured as AL activists clash with police in Chapainawabganj, Grameen Bank office set on fire",
+          "snippet": "7 cops injured as AL activists clash with police in Chapainawabganj, Grameen Bank office set on fire"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/seven-policemen-injured-clash-awami-league-activists-chapainawabganj-4370291",
+          "title": "Seven policemen injured in clash with Awami League activists in Chapainawabganj",
+          "snippet": "Seven policemen injured in clash with Awami League activists in Chapainawabganj"
         }
       ],
       "daily_buzz": {
-        "title_bn": "খাদ্য সরবরাহ শৃঙ্খলে রাসায়নিক বিষ দূর করার তাগিদ বিশেষজ্ঞদের",
-        "title_en": "Experts call for shifting to responsible pesticide management",
-        "summary_bn": "কৃষি বিশেষজ্ঞরা বাংলাদেশের খাদ্য সরবরাহ শৃঙ্খল থেকে বিষাক্ত রাসায়নিকের অবশিষ্টাংশ দূর করতে দায়িত্বশীল কীটনাশক ব্যবস্থাপনার আহ্বান জানিয়েছেন।",
-        "summary_en": "Agricultural experts urged shifting from conventional pesticide management to responsible practices to eliminate toxic chemical residues from Bangladesh's food supply chain.",
+        "title_bn": "চাঁপাইনবাবগঞ্জে সংঘর্ষে ৭ পুলিশ আহত, গ্রামীণ ব্যাংক অফিসে আগুন",
+        "title_en": "Seven cops injured in Chapainawabganj clash, Grameen Bank office torched",
+        "summary_bn": "চাঁপাইনবাবগঞ্জের গোমস্তাপুরে নিষিদ্ধঘোষিত আওয়ামী লীগের নেতাকর্মীদের সঙ্গে সংঘর্ষে সাত পুলিশ সদস্য আহত হয়েছেন এবং একটি গ্রামীণ ব্যাংক শাখা পুড়িয়ে দেওয়া হয়েছে।",
+        "summary_en": "Seven police members were injured in a clash with banned Awami League activists in Chapainawabganj, and a Grameen Bank office was torched.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
+          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-26T14:21:08+00:00",
-        "lead_bn": "কৃষি বিশেষজ্ঞরা বাংলাদেশের খাদ্য সরবরাহ শৃঙ্খল থেকে বিষাক্ত রাসায়নিকের অবশিষ্টাংশ দূর করতে দায়িত্বশীল কীটনাশক ব্যবস্থাপনার আহ্বান জানিয়েছেন।",
-        "lead_en": "Agricultural experts urged shifting from conventional pesticide management to responsible practices to eliminate toxic chemical residues from Bangladesh's food supply chain.",
+        "published_at": "2026-12-26T15:25:00+00:00",
+        "lead_bn": "চাঁপাইনবাবগঞ্জের গোমস্তাপুরে নিষিদ্ধঘোষিত আওয়ামী লীগের নেতাকর্মীদের সঙ্গে সংঘর্ষে সাত পুলিশ সদস্য আহত হয়েছেন এবং একটি গ্রামীণ ব্যাংক শাখা পুড়িয়ে দেওয়া হয়েছে।",
+        "lead_en": "Seven police members were injured in a clash with banned Awami League activists in Chapainawabganj, and a Grameen Bank office was torched.",
         "bullets_bn": [
-          "বক্তারা অর্থায়ন, কৃষি অবকাঠামো উন্নয়ন এবং ভালো কৃষি অনুশীলনের ওপর জোর দেন।",
-          "সংসদীয় কমিটির চেয়ারম্যান ১৪টি নিষিদ্ধ কীটনাশক আমদানির বিষয়ে উদ্বেগ প্রকাশ করেন।",
-          "রাসায়নিকের সঠিক প্রবিধান না থাকলে মাটি নষ্ট ও মারাত্মক রোগ বাড়বে বলে সতর্ক করা হয়।"
+          "পুলিশের ওপর ইটপাটকেল নিক্ষেপ করা হলে পরিস্থিতি নিয়ন্ত্রণে আনতে প্রথমে কাঁদানে গ্যাস ও পরে শটগান ব্যবহার করা হয়।",
+          "অতিরিক্ত পুলিশ সুপার একরামুল হক জানান, আহত সাত পুলিশ সদস্য গোমস্তাপুর উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসাধীন রয়েছেন।",
+          "হামলাকারীরা সড়কে গাছের গুঁড়ি ফেলে ও টায়ার জ্বালিয়ে পথরোধ করে এবং দুটি মোটরসাইকেলে আগুন দেয়।"
         ],
         "bullets_en": [
-          "Speakers underscored the need for financing, agricultural infrastructure development, and adherence to good agricultural practices.",
-          "Parliamentary panel chairman Shahadat Hossain expressed alarm over the import of fourteen banned pesticide compounds.",
-          "Speakers warned that failing to regulate chemical use would damage soil and increase fatal diseases."
-        ],
-        "impact_bn": "রাসায়নিক ব্যবহারের সঠিক প্রবিধান না থাকলে গ্রামীণ কৃষক পরিবারগুলোতে মারাত্মক রোগের হার বাড়তে পারে।",
-        "impact_en": "Failing to introduce proper regulations on chemical use would lead to rising rates of fatal diseases, especially among rural farming families.",
-        "details_bn": "দ্য ফিন্যান্সিয়াল এক্সপ্রেসের আয়োজনে একটি হোটেলে টেকসই কৃষি ও কীটনাশক সংক্রান্ত গোলটেবিল বৈঠকটি অনুষ্ঠিত হয়। এতে সংসদীয় কমিটির চেয়ারম্যান মো. শাহাদাত হোসেন, বাংলাদেশ কৃষি অর্থনীতিবিদ সমিতির মহাসচিব অধ্যাপক এ এস এম গোলাম হাফিজ এবং পিকেএসএফের ব্যবস্থাপনা পরিচালক মোড ফজলুল কাদেরসহ বিশিষ্ট ব্যক্তিরা উপস্থিত ছিলেন।",
-        "details_en": "The Financial Express organised a roundtable on sustainable agriculture and the responsible use of pesticides at a city hotel, attended by various agricultural experts, policymakers, and institutional heads.",
-        "hook_bn": "১৪ নিষিদ্ধ কীটনাশক আমদানিতে উদ্বেগের প্রকাশ",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "নিষিদ্ধ কীটনাশক আমদানি",
-          "সংসদীয় কমিটি",
-          "উদ্বেগ প্রকাশ"
-        ],
-        "share_value": true,
-        "question_bn": "খাদ্যপণ্যের বিষাক্ত রাসায়নিক মুক্ত রাখতে আমাদের কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-26T15:02:15.751591+00:00"
-      }
-    },
-    {
-      "story_id": "63f570d6-c09e-58c8-b20f-a3605c2c91ce",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-26%2Fqkmr29vm%2Frajshahidh109220261226img2026122613230701.jpg?rect=0%2C72%2C1920%2C1008&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
-      "image_caption": null,
-      "published_at": "2026-12-26T14:11:51+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3834,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/uxnyoq4p68",
-          "title": "যে সেফ হোম ছিল মীমের ঠিকানা সেখানেই হলো ধুমধাম করে বিয়ে",
-          "snippet": "যে সেফ হোম ছিল মীমের ঠিকানা সেখানেই হলো ধুমধাম করে বিয়ে"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রাজশাহী সেফ হোমে বাক ও শ্রবণপ্রতিবন্ধী মীমের বিয়ে অনুষ্ঠিত হয়েছে",
-        "title_en": "Marriage of speech and hearing impaired Meem held at Rajshahi Safe Home",
-        "summary_bn": "আদালতের মাধ্যমে রাজশাহী সেফ হোমে ঠাঁই পাওয়া বাক ও শ্রবণপ্রতিবন্ধী মীমের ছয় বছর পর সেখানেই ধুমধাম করে বিয়ে হয়েছে।",
-        "summary_en": "Speech and hearing impaired Meem, who took shelter at Rajshahi Safe Home through court, got married there with grand arrangements after six years.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-26T14:11:51+00:00",
-        "lead_bn": "আদালতের মাধ্যমে রাজশাহী সেফ হোমে ঠাঁই পাওয়া বাক ও শ্রবণপ্রতিবন্ধী মীমের ছয় বছর পর সেখানেই ধুমধাম করে বিয়ে হয়েছে।",
-        "lead_en": "Speech and hearing impaired Meem, who took shelter at Rajshahi Safe Home through court, got married there with grand arrangements after six years.",
-        "bullets_bn": [
-          "মীমের জীবনসঙ্গী হয়েছেন রাজশাহীর পুঠিয়া উপজেলার নয়াপাড়া গ্রামের মো. সুমন আলী।",
-          "বিয়েতে রাজশাহী জেলা প্রশাসন ও সমাজসেবা অধিদপ্তর অভিভাবকের ভূমিকা পালন করে।",
-          "বিয়ে শেষে জেলা প্রশাসক মীমকে বর সুমন আলীর হাতে তুলে দেন।"
-        ],
-        "bullets_en": [
-          "Md. Suman Ali from Noyapara village of Puthia upazila in Rajshahi became Meem's life partner.",
-          "Rajshahi district administration and Department of Social Services played the role of guardians in the wedding.",
-          "After the wedding, the Deputy Commissioner handed over Meem to groom Suman Ali."
+          "Police initially fired tear gas and later used shotguns to control the situation after being pelted with brick chips.",
+          "Additional Superintendent of Police Ekramul Haque said the seven injured police personnel are receiving treatment at Gomostapur Upazila Health Complex.",
+          "Attackers blocked roads with tree trunks and burning tyres, and set two motorcycles on fire."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "১৫ বছর বয়সে পাবনার আমিনপুরে পাওয়া যাওয়ার পর মীমকে ২০২০ সালের ১৪ সেপ্টেম্বর আদালতের মাধ্যমে রাজশাহী সেফ হোমে পাঠানো হয়েছিল। সেফ হোমের উপ-তত্ত্বাবধায়ক কাজী ফাহিমা মুননী জানান, রাজশাহী পলিটেকনিক ইনস্টিটিউট থেকে মেকানিক্যাল টেকনোলজিতে ডিপ্লোমা করা সুমন আলীর প্রস্তাব পাওয়ার পর পুঠিয়া উপজেলা সমাজসেবা কার্যালয় ও স্থানীয় জনপ্রতিনিধিদের মাধ্যমে খোঁজখবর নেওয়া হয়। পরে আদালতের অনুমতি, প্রশাসনিক সিদ্ধান্ত এবং সেফ হোমের ব্যবস্থাপনা কমিটির অনুমোদন নিয়ে এই বিয়ের আয়োজন করা হয়।",
-        "details_en": "After being found in Aminpur of Pabna at the age of 15, Meem was sent to Rajshahi Safe Home through the court on 14 September 2020. Safe Home deputy supervisor Kazi Fahima Munni said that after receiving a proposal from Suman Ali, who holds a diploma in mechanical technology from Rajshahi Polytechnic Institute, inquiries were made through Puthia upazila social services office and local public representatives. Later, the wedding was arranged with court permission, administrative decision and approval of the safe home management committee.",
-        "hook_bn": "'মেয়েটা একটা পরিবার পাক'",
+        "details_bn": "পুলিশ ও স্থানীয় সূত্রে জানা যায়, ২৬ ডিসেম্বর বিকেলে উপজেলার বাঙ্গাবাড়ী ইউনিয়নের সন্তোষপুর বাজারে আওয়ামী লীগ ও এর অঙ্গসংগঠনের নেতাকর্মীরা জড়ো হয়েছেন—এমন খবর পেয়ে গোমস্তাপুর থানার ভারপ্রাপ্ত কর্মকর্তা ২০ জন পুলিশ সদস্য নিয়ে ঘটনাস্থলে পৌঁছালে এই সংঘর্ষের সূত্রপাত হয়। পুলিশ চলে যাওয়ার পর হামলাকারীরা পুনরায় সংগঠিত হয়ে গ্রামীণ ব্যাংক শাখা ভাঙচুর ও অগ্নিসংযোগ করে।",
+        "details_en": "According to police and local sources, the incident took place on 26 December after the officer-in-charge of Gomostapur Police Station reached Santoshpur Bazar in Bangabari Union with 20 personnel following reports that Awami League activists had gathered. After police left, the attackers regrouped and vandalised and set fire to the Grameen Bank branch.",
+        "hook_bn": "চাঁপাইনবাবগঞ্জে সংঘর্ষে ৭ পুলিশ আহত",
         "kicker_bn": null,
         "beats_bn": [
-          "সেফ হোমে বিয়ে",
-          "রাজশাহী",
-          "মীমের নতুন জীবন"
+          "সংঘর্ষে আহত",
+          "চাঁপাইনবাবগঞ্জ",
+          "৭ পুলিশ"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
+      "desk_importance": 7.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-26T15:02:15.751591+00:00"
+        "checked_at": "2026-12-26T16:01:55.283091+00:00"
       }
     },
     {
-      "story_id": "b4e11789-3f32-59cc-9b3a-487db37d8277",
+      "story_id": "716f47a9-27d1-51ab-82bb-1411bf27a5ef",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#DepartmentOfShipping",
+        "#ChittagongPortAuthority",
+        "#BWTCC"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/04/02/lighter_vessel_ctg_ii.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-26T15:40:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5264,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/shipping-regulator-suspends-certificates-31-lighter-vessels-rule-violations-1643651",
+          "title": "Shipping regulator suspends certificates of 31 lighter vessels for rule violations",
+          "snippet": "Shipping regulator suspends certificates of 31 lighter vessels for rule violations"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নিয়ম লঙ্ঘনের অভিযোগে ৩১টি লাইটার জাহাজের সনদ স্থগিত করেছে শিপিং অধিদপ্তর।",
+        "title_en": "Shipping regulator suspends certificates of 31 lighter vessels for rule violations.",
+        "summary_bn": "মার্চেন্ট শিপিং কার্গো ট্রান্সপোর্ট পলিসি ২০২৪ লঙ্ঘন করে পণ্য পরিবহনের অভিযোগে ৩১টি লাইটার জাহাজের নিবন্ধন, সার্ভে ও বে-ক্রসিং সনদ স্থগিত করেছে শিপিং অধিদপ্তর।",
+        "summary_en": "The Department of Shipping has suspended registration, survey and bay-crossing certificates of 31 lighter vessels for illegally transporting goods violating policy.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T15:40:00+00:00",
+        "lead_bn": "মার্চেন্ট শিপিং কার্গো ট্রান্সপোর্ট পলিসি ২০২৪ লঙ্ঘন করে পণ্য পরিবহনের অভিযোগে ৩১টি লাইটার জাহাজের নিবন্ধন, সার্ভে ও বে-ক্রসিং সনদ স্থগিত করেছে শিপিং অধিদপ্তর।",
+        "lead_en": "The Department of Shipping has suspended registration, survey and bay-crossing certificates of 31 lighter vessels for illegally transporting goods violating policy.",
+        "bullets_bn": [
+          "জাহাজগুলো পণ্য পরিবহনের আগে বাংলাদেশ ওয়াটার ট্রান্সপোর্ট কোঅর্ডিনেশন সেল বা বিডব্লিউটিসিসি থেকে বরাদ্দ বা ছাড়পত্র নেয়নি।",
+          "শিপিং অধিদপ্তরের মহাপরিচালক কমোডোর শফিউল বারী জানান, প্রায় ১৫০টি লাইটার জাহাজ ডিজিটাল ভেসেল ম্যানেজমেন্ট সফটওয়্যারে নিবন্ধিত হয়নি।",
+          "অধিদপ্তর চট্টগ্রাম বন্দর কর্তৃপক্ষের চেয়ারম্যানকে জাহাজগুলো যাতে পণ্য বহন করতে না পারে, সে জন্য পদক্ষেপ নিতে অনুরোধ জানিয়েছে।"
+        ],
+        "bullets_en": [
+          "The vessels violated Section 7.1 by failing to obtain allocation or clearance from the Bangladesh Water Transport Coordination Cell.",
+          "Department of Shipping Director General Commodore Shafiul Bari stated that around 150 lighter vessels have not registered under the digital vessel management software.",
+          "The department requested the chairman of the Chittagong Port Authority to take steps to prevent the vessels from carrying cargo."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নীতিমালার ধারা ৭.১ অনুযায়ী, সমুদ্রের নোঙর করা মাদার ভেসেল বা নদীপারের বিভিন্ন কূল থেকে পণ্য পরিবহনের পূর্বে বিডব্লিউটিসিসি-র ছাড়পত্র নেওয়া বাধ্যতামূলক। কারখানা ও কোম্পানিগুলো নিজস্ব লাইটার জাহাজে পণ্য পরিবহনের ক্ষেত্রে অধিদপ্তর থেকে ছাড় নিয়ে তা করতে পারে, তবে অতিরিক্ত জাহাজের জন্য বিডব্লিউটিসিসি-র বরাদ্দ প্রয়োজন হয়।",
+        "details_en": "Under Section 7.1, lighter vessels must obtain allocation or clearance from BWTCC before transporting goods from mother vessels or river ports. Factories and companies owning vessels can transport their own goods subject to an exemption.",
+        "hook_bn": "৩১ লাইটার জাহাজের সনদ স্থগিত",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "সনদ স্থগিত",
+          "৩১ লাইটার জাহাজ",
+          "নিয়ম লঙ্ঘন"
+        ],
+        "share_value": false,
+        "question_bn": "নিয়ম মেনে লাইটার জাহাজ পরিচালনার এই পদক্ষেপকে আপনি কীভাবে দেখছেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T16:01:55.283091+00:00"
+      }
+    },
+    {
+      "story_id": "dd6941ef-aea6-5c31-94d4-6622bf214355",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
+        "world_diplomacy"
       ],
       "region": "international",
       "tags": [
         "#Geopolitics",
         "#Diplomacy"
       ],
-      "image_url": "https://static.dw.com/image/80297448_6.jpg",
+      "image_url": "https://images.unsplash.com/photo-1723056416947-4ca0f01c229a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dHdlbnR5JTIwcGVvcGxlJTIwaW5jbHVkaW5nJTIwYmFuZ2xhZGVzaGklMjBkaXBsb21hY3l8ZW58MXwwfHx8MTc5ODMwMDkwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-26T14:41:00+00:00",
+      "published_at": "2026-12-26T15:32:01+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4512,
+      "importance_score": 6.0,
+      "rank_score": 3.4994,
       "sources": [
         {
-          "name": "DW বাংলা",
-          "url": "https://www.dw.com/bn/তুষারধসে-কাশ্মীরে-নিহত-অন্তত-সাত-নিখোঁজ-শিশু/a-80298344?maca=ben-rss-ben-all-3197-rdf",
-          "title": "তুষারধসে কাশ্মীরে নিহত অন্তত সাত, নিখোঁজ শিশু",
-          "snippet": "তুষারধসে কাশ্মীরে নিহত অন্তত সাত, নিখোঁজ শিশু"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1194198",
+          "title": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
+          "snippet": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কাশ্মীরে পৃথক তুষারধস ও পাথর পড়ে নিহত সাত",
-        "title_en": "Seven killed in separate avalanches and falling rocks in Kashmir",
-        "summary_bn": "ভারতনিয়ন্ত্রিত কাশ্মীরে ভারী তুষারপাত ও দুর্যোগের মধ্যে পৃথক দুটি দুর্ঘটনায় চার বছরের এক শিশুসহ অন্তত সাত জনের মৃত্যু হয়েছে।",
-        "summary_en": "At least seven people, including a four-year-old child, died in two separate accidents amid heavy snowfall and severe weather in Indian-administered Kashmir.",
+        "title_bn": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলায় বাংলাদেশিসহ ২৬ জন হতাহত হয়েছেন।",
+        "title_en": "Twenty-six people, including a Bangladeshi, were killed and injured in Houthi missile attack in Saudi Arabia.",
+        "summary_bn": "সৌদি আরবের রিয়াদে হুথি বিদ্রোহীদের ছোড়া ক্রুজ ক্ষেপণাস্ত্র ধ্বংসের পর ধ্বংসাবশেষ পড়ে দুই নারী নিহত ও বাংলাদেশিসহ ২৪ জন আহত হয়েছেন।",
+        "summary_en": "Two women were killed and 24 others, including a Bangladeshi, were injured after falling debris from a destroyed Houthi cruise missile in Riyadh, Saudi Arabia.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-26T15:32:01+00:00",
+        "lead_bn": "সৌদি আরবের রিয়াদে হুথি বিদ্রোহীদের ছোড়া ক্রুজ ক্ষেপণাস্ত্র ধ্বংসের পর ধ্বংসাবশেষ পড়ে দুই নারী নিহত ও বাংলাদেশিসহ ২৪ জন আহত হয়েছেন।",
+        "lead_en": "Two women were killed and 24 others, including a Bangladeshi, were injured after falling debris from a destroyed Houthi cruise missile in Riyadh, Saudi Arabia.",
+        "bullets_bn": [
+          "সৌদি আরবের রিয়াদে হুথি বিদ্রোহীদের ছোড়া একটি ক্রুজ ক্ষেপণাস্ত্র ধ্বংস করা হয়।",
+          "ক্ষেপণাস্ত্রটি ধ্বংসের পর এর ধ্বংসাবশেষ পড়ার কারণে হতাহতের এই ঘটনা ঘটে।",
+          "এই হামলায় বাংলাদেশিসহ মোট ২৬ জন হতাহত হয়েছেন।"
+        ],
+        "bullets_en": [
+          "A cruise missile fired by Houthi rebels was destroyed in Riyadh, Saudi Arabia.",
+          "The casualties occurred due to falling debris after the missile was destroyed.",
+          "A total of twenty-six people, including a Bangladeshi, were casualties in this attack."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় বাংলাদেশিসহ ২৬ জন হতাহত",
+        "kicker_bn": null,
+        "beats_bn": [
+          "২৬ জন হতাহত",
+          "সৌদি আরব",
+          "ক্ষেপণাস্ত্র হামলা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-26T16:01:55.283091+00:00"
+      }
+    },
+    {
+      "story_id": "4c2f8d24-75cc-5174-ac9d-35fc64e4eb62",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#Houthi",
+        "#Taiz",
+        "#Yemen"
+      ],
+      "image_url": "https://th-i.thgim.com/public/news/national/lncfzo/article71859790.ece/alternates/LANDSCAPE_1200/AFP__20261226__E3F28NQ__v1__HighRes__YemenSaudiIranUsIsraelWar.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-26T15:12:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4326,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+          "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+          "snippet": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইয়েমেনের তাইজে হুথি ড্রোন হামলায় নিহত ৭, আহত ৬০",
+        "title_en": "Seven killed and 60 wounded in Houthi drone strike in Yemen's Taiz",
+        "summary_bn": "ইয়েমেনের তাইজ শহরে বাস্তুচ্যুত মানুষের আশ্রিত একটি স্কুলে হুথি ড্রোন হামলায় সাতজন বেসামরিক নাগরিক নিহত ও ৬০ জন আহত হয়েছেন।",
+        "summary_en": "A Houthi drone strike killed seven civilians and wounded 60 others at a school sheltering displaced people in Yemen's Taiz.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "climate_environment"
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-26T14:41:00+00:00",
-        "lead_bn": "ভারতনিয়ন্ত্রিত কাশ্মীরে ভারী তুষারপাত ও দুর্যোগের মধ্যে পৃথক দুটি দুর্ঘটনায় চার বছরের এক শিশুসহ অন্তত সাত জনের মৃত্যু হয়েছে।",
-        "lead_en": "At least seven people, including a four-year-old child, died in two separate accidents amid heavy snowfall and severe weather in Indian-administered Kashmir.",
+        "published_at": "2026-12-26T15:12:00+00:00",
+        "lead_bn": "ইয়েমেনের তাইজ শহরে বাস্তুচ্যুত মানুষের আশ্রিত একটি স্কুলে হুথি ড্রোন হামলায় সাতজন বেসামরিক নাগরিক নিহত ও ৬০ জন আহত হয়েছেন।",
+        "lead_en": "A Houthi drone strike killed seven civilians and wounded 60 others at a school sheltering displaced people in Yemen's Taiz.",
         "bullets_bn": [
-          "গুরেজ এলাকায় তুষারধসে চার বছরের এক শিশুসহ তিনজনের মৃত্যু হয়েছে এবং একটি শিশুকন্যা নিখোঁজ রয়েছে।",
-          "বানিহালের কাছে পর্যটকবাহী একটি গাড়ির ওপর বিশাল পাথর পড়ে চার পর্যটকের নিহত হয়েছেন।",
-          "জম্মু ও কাশ্মীরের মুখ্যমন্ত্রীর দপ্তর জানিয়েছে, তুলাইল এলাকায় নিখোঁজ শিশুটির সন্ধানে উদ্ধারকাজ চলছে।"
+          "ইয়েমেনের সরকারি সামরিক মুখপাত্র মাজিদ আব্দুল্লাহ আল-নুজাইলি এ তথ্য জানিয়েছেন।",
+          "হামলার শিকার স্কুলটিতে বাস্তুচ্যুত মানুষেরা আশ্রয় নিয়েছিলেন।",
+          "তাইজে বেসামরিক লোকজনের ওপর অপরাধ চালিয়ে যাওয়ার অভিযোগ আনা হয়েছে হুথিদের বিরুদ্ধে।"
         ],
         "bullets_en": [
-          "Three people, including a four-year-old child, died and another girl went missing in an avalanche in the Gurez area.",
-          "Four tourists were killed when a giant boulder fell on a tourist vehicle near Banihal.",
-          "The office of the Chief Minister of Jammu and Kashmir stated that rescue operations are underway to find the missing child in the Tulail area."
+          "Military spokesperson Majed Abdullah Al-Nuzaily provided the information on X.",
+          "The strike hit a school sheltering displaced people in the city.",
+          "The Houthis were accused of continuing to commit crimes against civilians in Taiz."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ভারী তুষারপাত ও টানা বৃষ্টিতে কাশ্মীরের যোগাযোগব্যবস্থা বিপর্যস্ত হয়ে পড়েছে। শ্রীনগর বিমানবন্দরে উড়ান চলাচল বন্ধ রাখা হয়েছে এবং ট্রেন ও সড়ক যোগাযোগ ব্যাহত হয়েছে। আবহাওয়া দপ্তরের পূর্বাভাস অনুযায়ী, ২৮ ডিসেম্বর পর্যন্ত আরও ভারী তুষারপাত হতে পারে। পরিস্থিতি মোকাবিলায় ক্ষতিগ্রস্ত এলাকায় খাদ্য, চিকিৎসা ও বিদ্যুৎ সরবরাহ নিশ্চিত করার পাশাপাশি জরুরি পরিষেবা দ্রুত স্বাভাবিক করার নির্দেশ দিয়েছেন মুখ্যমন্ত্রী ওমর আবদুল্লাহ।",
-        "details_en": "Heavy snowfall and continuous rain have disrupted communication systems in Kashmir. Flight operations at Srinagar airport have been suspended, and train and road communications have been disrupted. According to the meteorological department forecast, more heavy snowfall may occur until December 28. Chief Minister Omar Abdullah has directed to ensure food, medical, and electricity supplies in the affected areas and to quickly restore emergency services to cope with the situation.",
-        "hook_bn": "কাশ্মীরে তুষারধসে শিশুসহ নিহত সাত",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "ইয়েমেনের আন্তর্জাতিকভাবে স্বীকৃত সরকারের বাহিনী ও ইরান সমর্থিত হুথিদের মধ্যকার চলমান লড়াইয়ের মধ্যেই এই হামলার ঘটনা ঘটেছে। তাইজের পূর্ব ও পশ্চিমাঞ্চলে আবাসিক এলাকায় গোলাবর্ষণ এবং বেসামরিক লোকজনের বাড়িঘরে তল্লাশির অভিযোগও রয়েছে।",
+        "details_en": "The strike came amid escalating fighting between Yemen's Iran-aligned Houthis and government forces. Military officials stated that the Houthis had also shelled residential districts in the east and west of the city and raided civilian homes.",
+        "hook_bn": "তাইজে ড্রোন হামলায় নিহত ৭ আহত ৬০",
+        "kicker_bn": null,
         "beats_bn": [
-          "নিহত সাত",
-          "কাশ্মীর",
-          "তুষারধস"
+          "ড্রোন হামলা",
+          "তাইজ স্কুল",
+          "নিহত ৭"
         ],
-        "share_value": true,
+        "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-26T15:02:15.751591+00:00"
-      }
-    },
-    {
-      "story_id": "d86e7ea0-02de-544e-b2f9-c503edcc3cab",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#China",
-        "#LabGrownDiamonds",
-        "#Zhengzhou",
-        "#PaulZimnisky"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Diamond.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-26T12:51:49+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2067,
-      "sources": [
-        {
-          "name": "The Daily Star Business",
-          "url": "https://www.thedailystar.net/business/news/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-4370166",
-          "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
-          "snippet": "China's lab-grown diamond boom, fading demand squeeze global industry"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চিনের সস্তা ল্যাবরেটরি হীরা বিশ্ব বাজারে প্রাকৃতিক হিরার চাহিদা কমিয়ে দিচ্ছে।",
-        "title_en": "China's cheap lab-grown diamonds and fading demand are squeezing the global industry.",
-        "summary_bn": "চিন প্রচুর পরিমাণে সস্তা ল্যাবরেটরি হীরা উৎপাদন করছে এবং চিনা ক্রেতারা প্রাকৃতিক হীরা থেকে মুখ ফিরিয়ে নিচ্ছে।",
-        "summary_en": "China is churning out vast quantities of cheap lab-grown stones while Chinese buyers turn away from natural diamonds.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-26T12:51:49+00:00",
-        "lead_bn": "চিন প্রচুর পরিমাণে সস্তা ল্যাবরেটরি হীরা উৎপাদন করছে এবং চিনা ক্রেতারা প্রাকৃতিক হীরা থেকে মুখ ফিরিয়ে নিচ্ছে।",
-        "lead_en": "China is churning out vast quantities of cheap lab-grown stones while Chinese buyers turn away from natural diamonds.",
-        "bullets_bn": [
-          "ল্যাবরেটরি হীরা প্রাকৃতিক পাথরের মতো একই রাসায়নিক গঠন ও শারীরিক বৈশিষ্ট্য সম্পন্ন হলেও দাম অনেক কম।",
-          "পল জিমনিস্কির তথ্য অনুযায়ী ল্যাবরেটরি হীরা বর্তমানে প্রাকৃতিক পাথরের চেয়ে ৯০ শতাংশ থেকে ৯৫ শতাংশ কম দামে বিক্রি হয়।",
-          "চিনের উৎপাদন ২০২৫ সালের ২৮ মিলিয়ন ক্যারেট থেকে বেড়ে ২০৩০ সালের মধ্যে ৫২ মিলিয়ন ক্যারেটে পৌঁছাবে বলে প্রাক্কলন করা হয়েছে।"
-        ],
-        "bullets_en": [
-          "Lab-grown diamonds have the same chemical composition and physical properties as natural stones but are far cheaper.",
-          "Lab-grown diamonds now sell at a 90% to 95% discount to natural stones, according to analyst Paul Zimnisky.",
-          "China's output is projected to grow from 28 million carats in 2025 to 52 million carats by 2030."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "চিনের ঝেংঝৌর বাসিন্দা ৩৯ বছর বয়সী ওয়াং জিংনা এই বছর সিন্থেটিক হীরা গহনার জন্য প্রায় ৫০ হাজার ইউয়ান বাজেট করেছেন। হেনান ঝংয়ুয়ান জুয়েলারি ইনোভেশন ইন্ডাস্ট্রি রিসার্চ ইনস্টিটিউটের তথ্য অনুসারে, চিনা নির্মাতারা ২০২০-২০২২ সালের উত্পাদন বৃদ্ধির সময় উৎপাদন বাড়িয়েছে এবং বর্তমানে বৈশ্বিক ল্যাবরেটরি রাফ ডায়মন্ড উৎপাদন ক্ষমতার প্রায় ৬৩ শতাংশ নিয়ন্ত্রণ করে।",
-        "details_en": "Wang Jingna, 39, from Zhengzhou, has budgeted around 50,000 yuan for synthetic diamond jewellery this year. Chinese manufacturers ramped up production during a boom in 2020-2022 and now account for about 63 percent of global lab-grown rough diamond production capacity, according to the Henan Zhongyuan Jewellery Innovation Industry Research Institute.",
-        "hook_bn": "ল্যাবরেটরি হীরার উৎপাদন বাড়াচ্ছে চিন",
-        "kicker_bn": "দাম কমছে",
-        "beats_bn": [
-          "উৎপাদন বাড়ছে",
-          "চিন",
-          "৫ কোটি ক্যারেট"
-        ],
-        "share_value": true,
-        "question_bn": "প্রাকৃতিক হীরার তুলনায় সস্তা ল্যাবরেটরি হীরা নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 3.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-26T15:02:15.751591+00:00"
+        "checked_at": "2026-12-26T16:01:55.283091+00:00"
       }
     }
   ]
