@@ -33,6 +33,7 @@ from typing import List, Optional
 import requests
 from firebase_admin import firestore
 
+from pipeline.collectors.photo_url import original_photo
 from pipeline.config import INTEREST_CATEGORIES
 from pipeline.storage.firebase_service import get_firestore_client
 from pipeline.social import reel_opening
@@ -276,11 +277,7 @@ def reel_image(story: dict) -> Optional[str]:
     url = story.get("image_url") or ""
     if not url or "unsplash.com" in url:
         return None
-    if "media.prothomalo.com" in url:
-        # Their share images carry a branded banner added through URL parameters
-        # (overlay=...); the plain photo is the same address without them.
-        url = url.split("?")[0] + "?w=1200&auto=format%2Ccompress"
-    return url
+    return original_photo(url)
 
 
 MIN_PHOTO_BYTES = 15_000      # smaller than this is a placeholder or tracking pixel
@@ -1331,6 +1328,9 @@ def _clip_and_story(db, clip_id: str):
 def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
     from pipeline.social import telegram_clips as tgc
     ref, clip, story = _clip_and_story(db, clip_id)
+    if clip.get("status") != "rendering":      # cancelled while the job was waiting to start
+        print(f"Clip {clip_id} is {clip.get('status')}; not rendering.")
+        return
     try:
         opening = {}
         with tempfile.TemporaryDirectory() as workdir:
@@ -1351,20 +1351,27 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
                 src = tgc.download_file(clip["file_id"], os.path.join(workdir, "clip_src"))
                 total = render_footage_reel(story, src, credit, base_url, workdir, out_path)
         print(f"Rendered clip Reel {out_path} ({total:.1f}s, {os.path.getsize(out_path) // 1024} KB)")
+        if (ref.get().to_dict() or {}).get("status") != "rendering":
+            print(f"Clip {clip_id} was cancelled while rendering; no preview sent.")
+            return
         file_id = tgc.deliver_preview(db, clip, out_path,
                                       f"প্রিভিউ ({total:.0f} সেকেন্ড): {story['daily_buzz']['title_bn']}"
                                       + (f"\nসূত্র দেখাবে: {clip.get('credit')}" if clip.get("credit") else ""))
-        ref.set({"status": "preview_sent", "preview_file_id": file_id,
-                 "duration_s": total, "voice_used": story.get("_voice_used", False), "opening": opening, "updated_at": datetime.now(timezone.utc).isoformat()}, merge=True)
+        if not tgc.move_clip(db, clip_id, "preview_sent", ("rendering",), preview_file_id=file_id, duration_s=total,
+                             voice_used=story.get("_voice_used", False), opening=opening):
+            return                             # cancelled in the last moment
         _studio_status(db, clip, "rendered")
         # Studio "Publish" requests were already previewed in the Studio: post without a tap.
         if clip.get("auto_approve") == "now":
-            ref.set({"status": "approved_now"}, merge=True)
-            telegram_post(db, clip_id)
+            if tgc.move_clip(db, clip_id, "approved_now", ("preview_sent",)):
+                telegram_post(db, clip_id)
         elif clip.get("auto_approve") == "slot":
-            ref.set({"status": "approved_slot"}, merge=True)
-            _studio_status(db, clip, "waiting_slot")
+            if tgc.move_clip(db, clip_id, "approved_slot", ("preview_sent",)):
+                _studio_status(db, clip, "waiting_slot")
     except Exception as err:
+        if (ref.get().to_dict() or {}).get("status") == "cancelled":
+            print(f"Clip {clip_id} was cancelled; ignoring: {err}")
+            return
         ref.set({"status": "failed", "error": str(err)[:400]}, merge=True)
         _studio_status(db, clip, "failed", error=str(err)[:300])
         tgc.tell_about_clip(db, clip, f"রিল তৈরি করা যায়নি: {str(err)[:300]}")
@@ -1374,10 +1381,10 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
 def telegram_post(db, clip_id: str):
     from pipeline.social import telegram_clips as tgc
     ref, clip, story = _clip_and_story(db, clip_id)
-    if clip.get("status") not in ("approved_now", "approved_slot"):
-        print(f"Clip {clip_id} is {clip.get('status')}; not posting.")
+    # Only one job gets past this line, and only if nobody cancelled in the meantime.
+    if not tgc.move_clip(db, clip_id, "posting", ("approved_now", "approved_slot")):
+        print(f"Clip {clip_id} is {(ref.get().to_dict() or {}).get('status')}; not posting.")
         return
-    ref.set({"status": "posting"}, merge=True)
     workdir = tempfile.mkdtemp()
     video = os.path.join(workdir, "reel.mp4")
     try:
@@ -1389,7 +1396,7 @@ def telegram_post(db, clip_id: str):
         platforms = clip.get("platforms") or ["facebook", "instagram"]
         video_id = upload_reel(video, caption) if "facebook" in platforms else None
     except Exception as err:
-        ref.set({"status": "failed", "error": str(err)[:400]}, merge=True)
+        ref.set({"status": "failed", "post_failed": True, "error": str(err)[:400]}, merge=True)
         tgc.tell_about_clip(db, clip, f"ফেসবুকে পোস্ট করা যায়নি: {str(err)[:300]}")
         raise
     print(f"Posted clip Reel: video_id {video_id}" if video_id else "Facebook skipped (not chosen in the Studio)")

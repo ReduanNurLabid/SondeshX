@@ -11,6 +11,13 @@ export function toBanglaDigits(input: any): string {
   return text;
 }
 
+/** Names the outlet a story photo belongs to; stock photos are marked as representative. */
+export function photoCredit(story: { image_url?: string | null; sources?: { name: string }[] }, isBn: boolean): string {
+  if ((story.image_url || '').includes('unsplash.com')) return isBn ? 'প্রতীকী ছবি: Unsplash' : 'Representative photo: Unsplash';
+  const outlet = story.sources?.[0]?.name || (isBn ? 'সংশ্লিষ্ট সংবাদমাধ্যম' : 'source outlet');
+  return `${isBn ? 'ছবি' : 'Photo'}: ${outlet}`;
+}
+
 export function stripDayLeakage(text: string): string {
   if (!text) return '';
   const p1 = /(?:গতকাল\s+)?(?:গত\s+)?(?:সোমবার|মঙ্গলবার|বুধবার|বৃহস্পতিবার|শুক্রবার|শনিবার|রবিবার)(?:\s+(?:সকালে|দুপুরে|বিকেলে|সন্ধ্যায়|রাতে))?\s*[,।]?\s*/g;

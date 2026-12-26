@@ -301,7 +301,7 @@ def build_desk_events(
         event.desk = {"importance": importance, "bd_outlets": bd_outlets, "outlets": outlets,
                       "trending": trending_hit, "appeal": appeal}
 
-        match = raw.get("published")
+        match = next(iter(_as_int_list(raw.get("published"))), None)     # 38 or "P38"
         event.published_match = (
             published[match - 1] if isinstance(match, int) and 1 <= match <= len(published) else None
         ) or _known_story(members, published)

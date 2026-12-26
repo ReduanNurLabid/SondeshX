@@ -211,8 +211,8 @@ class Team(Base):
         self.join("photo")
         tgc.show_menus(self.db)
         tgc.show_menus(self.db)
-        self.assertEqual(self.labels(CHAT), [["🎯 রিলের খবর", "👥 টিম", "❓ সাহায্য"]])
-        self.assertEqual(self.labels(RIMI), [["🎯 রিলের খবর", "❓ সাহায্য"]])
+        self.assertEqual(self.labels(CHAT), [["🎯 রিলের খবর", "⏳ পরের রিল", "➕ খবর দিন", "❓ সাহায্য", "👥 টিম"]])
+        self.assertEqual(self.labels(RIMI), [["🎯 রিলের খবর", "⏳ পরের রিল", "➕ খবর দিন", "❓ সাহায্য"]])
         self.assertEqual(self.labels(STRANGER), [])
 
     def test_buttons_do_what_the_commands_do(self):
