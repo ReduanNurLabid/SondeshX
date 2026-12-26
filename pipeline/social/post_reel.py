@@ -20,6 +20,8 @@ import argparse
 import asyncio
 import base64
 import json
+import unicodedata
+import math
 import os
 import subprocess
 import sys
@@ -390,10 +392,14 @@ def _gemini_speech(texts: list, out_wav: str) -> bool:
     return False
 
 
+MIN_PAUSE = 0.15          # shorter gaps are part of a word or between two words
+PAUSE_WEIGHT = 0.35       # how much a longer pause counts against a better fit to the text
+
+
 def _silences(path: str) -> list:
     """(start, end) of pauses in the speech, via ffmpeg silencedetect."""
     log = subprocess.run(
-        ["ffmpeg", "-i", path, "-af", "silencedetect=noise=-35dB:d=0.6", "-f", "null", "-"],
+        ["ffmpeg", "-i", path, "-af", f"silencedetect=noise=-35dB:d={MIN_PAUSE}", "-f", "null", "-"],
         capture_output=True, text=True,
     ).stderr
     starts = [float(x.split("silence_start: ")[1].split()[0]) for x in log.splitlines() if "silence_start: " in x]
@@ -401,34 +407,57 @@ def _silences(path: str) -> list:
     return list(zip(starts, ends))
 
 
-def _boundaries(texts: list, speech_len: float, pauses: list) -> list:
-    """Times where each part after the first begins. Uses the longest pauses, but only
-    if the resulting parts are in proportion to their text (a mid-sentence pause would
-    otherwise switch the on-screen card at the wrong moment); else splits by length."""
+def _spoken_size(text: str) -> float:
+    """How long a text takes to say, in letters: "১২০" is three characters but several words."""
+    return sum(4 if c.isdigit() else 1 if c.isalnum() or unicodedata.category(c).startswith("M") else 0.5
+               for c in text)
+
+
+def _boundaries(texts: list, speech_len: float, pauses: list) -> Optional[list]:
+    """Times where each part after the first begins, always in the middle of a real pause.
+    Of all pauses, takes the ones that divide the speaking time most like the text and
+    prefers longer ones. None if no choice fits: the voice must then stay in one piece,
+    because cutting at a guessed time cuts words in half."""
     need = len(texts) - 1
-    total_chars = sum(len(t) for t in texts)
+    if need < 1:
+        return []
+    inner = [p for p in pauses if p[0] > 0.3 and p[1] < speech_len - 0.3]
+    lead = pauses[0][1] if pauses and pauses[0][0] < 0.05 else 0.0
 
-    def by_length():
-        cuts, acc = [], 0
-        for t in texts[:-1]:
-            acc += len(t)
-            cuts.append(round(speech_len * acc / total_chars, 3))
-        return cuts
+    def spoken(t):     # seconds of actual speech before t
+        return t - lead - sum(min(e, t) - s for s, e in inner if s < t)
+    tail = sum(e - s for s, e in pauses if e >= speech_len - 0.3 and s > 0.3)
+    talk = spoken(speech_len) - tail
+    sizes = [_spoken_size(t) for t in texts]
+    if talk <= 0 or not all(sizes):
+        return None
+    shares = [x / sum(sizes) for x in sizes]
 
-    inner = [p for p in pauses if 0.3 < p[0] < speech_len - 0.3]
-    if len(inner) < need:
-        print("Voice timing: not enough clear pauses; splitting by text length")
-        return by_length()
-    chosen = sorted(sorted(inner, key=lambda p: p[1] - p[0], reverse=True)[:need])
-    cuts = [round((p0 + p1) / 2, 3) for p0, p1 in chosen]
-    edges = [0.0] + cuts + [speech_len]
-    for i, t in enumerate(texts):
-        share_time = (edges[i + 1] - edges[i]) / speech_len
-        share_text = len(t) / total_chars
-        if not 0.4 <= share_time / max(share_text, 1e-6) <= 2.5:
-            print("Voice timing: pauses do not match the parts; splitting by text length")
-            return by_length()
-    return cuts
+    def misfit(seconds, n):
+        return abs(math.log(max(seconds, 0.01) / talk / shares[n]))
+
+    # best[i] = (cost, chosen pauses) with the latest cut at pause i
+    at = [spoken(s) for s, _ in inner]
+    gain = [PAUSE_WEIGHT * math.log(e - s) for s, e in inner]
+    best = [(misfit(at[i], 0) - gain[i], [i]) for i in range(len(inner))]
+    for n in range(1, need):
+        best = [min(((best[j][0] + misfit(at[i] - at[j], n) - gain[i], best[j][1] + [i])
+                     for j in range(i) if len(best[j][1]) == n), default=(math.inf, []))
+                for i in range(len(inner))]
+    ends = [(c + misfit(talk - at[i], need), chosen) for i, (c, chosen) in enumerate(best) if len(chosen) == need]
+    if not ends:
+        return None
+    chosen = min(ends)[1]
+    edges = [0.0] + [at[i] for i in chosen] + [talk]
+    if any(misfit(edges[n + 1] - edges[n], n) > math.log(2.5) for n in range(len(texts))):
+        return None
+    return [round((inner[i][0] + inner[i][1]) / 2, 3) for i in chosen]
+
+
+def _estimated_starts(texts: list, length: float) -> list:
+    """Roughly when each part after the first is spoken, for a voice kept in one piece."""
+    sizes = [_spoken_size(t) for t in texts]
+    return [length * sum(sizes[:n]) / sum(sizes) for n in range(1, len(texts))]
 
 
 # Reel sound design (short-form news practice):
@@ -576,10 +605,17 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True, opening: 
     if voiced:
         speech_len = media_duration(raw)
         cuts = _boundaries(texts, speech_len, _silences(raw))
+        print(f"Voice: Gemini {TTS_VOICE}" + ("" if cuts is not None else ", in one piece (no clear pauses to cut at)"))
+    elif use_voice:
+        print("Voice: none (Gemini gave no usable voice); on-screen text with music only")
+    story["_voice_used"] = voiced
+    if voiced and cuts is None:       # never cut words: play it whole and change the text along the way
+        whole = os.path.join(workdir, "voice_whole.wav")
+        _voice_piece(whole, raw, 0.0, speech_len)
+        length = media_duration(whole)
+        starts = [0.0] + [VOICE_START + t for t in _estimated_starts(texts, length)] + [VOICE_START + length]
+    elif voiced:
         edges = [0.0] + cuts + [speech_len]
-        print(f"Voice: Gemini {TTS_VOICE}")
-    else:
-        print("Voice: none (Gemini voice quota used up); on-screen text with music only")
 
     whoosh = os.path.join(workdir, "whoosh.wav")
     _whoosh(whoosh)
@@ -589,6 +625,8 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True, opening: 
     voices, sfx, segments = [], [], []
     clock = 0.0
     for n, (kind, index, text) in enumerate(parts):
+        if voiced and cuts is None:
+            clock = starts[n]
         seg_start = clock
         if n >= 1:
             sfx.append((whoosh, max(0.0, clock - 0.15)))
@@ -597,7 +635,9 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True, opening: 
             clock += BEAT_GAP
         else:
             clock += VOICE_START
-        if voiced:
+        if voiced and cuts is None:
+            clock = starts[n + 1]
+        elif voiced:
             piece = os.path.join(workdir, f"voice{n}.wav")
             _voice_piece(piece, raw, edges[n], edges[n + 1])
             voices.append((piece, clock))
@@ -616,6 +656,8 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True, opening: 
                 _soft_hit(hit)
                 sfx += [(hit, at) for at in times]
 
+    if voiced and cuts is None:
+        voices = [(whole, VOICE_START)]
     sfx.append((whoosh, max(0.0, clock - 0.15)))
     segments.append({"kind": "outro", "start": round(clock, 3), "end": round(clock + OUTRO_LEN, 3)})
     total = round(clock + OUTRO_LEN, 3)
@@ -985,7 +1027,7 @@ def main():
         "social_appeal": story.get("social_appeal"),
         "reel_score": round(reel_score(story), 2),
         "duration_s": duration,
-        "voiced": not args.no_voice,
+        "voiced": story.get("_voice_used", False),
         **opening["record"],
         "hashtags": build_hashtags(story),
         "story_published_at": story.get("published_at"),
@@ -1010,7 +1052,7 @@ def main():
         ig = {"instagram_error": "off"}
     from pipeline.social.telegram_clips import notify_editor
     ig_note = "ইনস্টাগ্রামেও পোস্ট হয়েছে।" if ig.get("instagram_media_id") else f"ইনস্টাগ্রামে যায়নি: {ig.get('instagram_error', '')[:150]}"
-    notify_editor(f"✅ রিল পোস্ট হয়েছে ({'ভয়েস' if not args.no_voice else 'শুধু মিউজিক'}): {story['daily_buzz']['title_bn']}\n"
+    notify_editor(f"✅ রিল পোস্ট হয়েছে ({'ভয়েস' if story.get('_voice_used') else 'শুধু মিউজিক' if args.no_voice else 'শুধু মিউজিক, ভয়েস পাওয়া যায়নি'}): {story['daily_buzz']['title_bn']}\n"
                   f"https://www.facebook.com/reel/{video_id}\n{ig_note}")
 
 
@@ -1309,12 +1351,11 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
                 src = tgc.download_file(clip["file_id"], os.path.join(workdir, "clip_src"))
                 total = render_footage_reel(story, src, credit, base_url, workdir, out_path)
         print(f"Rendered clip Reel {out_path} ({total:.1f}s, {os.path.getsize(out_path) // 1024} KB)")
-        sent = tgc.send_video(clip["chat_id"], out_path,
-                              f"প্রিভিউ ({total:.0f} সেকেন্ড): {story['daily_buzz']['title_bn']}"
-                              + (f"\nসূত্র দেখাবে: {clip.get('credit')}" if clip.get("credit") else ""),
-                              tgc.approval_buttons(clip_id))
-        ref.set({"status": "preview_sent", "preview_file_id": sent["video"]["file_id"],
-                 "duration_s": total, "opening": opening, "updated_at": datetime.now(timezone.utc).isoformat()}, merge=True)
+        file_id = tgc.deliver_preview(db, clip, out_path,
+                                      f"প্রিভিউ ({total:.0f} সেকেন্ড): {story['daily_buzz']['title_bn']}"
+                                      + (f"\nসূত্র দেখাবে: {clip.get('credit')}" if clip.get("credit") else ""))
+        ref.set({"status": "preview_sent", "preview_file_id": file_id,
+                 "duration_s": total, "voice_used": story.get("_voice_used", False), "opening": opening, "updated_at": datetime.now(timezone.utc).isoformat()}, merge=True)
         _studio_status(db, clip, "rendered")
         # Studio "Publish" requests were already previewed in the Studio: post without a tap.
         if clip.get("auto_approve") == "now":
@@ -1326,7 +1367,7 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
     except Exception as err:
         ref.set({"status": "failed", "error": str(err)[:400]}, merge=True)
         _studio_status(db, clip, "failed", error=str(err)[:300])
-        tgc.send(clip["chat_id"], f"রিল তৈরি করা যায়নি: {str(err)[:300]}")
+        tgc.tell_about_clip(db, clip, f"রিল তৈরি করা যায়নি: {str(err)[:300]}")
         raise
 
 
@@ -1349,7 +1390,7 @@ def telegram_post(db, clip_id: str):
         video_id = upload_reel(video, caption) if "facebook" in platforms else None
     except Exception as err:
         ref.set({"status": "failed", "error": str(err)[:400]}, merge=True)
-        tgc.send(clip["chat_id"], f"ফেসবুকে পোস্ট করা যায়নি: {str(err)[:300]}")
+        tgc.tell_about_clip(db, clip, f"ফেসবুকে পোস্ট করা যায়নি: {str(err)[:300]}")
         raise
     print(f"Posted clip Reel: video_id {video_id}" if video_id else "Facebook skipped (not chosen in the Studio)")
     comment_id = comment_link(video_id, story) if video_id else None
@@ -1359,7 +1400,7 @@ def telegram_post(db, clip_id: str):
         "posted_at": datetime.now(timezone.utc).isoformat(), "headline": story["daily_buzz"]["title_bn"],
         "category": story.get("primary_category"), "region": story.get("region"),
         "importance_score": story.get("importance_score"), "social_appeal": story.get("social_appeal"),
-        "duration_s": clip.get("duration_s"), "voiced": clip.get("voice", True), "hashtags": build_hashtags(story),
+        "duration_s": clip.get("duration_s"), "voiced": clip.get("voice_used", clip.get("voice", True)), "hashtags": build_hashtags(story),
         **(clip.get("opening") or {}),
         "story_published_at": story.get("published_at"),
     }
@@ -1380,7 +1421,7 @@ def telegram_post(db, clip_id: str):
     ref.set({"status": "posted", "fb_video_id": video_id, "posted_at": record["posted_at"]}, merge=True)
     _studio_status(db, clip, "posted", fb_url=f"https://www.facebook.com/reel/{video_id}" if video_id else None,
                    instagram=bool(record.get("instagram_media_id")))
-    tgc.send(clip["chat_id"], note)
+    tgc.tell_about_clip(db, clip, note)
 
 
 def _music_credit_line(story: dict, caption: str) -> str:
@@ -1409,7 +1450,7 @@ def retry_instagram(db, clip_id: str):
     print(f"Posted on Instagram: media_id {media_id}")
     db.collection("social_posts").document(f"tg_{clip_id}").set(
         {"instagram_media_id": media_id, "instagram_error": None}, merge=True)
-    tgc.send(clip["chat_id"], "ইনস্টাগ্রামেও পোস্ট হয়েছে।")
+    tgc.tell_about_clip(db, clip, "ইনস্টাগ্রামেও পোস্ট হয়েছে।")
 
 
 if __name__ == "__main__":
