@@ -320,7 +320,8 @@ def photo_usable(url: Optional[str]) -> bool:
 TTS_MODELS = ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts")
 TTS_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 TTS_TIME_LIMIT = 420      # seconds for all tries together: the Reel must still make its slot
-TTS_VOICE = os.getenv("REEL_TTS_VOICE", "Kore")   # "Kore" (female) or "Charon" (male)
+TTS_VOICE = os.getenv("REEL_TTS_VOICE") or "Orus"    # the owner's choice, 28 Dec 2026; "Sulafat" is the clear female one
+TTS_MANNER = "deep, strong male" if TTS_VOICE in ("Orus", "Charon") else "confident, clear"
 TTS_RATE = 24000
 
 
@@ -357,7 +358,7 @@ def _speech_request(key: str, model: str, texts: list, english: bool) -> bytes:
     if model.startswith("gemini-2.5"):      # the older model takes its instructions in the prompt
         from google import genai
         from google.genai import types
-        prompt = (f"Read this {'English' if english else 'Bangla'} news script aloud as a confident, clear Bangladeshi TV news anchor, "
+        prompt = (f"Read this {'English' if english else 'Bangla'} news script aloud as a {TTS_MANNER} Bangladeshi TV news anchor, "
                   "at a brisk news pace, about 170 words a minute, with energy on the first line. "
                   "After each paragraph, stop and stay silent for two full seconds before the next one. "
                   "Read only the script.\n\n" + "\n\n".join(texts))
@@ -374,7 +375,7 @@ def _speech_request(key: str, model: str, texts: list, english: bool) -> bytes:
         "model": model,
         "input": [{"type": "user_input", "content": [{
             "type": "text", "text": "\n\n<long pause>\n\n".join(texts),
-            "annotations": [{"type": "speech_metadata", "style": "confident Bangladeshi TV news anchor, brisk pace"}]}]}],
+            "annotations": [{"type": "speech_metadata", "style": f"{TTS_MANNER} Bangladeshi TV news anchor, brisk pace"}]}]}],
         "response_format": {"type": "audio"},
         "generation_config": {"speech_config": [{"voice": TTS_VOICE}]}})
     if resp.status_code != 200:
