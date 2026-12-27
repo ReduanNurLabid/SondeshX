@@ -118,13 +118,15 @@ def _backup_lines(texts: list, workdir: str, lang: str) -> list:
     return out
 
 
-def voice_lines(texts: list, workdir: str, lang: str) -> tuple:
+def voice_lines(texts: list, workdir: str, lang: str, use_voice: bool = True) -> tuple:
     """(lines, which voice). Gemini first, then the backup; without either the Reel is silent
     text with music, timed for reading."""
-    lines = _gemini_lines(texts, workdir, lang == "en")
+    lines = _gemini_lines(texts, workdir, lang == "en") if use_voice else None
     if lines:
         return lines, "gemini"
     try:
+        if not use_voice:
+            raise RuntimeError("the editor chose no voice")
         return _backup_lines(texts, workdir, lang), "backup"
     except Exception as err:  # noqa: BLE001
         print(f"No voice at all, music only: {err}")
@@ -177,7 +179,7 @@ def timeline(scenes: list, lines: list, photos: int) -> tuple:
         start = 0.0 if n == 0 else round(clock - CUT_LEAD, 3)
         shift = lambda t: round(clock + t, 3)
         words = [[shift(t), w] for t, w in line["words"]]
-        s = {k: v for k, v in scene.items() if k != "say"}
+        s = {k: v for k, v in scene.items() if k not in ("say", "photo")}
         if scene["kind"] == "hook":
             s["hook"] = scene["say"]
         s.update(start=start, image=-1, captions=captions(words, line["exact"]) if scene["kind"] == "photo" else [])
@@ -188,6 +190,8 @@ def timeline(scenes: list, lines: list, photos: int) -> tuple:
             s["image"] = turn % photos
         elif photos:
             s["image"] = turn % photos
+        if s["image"] >= 0 and isinstance(scene.get("photo"), int):      # the editor's choice for this scene
+            s["image"] = min(scene["photo"], photos - 1)
         if scene["kind"] == "list":
             times, last = [], clock - 0.25
             for i, item in enumerate(scene["items"]):
@@ -231,13 +235,19 @@ async def _draw(request: dict, base_url: str, folder: str, frames: int):
 
 
 def render(db, story: dict, base_url: str, workdir: str, out_path: str,
-           team: Optional[List[bytes]] = None, team_credit: str = "") -> tuple:
-    """Returns (seconds, what to record about this Reel)."""
+           team: Optional[List[bytes]] = None, team_credit: str = "", studio: Optional[dict] = None) -> tuple:
+    """Returns (seconds, what to record about this Reel). studio: a Studio request, whose
+    scenes and photos are used exactly as the editor left them."""
     lang = reel_language.of(story)
-    script = reel_script.write(db, story)
-    photos = reel_photos.collect(story, script["same_event"], team, team_credit)
-    lines, voice = voice_lines([s["say"] for s in script["scenes"]], workdir, lang)
-    scenes, voices, total = timeline(script["scenes"], lines, len(photos))
+    if studio:
+        written = reel_script.from_studio(studio.get("scenes"))
+        photos = reel_photos.from_studio(story, studio.get("reel_photos"), studio.get("photos") or [], studio.get("credit") or "")
+    else:
+        script = reel_script.write(db, story)
+        written = script["scenes"]
+        photos = reel_photos.collect(story, script["same_event"], team, team_credit)
+    lines, voice = voice_lines([s["say"] for s in written], workdir, lang, studio is None or studio.get("voice", True))
+    scenes, voices, total = timeline(written, lines, len(photos))
     print(f"Scene Reel: {' > '.join(s['kind'] for s in scenes)}; {len(photos)} photos; voice: {voice}; {total:.1f}s")
 
     folder = os.path.join(workdir, "frames")

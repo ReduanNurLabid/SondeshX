@@ -56,7 +56,7 @@ import { GeminiKeysPanel } from './GeminiKeysPanel';
 import { ReelsPerformancePanel } from './ReelsPerformancePanel';
 import { StudioOverview, StudioSection } from './studio/StudioOverview';
 import { FrontPageBoard } from './studio/FrontPageBoard';
-import { ReelPreview } from './studio/ReelPreview';
+import { ReelStudio } from './studio/ReelStudio';
 import { PhotoCardPanel } from './studio/PhotoCardPanel';
 import { LayoutDashboard, Newspaper as NewspaperIcon, LayoutTemplate, BookOpen, Settings as SettingsIcon } from 'lucide-react';
 
@@ -1109,7 +1109,7 @@ export const EditorialDashboard: React.FC = () => {
               Open the Facebook Reels workflow
             </a>
           </div>
-          <ReelPreview stories={rankedStories} initialStoryId={reelStoryId} />
+          <ReelStudio stories={rankedStories} initialStoryId={reelStoryId} />
           <PhotoCardPanel stories={rankedStories} initialStoryId={reelStoryId} />
           <ReelsPerformancePanel defaultOpen />
         </div>

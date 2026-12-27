@@ -26,9 +26,9 @@ export interface StudioEdits {
   voice: boolean;
 }
 
-const MAX_PHOTOS = 4;
-const DOC_BUDGET = 850_000; // bytes of base64 photos per request (rest: text fields)
-const MOODS: [string, string][] = [
+export const MAX_PHOTOS = 4;
+export const DOC_BUDGET = 850_000; // bytes of base64 photos per request (rest: text fields)
+export const MOODS: [string, string][] = [
   ['auto', 'Automatic (by the story)'],
   ['breaking', 'Breaking / urgent'],
   ['serious', 'Serious news'],
@@ -37,7 +37,8 @@ const MOODS: [string, string][] = [
   ['uplifting', 'Uplifting'],
   ['sports', 'Sports'],
 ];
-const LINK_LINE = 'পুরো খবরের লিংক কমেন্টে 👇';
+export const LINK_LINES = { bn: 'পুরো খবরের লিংক কমেন্টে 👇', en: 'Full story link in the comments 👇' };
+const LINK_LINE = LINK_LINES.bn;
 
 function shrink(file: File, maxSide: number, quality: number): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -56,7 +57,7 @@ function shrink(file: File, maxSide: number, quality: number): Promise<string> {
   });
 }
 
-async function shrinkAll(files: File[], budget: number): Promise<string[]> {
+export async function shrinkAll(files: File[], budget: number): Promise<string[]> {
   // Lower size and quality until the photos fit in what is left of one request.
   for (const [side, q] of [[1280, 0.8], [1100, 0.7], [960, 0.62], [800, 0.55]] as const) {
     const out = await Promise.all(files.map((f) => shrink(f, side, q)));
@@ -65,16 +66,19 @@ async function shrinkAll(files: File[], budget: number): Promise<string[]> {
   throw new Error('The photos are too large together. Try fewer photos.');
 }
 
-function draftCaption(story: CapsuleStory, edits: StudioEdits): string {
+/** The caption the pipeline would write, to edit. edits: null uses the story's own key points. */
+export function draftCaption(story: CapsuleStory, edits: StudioEdits | null, lang: 'bn' | 'en' = 'bn'): string {
   const b: any = story.daily_buzz;
-  const parts = [b.title_bn, `💬 ${b.question_bn || 'এ বিষয়ে আপনার মতামত কী? কমেন্টে জানান।'}`];
-  if (b.lead_bn || b.summary_bn) parts.push(b.lead_bn || b.summary_bn);
-  const pts = edits.points.map((p) => p.trim()).filter(Boolean);
+  const f = (name: string) => b[`${name}_${lang}`];
+  const en = lang === 'en';
+  const parts = [f('title'), `💬 ${f('question') || (en ? 'What do you think? Tell us in the comments.' : 'এ বিষয়ে আপনার মতামত কী? কমেন্টে জানান।')}`];
+  if (f('lead') || f('summary')) parts.push(f('lead') || f('summary'));
+  const pts = (edits ? edits.points : ((f('bullets') || []) as string[]).slice(0, 3)).map((p) => p.trim()).filter(Boolean);
   if (pts.length) parts.push(pts.map((p) => `▪️ ${p}`).join('\n'));
   const names = Array.from(new Set((story.sources || []).map((s) => s.name).filter(Boolean))).slice(0, 3);
-  if (names.length) parts.push(`সূত্র: ${names.join(', ')}`);
-  parts.push(LINK_LINE);
-  const tags = ['#সন্দেশএক্সপ্রেস', ...(story.tags || []).slice(0, 4).map((t) => (t.startsWith('#') ? t : `#${t}`))];
+  if (names.length) parts.push(`${en ? 'Source' : 'সূত্র'}: ${names.join(', ')}`);
+  parts.push(LINK_LINES[lang]);
+  const tags = [en ? '#SondeshExpress' : '#সন্দেশএক্সপ্রেস', ...(story.tags || []).slice(0, 4).map((t) => (t.startsWith('#') ? t : `#${t}`))];
   parts.push(tags.join(' '));
   return parts.join('\n\n');
 }
@@ -106,8 +110,39 @@ interface Props {
   onEditsChange: (edits: StudioEdits) => void;
 }
 
-const label = 'block font-sans text-[11px] font-semibold uppercase tracking-wide text-on-surface-variant';
-const field = 'mt-1 block w-full border border-primary/30 bg-background px-2 py-1.5 font-serif text-sm text-primary';
+export const label = 'block font-sans text-[11px] font-semibold uppercase tracking-wide text-on-surface-variant';
+export const field = 'mt-1 block w-full border border-primary/30 bg-background px-2 py-1.5 font-serif text-sm text-primary';
+
+/** The latest publish requests and how far each has come. */
+export const StudioRequests: React.FC = () => {
+  const [rows, setRows] = useState<RequestRow[]>([]);
+  useEffect(() => {
+    const q = query(collection(db, 'studio_requests'), orderBy('created_at', 'desc'), limit(12));
+    return onSnapshot(q, (snap) => setRows(
+      snap.docs.map((d) => ({ id: d.id, ...(d.data() as any) })).filter((r) => r.task !== 'scenes').slice(0, 5)), () => undefined);
+  }, []);
+  if (!rows.length) return null;
+  return (
+    <ul className="font-sans text-xs space-y-1 pt-1 border-t border-primary/10">
+      {rows.map((r) => (
+        <li key={r.id} className="flex items-start gap-1.5 pt-1">
+          {r.status === 'posted' ? <CheckCircle2 className="w-3.5 h-3.5 text-secondary shrink-0 mt-0.5" />
+            : r.status === 'failed' ? <AlertTriangle className="w-3.5 h-3.5 text-error shrink-0 mt-0.5" />
+            : <Loader2 className="w-3.5 h-3.5 animate-spin text-on-surface-variant shrink-0 mt-0.5" />}
+          <span className="min-w-0">
+            <span className="text-primary">{(r.story_title || '').slice(0, 60)}</span>
+            <span className="text-on-surface-variant"> · {r.photo_count ? `${r.photo_count} photo(s)` : 'publisher photo'} · {STATUS_TEXT[r.status || ''] || r.status}</span>
+            {r.status === 'posted' && (
+              <> · {r.fb_url ? <a href={r.fb_url} target="_blank" rel="noreferrer" className="underline text-secondary">Facebook</a> : null}
+                {r.instagram ? `${r.fb_url ? ' + ' : ''}Instagram` : ''}</>
+            )}
+            {r.status === 'failed' && r.error && <span className="text-error"> · {r.error.slice(0, 120)}</span>}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+};
 
 export const StudioPublish: React.FC<Props> = ({ story, onPhotosChange, onEditsChange }) => {
   const [photos, setPhotos] = useState<string[]>([]);
@@ -118,7 +153,6 @@ export const StudioPublish: React.FC<Props> = ({ story, onPhotosChange, onEditsC
   const [platforms, setPlatforms] = useState({ facebook: true, instagram: true });
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState('');
-  const [rows, setRows] = useState<RequestRow[]>([]);
   const fileRef = useRef<HTMLInputElement>(null);
 
   const fromStory = (st: CapsuleStory): StudioEdits => {
@@ -142,10 +176,6 @@ export const StudioPublish: React.FC<Props> = ({ story, onPhotosChange, onEditsC
     setNote('');
   }, [story?.story_id]);
 
-  useEffect(() => {
-    const q = query(collection(db, 'studio_requests'), orderBy('created_at', 'desc'), limit(5));
-    return onSnapshot(q, (snap) => setRows(snap.docs.map((d) => ({ id: d.id, ...(d.data() as any) }))), () => undefined);
-  }, []);
 
   const update = (patch: Partial<StudioEdits>) => {
     const next = { ...edits, ...patch };
@@ -328,26 +358,7 @@ export const StudioPublish: React.FC<Props> = ({ story, onPhotosChange, onEditsC
       </div>
       {note && <p className="font-sans text-xs text-on-surface-variant">{note}</p>}
 
-      {rows.length > 0 && (
-        <ul className="font-sans text-xs space-y-1 pt-1 border-t border-primary/10">
-          {rows.map((r) => (
-            <li key={r.id} className="flex items-start gap-1.5 pt-1">
-              {r.status === 'posted' ? <CheckCircle2 className="w-3.5 h-3.5 text-secondary shrink-0 mt-0.5" />
-                : r.status === 'failed' ? <AlertTriangle className="w-3.5 h-3.5 text-error shrink-0 mt-0.5" />
-                : <Loader2 className="w-3.5 h-3.5 animate-spin text-on-surface-variant shrink-0 mt-0.5" />}
-              <span className="min-w-0">
-                <span className="text-primary">{(r.story_title || '').slice(0, 60)}</span>
-                <span className="text-on-surface-variant"> · {r.photo_count ? `${r.photo_count} photo(s)` : 'publisher photo'} · {STATUS_TEXT[r.status || ''] || r.status}</span>
-                {r.status === 'posted' && (
-                  <> · {r.fb_url ? <a href={r.fb_url} target="_blank" rel="noreferrer" className="underline text-secondary">Facebook</a> : null}
-                    {r.instagram ? `${r.fb_url ? ' + ' : ''}Instagram` : ''}</>
-                )}
-                {r.status === 'failed' && r.error && <span className="text-error"> · {r.error.slice(0, 120)}</span>}
-              </span>
-            </li>
-          ))}
-        </ul>
-      )}
+      <StudioRequests />
     </div>
   );
 };

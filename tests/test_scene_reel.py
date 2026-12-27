@@ -155,5 +155,74 @@ class Preview(unittest.TestCase):
             self.assertFalse(post_reel.scene_design({"media_type": "auto"}))
 
 
+class Studio(unittest.TestCase):
+    """Reels made in the editorial Studio are rendered exactly as the editor left them."""
+    SCENES = [{"kind": "hook", "say": "হাসপাতালে আগুন"},
+              {"kind": "number", "say": "আগুনে পুড়েছে ১২টি শয্যা", "number": "১২", "label": "শয্যা", "dots": 12, "photo": 1},
+              {"kind": "list", "say": "ধোঁয়া আর আতঙ্ক", "title": "কী হয়েছে", "items": ["ধোঁয়া", " ", "আতঙ্ক"]},
+              {"kind": "end", "say": "বিস্তারিত পড়ুন", "title": "বিস্তারিত", "plate": "লিংক কমেন্টে"}]
+
+    def test_editor_scenes_are_kept(self):
+        got = reel_script.from_studio(self.SCENES)
+        self.assertEqual([s["kind"] for s in got], ["hook", "number", "list", "end"])
+        self.assertEqual((got[1]["dots"], got[1]["photo"], got[2]["items"]), (12, 1, ["ধোঁয়া", "আতঙ্ক"]))
+
+    def test_dots_never_stand_for_victims(self):
+        scenes = [dict(s) for s in self.SCENES]
+        scenes[1].update(say="আগুনে ১২ জন নিহত", label="নিহত")
+        self.assertNotIn("dots", reel_script.from_studio(scenes)[1])
+
+    def test_unusable_scenes_are_refused_with_a_reason(self):
+        no_words = [self.SCENES[0], {"kind": "photo", "say": " "}, self.SCENES[3]]
+        no_number = [self.SCENES[0], {**self.SCENES[1], "number": ""}, self.SCENES[3]]
+        for bad in (None, [], self.SCENES[:3], self.SCENES[1:], no_words, no_number, [self.SCENES[0], {"kind": "x", "say": "a"}, self.SCENES[3]]):
+            with self.assertRaises(ValueError):
+                reel_script.from_studio(bad)
+
+    def test_editor_photo_and_no_photo_beside_a_speaker(self):
+        line = {"path": None, "length": 2.0, "words": [(0.0, "কথা")], "exact": False}
+        scenes = [self.SCENES[0], {"kind": "photo", "say": "কথা", "photo": 0}, {"kind": "photo", "say": "কথা", "photo": 9},
+                  {"kind": "statement", "say": "কথা", "text": "কথা", "who": "মন্ত্রী", "photo": 1}, self.SCENES[3]]
+        got, _, _ = scene_reel.timeline(scenes, [line] * 5, 3)
+        self.assertEqual([s["image"] for s in got[1:4]], [0, 2, -1])
+        self.assertNotIn("photo", got[1])
+
+    def test_chosen_photos_in_order_with_credit(self):
+        import base64
+        ok, jpg = cv2.imencode(".jpg", np.full((900, 1200, 3), 90, np.uint8))
+        upload = "data:image/jpeg;base64," + base64.b64encode(jpg.tobytes()).decode()
+        with mock.patch.object(reel_photos.reel_opening, "best_photo", return_value=np.full((800, 1200, 3), 40, np.uint8)):
+            got = reel_photos.from_studio(STORY, [{"url": "https://a/b.jpg", "credit": "ইত্তেফাক", "focus": 0.2}, {"upload": 0, "focus": None}], [upload], "রহিম")
+            self.assertEqual([p["credit"] for p in got], ["ছবি: ইত্তেফাক", "ছবি: রহিম"])
+            self.assertEqual(got[0]["focus"], 0.2)
+            with self.assertRaises(ValueError):
+                reel_photos.from_studio(STORY, [{"url": "http://a/b.jpg"}], [], "")
+
+    def test_request_becomes_a_reel_in_its_language(self):
+        from pipeline.social import telegram_clips as tgc
+        db = FakeDB()
+        db.collection("daily_buzz").document("st1").set({"daily_buzz": {"title_bn": "খবর"}, "title_bn": "খবর"})
+        db.collection("studio_requests").document("r1").set({"status": "queued", "story_id": "st1", "design": "scenes", "lang": "en",
+                                                             "scenes": self.SCENES, "mode": "slot"})
+        with mock.patch.object(tgc, "start_render"), mock.patch.object(tgc, "send"), mock.patch.object(tgc, "story_title", return_value="খবর"), \
+                mock.patch.object(tgc.reel_slot, "cancel"):
+            self.assertEqual(tgc.handle_studio_requests(db, "5"), 1)
+        clip = db.collection("telegram_clips").document("sr1").get().to_dict()
+        self.assertEqual((clip["media_type"], clip["lang"], clip["auto_approve"]), ("studio_scenes", "en", "slot"))
+
+    def test_scenes_on_request_are_returned_or_the_failure_is(self):
+        from pipeline.social import telegram_clips as tgc
+        db = FakeDB()
+        db.collection("daily_buzz").document("st1").set({"title_bn": "খবর"})
+        for rid, sid in (("a", "st1"), ("b", "gone")):
+            db.collection("studio_requests").document(rid).set({"status": "scenes_wanted", "story_id": sid, "lang": "bn"})
+        with mock.patch.object(reel_script, "write", return_value={"scenes": self.SCENES, "same_event": [], "written": True}), \
+                mock.patch.object(reel_photos, "addresses", return_value=[{"url": "https://a/b.jpg", "credit": "ইত্তেফাক"}]):
+            self.assertEqual(tgc.write_studio_scenes(db), 2)
+        a, b = (db.collection("studio_requests").document(r).get().to_dict() for r in "ab")
+        self.assertEqual((a["status"], len(a["scenes"]), b["status"]), ("scenes_ready", 4, "scenes_failed"))
+        self.assertIn("not found", b["error"])
+
+
 if __name__ == "__main__":
     unittest.main()
