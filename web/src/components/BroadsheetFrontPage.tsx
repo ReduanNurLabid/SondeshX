@@ -424,7 +424,7 @@ export const BroadsheetFrontPage: React.FC = () => {
                   onClick={() => toggleVote(heroStory.story_id, 'important')}
                   className={`flex items-center gap-1.5 px-3 py-1 rounded-full border font-label-sm text-label-sm font-bold transition-colors cursor-pointer ${
                     hasVoted(heroStory.story_id, 'important')
-                      ? 'border-primary bg-primary text-on-primary shadow-sm'
+                      ? 'border-secondary bg-secondary text-on-primary shadow-sm'
                       : 'border-outline-variant bg-surface-container font-medium text-primary hover:bg-surface-container-high'
                   }`}
                   title={isBn ? 'গুরুত্বপূর্ণ হিসেবে ভোট দিন' : 'Vote as Important'}
@@ -696,7 +696,7 @@ export const BroadsheetFrontPage: React.FC = () => {
                   />
                   <button
                     type="submit"
-                    className="bg-primary text-background font-label-md text-label-md uppercase font-bold px-6 py-3 hover:bg-secondary transition-colors whitespace-nowrap cursor-pointer tracking-wider"
+                    className="bg-secondary text-background font-label-md text-label-md uppercase font-bold px-6 py-3 hover:bg-secondary-container hover:text-secondary transition-colors whitespace-nowrap cursor-pointer tracking-wider"
                   >
                     {isBn ? 'সদস্য হন' : 'Subscribe Free'}
                   </button>

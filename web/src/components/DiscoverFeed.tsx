@@ -204,7 +204,7 @@ export const DiscoverFeed: React.FC = () => {
                       onClick={() => setSelectedSource(isSelected ? null : src)}
                       className={`px-2.5 py-1 text-xs font-serif transition-colors border cursor-pointer ${
                         isSelected
-                          ? 'bg-primary text-background border-primary font-bold'
+                          ? 'bg-secondary text-background border-secondary font-bold'
                           : 'bg-surface-container-low border-outline-variant text-on-surface-variant hover:border-primary'
                       }`}
                     >
@@ -260,7 +260,7 @@ export const DiscoverFeed: React.FC = () => {
                     onClick={() => setSortBy('time_desc')}
                     className={`px-3 py-1 text-xs font-serif font-semibold transition-colors cursor-pointer ${
                       sortBy === 'time_desc'
-                        ? 'bg-primary text-background font-bold shadow-sm'
+                        ? 'bg-secondary text-background font-bold shadow-sm'
                         : 'text-on-surface-variant hover:text-primary'
                     }`}
                     title={isBn ? 'নতুন খবর আগে' : 'Newest first'}
@@ -271,7 +271,7 @@ export const DiscoverFeed: React.FC = () => {
                     onClick={() => setSortBy('relevance')}
                     className={`px-3 py-1 text-xs font-serif font-semibold transition-colors cursor-pointer ${
                       sortBy === 'relevance'
-                        ? 'bg-primary text-background font-bold shadow-sm'
+                        ? 'bg-secondary text-background font-bold shadow-sm'
                         : 'text-on-surface-variant hover:text-primary'
                     }`}
                     title={isBn ? 'গুরুত্ব অনুযায়ী' : 'Most important first'}
@@ -292,7 +292,7 @@ export const DiscoverFeed: React.FC = () => {
                     onClick={() => setTimeFilter('all')}
                     className={`px-2.5 py-1 text-xs font-serif font-semibold transition-colors cursor-pointer ${
                       timeFilter === 'all'
-                        ? 'bg-primary text-background font-bold shadow-sm'
+                        ? 'bg-secondary text-background font-bold shadow-sm'
                         : 'text-on-surface-variant hover:text-primary'
                     }`}
                     title={isBn ? 'সব সময়' : 'All Time'}
@@ -303,7 +303,7 @@ export const DiscoverFeed: React.FC = () => {
                     onClick={() => setTimeFilter('24h')}
                     className={`px-2.5 py-1 text-xs font-serif font-semibold transition-colors cursor-pointer ${
                       timeFilter === '24h'
-                        ? 'bg-primary text-background font-bold shadow-sm'
+                        ? 'bg-secondary text-background font-bold shadow-sm'
                         : 'text-on-surface-variant hover:text-primary'
                     }`}
                     title={isBn ? '২৪ ঘণ্টা' : '24 Hours'}
@@ -314,7 +314,7 @@ export const DiscoverFeed: React.FC = () => {
                     onClick={() => setTimeFilter('7d')}
                     className={`px-2.5 py-1 text-xs font-serif font-semibold transition-colors cursor-pointer ${
                       timeFilter === '7d'
-                        ? 'bg-primary text-background font-bold shadow-sm'
+                        ? 'bg-secondary text-background font-bold shadow-sm'
                         : 'text-on-surface-variant hover:text-primary'
                     }`}
                     title={isBn ? '৭ দিন' : '7 Days'}
@@ -325,7 +325,7 @@ export const DiscoverFeed: React.FC = () => {
                     onClick={() => setTimeFilter('30d')}
                     className={`px-2.5 py-1 text-xs font-serif font-semibold transition-colors cursor-pointer ${
                       timeFilter === '30d'
-                        ? 'bg-primary text-background font-bold shadow-sm'
+                        ? 'bg-secondary text-background font-bold shadow-sm'
                         : 'text-on-surface-variant hover:text-primary'
                     }`}
                     title={isBn ? '৩০ দিন' : '30 Days'}
@@ -362,7 +362,7 @@ export const DiscoverFeed: React.FC = () => {
             </p>
             <button
               onClick={clearAllFilters}
-              className="px-4 py-2 bg-primary text-background font-label-md text-label-md uppercase font-bold hover:bg-surface-container-highest hover:text-primary transition-colors cursor-pointer border border-primary"
+              className="px-4 py-2 bg-secondary text-background font-label-md text-label-md uppercase font-bold hover:bg-surface-container-highest hover:text-primary transition-colors cursor-pointer border border-primary"
             >
               {isBn ? 'ফিল্টার সাফ করুন' : 'Reset Filters'}
             </button>

@@ -37,11 +37,11 @@ export const FloatingDock: React.FC = () => {
               }}
               aria-current={isActive ? 'page' : undefined}
               className={`relative flex flex-col items-center justify-center gap-0.5 min-h-[58px] px-1 pt-1.5 pb-1 transition-colors cursor-pointer ${
-                isActive ? 'text-primary' : 'text-on-surface-variant active:text-primary'
+                isActive ? 'text-secondary' : 'text-on-surface-variant active:text-primary'
               }`}
             >
               <span
-                className={`absolute top-0 left-1/2 -translate-x-1/2 h-[3px] rounded-b bg-primary transition-all ${
+                className={`absolute top-0 left-1/2 -translate-x-1/2 h-[3px] rounded-b bg-secondary transition-all ${
                   isActive ? 'w-10 opacity-100' : 'w-0 opacity-0'
                 }`}
               />

@@ -61,10 +61,9 @@ const LOW_W = 322; // beside the buttons
 const LOW_END = 556;
 const HEAD = '"Anek Bangla", "Hind Siliguri", sans-serif';
 const BODY = '"Hind Siliguri", sans-serif';
-const PINE = '#0f3a30';
-const LIME = '#b8f000';
-const RED = '#d81f2a';
-const INK = '#0a1f1a';
+const MAROON = '#6b0f24';
+const YELLOW = '#ffb31f';
+const INK = '#25060d';
 const WHITE = '#ffffff';
 
 type Ctx = CanvasRenderingContext2D;
@@ -151,12 +150,12 @@ function panTo(p: ScenePhoto, w: number, h: number) {
 
 function shade(c: Ctx) {
   const g = c.createLinearGradient(0, 0, 0, H);
-  g.addColorStop(0, '#0a1f1a90');
-  g.addColorStop(0.16, '#0a1f1a00');
-  g.addColorStop(0.44, '#0a1f1a00');
-  g.addColorStop(0.62, '#0a1f1a9c');
-  g.addColorStop(0.78, '#0a1f1a9c');
-  g.addColorStop(1, '#0a1f1a30');
+  g.addColorStop(0, '#25060d90');
+  g.addColorStop(0.16, '#25060d00');
+  g.addColorStop(0.44, '#25060d00');
+  g.addColorStop(0.62, '#25060d9c');
+  g.addColorStop(0.78, '#25060d9c');
+  g.addColorStop(1, '#25060d30');
   c.fillStyle = g;
   c.fillRect(0, 0, W, H);
 }
@@ -164,12 +163,12 @@ function shade(c: Ctx) {
 /** A photo from edge to edge, dark enough to read a card's text on. */
 function backdrop(c: Ctx, draw: () => void) {
   draw();
-  c.fillStyle = '#0f3a30c6';
+  c.fillStyle = '#5a0b1dd9';
   c.fillRect(0, 0, W, H);
 }
 
 const pine = (c: Ctx) => {
-  c.fillStyle = PINE;
+  c.fillStyle = MAROON;
   c.fillRect(0, 0, W, H);
 };
 
@@ -262,7 +261,7 @@ function drawHook(c: Ctx, r: SceneReel, s: ReelScene, t: number) {
   const top = Math.min(n ? 408 : 260, LOW_END - f.lines.length * step);
   f.lines.forEach((line, i) => {
     const last = i === f.lines.length - 1 && f.lines.length > 1;
-    plate(c, line, LEFT, top + i * step, f.size, last ? RED : WHITE, last ? WHITE : INK, move(t, i * 0.16 - 0.12, 0.28));
+    plate(c, line, LEFT, top + i * step, f.size, last ? YELLOW : WHITE, INK, move(t, i * 0.16 - 0.12, 0.28));
   });
 }
 
@@ -322,13 +321,13 @@ function drawCaption(c: Ctx, r: SceneReel, k: number, t: number) {
     const marked = !group.exact && n === rows.length - 1;
     if (marked) {
       const end = row[row.length - 1];
-      c.fillStyle = LIME;
+      c.fillStyle = YELLOW;
       c.fillRect(LEFT - 4, y - size * 0.97, (end.x + end.w + 14) * move(t, group.at + 0.1, 0.3), size * 1.34);
     }
     row.forEach((i) => {
       const lit = group.exact && i.word === now;
       if (lit) {
-        c.fillStyle = LIME;
+        c.fillStyle = YELLOW;
         c.beginPath();
         c.roundRect(LEFT + 2 + i.x - 6, y - size * 0.97, i.w + 12, size * 1.34, 5);
         c.fill();
@@ -353,7 +352,7 @@ function drawNumber(c: Ctx, r: SceneReel, k: number, t: number) {
   const f = fit(c, s.number || '', FULL_W, 220, 60, 1);
   const base = 90 + f.size * 0.92;
   const a = move(u, 0.12, 0.4);
-  write(c, s.number || '', LEFT - 4 - (1 - a) * 380, base, f.size, LIME);
+  write(c, s.number || '', LEFT - 4 - (1 - a) * 380, base, f.size, YELLOW);
   c.save();
   c.globalAlpha = move(u, 0.4, 0.35);
   const under = block(c, s.label || '', LEFT, base + 26, FULL_W, 40, 26, 2);
@@ -363,7 +362,7 @@ function drawNumber(c: Ctx, r: SceneReel, k: number, t: number) {
     for (let i = 0; i < s.dots; i++) {
       c.beginPath();
       c.arc(LEFT + 17 + (i % 7) * step, under + 42 + Math.floor(i / 7) * step, 15 * move(u, 0.6 + (i * 1.1) / s.dots, 0.22), 0, Math.PI * 2);
-      c.fillStyle = LIME;
+      c.fillStyle = YELLOW;
       c.fill();
     }
   }
@@ -376,7 +375,7 @@ function drawStatement(c: Ctx, r: SceneReel, k: number, t: number) {
   else pine(c);
   let y = 150;
   if (s.quoted) {
-    write(c, '“', LEFT - 4, y + 62, 100, LIME);
+    write(c, '“', LEFT - 4, y + 62, 100, YELLOW);
     y += 34;
   }
   const inner = LEFT + 20;
@@ -390,11 +389,11 @@ function drawStatement(c: Ctx, r: SceneReel, k: number, t: number) {
     c.restore();
   });
   const end = top + f.lines.length * f.size * 1.26 + 6;
-  c.fillStyle = LIME;
+  c.fillStyle = YELLOW;
   c.fillRect(LEFT, top + 4, 6, (end - top) * move(u, 0.2, 0.5));
   c.save();
   c.globalAlpha = move(u, 0.5, 0.35);
-  block(c, s.who || '', inner, end + 10, LOW_W - 20, 25, 18, 2, LIME, 700);
+  block(c, s.who || '', inner, end + 10, LOW_W - 20, 25, 18, 2, YELLOW, 700);
   c.restore();
 }
 
@@ -403,7 +402,7 @@ function drawList(c: Ctx, r: SceneReel, k: number, t: number) {
   if (s.image >= 0) backdrop(c, () => picture(c, r, k, t));
   else pine(c);
   let y = 110;
-  y = block(c, s.title || '', LEFT, y, FULL_W, 36, 24, 2, LIME) + 20;
+  y = block(c, s.title || '', LEFT, y, FULL_W, 36, 24, 2, YELLOW) + 20;
   const items = s.items || [];
   const step = Math.min(76, (LOW_END - y) / items.length);
   items.forEach((item, i) => {
@@ -421,7 +420,7 @@ function drawPlace(c: Ctx, r: SceneReel, k: number, t: number) {
   const u = t - s.start;
   if (s.image >= 0) {
     picture(c, r, k, t);
-    c.fillStyle = '#0a1f1a73';
+    c.fillStyle = '#25060d73';
     c.fillRect(0, 0, W, H);
     shade(c);
   } else pine(c);
@@ -430,7 +429,7 @@ function drawPlace(c: Ctx, r: SceneReel, k: number, t: number) {
   const y = 392;
   c.save();
   c.globalAlpha = 0.5 * drop;
-  c.strokeStyle = LIME;
+  c.strokeStyle = YELLOW;
   c.lineWidth = 3;
   c.beginPath();
   const ring = (u * 0.7) % 1;
@@ -439,26 +438,26 @@ function drawPlace(c: Ctx, r: SceneReel, k: number, t: number) {
   c.stroke();
   c.restore();
   const py = y - (1 - drop) * 420;
-  c.fillStyle = LIME;
+  c.fillStyle = YELLOW;
   c.beginPath();
   c.arc(x, py - 62, 32, Math.PI * 0.85, Math.PI * 0.15);
   c.lineTo(x, py);
   c.closePath();
   c.fill();
-  c.fillStyle = PINE;
+  c.fillStyle = MAROON;
   c.beginPath();
   c.arc(x, py - 62, 12, 0, Math.PI * 2);
   c.fill();
   c.save();
   c.globalAlpha = move(u, 0.4, 0.35);
   const end = block(c, s.place || '', LEFT, 408, LOW_W, 58, 30, 2);
-  if (s.area) block(c, s.area, LEFT, end + 2, LOW_W, 28, 20, 1, LIME, 700);
+  if (s.area) block(c, s.area, LEFT, end + 2, LOW_W, 28, 20, 1, YELLOW, 700);
   c.restore();
 }
 
 function drawAdvice(c: Ctx, s: ReelScene, t: number) {
   const u = t - s.start;
-  c.fillStyle = LIME;
+  c.fillStyle = YELLOW;
   c.fillRect(0, 0, W, H);
   const y = block(c, s.title || '', LEFT + 2, 150, FULL_W - 4, 60, 32, 3, INK) + 24;
   const b = move(u, Math.min(1.2, (s.end - s.start) * 0.3), 0.4);
@@ -483,12 +482,12 @@ function drawEnd(c: Ctx, r: SceneReel, s: ReelScene, t: number) {
     );
   }
   if (n) {
-    c.fillStyle = '#0a1f1aa6';
+    c.fillStyle = '#25060da6';
     c.fillRect(0, 0, W, H);
   }
   const y = block(c, s.title || '', LEFT + 2, 236, LOW_W, 48, 28, 4);
   const f = fit(c, s.plate || '', LOW_W - 20, 34, 20, 1);
-  plate(c, s.plate || '', LEFT, y + 18, f.size, LIME, INK, move(u, Math.min(1.3, (s.end - s.start) * 0.4), 0.3));
+  plate(c, s.plate || '', LEFT, y + 18, f.size, YELLOW, INK, move(u, Math.min(1.3, (s.end - s.start) * 0.4), 0.3));
 }
 
 function drawScene(c: Ctx, r: SceneReel, k: number, t: number) {
@@ -570,7 +569,14 @@ function creditOf(r: SceneReel, k: number, t: number): string {
 function drawTop(c: Ctx, r: SceneReel, k: number, t: number) {
   const dark = r.scenes[k].kind === 'advice';
   const color = dark ? INK : WHITE;
-  if (r.logo) c.drawImage(r.logo, LEFT, 30, 24, 24);
+  if (r.logo) {
+    c.save();
+    c.beginPath();
+    c.arc(LEFT + 13, 42, 13, 0, Math.PI * 2);
+    c.clip();
+    c.drawImage(r.logo, LEFT, 29, 26, 26);
+    c.restore();
+  }
   c.textBaseline = 'alphabetic';
   c.fillStyle = color;
   c.save();
@@ -579,7 +585,7 @@ function drawTop(c: Ctx, r: SceneReel, k: number, t: number) {
     c.shadowBlur = 4 * SCALE;
   }
   c.font = `700 14px ${BODY}`;
-  c.fillText(r.language === 'en' ? 'Sondesh Express' : 'সন্দেশ এক্সপ্রেস', LEFT + 31, 47);
+  c.fillText(r.language === 'en' ? 'Sondesh Express' : 'সন্দেশ এক্সপ্রেস', LEFT + 33, 47);
   const credit = creditOf(r, k, t);
   if (credit) {
     let size = 11.5;

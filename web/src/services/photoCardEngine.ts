@@ -19,7 +19,7 @@ export const CARD_H = 1350;
 const PAD = 64;
 const TEXT_W = CARD_W - PAD * 2;
 const FONT = '"Hind Siliguri", "Noto Sans Bengali", sans-serif';
-const C = { ink: '#0d1b24', lime: '#c6ff00', white: '#ffffff', muted: 'rgba(255,255,255,0.78)', faint: 'rgba(255,255,255,0.5)' };
+const C = { ink: '#2b0710', lime: '#ffb31f', white: '#ffffff', muted: 'rgba(255,255,255,0.78)', faint: 'rgba(255,255,255,0.5)' };
 
 function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string[] {
   const words = text.split(/\s+/).filter(Boolean);
@@ -76,12 +76,12 @@ function drawPhotoArea(ctx: CanvasRenderingContext2D, input: PhotoCardInput, hei
     ctx.restore();
   } else {
     const g = ctx.createLinearGradient(0, 0, CARD_W, height);
-    g.addColorStop(0, '#1d3b47');
+    g.addColorStop(0, '#6b0f24');
     g.addColorStop(1, C.ink);
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, CARD_W, height);
     ctx.save();
-    ctx.strokeStyle = 'rgba(198,255,0,0.07)';
+    ctx.strokeStyle = 'rgba(255,179,31,0.09)';
     ctx.lineWidth = 2;
     for (let x = -height; x < CARD_W + height; x += 56) {
       ctx.beginPath();
@@ -97,8 +97,8 @@ function drawPhotoArea(ctx: CanvasRenderingContext2D, input: PhotoCardInput, hei
     ctx.restore();
   }
   const fade = ctx.createLinearGradient(0, height * 0.45, 0, height);
-  fade.addColorStop(0, 'rgba(13,27,36,0)');
-  fade.addColorStop(1, 'rgba(13,27,36,1)');
+  fade.addColorStop(0, 'rgba(43,7,16,0)');
+  fade.addColorStop(1, 'rgba(43,7,16,1)');
   ctx.fillStyle = fade;
   ctx.fillRect(0, height * 0.45, CARD_W, height * 0.55 + 1);
   const top = ctx.createLinearGradient(0, 0, 0, 200);

@@ -12,6 +12,11 @@ on:
         description: 'Number of hourly stories to synthesize'
         required: false
         default: '6'
+      rebuild_archive:
+        description: 'Read every story from Firestore once, to rebuild the story archive (about 5,000 reads)'
+        type: boolean
+        required: false
+        default: false
 
 # Prevent two concurrent runs from overlapping and burning double quota.
 concurrency:
@@ -131,12 +136,24 @@ jobs:
           cache: 'pnpm'
           cache-dependency-path: web/pnpm-lock.yaml
 
+      # Older stories, so their pages stay online without reading them from Firestore again.
+      - name: Restore Story Archive
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.sondesh-seo
+          key: seo-archive-${{ github.run_id }}
+          restore-keys: seo-archive-
+
       - name: Rebuild Site With New Story Pages And Deploy
         if: steps.guard.outputs.skip != 'true'
         continue-on-error: true
         env:
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+          SEO_BOOTSTRAP: ${{ github.event.inputs.rebuild_archive == 'true' && '1' || '' }}
         run: |
+          export SEO_ARCHIVE="$HOME/.sondesh-seo/stories.json"
           cd web
           pnpm install --frozen-lockfile
           pnpm run build
@@ -145,6 +162,14 @@ jobs:
           GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json" \
             npx --yes firebase-tools@15 deploy --only hosting:sondesh --project dorpon-a99a6 --non-interactive
           rm -f "$RUNNER_TEMP/sa.json"
+
+      - name: Save Story Archive
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.sondesh-seo
+          key: seo-archive-${{ github.run_id }}
 
       - name: Open Issue For Silent Sources
         if: steps.guard.outputs.skip != 'true'

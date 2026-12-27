@@ -28,6 +28,34 @@ export function storyIdFromPath(pathname: string): string | null {
   return m ? decodeURIComponent(m[1]) : null;
 }
 
+/** Our pages elsewhere. The same list is in index.html (sameAs), about/, privacy/ and generate-seo.mjs. */
+export const SOCIAL = [
+  { id: 'facebook', en: 'Facebook', bn: 'ফেসবুক', url: 'https://www.facebook.com/profile.php?id=61595710502691' },
+  { id: 'instagram', en: 'Instagram', bn: 'ইনস্টাগ্রাম', url: 'https://www.instagram.com/sondeshxpress/' },
+  { id: 'youtube', en: 'YouTube', bn: 'ইউটিউব', url: 'https://www.youtube.com/@SondeshExpress' },
+  { id: 'tiktok', en: 'TikTok', bn: 'টিকটক', url: 'https://www.tiktok.com/@sondeshexpress' },
+] as const;
+
+/** Sections with their own address, /section/<slug>/. generate-seo.mjs writes the same pages. */
+export const SECTIONS: Record<string, { slug: string; bn: string; en: string }> = {
+  governance_law: { slug: 'politics', bn: 'শাসনব্যবস্থা ও রাজনীতি', en: 'Governance & politics' },
+  economy_business: { slug: 'economy', bn: 'অর্থনীতি ও বাণিজ্য', en: 'Economy & business' },
+  world_diplomacy: { slug: 'world', bn: 'আন্তর্জাতিক ও কূটনীতি', en: 'World & diplomacy' },
+  tech_innovation: { slug: 'technology', bn: 'প্রযুক্তি ও এআই', en: 'Technology & AI' },
+  climate_environment: { slug: 'environment', bn: 'পরিবেশ ও জলবায়ু', en: 'Environment & climate' },
+  society_education: { slug: 'society', bn: 'সমাজ ও শিক্ষা', en: 'Society & education' },
+  sports_fitness: { slug: 'sports', bn: 'খেলাধুলা', en: 'Sports' },
+};
+
+export const sectionPath = (section: string): string =>
+  SECTIONS[section] ? `/section/${SECTIONS[section].slug}/` : '/';
+
+/** Section key from a /section/<slug>/ address; 'all' for anything else. */
+export function sectionFromPath(pathname: string): string {
+  const slug = pathname.match(/^\/section\/([^/]+)\/?$/)?.[1];
+  return Object.keys(SECTIONS).find((k) => SECTIONS[k].slug === slug) || 'all';
+}
+
 function setMeta(attr: 'name' | 'property', key: string, value: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
   if (!el) {
@@ -57,19 +85,23 @@ function trimTo(text: string, max: number): string {
  * Keeps the document title, description, canonical and share tags in step with
  * what the reader sees: the open story, or the front page.
  */
-export function applyPageMeta(story: CapsuleStory | null, language: Language) {
+export function applyPageMeta(story: CapsuleStory | null, language: Language, section = 'all') {
   if (typeof document === 'undefined') return;
   const isBn = language === 'bn';
   document.documentElement.lang = isBn ? 'bn' : 'en';
 
   if (!story) {
-    const title = isBn ? HOME_TITLE_BN : HOME_TITLE_EN;
-    const desc = isBn ? HOME_DESC_BN : HOME_DESC_EN;
+    const s = SECTIONS[section];
+    const title = !s ? (isBn ? HOME_TITLE_BN : HOME_TITLE_EN) : isBn ? `${s.bn}: সর্বশেষ খবর | ${SITE_NAME_BN}` : `${s.en}: latest news | ${SITE_NAME_EN}`;
+    const desc = !s
+      ? isBn ? HOME_DESC_BN : HOME_DESC_EN
+      : isBn ? `${s.bn} বিভাগের সর্বশেষ খবর এক মিনিটের সারাংশে, মূল প্রতিবেদনের লিংকসহ। প্রতি ঘণ্টায় হালনাগাদ।` : `The latest ${s.en.toLowerCase()} news in one-minute summaries with links to the original reports, updated every hour.`;
+    const url = `${SITE_URL}${sectionPath(section)}`;
     document.title = title;
     setMeta('name', 'description', desc);
-    setCanonical(`${SITE_URL}/`);
+    setCanonical(url);
     setMeta('property', 'og:type', 'website');
-    setMeta('property', 'og:url', `${SITE_URL}/`);
+    setMeta('property', 'og:url', url);
     setMeta('property', 'og:title', title);
     setMeta('property', 'og:description', desc);
     setMeta('property', 'og:image', `${SITE_URL}/og-image.png`);

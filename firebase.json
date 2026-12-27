@@ -13,7 +13,23 @@
       ],
       "rewrites": [
         {
-          "source": "**",
+          "source": "/story/**",
+          "destination": "/index.html"
+        },
+        {
+          "source": "/dashboard",
+          "destination": "/index.html"
+        },
+        {
+          "source": "/editor",
+          "destination": "/index.html"
+        },
+        {
+          "source": "/dashboard/**",
+          "destination": "/index.html"
+        },
+        {
+          "source": "/editor/**",
           "destination": "/index.html"
         }
       ],

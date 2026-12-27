@@ -73,7 +73,7 @@ export const Header: React.FC = () => {
 
   return (
     <header
-      className="w-full bg-background border-b border-primary/20 transition-colors"
+      className="w-full bg-background border-t-[6px] border-t-secondary-container border-b border-b-primary/20 transition-colors"
       aria-label={isBn ? 'সন্দেশ এক্সপ্রেস — মূল নেভিগেশন' : 'Sondesh Express — Main site header'}
     >
       {/* 1. TOP BROADSHEET UTILITY RIBBON */}
@@ -84,8 +84,6 @@ export const Header: React.FC = () => {
               <span className="text-secondary font-mono">●</span>
               {isBn ? 'বাংলাদেশ' : 'Bangladesh'}
             </span>
-            <span className="text-outline-variant">|</span>
-            <span className="hidden xs:inline">Vol. XLIV No. 1,482</span>
             <span className="text-outline-variant hidden sm:inline">|</span>
             <span className="hidden sm:inline font-medium text-on-surface">
               {isBn ? `সর্বশেষ খবর • ${dateFormatted}` : `Latest news • ${dateFormatted}`}
@@ -135,7 +133,7 @@ export const Header: React.FC = () => {
             {stockData?.indices?.DSEX && (
               <span className="flex items-center gap-1 font-mono">
                 <span>DSEX: {formatStockNum(stockData.indices.DSEX.close)}</span>
-                <span className={stockData.indices.DSEX.change >= 0 ? 'text-secondary font-bold' : 'text-red-600 font-bold'}>
+                <span className={stockData.indices.DSEX.change >= 0 ? 'text-emerald-700 font-bold' : 'text-red-600 font-bold'}>
                   ({stockData.indices.DSEX.change >= 0 ? '+' : ''}{formatStockNum(stockData.indices.DSEX.change_percent)}%)
                 </span>
               </span>
@@ -143,7 +141,7 @@ export const Header: React.FC = () => {
             {stockData?.indices?.DS30 && (
               <span className="flex items-center gap-1 font-mono">
                 <span>DS30: {formatStockNum(stockData.indices.DS30.close)}</span>
-                <span className={stockData.indices.DS30.change >= 0 ? 'text-secondary font-bold' : 'text-red-600 font-bold'}>
+                <span className={stockData.indices.DS30.change >= 0 ? 'text-emerald-700 font-bold' : 'text-red-600 font-bold'}>
                   ({stockData.indices.DS30.change >= 0 ? '+' : ''}{formatStockNum(stockData.indices.DS30.change_percent)}%)
                 </span>
               </span>
@@ -162,8 +160,15 @@ export const Header: React.FC = () => {
             onClick={() => setActiveTab('top_stories')}
             className="flex flex-col items-center cursor-pointer group"
           >
-            <h1 className="font-display-masthead text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-primary uppercase text-center group-hover:text-secondary transition-colors mb-1">
-              {isBn ? 'সন্দেশ এক্সপ্রেস' : 'SONDESH EXPRESS'}
+            <h1 className="font-display-masthead text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-secondary uppercase text-center mb-2 flex items-center gap-3 sm:gap-4">
+              {isBn ? (
+                <img src="/brand/logo.svg" alt="সন্দেশ এক্সপ্রেস" width={322} height={112} className="h-20 sm:h-24 md:h-28 w-auto" />
+              ) : (
+                <>
+                  <img src="/brand/symbol.svg" alt="" width={96} height={96} className="h-14 sm:h-20 md:h-24 w-auto" />
+                  SONDESH EXPRESS
+                </>
+              )}
             </h1>
             <p className="font-headline-sm text-sm sm:text-headline-sm italic text-on-surface-variant text-center max-w-2xl mt-0.5 leading-snug">
               {isBn 
@@ -198,7 +203,7 @@ export const Header: React.FC = () => {
                   onClick={() => setActiveTab(item.id)}
                   className={`relative py-2 font-label-md text-label-md uppercase tracking-wider font-semibold whitespace-nowrap transition-all border-b-2 flex items-center gap-1.5 cursor-pointer ${
                     isActive
-                      ? 'border-primary text-primary font-bold'
+                      ? 'border-secondary text-secondary font-bold'
                       : 'border-transparent text-on-surface-variant hover:text-primary hover:border-primary/40'
                   }`}
                 >
@@ -236,7 +241,7 @@ export const Header: React.FC = () => {
                   el?.scrollIntoView({ behavior: 'smooth' });
                 }, 50);
               }}
-              className="bg-primary text-background font-label-md text-label-md uppercase px-3 py-1.5 hover:bg-surface-container-highest hover:text-primary transition-colors border border-primary font-semibold cursor-pointer"
+              className="bg-secondary text-background font-label-md text-label-md uppercase px-3 py-1.5 hover:bg-secondary-container hover:text-secondary transition-colors border border-secondary font-semibold cursor-pointer"
               aria-label={isBn ? 'নিউজলেটার সদস্যপদ গ্রহণ করুন' : 'Subscribe to our newsletter'}
             >
               {isBn ? 'সদস্যপদ' : 'Subscribe'}
