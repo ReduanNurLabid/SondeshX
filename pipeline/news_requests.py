@@ -53,11 +53,22 @@ def is_repeat(db, text: str) -> bool:
     return any(_plain(r["text"]) == _plain(text) for r in queued(db))
 
 
-def add(db, chat_id, message_id, text: str) -> str:
+def add(db, chat_id, message_id, text: str, media: Optional[list] = None, group_id: Optional[str] = None) -> str:
+    """media: [(kind, file_id)] sent with the news, kept for its Reel."""
     rid = f"{chat_id}-{message_id}"
     _doc(db, rid).set({"chat_id": chat_id, "text": text.strip()[:MAX_TEXT], "status": "queued",
-                       "tries": 0, "told": True, "at": _now()})
+                       "tries": 0, "told": True, "at": _now(), "photo_credit": photo_credit(text),
+                       "media": [{"kind": k, "file_id": f} for k, f in media or []], "group_id": group_id or ""})
     return rid
+
+
+def add_media(db, chat_id, group_id: str, media: list) -> bool:
+    """The rest of an album whose first photos came with a news request a moment earlier."""
+    from pipeline.social import reel_slot
+    req = next((r for r in queued(db) if r.get("group_id") == group_id and str(r["chat_id"]) == str(chat_id)), None)
+    more = [{"kind": k, "file_id": f} for k, f in media]
+    return bool(req) and reel_slot._change(db, lambda r: {"media": [*(r.get("media") or []), *more]},
+                                           _doc(db, req["id"])) is not None
 
 
 def finish(db, rid: str, status: str, **fields) -> bool:
@@ -88,6 +99,46 @@ def mark_told(db, rid: str):
     _doc(db, rid).set({"told": True}, merge=True)
 
 
+# ---------------------------------------------------------------- the form the team pastes
+NOTHING = "যাচাই করা যায়নি"
+FORM = re.compile(r"^\W*(?:শিরোনাম|headline)\W*[:：]", re.I)
+CREDIT = re.compile(r"^\W*(?:ছবি|photo)\W*[:：]\W*(.+)$", re.I | re.M)
+
+
+def is_form(text: str) -> bool:
+    return bool(FORM.match(text or ""))
+
+
+def photo_credit(text: str) -> str:
+    m = CREDIT.search(text or "")
+    credit = " ".join(URL.sub(" ", m.group(1)).split()).strip("[]*_ .।") if m else ""
+    return "" if len(credit) > 60 or "নেই" in credit else credit
+
+
+def prompt() -> str:
+    """What the team copies into ChatGPT, Gemini or Claude to find a story and its sources."""
+    names = ", ".join(sorted({n for n, _ in _outlets().values() if source_trust(n) < 3
+                              and "World" not in n and "International" not in n}))
+    return f"""তুমি বাংলাদেশের একজন সতর্ক সংবাদ গবেষক। নিচের বিষয়ে ইন্টারনেটে খুঁজে আজকের বা গত ২৪ ঘণ্টার একটি সত্যিকারের খবর বের করো।
+
+বিষয়: [এখানে বিষয়, এলাকা বা শিরোনাম লিখুন]
+
+নিয়ম:
+- অবশ্যই ওয়েবে সার্চ করবে। স্মৃতি থেকে কিছু লিখবে না।
+- এই সংবাদমাধ্যমগুলোতে খোঁজো: {names}।
+- অন্তত একটি, সম্ভব হলে দুটি আলাদা সংবাদমাধ্যমের খবর দাও। লিংক খুলে দেখে নাও যে সেটি কাজ করে এবং একই ঘটনার। লিংক কখনো বানাবে না।
+- শুধু সূত্রে যা আছে তাই লেখো। নাম, সংখ্যা ও তারিখ হুবহু রাখো। "পুলিশ জানিয়েছে" থাকলে সেটিও রাখো।
+- নির্ভরযোগ্য সূত্র না পেলে শুধু লেখো: {NOTHING}
+- পুরো উত্তর ৭০০ অক্ষরের মধ্যে রাখো। বাড়তি কথা বা চিহ্ন ছাড়া ঠিক এই ছকে লেখো:
+
+শিরোনাম: (কী ঘটেছে, এক লাইনে)
+কী হয়েছে: (দুটি ছোট বাক্য)
+কোথায় ও কবে: (স্থান, তারিখ)
+সূত্র ১: (সংবাদমাধ্যমের নাম ও পুরো লিংক)
+সূত্র ২: (সংবাদমাধ্যমের নাম ও পুরো লিংক)
+ছবি: (ছবিটি কার তোলা; না জানলে "নেই")"""
+
+
 # ---------------------------------------------------------------- outlets
 def _site(url: str) -> str:
     """bangla.thedailystar.net -> thedailystar.net, www.ittefaq.com.bd -> ittefaq.com.bd"""
@@ -110,6 +161,10 @@ def link_in(text: str) -> Optional[str]:
     return m.group(0).rstrip(").,;।\"'") if m else None
 
 
+def links_in(text: str) -> List[str]:
+    return list(dict.fromkeys(m.rstrip(")]*_.,;।\"'") for m in URL.findall(text or "")))
+
+
 def outlet_for(url: Optional[str]) -> Optional[tuple]:
     if not url:
         return None
@@ -122,7 +177,11 @@ def outlet_for(url: Optional[str]) -> Optional[tuple]:
 def problem_with(text: str) -> Optional[str]:
     """Why this text cannot be looked up, or None."""
     link, words = link_in(text), _plain(URL.sub(" ", text or ""))
-    if outlet_for(link):
+    if NOTHING in (text or "") and len(text) < 80:      # the whole answer, not a phrase in a report
+        return "এআই এই খবরের কোনো সূত্র পায়নি, তাই খবরটি নেওয়া হয়নি। নির্ভরযোগ্য সংবাদমাধ্যমের লিংক পেলে আবার দিন।"
+    if is_form(text) and not links_in(text):
+        return "সূত্রের লিংক নেই। অন্তত একটি পরিচিত সংবাদমাধ্যমের খবরের লিংক যোগ করে আবার পাঠান।"
+    if any(outlet_for(u) for u in links_in(text)):
         return None
     if link and len(words) < 15:
         return "এই সাইটটি আমাদের পরিচিত সংবাদমাধ্যমের তালিকায় নেই। প্রথম আলো বা ডেইলি স্টারের মতো সংবাদমাধ্যমের খবরের লিংক, অথবা শিরোনামটি দিন।"
@@ -211,15 +270,20 @@ def find_events(db, candidates: List[RawArticle], published: List[dict]) -> list
         return []
     print(f"\n📨 {len(reqs)} stories requested by the team")
     pool = {a.url: a for a in [*candidates, *fetch_rss_candidates(max_age_hours=24.0, feed_cap=60)]}
-    linked = {}
+    linked, extra = {}, []
     for r in reqs:
-        art = article_from_link(link_in(r["text"])) if outlet_for(link_in(r["text"])) else None
-        if art:
-            linked[r["id"]] = art
-            pool[art.url] = art
-            r["text"] = f"{r['text']} {art.title}"
+        # The first report that opens is the story; a second link counts only if it matches it.
+        for link in [u for u in links_in(r["text"]) if outlet_for(u)][:3]:
+            art = article_from_link(link)
+            if art:
+                pool[art.url] = art
+                if r["id"] not in linked:
+                    linked[r["id"]] = art
+                    r["text"] = f"{r['text']} {art.title}"
+                else:
+                    extra.append(art)
 
-    shortlist: List[RawArticle] = list(linked.values())
+    shortlist: List[RawArticle] = [*linked.values(), *extra]
     for r in reqs:
         words = news_desk._stems(URL.sub(" ", r["text"]))
         scored = sorted(((len(words & news_desk._stems(f"{a.title} {a.summary_raw or ''}")), i, a)

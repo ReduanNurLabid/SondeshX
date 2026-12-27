@@ -47,6 +47,10 @@ on:
         description: 'Reel opening for this run: classic, test or quick (empty = the REEL_OPENING variable)'
         required: false
         default: ''
+      scenes:
+        description: 'With dry_run: practise the scene design on this story'
+        type: boolean
+        default: false
       voice:
         description: 'Reel with Gemini voiceover (off = music only)'
         type: boolean
@@ -130,6 +134,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           IG_POSTING: ${{ vars.IG_POSTING || 'on' }}   # set the repo variable to "off" to stop Instagram posts
+          REEL_DESIGN: ${{ vars.REEL_DESIGN || 'scenes' }}   # Reels made on Telegram: scenes, or classic for the earlier look
           REEL_OPENING: ${{ inputs.opening || vars.REEL_OPENING || 'classic' }}   # classic, test (old and new share the Reels) or quick
           PYTHONPATH: .
         run: |
@@ -153,6 +158,9 @@ jobs:
           fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             ARGS="$ARGS --dry-run"
+          fi
+          if [ "${{ inputs.scenes }}" = "true" ]; then
+            ARGS="$ARGS --scenes --dry-run"
           fi
           if [ -n "${{ inputs.story_id }}" ]; then
             ARGS="$ARGS --story-id ${{ inputs.story_id }}"

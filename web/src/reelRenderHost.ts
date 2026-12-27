@@ -3,6 +3,7 @@
 //   window.renderReel(req)       records the reel and returns the video as base64
 //   window.previewReelFrame(req, t)  draws one frame on screen (for checking the layout)
 import { drawAutoReelFrame, renderAutoReel, ReelOpening, ReelSegment } from './services/reelAutoEngine';
+import { drawSceneReelFrame, SceneReel } from './services/reelSceneEngine';
 import { loadSafeCanvasImage } from './services/imageLoader';
 import { CARD_H, CARD_W, drawPhotoCard, PhotoCardLayout } from './services/photoCardEngine';
 
@@ -113,6 +114,41 @@ export function installReelRenderHost() {
     }
     drawAutoReelFrame(canvas.getContext('2d')!, { ...req, logo, image, images }, t);
     return true;
+  };
+
+  // Scene Reels (pipeline/social/scene_reel.py): load once, then ask for frames by number.
+  // Frames are drawn one by one, not recorded live, so a slow machine never drops any.
+  let scene: { reel: SceneReel; canvas: HTMLCanvasElement } | null = null;
+  (window as any).prepareSceneReel = async (req: any) => {
+    const sample = req.language === 'en' ? 'News 21' : 'বাংলা খবর News 21';
+    await Promise.all(
+      ['700 40px "Anek Bangla"', '800 40px "Anek Bangla"', '600 20px "Hind Siliguri"', '700 20px "Hind Siliguri"'].map((f) =>
+        document.fonts.load(f, sample),
+      ),
+    );
+    const load = (src: string) =>
+      new Promise<HTMLImageElement>((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => resolve(img);
+        img.onerror = () => reject(new Error('a photo did not load'));
+        img.src = src;
+      });
+    const photos = await Promise.all(req.photos.map(async (p: any) => ({ ...p, image: await load(p.src) })));
+    const canvas = document.createElement('canvas');
+    canvas.width = 1080;
+    canvas.height = 1920;
+    scene = { reel: { ...req, photos, logo: await loadLogo() }, canvas };
+    return true;
+  };
+  (window as any).sceneReelFrames = (from: number, to: number, fps: number) => {
+    if (!scene) throw new Error('prepareSceneReel first');
+    const ctx = scene.canvas.getContext('2d', { alpha: false })!;
+    const frames: string[] = [];
+    for (let f = from; f < to; f++) {
+      drawSceneReelFrame(ctx, scene.reel, f / fps);
+      frames.push(scene.canvas.toDataURL('image/jpeg', 0.92).split(',')[1]);
+    }
+    return frames;
   };
 
   (window as any).reelHostReady = true;
