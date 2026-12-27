@@ -1350,9 +1350,11 @@ def _clip_and_story(db, clip_id: str):
     return ref, clip, story
 
 
-def scene_design() -> bool:
-    """The scene design for Reels made on Telegram; REEL_DESIGN=classic brings back the earlier one."""
-    return os.getenv("REEL_DESIGN", "scenes") != "classic"
+def scene_design(clip: dict) -> bool:
+    """The scene design for Reels made on Telegram; REEL_DESIGN=classic brings back the earlier one.
+    Studio Reels post without another look, so they keep the design the Studio previewed."""
+    return (clip.get("media_type") in ("auto", "photo") and not clip.get("request_id")
+            and os.getenv("REEL_DESIGN", "scenes") != "classic")
 
 
 def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
@@ -1367,7 +1369,7 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
             credit = clip.get("credit") or "সংগৃহীত"
             if credit == "সংগৃহীত":
                 credit = reel_language.word(story, "collected")
-            if clip.get("media_type") in ("auto", "photo") and scene_design():
+            if scene_design(clip):
                 try:
                     team = [open(tgc.download_file(f, os.path.join(workdir, f"team{n}.jpg")), "rb").read()
                             for n, f in enumerate(clip.get("file_ids") or [])]
