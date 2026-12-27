@@ -53,7 +53,7 @@ def same_picture(a, b) -> bool:
     return mask is not None and int(mask.sum()) >= SAME_POINTS
 
 
-def _entry(img, credit: str) -> dict:
+def _entry(img, credit: str, focus_by_hand: Optional[float] = None) -> dict:
     from pipeline.social.shot_finder import find_shots
     img = reel_opening._shrink(img)
     try:
@@ -62,6 +62,8 @@ def _entry(img, credit: str) -> dict:
     except Exception as err:  # noqa: BLE001
         print(f"Photo focus unavailable: {err}")
         usable, focus = 0.91, 0.5
+    if focus_by_hand is not None:
+        focus = max(0.0, min(1.0, focus_by_hand))
     return {"src": reel_opening._data_url(img), "credit": credit, "usable": round(usable, 4), "focus": round(float(focus), 4)}
 
 
@@ -69,6 +71,39 @@ def _newspaper_photo(job):
     url, page = job
     url = url or main_photo(page)
     return reel_opening.best_photo(url) if url else None
+
+
+def addresses(story: dict, same_event: List[int]) -> List[dict]:
+    """[{url, credit}] of the newspapers' main photos, for the Studio to show. Nothing is
+    downloaded here, so two outlets' copies of one picture may both be listed."""
+    from pipeline.social.post_reel import reel_image
+    sources = [s or {} for s in story.get("sources") or []][:6]
+    first = reel_image(story)
+    out = [{"url": first, "credit": reel_language.outlet(story, sources[0].get("name") or "") if sources else ""}] if first else []
+    others = [s for n, s in enumerate(sources) if n in same_event and s.get("url") and not (n == 0 and first)]
+    with ThreadPoolExecutor(6) as pool:
+        for url, s in zip(pool.map(lambda s: main_photo(s["url"]), others), others):
+            if url and all(url != o["url"] for o in out):
+                out.append({"url": url, "credit": reel_language.outlet(story, s.get("name") or "")})
+    return out[:MAX_PHOTOS]
+
+
+def from_studio(story: dict, picks: list, uploads: List[str], upload_credit: str) -> List[dict]:
+    """Exactly the photos the editor chose, in their order. picks: {upload: n} or {url, credit}."""
+    import base64
+    word, out = reel_language.word(story, "photo"), []
+    for pick in (picks or [])[:MAX_PHOTOS]:
+        focus = pick.get("focus")
+        focus = float(focus) if isinstance(focus, (int, float)) else None
+        if isinstance(pick.get("upload"), int):
+            img, credit = reel_opening._decode(base64.b64decode(uploads[pick["upload"]].split(",", 1)[1])), upload_credit
+        else:
+            url = str(pick.get("url") or "")
+            img, credit = reel_opening.best_photo(url) if url.startswith("https://") else None, pick.get("credit") or ""
+        if img is None:
+            raise ValueError(f"photo {len(out) + 1} could not be opened")
+        out.append(_entry(img, f"{word}: {credit}" if credit else "", focus))
+    return out
 
 
 def collect(story: dict, same_event: List[int], team: Optional[List[bytes]] = None, team_credit: str = "") -> List[dict]:

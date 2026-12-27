@@ -1132,6 +1132,28 @@ def handle_updates(db, updates: list, allowed: str) -> int:
     return offset
 
 
+def write_studio_scenes(db) -> int:
+    """The Studio asked for a scene script: write it, with the photos newspapers have of the event."""
+    from firebase_admin import firestore as fs
+    done = 0
+    for d in db.collection("studio_requests").where(filter=fs.FieldFilter("status", "==", "scenes_wanted")).stream():
+        req = d.to_dict() or {}
+        done += 1
+        try:
+            from pipeline.social import reel_photos, reel_script
+            story = db.collection("daily_buzz").document(req["story_id"]).get().to_dict()
+            if not story:
+                raise ValueError("story not found")
+            story.update(story_id=req["story_id"], _lang="en" if req.get("lang") == "en" and reel_language.has_english(story) else "bn")
+            script = reel_script.write(db, story)
+            result = {"status": "scenes_ready", "scenes": script["scenes"], "written": script["written"],
+                      "reel_photos": reel_photos.addresses(story, script["same_event"])}
+        except Exception as err:  # noqa: BLE001 - shown in the Studio
+            result = {"status": "scenes_failed", "error": str(err)[:300]}
+        d.reference.set({**result, "updated_at": _now()}, merge=True)
+    return done
+
+
 def handle_studio_requests(db, allowed: str) -> int:
     """Publish requests made in the editorial Studio (Reel preview > Publish). Each becomes a
     clip that is rendered and then posted at once ('now') or at the next slot ('slot')."""
@@ -1147,7 +1169,8 @@ def handle_studio_requests(db, allowed: str) -> int:
         photos = req.get("photos") or []
         db.collection(COLLECTION).document(clip_id).set({
             "clip_id": clip_id, "chat_id": int(allowed) if allowed.lstrip("-").isdigit() else allowed,
-            "media_type": "studio_photo" if photos else "auto", "story_id": req["story_id"],
+            "media_type": "studio_scenes" if req.get("design") == "scenes" else "studio_photo" if photos else "auto",
+            "lang": "en" if req.get("lang") == "en" else "bn", "story_id": req["story_id"],
             "request_id": d.id, "credit": (req.get("credit") or "").strip(), "auto_approve": req.get("mode", "now"),
             "edits": req.get("edits") or {}, "voice": req.get("voice", True), "caption": req.get("caption") or "",
             "platforms": req.get("platforms") or ["facebook", "instagram"],
@@ -1157,7 +1180,7 @@ def handle_studio_requests(db, allowed: str) -> int:
         start_render(db, clip_id)
         if allowed:
             when = "এখনই" if req.get("mode", "now") == "now" else "পরের স্লটে"
-            send(allowed, f"স্টুডিও থেকে রিল {when} পোস্টের অনুরোধ এসেছে ({len(photos)}টি ছবি)।\nখবর: {title}")
+            send(allowed, f"স্টুডিও থেকে রিল {when} পোস্টের অনুরোধ এসেছে ({req.get('photo_count') or len(photos)}টি ছবি)।\nখবর: {title}")
         done += 1
     return done
 
@@ -1190,7 +1213,7 @@ def poll():
             total += len(updates)
             awake_until = time.time() + AWAKE_SECONDS
         try:
-            if handle_studio_requests(db, allowed):
+            if write_studio_scenes(db) + handle_studio_requests(db, allowed):
                 awake_until = time.time() + AWAKE_SECONDS
         except Exception as err:  # noqa: BLE001
             print(f"Studio requests failed: {err}")

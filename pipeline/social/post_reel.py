@@ -1369,7 +1369,11 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
             credit = clip.get("credit") or "সংগৃহীত"
             if credit == "সংগৃহীত":
                 credit = reel_language.word(story, "collected")
-            if scene_design(clip):
+            if clip.get("media_type") == "studio_scenes":   # as previewed there, or not at all
+                from pipeline.social import scene_reel
+                req = db.collection("studio_requests").document(clip["request_id"]).get().to_dict() or {}
+                total, opening = scene_reel.render(db, story, base_url, workdir, out_path, studio=req)
+            elif scene_design(clip):
                 try:
                     team = [open(tgc.download_file(f, os.path.join(workdir, f"team{n}.jpg")), "rb").read()
                             for n, f in enumerate(clip.get("file_ids") or [])]
@@ -1437,7 +1441,7 @@ def telegram_post(db, clip_id: str):
     video = os.path.join(workdir, "reel.mp4")
     try:
         tgc.download_file(clip["preview_file_id"], video)
-        label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo") else "video")
+        label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo", "studio_scenes") else "video")
         credit_line = f"\n\n{label}: {clip.get('credit')}" if clip.get("credit") else ""
         custom = (clip.get("caption") or "").strip()
         caption = (custom + _music_credit_line(story, custom) if custom else build_caption(story)) + credit_line
@@ -1462,7 +1466,7 @@ def telegram_post(db, clip_id: str):
     note = f"ফেসবুকে পোস্ট হয়েছে: https://www.facebook.com/reel/{video_id}" if video_id else "ফেসবুকে দেওয়া হয়নি (স্টুডিওতে বাছাই করা হয়নি)।"
     if os.getenv("IG_POSTING", "on").lower() != "off" and "instagram" in platforms:
         try:
-            ig_base = (custom.replace("পুরো খবরের লিংক কমেন্টে 👇", IG_LINK_LINE) + _music_credit_line(story, custom)
+            ig_base = (custom.replace(reel_language.word(story, "link"), reel_language.word(story, "ig_link")) + _music_credit_line(story, custom)
                        if custom else instagram_caption(story))
             ig_caption = ig_base + credit_line
             record["instagram_media_id"] = post_instagram_reel(video_id or "", ig_caption[:2200], video)
@@ -1499,7 +1503,7 @@ def retry_instagram(db, clip_id: str):
     ref, clip, story = _clip_and_story(db, clip_id)
     video = os.path.join(tempfile.mkdtemp(), "reel.mp4")
     tgc.download_file(clip["preview_file_id"], video)
-    label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo") else "video")
+    label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo", "studio_scenes") else "video")
     caption = (instagram_caption(story) + f"\n\n{label}: {clip.get('credit')}")[:2200]
     media_id = post_instagram_reel(clip.get("fb_video_id") or "", caption, video)
     print(f"Posted on Instagram: media_id {media_id}")

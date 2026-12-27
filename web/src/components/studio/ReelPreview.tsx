@@ -23,7 +23,7 @@ const MUSIC_MOODS: Record<string, string[]> = {
   uplifting: ['/music/uplifting_1.mp3', '/music/uplifting_2.mp3'],
   sports: ['/music/sports_1.mp3'],
 };
-const MUSIC_START: Record<string, number> = { '/reel_music.mp3': 4 };
+export const MUSIC_START: Record<string, number> = { '/reel_music.mp3': 4 };
 const SECTION_MOOD: Record<string, string> = {
   governance_law: 'serious', world_diplomacy: 'serious', economy_business: 'business',
   tech_innovation: 'uplifting', climate_environment: 'climate', society_education: 'uplifting', sports_fitness: 'sports',
@@ -39,7 +39,7 @@ const musicMood = (s: CapsuleStory) => {
   if (URGENT_WORDS.some((w) => text.includes(w))) return 'breaking';
   return SECTION_MOOD[s.primary_category || ''] || 'serious';
 };
-const musicFor = (s: CapsuleStory) => {
+export const musicFor = (s: CapsuleStory) => {
   const tracks = MUSIC_MOODS[musicMood(s)];
   return tracks[Array.from(String(s.story_id)).reduce((n, ch) => n + (ch.codePointAt(0) || 0), 0) % tracks.length];
 };
@@ -48,7 +48,15 @@ const reelHeadline = (s: CapsuleStory) => (s.daily_buzz as any).hook_bn || s.dai
 const reelPoints = (s: CapsuleStory) =>
   (s.daily_buzz.bullets_bn?.length ? s.daily_buzz.bullets_bn : s.daily_buzz.bullets_en || []).slice(0, 3);
 /** Prothom Alo share images carry a banner added through URL parameters; drop them. */
-const cleanImage = (url: string) => (url.includes('media.prothomalo.com') ? `${url.split('?')[0]}?w=1200&auto=format%2Ccompress` : url);
+export const cleanImage = (url: string) => (url.includes('media.prothomalo.com') ? `${url.split('?')[0]}?w=1200&auto=format%2Ccompress` : url);
+
+/** The top 20 stories a Reel can be made of, and the one the editor came from. */
+export const reelCandidates = (stories: CapsuleStory[], initialStoryId?: string | null) => {
+  const usable = stories.filter((s) => s.daily_buzz?.title_bn && (s.daily_buzz.bullets_bn?.length ?? 0) >= 2);
+  const top = usable.slice(0, 20);
+  const chosen = initialStoryId ? usable.find((s) => s.story_id === initialStoryId) : undefined;
+  return chosen && !top.includes(chosen) ? [chosen, ...top] : top;
+};
 
 const BN_MONTHS = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
 const bnDate = (iso?: string) => {
@@ -101,16 +109,7 @@ interface Props {
 }
 
 export const ReelPreview: React.FC<Props> = ({ stories, initialStoryId }) => {
-  const candidates = useMemo(
-    () => {
-      const usable = stories.filter((s) => s.daily_buzz?.title_bn && (s.daily_buzz.bullets_bn?.length ?? 0) >= 2);
-      const top = usable.slice(0, 20);
-      // Keep the story the editor came from in the list even if it is not among the top 20.
-      const chosen = initialStoryId ? usable.find((s) => s.story_id === initialStoryId) : undefined;
-      return chosen && !top.includes(chosen) ? [chosen, ...top] : top;
-    },
-    [stories, initialStoryId],
-  );
+  const candidates = useMemo(() => reelCandidates(stories, initialStoryId), [stories, initialStoryId]);
   const [storyId, setStoryId] = useState<string>(initialStoryId || '');
   useEffect(() => { if (initialStoryId) setStoryId(initialStoryId); }, [initialStoryId]);
   const story = candidates.find((s) => s.story_id === storyId) || candidates[0];

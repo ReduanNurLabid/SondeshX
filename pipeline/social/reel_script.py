@@ -217,6 +217,41 @@ def end_scene(story: dict) -> dict:
     return {"kind": "end", "say": say, "title": title, "plate": plate}
 
 
+STUDIO_FIELDS = {"photo": (), "number": ("number", "label"), "statement": ("text", "who"), "list": ("title",),
+                 "place": ("place", "area"), "advice": ("title", "text"), "hook": (), "end": ("title", "plate")}
+
+
+def from_studio(raws) -> List[dict]:
+    """Scenes as an editor left them in the Studio. The words are the editor's own decision;
+    this only makes sure every scene can be spoken and drawn. Raises ValueError otherwise."""
+    scenes = []
+    for raw in raws if isinstance(raws, list) else []:
+        kind = raw.get("kind") if isinstance(raw, dict) else None
+        say = _text(raw.get("say"), 60, 400) if kind in STUDIO_FIELDS else ""
+        if not say:
+            raise ValueError(f"scene {len(scenes) + 1} has nothing to say or is too long")
+        scene = {"kind": kind, "say": say}
+        for name in STUDIO_FIELDS[kind]:
+            scene[name] = _text(raw.get(name), 40, 200)
+            if not scene[name] and name != "area":
+                raise ValueError(f"scene {len(scenes) + 1}: '{name}' is empty or too long")
+        if kind == "list":
+            scene["items"] = [i for i in (_text(x, 12, 80) for x in raw.get("items") or []) if i][:4]
+            if not scene["items"]:
+                raise ValueError(f"scene {len(scenes) + 1}: the list is empty")
+        if kind == "number" and isinstance(raw.get("dots"), int) and 2 <= raw["dots"] <= 28 and not HARM.search(scene["label"] + say):
+            scene["dots"] = raw["dots"]
+        if kind == "statement":
+            scene["quoted"] = raw.get("quoted") is True
+        if isinstance(raw.get("photo"), int) and not isinstance(raw.get("photo"), bool) and raw["photo"] >= 0:
+            scene["photo"] = raw["photo"]
+        scenes.append(scene)
+    if not 3 <= len(scenes) <= 10 or [s["kind"] for s in scenes].count("hook") != 1 or scenes[0]["kind"] != "hook" \
+            or [s["kind"] for s in scenes].count("end") != 1 or scenes[-1]["kind"] != "end":
+        raise ValueError("a Reel needs a hook, one to eight scenes and an ending")
+    return scenes
+
+
 def write(db, story: dict) -> dict:
     """{"scenes": [...], "same_event": [source numbers from 0], "written": bool}. Never raises."""
     source = story_text(story)
