@@ -14,9 +14,11 @@ import requests
 from pipeline.config import DEFAULT_HEADERS
 
 MAX_BYTES = 800_000          # larger originals would slow the site down
+HEAVY_BYTES = 3_000_000      # accepted only when the outlet has no lighter clean copy
 STYLE = re.compile(r"/styles/[^/]+/public/")
-# A clean medium size each outlet offers, for when the original file is too heavy.
-MEDIUM = {"www.tbsnews.net": "very_big_1", "www.thedailystar.net": "big_1"}
+# Clean smaller sizes each outlet offers, for when the original file is too heavy (PNG photos
+# often are): the largest first.
+MEDIUM = {"www.tbsnews.net": ("very_big_1", "big_3"), "www.thedailystar.net": ("big_1",)}
 
 
 def original_photo(url: str) -> str:
@@ -33,20 +35,19 @@ def original_photo(url: str) -> str:
 
 def _options(url: str) -> List[str]:
     options = [original_photo(url)]
-    medium = MEDIUM.get(urlparse(url).netloc)
-    if medium and STYLE.search(url):
-        options.append(STYLE.sub(f"/styles/{medium}/public/", url))
+    if STYLE.search(url):
+        options += [STYLE.sub(f"/styles/{size}/public/", url) for size in MEDIUM.get(urlparse(url).netloc, ())]
     if "/ace/standard/1200/" in options[0]:
         options.append(options[0].replace("/1200/", "/800/", 1))
     return options
 
 
-def _loads(url: str) -> bool:
+def _loads(url: str, limit: int = MAX_BYTES) -> bool:
     try:
         r = requests.get(url, headers=DEFAULT_HEADERS, timeout=10, stream=True)
         try:
             return (r.status_code == 200 and (r.headers.get("content-type") or "").startswith("image/")
-                    and int(r.headers.get("content-length") or 0) <= MAX_BYTES)
+                    and int(r.headers.get("content-length") or 0) <= limit)
         finally:
             r.close()
     except (requests.RequestException, ValueError):
@@ -54,7 +55,9 @@ def _loads(url: str) -> bool:
 
 
 def site_photo(url: Optional[str]) -> Optional[str]:
-    """The clean photo for the site, checked to load; the given address if none does."""
+    """The clean photo for the site, checked to load: a light one if there is, else a heavier one.
+    The given address, with its logo strip, only if no clean photo loads."""
     if not url or original_photo(url) == url:
         return url
-    return next((u for u in _options(url) if _loads(u)), url)
+    options = _options(url)
+    return next((u for limit in (MAX_BYTES, HEAVY_BYTES) for u in options if _loads(u, limit)), url)
