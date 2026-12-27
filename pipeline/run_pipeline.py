@@ -9,6 +9,7 @@ from datetime import datetime
 if sys.stdout:
     sys.stdout.reconfigure(encoding='utf-8')
 
+from pipeline import news_requests
 from pipeline.collectors import rss_fetcher
 from pipeline.collectors.rss_fetcher import fetch_rss_candidates
 from pipeline.source_health import record_fetch_health
@@ -25,7 +26,8 @@ from pipeline.storage.firebase_service import (
     stage_bcs_pro_draft_to_firestore,
     publish_bcs_pro_edition,
     get_recent_published_stories,
-    enrich_story_in_firestore
+    enrich_story_in_firestore,
+    get_firestore_client
 )
 
 def run_hourly_buzz(limit: int = 8):
@@ -90,6 +92,17 @@ def run_hourly_buzz(limit: int = 8):
         print("   Falling back to keyword clustering...")
         clusters = cluster_and_tag_articles(candidates)
         print(f"   Generated {len(clusters)} unique event clusters.")
+
+    # Stories the team asked for on Telegram come first and on top of the usual number.
+    requested = []
+    try:
+        requests_db = get_firestore_client()
+        requested = news_requests.find_events(requests_db, candidates, historical_stories)
+    except Exception as err:  # a request must never stop the hourly news
+        print(f"   Team requests skipped: {err}")
+    asked_urls = {a.url for _, event in requested for a in event.articles}
+    clusters = [c for c in clusters if not asked_urls & {a.url for a in c.articles}]
+    limit += len(requested)
 
     def extract_clean_tokens(text: str) -> set:
         words = re.findall(r"[\w\u0980-\u09FF]{3,}", text.lower())
@@ -274,6 +287,16 @@ def run_hourly_buzz(limit: int = 8):
         seen_story_tokens.append(art_tokens)
         return True
 
+    written_requests = []
+    for req, event in requested:
+        try:
+            if process_and_add_cluster(event):
+                written_requests.append((req, buzz_stories[-1]["story_id"]))
+            else:
+                news_requests.missed(requests_db, req, "not_written")
+        except Exception as err:
+            print(f"   Requested story failed: {err}")
+
     # Pass 1: National Priority (fill reserved national quota with diverse sections)
     for cluster in clusters:
         if len(buzz_stories) >= limit or national_count >= min_national_slots:
@@ -348,6 +371,19 @@ def run_hourly_buzz(limit: int = 8):
             verified.append(item)
         buzz_stories = verified
 
+    # A request may have been cancelled on Telegram while its story was being written.
+    published_requests = []
+    for req, story_id in written_requests:
+        try:
+            if not news_requests.still_wanted(requests_db, req):
+                buzz_stories = [s for s in buzz_stories if s["story_id"] != story_id]
+            elif any(s["story_id"] == story_id for s in buzz_stories):
+                published_requests.append((req, story_id))
+            else:
+                news_requests.missed(requests_db, req, "fact_check")
+        except Exception as err:
+            print(f"   Request update failed: {err}")
+
     output_dir = os.path.join(os.path.dirname(__file__), "..", "data", "output")
     os.makedirs(output_dir, exist_ok=True)
     hourly_path = os.path.join(output_dir, "hourly_buzz_latest.json")
@@ -367,6 +403,8 @@ def run_hourly_buzz(limit: int = 8):
     try:
         pushed = push_hourly_buzz_to_firestore(buzz_stories)
         print(f"🔥 Successfully synced {pushed} stories to Firestore 'daily_buzz' collection!")
+        for req, story_id in published_requests:
+            news_requests.finish(requests_db, req["id"], "published", story_id=story_id)
     except Exception as e:
         print(f"⚠️ Warning: Could not sync to Firestore ({e})")
 

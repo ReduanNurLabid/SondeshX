@@ -3,7 +3,7 @@ import { storyPath } from '../utils/seo';
 import { StoryLink } from './StoryLink';
 import { useApp } from '../context/AppContext';
 import { CapsuleStory } from '../types';
-import { formatRelativeTime, getLocalizedCategory, toBanglaDigits } from '../utils/bilingual';
+import { formatRelativeTime, getLocalizedCategory, photoCredit, toBanglaDigits } from '../utils/bilingual';
 import { 
   Share2, 
   Lightbulb, 
@@ -297,7 +297,7 @@ export const BroadsheetFrontPage: React.FC = () => {
                   />
                   <div className="p-2 bg-surface-container-high border-t border-primary/20 flex items-center justify-between font-label-sm text-label-sm">
                     <span className="italic text-on-surface-variant truncate mr-2">
-                      {heroStory.image_caption || (isBn ? 'ছবি: সংশ্লিষ্ট সংবাদমাধ্যম / প্রতীকী' : 'Photo: source outlet / representative')}
+                      {heroStory.image_caption || photoCredit(heroStory, isBn)}
                     </span>
                     <span className="font-semibold text-primary shrink-0 uppercase">
                       WIRE: SONDESH EXPRESS
@@ -573,6 +573,7 @@ export const BroadsheetFrontPage: React.FC = () => {
                       alt={title}
                       className="w-full h-32 object-cover filter contrast-125 grayscale hover:filter-none transition-all duration-300"
                     />
+                    <div className="px-2 py-1 text-xs italic text-on-surface-variant truncate">{photoCredit(story, isBn)}</div>
                   </div>
                 )}
 

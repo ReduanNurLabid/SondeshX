@@ -122,11 +122,12 @@ def fetch_section_candidates() -> List[RawArticle]:
 
     return candidates
 
-def fetch_rss_candidates(max_age_hours: Optional[float] = None) -> List[RawArticle]:
+def fetch_rss_candidates(max_age_hours: Optional[float] = None, feed_cap: Optional[int] = None) -> List[RawArticle]:
     """
     Fetches candidate articles from all RSS feeds and front-page targets.
     If max_age_hours is set (e.g. 3.0 for live hourly wires), strictly filters out older news.
     Records per-source results in LAST_FETCH_HEALTH.
+    feed_cap: articles taken per feed, instead of the usual number for its trust tier.
     """
     candidates: List[RawArticle] = []
     seen_urls: Set[str] = set()
@@ -157,10 +158,10 @@ def fetch_rss_candidates(max_age_hours: Optional[float] = None) -> List[RawArtic
             health["status"] = "ok" if entries else "empty"
 
             feed_added = 0
-            feed_cap = TRUST_INTAKE.get(source_trust(feed_meta["name"]), MAX_PER_FEED)
+            cap = feed_cap or TRUST_INTAKE.get(source_trust(feed_meta["name"]), MAX_PER_FEED)
 
             for entry in entries:
-                if feed_added >= feed_cap:
+                if feed_added >= cap:
                     break
 
                 title = clean_html_tags(getattr(entry, "title", "")).strip()

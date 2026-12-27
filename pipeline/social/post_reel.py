@@ -33,9 +33,10 @@ from typing import List, Optional
 import requests
 from firebase_admin import firestore
 
+from pipeline.collectors.photo_url import original_photo
 from pipeline.config import INTEREST_CATEGORIES
 from pipeline.storage.firebase_service import get_firestore_client
-from pipeline.social import reel_opening
+from pipeline.social import reel_language, reel_opening
 from pipeline.social.hashtags import build_hashtags
 
 GRAPH = "https://graph.facebook.com/v23.0"
@@ -47,7 +48,6 @@ MIN_PHOTO_IMPORTANCE = 7.0    # photo cards: important, text-led stories
 VOICE = "bn-BD-NabanitaNeural"
 GAP_SECONDS = 0.45
 LEAD_IN = 0.4
-DEFAULT_QUESTION = "এ বিষয়ে আপনার মতামত কী? কমেন্টে জানান।"
 MUSIC_FILE =os.path.join(os.path.dirname(__file__), "assets", "reel_music.mp3")
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 BN_MONTHS = ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই",
@@ -67,6 +67,11 @@ def _parse_time(value) -> Optional[datetime]:
 def bn_date(dt: datetime) -> str:
     local = dt.astimezone(timezone(timedelta(hours=6)))
     return f"{str(local.day).translate(BN_DIGITS)} {BN_MONTHS[local.month - 1]} {str(local.year).translate(BN_DIGITS)}"
+
+
+def date_line(story: dict) -> str:
+    when = _parse_time(story.get("published_at")) or datetime.now(timezone.utc)
+    return reel_language.date_en(when) if reel_language.of(story) == "en" else bn_date(when)
 
 
 # ---------------------------------------------------------------- story choice
@@ -263,7 +268,7 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
 def source_names(story: dict) -> List[str]:
     names = []
     for src in story.get("sources") or []:
-        name = (src or {}).get("name")
+        name = reel_language.outlet(story, (src or {}).get("name") or "")
         if name and name not in names:
             names.append(name)
     return names
@@ -276,11 +281,7 @@ def reel_image(story: dict) -> Optional[str]:
     url = story.get("image_url") or ""
     if not url or "unsplash.com" in url:
         return None
-    if "media.prothomalo.com" in url:
-        # Their share images carry a branded banner added through URL parameters
-        # (overlay=...); the plain photo is the same address without them.
-        url = url.split("?")[0] + "?w=1200&auto=format%2Ccompress"
-    return url
+    return original_photo(url)
 
 
 MIN_PHOTO_BYTES = 15_000      # smaller than this is a placeholder or tracking pixel
@@ -325,14 +326,13 @@ def media_duration(path: str) -> float:
 
 def reel_headline(story: dict) -> str:
     """What the Reel opens with: the fact-checked spoken hook, or the headline."""
-    buzz = story["daily_buzz"]
-    return buzz.get("hook_bn") or buzz["title_bn"]
+    return reel_language.field(story, "hook") or reel_language.field(story, "title")
 
 
 def reel_points(story: dict) -> list:
     """All three key points, each its own beat (new camera move, whoosh, voice), read at
     a brisk pace so the Reel stays around 20-25 s."""
-    return (story["daily_buzz"].get("bullets_bn") or [])[:3]
+    return (reel_language.field(story, "bullets") or [])[:3]
 
 
 def _script_parts(story: dict) -> list:
@@ -342,7 +342,7 @@ def _script_parts(story: dict) -> list:
     return parts
 
 
-def _gemini_speech(texts: list, out_wav: str) -> bool:
+def _gemini_speech(texts: list, out_wav: str, english: bool = False) -> bool:
     """Reads all parts in one request, with a clear pause between parts. Tries each
     configured key; returns False when none can produce audio."""
     import wave
@@ -353,7 +353,7 @@ def _gemini_speech(texts: list, out_wav: str) -> bool:
     script = "\n\n".join(texts)
     # Brisk, confident delivery (about 170 words a minute): short news videos lose
     # viewers in a slow read. The first line is the hook, so it is read with energy.
-    prompt = ("Read this Bangla news script aloud as a confident, clear Bangladeshi TV news anchor, "
+    prompt = (f"Read this {'English' if english else 'Bangla'} news script aloud as a confident, clear Bangladeshi TV news anchor, "
               "at a brisk news pace, about 170 words a minute, with energy on the first line. "
               "After each paragraph, stop and stay silent for two full seconds before the next one. "
               "Read only the script.\n\n" + script)
@@ -601,7 +601,7 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True, opening: 
     parts = _script_parts(story)              # hook, key point
     texts = [t for _, _, t in parts]
     raw = os.path.join(workdir, "voice_raw.wav")
-    voiced = use_voice and _gemini_speech(texts, raw)
+    voiced = use_voice and _gemini_speech(texts, raw, reel_language.of(story) == "en")
     if voiced:
         speech_len = media_duration(raw)
         cuts = _boundaries(texts, speech_len, _silences(raw))
@@ -683,10 +683,12 @@ def render_video(story: dict, segments: list, duration: float, base_url: str, wo
     request = {
         "headline": reel_headline(story),
         "points": reel_points(story),
-        "sourceLine": source_line or (f"সূত্র: {', '.join(names[:3])}" if names else ""),
-        "category": INTEREST_CATEGORIES.get(story.get("primary_category") or "", {}).get("bn", "খবর"),
-        "dateLine": bn_date(_parse_time(story.get("published_at")) or datetime.now(timezone.utc)),
-        "kicker": (story.get("daily_buzz") or {}).get("kicker_bn") or "",
+        "language": reel_language.of(story),
+        "sourceLine": source_line or (f"{reel_language.word(story, 'source')}: {', '.join(names[:3])}" if names else ""),
+        "category": INTEREST_CATEGORIES.get(story.get("primary_category") or "", {}).get(
+            reel_language.of(story), reel_language.word(story, "news")),
+        "dateLine": date_line(story),
+        "kicker": reel_language.field(story, "kicker") or "",
         "imageUrl": None if image_urls else (photo or reel_image(story)),
         "imageUrls": image_urls or [],
         "opening": opening,
@@ -719,26 +721,26 @@ def mux(video: str, audio: str, duration: float, out_path: str):
 # ---------------------------------------------------------------- facebook
 def build_caption(story: dict) -> str:
     """The story itself, as readers would see it on the site. The link goes in a comment."""
-    buzz = story["daily_buzz"]
+    text = lambda name: reel_language.field(story, name)
     # The question goes right under the headline: Facebook shows only the first lines
     # of a Reel caption, and comments are what widen a Reel's reach.
-    parts = [buzz["title_bn"], f"💬 {buzz.get('question_bn') or DEFAULT_QUESTION}"]
-    lead = buzz.get("lead_bn") or buzz.get("summary_bn")
+    parts = [text("title"), f"💬 {text('question') or reel_language.word(story, 'question')}"]
+    lead = text("lead") or text("summary")
     if lead:
         parts.append(lead)
-    bullets = (buzz.get("bullets_bn") or [])[:3]
+    bullets = (text("bullets") or [])[:3]
     if bullets:
         parts.append("\n".join(f"▪️ {b}" for b in bullets))
-    if buzz.get("details_bn"):
-        parts.append(buzz["details_bn"])
+    if text("details"):
+        parts.append(text("details"))
     names = source_names(story)
     if names:
-        parts.append(f"সূত্র: {', '.join(names[:3])}")
-    parts.append("পুরো খবরের লিংক কমেন্টে 👇")
+        parts.append(f"{reel_language.word(story, 'source')}: {', '.join(names[:3])}")
+    parts.append(reel_language.word(story, "link"))
     credit = music_track(story)[1]
     if credit:
         parts.append(credit)
-    parts.append(" ".join(build_hashtags(story)))
+    parts.append(" ".join(reel_language.hashtags_en(story) if reel_language.of(story) == "en" else build_hashtags(story)))
     return "\n\n".join(parts)
 
 
@@ -773,7 +775,7 @@ def comment_link(video_id: str, story: dict, medium: str = "reel") -> Optional[s
     """First comment with the story link. Needs pages_manage_engagement. The video may
     still be processing right after upload, so this retries for about two minutes."""
     token = os.environ["FB_PAGE_TOKEN"]
-    message = f"📰 পুরো খবর পড়ুন সন্দেশ এক্সপ্রেসে:\n{story_link(story, tagged=True, medium=medium)}"
+    message = f"{reel_language.word(story, 'comment')}\n{story_link(story, tagged=True, medium=medium)}"
     last = ""
     for _ in range(8):
         r = requests.post(f"{GRAPH}/{video_id}/comments",
@@ -1061,12 +1063,12 @@ def main():
 # the video from a public address instead of taking an upload, so it is given the copy
 # Facebook already hosts for the Reel just posted: no extra storage needed.
 # Needs the Page token to include instagram_basic and instagram_content_publish.
-IG_LINK_LINE = "পুরো খবর পড়ুন sondesh.web.app এ (লিংক প্রোফাইলে) 👆"
+IG_LINK_LINE = reel_language.WORDS["bn"]["ig_link"]
 
 
 def instagram_caption(story: dict) -> str:
     """Same caption as Facebook; Instagram links are not clickable, so it points to the bio."""
-    text = build_caption(story).replace("পুরো খবরের লিংক কমেন্টে 👇", IG_LINK_LINE)
+    text = build_caption(story).replace(reel_language.word(story, "link"), reel_language.word(story, "ig_link"))
     return text[:2200]
 
 
@@ -1209,10 +1211,11 @@ def render_overlays(story: dict, segments: list, duration: float, base_url: str,
     request = {
         "headline": reel_headline(story),
         "points": reel_points(story),
-        "sourceLine": f"ভিডিও: {credit}",
+        "language": reel_language.of(story),
+        "sourceLine": f"{reel_language.word(story, 'video')}: {credit}",
         "category": "",
-        "dateLine": bn_date(_parse_time(story.get("published_at")) or datetime.now(timezone.utc)),
-        "kicker": (story.get("daily_buzz") or {}).get("kicker_bn") or "",
+        "dateLine": date_line(story),
+        "kicker": reel_language.field(story, "kicker") or "",
         "imageUrl": None,
         "segments": segments,
         "duration": duration,
@@ -1278,8 +1281,11 @@ def render_photo_reel(db, story: dict, file_ids: list, credit: str, base_url: st
             raw.append(f.read())
             urls.append("data:image/jpeg;base64," + base64.b64encode(raw[-1]).decode())
     opening = reel_opening.prepare(db, story, voiced=True, editor_photos=raw)
+    if opening["plan"] and reel_language.of(story) == "en":
+        opening["plan"]["beats"] = []          # the short flashes exist in Bangla only
     audio, segments, total = build_voiceover(story, workdir, opening=opening["plan"])
-    video = render_video(story, segments, total, base_url, workdir, image_urls=urls, source_line=f"ছবি: {credit}",
+    video = render_video(story, segments, total, base_url, workdir, image_urls=urls,
+                         source_line=f"{reel_language.word(story, 'photo')}: {credit}",
                          opening=opening["plan"])
     mux(video, audio, total, out_path)
     return total, opening["record"]
@@ -1325,16 +1331,24 @@ def _clip_and_story(db, clip_id: str):
     story = pick_story(db, clip["story_id"])
     if not story:
         raise RuntimeError(f"story {clip['story_id']} not found")
-    return ref, clip, apply_studio_edits(story, clip)
+    story = apply_studio_edits(story, clip)
+    if clip.get("lang") == "en" and reel_language.has_english(story):
+        story["_lang"] = "en"
+    return ref, clip, story
 
 
 def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
     from pipeline.social import telegram_clips as tgc
     ref, clip, story = _clip_and_story(db, clip_id)
+    if clip.get("status") != "rendering":      # cancelled while the job was waiting to start
+        print(f"Clip {clip_id} is {clip.get('status')}; not rendering.")
+        return
     try:
         opening = {}
         with tempfile.TemporaryDirectory() as workdir:
             credit = clip.get("credit") or "সংগৃহীত"
+            if credit == "সংগৃহীত":
+                credit = reel_language.word(story, "collected")
             if clip.get("media_type") == "studio_photo":
                 req = db.collection("studio_requests").document(clip["request_id"]).get().to_dict() or {}
                 audio, segments, total = build_voiceover(story, workdir, use_voice=clip.get("voice", True))
@@ -1351,20 +1365,27 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
                 src = tgc.download_file(clip["file_id"], os.path.join(workdir, "clip_src"))
                 total = render_footage_reel(story, src, credit, base_url, workdir, out_path)
         print(f"Rendered clip Reel {out_path} ({total:.1f}s, {os.path.getsize(out_path) // 1024} KB)")
+        if (ref.get().to_dict() or {}).get("status") != "rendering":
+            print(f"Clip {clip_id} was cancelled while rendering; no preview sent.")
+            return
         file_id = tgc.deliver_preview(db, clip, out_path,
-                                      f"প্রিভিউ ({total:.0f} সেকেন্ড): {story['daily_buzz']['title_bn']}"
+                                      f"প্রিভিউ ({total:.0f} সেকেন্ড, {reel_language.LANGUAGES[reel_language.of(story)]}): {reel_language.field(story, 'title')}"
                                       + (f"\nসূত্র দেখাবে: {clip.get('credit')}" if clip.get("credit") else ""))
-        ref.set({"status": "preview_sent", "preview_file_id": file_id,
-                 "duration_s": total, "voice_used": story.get("_voice_used", False), "opening": opening, "updated_at": datetime.now(timezone.utc).isoformat()}, merge=True)
+        if not tgc.move_clip(db, clip_id, "preview_sent", ("rendering",), preview_file_id=file_id, duration_s=total,
+                             voice_used=story.get("_voice_used", False), opening=opening):
+            return                             # cancelled in the last moment
         _studio_status(db, clip, "rendered")
         # Studio "Publish" requests were already previewed in the Studio: post without a tap.
         if clip.get("auto_approve") == "now":
-            ref.set({"status": "approved_now"}, merge=True)
-            telegram_post(db, clip_id)
+            if tgc.move_clip(db, clip_id, "approved_now", ("preview_sent",)):
+                telegram_post(db, clip_id)
         elif clip.get("auto_approve") == "slot":
-            ref.set({"status": "approved_slot"}, merge=True)
-            _studio_status(db, clip, "waiting_slot")
+            if tgc.move_clip(db, clip_id, "approved_slot", ("preview_sent",)):
+                _studio_status(db, clip, "waiting_slot")
     except Exception as err:
+        if (ref.get().to_dict() or {}).get("status") == "cancelled":
+            print(f"Clip {clip_id} was cancelled; ignoring: {err}")
+            return
         ref.set({"status": "failed", "error": str(err)[:400]}, merge=True)
         _studio_status(db, clip, "failed", error=str(err)[:300])
         tgc.tell_about_clip(db, clip, f"রিল তৈরি করা যায়নি: {str(err)[:300]}")
@@ -1374,29 +1395,29 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
 def telegram_post(db, clip_id: str):
     from pipeline.social import telegram_clips as tgc
     ref, clip, story = _clip_and_story(db, clip_id)
-    if clip.get("status") not in ("approved_now", "approved_slot"):
-        print(f"Clip {clip_id} is {clip.get('status')}; not posting.")
+    # Only one job gets past this line, and only if nobody cancelled in the meantime.
+    if not tgc.move_clip(db, clip_id, "posting", ("approved_now", "approved_slot")):
+        print(f"Clip {clip_id} is {(ref.get().to_dict() or {}).get('status')}; not posting.")
         return
-    ref.set({"status": "posting"}, merge=True)
     workdir = tempfile.mkdtemp()
     video = os.path.join(workdir, "reel.mp4")
     try:
         tgc.download_file(clip["preview_file_id"], video)
-        label = "ছবি" if clip.get("media_type") in ("photo", "studio_photo") else "ভিডিও"
+        label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo") else "video")
         credit_line = f"\n\n{label}: {clip.get('credit')}" if clip.get("credit") else ""
         custom = (clip.get("caption") or "").strip()
         caption = (custom + _music_credit_line(story, custom) if custom else build_caption(story)) + credit_line
         platforms = clip.get("platforms") or ["facebook", "instagram"]
         video_id = upload_reel(video, caption) if "facebook" in platforms else None
     except Exception as err:
-        ref.set({"status": "failed", "error": str(err)[:400]}, merge=True)
+        ref.set({"status": "failed", "post_failed": True, "error": str(err)[:400]}, merge=True)
         tgc.tell_about_clip(db, clip, f"ফেসবুকে পোস্ট করা যায়নি: {str(err)[:300]}")
         raise
     print(f"Posted clip Reel: video_id {video_id}" if video_id else "Facebook skipped (not chosen in the Studio)")
     comment_id = comment_link(video_id, story) if video_id else None
     record = {
         "story_id": story["story_id"], "platform": "facebook_reel", "source": "telegram_clip",
-        "clip_id": clip_id, "media_type": clip.get("media_type"), "video_id": video_id, "comment_id": comment_id,
+        "clip_id": clip_id, "language": reel_language.of(story), "media_type": clip.get("media_type"), "video_id": video_id, "comment_id": comment_id,
         "posted_at": datetime.now(timezone.utc).isoformat(), "headline": story["daily_buzz"]["title_bn"],
         "category": story.get("primary_category"), "region": story.get("region"),
         "importance_score": story.get("importance_score"), "social_appeal": story.get("social_appeal"),
@@ -1444,7 +1465,7 @@ def retry_instagram(db, clip_id: str):
     ref, clip, story = _clip_and_story(db, clip_id)
     video = os.path.join(tempfile.mkdtemp(), "reel.mp4")
     tgc.download_file(clip["preview_file_id"], video)
-    label = "ছবি" if clip.get("media_type") in ("photo", "studio_photo") else "ভিডিও"
+    label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo") else "video")
     caption = (instagram_caption(story) + f"\n\n{label}: {clip.get('credit')}")[:2200]
     media_id = post_instagram_reel(clip.get("fb_video_id") or "", caption, video)
     print(f"Posted on Instagram: media_id {media_id}")

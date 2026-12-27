@@ -72,9 +72,9 @@ class FakeDB:
         return Collection(self.data.setdefault(name, {}))
 
 
-def fake_change(db, decide):
+def fake_change(db, decide, ref=None):
     """reel_slot._change without the Firestore transaction."""
-    ref = db.collection("admin_config").document("reel_slot")
+    ref = ref or db.collection("admin_config").document("reel_slot")
     rec = ref.get().to_dict() or {}
     changes = decide(rec)
     if changes is None:
