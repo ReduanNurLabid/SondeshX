@@ -383,6 +383,20 @@ class Desk(test_team.Team):
         with mock.patch.object(news_requests, "find_events", side_effect=RuntimeError("x")):
             self.assertEqual(self.run_news(), [])
 
+    # text
+    def test_english_words_left_in_bangla_are_replaced(self):
+        from pipeline.processing import synthesizer
+        def fixed(reply, **fields):
+            with mock.patch.object(synthesizer, "generate_json", side_effect=[reply]) as ai:
+                return synthesizer.fix_stray_english(fields), ai.call_count
+        bad, good = "যশোর ২৫০-bed জেনারেল হাসপাতালের মর্গে", "যশোর ২৫০ শয্যার জেনারেল হাসপাতালের মর্গে"
+        self.assertEqual(fixed([good], bullets_bn=["এক", bad], lead_en="a 250-bed one"),
+                         ({"bullets_bn": ["এক", good], "lead_en": "a 250-bed one"}, 1))
+        for reply in (["যশোর ২০০ শয্যার জেনারেল হাসপাতালের মর্গে"], [bad], [], RuntimeError("busy")):   # wrong figure, not fixed, no answer
+            self.assertEqual(fixed(reply, lead_bn=bad)[0], {"lead_bn": bad})
+        for fine in ("BBC ও iPhone নিয়ে খবর", "prothomalo.com জানিয়েছে", good):
+            self.assertEqual(fixed([], lead_bn=fine), ({"lead_bn": fine}, 0))
+
     # photos
     def test_clean_photo_addresses(self):
         tbs = "https://www.tbsnews.net/sites/default/files/styles/social_ad/public/images/a.jpg"
