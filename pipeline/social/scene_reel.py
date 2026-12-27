@@ -252,8 +252,11 @@ def render(db, story: dict, base_url: str, workdir: str, out_path: str,
     post_reel._music_bed(bed, track, total, 0.35 if voices else 0.7, start)
     post_reel._mix(voices, [], bed, total, audio)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(folder, "%05d.jpg"),
-                    "-i", audio, "-map", "0:v:0", "-map", "1:a:0", "-t", f"{total}", "-r", "30", "-c:v", "libx264",
-                    "-preset", "fast", "-pix_fmt", "yuv420p", "-profile:v", "high", "-crf", "20", "-c:a", "aac",
+                    "-i", audio, "-map", "0:v:0", "-map", "1:a:0", "-t", f"{total}", "-r", "30",
+                    "-vf", "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p",   # what phones expect
+                    "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                    "-c:v", "libx264",
+                    "-preset", "fast", "-profile:v", "high", "-crf", "20", "-c:a", "aac",
                     "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out_path], check=True)
     story["_voice_used"] = voice != "none"
     return total, {"design": "scenes", "reel_photos": len(photos), "reel_voice": voice,

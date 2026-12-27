@@ -54,8 +54,17 @@ class Script(unittest.TestCase):
         for replies in ([RuntimeError("quota")], [{"scenes": GOOD}, RuntimeError("quota")], [{"scenes": GOOD}, {}],
                         [{"scenes": GOOD}, {"wrong_scenes": ["1", 2], "same_event": []}], [["junk"], {"wrong_scenes": []}]):
             out = self.write(*replies)
-            self.assertEqual([s["kind"] for s in out["scenes"]], ["hook", "photo", "photo", "photo", "end"])
+            self.assertEqual([s["kind"] for s in out["scenes"]], ["hook", "photo", "photo", "photo", "photo", "end"])
+            self.assertEqual(out["scenes"][1]["say"], STORY["daily_buzz"]["lead_bn"])
             self.assertFalse(out["written"])
+
+    def test_a_thin_script_gets_more_of_the_story_and_a_long_one_less(self):
+        details = "সড়কের দুই পাশে কয়েক কিলোমিটার জুড়ে যানবাহন আটকে আছে। যাত্রীরা হেঁটে গন্তব্যে যাচ্ছেন বলে জানান স্থানীয়রা।"
+        story = {**STORY, "daily_buzz": {**STORY["daily_buzz"], "details_bn": details}}
+        out = self.write(RuntimeError("x"), story=story)["scenes"]
+        self.assertTrue(any("যানবাহন আটকে আছে" in s["say"] for s in out))
+        long = [{"kind": "photo", "say": "ক" * 150} for _ in range(6)]
+        self.assertLessEqual(reel_script._seconds("হুক", reel_script._shorten("হুক", long)), reel_script.MAX_SECONDS)
 
     def test_no_question_after_a_tragedy(self):
         buzz = {**STORY["daily_buzz"], "question_bn": "আপনি কী ভাবছেন?"}

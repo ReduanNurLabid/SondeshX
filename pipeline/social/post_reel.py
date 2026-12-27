@@ -365,7 +365,10 @@ def _gemini_speech(texts: list, out_wav: str, english: bool = False) -> bool:
     # Bangla newsreader pace is about 13 characters a second; a reading far shorter than
     # that means the model stopped early, so try again (on the next key) or give up.
     expected = sum(len(t) for t in texts) / 13.0
-    for key in gemini_api_keys():
+    refused = set()
+    for key in [k for k in gemini_api_keys() for _ in (1, 2)]:      # a passing fault gets a second try
+        if key in refused:
+            continue
         try:
             client = genai.Client(api_key=key)  # keep a reference: a discarded client closes its connection
             resp = client.models.generate_content(model=TTS_MODEL, contents=prompt, config=config)
@@ -389,6 +392,8 @@ def _gemini_speech(texts: list, out_wav: str, english: bool = False) -> bool:
             return True
         except Exception as err:
             print(f"Gemini voice unavailable on one key: {str(err)[:120]}")
+            if not any(s in str(err) for s in ("500", "503", "INTERNAL", "UNAVAILABLE")):
+                refused.add(key)            # no permission or no quota left: the same again
     return False
 
 
