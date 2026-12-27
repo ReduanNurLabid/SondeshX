@@ -489,6 +489,9 @@ def handle_callback(db, cb: dict, allowed: str):
         if who == team.OWNER:
             handle_team(db, chat_id, cb["message"]["message_id"], *parts[1:3])
         return
+    if parts[0] == "tk" and len(parts) > 1:
+        from pipeline.social import shorts
+        return shorts.tiktok_done(db, chat_id, parts[1])
     if parts[0] == "np":
         return send_news_prompt(db, chat_id)
     if parts[0] in ("nc", "nx"):

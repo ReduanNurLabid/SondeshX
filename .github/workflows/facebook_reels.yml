@@ -51,6 +51,10 @@ on:
         description: 'With dry_run: practise the scene design on this story'
         type: boolean
         default: false
+      share_test:
+        description: 'With dry_run: also try YouTube (private video) and the TikTok message (owner only)'
+        type: boolean
+        default: false
       voice:
         description: 'Reel with Gemini voiceover (off = music only)'
         type: boolean
@@ -136,6 +140,11 @@ jobs:
           IG_POSTING: ${{ vars.IG_POSTING || 'on' }}   # set the repo variable to "off" to stop Instagram posts
           REEL_DESIGN: ${{ vars.REEL_DESIGN || 'scenes' }}   # automatic and Telegram Reels: scenes, or classic for the earlier look
           WINNER_ALERTS: ${{ vars.WINNER_ALERTS }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_POSTING: ${{ vars.YT_POSTING }}           # off: no YouTube Shorts
+          TIKTOK_HANDOFF: ${{ vars.TIKTOK_HANDOFF }}   # off: no TikTok videos in Telegram
           REEL_OPENING: ${{ inputs.opening || vars.REEL_OPENING || 'classic' }}   # classic, test (old and new share the Reels) or quick
           PYTHONPATH: .
         run: |
@@ -159,6 +168,7 @@ jobs:
           fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             ARGS="$ARGS --dry-run"
+            if [ "${{ inputs.share_test }}" = "true" ]; then ARGS="$ARGS --share-test"; fi
           fi
           if [ "${{ inputs.scenes }}" = "true" ]; then
             ARGS="$ARGS --scenes --dry-run"
