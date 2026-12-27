@@ -11,10 +11,12 @@ WORDS = {
     "bn": {"source": "সূত্র", "photo": "ছবি", "video": "ভিডিও", "collected": "সংগৃহীত", "news": "খবর",
            "question": "এ বিষয়ে আপনার মতামত কী? কমেন্টে জানান।", "link": "পুরো খবরের লিংক কমেন্টে 👇",
            "ig_link": "পুরো খবর পড়ুন sondesh.web.app এ (লিংক প্রোফাইলে) 👆",
+           "full": "পুরো খবর",
            "comment": "📰 পুরো খবর পড়ুন সন্দেশ এক্সপ্রেসে:"},
     "en": {"source": "Source", "photo": "Photo", "video": "Video", "collected": "Collected", "news": "News",
            "question": "What do you think? Tell us in the comments.", "link": "Full story link in the comments 👇",
            "ig_link": "Read the full story at sondesh.web.app (link in profile) 👆",
+           "full": "Full story",
            "comment": "📰 Read the full story on Sondesh Express:"},
 }
 OUTLETS = {"প্রথম আলো": "Prothom Alo", "প্রথম আলো রাজনীতি": "Prothom Alo", "ইত্তেফাক": "The Daily Ittefaq",

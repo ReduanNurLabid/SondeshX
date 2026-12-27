@@ -38,7 +38,7 @@ from firebase_admin import firestore
 from pipeline.collectors.photo_url import original_photo
 from pipeline.config import INTEREST_CATEGORIES
 from pipeline.storage.firebase_service import get_firestore_client
-from pipeline.social import reel_language, reel_opening
+from pipeline.social import reel_language, reel_opening, shorts
 from pipeline.social.hashtags import build_hashtags
 
 GRAPH = "https://graph.facebook.com/v23.0"
@@ -944,6 +944,8 @@ def main():
     parser.add_argument("--retry-instagram", help="send this posted Telegram clip (or 'latest') to Instagram")
     parser.add_argument("--check-instagram", action="store_true",
                         help="only check that the token can publish to Instagram; posts nothing")
+    parser.add_argument("--share-test", action="store_true",
+                        help="with --dry-run: private YouTube upload and a TikTok test message to the owner")
     args = parser.parse_args()
     platform = "facebook_reel" if args.format == "reel" else "facebook_photo"
 
@@ -1039,6 +1041,8 @@ def main():
     if args.dry_run:
         print("Dry run: not posted.\n--- caption ---\n" + caption + f"\n--- comment ---\n{story_link(story)}"
               + "\n--- instagram caption ---\n" + instagram_caption(story))
+        if args.share_test:
+            shorts.share(db, story["story_id"], story, args.out, caption, test=True)
         return
 
     # The editor may have sent photos or said no while this was rendering.
@@ -1095,10 +1099,11 @@ def main():
         db.collection("social_posts").document(story["story_id"]).set(ig, merge=True)
     else:
         ig = {"instagram_error": "off"}
+    more = shorts.share(db, story["story_id"], story, args.out, caption)
     from pipeline.social.telegram_clips import notify_editor
     ig_note = "ইনস্টাগ্রামেও পোস্ট হয়েছে।" if ig.get("instagram_media_id") else f"ইনস্টাগ্রামে যায়নি: {ig.get('instagram_error', '')[:150]}"
     notify_editor(f"✅ রিল পোস্ট হয়েছে ({'ভয়েস' if story.get('_voice_used') else 'শুধু মিউজিক' if args.no_voice else 'শুধু মিউজিক, ভয়েস পাওয়া যায়নি'}): {story['daily_buzz']['title_bn']}\n"
-                  f"https://www.facebook.com/reel/{video_id}\n{ig_note}")
+                  f"https://www.facebook.com/reel/{video_id}\n{ig_note}{more}")
 
 
 # ---------------------------------------------------------------- instagram
@@ -1531,6 +1536,11 @@ def telegram_post(db, clip_id: str):
     ref.set({"status": "posted", "fb_video_id": video_id, "posted_at": record["posted_at"]}, merge=True)
     _studio_status(db, clip, "posted", fb_url=f"https://www.facebook.com/reel/{video_id}" if video_id else None,
                    instagram=bool(record.get("instagram_media_id")))
+    if "facebook" in platforms:
+        # Footage may belong to someone else, and YouTube closes channels over copyright
+        # strikes: a person decides about those. Reels made from photos go by themselves.
+        note += shorts.share(db, f"tg_{clip_id}", story, video, caption,
+                             youtube=clip.get("media_type") in ("auto", "photo", "studio_photo", "studio_scenes"))
     tgc.tell_about_clip(db, clip, note)
 
 
