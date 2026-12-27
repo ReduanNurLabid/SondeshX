@@ -511,22 +511,20 @@ def _estimated_starts(texts: list, length: float) -> list:
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
 MUSIC_DIR = os.path.join(ASSETS, "music")
 # Music by news mood. Each track: (file, caption credit or None, start second).
-# Pixabay tracks need no credit; Chosic tracks (CC BY / CC BY-SA) must be credited in
-# the caption, which build_caption does. All tracks are levelled to -16 LUFS.
-CC_BY = "CC BY 4.0"
-CC_BY_SA = "CC BY-SA 3.0"
+# own_* tracks are the page's own, made in Google Flow Music, and Pixabay tracks need no
+# credit. A track that does need one names it here and build_caption adds it to the caption.
+# All tracks are levelled to -16 LUFS.
 MUSIC_MOODS = {
     # urgent: clashes, attacks, fires, arrests, protests, disasters as they happen
     "breaking": [("breaking_1.mp3", None, 0.0), ("breaking_2.mp3", None, 0.0), ("breaking_3.mp3", None, 0.0),
                  ("breaking_4.mp3", None, 0.0), ("breaking_5.mp3", None, 0.0)],
     # measured news bed: politics, government, courts, world news, and every tragedy
     "serious": [("serious_1.mp3", None, 0.0), ("../reel_music.mp3", None, 4.0),
-                ("../reel_music_2.mp3", "Music: Audionautix.com (CC BY 4.0)", 0.0)],
-    "business": [("business_1.mp3", f"Music: Main Street by AudioCoffee, audiocoffee.net ({CC_BY_SA})", 0.0)],
-    "climate": [("climate_1.mp3", f"Music: Weather Report by MaxKoMusic, maxkomusic.com ({CC_BY_SA})", 0.0)],
-    "uplifting": [("uplifting_1.mp3", f"Music: Spark Of Inspiration by Shane Ivers, silvermansound.com ({CC_BY})", 0.0),
-                  ("uplifting_2.mp3", f"Music: Fresh Lift by Shane Ivers, silvermansound.com ({CC_BY})", 0.0)],
-    "sports": [("sports_1.mp3", f"Music: The Success by Keys of Moon, soundcloud.com/keysofmoon ({CC_BY})", 0.0)],
+                ("own_serious.mp3", None, 0.0)],
+    "business": [("own_business.mp3", None, 0.0)],
+    "climate": [("own_climate.mp3", None, 0.0)],
+    "uplifting": [("own_uplifting.mp3", None, 0.0)],
+    "sports": [("own_sports.mp3", None, 0.0)],
 }
 SECTION_MOOD = {
     "governance_law": "serious", "world_diplomacy": "serious", "economy_business": "business",
