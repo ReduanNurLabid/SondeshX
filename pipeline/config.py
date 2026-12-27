@@ -199,6 +199,58 @@ FEEDS = {
     },
 }
 
+# Topics younger readers follow. These sections publish a few stories a day, so each run looks
+# further back (window_hours; repeats are caught by the duplicate checks) and takes few (cap).
+def _section(name: str, url: str, region: str, category: str) -> dict:
+    return {"name": name, "url": url, "language": "en", "source_type": "rss", "region": region,
+            "category_hint": category, "window_hours": 14, "cap": 5}
+
+
+FEEDS.update({
+    "ds_sports": _section("The Daily Star Sports", "https://www.thedailystar.net/sports/rss.xml",
+                         "national", "sports_fitness"),
+    "tbs_sports": _section("The Business Standard Sports", "https://www.tbsnews.net/sports/rss.xml",
+                          "national", "sports_fitness"),
+    "ds_entertainment": _section("The Daily Star Entertainment", "https://www.thedailystar.net/entertainment/rss.xml",
+                                "national", "pop_culture"),
+    "tbs_entertainment": _section("The Business Standard Splash", "https://www.tbsnews.net/splash/rss.xml",
+                                 "national", "pop_culture"),
+    "ds_tech": _section("The Daily Star Tech", "https://www.thedailystar.net/tech-startup/rss.xml",
+                       "national", "tech_innovation"),
+    "tbs_tech": _section("The Business Standard Tech", "https://www.tbsnews.net/tech/rss.xml",
+                        "national", "tech_innovation"),
+    "ds_education": _section("The Daily Star Education", "https://www.thedailystar.net/youth/education/rss.xml",
+                            "national", "society_education"),
+    "tbs_education": _section("The Business Standard Education", "https://www.tbsnews.net/bangladesh/education/rss.xml",
+                             "national", "society_education"),
+    "tbs_health": _section("The Business Standard Health", "https://www.tbsnews.net/bangladesh/health/rss.xml",
+                          "national", "society_education"),
+    "techcrunch": _section("TechCrunch", "https://techcrunch.com/feed/",
+                          "international", "tech_innovation"),
+    "techcrunch_ai": _section("TechCrunch AI", "https://techcrunch.com/category/artificial-intelligence/feed/",
+                             "international", "tech_innovation"),
+    "the_verge": _section("The Verge", "https://www.theverge.com/rss/index.xml",
+                         "international", "tech_innovation"),
+    "ars_technica": _section("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index",
+                            "international", "tech_innovation"),
+    "bbc_technology": _section("BBC Technology", "https://feeds.bbci.co.uk/news/technology/rss.xml",
+                              "international", "tech_innovation"),
+    "toms_hardware": _section("Tom's Hardware", "https://www.tomshardware.com/feeds/all",
+                             "international", "tech_innovation"),
+    "nvidia": _section("NVIDIA", "https://nvidianews.nvidia.com/releases.xml",
+                      "international", "tech_innovation"),
+    "openai": _section("OpenAI", "https://openai.com/news/rss.xml",
+                      "international", "tech_innovation"),
+    "ign": _section("IGN", "https://feeds.feedburner.com/ign/games-all",
+                   "international", "tech_innovation"),
+    "pc_gamer": _section("PC Gamer", "https://www.pcgamer.com/rss/",
+                        "international", "tech_innovation"),
+    "bbc_science": _section("BBC Science", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+                           "international", "tech_innovation"),
+    "space_com": _section("Space.com", "https://www.space.com/feeds/all",
+                         "international", "tech_innovation"),
+})
+
 # Direct HTML front-page targets (outlets with no usable RSS feed).
 # link_pattern is matched against each absolute article URL found on the page.
 SECTION_TARGETS = [
@@ -219,7 +271,7 @@ TRENDING_SIGNAL_FEEDS = [
 ]
 
 # AI news desk: headlines sent per run, and the lowest importance (1-10) worth publishing.
-DESK_MAX_ARTICLES = 160
+DESK_MAX_ARTICLES = 240
 DESK_MIN_IMPORTANCE = 5
 
 # Editorial trust per source, keyed by the feed "name" above.
@@ -238,6 +290,8 @@ SOURCE_TRUST = {
     "Deutsche Welle World": 1, "The Hindu International": 1,
     "ইত্তেফাক": 2, "Channel i": 2, "Jago News 24": 2, "Dhaka Post": 2, "Sarabangla": 2,
     "Bangla Tribune": 3,
+    **{f["name"]: 1 for f in FEEDS.values() if "window_hours" in f},
+    "NVIDIA": 2, "OpenAI": 2,        # companies about themselves: never enough alone for a small story
 }
 # Articles taken per feed per run, by trust tier: fewer from less trusted sources.
 TRUST_INTAKE = {1: 12, 2: 8, 3: 4}
@@ -249,6 +303,10 @@ def source_trust(name: str) -> int:
 
 # A source that yields no article newer than this is reported as silent.
 SOURCE_SILENCE_ALERT_HOURS = 24
+SECTION_SILENCE_ALERT_HOURS = 240     # the small topic feeds can be quiet for days
+
+# Topics that get one of the hourly places when they have a story worth publishing.
+RESERVED_TOPICS = ("tech_innovation", "sports_fitness", "pop_culture", "society_education")
 
 # Standard Polite Browser Headers
 DEFAULT_HEADERS = {
@@ -319,7 +377,7 @@ INTEREST_CATEGORIES: Dict[str, Dict[str, any]] = {
             "telecom", "satellite", "cyber", "cybersecurity", "innovation", "science", 
             "software", "hardware", "startup", "cloud", "data", "algorithm", "php", 
             "vulnerability", "hacker", "hacking", "chip", "semiconductor", "robot", 
-            "robotics", "app", "spacex", "nasa", "machine learning", "coding", "server",
+            "robotics", "app", "spacex", "nasa", "nvidia", "openai", "chatgpt", "gaming", "video game", "playstation", "xbox", "nintendo", "esports", "machine learning", "coding", "server",
             # Bengali
             "প্রযুক্তি", "বিজ্ঞান", "ইন্টারনেট", "এআই", "কৃত্রিম বুদ্ধিমত্তা", "সাইবার", 
             "সাইবার নিরাপত্তা", "সাইবার হামলা", "সফটওয়্যার", "হার্ডওয়্যার", "টেলিকম", 
@@ -425,6 +483,15 @@ INTEREST_CATEGORIES: Dict[str, Dict[str, any]] = {
             "স্ট্রাইকার", "গোলরক্ষক", "স্টেডিয়াম", "বিসিবি", "সাকিব", "তামিম", "মুশফিক", "মাশরাফি", 
             "টেস্ট", "ওয়ানডে", "টি-টোয়েন্টি", "টেনিস", "ব্যাডমিন্টন", "অলিম্পিক", "অ্যাথলেটিকস"
         ]
+    },
+    "pop_culture": {
+        "en": "Entertainment",
+        "bn": "বিনোদন",
+        "keywords": [
+            "entertainment", "film", "movie", "cinema", "box office", "actor", "actress", "singer", "album",
+            "concert", "netflix", "bollywood", "hollywood", "dhallywood", "web series",
+            "বিনোদন", "চলচ্চিত্র", "সিনেমা", "অভিনেতা", "অভিনেত্রী", "গায়ক", "গায়িকা", "কনসার্ট", "নায়িকা",
+        ]
     }
 }
 
@@ -466,37 +533,31 @@ CANONICAL_ENTITIES = {
 }
 
 # =====================================================================
-# 4. Strict Noise Filter (Exclusion keywords)
+# 4. Strict Noise Filter (matched against headlines only)
 # =====================================================================
+# Only phrases that are never news. Single everyday words (deal, star, song, theft) do
+# not belong here: they removed real stories. The AI news desk judges the rest.
 EXCLUSION_KEYWORDS = [
-    # Showbiz, Celebrity & Tabloid Gossip (Noise)
-    "bollywood", "hollywood", "dhallywood", "actor", "actress", "wedding", "divorce", 
-    "movie", "cinema", "box office", "horoscope", "celebrity", "drama", "hero", "heroine", 
-    "ott", "web series", "song", "trailer", "teaser", "pageant", "miss world", "miss universe",
-    "viral video", "viral photo", "leaked photo", "intimate photo",
-    "অভিনেতা", "অভিনেত্রী", "সিনেমা", "নাটক", "তারকা", "রাশিফল", "নায়ক", "নায়িকা", 
-    "বিনোদন", "সঙ্গীত", "গান", "ট্রেলার",
-    
-    # Commercial shopping, gadget discounts & deals (Noise)
-    "discount", "deal", "deals", "refurbished", "sale", "save $", "coupon", "cashback",
-    "mouse", "headset", "earbuds", "best buy", "amazon deal", "prime day", "black friday", "cyber monday",
-    "ছাড়", "মূল্যছাড়", "ডিসকাউন্ট", "অফার", "সেল",
+    # Gossip and clickbait
+    "horoscope", "রাশিফল", "viral photo", "leaked photo", "intimate photo",
 
-    # Petty / Local Blotter Crime (Noise)
-    "road accident", "killed in road", "motorcycle accident", "সড়ক দুর্ঘটনা", "লাশ উদ্ধার",
-    "মরদেহ উদ্ধার", "ঝুলন্ত মরদেহ", "ছিনতাই", "ছিনতাইকারী", "পকেটমার", "চুরি", "চোর", "বখাটে",
-    "ইভটিজিং", "অটোরিকশা চুরি", "গরু চুরি", "মোবাইল চুরি", "মোটরসাইকেল চুরি", "মুঠোফোন ছিনতাই",
-    "মোবাইল ছিনতাই", "pickpocket", "petty theft", "phone snatching", "bag snatching",
+    # Shopping
+    "refurbished", "save $", "coupon", "cashback", "best buy", "best deals", "deals",
+    "prime day", "black friday", "cyber monday", "মূল্যছাড়", "ডিসকাউন্ট",
 
-    # TV Broadcast Guides, Daily Fixtures & Daily Routine Noise
-    "টিভিতে আজকের খেলা", "টিভিতে খেলা", "আজকের খেলা", "খেলার সূচি", "খেলার সময়সূচি",
+    # Petty crime
+    "ছিনতাইকারী", "পকেটমার", "অটোরিকশা চুরি", "গরু চুরি", "মোবাইল চুরি", "মোটরসাইকেল চুরি",
+    "মুঠোফোন ছিনতাই", "মোবাইল ছিনতাই", "pickpocket", "petty theft", "phone snatching", "bag snatching",
+
+    # TV guides, fixtures, prayer times and puzzle answers
+    "টিভিতে আজকের খেলা", "টিভিতে খেলা", "আজকের খেলা", "খেলার সূচি", "খেলার সময়সূচি",
     "টিভি সূচি", "টিভির সূচি", "আজকের সূচি", "আজকের ম্যাচ", "টিভিতে দেখুন", "খেলা লাইভ",
-    "আজকের নামাজের সময়", "নামাজের সময়সূচি", "আজকের আবহাওয়া",
+    "আজকের নামাজের সময়", "নামাজের সময়সূচি",
     "tv schedule", "where to watch", "how to watch", "streaming guide", "match schedule",
+    "wordle", "hints and answers",
 
-    # Lifestyle, Health Fluff, Diet, Recipes & Beauty Blogs (Noise)
-    "রক্তে শর্করা", "কোলেস্টেরল নিয়ন্ত্রণ", "ওজন কমানো", "ওজন কমাতে", "ত্বকের যত্ন",
-    "চুল পড়া", "চুলের যত্ন", "কফি খেলে কি", "ব্ল্যাক কফি", "ডায়েট", "রেসিপি", "রান্না",
-    "রান্নার রেসিপি", "স্বাস্থ্য টিপস", "রূপচর্চা", "জীবনযাপন টিপস", "সৌন্দর্য চর্চা",
-    "beauty tips", "health tips", "weight loss", "skincare", "hair care", "diet tips", "recipe"
+    # Lifestyle tips
+    "ওজন কমানো", "ওজন কমাতে", "ত্বকের যত্ন", "চুল পড়া", "চুলের যত্ন", "কফি খেলে কি", "ডায়েট", "রেসিপি",
+    "স্বাস্থ্য টিপস", "রূপচর্চা", "জীবনযাপন টিপস", "সৌন্দর্য চর্চা",
+    "beauty tips", "health tips", "weight loss", "skincare", "hair care", "diet tips", "recipe",
 ]

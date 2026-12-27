@@ -16,7 +16,7 @@ import sys
 from datetime import datetime, timezone
 from typing import Dict, List
 
-from pipeline.config import FEEDS, SECTION_TARGETS, SOURCE_SILENCE_ALERT_HOURS
+from pipeline.config import FEEDS, SECTION_SILENCE_ALERT_HOURS, SECTION_TARGETS, SOURCE_SILENCE_ALERT_HOURS
 
 HEALTH_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "output", "source_health.json")
 
@@ -34,14 +34,15 @@ def load_health() -> Dict[str, dict]:
 
 
 def silent_sources(sources: Dict[str, dict], now: datetime) -> List[str]:
-    """Names of sources with no fresh article for SOURCE_SILENCE_ALERT_HOURS."""
+    """Names of sources with no fresh article for SOURCE_SILENCE_ALERT_HOURS (longer for the small topic feeds)."""
+    small = {f["name"] for f in FEEDS.values() if "window_hours" in f}
     silent = []
     for name, rec in sources.items():
         reference = rec.get("last_fresh_at") or rec.get("first_seen_at")
         if not reference:
             continue
         hours = (now - datetime.fromisoformat(reference)).total_seconds() / 3600.0
-        if hours >= SOURCE_SILENCE_ALERT_HOURS:
+        if hours >= (SECTION_SILENCE_ALERT_HOURS if name in small else SOURCE_SILENCE_ALERT_HOURS):
             silent.append(name)
     return sorted(silent)
 

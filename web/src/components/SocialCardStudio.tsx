@@ -185,7 +185,7 @@ export const SocialCardStudio: React.FC<SocialCardStudioProps> = ({ story, onClo
       tech_infrastructure: { bn: 'প্রযুক্তি ও উদ্ভাবন', en: 'Technology & AI' },
       climate_delta: { bn: 'পরিবেশ ও জলবায়ু', en: 'Climate & Environment' },
       society_education: { bn: 'সমাজ ও শিক্ষা', en: 'Society & Education' },
-      sports_fitness: { bn: 'খেলাধুলা', en: 'Sports & Athletics' },
+      sports_fitness: { bn: 'খেলাধুলা', en: 'Sports & Athletics' }, pop_culture: { bn: 'বিনোদন', en: 'Entertainment' },
       national: { bn: 'জাতীয় সংবাদ', en: 'National Affairs' },
     };
     const catEntry = categoryLabels[rawCat] || { bn: 'বিশেষ প্রতিবেদন', en: 'Special Report' };

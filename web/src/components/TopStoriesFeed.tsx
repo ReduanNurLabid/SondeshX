@@ -16,6 +16,7 @@ const CATEGORIES = [
   'climate_environment',
   'society_education',
   'sports_fitness',
+  'pop_culture',
 ];
 
 export const TopStoriesFeed: React.FC = () => {

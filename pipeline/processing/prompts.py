@@ -41,12 +41,13 @@ WHAT TO WRITE
     "governance_law" (Bangladesh politics, government, courts, law and order, administration)
     "economy_business" (economy, prices, banking, trade, markets, business)
     "world_diplomacy" (events outside Bangladesh, foreign relations, conflicts)
-    "tech_innovation" (technology, science, telecom, AI, cyber security)
+    "tech_innovation" (technology, science, space, telecom, AI, gaming, cyber security)
     "climate_environment" (weather, disasters, climate, environment, energy)
     "society_education" (education, health, society, culture, human rights)
     "sports_fitness" (sport)
-  An event in another country is "world_diplomacy" unless it is mainly about technology, the economy, climate or sport.
-- is_excluded: true only if this is celebrity gossip, an advertisement, a shopping deal or a lifestyle tip. Otherwise false.
+    "pop_culture" (film, television, music and other entertainment)
+  An event in another country is "world_diplomacy" unless it is mainly about technology, science, gaming, the economy, climate, sport or entertainment.
+- is_excluded: true only if this is celebrity gossip (relationships, outfits, social media posts; not real news about artists, films or music), an advertisement, a shopping deal or a lifestyle tip. Otherwise false.
 
 Category hint from the feed: <<CATEGORY_HINT>>
 

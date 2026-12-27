@@ -2,6 +2,7 @@
 import json
 import os
 import random
+import re
 import time
 from typing import Any, List, Optional
 
@@ -44,6 +45,15 @@ def gemini_api_keys(api_key: Optional[str] = None) -> List[str]:
     return keys
 
 
+def parse_reply(text: str) -> Any:
+    """The JSON in a reply. Models asked for "the P-number" often write a bare P4, which is not
+    valid JSON; that is read as 4 instead of throwing the whole answer away."""
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return json.loads(re.sub(r'(":\s*)P(\d+)(?=\s*[,}\]])', r"\1\2", text))
+
+
 def generate_json(prompt: str, api_key: Optional[str] = None, temperature: Optional[float] = None) -> Any:
     """
     Sends the prompt to Gemini and returns the parsed JSON reply.
@@ -77,7 +87,7 @@ def generate_json(prompt: str, api_key: Optional[str] = None, temperature: Optio
                         config=types.GenerateContentConfig(**config_kwargs),
                     )
                     if resp and resp.text:
-                        return json.loads(resp.text)
+                        return parse_reply(resp.text)
                     break
                 except Exception as err:
                     last_err = err

@@ -356,7 +356,7 @@ def synthesize_story_with_ai(
             # Verify and set primary category from Gemini's analysis
             VALID_CATEGORIES = {
                 "economy_business", "governance_law", "tech_innovation",
-                "climate_environment", "world_diplomacy", "society_education", "sports_fitness"
+                "climate_environment", "world_diplomacy", "society_education", "sports_fitness", "pop_culture"
             }
             ai_cat = data.get("primary_category")
             if ai_cat in VALID_CATEGORIES:
