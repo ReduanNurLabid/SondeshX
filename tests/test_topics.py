@@ -73,5 +73,18 @@ class Lists(unittest.TestCase):
                 self.assertTrue(re.search(rf"\b{topic}\b", text), f"{topic} missing in {path}")
 
 
+class Music(unittest.TestCase):
+    def test_tracks_exist_need_no_credit_and_match_the_studio(self):
+        from pipeline.social import post_reel
+        studio = (ROOT / "web/src/components/studio/ReelPreview.tsx").read_text(encoding="utf-8")
+        for mood, tracks in post_reel.MUSIC_MOODS.items():
+            for name, credit, _ in tracks:
+                self.assertIsNone(credit, name)
+                self.assertTrue((Path(post_reel.MUSIC_DIR) / name).exists(), name)
+                shown = name.replace("../", "/") if name.startswith("../") else f"/music/{name}"
+                self.assertIn(f"'{shown}'", studio)
+                self.assertTrue((ROOT / "web/public" / shown.lstrip("/")).exists(), shown)
+
+
 if __name__ == "__main__":
     unittest.main()

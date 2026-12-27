@@ -17,11 +17,11 @@ const SECONDS_PER_CHAR = 1 / 15; // brisk Bangla news-anchor pace
 // Music by news mood, the same rules and tracks as post_reel.music_track.
 const MUSIC_MOODS: Record<string, string[]> = {
   breaking: ['/music/breaking_1.mp3', '/music/breaking_2.mp3', '/music/breaking_3.mp3', '/music/breaking_4.mp3', '/music/breaking_5.mp3'],
-  serious: ['/music/serious_1.mp3', '/reel_music.mp3', '/reel_music_2.mp3'],
-  business: ['/music/business_1.mp3'],
-  climate: ['/music/climate_1.mp3'],
-  uplifting: ['/music/uplifting_1.mp3', '/music/uplifting_2.mp3'],
-  sports: ['/music/sports_1.mp3'],
+  serious: ['/music/serious_1.mp3', '/reel_music.mp3', '/music/own_serious.mp3'],
+  business: ['/music/own_business.mp3'],
+  climate: ['/music/own_climate.mp3'],
+  uplifting: ['/music/own_uplifting.mp3'],
+  sports: ['/music/own_sports.mp3'],
 };
 export const MUSIC_START: Record<string, number> = { '/reel_music.mp3': 4 };
 const SECTION_MOOD: Record<string, string> = {
