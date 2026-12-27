@@ -218,9 +218,9 @@ class Voice(unittest.TestCase):
         self.assertEqual(asked, [(post_reel.TTS_MODELS[0], "k1")] * 2)
 
     def test_no_quota_moves_to_the_next_key_then_the_next_model(self):
-        ok, asked = self.speak(["429 quota", "403 denied", 21.0])
-        self.assertTrue(ok)
+        model, asked = self.speak(["429 quota", "403 denied", 21.0])
         first, second = post_reel.TTS_MODELS[:2]
+        self.assertEqual(model, second)          # recorded with the Reel, to see how far the free limit goes
         self.assertEqual(asked, [(first, "k1"), (first, "k2"), (second, "k1")])
 
     def test_a_recording_that_cannot_be_cut_is_read_again(self):

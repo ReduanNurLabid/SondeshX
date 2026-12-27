@@ -389,9 +389,9 @@ def _speech_request(key: str, model: str, texts: list, english: bool) -> bytes:
         return w.readframes(w.getnframes())
 
 
-def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None) -> bool:
+def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None) -> Optional[str]:
     """Reads all parts in one request, with a clear pause between parts. Tries each model on
-    each configured key; returns False when none gives a good recording.
+    each configured key; returns the model that spoke, or None when none gives a good recording.
     usable: a last check of the recording, given its path."""
     from pipeline.processing.llm import gemini_api_keys
 
@@ -406,7 +406,7 @@ def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None
                 continue
             if time.monotonic() > give_up:
                 print("Gemini voice: out of time")
-                return False
+                return None
             try:
                 pcm = _speech_request(key, model, texts, english)
                 seconds = len(pcm) / (2 * TTS_RATE)
@@ -422,12 +422,12 @@ def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None
                     print(f"{model}: no clear pauses between the parts; rejected")
                     continue
                 print(f"Gemini voice ({model}): {seconds:.1f}s (expected about {expected:.0f}s)")
-                return True
+                return model
             except Exception as err:  # noqa: BLE001
                 print(f"{model} unavailable on one key: {str(err)[:160]}")
                 if not any(x in str(err) for x in ("500", "503", "INTERNAL", "UNAVAILABLE")):
                     refused.add((model, key))            # no permission or no quota left: the same again
-    return False
+    return None
 
 
 MIN_PAUSE = 0.15          # shorter gaps are part of a word or between two words
