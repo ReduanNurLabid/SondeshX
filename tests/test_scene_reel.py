@@ -144,11 +144,15 @@ class Photos(unittest.TestCase):
 
 
 class Preview(unittest.TestCase):
-    def test_a_failure_falls_back_to_the_earlier_design(self):
+    def test_which_reels_get_the_scene_design(self):
+        with mock.patch.dict(os.environ, {"REEL_DESIGN": "scenes"}):
+            self.assertTrue(post_reel.scene_design({"media_type": "auto"}))
+            self.assertTrue(post_reel.scene_design({"media_type": "photo"}))
+            self.assertFalse(post_reel.scene_design({"media_type": "video"}))
+            for kind in ("auto", "studio_photo"):             # the Studio previews the earlier design
+                self.assertFalse(post_reel.scene_design({"media_type": kind, "request_id": "r1"}))
         with mock.patch.dict(os.environ, {"REEL_DESIGN": "classic"}):
-            self.assertFalse(post_reel.scene_design())
-        with mock.patch.dict(os.environ, {"REEL_DESIGN": ""}, clear=False):
-            self.assertTrue(post_reel.scene_design())
+            self.assertFalse(post_reel.scene_design({"media_type": "auto"}))
 
 
 if __name__ == "__main__":
