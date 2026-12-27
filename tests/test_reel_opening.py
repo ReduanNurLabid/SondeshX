@@ -235,7 +235,7 @@ class Posting(timing.Base):
 
     def post(self, setting):
         self.story("a")
-        with mock.patch.dict(os.environ, {"REEL_OPENING": setting}), mock.patch.object(ro, "best_photo", return_value=scene()):
+        with mock.patch.dict(os.environ, {"REEL_OPENING": setting, "REEL_DESIGN": "classic"}), mock.patch.object(ro, "best_photo", return_value=scene()):
             self.run_main("--story-id", "a")
         self.assertEqual(len(self.uploads), 1)
         return self.db.collection("social_posts").document("a").get().to_dict(), post_reel.render_video.call_args.kwargs

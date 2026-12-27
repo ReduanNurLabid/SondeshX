@@ -1,5 +1,6 @@
 """Scene Reels: scripts stay inside the story, words and cuts follow the voice."""
 import os
+import tempfile
 import unittest
 from unittest import mock
 
@@ -102,10 +103,10 @@ class Timing(unittest.TestCase):
         lines = [{"path": None, "length": 2.0, "exact": False, "words": [[0, "a"]]}] * 4
         self.assertEqual([s["image"] for s in scene_reel.timeline(scenes, lines, 2)[0]], [0, -1, -1, 1])
 
-    def test_backup_voice_words_are_split_by_line(self):
-        marks = [(0, 1, "a"), (1, 1, "b"), (2, 1, "c")]
-        self.assertEqual([len(p) for p in scene_reel._split_marks(["a b", "c"], marks)], [2, 1])
-        self.assertIsNone(scene_reel._split_marks(["a b", "c d"], marks))
+    def test_without_a_gemini_voice_there_is_only_music(self):
+        with mock.patch.object(post_reel, "_gemini_speech", return_value=False):
+            lines, voice = scene_reel.voice_lines(["এক দুই", "তিন"], "x", "bn")
+        self.assertEqual((voice, [l["path"] for l in lines]), ("none", [None, None]))
 
     def test_estimated_words_skip_pauses(self):
         words = scene_reel._estimated_words("এক দুই তিন চার", 6.0, [(2.0, 4.0)])
@@ -153,6 +154,69 @@ class Preview(unittest.TestCase):
                 self.assertFalse(post_reel.scene_design({"media_type": kind, "request_id": "r1"}))
         with mock.patch.dict(os.environ, {"REEL_DESIGN": "classic"}):
             self.assertFalse(post_reel.scene_design({"media_type": "auto"}))
+
+
+class Automatic(unittest.TestCase):
+    def reel(self, design="scenes", fails=False, voiced=True):
+        with tempfile.TemporaryDirectory() as work, mock.patch.dict(os.environ, {"REEL_DESIGN": design}), \
+                mock.patch.object(scene_reel, "render", side_effect=RuntimeError("no frames") if fails else None,
+                                  return_value=(36.0, {"design": "scenes"})) as scenes, \
+                mock.patch.object(post_reel.reel_opening, "prepare",
+                                  return_value={"photo": None, "plan": None, "record": {"opening": "classic"}}), \
+                mock.patch.object(post_reel, "build_voiceover", return_value=("a", [], 26.0)) as earlier, \
+                mock.patch.object(post_reel, "render_video"), mock.patch.object(post_reel, "mux"), mock.patch("builtins.print"):
+            return post_reel.render_automatic(FakeDB(), STORY, "url", work, "out", voiced), scenes, earlier
+
+    def test_slots_use_the_scene_design_with_their_voice_setting(self):
+        for voiced in (True, False):
+            result, scenes, earlier = self.reel(voiced=voiced)
+            self.assertEqual(result, (36.0, {"design": "scenes"}))
+            self.assertEqual(scenes.call_args.kwargs["use_voice"], voiced)
+            earlier.assert_not_called()
+
+    def test_the_earlier_design_is_the_backup_and_the_off_switch(self):
+        self.assertEqual(self.reel(fails=True)[0], (26.0, {"opening": "classic"}))
+        result, scenes, _ = self.reel(design="classic")
+        self.assertEqual(result[0], 26.0)
+        scenes.assert_not_called()
+
+
+class Voice(unittest.TestCase):
+    TEXTS = ["ক" * 130, "খ" * 130]          # about 20 seconds
+
+    def speak(self, answers, usable=None):
+        """answers: seconds of sound, or an error, for each request in turn."""
+        asked, left = [], list(answers)
+
+        def request(key, model, texts, english):
+            asked.append((model, key))
+            answer = left.pop(0)
+            if isinstance(answer, str):
+                raise RuntimeError(answer)
+            return b"\0\0" * int(answer * post_reel.TTS_RATE)
+        with tempfile.TemporaryDirectory() as work, mock.patch.object(post_reel, "_speech_request", request), \
+                mock.patch("pipeline.processing.llm.gemini_api_keys", return_value=["k1", "k2"]), mock.patch("builtins.print"):
+            return post_reel._gemini_speech(self.TEXTS, os.path.join(work, "v.wav"), usable=usable), asked
+
+    def test_a_runaway_recording_is_read_again(self):
+        ok, asked = self.speak([166.0, 21.0])
+        self.assertTrue(ok)
+        self.assertEqual(asked, [(post_reel.TTS_MODELS[0], "k1")] * 2)
+
+    def test_no_quota_moves_to_the_next_key_then_the_next_model(self):
+        ok, asked = self.speak(["429 quota", "403 denied", 21.0])
+        self.assertTrue(ok)
+        first, second = post_reel.TTS_MODELS[:2]
+        self.assertEqual(asked, [(first, "k1"), (first, "k2"), (second, "k1")])
+
+    def test_a_recording_that_cannot_be_cut_is_read_again(self):
+        verdicts = iter([False, True])
+        self.assertEqual(len(self.speak([21.0, 21.0], lambda path: next(verdicts))[1]), 2)
+
+    def test_gives_up_when_nothing_works(self):
+        ok, asked = self.speak(["429 quota"] * 6)
+        self.assertFalse(ok)
+        self.assertEqual(len(asked), 2 * len(post_reel.TTS_MODELS))
 
 
 class Studio(unittest.TestCase):

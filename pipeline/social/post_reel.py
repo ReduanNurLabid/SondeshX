@@ -3,7 +3,7 @@ Automatic Facebook Reel for the most important recent story.
 
 1. Pick the highest-scored story from the last 12 hours that passed fact-check and
    has not been posted yet.
-2. Record a Bangla voiceover (headline, each key point, outro) with Microsoft neural TTS.
+2. Record a Bangla voiceover (headline, each key point, outro) with a Gemini voice.
 3. Render the video with the site's reel engine in headless Chromium (/__reel),
    timed to the voiceover.
 4. Mix voiceover + a quiet music bed and encode a Reels-ready MP4 with ffmpeg.
@@ -19,6 +19,7 @@ otherwise a soft synthesized bed is used.
 import argparse
 import asyncio
 import base64
+import io
 import json
 import unicodedata
 import math
@@ -27,6 +28,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import wave
 from datetime import datetime, timedelta, timezone
 from typing import List, Optional
 
@@ -309,9 +311,12 @@ def photo_usable(url: Optional[str]) -> bool:
 
 
 # ---------------------------------------------------------------- voiceover
-# Gemini neural voice, one request per Reel (the free tier allows 10 voice requests a
-# day per key). When every key is out of quota the Reel is made with music only.
-TTS_MODEL = "gemini-2.5-flash-preview-tts"
+# Gemini neural voice, one request per Reel. Each model has its own free daily limit, so the
+# next one is a backup with the same voice. When none gives a clean recording the Reel is made
+# with music only: never with a robotic voice.
+TTS_MODELS = ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts")
+TTS_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
+TTS_TIME_LIMIT = 420      # seconds for all tries together: the Reel must still make its slot
 TTS_VOICE = os.getenv("REEL_TTS_VOICE", "Kore")   # "Kore" (female) or "Charon" (male)
 TTS_RATE = 24000
 
@@ -342,58 +347,86 @@ def _script_parts(story: dict) -> list:
     return parts
 
 
-def _gemini_speech(texts: list, out_wav: str, english: bool = False) -> bool:
-    """Reads all parts in one request, with a clear pause between parts. Tries each
-    configured key; returns False when none can produce audio."""
-    import wave
-    from google import genai
-    from google.genai import types
-    from pipeline.processing.llm import gemini_api_keys
-
-    script = "\n\n".join(texts)
+def _speech_request(key: str, model: str, texts: list, english: bool) -> bytes:
+    """One reading of the whole script: 16-bit mono sound at TTS_RATE."""
     # Brisk, confident delivery (about 170 words a minute): short news videos lose
     # viewers in a slow read. The first line is the hook, so it is read with energy.
-    prompt = (f"Read this {'English' if english else 'Bangla'} news script aloud as a confident, clear Bangladeshi TV news anchor, "
-              "at a brisk news pace, about 170 words a minute, with energy on the first line. "
-              "After each paragraph, stop and stay silent for two full seconds before the next one. "
-              "Read only the script.\n\n" + script)
-    config = types.GenerateContentConfig(
-        response_modalities=["AUDIO"],
-        speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
-            prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=TTS_VOICE))),
-    )
+    if model.startswith("gemini-2.5"):      # the older model takes its instructions in the prompt
+        from google import genai
+        from google.genai import types
+        prompt = (f"Read this {'English' if english else 'Bangla'} news script aloud as a confident, clear Bangladeshi TV news anchor, "
+                  "at a brisk news pace, about 170 words a minute, with energy on the first line. "
+                  "After each paragraph, stop and stay silent for two full seconds before the next one. "
+                  "Read only the script.\n\n" + "\n\n".join(texts))
+        config = types.GenerateContentConfig(
+            response_modalities=["AUDIO"],
+            speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
+                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=TTS_VOICE))),
+        )
+        client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=120_000))   # keep a reference: a discarded client closes its connection
+        resp = client.models.generate_content(model=model, contents=prompt, config=config)
+        return resp.candidates[0].content.parts[0].inline_data.data or b""
+    # The newer models read the text word for word; the pause tag marks where scenes are cut.
+    resp = requests.post(TTS_URL, headers={"x-goog-api-key": key}, timeout=120, json={
+        "model": model,
+        "input": [{"type": "user_input", "content": [{
+            "type": "text", "text": "\n\n<long pause>\n\n".join(texts),
+            "annotations": [{"type": "speech_metadata", "style": "confident Bangladeshi TV news anchor, brisk pace"}]}]}],
+        "response_format": {"type": "audio"},
+        "generation_config": {"speech_config": [{"voice": TTS_VOICE}]}})
+    if resp.status_code != 200:
+        raise RuntimeError(f"{resp.status_code} {resp.text}")
+    sound = [c["data"] for step in resp.json().get("steps", []) if step.get("type") == "model_output"
+             for c in step.get("content", []) if c.get("type") == "audio"]
+    if not sound:
+        return b""
+    data = base64.b64decode(sound[-1])
+    if data[:4] != b"RIFF":
+        return data
+    with wave.open(io.BytesIO(data)) as w:
+        if (w.getframerate(), w.getnchannels(), w.getsampwidth()) != (TTS_RATE, 1, 2):
+            raise RuntimeError(f"unexpected sound format {w.getparams()}")
+        return w.readframes(w.getnframes())
+
+
+def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None) -> bool:
+    """Reads all parts in one request, with a clear pause between parts. Tries each model on
+    each configured key; returns False when none gives a good recording.
+    usable: a last check of the recording, given its path."""
+    from pipeline.processing.llm import gemini_api_keys
+
     # Bangla newsreader pace is about 13 characters a second; a reading far shorter than
     # that means the model stopped early, so try again (on the next key) or give up.
     expected = sum(len(t) for t in texts) / 13.0
-    refused = set()
-    for key in [k for k in gemini_api_keys() for _ in (1, 2)]:      # a passing fault gets a second try
-        if key in refused:
-            continue
-        try:
-            client = genai.Client(api_key=key)  # keep a reference: a discarded client closes its connection
-            resp = client.models.generate_content(model=TTS_MODEL, contents=prompt, config=config)
-            pcm = resp.candidates[0].content.parts[0].inline_data.data
-            if not pcm:
+    longest = 1.6 * expected + 2.0 * (len(texts) - 1) + 2
+    give_up, refused, keys = time.monotonic() + TTS_TIME_LIMIT, set(), gemini_api_keys()
+    for model in TTS_MODELS:
+        for key in [k for k in keys for _ in (1, 2)]:      # a passing fault gets a second try
+            if (model, key) in refused:
                 continue
-            seconds = len(pcm) / (2 * TTS_RATE)
-            pauses = 2.0 * (len(texts) - 1)
-            if seconds < 0.6 * expected:
-                print(f"Gemini voice stopped early ({seconds:.1f}s of about {expected:.0f}s); retrying")
-                continue
-            if seconds > 1.6 * expected + pauses + 2:
-                print(f"Gemini voice ran far too long ({seconds:.1f}s for about {expected:.0f}s of script); rejected")
-                continue
-            with wave.open(out_wav, "wb") as w:
-                w.setnchannels(1)
-                w.setsampwidth(2)
-                w.setframerate(TTS_RATE)
-                w.writeframes(pcm)
-            print(f"Gemini voice: {seconds:.1f}s (expected about {expected:.0f}s)")
-            return True
-        except Exception as err:
-            print(f"Gemini voice unavailable on one key: {str(err)[:120]}")
-            if not any(s in str(err) for s in ("500", "503", "INTERNAL", "UNAVAILABLE")):
-                refused.add(key)            # no permission or no quota left: the same again
+            if time.monotonic() > give_up:
+                print("Gemini voice: out of time")
+                return False
+            try:
+                pcm = _speech_request(key, model, texts, english)
+                seconds = len(pcm) / (2 * TTS_RATE)
+                if not 0.6 * expected <= seconds <= longest:
+                    print(f"{model}: {seconds:.1f}s for about {expected:.0f}s of script; rejected")
+                    continue
+                with wave.open(out_wav, "wb") as w:
+                    w.setnchannels(1)
+                    w.setsampwidth(2)
+                    w.setframerate(TTS_RATE)
+                    w.writeframes(pcm)
+                if usable and not usable(out_wav):
+                    print(f"{model}: no clear pauses between the parts; rejected")
+                    continue
+                print(f"Gemini voice ({model}): {seconds:.1f}s (expected about {expected:.0f}s)")
+                return True
+            except Exception as err:  # noqa: BLE001
+                print(f"{model} unavailable on one key: {str(err)[:160]}")
+                if not any(x in str(err) for x in ("500", "503", "INTERNAL", "UNAVAILABLE")):
+                    refused.add((model, key))            # no permission or no quota left: the same again
     return False
 
 
@@ -992,17 +1025,13 @@ def main():
     if args.scenes and args.dry_run:
         from pipeline.social import scene_reel
         with tempfile.TemporaryDirectory() as workdir:
-            seconds, record = scene_reel.render(db, story, args.base_url, workdir, args.out)
+            seconds, record = scene_reel.render(db, story, args.base_url, workdir, args.out,
+                                                use_voice=not args.no_voice)
         print(f"Practice Reel {args.out} ({seconds:.1f}s): {record}. Nothing was posted.")
         return
 
     with tempfile.TemporaryDirectory() as workdir:
-        opening = reel_opening.prepare(db, story, voiced=not args.no_voice, photo_url=reel_image(story))
-        voice, segments, duration = build_voiceover(story, workdir, use_voice=not args.no_voice, opening=opening["plan"])
-        print(f"Soundtrack: {duration:.1f}s, {len(segments)} segments")
-        video = render_video(story, segments, duration, args.base_url, workdir,
-                             photo=opening["photo"], opening=opening["plan"])
-        mux(video, voice, duration, args.out)
+        duration, record = render_automatic(db, story, args.base_url, workdir, args.out, voiced=not args.no_voice)
     print(f"Rendered {args.out} ({os.path.getsize(args.out) // 1024} KB)")
 
     caption = build_caption(story)
@@ -1043,7 +1072,7 @@ def main():
         "reel_score": round(reel_score(story), 2),
         "duration_s": duration,
         "voiced": story.get("_voice_used", False),
-        **opening["record"],
+        **record,
         "hashtags": build_hashtags(story),
         "story_published_at": story.get("published_at"),
     })
@@ -1357,6 +1386,25 @@ def scene_design(clip: dict) -> bool:
             and os.getenv("REEL_DESIGN", "scenes") != "classic")
 
 
+def render_automatic(db, story: dict, base_url: str, workdir: str, out_path: str, voiced: bool) -> tuple:
+    """The Reel of an automatic slot: the scene design, or the earlier one if that fails or
+    REEL_DESIGN=classic. Returns (seconds, what to record about this Reel)."""
+    if os.getenv("REEL_DESIGN", "scenes") != "classic":
+        try:
+            from pipeline.social import scene_reel
+            scenes = os.path.join(workdir, "scenes")
+            os.makedirs(scenes)
+            return scene_reel.render(db, story, base_url, scenes, out_path, use_voice=voiced)
+        except Exception as err:  # noqa: BLE001 - the slot still gets its Reel
+            print(f"New design failed, using the earlier one: {err}")
+    opening = reel_opening.prepare(db, story, voiced=voiced, photo_url=reel_image(story))
+    voice, segments, duration = build_voiceover(story, workdir, use_voice=voiced, opening=opening["plan"])
+    print(f"Soundtrack: {duration:.1f}s, {len(segments)} segments")
+    video = render_video(story, segments, duration, base_url, workdir, photo=opening["photo"], opening=opening["plan"])
+    mux(video, voice, duration, out_path)
+    return duration, opening["record"]
+
+
 def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
     from pipeline.social import telegram_clips as tgc
     ref, clip, story = _clip_and_story(db, clip_id)
@@ -1408,7 +1456,9 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
             return
         file_id = tgc.deliver_preview(db, clip, out_path,
                                       f"প্রিভিউ ({total:.0f} সেকেন্ড, {reel_language.LANGUAGES[reel_language.of(story)]}): {reel_language.field(story, 'title')}"
-                                      + (f"\nসূত্র দেখাবে: {clip.get('credit')}" if clip.get("credit") else ""))
+                                      + (f"\nসূত্র দেখাবে: {clip.get('credit')}" if clip.get("credit") else "")
+                                      + ("" if story.get("_voice_used") or not clip.get("voice", True) else
+                                         "\n⚠️ ভয়েস পাওয়া যায়নি, তাই শুধু মিউজিক ও লেখা।"))
         if not tgc.move_clip(db, clip_id, "preview_sent", ("rendering",), preview_file_id=file_id, duration_s=total,
                              voice_used=story.get("_voice_used", False), opening=opening):
             return                             # cancelled in the last moment
