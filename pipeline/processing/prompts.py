@@ -13,7 +13,7 @@ GROUND RULES
 3. Keep every name, title, number, amount, percentage, date and place exactly as the source gives it. Do not round, convert or combine figures.
 4. Be neutral. No praise, blame, adjectives of judgement or speculation. No clickbait, no questions, no exclamation marks.
 5. The Bengali and English versions must say the same thing, fact for fact.
-6. Bengali must read as if written by a Bangladeshi journalist: standard written Bangla (প্রমিত চলিত), short natural sentences, the spellings and names Bangladeshi newspapers use, Bengali numerals. Do not translate word for word from English.
+6. Bengali must read as if written by a Bangladeshi journalist: standard written Bangla (প্রমিত চলিত), short natural sentences, the spellings and names Bangladeshi newspapers use, Bengali numerals. Do not translate word for word from English, and never leave an English word in a Bengali sentence: "২৫০ শয্যার হাসপাতাল", not "২৫০-bed হাসপাতাল"; "আকাশসীমা", not "airspace".
 7. Do not use relative day words (today, yesterday, on Monday, আজ, গতকাল, সোমবার). Give the date if the source gives one and it matters; otherwise leave the day out.
 8. Plain text only: no markdown, asterisks, bullet symbols, numbering or quotation marks around whole fields.
 

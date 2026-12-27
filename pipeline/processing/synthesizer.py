@@ -259,6 +259,48 @@ def build_clean_sources(articles: list) -> list:
             
     return sources or [{"name": "National Press & Official Sources", "url": "", "title": "Verified News Wire", "snippet": "Ground reporting & editorial analysis"}]
 
+# An English word left in Bangla text ("২৫০-bed"). Names and abbreviations (BBC, iPhone) may stay.
+STRAY_ENGLISH = re.compile(r"(?<![A-Za-z0-9.@/_])[a-z]{3,}(?![A-Za-z0-9@/_]|\.[a-z])")
+BANGLA = re.compile(r"[\u0980-\u09ff]")
+
+
+def _figures(text: str) -> list:
+    return re.findall(r"\d+", text.translate(str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")))
+
+
+def fix_stray_english(data: dict, api_key: Optional[str] = None) -> dict:
+    """Has Bangla sentences that contain an English word rewritten, once. A rewrite is used only
+    if the word is gone and every figure is unchanged; otherwise the sentence stays."""
+    def stray(text) -> bool:
+        return isinstance(text, str) and bool(BANGLA.search(text) and STRAY_ENGLISH.search(text))
+
+    places = []
+    for field in [k for k in data if k.endswith("_bn")]:
+        value = data[field]
+        if stray(value):
+            places.append((data, field))
+        elif isinstance(value, list):
+            places += [(value, n) for n, item in enumerate(value) if stray(item)]
+    if not places:
+        return data
+    try:
+        reply = generate_json(
+            "Each Bangla text below has an English word left in it. Replace only the English words with the Bangla that "
+            "Bangladeshi newspapers use (\"২৫০-bed হাসপাতাল\" becomes \"২৫০ শয্যার হাসপাতাল\"), adjusting endings where needed. "
+            "Change nothing else: same facts, names and figures. Return a JSON array of strings in the same order.\n\n"
+            + json.dumps([box[at] for box, at in places], ensure_ascii=False), api_key=api_key, temperature=0.0)
+    except Exception as err:  # noqa: BLE001 - the story is still usable
+        print(f"   English words in the Bangla text were not replaced: {str(err)[:100]}")
+        return data
+    if isinstance(reply, list) and len(reply) == len(places):
+        for (box, at), new in zip(places, reply):
+            old = box[at]
+            if (isinstance(new, str) and BANGLA.search(new) and not stray(new) and _figures(new) == _figures(old)
+                    and 0.6 * len(old) <= len(new) <= 1.6 * len(old)):
+                box[at] = new.strip()
+    return data
+
+
 def synthesize_story_with_ai(
     cluster: ClusteredEvent,
     is_bcs_pro: bool,
@@ -303,6 +345,8 @@ def synthesize_story_with_ai(
                 data = data[0]
             if not isinstance(data, dict):
                 data = {}
+
+            data = fix_stray_english(data, api_key)
 
             # Reject sports and entertainment noise identified by Gemini
             if data.get("is_excluded") is True:
