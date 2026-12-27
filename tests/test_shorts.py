@@ -103,6 +103,78 @@ class YouTube(unittest.TestCase):
         self.assertLessEqual(len(shorts.youtube_description(story(), "খ" * 6000).encode()), 5000)
 
 
+class Buffer(unittest.TestCase):
+    """TikTok through Buffer, against a pretend Buffer."""
+
+    def setUp(self):
+        f = tempfile.NamedTemporaryFile(suffix=".mp4", delete=False)
+        f.write(b"0123456789")
+        f.close()
+        self.video = f.name
+        self.addCleanup(os.unlink, f.name)
+        self.sent, self.disconnected, self.service = [], False, "tiktok"
+        self.created = {"post": {"id": "p1"}}
+        self.states = [{"status": "sending"}, {"status": "sent", "externalLink": "https://tiktok/1"}]
+        self.upload = Reply(201, {"id": "as1", "status": "ready"})
+        for p in (mock.patch.dict(os.environ, {"BUFFER_API_KEY": "hidden-key"}), mock.patch.object(shorts.time, "sleep"),
+                  mock.patch.object(shorts.requests, "post", side_effect=self.post)):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def post(self, url, json=None, data=None, headers=None, **k):
+        if url == shorts.BUFFER_UPLOAD:
+            self.assertEqual((data.read(), headers["Upload-Length"]), (b"0123456789", "10"))
+            return self.upload
+        query = json["query"]
+        if "organizations" in query:
+            body = {"account": {"organizations": [{"id": "o1"}]}}
+        elif "channels" in query:
+            body = {"channels": [{"id": "c0", "name": "x", "service": "youtube", "isDisconnected": False},
+                                 {"id": "c1", "name": "sondeshexpress", "service": self.service, "isDisconnected": self.disconnected}]}
+        elif "createPost" in query:
+            self.sent.append(json["variables"]["input"])
+            if isinstance(self.created, Exception):
+                raise self.created
+            body = {"createPost": self.created}
+        else:
+            state = self.states.pop(0) if len(self.states) > 1 else self.states[0]
+            if isinstance(state, Exception):
+                raise state
+            body = {"post": state}
+        return Reply(200, {"data": body})
+
+    def test_posts_now_and_waits_until_tiktok_has_it(self):
+        self.states.insert(0, requests.ConnectionError("x"))
+        self.assertEqual(shorts.post_tiktok(self.video, "C"), {"id": "p1", "link": "https://tiktok/1", "sent": True})
+        self.assertEqual(len(self.sent), 1)
+        order = self.sent[0]
+        self.assertEqual((order["channelId"], order["mode"], order["assets"]), ("c1", "shareNow", [{"video": {"id": "as1"}}]))
+        self.assertIs(order["metadata"]["tiktok"]["isAiGenerated"], False)
+
+    def test_failures_say_why_and_show_no_key(self):
+        for change, words in (({"disconnected": True}, "disconnected"), ({"service": "x"}, "no TikTok"),
+                              ({"upload": Reply(403, {"error": "no scope"})}, "no scope"),
+                              ({"created": {"message": "limit reached"}}, "limit reached"),
+                              ({"states": [{"status": "error", "error": {"message": "too many"}}]}, "too many")):
+            with self.subTest(words), mock.patch.multiple(self, **change):
+                with self.assertRaisesRegex(RuntimeError, words) as caught:
+                    shorts.post_tiktok(self.video, "C")
+                self.assertNotIn("hidden", str(caught.exception))
+
+    def test_no_answer_to_the_order_is_not_called_a_failure(self):
+        self.created = requests.ReadTimeout("x")
+        with self.assertRaises(shorts.Unsure):
+            shorts.post_tiktok(self.video, "C")
+        self.assertEqual(len(self.sent), 1)
+
+    def test_still_sending_and_test_mode(self):
+        self.states = [{"status": "sending"}]
+        self.assertFalse(shorts.post_tiktok(self.video, "C")["sent"])
+        self.sent.clear()
+        shorts.post_tiktok(self.video, "C", test=True)
+        self.assertEqual(self.sent, [])
+
+
 class Handoff(test_team.Team):
     """Both, through the real posting path."""
 
@@ -173,6 +245,32 @@ class Handoff(test_team.Team):
         self.assertIn("Rimi", self.said(CHAT)[-1]["text"])
         self.press(CHAT, "tk:gone")
         self.press(999, "tk:a")
+
+    def with_buffer(self, result):
+        for p in (mock.patch.dict(os.environ, {"BUFFER_API_KEY": "k"}),
+                  mock.patch.object(shorts, "post_tiktok", side_effect=[result])):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def test_automatic_tiktok_needs_no_hands(self):
+        self.with_buffer({"id": "p1", "link": "https://tiktok/1", "sent": True})
+        self.run_reel()
+        self.assertEqual(self.videos(), [])
+        self.assertEqual(self.post()["tiktok_url"], "https://tiktok/1")
+        self.assertIn("https://tiktok/1", self.said(CHAT)[-1]["text"])
+
+    def test_the_team_takes_over_when_tiktok_fails(self):
+        for err, words in ((RuntimeError("too many"), "হাতে পোস্ট"), (shorts.Unsure("x"), "আগে দেখে নিন")):
+            self.calls.clear()
+            with mock.patch.dict(os.environ, {"BUFFER_API_KEY": "k"}), mock.patch.object(shorts, "post_tiktok", side_effect=err):
+                shorts.share(self.db, "a", story(), "reel.mp4", "C")
+            self.assertEqual(self.videos(), [CHAT, str(RIMI)])
+            self.assertIn(words, [p["caption"] for m, p in self.calls if m == "sendVideo"][0])
+
+    def test_team_footage_never_goes_to_tiktok_by_itself(self):
+        self.with_buffer(AssertionError("must not post"))
+        shorts.share(self.db, "a", story(), "reel.mp4", "C", auto=False)
+        self.assertEqual((self.uploaded, len(self.videos())), ([], 2))
 
     def test_off_switches(self):
         with mock.patch.dict(os.environ, {"YT_POSTING": "off", "TIKTOK_HANDOFF": "off"}):

@@ -945,7 +945,7 @@ def main():
     parser.add_argument("--check-instagram", action="store_true",
                         help="only check that the token can publish to Instagram; posts nothing")
     parser.add_argument("--share-test", action="store_true",
-                        help="with --dry-run: private YouTube upload and a TikTok test message to the owner")
+                        help="with --dry-run: private YouTube upload; checks TikTok without posting")
     args = parser.parse_args()
     platform = "facebook_reel" if args.format == "reel" else "facebook_photo"
 
@@ -1537,10 +1537,10 @@ def telegram_post(db, clip_id: str):
     _studio_status(db, clip, "posted", fb_url=f"https://www.facebook.com/reel/{video_id}" if video_id else None,
                    instagram=bool(record.get("instagram_media_id")))
     if "facebook" in platforms:
-        # Footage may belong to someone else, and YouTube closes channels over copyright
+        # Footage may belong to someone else, and platforms close channels over copyright
         # strikes: a person decides about those. Reels made from photos go by themselves.
         note += shorts.share(db, f"tg_{clip_id}", story, video, caption,
-                             youtube=clip.get("media_type") in ("auto", "photo", "studio_photo", "studio_scenes"))
+                             auto=clip.get("media_type") in ("auto", "photo", "studio_photo", "studio_scenes"))
     tgc.tell_about_clip(db, clip, note)
 
 
