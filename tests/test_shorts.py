@@ -97,9 +97,10 @@ class YouTube(unittest.TestCase):
             caption = post_reel.build_caption(story(lang=lang))
             youtube, tiktok = shorts.youtube_description(story(lang=lang), caption), shorts.tiktok_caption(story(lang=lang), caption)
             self.assertIn("https://sondesh.web.app/story/a/", youtube)
-            self.assertIn("sondesh.web.app", tiktok)
-            for text in (youtube, tiktok):
-                self.assertNotIn("👇", text)
+            self.assertEqual(tiktok, caption)
+            custom = "আমার লেখা\n\n" + shorts.reel_language.word(story(lang=lang), "link")
+            self.assertIn("sondesh.web.app", shorts.tiktok_caption(story(lang=lang), custom))
+            self.assertNotIn("👇", shorts.tiktok_caption(story(lang=lang), custom))
         self.assertLessEqual(len(shorts.youtube_description(story(), "খ" * 6000).encode()), 5000)
 
 

@@ -185,14 +185,18 @@ class Automatic(unittest.TestCase):
 
 
 class Caption(unittest.TestCase):
-    def test_short_and_no_question_under_a_death(self):
-        buzz = {**STORY["daily_buzz"], "question_bn": "আপনি কোন পথে যাচ্ছেন?"}
-        text = post_reel.build_caption({**STORY, "daily_buzz": buzz})
-        self.assertLess(len(text), 320)
-        self.assertEqual(text.split("\n\n")[:3], [buzz["title_bn"], "💬 আপনি কোন পথে যাচ্ছেন?", "পুরো খবরের লিংক কমেন্টে 👇"])
-        self.assertLessEqual(text.count("#"), 4)
-        sad = post_reel.build_caption({**STORY, "daily_buzz": {**buzz, "title_bn": "সংঘর্ষে পুলিশ নিহত"}})
-        self.assertNotIn("💬", sad)
+    def test_only_the_headline_and_a_music_credit_if_needed(self):
+        title = STORY["daily_buzz"]["title_bn"]
+        for credit, expected in ((None, title), ("Music: X (CC BY)", f"{title}\n\nMusic: X (CC BY)")):
+            with mock.patch.object(post_reel, "music_track", return_value=("f", credit, 0)):
+                self.assertEqual(post_reel.build_caption(STORY), expected)
+                self.assertEqual(post_reel.instagram_caption(STORY), expected)
+
+    def test_the_newspapers_are_named_in_the_comment(self):
+        with mock.patch.object(post_reel, "source_names", return_value=["প্রথম আলো"]), \
+                mock.patch.dict("os.environ", {"FB_PAGE_TOKEN": "t"}), mock.patch.object(post_reel.requests, "post") as post:
+            post_reel.comment_link("v", {**STORY, "story_id": "a"})
+        self.assertIn("সূত্র: প্রথম আলো", post.call_args.kwargs["data"]["message"])
 
 
 class Voice(unittest.TestCase):
