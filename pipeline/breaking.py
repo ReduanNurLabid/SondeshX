@@ -233,9 +233,12 @@ def write_story(arts: List[RawArticle], answer: dict, group: List[dict], story_i
     story = synthesize_story_with_ai(event, is_bcs_pro=False, allow_heuristic_fallback=False)
     if not story:
         return None
-    check = fact_check_stories([(story, event.articles)])[0]
+    for _ in range(2):                           # no usable answer from the checker: ask once more
+        check = fact_check_stories([(story, event.articles)])[0]
+        if check["status"] != "unchecked":
+            break
     if check["status"] != "passed":
-        print(f"   Breaking story failed the fact check: {check.get('issues')}")
+        print(f"   Breaking story not published, fact check {check['status']}: {check.get('issues')}")
         return None
     item = story.model_dump()
     item.pop("bcs_pro", None)
@@ -408,7 +411,8 @@ def practice():
     now = datetime.now(timezone.utc)
     reports = headlines(now)
     groups = [g for g in events(reports, now) if readable(g)][:8]
-    print(f"{len(reports)} headlines, {len(groups)} events")
+    print(f"{len(reports)} headlines, {len(groups)} events; {sum(not r['article'] for r in reports)} from Google News; "
+          f"{dict(Counter(r['name'] for r in reports if r['article']))}")
     answers = verdicts(groups, []) if groups else {}
     for n, g in enumerate(groups):
         a = answers.get(n) or {}

@@ -120,10 +120,18 @@ def fact_check_stories(pairs: List[Tuple[CapsuleStory, List[RawArticle]]]) -> Li
         print(f"   ⚠️ Fact-check unavailable: {err}")
         return [dict(unchecked) for _ in pairs]
 
+    # The model sometimes answers with a bare list, or for one story with just its entry.
+    entries = reply.get("results", [reply]) if isinstance(reply, dict) else reply
     by_story = {}
-    for entry in (reply.get("results") if isinstance(reply, dict) else None) or []:
-        if isinstance(entry, dict) and isinstance(entry.get("story"), int) and isinstance(entry.get("unsupported"), list):
-            by_story[entry["story"]] = entry["unsupported"]
+    for entry in entries if isinstance(entries, list) else []:
+        if not isinstance(entry, dict) or not isinstance(entry.get("unsupported"), list):
+            continue
+        digits = "".join(c for c in str(entry.get("story", "")) if c.isdigit())
+        number = int(digits) if digits else 1 if len(pairs) == 1 else None
+        if number:
+            by_story[number] = entry["unsupported"]
+    if len(by_story) < len(pairs):
+        print(f"   Fact-check gave no usable answer for {len(pairs) - len(by_story)} stories: {str(reply)[:300]}")
 
     return [
         _apply_issues(story, by_story[n], checked_at) if n in by_story else dict(unchecked)

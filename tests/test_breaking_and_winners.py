@@ -1,5 +1,6 @@
 """Breaking news alerts, and alerts for Reels that take off."""
 import os
+import unittest
 from datetime import datetime, timedelta, timezone
 from unittest import mock
 
@@ -204,3 +205,23 @@ class Winners(test_team.Team):
         with mock.patch.dict(os.environ, {"TELEGRAM_CHAT_ID": ""}):
             self.assertEqual(winners.run(self.db), 0)
         self.assertEqual(winners.run(self.db), 1)
+
+
+class FactCheckAnswers(unittest.TestCase):
+    def check(self, reply, stories=1):
+        from pipeline.processing import fact_check
+        buzz = mock.Mock(hook_bn="x")
+        with mock.patch.object(fact_check, "generate_json", return_value=reply), mock.patch("builtins.print"), \
+                mock.patch.object(fact_check, "_story_fields", return_value={"title_bn": "x"}), \
+                mock.patch.object(fact_check, "build_source_text", return_value="x"):
+            return [r["status"] for r in fact_check.fact_check_stories([(mock.Mock(daily_buzz=buzz), [])] * stories)]
+
+    def test_shapes_the_model_really_uses(self):
+        bad = [{"field": "title_bn", "claim": "ভুল", "why": "x"}]
+        for reply, want in (({"results": [{"story": 1, "unsupported": []}]}, "passed"), ({"unsupported": []}, "passed"),
+                            ([{"story": "STORY 1", "unsupported": []}], "passed"), ({"unsupported": bad}, "failed"),
+                            ({"results": []}, "unchecked"), ({"results": None}, "unchecked"), ({}, "unchecked"), ("ok", "unchecked")):
+            self.assertEqual(self.check(reply), [want], reply)
+
+    def test_an_unnumbered_answer_never_passes_one_of_several(self):
+        self.assertEqual(self.check([{"unsupported": []}], 2), ["unchecked", "unchecked"])
