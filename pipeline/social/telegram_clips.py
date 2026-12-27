@@ -23,7 +23,7 @@ from typing import Optional
 import requests
 
 from pipeline import news_requests
-from pipeline.social import reel_slot, team
+from pipeline.social import photo_brief, reel_slot, team
 from pipeline.storage.firebase_service import get_firestore_client
 
 API = "https://api.telegram.org"
@@ -855,6 +855,9 @@ def handle_candidate(db, chat_id, kind: str, story_id: str):
         wait = f"\n{_clock_bn(rec['due_at'])} এর মধ্যে না পাঠালে আগের ছবি দিয়েই রিল পোস্ট হবে।" if rec else ""
         send(chat_id, f"ঠিক আছে। এখন ছবি (১-৪টি) বা ভিডিও পাঠান, লিংক লাগবে না।\nখবর: {title}{wait}{note}",
              [[{"text": "✖ বাতিল, তালিকায় ফিরুন", "callback_data": "c:pending"}]])
+        if not photo_asked_at(db, story_id):   # otherwise the list came with the photo request
+            story = db.collection("daily_buzz").document(story_id).get().to_dict() or {}
+            tell(chat_id, photo_brief.text(db, {**story, "story_id": story_id}))
         return
     if any(c.get("media_type") == "auto" and c.get("status") == "rendering" and str(c["chat_id"]) == str(chat_id)
            and (c.get("created_at") or "") > _hours_ago(0.5) for c in story_clips(db, story_id)):
@@ -980,8 +983,8 @@ def ask_for_photos(db, story: dict, post_at: Optional[datetime] = None) -> bool:
     else:
         why = "📷 এই খবরের রিলের জন্য কোনো ছবি পাওয়া যায়নি। ছবি ছাড়া রিল ভালো চলে না।"
         skip = "🎬 ছবি ছাড়াই রিল বানাও"
-    text = (f"{why}\nখবর: {title}\n{SITE}/story/{sid}/\n\n"
-            "১-৪টি ছবি পাঠান (প্রতিটি মূল তথ্যের সঙ্গে আলাদা ছবি দেখাবে)। নিচের বোতামে চাপ দিন, তারপর ছবি পাঠান।")
+    text = (f"{why}\n\nখবর: {title}\n{SITE}/story/{sid}/\n\n{photo_brief.text(db, story)}\n\n"
+            "১-৪টি ছবি একসঙ্গে, অথবা একটি ভিডিও (২০ এমবির কম)। আগে নিচের 📷 বোতামে চাপ দিন, তারপর পাঠান।")
     photos = [[{"text": "📷 ছবি দেব", "callback_data": f"w:{sid}"}]]
     decide = [[{"text": skip, "callback_data": f"m:{sid}"}],
               [{"text": "✖ এই খবর নয়", "callback_data": f"n:{sid}"}]]

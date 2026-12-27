@@ -227,6 +227,36 @@ class Desk(test_team.Team):
             self.assertIsNone(news_requests.outlet_for(bad), bad)
         self.assertEqual(news_requests.outlet_for("https://bangla.thedailystar.net/news/x-1")[0], "The Daily Star")
 
+    # what to collect
+    def brief(self, reply):
+        with mock.patch("pipeline.processing.llm.generate_json", return_value=reply) as ai:
+            self.press(CHAT, "w:a")
+        return ai
+
+    def test_team_gets_a_list_matching_the_parts_of_the_reel(self):
+        self.story()
+        reply = {"shots": [{"part": "2", "want": "বন্ধ টোল প্লাজা http://bad.example/x", "where": "ভাঙ্গা", "kind": "video"},
+                           {"part": 9, "want": "কিছু"}, {"part": 1, "want": "english only"}, "junk"]}
+        self.brief(reply)
+        text = self.last()["text"]
+        self.assertIn("🎥 ভিডিও বা ছবি: বন্ধ টোল প্লাজা\n📍 কোথায়: ভাঙ্গা", text)
+        self.assertNotIn("http://bad", text)
+        self.assertEqual(text.count("সরাসরি মেলে"), 2)         # parts 1 and 3 fall back
+        self.assertEqual(self.brief(reply).call_count, 0)        # written once per story
+
+    def test_photo_request_carries_the_list_even_without_ai(self):
+        self.join("photo")
+        self.story()
+        story = {**self.db.collection("daily_buzz").document("a").get().to_dict(), "story_id": "a"}
+        story["daily_buzz"].update(lead_bn="ক" * 900, bullets_bn=["খ" * 900] * 5)
+        self.assertTrue(tgc.ask_for_photos(self.db, story, datetime.now(timezone.utc)))
+        for chat in (CHAT, RIMI):
+            self.assertIn("যে ছবি বা ভিডিও লাগবে", self.last(chat)["text"])
+            self.assertLess(len(self.last(chat)["text"]), 4096)
+        n = len(self.said(RIMI))
+        self.press(RIMI, "w:a")
+        self.assertEqual(len(self.said(RIMI)), n + 1)            # the list is not repeated
+
     # the hourly run
     def run_news(self, check="passed", while_writing=lambda: None):
         def write(cluster, **_):
