@@ -757,28 +757,26 @@ def mux(video: str, audio: str, duration: float, out_path: str):
 
 
 # ---------------------------------------------------------------- facebook
+CAPTION_TAGS = 4
+
+
 def build_caption(story: dict) -> str:
-    """The story itself, as readers would see it on the site. The link goes in a comment."""
+    """Short: the headline, one question, where the full story is. The Reel tells the rest, and
+    Facebook hides everything after the first lines. No question under a death or disaster."""
     text = lambda name: reel_language.field(story, name)
-    # The question goes right under the headline: Facebook shows only the first lines
-    # of a Reel caption, and comments are what widen a Reel's reach.
-    parts = [text("title"), f"💬 {text('question') or reel_language.word(story, 'question')}"]
-    lead = text("lead") or text("summary")
-    if lead:
-        parts.append(lead)
-    bullets = (text("bullets") or [])[:3]
-    if bullets:
-        parts.append("\n".join(f"▪️ {b}" for b in bullets))
-    if text("details"):
-        parts.append(text("details"))
-    names = source_names(story)
-    if names:
-        parts.append(f"{reel_language.word(story, 'source')}: {', '.join(names[:3])}")
+    parts = [text("title")]
+    if not reel_opening.is_tragedy(story):
+        parts.append(f"💬 {text('question') or reel_language.word(story, 'question')}")
     parts.append(reel_language.word(story, "link"))
+    names = source_names(story)
+    small = [f"{reel_language.word(story, 'source')}: {', '.join(names[:3])}"] if names else []
     credit = music_track(story)[1]
     if credit:
-        parts.append(credit)
-    parts.append(" ".join(reel_language.hashtags_en(story) if reel_language.of(story) == "en" else build_hashtags(story)))
+        small.append(credit)          # the licence asks for it
+    if small:
+        parts.append("\n".join(small))
+    tags = reel_language.hashtags_en(story) if reel_language.of(story) == "en" else build_hashtags(story)
+    parts.append(" ".join(tags[:CAPTION_TAGS]))
     return "\n\n".join(parts)
 
 

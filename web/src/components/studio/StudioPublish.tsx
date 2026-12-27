@@ -66,19 +66,17 @@ export async function shrinkAll(files: File[], budget: number): Promise<string[]
   throw new Error('The photos are too large together. Try fewer photos.');
 }
 
-/** The caption the pipeline would write, to edit. edits: null uses the story's own key points. */
-export function draftCaption(story: CapsuleStory, edits: StudioEdits | null, lang: 'bn' | 'en' = 'bn'): string {
+/** The short caption the pipeline would write, to edit. */
+export function draftCaption(story: CapsuleStory, lang: 'bn' | 'en' = 'bn'): string {
   const b: any = story.daily_buzz;
   const f = (name: string) => b[`${name}_${lang}`];
   const en = lang === 'en';
-  const parts = [f('title'), `💬 ${f('question') || (en ? 'What do you think? Tell us in the comments.' : 'এ বিষয়ে আপনার মতামত কী? কমেন্টে জানান।')}`];
-  if (f('lead') || f('summary')) parts.push(f('lead') || f('summary'));
-  const pts = (edits ? edits.points : ((f('bullets') || []) as string[]).slice(0, 3)).map((p) => p.trim()).filter(Boolean);
-  if (pts.length) parts.push(pts.map((p) => `▪️ ${p}`).join('\n'));
+  const parts = [f('title')];
+  if (f('question')) parts.push(`💬 ${f('question')}`);
+  parts.push(LINK_LINES[lang]);
   const names = Array.from(new Set((story.sources || []).map((s) => s.name).filter(Boolean))).slice(0, 3);
   if (names.length) parts.push(`${en ? 'Source' : 'সূত্র'}: ${names.join(', ')}`);
-  parts.push(LINK_LINES[lang]);
-  const tags = [en ? '#SondeshExpress' : '#সন্দেশএক্সপ্রেস', ...(story.tags || []).slice(0, 4).map((t) => (t.startsWith('#') ? t : `#${t}`))];
+  const tags = [en ? '#SondeshExpress' : '#সন্দেশএক্সপ্রেস', ...(story.tags || []).slice(0, 3).map((t) => (t.startsWith('#') ? t : `#${t}`))];
   parts.push(tags.join(' '));
   return parts.join('\n\n');
 }
@@ -322,7 +320,7 @@ export const StudioPublish: React.FC<Props> = ({ story, onPhotosChange, onEditsC
           </label>
           <label className="flex items-center gap-1.5 cursor-pointer">
             <input type="radio" checked={captionMode === 'custom'}
-              onChange={() => { setCaptionMode('custom'); if (!caption) setCaption(draftCaption(story, edits)); }} /> Custom
+              onChange={() => { setCaptionMode('custom'); if (!caption) setCaption(draftCaption(story)); }} /> Custom
           </label>
         </div>
         {captionMode === 'custom' && (

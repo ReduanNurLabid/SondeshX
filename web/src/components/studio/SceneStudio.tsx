@@ -471,7 +471,7 @@ export const SceneStudio: React.FC<Props> = ({ stories, initialStoryId }) => {
         <section>
           <label className="flex items-center gap-2 font-sans text-xs text-primary cursor-pointer">
             <input type="checkbox" checked={customCaption !== null}
-              onChange={(e) => setCustomCaption(e.target.checked ? draftCaption(story, null, lang) : null)} /> Write my own caption (off: automatic)
+              onChange={(e) => setCustomCaption(e.target.checked ? draftCaption(story, lang) : null)} /> Write my own caption (off: automatic)
           </label>
           {customCaption !== null && <>
             <textarea value={customCaption} onChange={(e) => setCustomCaption(e.target.value)} rows={8} aria-label="Caption" className={`${field} font-sans text-xs`} />

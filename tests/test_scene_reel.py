@@ -184,6 +184,17 @@ class Automatic(unittest.TestCase):
         scenes.assert_not_called()
 
 
+class Caption(unittest.TestCase):
+    def test_short_and_no_question_under_a_death(self):
+        buzz = {**STORY["daily_buzz"], "question_bn": "আপনি কোন পথে যাচ্ছেন?"}
+        text = post_reel.build_caption({**STORY, "daily_buzz": buzz})
+        self.assertLess(len(text), 320)
+        self.assertEqual(text.split("\n\n")[:3], [buzz["title_bn"], "💬 আপনি কোন পথে যাচ্ছেন?", "পুরো খবরের লিংক কমেন্টে 👇"])
+        self.assertLessEqual(text.count("#"), 4)
+        sad = post_reel.build_caption({**STORY, "daily_buzz": {**buzz, "title_bn": "সংঘর্ষে পুলিশ নিহত"}})
+        self.assertNotIn("💬", sad)
+
+
 class Voice(unittest.TestCase):
     TEXTS = ["ক" * 130, "খ" * 130]          # about 20 seconds
 

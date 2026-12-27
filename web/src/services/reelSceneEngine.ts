@@ -5,6 +5,10 @@
 //
 // Everything is drawn on a 400 x 711 grid and scaled up. Text stays out of the bottom 400px
 // and, in the lower part, the right 150px, where Facebook and TikTok put their buttons.
+//
+// No borders: Facebook limits videos that look framed. A photo always reaches all four edges,
+// and shading is strongest behind the words and fades again towards the bottom edge, so no
+// solid strip appears there. Only cards without a photo have a plain background.
 
 export interface SceneCaption {
   at: number;
@@ -147,21 +151,21 @@ function panTo(p: ScenePhoto, w: number, h: number) {
 
 function shade(c: Ctx) {
   const g = c.createLinearGradient(0, 0, 0, H);
-  g.addColorStop(0, '#0a1f1ab0');
-  g.addColorStop(0.18, '#0a1f1a00');
-  g.addColorStop(0.42, '#0a1f1a00');
-  g.addColorStop(1, '#0a1f1af0');
+  g.addColorStop(0, '#0a1f1a90');
+  g.addColorStop(0.16, '#0a1f1a00');
+  g.addColorStop(0.44, '#0a1f1a00');
+  g.addColorStop(0.62, '#0a1f1a9c');
+  g.addColorStop(0.78, '#0a1f1a9c');
+  g.addColorStop(1, '#0a1f1a30');
   c.fillStyle = g;
   c.fillRect(0, 0, W, H);
 }
 
-/** Keeps the name and credit readable over the top of a bright photo. */
-function shadeTop(c: Ctx) {
-  const g = c.createLinearGradient(0, 0, 0, 110);
-  g.addColorStop(0, '#0a1f1ab8');
-  g.addColorStop(1, '#0a1f1a00');
-  c.fillStyle = g;
-  c.fillRect(0, 0, W, 110);
+/** A photo from edge to edge, dark enough to read a card's text on. */
+function backdrop(c: Ctx, draw: () => void) {
+  draw();
+  c.fillStyle = '#0f3a30c6';
+  c.fillRect(0, 0, W, H);
 }
 
 const pine = (c: Ctx) => {
@@ -183,11 +187,16 @@ function drift(r: SceneReel, k: number, t: number, w: number, h: number) {
   return { pan: from + (rest - from) * go, tilt: 0.45 + 0.2 * go * side };
 }
 
-function picture(c: Ctx, r: SceneReel, k: number, t: number, x = 0, y = 0, w = W, h = H) {
+/** The scene's photo, from edge to edge. zoom > 1 shows a closer part of it. */
+function picture(c: Ctx, r: SceneReel, k: number, t: number, zoom = 1) {
   const p = r.photos[r.scenes[k].image];
   if (!p) return pine(c);
-  const d = drift(r, k, t, w, h);
-  cover(c, p, x, y, w, h, d.pan, d.tilt);
+  const d = drift(r, k, t, W, H);
+  c.save();
+  c.translate((W * (1 - zoom)) / 2, H * (1 - zoom) * 0.35);
+  c.scale(zoom, zoom);
+  cover(c, p, 0, 0, W, H, d.pan, d.tilt);
+  c.restore();
 }
 
 function print(c: Ctx, p: ScenePhoto, k: number, x: number, y: number, turn: number) {
@@ -207,11 +216,9 @@ function print(c: Ctx, p: ScenePhoto, k: number, x: number, y: number, turn: num
   c.restore();
 }
 
-const cell = (i: number) => ({ x: i % 2 ? W / 2 + 2 : 0, y: i > 1 ? H / 2 + 2 : 0, w: W / 2 - 2, h: H / 2 - 2 });
+const cell = (i: number) => ({ x: i % 2 ? W / 2 : 0, y: i > 1 ? H / 2 : 0, w: W / 2, h: H / 2 });
 
 function wall(c: Ctx, r: SceneReel) {
-  c.fillStyle = WHITE;
-  c.fillRect(0, 0, W, H);
   r.photos.slice(0, 4).forEach((p, i) => {
     const b = cell(i);
     cover(c, p, b.x, b.y, b.w, b.h, panTo(p, b.w, b.h));
@@ -237,10 +244,10 @@ function drawHook(c: Ctx, r: SceneReel, s: ReelScene, t: number) {
     r.photos.forEach((p, i) =>
       clip(c, 0, i * m, W, m, () => cover(c, p, (i ? 1 : -1) * (1 - k) * W, i * m, W, m, panTo(p, W, m) + (i ? -0.04 : 0.04) * t)),
     );
-    c.fillStyle = WHITE;
-    c.fillRect(0, m - 3, W * k, 6);
   } else if (n === 3) {
     const d = t * 3;
+    const back = r.photos[0];
+    backdrop(c, () => cover(c, back, 0, 0, W, H, panTo(back, W, H) + 0.03 * t));
     print(c, r.photos[0], move(t, -0.35, 0.4), 160, 168 + d, -0.07);
     print(c, r.photos[1], move(t, 0.3, 0.4), 242, 306 + d * 0.6, 0.06);
     print(c, r.photos[2], move(t, 0.7, 0.4), 172, 446 + d * 0.3, -0.04);
@@ -261,22 +268,12 @@ function drawHook(c: Ctx, r: SceneReel, s: ReelScene, t: number) {
 
 function drawPhoto(c: Ctx, r: SceneReel, k: number, t: number) {
   if (r.scenes[k].image < 0) return pine(c);
-  if (halfHeight(r, k)) {
-    pine(c);
-    clip(c, 0, 0, W, 400, () => {
-      picture(c, r, k, t, 0, 0, W, 400);
-      shadeTop(c);
-    });
-    c.fillStyle = LIME;
-    c.fillRect(0, 400, W * move(t - r.scenes[k].start, 0.25), 6);
-  } else {
-    picture(c, r, k, t);
-    shade(c);
-  }
+  picture(c, r, k, t, closer(r, k) ? 1.3 : 1);
+  shade(c);
 }
 
-/** With one photo every other photo scene shows it in the upper half, whole and sharp. */
-const halfHeight = (r: SceneReel, k: number) => r.photos.length === 1 && visits(r, k) % 2 === 0;
+/** With one photo every other photo scene shows a closer part of it. */
+const closer = (r: SceneReel, k: number) => r.photos.length === 1 && visits(r, k) % 2 === 1;
 
 function drawCaption(c: Ctx, r: SceneReel, k: number, t: number) {
   const s = r.scenes[k];
@@ -321,7 +318,13 @@ function drawCaption(c: Ctx, r: SceneReel, k: number, t: number) {
         c.fill();
       }
       const shown = marked ? move(t, group.at + 0.1, 0.3) > 0.7 : lit;
+      c.save();
+      if (!shown) {
+        c.shadowColor = '#000c';
+        c.shadowBlur = 7 * SCALE;
+      }
       write(c, i.word[1], LEFT + 2 + i.x, y, size, shown ? INK : WHITE);
+      c.restore();
     });
   });
 }
@@ -329,7 +332,8 @@ function drawCaption(c: Ctx, r: SceneReel, k: number, t: number) {
 function drawNumber(c: Ctx, r: SceneReel, k: number, t: number) {
   const s = r.scenes[k];
   const u = t - s.start;
-  pine(c);
+  if (s.image >= 0 && !s.dots) backdrop(c, () => picture(c, r, k, t));
+  else pine(c);
   const f = fit(c, s.number || '', FULL_W, 220, 60, 1);
   const base = 90 + f.size * 0.92;
   const a = move(u, 0.12, 0.4);
@@ -346,32 +350,21 @@ function drawNumber(c: Ctx, r: SceneReel, k: number, t: number) {
       c.fillStyle = LIME;
       c.fill();
     }
-  } else if (s.image >= 0) {
-    const y = Math.max(under + 34, 430);
-    const rise = (H - y) * (1 - move(u, 0.25, 0.5));
-    clip(c, 0, y + rise, W, H - y, () => picture(c, r, k, t, 0, y + rise, W, H - y));
   }
 }
 
 function drawStatement(c: Ctx, r: SceneReel, k: number, t: number) {
   const s = r.scenes[k];
   const u = t - s.start;
-  pine(c);
+  if (s.image >= 0) backdrop(c, () => picture(c, r, k, t));
+  else pine(c);
   let y = 150;
-  if (s.image >= 0) {
-    const h = 270;
-    clip(c, 0, 0, W, h * move(u, 0, 0.45), () => {
-      picture(c, r, k, t, 0, 0, W, h);
-      shadeTop(c);
-    });
-    y = 300;
-  }
   if (s.quoted) {
     write(c, '“', LEFT - 4, y + 62, 100, LIME);
     y += 34;
   }
   const inner = LEFT + 20;
-  const f = fit(c, s.text || '', LOW_W - 20, s.image >= 0 ? 36 : 46, 22, s.image >= 0 ? 5 : 6);
+  const f = fit(c, s.text || '', LOW_W - 20, 46, 22, 6);
   const words = Math.max(1, (s.end - s.start) * 0.35);
   const top = y;
   f.lines.forEach((l, i) => {
@@ -391,16 +384,9 @@ function drawStatement(c: Ctx, r: SceneReel, k: number, t: number) {
 
 function drawList(c: Ctx, r: SceneReel, k: number, t: number) {
   const s = r.scenes[k];
-  pine(c);
-  const u = t - s.start;
-  let y = 96;
-  if (s.image >= 0) {
-    clip(c, 0, 0, W, 200 * move(u, 0, 0.45), () => {
-      picture(c, r, k, t, 0, 0, W, 200);
-      shadeTop(c);
-    });
-    y = 222;
-  }
+  if (s.image >= 0) backdrop(c, () => picture(c, r, k, t));
+  else pine(c);
+  let y = 110;
   y = block(c, s.title || '', LEFT, y, FULL_W, 36, 24, 2, LIME) + 20;
   const items = s.items || [];
   const step = Math.min(76, (LOW_END - y) / items.length);
