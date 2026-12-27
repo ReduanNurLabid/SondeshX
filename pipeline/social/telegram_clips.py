@@ -281,8 +281,8 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
             show_next(db, chat_id, who)
         elif command == "add":
             set_waiting_for_news(db, chat_id, True)
-            send(chat_id, "খবরের শিরোনাম, লেখার কিছু অংশ, অথবা সংবাদমাধ্যমের লিংক পেস্ট করে পাঠান।",
-                 [[{"text": "✖ থাক", "callback_data": "nc:news"}]])
+            send(chat_id, ADD_NEWS, [[{"text": "📋 এআই প্রম্পট নিন", "callback_data": "np:news"}],
+                                     [{"text": "✖ থাক", "callback_data": "nc:news"}]])
         elif command.startswith(("team", "টিম")):
             if who == team.OWNER:
                 show_team(db, chat_id)
@@ -299,17 +299,30 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
         send(chat_id, "ফাইলটি ২০ এমবির বেশি। ছোট করে আবার পাঠান।")
         return
 
+    # News with its photo: the filled-in form as the caption, or any text after tapping "add news".
+    news = news_requests.is_form(text)
+    if not news and waits_for_news(db, chat_id) and not pending_story(db, chat_id) and not STORY_RE.search(text):
+        gathered = (groups or {}).get(msg.get("media_group_id")) or {}
+        if text.strip() or gathered.get("news"):
+            news = True
+        elif not msg.get("media_group_id"):
+            send(chat_id, "ছবির সঙ্গে খবরের লেখাও লাগবে। ছবিটি আবার পাঠান, ক্যাপশনে লেখাটি পেস্ট করুন।")
+            return
+
     # An album arrives as one message per photo/video: gather them, start once per album.
     # Telegram numbers messages per chat, so a member's clip also carries their chat id.
     clip_id = str(msg["message_id"]) if who == team.OWNER else f"{chat_id}-{msg['message_id']}"
     gid = msg.get("media_group_id")
     if gid and groups is not None:
         g = groups.setdefault(gid, {"chat_id": chat_id, "clip_id": clip_id,
-                                    "items": [], "text": ""})
+                                    "items": [], "text": "", "message_id": msg["message_id"]})
+        g["news"] = g.get("news") or news
         g["items"].append((kind, file_id))
         if text and not g["text"]:
             g["text"] = text
         return
+    if news:
+        return take_news(db, chat_id, msg["message_id"], text, [(kind, file_id)])
     start_clip(db, chat_id, clip_id, [(kind, file_id)], text)
 
 
@@ -421,7 +434,8 @@ def story_clips(db, story_id: str) -> list:
     return [d.to_dict() or {} for d in db.collection(COLLECTION).where("story_id", "==", story_id).stream()]
 
 
-def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Optional[str] = None):
+def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Optional[str] = None,
+               story_id: Optional[str] = None):
     videos = [f for k, f in items if k == "video"]
     kind = "video" if videos else "photo"
     file_ids = videos[:1] if videos else [f for _, f in items][:MAX_PHOTOS]
@@ -431,7 +445,7 @@ def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Opti
     if group_id:
         clip["media_group_id"] = group_id
     m = STORY_RE.search(text or "")
-    story_id = m.group(1) if m else None
+    story_id = story_id or (m.group(1) if m else None)
     if not story_id:
         story_id = pending_story(db, chat_id)
         if story_id:
@@ -475,6 +489,8 @@ def handle_callback(db, cb: dict, allowed: str):
         if who == team.OWNER:
             handle_team(db, chat_id, cb["message"]["message_id"], *parts[1:3])
         return
+    if parts[0] == "np":
+        return send_news_prompt(db, chat_id)
     if parts[0] in ("nc", "nx"):
         return handle_news_tap(db, chat_id, cb["message"]["message_id"], who, parts)
     if parts[0] in ("m", "n", "a", "p", "u") and not team.can_publish(who):   # also old buttons, after a change
@@ -726,7 +742,25 @@ def set_waiting_for_news(db, chat_id, on: bool):
     db.collection("admin_config").document("telegram").set({"news_by": {str(chat_id): _now() if on else ""}}, merge=True)
 
 
-def take_news(db, chat_id, message_id, text: str):
+ADD_NEWS = ("➕ খবর দিন\n\n"
+            "সবচেয়ে ভালো উপায়:\n"
+            "১. নিচের 📋 বোতাম থেকে প্রম্পটটি কপি করুন।\n"
+            "২. ChatGPT, Gemini বা Claude-এ পেস্ট করে বিষয়টি লিখুন।\n"
+            "৩. উত্তরের লিংক খুলে মিলিয়ে দেখুন।\n"
+            "৪. ছবি বেছে নিয়ে উত্তরটি ক্যাপশনে পেস্ট করে এখানে পাঠান। ছবি না থাকলে শুধু লেখাটি পাঠান।\n\n"
+            "তাড়া থাকলে শুধু শিরোনাম বা সংবাদমাধ্যমের লিংক দিলেও হবে।")
+
+
+def send_news_prompt(db, chat_id):
+    import html
+    set_waiting_for_news(db, chat_id, True)      # they need time to use it
+    tg("sendMessage", chat_id=chat_id, parse_mode="HTML", disable_web_page_preview=True,
+       text="👇 লেখাটির ওপর চাপ দিলে কপি হবে। [ ] এর ভেতরে বিষয়টি লিখে দিন।\n\n"
+            f"<pre>{html.escape(news_requests.prompt(), quote=False)}</pre>")
+
+
+def take_news(db, chat_id, message_id, text: str, media: Optional[list] = None, group_id: Optional[str] = None):
+    set_waiting_for_news(db, chat_id, False)
     problem = news_requests.problem_with(text)
     waiting = [r for r in news_requests.queued(db) if str(r["chat_id"]) == str(chat_id)]
     if not problem and news_requests.is_repeat(db, text):
@@ -736,9 +770,9 @@ def take_news(db, chat_id, message_id, text: str):
     if problem:
         send(chat_id, problem)
         return
-    rid = news_requests.add(db, chat_id, message_id, text)
+    rid = news_requests.add(db, chat_id, message_id, text, media, group_id)
     stop = [[{"text": "✖ বাতিল", "callback_data": f"nx:{rid}"}]]
-    send(chat_id, "পেয়েছি। পরের খবর আপডেটে (ঘণ্টায় একবার) পরিচিত সংবাদমাধ্যমে খবরটি খুঁজব, যাচাই করে সাইটে তুলব, "
+    send(chat_id, ("ছবিসহ পেয়েছি। " if media else "পেয়েছি। ") + "পরের খবর আপডেটে (ঘণ্টায় একবার) পরিচিত সংবাদমাধ্যমে খবরটি খুঁজব, যাচাই করে সাইটে তুলব, "
                   "তারপর এখানে রিলের বোতামসহ জানাব।", stop)
     if str(chat_id) != team.owner_id():
         tell(team.owner_id(), f"➕ {team.name_of(db, chat_id)} একটি খবর দিয়েছেন:\n{text.strip()[:300]}", stop)
@@ -784,8 +818,11 @@ def deliver_news_results(db) -> int:
             buttons = [{"text": "📷 ছবি দিয়ে রিল", "callback_data": f"w:{sid}"}] if ready else []
             if ready and team.can_publish(who):
                 buttons.insert(0, {"text": "🎬 রিল বানাও", "callback_data": f"m:{sid}"})
-            ask = "\n\nএটি দিয়ে রিল বানাবেন?" if ready else ""
-            tell(chat, f"{head}: {story_title(db, sid) or short}\n{SITE}/story/{sid}/{ask}", [buttons] if buttons else None)
+            media = [(m["kind"], m["file_id"]) for m in req.get("media") or []] if ready else []
+            ask = "\n\nআপনার ছবি দিয়ে রিল বানাচ্ছি।" if media else "\n\nএটি দিয়ে রিল বানাবেন?" if ready else ""
+            tell(chat, f"{head}: {story_title(db, sid) or short}\n{SITE}/story/{sid}/{ask}", [buttons] if buttons and not media else None)
+            if media:                          # the photo came with the news: straight to its Reel
+                start_clip(db, chat, f"n{rid}", media, req.get("photo_credit") or "", story_id=sid)
             if status == "published":          # the rest of the team hears about it too
                 for other in {team.owner_id(), *team.load(db)["people"]} - {str(chat), ""}:
                     theirs = buttons if team.can_publish(team.role(db, other)) else buttons[-1:]
@@ -1085,7 +1122,10 @@ def handle_updates(db, updates: list, allowed: str) -> int:
                 pass
     for gid, g in groups.items():
         try:
-            start_clip(db, g["chat_id"], g["clip_id"], g["items"], g["text"], group_id=gid)
+            if g.get("news"):
+                take_news(db, g["chat_id"], g["message_id"], g["text"], g["items"], gid)
+            elif not (not g["text"] and news_requests.add_media(db, g["chat_id"], gid, g["items"])):
+                start_clip(db, g["chat_id"], g["clip_id"], g["items"], g["text"], group_id=gid)
         except Exception as err:  # noqa: BLE001
             print(f"Album {gid} failed: {err}")
             tell(g["chat_id"], f"সমস্যা হয়েছে: {str(err)[:300]}")

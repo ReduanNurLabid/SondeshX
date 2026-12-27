@@ -306,6 +306,43 @@ class Desk(test_team.Team):
         self.press(RIMI, "w:a")
         self.assertEqual(len(self.said(RIMI)), n + 1)            # the list is not repeated
 
+    # news with its photo and sources
+    FORM = ("**শিরোনাম:** ভাঙ্গায় টোল প্লাজায় গুলি\nকী হয়েছে: গুলি ছোড়া হয়।\n"
+            "সূত্র ১: প্রথম আলো https://www.prothomalo.com/bangladesh/abc123\nছবি: রিমি আক্তার")
+
+    def test_prompt_can_be_copied(self):
+        self.write(CHAT, "➕ খবর দিন")
+        self.assertIn("np:news", self.buttons(self.last()))
+        self.press(CHAT, "np:news")
+        self.assertIn("<pre>", self.last()["text"])
+        self.assertLess(len(self.last()["text"]), 4096)
+        self.assertNotIn("Dhaka Post" if news_requests.source_trust("Dhaka Post") >= 3 else "\0", news_requests.prompt())
+
+    def test_form_without_usable_sources_is_refused(self):
+        self.assertIn("লিংক নেই", news_requests.problem_with("শিরোনাম: একটি বড় ঘটনা ঘটেছে ঢাকায় আজ"))
+        self.assertIn("সূত্র পায়নি", news_requests.problem_with("যাচাই করা যায়নি"))
+        self.assertIsNone(news_requests.problem_with(self.FORM))
+        self.assertEqual(news_requests.links_in("[a](https://x.com/1) https://y.com/2।"), ["https://x.com/1", "https://y.com/2"])
+        self.assertEqual(news_requests.photo_credit(self.FORM), "রিমি আক্তার")
+        self.assertEqual(news_requests.photo_credit("ছবি: নেই"), "")
+
+    def test_photo_sent_with_news_becomes_its_reel(self):
+        self.join("photo")
+        msg = {"message_id": 50, "chat": {"id": int(RIMI)}, "photo": [{"file_id": "F1"}], "caption": self.FORM, "media_group_id": "g"}
+        more = {"message_id": 51, "chat": {"id": int(RIMI)}, "photo": [{"file_id": "F2"}], "media_group_id": "g"}
+        tgc.handle_updates(self.db, [{"update_id": 1, "message": msg}], CHAT)
+        tgc.handle_updates(self.db, [{"update_id": 2, "message": more}], CHAT)       # the album came in two parts
+        req = news_requests.queued(self.db)[0]
+        self.assertEqual([m["file_id"] for m in req["media"]], ["F1", "F2"])
+        self.assertEqual(self.jobs, [])
+        self.story("a")
+        self.db.collection("daily_buzz").document("a").set({"fact_check": {"status": "passed"}}, merge=True)
+        news_requests.finish(self.db, req["id"], "published", story_id="a")
+        tgc.deliver_news_results(self.db)
+        clip = self.db.collection("telegram_clips").document(f"n{req['id']}").get().to_dict()
+        self.assertEqual((clip["file_ids"], clip["credit"], clip["story_id"]), (["F1", "F2"], "রিমি আক্তার", "a"))
+        self.assertEqual(len(self.jobs), 1)
+
     # the hourly run
     def run_news(self, check="passed", while_writing=lambda: None):
         def write(cluster, **_):

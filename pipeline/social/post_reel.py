@@ -890,6 +890,7 @@ def main():
     parser.add_argument("--base-url", default="http://localhost:4173")
     parser.add_argument("--story-id")
     parser.add_argument("--dry-run", action="store_true", help="render the video but do not post it")
+    parser.add_argument("--scenes", action="store_true", help="with --dry-run: practise the scene design on this story")
     parser.add_argument("--out", default="reel.mp4", help="where to keep the rendered video")
     parser.add_argument("--min-gap-minutes", type=int, default=0,
                         help="skip if the last post of this format went out less than this many minutes ago")
@@ -981,6 +982,13 @@ def main():
             "hashtags": build_hashtags(story),
             "story_published_at": story.get("published_at"),
         })
+        return
+
+    if args.scenes and args.dry_run:
+        from pipeline.social import scene_reel
+        with tempfile.TemporaryDirectory() as workdir:
+            seconds, record = scene_reel.render(db, story, args.base_url, workdir, args.out)
+        print(f"Practice Reel {args.out} ({seconds:.1f}s): {record}. Nothing was posted.")
         return
 
     with tempfile.TemporaryDirectory() as workdir:
@@ -1337,6 +1345,11 @@ def _clip_and_story(db, clip_id: str):
     return ref, clip, story
 
 
+def scene_design() -> bool:
+    """The scene design for Reels made on Telegram; REEL_DESIGN=classic brings back the earlier one."""
+    return os.getenv("REEL_DESIGN", "scenes") != "classic"
+
+
 def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
     from pipeline.social import telegram_clips as tgc
     ref, clip, story = _clip_and_story(db, clip_id)
@@ -1349,7 +1362,21 @@ def telegram_preview(db, clip_id: str, base_url: str, out_path: str):
             credit = clip.get("credit") or "সংগৃহীত"
             if credit == "সংগৃহীত":
                 credit = reel_language.word(story, "collected")
-            if clip.get("media_type") == "studio_photo":
+            if clip.get("media_type") in ("auto", "photo") and scene_design():
+                try:
+                    team = [open(tgc.download_file(f, os.path.join(workdir, f"team{n}.jpg")), "rb").read()
+                            for n, f in enumerate(clip.get("file_ids") or [])]
+                    scenes = os.path.join(workdir, "scenes")
+                    os.makedirs(scenes)
+                    from pipeline.social import scene_reel
+                    total, opening = scene_reel.render(db, story, base_url, scenes, out_path, team,
+                                                       credit)
+                except Exception as err:  # noqa: BLE001 - the earlier design still makes a Reel
+                    print(f"New design failed, using the earlier one: {err}")
+                    opening = {}
+            if opening:
+                pass
+            elif clip.get("media_type") == "studio_photo":
                 req = db.collection("studio_requests").document(clip["request_id"]).get().to_dict() or {}
                 audio, segments, total = build_voiceover(story, workdir, use_voice=clip.get("voice", True))
                 video = render_video(story, segments, total, base_url, workdir, image_urls=req.get("photos") or [],
