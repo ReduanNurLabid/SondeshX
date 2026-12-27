@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useMemo } from 'react';
 import { useApp } from '../context/AppContext';
 import { StoryCard } from './StoryCard';
 import { BreakingWiresTicker } from './BreakingWiresTicker';
@@ -19,8 +19,7 @@ const CATEGORIES = [
 ];
 
 export const TopStoriesFeed: React.FC = () => {
-  const { buzzStories, isLoading, refreshFeeds, language, t } = useApp();
-  const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const { buzzStories, isLoading, refreshFeeds, language, t, section: selectedCategory, setSection: setSelectedCategory } = useApp();
   const isBn = language === 'bn';
 
   const filteredStories = useMemo(() => {
@@ -53,7 +52,7 @@ export const TopStoriesFeed: React.FC = () => {
                   onClick={() => setSelectedCategory(cat)}
                   className={`flex-shrink-0 px-3.5 py-1.5 text-xs font-serif uppercase tracking-wider transition-all duration-200 cursor-pointer border ${
                     isSelected
-                      ? 'bg-primary text-background border-primary font-bold shadow-sm'
+                      ? 'bg-secondary text-background border-secondary font-bold shadow-sm'
                       : 'bg-surface text-on-surface-variant border-outline-variant hover:text-primary hover:border-primary'
                   }`}
                 >
@@ -98,7 +97,7 @@ export const TopStoriesFeed: React.FC = () => {
                   </p>
                   <button
                     onClick={() => refreshFeeds()}
-                    className="inline-flex items-center space-x-2 px-4 py-2 bg-primary text-background font-label-md text-label-md uppercase font-bold hover:bg-surface-container-highest hover:text-primary border border-primary transition-colors cursor-pointer"
+                    className="inline-flex items-center space-x-2 px-4 py-2 bg-secondary text-background font-label-md text-label-md uppercase font-bold hover:bg-surface-container-highest hover:text-primary border border-primary transition-colors cursor-pointer"
                   >
                     <RefreshCw className="w-3.5 h-3.5" />
                     <span>{isBn ? 'পুনরায় লোড করুন' : 'Refresh'}</span>

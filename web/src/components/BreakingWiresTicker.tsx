@@ -26,7 +26,7 @@ export const BreakingWiresTicker: React.FC = () => {
         <div className="px-3 sm:px-4 py-1.5 flex items-center text-body-sm">
         {/* TAJA KHOBOR / LATEST NEWS BADGE */}
         <div
-          className="bg-primary text-background px-2.5 py-0.5 font-label-sm text-label-sm uppercase font-bold tracking-wider mr-3 whitespace-nowrap flex items-center gap-1.5 shrink-0 shadow-sm z-10"
+          className="bg-secondary text-background px-2.5 py-0.5 font-label-sm text-label-sm uppercase font-bold tracking-wider mr-3 whitespace-nowrap flex items-center gap-1.5 shrink-0 shadow-sm z-10"
           aria-hidden="true"
         >
           <Zap className="w-3.5 h-3.5 fill-current text-secondary-container" />

@@ -2,6 +2,8 @@
 // into dist/:
 //   story/<id>/index.html  a page per story with its own title, description, share image,
 //                          NewsArticle structured data and the story text in the HTML
+//   index.html             the latest headlines and section links, readable without JavaScript
+//   section/<slug>/        a page per section
 //   sitemap.xml            every story page, for search engines
 //   news-sitemap.xml       stories from the last 48 hours, for Google News
 //   feed.xml               RSS feed of the latest stories
@@ -15,8 +17,24 @@ const SITE_NAME = 'সন্দেশ এক্সপ্রেস';
 const PROJECT = 'dorpon-a99a6';
 const MAX_STORIES = 600;   // stories with their own page and sitemap entry (about a week)
 const FEED_STORIES = 200;  // stories in the front-page feed, which every visitor downloads
+const MAX_ARCHIVE = 5000;  // older stories keep their page; they come from the archive file, not from Firestore
 const MAX_WIRES = 60;      // hourly wire items in the snapshot
 const NEWS_WINDOW_HOURS = 48;
+
+// Same slugs as SECTIONS in src/utils/seo.ts; the last part lists older category names.
+const SECTIONS = [
+  ['politics', 'শাসনব্যবস্থা ও রাজনীতি', ['governance_law', 'governance', 'law', 'politics']],
+  ['economy', 'অর্থনীতি ও বাণিজ্য', ['economy_business', 'macroeconomy_banking', 'economy', 'macroeconomy', 'trade_forex']],
+  ['world', 'আন্তর্জাতিক ও কূটনীতি', ['world_diplomacy', 'international_diplomacy', 'diplomacy', 'geopolitics', 'world']],
+  ['technology', 'প্রযুক্তি ও এআই', ['tech_innovation', 'tech_infrastructure', 'technology', 'ai']],
+  ['environment', 'পরিবেশ ও জলবায়ু', ['climate_environment', 'climate_delta', 'environment', 'climate']],
+  ['society', 'সমাজ ও শিক্ষা', ['society_education', 'education', 'society', 'health']],
+  ['sports', 'খেলাধুলা', ['sports_fitness', 'sports']],
+].map(([slug, name, keys]) => ({ slug, name, keys, url: `${SITE_URL}/section/${slug}/` }));
+const sectionOf = (s) => {
+  const c = String(s.primary_category || '').toLowerCase().replace(/ /g, '_');
+  return SECTIONS.find((x) => x.keys.includes(c)) || null;
+};
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dist = path.join(root, 'dist');
@@ -63,9 +81,41 @@ async function listAll(collectionId) {
   return (json.documents || []).map((d) => ({ id: d.name.split('/').pop(), ...fromFields(d.fields || {}) }));
 }
 
-async function fetchStories() {
-  return (await queryLatest('daily_buzz', MAX_STORIES))
+async function fetchStories(max) {
+  return (await queryLatest('daily_buzz', max))
     .filter((s) => s.is_active !== false && s.daily_buzz && (s.daily_buzz.title_bn || s.daily_buzz.title_en));
+}
+
+// ---------- archive ----------
+// SEO_ARCHIVE names a file kept between runs. Without it, only the latest MAX_STORIES have pages.
+// SEO_BOOTSTRAP=1 fills it once from Firestore (MAX_ARCHIVE reads of the 50,000 allowed a day).
+const KEEP = ['title_bn', 'title_en', 'lead_bn', 'lead_en', 'summary_bn', 'summary_en', 'bullets_bn', 'bullets_en', 'details_bn', 'details_en'];
+const slim = (s) => ({
+  id: s.id, published_at: s.published_at, primary_category: s.primary_category, tags: s.tags, image_url: s.image_url,
+  sources: (s.sources || []).filter(Boolean).map(({ name, url }) => ({ name, url })),
+  daily_buzz: Object.fromEntries(KEEP.filter((k) => s.daily_buzz?.[k]).map((k) => [k, s.daily_buzz[k]])),
+});
+const time = (s) => new Date(s.published_at).getTime() || 0;
+
+async function withArchive(latest) {
+  const file = process.env.SEO_ARCHIVE;
+  if (!file) return latest;
+  let old = null;
+  try {
+    old = JSON.parse(await readFile(file, 'utf8'));
+  } catch {
+    if (process.env.SEO_BOOTSTRAP !== '1') {
+      console.warn('[seo] no story archive; only the latest stories have pages this time');
+      return latest;
+    }
+  }
+  // Firestore is right about everything as new as its oldest story, removals included.
+  const oldest = Math.min(...latest.map(time));
+  const ids = new Set(latest.map((s) => s.id));
+  const all = latest.concat((old || []).filter((s) => !ids.has(s.id) && time(s) < oldest)).sort((a, b) => time(b) - time(a)).slice(0, MAX_ARCHIVE);
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, JSON.stringify(all.map(slim)));
+  return all;
 }
 
 // ---------- helpers ----------
@@ -111,16 +161,19 @@ function buildHead(s) {
     inLanguage: 'bn',
     mainEntityOfPage: url,
     url,
-    articleSection: s.primary_category || undefined,
+    articleSection: sectionOf(s)?.name,
     keywords: (s.tags || []).map((t) => String(t).replace(/^#/, '')).join(', ') || undefined,
     author: { '@type': 'Organization', name: SITE_NAME, url: `${SITE_URL}/` },
     publisher: {
       '@type': 'NewsMediaOrganization',
+      '@id': `${SITE_URL}/#organization`,
       name: SITE_NAME,
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon-512.png`, width: 512, height: 512 },
     },
     isBasedOn: f.sources.map((src) => src.url),
   };
+  const section = sectionOf(s);
+  const crumbs = breadcrumbs([[SITE_NAME, `${SITE_URL}/`], ...(section ? [[section.name, section.url]] : []), [trimTo(f.headline, 110), url]]);
   return `<title>${esc(title)}</title>
     <meta name="description" content="${esc(desc)}" />
     <link rel="canonical" href="${esc(url)}" />
@@ -131,35 +184,75 @@ function buildHead(s) {
     <meta property="og:image" content="${esc(f.image)}" />
     <meta property="og:image:alt" content="${esc(trimTo(f.headline, 110))}" />
     <meta property="article:published_time" content="${esc(f.published)}" />
-    <meta property="article:section" content="${esc(s.primary_category || '')}" />
+    <meta property="article:section" content="${esc(section?.name || '')}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${esc(trimTo(f.headline, 110))}" />
     <meta name="twitter:description" content="${esc(desc)}" />
     <meta name="twitter:image" content="${esc(f.image)}" />
-    <script type="application/ld+json">${toJsonLd(article)}</script>`;
+    <script type="application/ld+json">${toJsonLd(article)}</script>
+    <script type="application/ld+json">${toJsonLd(crumbs)}</script>`;
+}
+
+const breadcrumbs = (items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
+});
+
+// ---------- lists: front page and sections ----------
+const WRAP = "max-width:760px;margin:0 auto;padding:24px 16px;font-family:'Hind Siliguri',sans-serif;line-height:1.7";
+const sectionLinks = () => `<nav><p>${SECTIONS.map((x) => `<a href="/section/${x.slug}/">${x.name}</a>`).join(' · ')}</p></nav>`;
+const headlineList = (stories) =>
+  `<ul>${stories.map((s) => {
+    const f = storyFields(s);
+    return `<li><h2 style="font-size:1.1rem;margin:12px 0 2px"><a href="/story/${encodeURIComponent(s.id)}/">${esc(f.headline)}</a></h2><p style="margin:0">${esc(trimTo(f.lead, 200))}</p></li>`;
+  }).join('')}</ul>`;
+const listPage = (h1, stories) => `<main style="${WRAP}">
+      <p><a href="/"><img src="/brand/logo.svg" alt="${SITE_NAME}" width="230" height="80" /></a></p>
+      <h1>${esc(h1)}</h1>
+      ${sectionLinks()}
+      ${headlineList(stories)}
+      <p><a href="/about/">আমাদের সম্পর্কে</a> · <a href="/privacy/">গোপনীয়তা নীতি</a></p>
+      <p><a href="https://www.facebook.com/profile.php?id=61595710502691" rel="me noopener">ফেসবুক</a> · <a href="https://www.instagram.com/sondeshxpress/" rel="me noopener">ইনস্টাগ্রাম</a> · <a href="https://www.youtube.com/@SondeshExpress" rel="me noopener">ইউটিউব</a> · <a href="https://www.tiktok.com/@sondeshexpress" rel="me noopener">টিকটক</a></p>
+    </main>`;
+
+function sectionHead(x) {
+  const title = `${x.name}: সর্বশেষ খবর | ${SITE_NAME}`;
+  const desc = `${x.name} বিভাগের সর্বশেষ খবর এক মিনিটের সারাংশে, মূল প্রতিবেদনের লিংকসহ। প্রতি ঘণ্টায় হালনাগাদ।`;
+  const og = (k, v) => `<meta property="og:${k}" content="${esc(v)}" />`;
+  return `<title>${esc(title)}</title>
+    <meta name="description" content="${esc(desc)}" />
+    <link rel="canonical" href="${x.url}" />
+    ${og('type', 'website')}${og('url', x.url)}${og('title', title)}${og('description', desc)}${og('image', `${SITE_URL}/og-image.png`)}
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">${toJsonLd(breadcrumbs([[SITE_NAME, `${SITE_URL}/`], [x.name, x.url]]))}</script>`;
 }
 
 // Readable story text inside #root: search engines and link previews see it at once,
 // and React replaces it with the full app as soon as the script loads.
-function buildBody(s) {
+// `related` are older stories of the same section, so a page stays the same from one build to the next.
+function buildBody(s, related) {
   const f = storyFields(s);
   const bullets = f.bullets.map((b) => `<li>${esc(b)}</li>`).join('');
   const sources = f.sources
     .map((src) => `<li><a href="${esc(src.url)}" rel="noopener nofollow">${esc(src.name || src.url)}</a></li>`)
     .join('');
+  const section = sectionOf(s);
   return `<article style="max-width:720px;margin:0 auto;padding:24px 16px;font-family:'Hind Siliguri',sans-serif;line-height:1.7">
-      <p><a href="/">${SITE_NAME}</a></p>
+      <p><a href="/">${SITE_NAME}</a>${section ? ` › <a href="/section/${section.slug}/">${section.name}</a>` : ''}</p>
       <h1>${esc(f.headline)}</h1>
       <p><time datetime="${esc(f.published)}">${esc(new Date(f.published).toLocaleString('bn-BD', { timeZone: 'Asia/Dhaka' }))}</time></p>
       <p>${esc(f.lead)}</p>
       ${bullets ? `<ul>${bullets}</ul>` : ''}
       ${f.details ? `<p>${esc(f.details)}</p>` : ''}
       ${sources ? `<h2>সূত্র</h2><ul>${sources}</ul>` : ''}
+      ${related.length ? `<h2>আরও খবর</h2><ul>${related.map((r) => `<li><a href="/story/${encodeURIComponent(r.id)}/">${esc(storyFields(r).headline)}</a></li>`).join('')}</ul>` : ''}
     </article>`;
 }
 
 function sitemap(stories) {
   const urls = [`<url><loc>${SITE_URL}/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>`]
+    .concat(SECTIONS.map((x) => `<url><loc>${x.url}</loc><changefreq>hourly</changefreq></url>`), `<url><loc>${SITE_URL}/about/</loc></url>`)
     .concat(stories.map((s) => `<url><loc>${esc(storyUrl(s.id))}</loc><lastmod>${storyFields(s).published}</lastmod></url>`));
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 }
@@ -191,7 +284,8 @@ if (!headRe.test(template)) throw new Error('dist/index.html is missing the SEO-
 // and break the links in Facebook posts. A failed build leaves the live site as it is.
 let stories = [];
 try {
-  stories = await fetchStories();
+  const fill = process.env.SEO_ARCHIVE && process.env.SEO_BOOTSTRAP === '1';
+  stories = await fetchStories(fill ? MAX_ARCHIVE : MAX_STORIES);
 } catch (err) {
   console.error(`[seo] ${err.message}`);
 }
@@ -215,17 +309,32 @@ await writeFile(path.join(dist, 'data', 'site-feed.json'), JSON.stringify({
   current_affairs: [...affairs, ...bcs],
 }));
 
-for (const s of stories) {
+const pages = await withArchive(stories);
+const inSection = new Map(SECTIONS.map((x) => [x.slug, pages.filter((s) => sectionOf(s) === x)]));
+const place = new Map([...inSection.values()].flatMap((list) => list.map((s, i) => [s.id, list.slice(i + 1, i + 5)])));
+
+for (const s of pages) {
   const html = template
-    .replace(headRe, buildHead(s))
+    .replace(headRe, () => buildHead(s))
     .replace('<html lang="bn">', '<html lang="bn">')
-    .replace('<div id="root"></div>', `<div id="root">${buildBody(s)}</div>`);
+    .replace('<div id="root"></div>', () => `<div id="root">${buildBody(s, place.get(s.id) || [])}</div>`);
   const dir = path.join(dist, 'story', s.id);
   await mkdir(dir, { recursive: true });
   await writeFile(path.join(dir, 'index.html'), html);
 }
 
-await writeFile(path.join(dist, 'sitemap.xml'), sitemap(stories));
+for (const x of SECTIONS) {
+  const dir = path.join(dist, 'section', x.slug);
+  await mkdir(dir, { recursive: true });
+  await writeFile(path.join(dir, 'index.html'), template
+    .replace(headRe, () => sectionHead(x))
+    .replace('<div id="root"></div>', () => `<div id="root">${listPage(`${x.name}: সর্বশেষ খবর`, inSection.get(x.slug).slice(0, 40))}</div>`));
+}
+// Last: the pages above are made from the empty template.
+await writeFile(path.join(dist, 'index.html'), template
+  .replace('<div id="root"></div>', () => `<div id="root">${listPage('এক মিনিটে বাংলাদেশ ও বিশ্বের খবর', stories.slice(0, 40))}</div>`));
+
+await writeFile(path.join(dist, 'sitemap.xml'), sitemap(pages));
 await writeFile(path.join(dist, 'news-sitemap.xml'), newsSitemap(stories));
 await writeFile(path.join(dist, 'feed.xml'), rss(stories));
-console.log(`[seo] wrote ${stories.length} story pages, sitemap.xml, news-sitemap.xml, feed.xml, data/site-feed.json (${wires.length} wires, ${affairs.length + bcs.length} dossier docs)`);
+console.log(`[seo] wrote ${pages.length} story pages, ${SECTIONS.length} section pages, sitemap.xml, news-sitemap.xml, feed.xml, data/site-feed.json (${wires.length} wires, ${affairs.length + bcs.length} dossier docs)`);

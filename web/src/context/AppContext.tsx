@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, useRef } from 'react';
 import { CapsuleStory, Language, TabType } from '../types';
-import { applyPageMeta, storyIdFromPath, storyPath } from '../utils/seo';
+import { applyPageMeta, sectionFromPath, sectionPath, storyIdFromPath, storyPath } from '../utils/seo';
 import { fetchDailyBuzzFeed, fetchCurrentAffairsFeed, fetchHourlyWiresFeed, fetchStoryById } from '../services/api';
 import { translations } from '../utils/bilingual';
 import { synthesizeAudioStory, prepareSpeechText } from '../services/ttsService';
@@ -17,6 +17,8 @@ interface AppContextType {
   setFocusMode: (val: boolean) => void;
   activeTab: TabType;
   setActiveTab: (tab: TabType) => void;
+  section: string; // front-page section, 'all' or a key of SECTIONS
+  setSection: (section: string) => void;
   selectedCurrentAffairId: string | null;
   setSelectedCurrentAffairId: (id: string | null) => void;
   savedStoryIds: string[];
@@ -96,6 +98,17 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
   };
 
+  // Each section has its own address, /section/<slug>/, so it can be shared and indexed.
+  const [section, setSectionState] = useState<string>(() =>
+    typeof window === 'undefined' ? 'all' : sectionFromPath(window.location.pathname),
+  );
+  const setSection = (next: string) => {
+    setSectionState(next);
+    if (typeof window !== 'undefined' && !storyIdFromPath(window.location.pathname)) {
+      window.history.pushState({ section: next }, '', sectionPath(next));
+    }
+  };
+
   const setActiveTab = (tab: TabType) => {
     setActiveTabState(tab);
     if (typeof window !== 'undefined') {
@@ -118,6 +131,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           url.searchParams.delete('story');
         }
       }
+      if (!storyIdFromPath(url.pathname)) url.pathname = tab === 'top_stories' ? sectionPath(section) : '/';
       window.history.replaceState({ tab }, '', url.toString());
     }
   };
@@ -444,15 +458,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     if (typeof window !== 'undefined') {
       const url = new URL(window.location.href);
       url.searchParams.delete('story');
-      if (storyIdFromPath(url.pathname)) url.pathname = '/';
+      if (storyIdFromPath(url.pathname)) url.pathname = activeTab === 'top_stories' ? sectionPath(section) : '/';
       window.history.pushState({}, '', url.toString());
     }
   };
 
   // Title, description and share tags follow the open story (or the front page).
   useEffect(() => {
-    applyPageMeta(activeStory, language);
-  }, [activeStory, language]);
+    applyPageMeta(activeStory, language, activeTab === 'top_stories' ? section : 'all');
+  }, [activeStory, language, activeTab, section]);
 
   const t = (key: keyof typeof translations['en']): string => {
     return translations[language][key] || translations['en'][key] || key;
@@ -493,6 +507,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     if (typeof window === 'undefined' || allStories.length === 0) return;
 
     const syncFromUrl = () => {
+      if (!storyIdFromPath(window.location.pathname)) setSectionState(sectionFromPath(window.location.pathname));
       const urlParams = new URLSearchParams(window.location.search);
       // /story/<id>/ is the canonical story address; ?story=<id> links from before still work.
       const storyParam = storyIdFromPath(window.location.pathname) || urlParams.get('story');
@@ -746,6 +761,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         setFocusMode,
         activeTab,
         setActiveTab,
+        section,
+        setSection,
         selectedCurrentAffairId,
         setSelectedCurrentAffairId,
         savedStoryIds,
