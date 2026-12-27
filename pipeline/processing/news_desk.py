@@ -29,7 +29,9 @@ from pipeline.processing.deduplicator import (
     calculate_bcs_relevance,
     categorize_article,
     extract_canonical_entities,
+    similar_headlines,
 )
+from pipeline.processing.event_check import check_events
 from pipeline.processing.llm import generate_json
 from pipeline.config import source_trust
 from pipeline.processing.scoring import compute_time_decayed_score
@@ -136,46 +138,39 @@ Return JSON only:
 Each article number may appear in at most one event."""
 
 
-def _tokens(text: str) -> set:
-    import re
-    return {w for w in re.findall(r"[\w\u0980-\u09FF]{3,}", (text or "").lower())}
-
-
-def _stems(text: str) -> set:
-    """Words cut to their first 4 characters, so Bengali inflections of one word
-    (ব্যবহার / ব্যবহারে, প্রণয়ন / প্রণয়নের) count as the same word."""
-    return {w[:4] for w in _tokens(text)}
-
-
-def _similar_headlines(a: str, b: str) -> bool:
-    """Same-event check on two headlines in one language. Needs at least 4 stems on
-    both sides; matches on Jaccard >= 0.6, or when one headline is mostly contained in
-    the other (>= 0.75 of the shorter, with at least 5 shared stems)."""
-    ta, tb = _stems(a), _stems(b)
-    if len(ta) < 4 or len(tb) < 4:
-        return False
-    shared = len(ta & tb)
-    return shared / len(ta | tb) >= 0.6 or (shared >= 5 and shared / min(len(ta), len(tb)) >= 0.75)
-
-
-def _known_story(members: List[RawArticle], published: List[dict]) -> Optional[dict]:
+def _known_story(members: List[RawArticle], published: List[dict], lead_only: bool = False) -> Optional[dict]:
     """Hard duplicate check the desk cannot miss: an article already cited by a published
     story (front pages without timestamps are scraped again every hour), or a headline
-    nearly identical to a published headline or source headline."""
+    nearly identical to a published headline or source headline.
+
+    lead_only looks at the story's first source alone, the report it was written from.
+    Later sources may have been added by mistake, so they are evidence, not proof."""
     urls = {a.url for a in members}
     titles = [a.title for a in members]
     for story in published:
-        sources = story.get("sources") or []
-        if urls & {s.get("url") for s in sources if isinstance(s, dict)}:
+        sources = [s for s in story.get("sources") or [] if isinstance(s, dict)]
+        if lead_only:
+            sources = sources[:1]
+        if urls & {s.get("url") for s in sources}:
             return story
         buzz = story.get("daily_buzz") or {}
-        known = [buzz.get("title_en"), buzz.get("title_bn")] + [
-            s.get("title") for s in sources if isinstance(s, dict)]
+        known = [buzz.get("title_en"), buzz.get("title_bn")] + [s.get("title") for s in sources]
         for t in titles:
             for k in known:
-                if _similar_headlines(t or "", k or ""):
+                if similar_headlines(t or "", k or ""):
                     return story
     return None
+
+
+def _candidate_stories(raw_match, members: List[RawArticle], published: List[dict]) -> List[dict]:
+    """Published stories that may already cover the event: the desk's pick, then each member's own match."""
+    found = []
+    if isinstance(raw_match, int) and not isinstance(raw_match, bool) and 1 <= raw_match <= len(published):
+        found.append(published[raw_match - 1])
+    for story in (_known_story([a], published) for a in members):
+        if story is not None and not any(story is f for f in found):
+            found.append(story)
+    return found
 
 
 def _as_int_list(value) -> List[int]:
@@ -212,7 +207,8 @@ def build_desk_events(
     """
     Returns ranked events, most important first, or None when the desk call
     fails so the caller can fall back to keyword clustering.
-    Each event carries `desk` (the editor's judgement) and `published_match`.
+    Each event carries `desk` (the editor's judgement), `published_match`, and
+    `match_confirmed`: whether that match is sure enough to add sources to the story.
     """
     articles = candidates[:DESK_MAX_ARTICLES]
     published = published[:PUBLISHED_CONTEXT]
@@ -229,7 +225,7 @@ def build_desk_events(
         print("⚠️ AI news desk returned no usable events.")
         return None
 
-    events: List[ClusteredEvent] = []
+    picked = []  # (raw event, importance, members, candidate published stories)
     used: set = set()
     dropped = {"no valid article numbers": 0, "below importance threshold": 0,
                "only low-trust sources": 0, "single tier-2 source, minor": 0}
@@ -255,6 +251,16 @@ def build_desk_events(
             continue
 
         members = _order_articles([articles[n - 1] for n in ids])
+        picked.append((raw, importance, members, _candidate_stories(raw.get("published"), members, published)))
+
+    # The desk's numbers are often wrong, so nothing below uses a group before this check.
+    checked_events = check_events([(members, stories) for _, _, members, stories in picked])
+
+    events: List[ClusteredEvent] = []
+    removed = 0
+    for (raw, importance, grouped, stories), checked in zip(picked, checked_events):
+        members = checked.members
+        removed += len(grouped) - len(members)
 
         # Trust rules: a story needs at least one acceptable outlet behind it, and a
         # story carried by a single tier-2 outlet only must be important enough.
@@ -301,13 +307,19 @@ def build_desk_events(
         event.desk = {"importance": importance, "bd_outlets": bd_outlets, "outlets": outlets,
                       "trending": trending_hit, "appeal": appeal}
 
-        match = raw.get("published")
-        event.published_match = (
-            published[match - 1] if isinstance(match, int) and 1 <= match <= len(published) else None
-        ) or _known_story(members, published)
+        certain = _known_story(members, published, lead_only=True)
+        if checked.checked:
+            event.published_match = checked.published or certain
+            event.match_confirmed = event.published_match is not None
+        else:
+            # Unchecked: still hold back a likely repeat, but only a sure match may gain sources.
+            event.published_match = certain or (stories[0] if stories else None)
+            event.match_confirmed = certain is not None
         events.append(event)
 
     print(f"   Desk returned {len(raw_events)} events; kept {len(events)}, dropped {dropped}.")
+    if removed:
+        print(f"   Event check removed {removed} reports of other events.")
     if not events:
         print(f"⚠️ AI news desk kept no events. First raw event: {str(raw_events[0])[:300]}")
         return None

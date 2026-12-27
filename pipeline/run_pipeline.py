@@ -14,7 +14,7 @@ from pipeline.collectors.rss_fetcher import fetch_rss_candidates
 from pipeline.source_health import record_fetch_health
 from pipeline.collectors.article_scraper import scrape_article_body, scrape_article_details
 from pipeline.collectors.unsplash_service import fetch_story_image
-from pipeline.processing.deduplicator import cluster_and_tag_articles, extract_canonical_entities
+from pipeline.processing.deduplicator import cluster_and_tag_articles, extract_canonical_entities, headline_tokens, similar_headlines
 from pipeline.processing.selector import select_stories_for_audiences
 from pipeline.processing.news_desk import build_desk_events
 from pipeline.processing.fact_check import fact_check_stories
@@ -65,11 +65,11 @@ def run_hourly_buzz(limit: int = 8):
     # Bangladesh right now get another chance, so an important story that fell through an
     # earlier run is not lost. Already-published ones are caught by the duplicate checks.
     try:
-        from pipeline.processing.news_desk import fetch_trending_titles, _tokens
-        trending = [_tokens(t.rsplit(" - ", 1)[0]) for t in fetch_trending_titles(40)]
+        from pipeline.processing.news_desk import fetch_trending_titles
+        trending = [headline_tokens(t.rsplit(" - ", 1)[0]) for t in fetch_trending_titles(40)]
         seen = {a.url for a in candidates}
         older = [a for a in fetch_rss_candidates(max_age_hours=12.0) if a.url not in seen]
-        swept = [a for a in older if any(len(_tokens(a.title) & t) >= 3 for t in trending)]
+        swept = [a for a in older if any(len(headline_tokens(a.title) & t) >= 3 for t in trending)]
         if swept:
             print(f"   Coverage sweep: {len(swept)} older articles match current mainstream headlines")
             candidates = candidates + swept[:30]
@@ -185,12 +185,19 @@ def run_hourly_buzz(limit: int = 8):
         from_desk = hasattr(cluster, "desk")
         if from_desk:
             matched_hist = cluster.published_match
+            match_confirmed = cluster.match_confirmed
         else:
             matched_hist = find_matching_historical_story(cluster, historical_stories)
+            hist_buzz = (matched_hist or {}).get("daily_buzz") or {}
+            match_confirmed = any(similar_headlines(cluster.primary_title, hist_buzz.get(k) or "")
+                                  for k in ("title_en", "title_bn"))
         if matched_hist:
             hist_id = matched_hist.get("story_id")
             new_sources = build_clean_sources(cluster.articles)
             print(f"   🔄 Story already covered: '{cluster.primary_title[:50]}'")
+            if not match_confirmed:
+                print(f"      Match with [{hist_id}] is not certain; its sources stay as they are.")
+                return False
             print(f"      Enriching existing story [{hist_id}] with new sources: {[s.get('name') for s in new_sources]}")
             enrich_story_in_firestore(hist_id, new_sources)
             return False
