@@ -34,6 +34,7 @@ export interface AutoReelInput {
   headline: string; // the hook: short, shown from the first frame
   points: string[];
   sourceLine: string; // e.g. "সূত্র: প্রথম আলো, বাংলা ট্রিবিউন"
+  language?: 'bn' | 'en'; // words the engine draws itself; Bangla when left out
   category: string;
   dateLine: string; // e.g. "১৫ নভেম্বর ২০২৬"
   kicker?: string; // optional 1-2 word label above the hook, e.g. "নতুন তারিখ"
@@ -45,6 +46,8 @@ export interface AutoReelInput {
   segments: ReelSegment[];
   duration: number;
 }
+
+const brandName = (input: AutoReelInput) => (input.language === 'en' ? 'Sondesh Express' : 'সন্দেশ এক্সপ্রেস');
 
 const W = 1080;
 const H = 1920;
@@ -391,11 +394,11 @@ function drawCorners(ctx: CanvasRenderingContext2D, input: AutoReelInput) {
   ctx.textBaseline = 'middle';
   ctx.fillStyle = C.paper;
   ctx.font = `700 30px ${FONT}`;
-  ctx.fillText('সন্দেশ এক্সপ্রেস', x, 113);
+  ctx.fillText(brandName(input), x, 113);
 
   const right = W - 48;
   ctx.font = `500 26px ${FONT}`;
-  const tags = [input.sourceLine.replace(/^সূত্র:\s*/, '').split(',')[0]?.trim(), input.dateLine].filter(Boolean) as string[];
+  const tags = [input.sourceLine.replace(/^(সূত্র|Source):\s*/, '').split(',')[0]?.trim(), input.dateLine].filter(Boolean) as string[];
   tags.forEach((label, i) => {
     const w = ctx.measureText(label).width + 20;
     const y = 86 + i * 46;
@@ -423,9 +426,9 @@ function drawOutro(ctx: CanvasRenderingContext2D, input: AutoReelInput, t: numbe
   ctx.textAlign = 'center';
   ctx.fillStyle = C.paper;
   ctx.font = `700 60px ${FONT}`;
-  ctx.fillText('সন্দেশ এক্সপ্রেস', cx, 900);
+  ctx.fillText(brandName(input), cx, 900);
   ctx.font = `600 40px ${FONT}`;
-  const cta = 'পুরো খবর কমেন্টের লিংকে';
+  const cta = input.language === 'en' ? 'Full story: link in the comments' : 'পুরো খবর কমেন্টের লিংকে';
   const w = ctx.measureText(cta).width + 48;
   ctx.fillStyle = C.red;
   ctx.fillRect(cx - w / 2, 950, w, 72);

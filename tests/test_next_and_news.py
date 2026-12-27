@@ -227,6 +227,55 @@ class Desk(test_team.Team):
             self.assertIsNone(news_requests.outlet_for(bad), bad)
         self.assertEqual(news_requests.outlet_for("https://bangla.thedailystar.net/news/x-1")[0], "The Daily Star")
 
+    # the language
+    def english(self, sid="a"):
+        self.story(sid)
+        self.db.collection("daily_buzz").document(sid).set({"daily_buzz": {
+            "title_en": "Traffic to 21 districts halted", "lead_en": "Lead.", "bullets_en": ["One.", "Two.", "Three."]},
+            "sources": [{"name": "প্রথম আলো"}], "tags": ["Padma Bridge", "সেতু"]}, merge=True)
+
+    def lang_of(self):
+        return [d.to_dict().get("lang") for d in self.db.collection("telegram_clips").stream()]
+
+    def test_make_a_reel_asks_the_language(self):
+        self.english()
+        self.press(CHAT, "m:a")
+        self.assertEqual((self.jobs, self.buttons(self.last())), ([], ["m:a:bn", "m:a:en"]))
+        self.press(CHAT, "m:a:en")
+        self.assertEqual((len(self.jobs), self.lang_of()), (1, ["en"]))
+
+    def test_sent_photos_ask_the_language_and_default_to_bangla(self):
+        self.join("photo")
+        self.english()
+        self.press(RIMI, "w:a")
+        self.write(RIMI, photo=True)
+        cid = f"{RIMI}-9"
+        self.assertEqual((self.jobs, self.status(cid)), ([], "need_lang"))
+        self.assertTrue(tgc.clip_in_progress(self.db, "a"))      # no automatic Reel meanwhile
+        tgc.start_unanswered(self.db)
+        self.assertEqual(self.jobs, [])
+        self.press(RIMI, f"l:{cid}:en")                          # a helper may choose
+        self.press(RIMI, f"l:{cid}:bn")                          # too late to change
+        self.assertEqual((len(self.jobs), self.lang_of()), (1, ["en"]))
+        self.db.collection("telegram_clips").document(cid).set({"status": "need_lang", "asked_at": ago(11)}, merge=True)
+        tgc.start_unanswered(self.db)
+        tgc.start_unanswered(self.db)
+        self.assertEqual((len(self.jobs), self.lang_of(), self.status(cid)), (2, ["bn"], "rendering"))
+
+    def test_english_reel_has_no_bangla_and_bangla_is_unchanged(self):
+        self.english()
+        self.clip()
+        ref = self.db.collection("telegram_clips").document("c1")
+        for lang, english in (("en", True), ("bn", False)):
+            ref.set({"lang": lang}, merge=True)
+            _, _, story = post_reel._clip_and_story(self.db, "c1")
+            shown = [post_reel.reel_headline(story), *post_reel.reel_points(story), post_reel.build_caption(story),
+                     post_reel.instagram_caption(story), post_reel.date_line(story)]
+            for text in shown:
+                self.assertEqual(not any("\u0980" <= c <= "\u09ff" for c in text), english, text)
+        self.assertIn("পুরো খবরের লিংক কমেন্টে", shown[-3])
+        self.assertIn("লিংক প্রোফাইলে", shown[-2])
+
     # what to collect
     def brief(self, reply):
         with mock.patch("pipeline.processing.llm.generate_json", return_value=reply) as ai:

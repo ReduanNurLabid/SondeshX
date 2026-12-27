@@ -23,7 +23,7 @@ from typing import Optional
 import requests
 
 from pipeline import news_requests
-from pipeline.social import photo_brief, reel_slot, team
+from pipeline.social import photo_brief, reel_language, reel_slot, team
 from pipeline.storage.firebase_service import get_firestore_client
 
 API = "https://api.telegram.org"
@@ -438,9 +438,13 @@ def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Opti
             set_pending(db, chat_id, None)
     if story_id and story_title(db, story_id):
         note = others_note(db, chat_id, story_id)
-        clip.update(story_id=story_id, status="rendering")
+        ask = english_ready(db, story_id)
+        clip.update(story_id=story_id, status="need_lang" if ask else "rendering", asked_at=_now())
         db.collection(COLLECTION).document(clip_id).set(clip)
         reel_slot.cancel(db, story_id)     # the editor's Reel replaces the automatic one
+        if ask:
+            ask_language(db, chat_id, clip_id, f"পেয়েছি ({noun})। খবর: {story_title(db, story_id)}{note}")
+            return
         start_render(db, clip_id)
         send(chat_id, f"পেয়েছি ({noun})। খবর: {story_title(db, story_id)}\nরিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।{note}")
         return
@@ -477,7 +481,7 @@ def handle_callback(db, cb: dict, allowed: str):
         send(chat_id, "আপনি ছবি দিতে পারবেন, তবে রিল বানানো, পোস্ট বা বন্ধ করা অ্যাডমিনের কাজ।")
         return
     if parts[0] in ("m", "w") and len(parts) > 1:
-        return handle_candidate(db, chat_id, parts[0], parts[1])
+        return handle_candidate(db, chat_id, parts[0], parts[1], parts[2] if len(parts) > 2 else "")
     if parts[0] == "n" and len(parts) > 1:
         return handle_reject(db, chat_id, cb["message"]["message_id"], parts[1])
     if parts[0] == "p" and len(parts) > 1:
@@ -516,12 +520,20 @@ def handle_callback(db, cb: dict, allowed: str):
         cancel_clip(db, chat_id, who, clip)
     elif kind == "s" and clip.get("status") == "need_story":
         story_id = clip["choices"][int(parts[2])]
-        if not move_clip(db, clip["clip_id"], "rendering", ("need_story",), story_id=story_id):
+        ask = english_ready(db, story_id)
+        if not move_clip(db, clip["clip_id"], "need_lang" if ask else "rendering", ("need_story",), story_id=story_id, asked_at=_now()):
             return
         clear_rejection(db, story_id)
         reel_slot.cancel(db, story_id)
+        if ask:
+            ask_language(db, chat_id, clip["clip_id"], f"খবর: {story_title(db, story_id)}")
+            return
         start_render(db, clip["clip_id"])
         send(chat_id, f"খবর: {story_title(db, story_id)}\nরিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।")
+    elif kind == "l" and clip.get("status") == "need_lang" and parts[-1] in reel_language.LANGUAGES:
+        if move_clip(db, clip["clip_id"], "rendering", ("need_lang",), lang=parts[-1]):
+            start_render(db, clip["clip_id"])
+            send(chat_id, f"{reel_language.LANGUAGES[parts[-1]]} রিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।")
     elif kind == "a" and clip.get("status") in ("preview_sent", "approved_slot") and already_posted(db, clip["story_id"]):
         send(chat_id, "এই খবরের রিল আগেই পোস্ট হয়েছে, তাই আবার পোস্ট হবে না।")
     elif kind == "a" and clip.get("status") in ("preview_sent", "approved_slot") and any(
@@ -549,10 +561,10 @@ def handle_callback(db, cb: dict, allowed: str):
 
 
 # ---------------------------------------------------------------- stopping and changing Reels
-CLIP_STATE = {"need_story": "খবর বাছার অপেক্ষায়", "rendering": "তৈরি হচ্ছে", "preview_sent": "আপনার অনুমোদনের অপেক্ষায়",
+CLIP_STATE = {"need_story": "খবর বাছার অপেক্ষায়", "need_lang": "ভাষা বাছার অপেক্ষায়", "rendering": "তৈরি হচ্ছে", "preview_sent": "আপনার অনুমোদনের অপেক্ষায়",
               "approved_now": "এখনই পোস্ট হচ্ছে", "approved_slot": "পরের স্লটে যাবে", "posting": "এখনই পোস্ট হচ্ছে",
               "posted": "পোস্ট হয়ে গেছে", "cancelled": "আগেই বাতিল হয়েছে", "failed": "তৈরি বা পোস্ট করা যায়নি"}
-CAN_CANCEL = ("need_story", "rendering", "preview_sent", "approved_now", "approved_slot")
+CAN_CANCEL = ("need_story", "need_lang", "rendering", "preview_sent", "approved_now", "approved_slot")
 SLOT_HOURS = (9, 11, 13, 17, 19, 20, 21, 22)      # Bangladesh time, as in pipeline_cron.yml
 
 
@@ -562,6 +574,32 @@ def move_clip(db, clip_id: str, to: str, came_from: tuple, **fields) -> bool:
     return reel_slot._change(db, lambda c: {"status": to, "updated_at": _now(), **fields}
                              if c.get("status") in came_from else None,
                              db.collection(COLLECTION).document(clip_id)) is not None
+
+
+LANGUAGE_WAIT_MIN = 10     # nobody chose a language by then: the Reel is made in Bangla
+
+
+def english_ready(db, story_id: str) -> bool:
+    return reel_language.has_english(db.collection("daily_buzz").document(story_id).get().to_dict() or {})
+
+
+def ask_language(db, chat_id, clip_id: str, about: str):
+    wait = str(LANGUAGE_WAIT_MIN).translate(BN_NUM)
+    send(chat_id, f"{about}\n\nরিল কোন ভাষায় হবে? {wait} মিনিটের মধ্যে না বাছলে বাংলায় হবে।",
+         [[{"text": f"{'🇧🇩' if k == 'bn' else '🇬🇧'} {name}", "callback_data": f"l:{clip_id}:{k}"}
+           for k, name in reel_language.LANGUAGES.items()],
+          [{"text": "✖ বাতিল", "callback_data": f"x:{clip_id}"}]])
+
+
+def start_unanswered(db):
+    """Someone sent media but chose no language: make the Reel in Bangla instead of losing it."""
+    for d in db.collection(COLLECTION).where("status", "==", "need_lang").stream():
+        clip = d.to_dict() or {}
+        if (clip.get("asked_at") or "") > _hours_ago(LANGUAGE_WAIT_MIN / 60):
+            continue
+        if move_clip(db, clip["clip_id"], "rendering", ("need_lang",), lang="bn"):
+            start_render(db, clip["clip_id"])
+            tell(clip["chat_id"], "ভাষা বাছা হয়নি, তাই রিলটি বাংলায় তৈরি হচ্ছে।")
 
 
 def start_render(db, clip_id: str):
@@ -638,7 +676,7 @@ def show_next(db, chat_id, who: str):
     elif rec.get("status") == "posting":
         shown += 1
         send(chat_id, f"📤 এখন পোস্ট হচ্ছে: {rec.get('title', '')}")
-    clips = [d.to_dict() or {} for s in ("approved_now", "posting", "approved_slot", "preview_sent", "rendering", "need_story")
+    clips = [d.to_dict() or {} for s in ("approved_now", "posting", "approved_slot", "preview_sent", "rendering", "need_lang", "need_story")
              for d in db.collection(COLLECTION).where("status", "==", s).stream()]
     since, first_slot = _hours_ago(12), next_slot_clip(db)
     for clip in [c for c in clips if (c.get("updated_at") or c.get("created_at") or "") > since
@@ -839,7 +877,7 @@ def send_digest(db, chat_id, can_publish: bool = True) -> bool:
     return True
 
 
-def handle_candidate(db, chat_id, kind: str, story_id: str):
+def handle_candidate(db, chat_id, kind: str, story_id: str, lang: str = ""):
     title = story_title(db, story_id)
     if not title:
         send(chat_id, "খবরটি পাওয়া যায়নি।")
@@ -863,10 +901,17 @@ def handle_candidate(db, chat_id, kind: str, story_id: str):
            and (c.get("created_at") or "") > _hours_ago(0.5) for c in story_clips(db, story_id)):
         send(chat_id, "এই রিলটি আগে থেকেই তৈরি হচ্ছে, কয়েক মিনিট অপেক্ষা করুন।")   # tapped twice
         return
+    if lang not in reel_language.LANGUAGES:
+        if english_ready(db, story_id):
+            send(chat_id, f"রিল কোন ভাষায় হবে?\nখবর: {title}{note}",
+                 [[{"text": "🇧🇩 বাংলা", "callback_data": f"m:{story_id}:bn"},
+                   {"text": "🇬🇧 English", "callback_data": f"m:{story_id}:en"}]])
+            return
+        lang = "bn"
     clip_id = "a" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S%f")
     db.collection(COLLECTION).document(clip_id).set({
         "clip_id": clip_id, "chat_id": chat_id, "media_type": "auto", "story_id": story_id,
-        "credit": "", "status": "rendering", "created_at": _now()})
+        "lang": lang, "credit": "", "status": "rendering", "created_at": _now()})
     reel_slot.cancel(db, story_id)
     start_render(db, clip_id)
     send(chat_id, f"রিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।\nখবর: {title}{note}")
@@ -1114,6 +1159,10 @@ def poll():
                 awake_until = time.time() + AWAKE_SECONDS
         except Exception as err:  # noqa: BLE001
             print(f"News results failed: {err}")
+        try:
+            start_unanswered(db)
+        except Exception as err:  # noqa: BLE001
+            print(f"Starting Reels without a language failed: {err}")
         try:
             show_menus(db)
         except Exception as err:  # noqa: BLE001

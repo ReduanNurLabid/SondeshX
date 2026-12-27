@@ -10,6 +10,7 @@ export interface ReelRequest {
   headline: string;
   points: string[];
   sourceLine: string;
+  language?: 'bn' | 'en';
   category: string;
   dateLine: string;
   kicker?: string;
@@ -33,7 +34,7 @@ function loadLogo(): Promise<HTMLImageElement | null> {
 async function loadAssets(req: ReelRequest) {
   // Fonts load lazily, so request the weights the reel uses before drawing.
   await Promise.all(
-    ['500', '600', '700'].map((w) => document.fonts.load(`${w} 48px "Hind Siliguri"`, 'বাংলা খবর')),
+    ['500', '600', '700'].map((w) => document.fonts.load(`${w} 48px "Hind Siliguri"`, 'বাংলা খবর News')),
   ).catch(() => undefined);
   const load = (url: string) =>
     loadSafeCanvasImage(url).then((r) => (r.status === 'preview_only' ? null : r.image)).catch(() => null);
