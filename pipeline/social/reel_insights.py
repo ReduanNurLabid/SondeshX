@@ -2,10 +2,12 @@
 Reads performance numbers for recent Reels from Facebook and stores them on each
 social_posts document, so the dashboard can show which Reels worked.
 
-    python -m pipeline.social.reel_insights
+    python -m pipeline.social.reel_insights              the last week's posts
+    python -m pipeline.social.reel_insights --hours 48   only newer ones, then the winner alerts
 
 Needs FB_PAGE_TOKEN with read_insights (and pages_read_engagement).
 """
+import argparse
 import os
 import sys
 from datetime import datetime, timedelta, timezone
@@ -89,7 +91,10 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     token = os.environ["FB_PAGE_TOKEN"]
     db = get_firestore_client()
-    since = (datetime.now(timezone.utc) - timedelta(days=DAYS_TRACKED)).isoformat()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--hours", type=float, default=24 * DAYS_TRACKED)
+    hours = parser.parse_args().hours
+    since = (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
     docs = db.collection("social_posts").where(filter=firestore.FieldFilter("posted_at", ">=", since)).stream()
     updated = 0
     for doc in docs:
@@ -120,6 +125,8 @@ def main():
         if stats.get("errors"):
             print(f"   missing: {stats['errors']}")
     print(f"Updated insights for {updated} Reels.")
+    from pipeline.social import winners
+    print(f"Winner alerts sent: {winners.run(db)}")
 
 
 if __name__ == "__main__":

@@ -1010,6 +1010,9 @@ def start_due_reel(db) -> bool:
         return False
     if not reel_slot.is_ready(rec, now):
         return False
+    from pipeline import breaking
+    if not rec.get("now") and breaking.reel_on_its_way(db, now):
+        return False                           # the big story goes first; this one follows after the usual gap
     sid = rec["story_id"]
     if clip_in_progress(db, sid):
         reel_slot.cancel(db, sid)
