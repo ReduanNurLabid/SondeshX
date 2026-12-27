@@ -52,7 +52,7 @@ on:
         type: boolean
         default: false
       share_test:
-        description: 'With dry_run: also try YouTube (private video) and the TikTok message (owner only)'
+        description: 'With dry_run: also try YouTube (private video) and TikTok (posts nothing there)'
         type: boolean
         default: false
       voice:
@@ -144,6 +144,8 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_POSTING: ${{ vars.YT_POSTING }}           # off: no YouTube Shorts
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}   # TikTok, through Buffer
+          TIKTOK_POSTING: ${{ vars.TIKTOK_POSTING }}   # off: TikTok by hand
           TIKTOK_HANDOFF: ${{ vars.TIKTOK_HANDOFF }}   # off: no TikTok videos in Telegram
           REEL_OPENING: ${{ inputs.opening || vars.REEL_OPENING || 'classic' }}   # classic, test (old and new share the Reels) or quick
           PYTHONPATH: .
