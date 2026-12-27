@@ -388,6 +388,11 @@ class Desk(test_team.Team):
         tbs = "https://www.tbsnews.net/sites/default/files/styles/social_ad/public/images/a.jpg"
         with mock.patch.object(photo_url, "_loads", side_effect=[False, True]):
             self.assertIn("/styles/very_big_1/public/", photo_url.site_photo(tbs))
+        heavy = {"images/a.jpg": 2_400_000, "very_big_1": 1_500_000, "big_3": 400_000}       # a real PNG photo
+        size = lambda u, sizes: next((n for k, n in sizes.items() if f"/{k}/" in u), sizes["images/a.jpg"])
+        for sizes, wanted in ((heavy, "/styles/big_3/"), ({**heavy, "big_3": 900_000}, "/files/images/a.jpg")):
+            with mock.patch.object(photo_url, "_loads", side_effect=lambda u, limit=0: size(u, sizes) <= limit):
+                self.assertIn(wanted, photo_url.site_photo(tbs))        # never the strip while a clean copy exists
         with mock.patch.object(photo_url, "_loads", return_value=False):
             self.assertEqual(photo_url.site_photo(tbs), tbs)
         self.assertEqual(photo_url.original_photo(tbs), "https://www.tbsnews.net/sites/default/files/images/a.jpg")
