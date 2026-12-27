@@ -339,7 +339,7 @@ def synthesize_story_with_ai(
         try:
             prompt = build_story_prompt(
                 build_source_text(cluster.articles), primary_cat, is_bcs_pro
-            )
+            ) + getattr(cluster, "writing_note", "")
             data = generate_json(prompt, api_key=api_key, temperature=0.2)
             if isinstance(data, list) and len(data) > 0:
                 data = data[0]

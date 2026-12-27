@@ -71,6 +71,13 @@ jobs:
             echo "No Reel slot at ${hour}:00 Bangladesh time."
           fi
 
+      - name: Read Views Of The Newest Reels
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run facebook_insights.yml --repo "$GITHUB_REPOSITORY" --ref main -f hours=48
+
       - name: Checkout Repository
         if: steps.guard.outputs.skip != 'true'
         uses: actions/checkout@v4

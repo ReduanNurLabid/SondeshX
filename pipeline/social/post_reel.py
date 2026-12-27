@@ -219,15 +219,18 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
         if (p.get("posted_at") or "") >= window:
             tags = p.get("hashtags") or build_hashtags({"daily_buzz": {"title_bn": p.get("headline", "")}})
             recent_focus |= focus_tags(tags)
-    fresh = [s for s in candidates if not (focus_tags(build_hashtags(s)) & recent_focus)]
+    # Except the next chapter of a Reel that took off: that is exactly what people want now.
+    from pipeline.social import winners
+    follow = winners.follow_ups(db) if fmt == "reel" else set()
+    fresh = [s for s in candidates if s["story_id"] in follow or not (focus_tags(build_hashtags(s)) & recent_focus)]
     if not fresh:
         print(f"Every candidate repeats a place or topic posted in the last {FOCUS_COOLDOWN_HOURS} hours: {sorted(recent_focus)}")
         return None
 
-    pool = [s for s in fresh if allowed(s)] or fresh
+    pool = [s for s in fresh if s["story_id"] in follow or allowed(s)] or fresh
     if fmt == "reel":
         learned = learned_section_bonus(db)
-        pool.sort(key=lambda s: reel_score(s, learned), reverse=True)
+        pool.sort(key=lambda s: reel_score(s, learned) + (winners.FOLLOW_UP_BONUS if s["story_id"] in follow else 0), reverse=True)
         # A Reel with no real photo is a dark screen of text and performs badly, so an
         # automatic Reel needs a publisher photo that actually loads. If none of the
         # candidates has one, the slot is skipped and a better story is picked next time.

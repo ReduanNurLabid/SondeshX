@@ -135,6 +135,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           IG_POSTING: ${{ vars.IG_POSTING || 'on' }}   # set the repo variable to "off" to stop Instagram posts
           REEL_DESIGN: ${{ vars.REEL_DESIGN || 'scenes' }}   # automatic and Telegram Reels: scenes, or classic for the earlier look
+          WINNER_ALERTS: ${{ vars.WINNER_ALERTS }}
           REEL_OPENING: ${{ inputs.opening || vars.REEL_OPENING || 'classic' }}   # classic, test (old and new share the Reels) or quick
           PYTHONPATH: .
         run: |

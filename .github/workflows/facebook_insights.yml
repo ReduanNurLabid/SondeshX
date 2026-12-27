@@ -2,10 +2,21 @@ name: Facebook Post Insights
 
 # Reads plays, watch time, reach, clicks, reactions and comments for the last week's
 # Facebook posts and stores them for the dashboard. Once a day, 05:10 Bangladesh time.
+# The hourly news run also starts it for the last 48 hours, to spot a Reel that takes off
+# and tell the team (pipeline/social/winners.py; the variable WINNER_ALERTS=off stops that).
 on:
   schedule:
     - cron: '10 23 * * *'
   workflow_dispatch:
+    inputs:
+      hours:
+        description: 'Read posts from this many hours back'
+        required: false
+        default: '168'
+
+concurrency:
+  group: facebook-insights
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -25,5 +36,9 @@ jobs:
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # finds newer stories on the same event
+          WINNER_ALERTS: ${{ vars.WINNER_ALERTS }}
           PYTHONPATH: .
-        run: python -m pipeline.social.reel_insights
+        run: python -m pipeline.social.reel_insights --hours ${{ inputs.hours || '168' }}
