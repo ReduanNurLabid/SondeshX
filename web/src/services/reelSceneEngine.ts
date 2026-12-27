@@ -268,8 +268,24 @@ function drawHook(c: Ctx, r: SceneReel, s: ReelScene, t: number) {
 
 function drawPhoto(c: Ctx, r: SceneReel, k: number, t: number) {
   if (r.scenes[k].image < 0) return pine(c);
-  picture(c, r, k, t, closer(r, k) ? 1.3 : 1);
+  const near = shotCuts(r.scenes[k]).filter((at) => at <= t).length % 2 === 1;
+  picture(c, r, k, t, (closer(r, k) ? 1.3 : 1) * (near ? PUNCH : 1));
   shade(c);
+}
+
+const PUNCH = 1.22;
+const SHOT = 2.4; // seconds a picture stays before the next cut
+const REST = 1.3; // and the least that must be left of the scene after it
+
+/** Cuts inside a long scene, each at the start of a new caption. They step closer to the same
+ * middle and back, and never pick out a face: the people in a news photo may be bystanders. */
+export function shotCuts(s: ReelScene): number[] {
+  const cuts: number[] = [];
+  for (const g of s.captions) {
+    const last = cuts.length ? cuts[cuts.length - 1] : s.start;
+    if (g.at - last >= SHOT && s.end - g.at >= REST) cuts.push(g.at);
+  }
+  return cuts;
 }
 
 /** With one photo every other photo scene shows a closer part of it. */
@@ -554,7 +570,7 @@ function creditOf(r: SceneReel, k: number, t: number): string {
 function drawTop(c: Ctx, r: SceneReel, k: number, t: number) {
   const dark = r.scenes[k].kind === 'advice';
   const color = dark ? INK : WHITE;
-  if (r.logo) c.drawImage(r.logo, LEFT, 34, 24, 24);
+  if (r.logo) c.drawImage(r.logo, LEFT, 30, 24, 24);
   c.textBaseline = 'alphabetic';
   c.fillStyle = color;
   c.save();
@@ -563,24 +579,15 @@ function drawTop(c: Ctx, r: SceneReel, k: number, t: number) {
     c.shadowBlur = 4 * SCALE;
   }
   c.font = `700 14px ${BODY}`;
-  c.fillText(r.language === 'en' ? 'Sondesh Express' : 'সন্দেশ এক্সপ্রেস', LEFT + 31, 51);
+  c.fillText(r.language === 'en' ? 'Sondesh Express' : 'সন্দেশ এক্সপ্রেস', LEFT + 31, 47);
   const credit = creditOf(r, k, t);
   if (credit) {
     let size = 11.5;
     do c.font = `600 ${size}px ${BODY}`;
     while (c.measureText(credit).width > 205 && (size -= 0.5) > 7);
-    c.fillText(credit, W - LEFT - c.measureText(credit).width, 51);
+    c.fillText(credit, W - LEFT - c.measureText(credit).width, 47);
   }
   c.restore();
-  const n = r.scenes.length;
-  const w = (FULL_W - (n - 1) * 4) / n;
-  r.scenes.forEach((s, i) => {
-    const x = LEFT + i * (w + 4);
-    c.fillStyle = dark ? '#0f3a3040' : '#ffffff50';
-    c.fillRect(x, 24, w, 3);
-    c.fillStyle = dark ? INK : LIME;
-    c.fillRect(x, 24, w * clamp((t - s.start) / (s.end - s.start)), 3);
-  });
 }
 
 export function drawSceneReelFrame(c: Ctx, r: SceneReel, t: number) {

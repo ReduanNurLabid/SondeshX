@@ -49,14 +49,15 @@ def _gemini_lines(texts: list, workdir: str, english: bool) -> Optional[list]:
         cuts[:] = [post_reel._boundaries(texts, post_reel.media_duration(path), post_reel._silences(path))]
         return cuts[0] is not None
 
-    if not post_reel._gemini_speech(texts, raw, english, cuttable):
+    model = post_reel._gemini_speech(texts, raw, english, cuttable)
+    if not model:
         return None
     edges, out = [0.0, *cuts[0], post_reel.media_duration(raw)], []
     for n, text in enumerate(texts):
         path = os.path.join(workdir, f"line{n}.wav")
         post_reel._voice_piece(path, raw, edges[n], edges[n + 1])
         seconds = post_reel.media_duration(path)
-        out.append({"path": path, "length": seconds, "exact": False,
+        out.append({"path": path, "length": seconds, "exact": False, "model": model,
                     "words": _estimated_words(text, seconds, post_reel._silences(path))})
     return out
 
@@ -209,5 +210,5 @@ def render(db, story: dict, base_url: str, workdir: str, out_path: str,
                     "-preset", "fast", "-profile:v", "high", "-crf", "20", "-c:a", "aac",
                     "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out_path], check=True)
     story["_voice_used"] = voice != "none"
-    return total, {"design": "scenes", "reel_photos": len(photos), "reel_voice": voice,
+    return total, {"design": "scenes", "reel_photos": len(photos), "reel_voice": voice, "voice_model": lines[0].get("model"),
                    "scene_kinds": [s["kind"] for s in scenes]}

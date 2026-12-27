@@ -50,7 +50,8 @@ jobs:
           fi
 
       # Facebook Reels, 8 a day weighted to the evening peak (Bangladesh time), each a
-      # different story: voiced at 09, 13, 19, 21; music-only at 11, 17, 20, 22.
+      # different story, each with a voice when the free limit allows. The repository
+      # variable MUSIC_ONLY_HOURS (such as "11 17") makes those slots music only.
       # Started first, not after the news run and site deploy, so it posts a few
       # minutes after the hour; it picks from stories of the last few hours anyway.
       - name: Start Facebook Post For This Slot
@@ -58,14 +59,14 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
+          MUSIC_ONLY_HOURS: ${{ vars.MUSIC_ONLY_HOURS }}
         run: |
           hour=$(TZ=Asia/Dhaka date +%-H)
-          if [[ " 9 13 19 21 " == *" $hour "* ]]; then
-            gh workflow run facebook_reels.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false -f auto=true -f format=reel
-            echo "Reel started for the ${hour}:00 slot."
-          elif [[ " 11 17 20 22 " == *" $hour "* ]]; then
-            gh workflow run facebook_reels.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false -f auto=true -f format=reel -f voice=false
-            echo "Music-only Reel started for the ${hour}:00 slot."
+          if [[ " 9 11 13 17 19 20 21 22 " == *" $hour "* ]]; then
+            voice=true
+            if [[ " $MUSIC_ONLY_HOURS " == *" $hour "* ]]; then voice=false; fi
+            gh workflow run facebook_reels.yml --repo "$GITHUB_REPOSITORY" --ref main -f dry_run=false -f auto=true -f format=reel -f voice=$voice
+            echo "Reel started for the ${hour}:00 slot (voice: $voice)."
           else
             echo "No Reel slot at ${hour}:00 Bangladesh time."
           fi
