@@ -69,7 +69,10 @@ class Script(unittest.TestCase):
 
     def test_no_question_after_a_tragedy(self):
         buzz = {**STORY["daily_buzz"], "question_bn": "আপনি কী ভাবছেন?"}
-        self.assertEqual(reel_script.end_scene({**STORY, "daily_buzz": buzz})["say"], "আপনি কী ভাবছেন?")
+        end = reel_script.end_scene({**STORY, "daily_buzz": buzz})
+        self.assertEqual((end["say"], end["title"]), ("আপনি কী ভাবছেন? কমেন্টে জানান।", "আপনি কী ভাবছেন?"))
+        asked = {**buzz, "question_bn": "আপনি কী ভাবছেন? কমেন্টে জানান।"}          # never said twice
+        self.assertEqual(reel_script.end_scene({**STORY, "daily_buzz": asked})["say"], asked["question_bn"])
         buzz["title_bn"] = "সড়কে তিনজন নিহত"
         self.assertNotIn("?", reel_script.end_scene({**STORY, "daily_buzz": buzz})["say"])
 
