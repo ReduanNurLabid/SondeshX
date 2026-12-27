@@ -1,13 +1,182 @@
 {
-  "updated_at": "2026-12-27T05:00:56.709938",
-  "total_stories": 3,
+  "updated_at": "2026-12-27T06:00:45.657427",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "5403f16b-2926-56b2-8e67-00c0313f76e8",
+      "story_id": "bf6ed8a3-b724-510c-a683-4b453fd3452b",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law",
-        "world_diplomacy",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#NahidIslam",
+        "#NationalCitizenParty",
+        "#Dhaka"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/27/nahid.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-27T03:30:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.2365,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/ncp-guard-dhaka-today-says-nahid-islam-1643816",
+          "title": "NCP to guard Dhaka today, says Nahid Islam",
+          "snippet": "NCP to guard Dhaka today, says Nahid Islam"
+        },
+        {
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/8uh51w8gjy",
+          "title": "দুপুরে বাংলামোটরে এনসিপির অবস্থান কর্মসূচি, পরে উত্তর-দক্ষিণে যাবেন পাটওয়ারী ও আসিফ",
+          "snippet": "দুপুরে বাংলামোটরে এনসিপির অবস্থান কর্মসূচি, পরে উত্তর-দক্ষিণে যাবেন পাটওয়ারী ও আসিফ"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1194299",
+          "title": "হবে নাকি মার্চ টু বেনাপোল: আসিফ মাহমুদ",
+          "snippet": "হবে নাকি মার্চ টু বেনাপোল: আসিফ মাহমুদ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজধানী ঢাকা পাহারার ঘোষণা এনসিপি আহ্বায়ক নাহিদ ইসলামের",
+        "title_en": "NCP convener Nahid Islam announces plans to guard Dhaka",
+        "summary_bn": "জাতীয় নাগরিক পার্টির আহ্বায়ক নাহিদ ইসলাম জানিয়েছেন, প্রয়োজনে লাঠি হাতে নিয়ে হলেও তারা ঢাকা শহর পাহারা দেবেন এবং রাজপথ ছাড়বেন না।",
+        "summary_en": "National Citizen Party Convener Nahid Islam has said they will defend Dhaka city, even with sticks in their hands if necessary, and will not leave the streets.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-27T03:30:00+00:00",
+        "lead_bn": "জাতীয় নাগরিক পার্টির আহ্বায়ক নাহিদ ইসলাম জানিয়েছেন, প্রয়োজনে লাঠি হাতে নিয়ে হলেও তারা ঢাকা শহর পাহারা দেবেন এবং রাজপথ ছাড়বেন না।",
+        "lead_en": "National Citizen Party Convener Nahid Islam has said they will defend Dhaka city, even with sticks in their hands if necessary, and will not leave the streets.",
+        "bullets_bn": [
+          "রাজধানীর কেন্দ্রীয় শহীদ মিনারে এক সমাবেশে নাহিদ ইসলাম এই কর্মসূচি পালনের ঘোষণা দেন।",
+          "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের প্রবেশ ঠেকাতে ঢাকার আটটি স্থানে অবস্থান কর্মসূচি পালন করবে এনসিপি ও ছাত্র-জনতা।",
+          "হাসিনার ফেরার গুঞ্জনের বিষয়ে তিনি বলেন, ভারতে মৃত্যু অথবা ফাঁসি ছাড়া তার আর কোনো ভবিষ্যৎ নেই।"
+        ],
+        "bullets_en": [
+          "Nahid Islam announced the effort while addressing a rally at the Central Shaheed Minar in the capital.",
+          "The NCP and student-people will hold sit-in programmes at eight locations in Dhaka to prevent the entry of the banned Awami League.",
+          "Regarding rumours of Hasina's return, he said she would either die on Indian soil or face the gallows in Bangladesh."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ঢাকাসহ দেশজুড়ে রাজপথ পাহারা দেবে এনসিপি",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "রাজপথ পাহারা",
+          "এনসিপি",
+          "ঢাকা শহর"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-27T06:01:34.436738+00:00"
+      }
+    },
+    {
+      "story_id": "3b1d80cd-7d71-5dcb-9798-0d29799593e7",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#AwamiLeague",
+        "#Dhaka",
+        "#Bhatara"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/27/al_leader_bhatara.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-27T05:40:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 4.1399,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/crime/ex-al-leader-wife-arrested-separate-raids-dhakas-bhatara-1643936",
+          "title": "Ex-AL leader, wife arrested in separate raids in Dhaka's Bhatara",
+          "snippet": "Ex-AL leader, wife arrested in separate raids in Dhaka's Bhatara"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1237983/",
+          "title": "পাবনায় কাফনের কাপড় ও চিঠি পাঠিয়ে এনসিপি নেত্রীকে হত্যার হুমকি",
+          "snippet": "পাবনায় কাফনের কাপড় ও চিঠি পাঠিয়ে এনসিপি নেত্রীকে হত্যার হুমকি"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194300",
+          "title": "কুষ্টিয়ায় বিদেশি পিস্তল-গুলিসহ যুবক গ্রেফতার",
+          "snippet": "কুষ্টিয়ায় বিদেশি পিস্তল-গুলিসহ যুবক গ্রেফতার"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকার ভাটারা এলাকা থেকে সাবেক আওয়ামী লীগ নেতা ও তাঁর স্ত্রী গ্রেফতার",
+        "title_en": "Former AL leader and wife arrested in Dhaka's Bhatara area",
+        "summary_bn": "আইনশৃঙ্খলা রক্ষাকারী বাহিনীর পৃথক অভিযানে রাজধানীর ভাটারা এলাকা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক সাবেক নেতা ও তাঁর স্ত্রীকে গ্রেফতার করা হয়েছে।",
+        "summary_en": "Law enforcement agencies arrested a former leader of the activity-banned Awami League and his wife in separate raids in Dhaka's Bhatara area.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-27T05:40:00+00:00",
+        "lead_bn": "আইনশৃঙ্খলা রক্ষাকারী বাহিনীর পৃথক অভিযানে রাজধানীর ভাটারা এলাকা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের এক সাবেক নেতা ও তাঁর স্ত্রীকে গ্রেফতার করা হয়েছে।",
+        "lead_en": "Law enforcement agencies arrested a former leader of the activity-banned Awami League and his wife in separate raids in Dhaka's Bhatara area.",
+        "bullets_bn": [
+          "গ্রেফতার ব্যক্তিরা হলেন মোহাম্মদ সারওয়ার রানা ও তাঁর স্ত্রী সেলিনা সারওয়ার।",
+          "ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) মিডিয়া বিভাগের উপকমিশনার মো. মফিজুল ইসলাম গ্রেফতারের বিষয়টি নিশ্চিত করেছেন।",
+          "পুলিশ জানায়, সেলিনা সারওয়ারকে রাত ১২টা ৪৫ মিনিটে এবং সারওয়ার রানাকে ভোর ৩টা ১৮ মিনিটে একই ভবনের পৃথক ফ্ল্যাট থেকে গ্রেফতার করা হয়।"
+        ],
+        "bullets_en": [
+          "The arrestees are Mohammad Sarwar Rana and his wife Selina Sarwar.",
+          "Md Mofizul Islam, Deputy Commissioner (Media) of the Dhaka Metropolitan Police (DMP), confirmed the arrests.",
+          "Police stated Selina Sarwar was arrested at 12:45am and Sarwar Rana at 3:18am from separate flats in the same building."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মোহাম্মদ সারওয়ার রানা কিশোরগঞ্জের হোসেনপুর উপজেলা আওয়ামী লীগের সাবেক যুব ও ক্রীড়া সম্পাদক ছিলেন। সেলিনা সারওয়ার হোসেনপুর উপজেলা পরিষদের সাবেক দুইবারের নির্বাচিত নারী ভাইস চেয়ারম্যান, ভারপ্রাপ্ত চেয়ারম্যান, প্যানেল চেয়ারম্যান এবং উপজেলা মহিলা আওয়ামী লীগের সাবেক সভাপতি ছিলেন। এছাড়া তিনি কিশোরগঞ্জ জেলা মহিলা আওয়ামী লীগের সাবেক যুগ্ম সাধারণ সম্পাদক এবং বাংলাদেশ বঙ্গবন্ধু ফাউন্ডেশনের নারীবিষয়ক সম্পাদক ছিলেন।",
+        "details_en": "Mohammad Sarwar Rana was the former youth and sports affairs secretary of the Hossainpur upazila Awami League in Kishoreganj. Selina Sarwar served two terms as the elected female vice-chairman of the Hossainpur Upazila Parishad, acting chairman, panel chairman, and former president of its Mohila Awami League unit. She was also a former joint general secretary of the Kishoreganj district Mohila Awami League and women's affairs secretary of the Bangladesh Bangabandhu Foundation.",
+        "hook_bn": "ভাটারা থেকে সাবেক আওয়ামী লীগ নেতা ও স্ত্রী গ্রেফতার",
+        "kicker_bn": null,
+        "beats_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-27T06:01:34.436738+00:00"
+      }
+    },
+    {
+      "story_id": "c34dd418-50d6-51d9-93ea-af5594f0eb64",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
         "society_education"
       ],
       "region": "national",
@@ -15,246 +184,158 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/Kenedi.png",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2Fi87o2umf%2Frajshahidh060120261227img-20261227-wa00001.jpg?rect=0%2C0%2C1562%2C820&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-27T04:23:21+00:00",
+      "published_at": "2026-12-27T05:16:01+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.423,
+      "importance_score": 6.5,
+      "rank_score": 4.0454,
       "sources": [
         {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/vvwk0v9dq2",
+          "title": "রাজশাহীতে স্টেশনে দাঁড়ানো ট্রেনে পেট্রল ঢালার সময় তরুণ আটক",
+          "snippet": "রাজশাহীতে স্টেশনে দাঁড়ানো ট্রেনে পেট্রল ঢালার সময় তরুণ আটক"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/crude-bomb-blast-in-front-of-july-museum-2-more-found-in-bosila",
+          "title": "Crude bomb blast in front of July Museum, 2 more found in Bosila",
+          "snippet": "Crude bomb blast in front of July Museum, 2 more found in Bosila"
+        },
+        {
           "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/national/post-1237969/",
-          "title": "দেশে ফিরলেই শেখ হাসিনাকে গ্রেফতারের দাবি কেরি কেনেডির",
-          "snippet": "দেশে ফিরলেই শেখ হাসিনাকে গ্রেফতারের দাবি কেরি কেনেডির"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/convicted-defendants-arrested/",
-          "title": "ট্রাইব্যুনালের দণ্ডপ্রাপ্ত আসামিরা সীমান্ত দিয়ে ঢুকলেই গ্রেপ্তার: চিফ প্রসিকিউটর",
-          "snippet": "ট্রাইব্যুনালের দণ্ডপ্রাপ্ত আসামিরা সীমান্ত দিয়ে ঢুকলেই গ্রেপ্তার: চিফ প্রসিকিউটর"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/508319",
-          "title": "শেখ হাসিনা বাংলাদেশের মাটিতে পা রাখলেই গ্রেপ্তারের দা‌বি কেরি কেনেডির",
-          "snippet": "শেখ হাসিনা বাংলাদেশের মাটিতে পা রাখলেই গ্রেপ্তারের দা‌বি কেরি কেনেডির"
+          "url": "https://sarabangla.net/bangladesh/post-1238005/",
+          "title": "রাজশাহীতে মল্লিকা এক্সপ্রেস ট্রেনে পেট্রলবোমা নিক্ষেপ, আটক ১",
+          "snippet": "রাজশাহীতে মল্লিকা এক্সপ্রেস ট্রেনে পেট্রলবোমা নিক্ষেপ, আটক ১"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শেখ হাসিনা বাংলাদেশে ফিরলে তাকে অবিলম্বে গ্রেফতারের দাবি কেরি কেনেডির।",
-        "title_en": "Kerry Kennedy demands immediate arrest of Sheikh Hasina upon returning to Bangladesh.",
-        "summary_bn": "মার্কিন আইনজীবী ও মানবাধিকারকর্মী কেরি কেনেডি বলেছেন, সাবেক প্রধানমন্ত্রী শেখ হাসিনা বাংলাদেশের মাটিতে পা রাখলেই তাকে অবিলম্বে গ্রেফতার করা উচিত।",
-        "summary_en": "US lawyer and human rights activist Kerry Kennedy stated that former Prime Minister Sheikh Hasina should be arrested immediately upon setting foot in Bangladesh.",
+        "title_bn": "রাজশাহীতে স্টেশনে দাঁড়ানো ট্রেনে পেট্রল ঢালার সময় এক তরুণ আটক",
+        "title_en": "Youth detained while pouring petrol on train at Rajshahi station",
+        "summary_bn": "রাজশাহী রেলওয়ে স্টেশনে মল্লিকা এক্সপ্রেস ট্রেনের বগিতে পেট্রল ঢালার সময় মো. মিলন নামের ২০ বছর বয়সী এক তরুণ আটক হয়েছেন।",
+        "summary_en": "A 20-year-old youth named Md Milan was detained while pouring petrol into a carriage of the Mallika Express train at Rajshahi railway station.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "world_diplomacy",
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-27T04:23:21+00:00",
-        "lead_bn": "মার্কিন আইনজীবী ও মানবাধিকারকর্মী কেরি কেনেডি বলেছেন, সাবেক প্রধানমন্ত্রী শেখ হাসিনা বাংলাদেশের মাটিতে পা রাখলেই তাকে অবিলম্বে গ্রেফতার করা উচিত।",
-        "lead_en": "US lawyer and human rights activist Kerry Kennedy stated that former Prime Minister Sheikh Hasina should be arrested immediately upon setting foot in Bangladesh.",
+        "published_at": "2026-12-27T05:16:01+00:00",
+        "lead_bn": "রাজশাহী রেলওয়ে স্টেশনে মল্লিকা এক্সপ্রেস ট্রেনের বগিতে পেট্রল ঢালার সময় মো. মিলন নামের ২০ বছর বয়সী এক তরুণ আটক হয়েছেন।",
+        "lead_en": "A 20-year-old youth named Md Milan was detained while pouring petrol into a carriage of the Mallika Express train at Rajshahi railway station.",
         "bullets_bn": [
-          "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালে দণ্ডপ্রাপ্ত কোনো আসামি সীমান্ত দিয়ে প্রবেশ করলে তাকে গ্রেপ্তার করা হবে বলে জানিয়েছেন চিফ প্রসিকিউটর মো. আমিনুল ইসলাম।",
-          "চিফ প্রসিকিউটর জানিয়েছেন, এক্ষেত্রে আইনশৃঙ্খলা রক্ষাকারী বাহিনী জিরো টলারেন্স নীতি অনুসরণ করবে।",
-          "কেরি কেনেডি উল্লেখ করেছেন যে ২০২৪ সালের আন্দোলনে নিহতদের পরিবারগুলো ন্যায়বিচারের জন্য দীর্ঘদিন ধরে অপেক্ষা করছে।"
+          "ঘটনাটি ঘটে স্টেশনের ৫ নম্বর প্ল্যাটফর্মে দাঁড়ানো মল্লিকা এক্সপ্রেস ট্রেনের একটি বগিতে।",
+          "আনসার সদস্যরা পেট্রলের গন্ধ পেয়ে খুঁজতে গিয়ে ওই তরুণকে সিটগুলোতে পেট্রল ঢালতে দেখেন।",
+          "আটকের পর মারধরের শিকার হয়ে অসুস্থ অবস্থায় ওই তরুণ রাজশাহী মেডিকেল কলেজ হাসপাতালে ভর্তি আছেন।"
         ],
         "bullets_en": [
-          "Chief Prosecutor Md. Aminul Islam stated that any accused convicted by the International Crimes Tribunal entering through the border will be arrested immediately.",
-          "The Chief Prosecutor stated that law enforcement agencies will follow a zero-tolerance policy in this regard.",
-          "Kerry Kennedy noted that the families of those killed in the 2024 movement have been waiting long for justice."
-        ],
-        "impact_bn": "দেশের সাধারণ মানুষ এমন পরিস্থিতি চায় না এবং এটি তাদের প্রাপ্যও নয় বলে মনে করছেন সংশ্লিষ্টরা।",
-        "impact_en": "Relevant parties believe that ordinary people of the country do not want such a situation and this is not what they deserve.",
-        "details_bn": "মার্কিন আইনজীবী ও মানবাধিকারকর্মী কেরি কেনেডি তার ভেরিফায়েড ফেসবুক পেজে লিখেছেন যে ২০ বছরেরও বেশি সময় ধরে শেখ হাসিনা বাংলাদেশের ওপর নিয়ন্ত্রণ কঠোর করেছিলেন এবং তার শাসনামলে র‍্যাব গুম ও বিচারবহির্ভূত হত্যাকাণ্ডের সমর্থক হয়ে উঠেছিল। ২০২৪ সালে শিক্ষার্থীরা পরিবর্তনের দাবিতে রাজপথে নামলে নিরাপত্তা বাহিনীর গুলিতে শিশুসহ অন্তত ১,৪০০ মানুষ নিহত হন এবং গণ-আন্দোলনের মুখে তিনি ক্ষমতাচ্যুত হয়ে পালিয়ে যান। সাম্প্রতিক সময়ে তিনি আবারও দেশে ফেরার ঘোষণা দিচ্ছেন এবং এর মধ্যে দেশে পুনরায় অস্থিরতা দেখা দিচ্ছে বলে পোস্টে উল্লেখ করা হয়।",
-        "details_en": "US lawyer and human rights activist Kerry Kennedy wrote on her verified Facebook page that for over 20 years Sheikh Hasina tightened her control over Bangladesh and during her rule RAB became a supporter of enforced disappearances and extrajudicial killings. When students took to the streets demanding change in 2024, security forces opened fire killing at least 1,400 people including children, and she was ousted and fled in the face of a mass movement. The post mentioned that recently she is announcing her return and instability is reappearing in the country.",
-        "hook_bn": "শেখ হাসিনাকে অবিলম্বে গ্রেফতার করা উচিত",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "গ্রেফতারের দাবি",
-          "শেখ হাসিনা",
-          "কেরি কেনেডি"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T05:01:48.630128+00:00"
-      }
-    },
-    {
-      "story_id": "3e899b18-875e-53d8-b608-28823aaeddee",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#Cuba",
-        "#UnitedStates",
-        "#MiguelDiazCanel"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/38mijv/article71861218.ece/alternates/LANDSCAPE_1200/AFP_E3FB7CT.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-27T03:18:28+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.7398,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
-          "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
-          "snippet": "Cuban President says will not surrender in face of U.S. aggression: reports"
-        },
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
-          "title": "Cuba's president vows 'no surrender' as US tensions rise",
-          "snippet": "Cuba's president vows 'no surrender' as US tensions rise"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/usa/ketpgb9vlm",
-          "title": "যুক্তরাষ্ট্রের আগ্রাসনের মুখে আত্মসমর্পণ করবে না কিউবা: প্রেসিডেন্ট দিয়াজ-কানেল",
-          "snippet": "যুক্তরাষ্ট্রের আগ্রাসনের মুখে আত্মসমর্পণ করবে না কিউবা: প্রেসিডেন্ট দিয়াজ-কানেল"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের আগ্রাসনের মুখে আত্মসমর্পণ করবে না কিউবা",
-        "title_en": "Cuba will not surrender in face of US aggression",
-        "summary_bn": "কিউবার প্রেসিডেন্ট মিগেল দিয়াজ-কানেল বলেছেন, যুক্তরাষ্ট্রের আগ্রাসনের মুখে তার দেশ আত্মসমর্পণ করবে না।",
-        "summary_en": "Cuban President Miguel Diaz-Canel declared that his country will not surrender in the face of aggression from the United States.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T03:18:28+00:00",
-        "lead_bn": "কিউবার প্রেসিডেন্ট মিগেল দিয়াজ-কানেল বলেছেন, যুক্তরাষ্ট্রের আগ্রাসনের মুখে তার দেশ আত্মসমর্পণ করবে না।",
-        "lead_en": "Cuban President Miguel Diaz-Canel declared that his country will not surrender in the face of aggression from the United States.",
-        "bullets_bn": [
-          "ভিলা ক্লারা প্রদেশের পৌর প্রতিনিধিদের সঙ্গে এক বৈঠকে এই ঘোষণা দেওয়া হয়।",
-          "যুক্তরাষ্ট্রের সম্ভাব্য সামরিক অভিযান নিয়ে গুঞ্জন এবং অর্থনৈতিক চাপ বৃদ্ধির মধ্যে এই মন্তব্য আসে।",
-          "দেশটির রাষ্ট্রীয় সংবাদমাধ্যম গ্রানমা এই তথ্য জানিয়েছে।"
-        ],
-        "bullets_en": [
-          "The declaration was made during a meeting with municipal delegates in the central province of Villa Clara.",
-          "The remarks came amid growing speculation about a possible U.S. military operation and increased economic pressure.",
-          "State-run Granma newspaper reported the developments."
+          "The incident took place in a carriage of the Mallika Express train standing on platform 5 of the station.",
+          "Ansar members smelled petrol while searching and saw the youth pouring petrol on the seats.",
+          "The youth was beaten after being detained and is admitted to Rajshahi Medical College Hospital in an ill condition."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "কিউবা ও যুক্তরাষ্ট্রের মধ্যে গত কয়েক মাস ধরে উত্তেজনা বৃদ্ধি পাচ্ছে। ট্রাম্প প্রশাসন দেশটির ওপর অর্থনৈতিক চাপ বাড়াচ্ছে এবং সামরিক পদক্ষেপের হুমকি দিচ্ছে। এর মধ্যে কিউবার উত্তরাঞ্চলে একটি মার্কিন যুদ্ধজাহাজ দেখা যায় এবং দ্বীপটিতে মার্কিন সামরিক অভিযান নিয়ে জল্পনা চলছে।",
-        "details_en": "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action. A U.S. military warship was spotted off Cuba's northern coast amid growing speculation about a possible U.S. military operation on the island.",
-        "hook_bn": "যুক্তরাষ্ট্রের আগ্রাসনে আত্মসমর্পণ করব না",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "রাজশাহী ও চাঁপাইনবাবগঞ্জের রহনপুর স্টেশনের মধ্যে চলাচলকারী মল্লিকা এক্সপ্রেস ট্রেনটি স্টেশনে দাঁড়ানো ছিল। আনসার সদস্যরা ধরতে গেলে তরুণটি দৌড় দেন এবং ধাওয়া করে তাঁকে আটক করা হয়। সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়া একটি ভিডিওতে দেখা যায়, আনসার সদস্যরা লাঠি দিয়ে তাঁকে পেটাচ্ছেন। রাজশাহী রেলওয়ে থানার ভারপ্রাপ্ত কর্মকর্তা হাফিজুর রহমান জানান, আটক তরুণ পুলিশের হেফাজতে আছেন এবং সুস্থ হলে তাঁর বিরুদ্ধে আইনগত ব্যবস্থা নেওয়া হবে।",
+        "details_en": "The Mallika Express train running between Rajshahi and Chapainawabganj's Rohanpur station was standing at the station. When Ansar members moved to catch him, the youth fled and was detained after a chase. A video spread on social media showed Ansar members beating him with sticks. Rajshahi Railway Police Station Officer-in-Charge Hafizur Rahman stated that the detained youth is in police custody and legal action will be taken against him upon recovery.",
+        "hook_bn": "রাজশাহীতে ট্রেনে পেট্রল ঢালার সময় তরুণ আটক",
+        "kicker_bn": null,
         "beats_bn": [
-          "আত্মসমর্পণ করব না",
-          "কিউবার প্রেসিডেন্ট",
-          "মার্কিন আগ্রাসন"
+          "পেট্রল ঢালা",
+          "রাজশাহী স্টেশন",
+          "তরুণ আটক"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 3,
-      "trending": true,
-      "social_appeal": 4.0,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-27T05:01:48.630128+00:00"
+        "checked_at": "2026-12-27T06:01:34.436738+00:00"
       }
     },
     {
-      "story_id": "079bf903-b166-5bde-896b-5b2f9831be58",
-      "primary_category": "tech_innovation",
+      "story_id": "827cca1f-09b2-50ef-bf07-a24efdf412dd",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "tech_innovation",
-        "economy_business",
+        "governance_law",
         "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Amazon",
-        "#Google",
-        "#Infosys",
-        "#H1BVisas"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/rctafg/article71861319.ece/alternates/LANDSCAPE_1200/New-Delhi-not-iG74GF5DGU.4.jpg.jpg",
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/ofgdhfbgLf.png",
       "image_caption": null,
-      "published_at": "2026-12-27T04:56:10+00:00",
+      "published_at": "2026-12-27T04:35:28+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4876,
+      "importance_score": 6.25,
+      "rank_score": 3.597,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece",
-          "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
-          "snippet": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1237996/",
+          "title": "গাইবান্ধায় ২৬ ইউনিয়নে বইছে নির্বাচনি আমেজ",
+          "snippet": "গাইবান্ধায় ২৬ ইউনিয়নে বইছে নির্বাচনি আমেজ"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194295",
+          "title": "ইউপি নির্বাচন: ভোটের আগে ডিসি, এসপি ও ইউএনওদের বদলিতে নিষেধাজ্ঞা",
+          "snippet": "ইউপি নির্বাচন: ভোটের আগে ডিসি, এসপি ও ইউএনওদের বদলিতে নিষেধাজ্ঞা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "অর্থবছর ২০২৬-এ সর্বাধিক এইচ-১বি ভিসা পেয়েছে অ্যামাজন, গুগল ও ইনফোসিস",
-        "title_en": "Amazon, Google and Infosys secured most H-1B visas in fiscal year 2026",
-        "summary_bn": "মার্কিন অভিবাসন ডেটা বিশ্লেষণে দেখা গেছে, অর্থবছর ২০২৬-এ শীর্ষ তিন কোম্পানির মধ্যে এইচ-১বি ভিসা পেয়েছে অ্যামাজন, গুগল ও ইনফোসিস।",
-        "summary_en": "A new analysis of U.S. immigration data found that Amazon, Google and Infosys secured top H-1B visas in fiscal year 2026.",
+        "title_bn": "গাইবান্ধার ২৬ ইউনিয়নে নির্বাচনি আমেজ ও ১৫৪ প্রার্থীর মনোনয়নপত্র দাখিল",
+        "title_en": "Election enthusiasm and 154 nomination papers submitted in 26 unions of Gaibandha",
+        "summary_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গাইবান্ধার গোবিন্দগঞ্জ ও পলাশবাড়ী উপজেলার ২৬টি ইউনিয়নে নির্বাচনি আমেজ তৈরি হয়েছে।",
+        "summary_en": "Election enthusiasm has been created in 26 unions of Gobindaganj and Palashbari upazilas in Gaibandha ahead of the union parishad election.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "economy_business",
+          "governance_law",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-27T04:56:10+00:00",
-        "lead_bn": "মার্কিন অভিবাসন ডেটা বিশ্লেষণে দেখা গেছে, অর্থবছর ২০২৬-এ শীর্ষ তিন কোম্পানির মধ্যে এইচ-১বি ভিসা পেয়েছে অ্যামাজন, গুগল ও ইনফোসিস।",
-        "lead_en": "A new analysis of U.S. immigration data found that Amazon, Google and Infosys secured top H-1B visas in fiscal year 2026.",
+        "published_at": "2026-12-27T04:35:28+00:00",
+        "lead_bn": "আসন্ন ইউনিয়ন পরিষদ নির্বাচনকে কেন্দ্র করে গাইবান্ধার গোবিন্দগঞ্জ ও পলাশবাড়ী উপজেলার ২৬টি ইউনিয়নে নির্বাচনি আমেজ তৈরি হয়েছে।",
+        "lead_en": "Election enthusiasm has been created in 26 unions of Gobindaganj and Palashbari upazilas in Gaibandha ahead of the union parishad election.",
         "bullets_bn": [
-          "অ্যামাজন ২০২৬ অর্থবছরে ৬,০৩৫টি এইচ-১বি ভিসা অনুমোদন পেয়েছে, যা আগের অর্থবছরে ছিল ৪,৬৪৪টি।",
-          "গুগল ২,২০৪টি ভিসা নিয়ে দ্বিতীয় অবস্থানে রয়েছে, যা তাদের আগের বছরের মোট ১,০৫০টির দ্বিগুণেরও বেশি।",
-          "ইনফোসিস ২,১০৮টি অনুমোদন পেয়ে তৃতীয় স্থানে অবস্থান করছে, যা আগের অর্থবছরের ২৬৩টি থেকে উল্লেখযোগ্যভাবে বেশি।"
+          "গোবিন্দগঞ্জ উপজেলার ১৭টি ইউনিয়নে চেয়ারম্যান পদে ১২২ জন এবং পলাশবাড়ী উপজেলার ৯টি ইউনিয়নে ৩২ জন প্রার্থী মনোনয়নপত্র জমা দিয়েছেন।",
+          "গোবিন্দগঞ্জ উপজেলার ১ নম্বর কামদিয়া ইউনিয়নের বিএনপি মনোনীত চেয়ারম্যান প্রার্থী মো. আলম সরকার বলেন, নির্বাচিত হলে সার্বিক উন্নয়ন ও দুর্নীতিমুক্ত পরিষদ গড়ে তোলা হবে।",
+          "গোবিন্দগঞ্জ উপজেলা নির্বাহী কর্মকর্তা সৈয়দা ইয়াসমিন সুলতানা বলেন, নির্বাচন অবাধ, সুষ্ঠু, নিরপেক্ষ ও শান্তিপূর্ণভাবে সম্পন্ন করতে প্রয়োজনীয় প্রস্তুতি নেওয়া হচ্ছে।"
         ],
         "bullets_en": [
-          "Amazon secured 6,035 H-1B visa approvals in FY-26, up from 4,644 in FY-25.",
-          "Google ranked second with 2,204 approvals, more than double its previous year total of 1,050.",
-          "Infosys followed with 2,108 approvals, a sharp rise from 263 in FY-25, placing it third."
+          "A total of 122 candidates for chairman in 17 unions of Gobindaganj upazila and 32 candidates in 9 unions of Palashbari upazila submitted nomination papers.",
+          "Gobindaganj upazila's 1 no. Kamdia union BNP-nominated chairman candidate Md. Alam Sarkar said priority will be given to overall development and building a corruption-free council.",
+          "Gobindaganj Upazila Nirbahi Officer Syeda Yasmin Sultana said necessary preparations are being taken to complete the election freely, fairly, neutrally and peacefully."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ন্যাশনাল ফাউন্ডেশন ফর আমেরিকান পলিসির প্রতিবেদনে বলা হয়েছে, ২০২৬ অর্থবছরে নতুন এবং ধারাবাহিক কর্মসংস্থানের জন্য এইচ-১বি ভিসার অস্বীকৃতির হার বেড়ে যথাক্রমে ৩.৪ শতাংশ এবং ২.৭ শতাংশ হয়েছে। এইচ-১বি ভিসার মাধ্যমে মার্কিন নিয়োগকর্তারা সফটওয়্যার ইঞ্জিনিয়ারিং ও বৈজ্ঞানিক গবেষণার মতো বিশেষায়িত কাজে বিদেশি কর্মী নিয়োগ করতে পারেন। সাম্প্রতিক বছরগুলোতে এই ভিসার প্রায় ৭০ শতাংশ পেয়ে ভারতীয় নাগরিকেরা সবচেয়ে বড় প্রাপক হিসেবে রয়েছেন। মাইক্রোসফট এবং মেটা প্ল্যাটফর্মসের ক্ষেত্রে ভিসার অনুমোদন উল্লেখযোগ্য হারে কমেছে।",
-        "details_en": "The National Foundation for American Policy analysis found that H-1B visa denial rates rose in FY 2026 to 3.4% for new applications and 2.7% for extensions. In FY 2025, denial rates were 2.8% and 1.9% respectively. H-1B visas allow American employers to hire foreign workers for specialised jobs like software engineering and scientific research. Indians account for roughly 70 percent of approvals in recent years. Microsoft and Meta Platforms saw a significant decline.",
-        "hook_bn": "সর্বাধিক এইচ-১বি ভিসা পেয়েছে অ্যামাজন ও গুগল",
+        "details_bn": "প্রথম ধাপের ইউনিয়ন পরিষদ নির্বাচন আগামী ২১ জানুয়ারি অনুষ্ঠিত হবে। নির্বাচন উপলক্ষে জেলা প্রশাসক, পুলিশ সুপার ও উপজেলা নির্বাহী কর্মকর্তাদের বদলির ক্ষেত্রে নির্বাচন কমিশনের সঙ্গে পরামর্শ করার নির্দেশনা দেওয়া হয়েছে।",
+        "details_en": "The first phase of the union parishad election will be held on January 21. Regarding the election, the Cabinet Division has given instructions to consult the Election Commission in case of transfer of deputy commissioners, superintendents of police, and upazila nirbahi officers.",
+        "hook_bn": "'নির্বাচন অবাধ ও সুষ্ঠু করা হবে'",
         "kicker_bn": null,
         "beats_bn": [
-          "সর্বাধিক ভিসা",
-          "অ্যামাজন ও গুগল",
-          "নতুন বিশ্লেষণ"
+          "অবাধ ও সুষ্ঠু",
+          "নির্বাচন",
+          "প্রস্তুতি"
         ],
         "share_value": false,
-        "question_bn": "যুক্তরাষ্ট্রের এইচ-১বি ভিসা নীতিতে এই পরিবর্তনের প্রভাব তথ্যপ্রযুক্তি খাতে কীভাবে পড়তে পারে বলে আপনার মনে হয়?"
+        "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
+      "desk_importance": 6.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-27T05:01:48.630128+00:00"
+        "checked_at": "2026-12-27T06:01:34.436738+00:00"
       }
     }
   ]
