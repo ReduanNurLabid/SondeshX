@@ -3,6 +3,7 @@ import sys
 import re
 import json
 import argparse
+from collections import Counter
 from datetime import datetime
 
 # Ensure utf-8 output encoding for Bengali and emoji on Windows
@@ -10,6 +11,7 @@ if sys.stdout:
     sys.stdout.reconfigure(encoding='utf-8')
 
 from pipeline import news_requests
+from pipeline.config import FEEDS, RESERVED_TOPICS
 from pipeline.collectors import rss_fetcher
 from pipeline.collectors.rss_fetcher import fetch_rss_candidates
 from pipeline.source_health import record_fetch_health
@@ -30,6 +32,20 @@ from pipeline.storage.firebase_service import (
     get_firestore_client
 )
 
+def main_news(candidates) -> int:
+    """How many candidates come from the main feeds; the small topic feeds always look further back."""
+    small = {f["name"] for f in FEEDS.values() if "window_hours" in f}
+    return sum(a.source not in small for a in candidates or [])
+
+
+def reserved_topic_order(clusters, published) -> list:
+    """The desk's events on RESERVED_TOPICS: least covered topic first, then the best story."""
+    done = Counter(s.get("primary_category") for s in published)
+    picks = [c for c in clusters if hasattr(c, "desk") and c.matched_categories
+             and c.matched_categories[0] in RESERVED_TOPICS and not c.published_match]
+    return sorted(picks, key=lambda c: (done[c.matched_categories[0]], -c.desk["importance"] - c.desk["appeal"]))[:3]
+
+
 def run_hourly_buzz(limit: int = 8):
     """
     Track A: Fast Hourly Path (Automated).
@@ -44,10 +60,10 @@ def run_hourly_buzz(limit: int = 8):
     
     # 1. Fetch fresh candidate articles (progressively widening window if needed)
     candidates = fetch_rss_candidates(max_age_hours=3.0)
-    if not candidates or len(candidates) < limit:
+    if main_news(candidates) < limit:
         print("⚠️ Candidates pool small in 3h window, expanding to 6 hours...")
         candidates = fetch_rss_candidates(max_age_hours=6.0)
-    if not candidates or len(candidates) < limit:
+    if main_news(candidates) < limit:
         print("⚠️ Candidates pool small in 6h window, expanding to 12 hours...")
         candidates = fetch_rss_candidates(max_age_hours=12.0)
     silent = record_fetch_health(rss_fetcher.LAST_FETCH_HEALTH)
@@ -177,7 +193,7 @@ def run_hourly_buzz(limit: int = 8):
     GENERIC_THEMATIC_ENTITIES = {"interim_cabinet", "bnp_politics", "election_commission", "anti_corruption"}
 
     def get_category_cap(cat: str) -> int:
-        # Strictly limit sports and pop-culture to at most 1 slot so serious news dominates
+        # At most one sports and one entertainment story an hour
         if cat in {"sports_fitness", "pop_culture"}:
             return 1
         return MAX_PER_CATEGORY
@@ -296,6 +312,12 @@ def run_hourly_buzz(limit: int = 8):
                 news_requests.missed(requests_db, req, "not_written")
         except Exception as err:
             print(f"   Requested story failed: {err}")
+
+    # Pass 0: one place for tech, sport, entertainment, education or health, the topic
+    # least covered in the last day first. Skipped when none has a story worth publishing.
+    for cluster in reserved_topic_order(clusters, historical_stories):
+        if len(buzz_stories) >= limit or process_and_add_cluster(cluster):
+            break
 
     # Pass 1: National Priority (fill reserved national quota with diverse sections)
     for cluster in clusters:

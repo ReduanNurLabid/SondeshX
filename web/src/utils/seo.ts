@@ -45,6 +45,7 @@ export const SECTIONS: Record<string, { slug: string; bn: string; en: string }> 
   climate_environment: { slug: 'environment', bn: 'পরিবেশ ও জলবায়ু', en: 'Environment & climate' },
   society_education: { slug: 'society', bn: 'সমাজ ও শিক্ষা', en: 'Society & education' },
   sports_fitness: { slug: 'sports', bn: 'খেলাধুলা', en: 'Sports' },
+  pop_culture: { slug: 'entertainment', bn: 'বিনোদন', en: 'Entertainment' },
 };
 
 export const sectionPath = (section: string): string =>

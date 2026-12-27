@@ -48,7 +48,9 @@ QUICK_FEEDS = [
     {"name": "Amar Desh", "url": "https://www.dailyamardesh.com/feed", "language": "bn"},
 ]
 SEARCHES = ("নিহত OR মৃত্যু", "আগুন OR অগ্নিকাণ্ড OR বিস্ফোরণ OR ককটেল", "সংঘর্ষ OR হামলা OR গুলি", "গ্রেপ্তার OR আটক OR পদত্যাগ",
-            "দুর্ঘটনা OR ভূমিকম্প OR ঘূর্ণিঝড়", "রায় OR অবরোধ OR বিক্ষোভ OR হাসিনা", "প্রধানমন্ত্রী OR সরকার OR ঘোষণা")
+            "দুর্ঘটনা OR ভূমিকম্প OR ঘূর্ণিঝড়", "রায় OR অবরোধ OR বিক্ষোভ OR হাসিনা", "প্রধানমন্ত্রী OR সরকার OR ঘোষণা",
+            "ক্রিকেট OR ফুটবল OR বিশ্বকাপ OR চ্যাম্পিয়ন", "এইচএসসি OR এসএসসি OR ভর্তি OR ফলাফল",
+            "জ্বালানি OR বিদ্যুৎ OR গ্যাস OR মূল্যবৃদ্ধি")
 NOTE = ("\n\nTHIS IS AN EARLY REPORT OF BREAKING NEWS. Early facts are often wrong, so:\n"
         "- Say who reported every death, injury, number and cause (police, hospital, fire service, or the newspaper by name).\n"
         "- Name no suspect and no group as responsible unless the source says police or a court named them.\n"
@@ -111,7 +113,8 @@ def headlines(now: datetime) -> List[dict]:
         except Exception as err:  # noqa: BLE001
             print(f"   {str(job[1])[:50]} skipped: {type(err).__name__}")
             return []
-    jobs = [(_feed, f) for f in [*FEEDS.values(), *QUICK_FEEDS]] + [(_search, s) for s in SEARCHES]
+    jobs = [(_feed, f) for f in [*FEEDS.values(), *QUICK_FEEDS]
+            if not (f.get("window_hours") and f.get("region") == "international")] + [(_search, s) for s in SEARCHES]
     with ThreadPoolExecutor(12) as pool:
         found = [r for part in pool.map(safe, jobs) for r in part]
     unique = {}
@@ -174,7 +177,7 @@ For each group answer:
 - happened: true if something has just happened or was just decided. False for statements, reactions, opinions, warnings, speeches, meetings, visits, programmes, previews, daily summaries, round-ups, and for reports about something that happened earlier.
 - published: the P-number of the same event, or null. A big new turn in a published event (first deaths, a much higher toll, a key arrest or verdict) is a new event: null.
 - score, 1 to 10, how much people all over Bangladesh would want to know this within the hour:
-  10 once in years: a government falls, a great disaster. 9 the whole country stops to look: many killed, a national leader dies, is arrested or resigns, a strong earthquake in Bangladesh. 8 the biggest news of an ordinary day: a police officer or well-known person killed, a deadly attack, large fire or crash with several dead in Bangladesh, violence that shuts a city or highway, a decision that changes daily life from now. 7 serious but local or expected: a road accident with one to three dead, an ordinary murder, small arson or crude bombs without deaths. 6 or less: routine arrests, foreign news without Bangladeshis, politics as usual.
+  10 once in years: a government falls, a great disaster. 9 the whole country stops to look: many killed, a national leader dies, is arrested or resigns, a strong earthquake in Bangladesh. 8 the biggest news of an ordinary day: a police officer or well-known person killed, a deadly attack, large fire or crash with several dead in Bangladesh, violence that shuts a city or highway, a decision that changes daily life from now (a new fuel, gas or electricity price, national exam results or exams called off), Bangladesh winning a tournament or a historic match. 7 serious but local or expected: a road accident with one to three dead, an ordinary murder, small arson or crude bombs without deaths. 6 or less: routine arrests, foreign news without Bangladeshis, politics as usual.
 - region: "national" or "international".
 - category: one of {", ".join(INTEREST_CATEGORIES)}.
 - appeal, 1 to 10: how likely an ordinary person scrolling Facebook stops to watch.

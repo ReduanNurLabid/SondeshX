@@ -531,7 +531,7 @@ MUSIC_MOODS = {
 SECTION_MOOD = {
     "governance_law": "serious", "world_diplomacy": "serious", "economy_business": "business",
     "tech_innovation": "uplifting", "climate_environment": "climate", "society_education": "uplifting",
-    "sports_fitness": "sports",
+    "sports_fitness": "sports", "pop_culture": "uplifting",
 }
 # Deaths and suffering never get upbeat music; clashes and disasters get the urgent bed.
 TRAGEDY_WORDS = ("নিহত", "মৃত্যু", "মারা", "হত্যা", "লাশ", "ধর্ষণ", "শিশুর মৃত্যু", "প্রাণহানি", "আত্মহত্যা")

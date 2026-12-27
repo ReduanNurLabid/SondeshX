@@ -14,7 +14,7 @@ const bnDate = (iso?: string) => {
 
 const SECTION_TAGS: Record<string, string> = {
   governance_law: '#রাজনীতি', economy_business: '#অর্থনীতি', world_diplomacy: '#আন্তর্জাতিক',
-  tech_innovation: '#প্রযুক্তি', climate_environment: '#পরিবেশ', society_education: '#সমাজ', sports_fitness: '#খেলা',
+  tech_innovation: '#প্রযুক্তি', climate_environment: '#পরিবেশ', society_education: '#সমাজ', sports_fitness: '#খেলা', pop_culture: '#বিনোদন',
 };
 const PLACES = ['ঢাকা', 'চট্টগ্রাম', 'রাজশাহী', 'খুলনা', 'বরিশাল', 'সিলেট', 'রংপুর', 'ময়মনসিংহ', 'গাজীপুর', 'নারায়ণগঞ্জ',
   'কুমিল্লা', 'কক্সবাজার', 'গোপালগঞ্জ', 'বগুড়া', 'যশোর', 'ফরিদপুর', 'নোয়াখালী', 'টাঙ্গাইল', 'দিনাজপুর', 'পাবনা'];

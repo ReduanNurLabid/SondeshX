@@ -18,7 +18,7 @@ SECTION_TAGS = {
     "tech_innovation": "#প্রযুক্তি",
     "climate_environment": "#পরিবেশ",
     "society_education": "#সমাজ",
-    "sports_fitness": "#খেলা",
+    "sports_fitness": "#খেলা", "pop_culture": "#বিনোদন",
 }
 
 # Divisions and all 64 districts, as Bangladeshi newspapers spell them.

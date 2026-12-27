@@ -21,6 +21,7 @@ from pipeline.config import (
     DESK_MAX_ARTICLES,
     DESK_MIN_IMPORTANCE,
     INTEREST_CATEGORIES,
+    RESERVED_TOPICS,
     TRENDING_SIGNAL_FEEDS,
 )
 from pipeline.models import RawArticle
@@ -39,6 +40,7 @@ BD_OUTLET_BONUS_PER_EXTRA = 0.25  # each additional Bangladeshi outlet carrying 
 BD_OUTLET_BONUS_CAP = 3           # ...counted up to three extra outlets (max +0.75)
 TRENDING_BONUS = 0.5              # in Google News Bangladesh top stories
 PUBLISHED_CONTEXT = 120           # published stories (about a day) shown to the desk for duplicate checks
+FOREIGN_TOPIC_MIN_APPEAL = 6      # foreign tech, sport or entertainment needs this much interest here
 MAX_SIGNAL_BONUS = 1.0            # signals can lift the desk's judgement by at most one point
 
 
@@ -103,7 +105,7 @@ PUBLISHED (stories already on our site in the last day):
 
 TASKS
 1. Group ARTICLES into events. Two articles belong to the same event only when they report the same specific occurrence (same actors, same action, same time). The same topic is not the same event. Match across Bengali and English.
-2. Leave out articles that are not news a mainstream reader needs: sports fixtures, foreign league match reports, celebrity and lifestyle items, product deals, horoscopes, opinion columns, minor local incidents with no wider significance, and individual crimes or disputes that matter only to the people involved.
+2. Leave out articles that are not news a mainstream reader needs: sports fixtures, routine league match reports, celebrity gossip and lifestyle items, product deals, reviews, rumours, buying guides, game tips, horoscopes, opinion columns, minor local incidents with no wider significance, and individual crimes or disputes that matter only to the people involved.
    Reports marked "unverified outlet" are less reliable: do not raise an event's importance because of them, and treat sensational claims that only they report with scepticism.
 3. Score each event's importance from 1 to 10 for a general reader in Bangladesh. Use the whole scale; do not cluster everything around 6-8.
    10: a national turning point that will lead every outlet for days (election result, change of government, major disaster with many deaths).
@@ -117,18 +119,23 @@ TASKS
    Limits:
    - At most two events in this batch may score 8 or more, and only if they truly lead the national news today.
    - An event outside Bangladesh scores at most 6 unless it directly affects Bangladesh or Bangladeshis (migrant workers, trade, fuel and food prices, the region's security).
-   - Sport: Bangladesh national team results in international matches score 6 (cricket especially, which most readers follow); records, series or tournament results, and hosting or selection decisions involving Bangladesh, score 7. Other sport scores at most 4. Entertainment scores at most 4.
+   - Sport: Bangladesh national team results in international matches score 6 (cricket especially, which most readers follow); records, series or tournament results, and hosting or selection decisions involving Bangladesh, score 7. Other sport scores 5 or 6 when millions of Bangladeshis follow it: finals, World Cup and Champions League knockouts, a title won, Argentina or Brazil in a tournament, a transfer, record, injury or retirement of a world star. Routine league matches score at most 4.
+   - Technology, AI, gaming and science: many readers are young. Score 5 or 6 for news they would talk about: a new AI model or tool people can use, a major move, ban or lawsuit by a big company (OpenAI, Google, NVIDIA, Apple, Meta, SpaceX), new graphics cards, phones or consoles, the release, delay or price of a hugely popular game, an esports title, a space launch or landing, a real scientific discovery. 7 if it changes what people in Bangladesh can use or pay. Small company news, funding rounds, opinion and developer notes score at most 4.
+   - Entertainment: score 5 or 6 for real news about artists, films, series or music that Bangladeshis widely know: a death, a court case, a major award, a record, a big release or concert, a ban. Relationships, outfits, social media posts and interviews score at most 3.
    - Statements, speeches, allegations, warnings or reactions by politicians and officials score at most 5, unless they announce an official decision or policy, or reveal significant new facts.
    - Being new, or appearing in TRENDING, does not by itself make an event more important. Judge the consequence for people, not the noise.
    - Score consistently with the PUBLISHED stories: their current scores are shown in brackets.
 4. region: "national" if the event happens in Bangladesh or directly involves Bangladesh, otherwise "international".
-5. category: one of {categories}.
+5. category: one of {categories}. Use tech_innovation for technology, AI, gaming, science and space; pop_culture for film, television, music and other entertainment.
 6. trending: true if the event matches a TRENDING headline.
-7. published: the P-number (integer) of a PUBLISHED story covering the same event, otherwise null. Mark it even if the wording differs or minor details were added; treat the event as new only for a major development (a death toll rising substantially, a new official decision, an arrest or verdict).
+7. published: the number (4 for P4, without the P) of a PUBLISHED story covering the same event, otherwise null. Mark it even if the wording differs or minor details were added; treat the event as new only for a major development (a death toll rising substantially, a new official decision, an arrest or verdict).
 8. appeal: 1 to 10, how likely an ordinary Bangladeshi scrolling Facebook is to stop, watch a short video about this and share it.
-   High: prices of food, fuel, electricity or gas; jobs and wages; exams, admissions and results; holidays; transport, roads and flights; weather and disasters; public safety; health risks such as dengue; major national politics.
+   High: prices of food, fuel, electricity or gas; jobs and wages; exams, admissions and results; holidays; transport, roads and flights; weather and disasters; public safety; health risks such as dengue; major national politics; cricket and football stars; phones, AI tools and popular games; well-known films and artists.
    Low: ceremonial meetings, routine statements, technical policy, minor foreign news.
+   For technology, AI, gaming, science, space, sport and entertainment, judge appeal among Bangladeshis aged 16 to 30, wherever it happened. 7 to 9: new Nvidia graphics cards, a new ChatGPT or Gemini model, a new iPhone or PlayStation, GTA news, a Moon landing, Messi or Shah Rukh Khan. 5 or less: companies, games, people or products most of them have never heard of, and small updates.
    Judge appeal separately from importance: an important but dry story can have low appeal.
+
+Go through all the articles, on every topic, not only the leading stories, and keep separate occurrences as separate events. Score each one honestly and include those below 5: never raise a score to make an event fit. Reviews, lists, "best of" articles, anniversaries, photo collections, how-tos, app or gadget tips, interviews, columns, odd stories and notices from small companies are not news: 3 or less, whatever the topic.
 
 Return JSON only:
 {{"events": [{{"articles": [1, 7], "importance": 8, "region": "national", "category": "governance_law", "trending": true, "published": null, "appeal": 7}}]}}
@@ -232,7 +239,8 @@ def build_desk_events(
     events: List[ClusteredEvent] = []
     used: set = set()
     dropped = {"no valid article numbers": 0, "below importance threshold": 0,
-               "only low-trust sources": 0, "single tier-2 source, minor": 0}
+               "only low-trust sources": 0, "single tier-2 source, minor": 0,
+               "foreign, little interest here": 0}
 
     for raw in raw_events:
         if not isinstance(raw, dict):
@@ -266,6 +274,14 @@ def build_desk_events(
         if best_tier == 2 and len(trusted_outlets) == 1 and importance < 6:
             dropped["single tier-2 source, minor"] += 1
             continue
+        try:
+            appeal = max(1.0, min(10.0, float(raw.get("appeal", importance))))
+        except (TypeError, ValueError):
+            appeal = importance
+        if (raw.get("category") in RESERVED_TOPICS and raw.get("region") == "international"
+                and appeal < FOREIGN_TOPIC_MIN_APPEAL):
+            dropped["foreign, little interest here"] += 1
+            continue
         event = ClusteredEvent(members[0])
         event.articles = members
 
@@ -294,10 +310,6 @@ def build_desk_events(
         # importance_score is the editorial score the site ranks and places by.
         event.importance_score = round(min(10.0, importance + MAX_SIGNAL_BONUS, score), 2)
         event.rank_score = compute_time_decayed_score(event.importance_score, members[0].published_at)
-        try:
-            appeal = max(1.0, min(10.0, float(raw.get("appeal", importance))))
-        except (TypeError, ValueError):
-            appeal = importance
         event.desk = {"importance": importance, "bd_outlets": bd_outlets, "outlets": outlets,
                       "trending": trending_hit, "appeal": appeal}
 

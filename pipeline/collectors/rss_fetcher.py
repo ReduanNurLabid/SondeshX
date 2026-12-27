@@ -46,8 +46,9 @@ def parse_entry_datetime(entry) -> Optional[datetime.datetime]:
     return None
 
 def is_excluded(title: str, summary: str = "") -> bool:
-    """Checks whether an article falls into excluded categories (sports, showbiz, gossip)."""
-    text = (title + " " + summary).lower()
+    """True for headlines that are never news (shopping, horoscopes, TV guides). Only the headline
+    counts: a word somewhere in the summary says nothing about the story."""
+    text = title.lower()
     for kw in EXCLUSION_KEYWORDS:
         kw_clean = kw.strip().lower()
         if not kw_clean:
@@ -158,7 +159,8 @@ def fetch_rss_candidates(max_age_hours: Optional[float] = None, feed_cap: Option
             health["status"] = "ok" if entries else "empty"
 
             feed_added = 0
-            cap = feed_cap or TRUST_INTAKE.get(source_trust(feed_meta["name"]), MAX_PER_FEED)
+            cap = feed_meta.get("cap") or feed_cap or TRUST_INTAKE.get(source_trust(feed_meta["name"]), MAX_PER_FEED)
+            window = max_age_hours and max(max_age_hours, feed_meta.get("window_hours", 0))
 
             for entry in entries:
                 if feed_added >= cap:
@@ -176,14 +178,14 @@ def fetch_rss_candidates(max_age_hours: Optional[float] = None, feed_cap: Option
 
                 # Strict Freshness Filter for Live Hourly Wires.
                 # An entry with no readable date cannot be shown to be fresh, so it is dropped.
-                if max_age_hours is not None:
+                if window is not None:
                     if not pub_dt:
                         continue
                     age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
-                    if age_hours > max_age_hours or age_hours < -0.5:
+                    if age_hours > window or age_hours < -0.5:
                         continue
 
-                # Filter out sports, entertainment, horoscope, petty crime
+                # Filter out shopping, horoscopes, TV guides, petty crime
                 if is_excluded(title, summary):
                     continue
 

@@ -30,6 +30,7 @@ const SECTIONS = [
   ['environment', 'পরিবেশ ও জলবায়ু', ['climate_environment', 'climate_delta', 'environment', 'climate']],
   ['society', 'সমাজ ও শিক্ষা', ['society_education', 'education', 'society', 'health']],
   ['sports', 'খেলাধুলা', ['sports_fitness', 'sports']],
+  ['entertainment', 'বিনোদন', ['pop_culture', 'culture', 'entertainment']],
 ].map(([slug, name, keys]) => ({ slug, name, keys, url: `${SITE_URL}/section/${slug}/` }));
 const sectionOf = (s) => {
   const c = String(s.primary_category || '').toLowerCase().replace(/ /g, '_');

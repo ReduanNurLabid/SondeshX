@@ -26,7 +26,7 @@ const MUSIC_MOODS: Record<string, string[]> = {
 export const MUSIC_START: Record<string, number> = { '/reel_music.mp3': 4 };
 const SECTION_MOOD: Record<string, string> = {
   governance_law: 'serious', world_diplomacy: 'serious', economy_business: 'business',
-  tech_innovation: 'uplifting', climate_environment: 'climate', society_education: 'uplifting', sports_fitness: 'sports',
+  tech_innovation: 'uplifting', climate_environment: 'climate', society_education: 'uplifting', sports_fitness: 'sports', pop_culture: 'uplifting',
 };
 const TRAGEDY_WORDS = ['নিহত', 'মৃত্যু', 'মারা', 'হত্যা', 'লাশ', 'ধর্ষণ', 'শিশুর মৃত্যু', 'প্রাণহানি', 'আত্মহত্যা'];
 const URGENT_WORDS = ['হামলা', 'সংঘর্ষ', 'বিস্ফোরণ', 'ককটেল', 'আগুন', 'অগ্নি', 'গুলি', 'গ্রেপ্তার', 'বিক্ষোভ',

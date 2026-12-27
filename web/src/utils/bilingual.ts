@@ -74,7 +74,7 @@ export function getLocalizedCategory(cat: string, isBangla: boolean): string {
         return 'খেলাধুলা';
       case 'pop_culture':
       case 'culture':
-        return 'সংস্কৃতি ও বিনোদন';
+        return 'বিনোদন';
       default:
         return 'চলতি ঘটনাবলী';
     }
@@ -117,7 +117,7 @@ export function getLocalizedCategory(cat: string, isBangla: boolean): string {
         return 'Sports';
       case 'pop_culture':
       case 'culture':
-        return 'Culture & Entertainment';
+        return 'Entertainment';
       default:
         return 'Current Affairs';
     }
