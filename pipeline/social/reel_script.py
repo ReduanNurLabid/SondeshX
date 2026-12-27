@@ -213,6 +213,8 @@ def end_scene(story: dict) -> dict:
     question = reel_language.field(story, "question") or ("" if lang == "bn" else reel_language.word(story, "question"))
     if question and not reel_opening.is_tragedy(story):
         first = re.split(r"(?<=\?)\s", question)[0]
+        if tell.lower() not in question.lower():      # the voice says the button too, or the end sounds cut off
+            question = f"{question.strip()} {tell}{'।' if lang == 'bn' else '.'}"
         return {"kind": "end", "say": question, "title": first, "plate": tell}
     return {"kind": "end", "say": say, "title": title, "plate": plate}
 

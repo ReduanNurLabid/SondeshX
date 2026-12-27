@@ -93,7 +93,7 @@ jobs:
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt playwright edge-tts opencv-python-headless==5.0.0.93   # opencv: finds the close-ups
+          pip install -r requirements.txt playwright opencv-python-headless==5.0.0.93   # opencv: finds the close-ups
           python -m playwright install --with-deps chromium
           sudo apt-get install -y --no-install-recommends ffmpeg fonts-beng
           cd web && pnpm install --frozen-lockfile
@@ -134,7 +134,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           IG_POSTING: ${{ vars.IG_POSTING || 'on' }}   # set the repo variable to "off" to stop Instagram posts
-          REEL_DESIGN: ${{ vars.REEL_DESIGN || 'scenes' }}   # Reels made on Telegram: scenes, or classic for the earlier look
+          REEL_DESIGN: ${{ vars.REEL_DESIGN || 'scenes' }}   # automatic and Telegram Reels: scenes, or classic for the earlier look
           REEL_OPENING: ${{ inputs.opening || vars.REEL_OPENING || 'classic' }}   # classic, test (old and new share the Reels) or quick
           PYTHONPATH: .
         run: |

@@ -37,6 +37,7 @@ class Base(unittest.TestCase):
                   mock.patch.object(post_reel, "build_voiceover", return_value=("a", [], 26.0)),
                   mock.patch.object(post_reel, "render_video", side_effect=lambda *a, **k: self.while_rendering()),
                   mock.patch.object(post_reel, "mux"),
+                  mock.patch("pipeline.social.scene_reel.render", side_effect=self.draw_scenes),
                   mock.patch.object(post_reel.os.path, "getsize", return_value=2048),
                   mock.patch.object(post_reel, "upload_reel", side_effect=upload),
                   mock.patch.object(post_reel, "comment_link", return_value=None),
@@ -45,6 +46,11 @@ class Base(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
         self.while_rendering = lambda: "video"
+
+    def draw_scenes(self, db, story, *args, use_voice=True, **kwargs):
+        self.while_rendering()
+        story["_voice_used"] = use_voice
+        return 36.0, {"design": "scenes"}
 
     def tg(self, method, **params):
         if method == "sendMessage":

@@ -56,7 +56,7 @@ export function draftScenes(s: CapsuleStory, lang: Lang): EditScene[] {
   const sad = TRAGEDY.some((w) => [field(s, 'title', 'bn'), field(s, 'hook', 'bn'), field(s, 'lead', 'bn')].join(' ').includes(w));
   const question = f('question') || (lang === 'en' ? 'What do you think? Tell us in the comments.' : '');
   const end: EditScene = question && !sad
-    ? { kind: 'end', say: question, title: question.split(/(?<=\?)\s/)[0], plate: tell }
+    ? { kind: 'end', say: question.toLowerCase().includes(tell.toLowerCase()) ? question : `${question.trim()} ${tell}${lang === 'bn' ? '।' : '.'}`, title: question.split(/(?<=\?)\s/)[0], plate: tell }
     : { kind: 'end', say, title, plate };
   return [{ kind: 'hook', say: hook }, ...said.map((t) => ({ kind: 'photo' as const, say: t })), end];
 }
