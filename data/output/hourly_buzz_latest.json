@@ -1,85 +1,9 @@
 {
-  "updated_at": "2026-12-27T01:00:56.858943",
-  "total_stories": 5,
+  "updated_at": "2026-12-27T02:00:54.571650",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "c06f6e3e-0151-5b91-a568-b8bfd286738c",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Climate",
-        "#Environment"
-      ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/feri-night-20261227062146.jpg?cid=508269",
-      "image_caption": null,
-      "published_at": "2026-12-27T00:21:46+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4653,
-      "sources": [
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/508269",
-          "title": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ",
-          "snippet": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ",
-        "title_en": "Ferry movement suspended on Paturia-Goalundo river route due to dense fog",
-        "summary_bn": "ঘন কুয়াশার কারণে বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্পোরেশন পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ রেখেছে।",
-        "summary_en": "The Bangladesh Inland Water Transport Corporation has suspended ferry services on the Paturia-Goalundo river route due to dense fog.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T00:21:46+00:00",
-        "lead_bn": "ঘন কুয়াশার কারণে বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্পোরেশন পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ রেখেছে।",
-        "lead_en": "The Bangladesh Inland Water Transport Corporation has suspended ferry services on the Paturia-Goalundo river route due to dense fog.",
-        "bullets_bn": [
-          "রোববার ২৭ ডিসেম্বর ভোর রাত ৪টা ৪০ মিনিট থেকে ফেরি চলাচল বন্ধ রাখা হয়।",
-          "বিআইডব্লিউটিসি আরিচা কার্যালয়ের ভারপ্রাপ্ত উপ-মহাব্যবস্থাপক আব্দুস সালাম বিষয়টি নিশ্চিত করেছেন।",
-          "কুয়াশা তীব্র আকার ধারণ করলে চ্যানেলের বিকন বাতি ও মার্কিং পয়েন্ট কিছুই দেখা যাচ্ছিল না।"
-        ],
-        "bullets_en": [
-          "Ferry services were suspended from 4:40 am 27 December.",
-          "Md Abdus Salam, acting deputy general manager of BIWTC's Aricha office, confirmed the matter.",
-          "As the fog became intense, neither the channel beacon lights nor marking points were visible."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ঘন কুয়াশার কারণে পাটুরিয়া দৌলতদিয়া নৌরুটে ফেরি চলাচল ব্যাহত হচ্ছিল। কুয়াশা তীব্র আকার ধারণ করলে চ্যানেলের বিকন বাতি ও মার্কিং পয়েন্ট কিছুই দেখা যাচ্ছিল না। পরে দুর্ঘটনা এড়াতে ভোর রাত ৪টা ৪০ মিনিট থেকে এ নৌরুটে ফেরি চলাচল সম্পূর্ণ বন্ধ ঘোষণা করা হয়। যাত্রী ও যানবাহনের নিরাপত্তার স্বার্থে ফেরি চলাচল বন্ধ রাখা হয়েছে বলে জানিয়েছেন বিআইডব্লিউটিসি আরিচা কার্যালয়ের ভারপ্রাপ্ত উপ-মহাব্যবস্থাপক আব্দুস সালাম।",
-        "details_en": "Ferry movement on the Paturia-Goalundo river route was being disrupted due to fog. When the fog became intense, nothing including the channel's beacon lights and marking points was visible. Later, to avoid accidents, ferry movement on this route was completely suspended from 4:40 am. BIWTC Aricha office acting deputy general manager Abdus Salam stated that the ferry services were kept suspended in the interest of the safety of passengers and vehicles.",
-        "hook_bn": "পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "ফেরি চলাচল বন্ধ",
-          "পাটুরিয়া-দৌলতদিয়া রুট",
-          "ঘন কুয়াশা"
-        ],
-        "share_value": true,
-        "question_bn": "ঘন কুয়াশার কারণে আপনার যাতায়াতে কখনো কি এমন ভোগান্তি হয়েছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T01:02:03.092947+00:00"
-      }
-    },
-    {
-      "story_id": "ce3f2181-ae4f-52a7-89a0-5da04a29b0d0",
+      "story_id": "2efa3a80-1c74-56be-9cf5-460d77ade13b",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -89,300 +13,137 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/atok-20261227061637.jpg?cid=508268",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-26%2Filmbxx6m%2FCapture.PNG?rect=0%2C117%2C1149%2C603&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
       "image_caption": null,
-      "published_at": "2026-12-27T00:16:37+00:00",
+      "published_at": "2026-12-26T23:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4481,
+      "importance_score": 8.5,
+      "rank_score": 6.0675,
       "sources": [
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/508268",
-          "title": "রাজধানীতে যুবদলের ঘেরাওয়ের পর পত্রিকা অফিস থেকে আটক ১৭",
-          "snippet": "রাজধানীতে যুবদলের ঘেরাওয়ের পর পত্রিকা অফিস থেকে আটক ১৭"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/h26l88ftq9",
+          "title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ",
+          "snippet": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাজধানীর কদমতলীতে পত্রিকা অফিস থেকে ১৭ জন আটক",
-        "title_en": "Seventeen detained from newspaper office in city's Kadamtali",
-        "summary_bn": "রাজধানীর কদমতলী থানার ধোলাইপাড়ে একটি পত্রিকা অফিস থেকে নারীসহ ১৭ জনকে আটক করেছে পুলিশ।",
-        "summary_en": "Police detained seventeen people, including women, from a newspaper office at Dholaipar in the capital's Kadamtali police station area.",
+        "title_bn": "ফরিদপুরের ভাঙ্গায় সংঘর্ষে বিজিবির গাড়িতে আগুন ও এক তরুণ নিহত",
+        "title_en": "Clashes in Faridpur set BGB vehicles on fire and kill youth",
+        "summary_bn": "ফরিদপুরের ভাঙ্গায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সংঘর্ষে ছয়টি গাড়ি পুড়িয়ে দেওয়া হয়েছে এবং এক তরুণ নিহত হয়েছেন।",
+        "summary_en": "Clashes between security forces and banned Awami League activists in Faridpur's Bhanga burnt six vehicles and killed a youth.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-27T00:16:37+00:00",
-        "lead_bn": "রাজধানীর কদমতলী থানার ধোলাইপাড়ে একটি পত্রিকা অফিস থেকে নারীসহ ১৭ জনকে আটক করেছে পুলিশ।",
-        "lead_en": "Police detained seventeen people, including women, from a newspaper office at Dholaipar in the capital's Kadamtali police station area.",
+        "published_at": "2026-12-26T23:00:00+00:00",
+        "lead_bn": "ফরিদপুরের ভাঙ্গায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সংঘর্ষে ছয়টি গাড়ি পুড়িয়ে দেওয়া হয়েছে এবং এক তরুণ নিহত হয়েছেন।",
+        "lead_en": "Clashes between security forces and banned Awami League activists in Faridpur's Bhanga burnt six vehicles and killed a youth.",
         "bullets_bn": [
-          "বেআইনি ও ষড়যন্ত্রমূলক কর্মকাণ্ডের অভিযোগে স্থানীয় যুবদল নেতাকর্মীরা অফিসটি ঘেরাও করে পুলিশকে খবর দেন।",
-          "আটকদের মধ্যে একজন পত্রিকার কার্ডধারী কর্মী ও সিরাজগঞ্জ জেলা যুব মহিলা লীগের সাবেক যুগ্ম সাধারণ সম্পাদক।",
-          "বাকিদের মধ্যে চায়ের দোকানদার, রিকশাচালক এবং অনলাইনে বিজ্ঞাপন দিতে আসা কয়েকজন রয়েছেন বলে পুলিশ জানিয়েছে।"
+          "সংঘর্ষে তিনটি বিজিবির গাড়িসহ মোট ছয়টি গাড়ি ভাঙচুর করে পোড়ানো হয়েছে এবং চার বিজিবি সদস্য আহত হয়েছেন।",
+          "পুলিশ জানিয়েছে, সহিংসতার কারণে পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ রয়েছে।",
+          "ফরিদপুর ছাড়াও গোপালগঞ্জসহ আরও সাত জেলায় নাশকতা এবং সিরাজগঞ্জে বাস ও প্রাইভেট কারে আগুন দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "Local Jubo Dal leaders and activists surrounded the office and informed police over allegations of illegal and conspiratorial activities.",
-          "Among the detainees is a card-holding worker of the newspaper and former joint general secretary of Sirajganj district Jubo Mohila League.",
-          "Police stated that the rest include a tea vendor, a rickshaw puller, and some individuals who came to place online advertisements."
+          "Clashes smashed and burned six vehicles including three BGB cars, injuring four BGB members.",
+          "Police stated that traffic movement through the Padma Bridge to twenty-one districts remains suspended due to the violence.",
+          "Sabotage occurred in seven other districts including Gopalganj besides Faridpur, and buses and private cars were set on fire in Sirajganj."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "স্থানীয় যুবদল নেতাকর্মীরা প্রতিদিন খবর২৪ নামের পত্রিকা অফিসটি ঘেরাও করেন এবং পুলিশকে খবর দেন। পরে পুলিশ গিয়ে অফিসের ভেতর থেকে ১৭ জনকে আটক করে থানায় নিয়ে আসে। কদমতলী থানার পরিদর্শক তদন্ত সজীব কুমার বাড়ৈ জানান, বিষয়টি যাচাই-বাছাই করা হচ্ছে এবং এখনো এ বিষয়ে কোনো চূড়ান্ত সিদ্ধান্ত হয়নি। আটকদের মধ্যে কার্ডধারী কর্মীসহ বিভিন্ন পেশার মানুষ রয়েছেন।",
-        "details_en": "local Jubo Dal leaders and activists surrounded the newspaper office named Protidin Khobor24 and informed the police. Later, police went inside the office and detained 17 people, bringing them to the police station. Kadamtali police station inspector investigation Sojib Kumar Barai stated that the matter is being scrutinized and no final decision has been made yet. Among the detainees are card-holding workers and people from various professions.",
-        "hook_bn": "পত্রিকা অফিসে যুবদলের ঘেরাও, আটক ১৭",
+        "impact_bn": "পদ্মা সেতু হয়ে ২১ জেলার যান চলাচল বন্ধ রয়েছে।",
+        "impact_en": "Traffic movement through the Padma Bridge to twenty-one districts is suspended.",
+        "details_bn": "ফরিদপুরের ভাঙ্গায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা দেশীয় অস্ত্র নিয়ে মহাসড়ক ও এক্সপ্রেসওয়েতে অবরোধ ও হামলা চালান। এ সময় ককটেল বিস্ফোরণ ও গুলি ছোঁড়ার ঘটনা ঘটে এবং বিএনপির নেতাকর্মীরা এলাকা থেকে সরে যান।",
+        "details_en": "Banned Awami League activists with domestic weapons carried out blockades and attacks on highways and expressways in Faridpur's Bhanga. During this time, cocktail explosions and gunfire occurred, and BNP activists moved away from the area.",
+        "hook_bn": "ভাঙ্গায় বিজিবির গাড়িতে আগুন ও সংঘর্ষ",
         "kicker_bn": null,
-        "beats_bn": [
-          "অফিস ঘেরাও",
-          "কদমতলী",
-          "আটক ১৭ জন"
-        ],
+        "beats_bn": null,
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 8.0,
       "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
+      "trending": true,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-27T01:02:03.092947+00:00"
+        "checked_at": "2026-12-27T02:01:37.746556+00:00"
       }
     },
     {
-      "story_id": "bec00a1b-76a6-5659-a020-ee6418a611c0",
-      "primary_category": "world_diplomacy",
+      "story_id": "b166ff53-0b99-502d-a41e-028ceddbcd66",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy"
+        "governance_law",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#KataibHezbollah",
-        "#USEmbassy",
-        "#AlialZaidi",
-        "#Iraq"
+        "#Chapainawabganj",
+        "#Gomostapur",
+        "#AwamiLeague",
+        "#BangladeshPolice"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303552-1798321490.jpg?resize=1920%2C1440",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187325/21285.jpg",
       "image_caption": null,
-      "published_at": "2026-12-26T23:53:03+00:00",
+      "published_at": "2026-12-27T02:01:05.742356+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3408,
+      "importance_score": 7.0,
+      "rank_score": 4.8987,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-          "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-          "snippet": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/seven-cops-injured-in-attack-by-al-in-chapainawabganj",
+          "title": "Seven cops injured in attack by AL in Chapainawabganj",
+          "snippet": "Seven cops injured in attack by AL in Chapainawabganj"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইরাকে নিরাপত্তা বাহিনী মোতায়েন ও মার্কিন দূতাবাসের কাছে কাতাইব হিজবুল্লাহর সতর্কতা জারি",
-        "title_en": "Iraq deploys forces and Kataib Hezbollah issues US embassy alert",
-        "summary_bn": "ইরাকে তীব্র উত্তেজনার মধ্যে কাতাইব হিজবুল্লাহ মার্কিন দূতাবাসের কাছে অবস্থানরত বাসিন্দাদের এলাকা এড়িয়ে চলার নির্দেশ দেওয়ার পর দেশজুড়ে নিরাপত্তা বাহিনী মোতায়েন করা হয়েছে।",
-        "summary_en": "Tensions have reached a fever pitch in Iraq as Kataib Hezbollah ordered residents near the US Embassy to avoid the area and security forces were deployed.",
+        "title_bn": "চাঁপাইনবাবগঞ্জে সংঘর্ষে সাত পুলিশ সদস্য আহত",
+        "title_en": "Seven police members injured in clash in Chapainawabganj",
+        "summary_bn": "চাঁপাইনবাবগঞ্জের গোমস্তাপুরে পুলিশের ওপর হামলা ও ভাঙচুরের ঘটনায় সাত পুলিশ সদস্য আহত হয়েছেন।",
+        "summary_en": "Seven police members were injured following an attack and vandalism on law enforcers in Gomostapur upazila of Chapainawabganj.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-26T23:53:03+00:00",
-        "lead_bn": "ইরাকে তীব্র উত্তেজনার মধ্যে কাতাইব হিজবুল্লাহ মার্কিন দূতাবাসের কাছে অবস্থানরত বাসিন্দাদের এলাকা এড়িয়ে চলার নির্দেশ দেওয়ার পর দেশজুড়ে নিরাপত্তা বাহিনী মোতায়েন করা হয়েছে।",
-        "lead_en": "Tensions have reached a fever pitch in Iraq as Kataib Hezbollah ordered residents near the US Embassy to avoid the area and security forces were deployed.",
+        "published_at": "2026-12-27T02:01:05.742356+00:00",
+        "lead_bn": "চাঁপাইনবাবগঞ্জের গোমস্তাপুরে পুলিশের ওপর হামলা ও ভাঙচুরের ঘটনায় সাত পুলিশ সদস্য আহত হয়েছেন।",
+        "lead_en": "Seven police members were injured following an attack and vandalism on law enforcers in Gomostapur upazila of Chapainawabganj.",
         "bullets_bn": [
-          "ইরানপন্থী সশস্ত্র গোষ্ঠী কাতাইব হিজবুল্লাহ স্থানীয় সময় সন্ধ্যা ছয়টা থেকে বাসিন্দাদের দূতাবাসের অন্তত ২৫০ মিটার দূরে থাকার নির্দেশ দিয়েছে।",
-          "গোষ্ঠীটি ইরাকের প্রধানমন্ত্রী আলী আল-জাইদির মালিকানাধীন ব্যাংক থেকে তিন দিনের মধ্যে আমানত তুলে নিতে এবং সংশ্লিষ্ট কোম্পানির কর্মীদের চাকরি ছাড়ার নির্দেশ দিয়েছে।",
-          "নিরাপত্তা মিডিয়া সেল জানিয়েছে, প্রধানমন্ত্রী আলী আল-জাইদি সারা দেশে বাহিনীগুলোকে সর্বোচ্চ সতর্ক ও কম্ব্যাট প্রস্তুতি গ্রহণের নির্দেশ দিয়েছেন।"
+          "ঘটনার সময় একটি গ্রামীণ ব্যাংক অফিস এবং দুটি বেসরকারি মোটরসাইকেলে আগুন দেওয়া হয়।",
+          "অতিরিক্ত পুলিশ সুপার এএনএম ওয়াসিম ফিরোজ জানান, নিষিদ্ধ ঘোষিত আওয়ামী লীগের নেতাকর্মীরা সেখানে নাশকতার উদ্দেশ্যে জড়ো হয়েছিল।",
+          "পরিস্থিতি নিয়ন্ত্রণে আনতে পুলিশ প্রথমে টিয়ারশেল ও পরে শটগানের গুলি ছোড়ে।"
         ],
         "bullets_en": [
-          "The Iran-aligned armed group Kataib Hezbollah ordered residents to stay at least 250 metres away from the embassy starting at 6pm local time on Saturday.",
-          "The group gave a three-day deadline to depositors at a bank belonging to Prime Minister Ali al-Zaidi to withdraw funds and employees to quit jobs.",
-          "The Security Media Cell stated that Prime Minister Ali al-Zaidi ordered forces to raise their alert and combat readiness to the highest levels nationwide."
+          "A Grameen Bank office and two private motorcycles were set on fire during the incident.",
+          "Additional Superintendent of Police ANM Wasim Firoz said activists of the banned Awami League gathered there for subversive activities.",
+          "Police initially fired tear gas shells and later used shotgun rounds to bring the situation under control."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইরাকের প্রধানমন্ত্রী আলী আল-জাইদির নেতৃত্বাধীন দেশটিতে অনানুষ্ঠানিক সশস্ত্র গোষ্ঠীগুলোর বিরুদ্ধে সরকারি অভিযানের অংশ হিসেবে এই ঘটনা ঘটেছে। এর আগে নিরাপত্তা বাহিনী কাতাইব হিজবুল্লাহ ও দলটির সঙ্গে যুক্ত হুকুক মুভমেন্টের নেতাদের লক্ষ্য করে ধারাবাহিক গ্রেপ্তার অভিযান পরিচালনা করে। রাজনৈতিক বিশ্লেষক সাজাদ জিয়াদ আলজাজিরাকে জানান, কাতাইব হিজবুল্লাহর সদস্যদের গ্রেপ্তার নিরাপত্তা বাহিনী মোতায়েনের চেয়েও বেশি তাৎপর্যপূর্ণ।",
-        "details_en": "The statements followed government arrests as part of Prime Minister Ali al-Zaidi's campaign to crack down on unofficial armed groups in Iraq. Security forces carried out a wave of arrests targeting leaders of Kataib Hezbollah and the Huqooq Movement, an Iraqi official told Al Jazeera. Iraqi political analyst Sajad Jiyad told Al Jazeera that the arrests of Kataib Hezbollah members are more significant than the deployment of security forces.",
-        "hook_bn": "মার্কিন দূতাবাসের কাছে অবস্থান এড়িয়ে চলার নির্দেশ",
+        "details_bn": "সাঁতোড়পুর বাজারে নিষিদ্ধ ঘোষিত আওয়ামী লীগ ও এর অঙ্গ সংগঠনের নেতাকর্মীরা নাশকতার উদ্দেশ্যে সমবেত হচ্ছে—এমন খবরের ভিত্তিতে গোমস্তাপুর থানার ভারপ্রাপ্ত কর্মকর্তা ২০ জন পুলিশ সদস্য নিয়ে সেখানে যান। পুলিশ পৌঁছানোর পর বিভিন্ন দিক থেকে ইটপাটকেল নিক্ষেপ করা হলে পুলিশ আত্মরক্ষার্থে টিয়ারশেল ও শটগানের গুলি ছোড়ে। রাস্তা পরিষ্কার করার পর পুলিশ চলে গেলে দলটি পুনরায় একত্রিত হয়ে দুই শ গজ দূরে অবস্থিত একটি গ্রামীণ ব্যাংক অফিস, রাস্তার ওপর টায়ার এবং দুটি মোটরসাইকেলে আগুন দেয়।",
+        "details_en": "Based on information that leaders and activists of the banned Awami League and its associate organisations were gathering at Santoshpur Bazar for subversive activities, the officer-in-charge of Gomostapur Police Station went to the spot with 20 police personnel. As they reached, people began hurling bricks and stones, prompting police to use tear gas and shotgun rounds in self-defence. After police cleared the area and left, the group regrouped and set fire to a Grameen Bank office located around 200 yards away, tyres on the road, and two private motorcycles.",
+        "hook_bn": "গোমস্তাপুরে পুলিশের ওপর হামলা, আহত ৭",
         "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "সতর্কতা জারি",
-          "মার্কিন দূতাবাস",
-          "কাতাইব হিজবুল্লাহ"
-        ],
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T01:02:03.092947+00:00"
-      }
-    },
-    {
-      "story_id": "22adabaf-5e1c-5da8-951e-f0a0ef49c1cd",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#Israel",
-        "#GadiEisenkot",
-        "#TelAviv"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/h3juxp/article71861177.ece/alternates/LANDSCAPE_1200/2026-12-26T233832Z_1960935907_RC2ZFPA4TVJM_RTRMADP_3_ISRAEL-PROTESTS.JPG",
-      "image_caption": null,
-      "published_at": "2026-12-26T23:49:06+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3319,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-          "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-          "snippet": "Israel’s latest anti-government protest turns violent as new leader warns against incitement"
-        },
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
-          "snippet": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-          "snippet": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইসরায়েলে সরকারবিরোধী বিক্ষোভ সহিংসতায় রূপ নিয়েছে",
-        "title_en": "Israel anti-government protest turns violent",
-        "summary_bn": "তেল আবিবে নতুন সরকারের বিরুদ্ধে আয়োজিত বিক্ষোভ সহিংসতায় রূপ নিলে হাজার হাজার মানুষ অংশ নেন এবং অনেকে পুলিশের সাথে সংঘর্ষে জড়ান।",
-        "summary_en": "Thousands of Israelis gathered for anti-government protests in Tel Aviv, with some demonstrators clashing with police and throwing bottles.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-26T23:49:06+00:00",
-        "lead_bn": "তেল আবিবে নতুন সরকারের বিরুদ্ধে আয়োজিত বিক্ষোভ সহিংসতায় রূপ নিলে হাজার হাজার মানুষ অংশ নেন এবং অনেকে পুলিশের সাথে সংঘর্ষে জড়ান।",
-        "lead_en": "Thousands of Israelis gathered for anti-government protests in Tel Aviv, with some demonstrators clashing with police and throwing bottles.",
-        "bullets_bn": [
-          "পুলিশের সাথে সংঘর্ষ ও প্রধান মহাসড়ক বন্ধ করে বিক্ষোভের সময় ১৩ জন থেকে ৩১ জন পুলিশ সদস্য আহত হয়েছেন।",
-          "প্রধানমন্ত্রী গাদি আইসেনকোট বিক্ষোভের সময় বিপজ্জনক উসকানির নিন্দা জানিয়ে বলেছেন যে কয়েকজনকে গ্রেপ্তার করা হয়েছে।",
-          "ন্যাশনাল সিকিউরিটি কাউন্সিলের নেতৃত্বে সহিংসতা ও উসকানি নিয়ে একটি বিশেষ আলোচনা অনুষ্ঠিত হবে।"
-        ],
-        "bullets_en": [
-          "Police reported that 13 to 31 officers were injured during the protests as demonstrators clashed with security forces.",
-          "Prime Minister Gadi Eisenkot warned against dangerous incitement and stated that several people had been arrested.",
-          "A special discussion led by the National Security Council will be convened on violence and incitement."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "তেল আবিবে প্রধানমন্ত্রী গাদি আইসেনকোটের নতুন সরকারের বিরুদ্ধে আয়োজিত এই বিক্ষোভে ডানপন্থী সমর্থক ও আগের প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহুর মিত্ররা অংশ নেন। বিক্ষোভকারীরা প্রধান মহাসড়কে অবস্থান নিলে পুলিশ দুই হাজার কর্মকর্তা মোতায়েন করে এবং জলকামান ব্যবহার করে। পুলিশ জানায়, সংসদ সদস্যসহ নির্বাচিত কর্মকর্তাদের বিরুদ্ধে হুমকি দেওয়ার সন্দেহে অন্তত দুইজনকে গ্রেপ্তার করা হয়েছে।",
-        "details_en": "The demonstrations against Prime Minister Gadi Eisenkot's government included right-wing supporters and allies of former premier Benjamin Netanyahu. Protesters spilled onto Tel Aviv's main highway as police deployed 2,000 officers and used water cannons and stun grenades. Police reported arresting at least two people suspected of making threats against elected officials.",
-        "hook_bn": "ইসরায়েলে সরকারবিরোধী বিক্ষোভে সংঘর্ষ ও সহিংসতা",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "সংঘর্ষ ও সহিংসতা",
-          "তেল আবিব",
-          "হাজার হাজার বিক্ষোভকারী"
+          "পুলিশের ওপর হামলা",
+          "গোমস্তাপুর বাজার",
+          "আহত ৭ পুলিশ"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T01:02:03.092947+00:00"
-      }
-    },
-    {
-      "story_id": "671be4b0-29f2-5deb-a7e4-923267da0659",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#OSCE",
-        "#Vienna",
-        "#Switzerland",
-        "#Europe"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-26T23:05:52+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2369,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-          "title": "How Europe’s security organisation narrowly avoided a breakdown",
-          "snippet": "How Europe’s security organisation narrowly avoided a breakdown"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নেতৃত্বের অচলাবস্থা এড়াল ইউরোপীয় নিরাপত্তা সংস্থা ওএসসিই",
-        "title_en": "European security organisation OSCE avoids leadership impasse",
-        "summary_bn": "ভিয়েনায় জরুরি বৈঠকে ইউরোপের বৃহত্তম আঞ্চলিক নিরাপত্তা সংস্থা ওএসসিই-এর ৫৭টি অংশগ্রহণকারী রাষ্ট্র আগামী চার বছরের নেতৃত্ব নিয়ে একটি সমঝোতা চুক্তি করেছে।",
-        "summary_en": "The 57 participating states of Europe's largest regional security organisation, the OSCE, reached a compromise agreement on leadership at an emergency meeting in Vienna.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-26T23:05:52+00:00",
-        "lead_bn": "ভিয়েনায় জরুরি বৈঠকে ইউরোপের বৃহত্তম আঞ্চলিক নিরাপত্তা সংস্থা ওএসসিই-এর ৫৭টি অংশগ্রহণকারী রাষ্ট্র আগামী চার বছরের নেতৃত্ব নিয়ে একটি সমঝোতা চুক্তি করেছে।",
-        "lead_en": "The 57 participating states of Europe's largest regional security organisation, the OSCE, reached a compromise agreement on leadership at an emergency meeting in Vienna.",
-        "bullets_bn": [
-          "সমঝোতা অনুযায়ী, ২০২৭ সালের ১ জানুয়ারি নরওয়ে এবং পরবর্তীতে যথাক্রমে আজারবাইজান, অস্ট্রিয়া ও আর্মেনিয়া সংস্থার সভাপতিত্ব করবে।",
-          "সুইজারল্যান্ডের নেতৃত্বে কয়েক মাসের কঠিন আলোচনার পর ভিয়েনার হফবার্গ প্যালেসে এই সমঝোতা চুক্তি হয়।",
-          "সুইজারল্যান্ডের পররাষ্ট্রমন্ত্রী ইগনাজিও ক্যাসিস একে সংস্থার ধারাবাহিকতা নিশ্চিত করার ক্ষেত্রে একটি বড় পদক্ষেপ বলে উল্লেখ করেছেন।"
-        ],
-        "bullets_en": [
-          "Under the compromise, Norway assumes the chairmanship on January 1, 2027, followed by Azerbaijan, Austria and Armenia.",
-          "The agreement was reached at Vienna's Hofburg Palace after months of difficult negotiations under Switzerland's leadership.",
-          "Swiss Foreign Minister Ignazio Cassis called the compromise a major step toward ensuring the organisation's continuity."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সুইজারল্যান্ডের নেতৃত্বে ক্রিসমাসের ছুটির মধ্যেও কূটনৈতিক আলোচনার মাধ্যমে এই চুক্তি হয়। এটি বাস্তবায়ন হলে সংস্থাটি তার ৫১ বছরের ইতিহাসে সবচেয়ে গুরুতর প্রাতিষ্ঠানিক সংকট এড়াতে পারবে। সিদ্ধান্তের চূড়ান্ত অনুমোদনের জন্য পাঁচ দিনের নীরবতা পদ্ধতি অনুসরণ করা হচ্ছে।",
-        "details_en": "The agreement was reached after months of difficult negotiations under Switzerland's leadership that plucked diplomats out of their Christmas slumber. It brings an end to a diplomatic impasse that threatened to plunge the Vienna-based organisation into its most serious institutional crisis in its 51-year history. The decision is pending a five-day silence procedure.",
-        "hook_bn": "ভিয়েনায় ইউরোপীয় নিরাপত্তা সংস্থার নেতৃত্ব চুক্তি",
-        "kicker_bn": "নতুন সমঝোতা",
-        "beats_bn": [
-          "নেতৃত্ব চুক্তি",
-          "ভিয়েনা",
-          "নিরাপত্তা সংস্থা"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 3.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-27T01:02:03.092947+00:00"
+        "checked_at": "2026-12-27T02:01:37.746556+00:00"
       }
     }
   ]
