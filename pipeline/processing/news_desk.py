@@ -165,8 +165,9 @@ def _known_story(members: List[RawArticle], published: List[dict], lead_only: bo
 def _candidate_stories(raw_match, members: List[RawArticle], published: List[dict]) -> List[dict]:
     """Published stories that may already cover the event: the desk's pick, then each member's own match."""
     found = []
-    if isinstance(raw_match, int) and not isinstance(raw_match, bool) and 1 <= raw_match <= len(published):
-        found.append(published[raw_match - 1])
+    number = next(iter(_as_int_list(raw_match)), 0)     # 38 or "P38"
+    if 1 <= number <= len(published):
+        found.append(published[number - 1])
     for story in (_known_story([a], published) for a in members):
         if story is not None and not any(story is f for f in found):
             found.append(story)

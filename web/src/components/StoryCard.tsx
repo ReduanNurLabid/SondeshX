@@ -3,6 +3,7 @@ import { storyPath } from '../utils/seo';
 import { CapsuleStory } from '../types';
 import { useApp } from '../context/AppContext';
 import { StoryLink } from './StoryLink';
+import { photoCredit } from '../utils/bilingual';
 import { 
   getLocalizedCategory, 
   formatRelativeTime, 
@@ -120,6 +121,7 @@ export const StoryCard: React.FC<StoryCardProps> = ({ story, featured = false })
               className="w-full h-36 sm:h-40 object-cover filter contrast-125 grayscale group-hover:filter-none transition-all duration-300"
               loading="lazy"
             />
+            <div className="px-2 py-1 text-xs italic text-on-surface-variant truncate">{photoCredit(story, isBn)}</div>
           </div>
         )}
 

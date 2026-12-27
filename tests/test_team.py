@@ -182,7 +182,7 @@ class Team(Base):
         self.story(); self.join("post")
         self.press(RIMI, "w:a")
         self.press(CHAT, "w:a")
-        self.assertIn("Rimi", self.said(CHAT)[-1]["text"])
+        self.assertIn("Rimi", self.said(CHAT)[-2]["text"])          # the photo list comes after it
         self.clip("c1", RIMI); self.clip("c2", int(CHAT))
         self.press(RIMI, "a:c1:now")
         self.press(CHAT, "a:c2:now")
@@ -211,8 +211,8 @@ class Team(Base):
         self.join("photo")
         tgc.show_menus(self.db)
         tgc.show_menus(self.db)
-        self.assertEqual(self.labels(CHAT), [["🎯 রিলের খবর", "👥 টিম", "❓ সাহায্য"]])
-        self.assertEqual(self.labels(RIMI), [["🎯 রিলের খবর", "❓ সাহায্য"]])
+        self.assertEqual(self.labels(CHAT), [["🎯 রিলের খবর", "⏳ পরের রিল", "➕ খবর দিন", "❓ সাহায্য", "👥 টিম"]])
+        self.assertEqual(self.labels(RIMI), [["🎯 রিলের খবর", "⏳ পরের রিল", "➕ খবর দিন", "❓ সাহায্য"]])
         self.assertEqual(self.labels(STRANGER), [])
 
     def test_buttons_do_what_the_commands_do(self):

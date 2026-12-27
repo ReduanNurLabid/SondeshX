@@ -135,10 +135,13 @@ class Desk(unittest.TestCase):
 
     def test_confirmed_match_across_languages(self):
         cuba = story("cuba", "Cuba will not surrender in face of US aggression", [art(CUBA, "The Hindu International")])
-        [event] = self.run_desk([art(CUBA_BN, "প্রথম আলো")], [{"articles": [1], "importance": 6, "published": 1}],
-                                {"events": [{"event": 1, "groups": [["1-1", "1-P1"]]}]}, [cuba])
-        self.assertEqual("cuba", event.published_match["story_id"])
-        self.assertTrue(event.match_confirmed)
+        for number in (1, "P1"):
+            with self.subTest(number=number):
+                [event] = self.run_desk([art(CUBA_BN, "প্রথম আলো")],
+                                        [{"articles": [1], "importance": 6, "published": number}],
+                                        {"events": [{"event": 1, "groups": [["1-1", "1-P1"]]}]}, [cuba])
+                self.assertEqual("cuba", event.published_match["story_id"])
+                self.assertTrue(event.match_confirmed)
 
     def test_failed_check_still_blocks_a_repeat_but_does_not_confirm_it(self):
         cuba = story("cuba", "Cuba will not surrender in face of US aggression", [art(CUBA, "The Hindu International")])

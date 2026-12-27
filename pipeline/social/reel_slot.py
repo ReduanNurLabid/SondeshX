@@ -23,11 +23,12 @@ def _ref(db):
     return db.collection("admin_config").document("reel_slot")
 
 
-def _change(db, decide: Callable[[dict], Optional[dict]]) -> Optional[dict]:
+def _change(db, decide: Callable[[dict], Optional[dict]], ref=None) -> Optional[dict]:
     """Applies decide(current record) in a transaction. decide returns the changed fields,
-    or None to leave the record alone. Returns the new record, or None if unchanged."""
+    or None to leave the record alone. Returns the new record, or None if unchanged.
+    ref: another record to change the same way (a Telegram clip)."""
     from firebase_admin import firestore
-    ref = _ref(db)
+    ref = ref or _ref(db)
 
     @firestore.transactional
     def run(tx):
@@ -91,6 +92,13 @@ def extend(db, story_id: str, now: Optional[datetime] = None) -> Optional[dict]:
             return {}
         return {"extended": True, "due_at": max(_t(rec, "due_at"), now + timedelta(minutes=EXTRA_MIN)).isoformat()}
     return _change(db, decide)
+
+
+def hurry(db, story_id: str, now: Optional[datetime] = None) -> bool:
+    """The editor wants the held story posted at once, whatever the gap to the last Reel."""
+    now = _utc(now)
+    return _change(db, lambda rec: {"due_at": now.isoformat(), "now": True}
+                   if rec.get("story_id") == story_id and rec.get("status") == "waiting" else None) is not None
 
 
 def cancel(db, story_id: str) -> bool:

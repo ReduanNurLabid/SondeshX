@@ -40,6 +40,7 @@ class Base(unittest.TestCase):
                   mock.patch.object(post_reel.os.path, "getsize", return_value=2048),
                   mock.patch.object(post_reel, "upload_reel", side_effect=upload),
                   mock.patch.object(post_reel, "comment_link", return_value=None),
+                  mock.patch("pipeline.processing.llm.generate_json", side_effect=RuntimeError("no AI in tests")),
                   mock.patch("builtins.print")):
             p.start()
             self.addCleanup(p.stop)

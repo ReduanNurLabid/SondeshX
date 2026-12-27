@@ -15,6 +15,7 @@ class ClusteredEvent:
         self.rank_score: float = 1.0
         self.canonical_entities: Set[str] = set()
         self.region: str = getattr(primary_article, "region", "national") or "national"
+        self.match_confirmed = False  # sure enough of its published match to add sources to that story
 
 def headline_tokens(text: str) -> set:
     return {w for w in re.findall(r"[\w\u0980-\u09FF]{3,}", (text or "").lower())}

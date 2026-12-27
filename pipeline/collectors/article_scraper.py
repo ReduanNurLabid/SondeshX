@@ -3,6 +3,7 @@ from bs4 import BeautifulSoup
 from typing import Optional, Dict
 import time
 import re
+from pipeline.collectors.photo_url import site_photo
 from pipeline.config import DEFAULT_HEADERS
 
 DISCLAIMER_PATTERNS = [
@@ -46,8 +47,8 @@ def scrape_article_details(url: str, timeout: int = 10, polite_delay: float = 0.
         og_img = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "og:image"})
         if og_img and og_img.get("content"):
             img_src = og_img["content"].strip()
-            if img_src.startswith("http") and not any(ext in img_src.lower() for ext in ["logo", "favicon", "placeholder"]):
-                result["image_url"] = img_src
+            if img_src.startswith("http") and not any(ext in img_src.lower() for ext in ["logo", "favicon", "placeholder", "/theme/images/"]):
+                result["image_url"] = site_photo(img_src)
         
         # 2. Decompose noisy HTML tags
         for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "figcaption", "noscript", "svg"]):
