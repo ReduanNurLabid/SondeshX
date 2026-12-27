@@ -1,399 +1,84 @@
 {
-  "updated_at": "2026-12-27T22:00:57.493552",
-  "total_stories": 6,
+  "updated_at": "2026-12-27T22:25:35.285851",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "ca909b93-0760-58d0-96ca-521ef02a22eb",
-      "primary_category": "governance_law",
+      "story_id": "462f03e0-6093-5ea6-9ccb-7243e63567d0",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "governance_law",
-        "tech_innovation"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2F2u5qe7hf%2Fdmp-1.jpeg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-27T21:35:40+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.4877,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/w06r9d5hds",
-          "title": "নাশকতা প্রতিরোধে রাজধানীতে পুলিশের দুই শর বেশি চেকপোস্ট",
-          "snippet": "নাশকতা প্রতিরোধে রাজধানীতে পুলিশের দুই শর বেশি চেকপোস্ট"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1194617",
-          "title": "মধ্যরাতে পুলিশের বৈঠক, মাঠে থাকবেন শীর্ষ কর্মকর্তারা",
-          "snippet": "মধ্যরাতে পুলিশের বৈঠক, মাঠে থাকবেন শীর্ষ কর্মকর্তারা"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/national/508541",
-          "title": "মধ্যরাতে ডিএমপির জরুরি বৈঠক, মাঠে নামছেন শীর্ষ কর্মকর্তারা",
-          "snippet": "মধ্যরাতে ডিএমপির জরুরি বৈঠক, মাঠে নামছেন শীর্ষ কর্মকর্তারা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নাশকতা প্রতিরোধে রাজধানীতে দুই শয়ের বেশি চেকপোস্ট বসিয়েছে ডিএমপি।",
-        "title_en": "DMP sets up over two hundred checkposts in capital to prevent sabotage.",
-        "summary_bn": "রাজধানীতে নাশকতা প্রতিরোধ ও আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখতে দুই শয়ের বেশি চেকপোস্ট বসিয়েছে ঢাকা মহানগর পুলিশ।",
-        "summary_en": "Dhaka Metropolitan Police has set up more than two hundred checkposts to prevent sabotage and maintain law and order in the capital.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T21:35:40+00:00",
-        "lead_bn": "রাজধানীতে নাশকতা প্রতিরোধ ও আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখতে দুই শয়ের বেশি চেকপোস্ট বসিয়েছে ঢাকা মহানগর পুলিশ।",
-        "lead_en": "Dhaka Metropolitan Police has set up more than two hundred checkposts to prevent sabotage and maintain law and order in the capital.",
-        "bullets_bn": [
-          "নগরীর বিভিন্ন প্রবেশপথ ও গুরুত্বপূর্ণ স্থানে এসব চেকপোস্টে সতর্ক অবস্থানে রয়েছে পুলিশ।",
-          "চেকপোস্টে সন্দেহভাজন ব্যক্তি ও যানবাহনে তল্লাশির পাশাপাশি চলছে টহল ও গোয়েন্দা নজরদারি।",
-          "ডিএমপি কমিশনার মোসলেহ্ উদ্দিন আহমদ রাজধানীর বিভিন্ন এলাকায় পুলিশের নিরাপত্তা কার্যক্রম পরিদর্শন করেছেন।"
-        ],
-        "bullets_en": [
-          "Police remain in alert positions at these checkposts across various entry points and important locations in the city.",
-          "Patrols and intelligence surveillance are ongoing alongside searches of suspicious individuals and vehicles at the checkposts.",
-          "DMP Commissioner Mosleh Uddin Ahmed inspected police security operations in various areas of the capital."
-        ],
-        "impact_bn": "নগরবাসীকে কোনো সন্দেহজনক ব্যক্তি, বস্তু বা কর্মকাণ্ড চোখে পড়লে দ্রুত পুলিশকে জানানোর আহ্বান জানিয়েছে ডিএমপি।",
-        "impact_en": "The DMP has called upon city residents to quickly inform the police if they notice any suspicious person, object, or activity.",
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "রাজধানীতে দুই শয়ের বেশি পুলিশ চেকপোস্ট",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "চেকপোস্ট",
-          "ঢাকা",
-          "দুই শয়ের বেশি"
-        ],
-        "share_value": true,
-        "question_bn": "রাজধানীর নিরাপত্তা জোরদারে পুলিশের এই চেকপোস্টগুলোতে আপনার যাতায়াতে কেমন অভিজ্ঞতা হয়েছে?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T22:01:53.716763+00:00"
-      }
-    },
-    {
-      "story_id": "0df11392-89ca-5e02-bd0c-3126dad6b69b",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2F8yut54b2%2FWhatsApp-Image-2026-12-28-at-1.15.40-AM.jpeg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-27T19:17:21+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 4.8035,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/258yf84mlj",
-          "title": "যশোর জেলায় সেনা মোতায়েনের সিদ্ধান্ত",
-          "snippet": "যশোর জেলায় সেনা মোতায়েনের সিদ্ধান্ত"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "যশোর জেলা ও যমুনা সেতু এলাকায় সেনা মোতায়েনের সিদ্ধান্ত নিয়েছে স্বরাষ্ট্র মন্ত্রণালয়।",
-        "title_en": "The Home Ministry has decided to deploy the army in Jashore district and Jamuna Bridge area.",
-        "summary_bn": "আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণ ও জননিরাপত্তা নিশ্চিত করতে বেসামরিক প্রশাসনকে সহায়তার জন্য যশোর জেলা ও যমুনা সেতু এলাকায় সেনা মোতায়েনের সিদ্ধান্ত হয়েছে।",
-        "summary_en": "It has been decided to deploy the army to assist the civil administration in controlling law and order and ensuring public safety in Jashore district and the Jamuna Bridge area.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T19:17:21+00:00",
-        "lead_bn": "আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণ ও জননিরাপত্তা নিশ্চিত করতে বেসামরিক প্রশাসনকে সহায়তার জন্য যশোর জেলা ও যমুনা সেতু এলাকায় সেনা মোতায়েনের সিদ্ধান্ত হয়েছে।",
-        "lead_en": "It has been decided to deploy the army to assist the civil administration in controlling law and order and ensuring public safety in Jashore district and the Jamuna Bridge area.",
-        "bullets_bn": [
-          "স্বরাষ্ট্র মন্ত্রণালয় থেকে সশস্ত্র বাহিনী বিভাগের প্রিন্সিপাল স্টাফ অফিসারের কাছে চিঠি পাঠানো হয়েছে।",
-          "কার্যক্রম নিষিদ্ধঘোষিত একটি সংগঠনের সন্ত্রাসী কর্মকাণ্ডের ফলে যশোর জেলার আইনশৃঙ্খলা পরিস্থিতির অবনতি ঘটছে বলে চিঠিতে উল্লেখ করা হয়।",
-          "ইন এইড টু সিভিল পাওয়ারের আওতায় ৫৫ পদাতিক ডিভিশন ও ১৯ পদাতিক ডিভিশন থেকে সেনাসদস্য মোতায়েন করা হবে।"
-        ],
-        "bullets_en": [
-          "A letter has been sent from the Home Ministry to the Principal Staff Officer of the Armed Forces Division.",
-          "The letter stated that terrorist activities by members of a banned organization are deteriorating the law and order situation in Jashore district.",
-          "Army personnel will be deployed from the 55th Infantry Division and the 19th Infantry Division under aid to civil power."
-        ],
-        "impact_bn": "উদ্ভূত পরিস্থিতিতে জননিরাপত্তা নিশ্চিত করা এবং আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখার জন্য এই বিশেষ নিরাপত্তামূলক ব্যবস্থা গ্রহণ করা হয়েছে।",
-        "impact_en": "These special security measures have been taken to ensure public safety and normalize the law and order situation in the prevailing circumstances.",
-        "details_bn": "যশোর জেলার সার্বিক আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণ, জননিরাপত্তা নিশ্চিত করা এবং সন্ত্রাসী কর্মকাণ্ড নিয়ন্ত্রণের লক্ষ্যে বেসামরিক প্রশাসনকে সহায়তার জন্য এই পদক্ষেপ নেওয়া হয়েছে। ২৭ ডিসেম্বর থেকে পরবর্তী নির্দেশ না দেওয়া পর্যন্ত এই সেনা মোতায়েন বলবৎ থাকবে। একইভাবে যমুনা সেতু ও এর আশপাশের এলাকায় নিরাপত্তা নিশ্চিতের লক্ষ্যে সেনা মোতায়েনের জন্য সশস্ত্র বাহিনী বিভাগকে অনুরোধ জানানো হয়েছে।",
-        "details_en": "This step has been taken to assist the civil administration in controlling the overall law and order situation, ensuring public safety, and controlling terrorist activities in Jashore district. This army deployment will remain in effect from December 27 until further notice. Similarly, the Armed Forces Division has been requested to deploy troops to ensure security in the Jamuna Bridge and its surrounding areas.",
-        "hook_bn": "যশোরে সেনা মোতায়েনের সিদ্ধান্ত স্বরাষ্ট্র মন্ত্রণালয়ের",
-        "kicker_bn": "সেনা মোতায়েন",
-        "beats_bn": [
-          "সেনা মোতায়েন",
-          "যশোর জেলা",
-          "স্বরাষ্ট্র মন্ত্রণালয়"
-        ],
-        "share_value": false,
-        "question_bn": "আপনার এলাকায় আইনশৃঙ্খলা রক্ষায় এ ধরনের পদক্ষেপকে আপনি কীভাবে দেখেন?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T22:01:53.716763+00:00"
-      }
-    },
-    {
-      "story_id": "012ab945-1502-5c61-9a62-c2ed03ad1a68",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
+        "sports_fitness",
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Yemen",
-        "#SaudiArabia",
-        "#Houthi",
-        "#Taiz"
+        "#VaibhavSooryavanshi",
+        "#IndiaVsSriLanka",
+        "#T20Cricket"
       ],
-      "image_url": "https://images.unsplash.com/photo-1675855547482-16834b36d4d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8bGVhc3QlMjBraWxsZWQlMjBzYXVkaSUyMHN0cmlrZSUyMGRpcGxvbWFjeXxlbnwxfDB8fHwxNzk4NDA4ODk3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2026-12/AFP__20261227__E3G674U__v1__HighRes__CricketIndSriT20.jpg",
       "image_caption": null,
-      "published_at": "2026-12-27T21:50:57+00:00",
+      "published_at": "2026-12-27T17:47:04+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4751,
+      "importance_score": 7.0,
+      "rank_score": 3.7449,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
-          "title": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
-          "snippet": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports"
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/cricket/news/three-world-records-25-balls-sooryavanshi-lights-pune-india-sweep-sl-t20i-series-4371201",
+          "title": "Three world records in 25 balls: Sooryavanshi lights up Pune as India sweep SL T20I series",
+          "snippet": "Three world records in 25 balls: Sooryavanshi lights up Pune as India sweep SL T20I series"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইয়েমেনে সৌদি হামলায় কমপক্ষে ১৮ জন নিহত",
-        "title_en": "At least 18 killed in Saudi strike in Yemen",
-        "summary_bn": "ইয়েমেনের তাইজ গভর্নরেটের একটি বাজারে সৌদি হামলায় অন্তত ১৮ জন নিহত হয়েছেন বলে জানিয়েছে হুথি নিয়ন্ত্রিত আল মাসিরাহ টিভি।",
-        "summary_en": "At least 18 people were killed in Yemen in what Houthi-run Al Masirah TV said was a Saudi strike on a market.",
+        "title_bn": "সূর্যবংশীর বিশ্বরেকর্ড, শ্রীলঙ্কাকে হারিয়ে সিরিজ জিতেছে ভারত",
+        "title_en": "Sooryavanshi sets world records as India sweeps T20I series against Sri Lanka",
+        "summary_bn": "ভারতের ১৫ বছর বয়সী ওপেনার বৈভব সূর্যবংশী পুনেতে শ্রীলঙ্কার বিপক্ষে তৃতীয় টি-টোয়েন্টি ম্যাচে ২৫ বলে ৬৬ রানের ইনিংস খেলে তিনটি বিশ্বরেকর্ড গড়েছেন।",
+        "summary_en": "India teenage sensation Vaibhav Sooryavanshi broke three world records during a blistering 25-ball 66 against Sri Lanka in Pune to complete a series sweep.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "sports_fitness",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-27T21:50:57+00:00",
-        "lead_bn": "ইয়েমেনের তাইজ গভর্নরেটের একটি বাজারে সৌদি হামলায় অন্তত ১৮ জন নিহত হয়েছেন বলে জানিয়েছে হুথি নিয়ন্ত্রিত আল মাসিরাহ টিভি।",
-        "lead_en": "At least 18 people were killed in Yemen in what Houthi-run Al Masirah TV said was a Saudi strike on a market.",
+        "published_at": "2026-12-27T17:47:04+00:00",
+        "lead_bn": "ভারতের ১৫ বছর বয়সী ওপেনার বৈভব সূর্যবংশী পুনেতে শ্রীলঙ্কার বিপক্ষে তৃতীয় টি-টোয়েন্টি ম্যাচে ২৫ বলে ৬৬ রানের ইনিংস খেলে তিনটি বিশ্বরেকর্ড গড়েছেন।",
+        "lead_en": "India teenage sensation Vaibhav Sooryavanshi broke three world records during a blistering 25-ball 66 against Sri Lanka in Pune to complete a series sweep.",
         "bullets_bn": [
-          "আল মাসিরাহ টিভির তথ্য অনুযায়ী, হামলাটি ঘটেছে দেশটির তাইজ গভর্নরেটের একটি বাজারে।",
-          "হামলার এই ঘটনার বিষয়ে তাৎক্ষণিকভাবে কোনো মন্তব্য করেনি সৌদি আরব।",
-          "ইয়েমেনে ইরানসমর্থিত হুথিদের বিরুদ্ধে লড়াইরত সৌদি নেতৃত্বাধীন জোট অতীতে জানিয়েছে যে তারা বেসামরিক প্রাণহানি এড়াতে সব প্রয়োজনীয় ব্যবস্থা নেয়।"
+          "প্রথম দুই ওভারে ৪২ রান তুলে পুরুষদের টি-টোয়েন্টি ইনিংসে সর্বাধিক রান ও সর্বাধিক ছক্কার রেকর্ড গড়েছেন সূর্যবংশী।",
+          "মাত্র ১৫ বছর ২৭৫ দিন বয়সে তিনি টি-টোয়েন্টি ক্রিকেটে এক পঞ্জিকাবর্ষে ১০০ ছক্কা হাঁকানোর সর্বকনিষ্ঠ ব্যাটার হয়েছেন।",
+          "ভারত প্রথমে ব্যাট করে নির্ধারিত ওভারে ছয় উইকেটে ২৫৯ রান তোলার পর শ্রীলঙ্কাকে ১৯.৪ ওভারে ২৪২ রানে অলআউট করে।"
         ],
         "bullets_en": [
-          "According to Al Masirah TV, the strike took place at a market in the country's Taiz governorate.",
-          "Saudi Arabia did not immediately respond to a request for comment on the attack.",
-          "The Saudi-led coalition fighting the Iran-aligned Houthis has previously stated it takes all necessary measures to avoid civilian casualties."
+          "Sooryavanshi claimed records for the most runs and most sixes inside the first two overs of a men's T20I innings.",
+          "He became the youngest batter to smash 100 sixes in a calendar year across all T20 cricket at age 15 and 275 days.",
+          "India posted 259 for six batting first before bundling out Sri Lanka for 242 in 19.4 overs to seal a 3-0 series sweep."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইয়েমেনে ইরানসমর্থিত হুথিদের বিরুদ্ধে লড়াই করছে সৌদি নেতৃত্বাধীন জোট। তবে আল মাসিরাহ টিভি এই হামলাটি ঠিক কবে সংঘটিত হয়েছিল, সে বিষয়ে সুনির্দিষ্ট কোনো তথ্য জানায়নি।",
-        "details_en": "The Saudi-led coalition is fighting the Iran-aligned Houthis in Yemen. Al Masirah TV did not specify when the attack occurred.",
-        "hook_bn": "ইয়েমেনে সৌদি হামলায় নিহত ১৮",
-        "kicker_bn": null,
+        "details_bn": "মহারাষ্ট্র ক্রিকেট অ্যাসোসিয়েশন স্টেডিয়ামে অনুষ্ঠিত সিরিজের তৃতীয় ও শেষ ম্যাচে ভারত শ্রীলঙ্কাকে ১৭ রানে হারিয়ে তিন ম্যাচের সিরিজ ৩-০ ব্যবধানে জিতেছে। সূর্যবংশী ইনিংসের প্রথম বলেই ছক্কা হাঁকিয়ে পঞ্জিকাবর্ষে নিজের শততম টি-টোয়েন্টি ছক্কা পূর্ণ করেন। তিনি এই ইনিংসে পাঁচটি চার ও সাতটি ছক্কা মেরে ১৭ বলে হাফসেঞ্চুরি পূর্ণ করেন। এই ইনিংসের সুবাদে তিনি ২০২৬ সালে এ পর্যন্ত ১ হাজার ২০৪ রান করে ন্যূনতম ১ হাজার রান করা ব্যাটারদের মধ্যে সর্বকালীন পঞ্জিকাবর্ষের স্ট্রাইক রেটের তালিকায় শীর্ষে উঠে এসেছেন।",
+        "details_en": "India completed a 3-0 series sweep with a 17-run victory in the third and final T20I at the Maharashtra Cricket Association Stadium in Pune. Sooryavanshi started his innings by hitting the first delivery for a six to complete his 100th T20 six of 2026. He finished with five fours and seven sixes, reaching his half-century in 17 deliveries. With 1,204 runs in 2026 at a strike rate of 221.73, he moved to the top of the all-time calendar-year strike-rate chart among batters with at least 1,000 runs.",
+        "hook_bn": "সূর্যবংশীর বিশ্বরেকর্ড, শ্রীলঙ্কাকে হারাল ভারত",
+        "kicker_bn": "খেলার খবর",
         "beats_bn": [
-          "নিহত ১৮",
-          "সৌদি হামলা",
-          "ইয়েমেন"
+          "বিশ্বরেকর্ড",
+          "বৈভব সূর্যবংশী",
+          "সিরিজ জয়"
         ],
         "share_value": false,
-        "question_bn": null
+        "question_bn": "আন্তর্জাতিক টি-টোয়েন্টি ক্রিকেটে ১৫ বছর বয়সী এই ভারতীয় তরুণের পারফরম্যান্সকে আপনি কীভাবে দেখেন?"
       },
-      "desk_importance": 5.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-27T22:01:53.716763+00:00"
+        "checked_at": "2026-12-27T22:26:59.994152+00:00"
       }
     },
     {
-      "story_id": "0d4e86f3-b27e-5eb3-a60b-b6022f435712",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "society_education"
-      ],
-      "region": "international",
-      "tags": [
-        "#DonaldTrump",
-        "#Somalia",
-        "#UnitedStates"
-      ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-02-27T030105Z_359168_RC28SY9Y5TFD_RTRMADP_3_CLIMATE-CHANGE-KENYA-SOMALIA-1798402820.jpg?resize=1920%2C1440",
-      "image_caption": null,
-      "published_at": "2026-12-27T20:45:19+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3235,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-          "snippet": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’"
-        },
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-          "title": "Trump seeks to ban remittances from U.S. to Somalia",
-          "snippet": "Trump seeks to ban remittances from U.S. to Somalia"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সোমালিয়ায় অর্থ পাঠাতে নিষেধাজ্ঞা জারির হুমকি দিয়েছেন ডোনাল্ড ট্রাম্প।",
-        "title_en": "Donald Trump threatens to ban money transfers from the United States to Somalia.",
-        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প সোমালিয়ায় অর্থ স্থানান্তর বা রেমিট্যান্স নিষিদ্ধ করার হুমকি দিয়েছেন।",
-        "summary_en": "United States President Donald Trump has threatened to ban money transfers to Somalia.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T20:45:19+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প সোমালিয়ায় অর্থ স্থানান্তর বা রেমিট্যান্স নিষিদ্ধ করার হুমকি দিয়েছেন।",
-        "lead_en": "United States President Donald Trump has threatened to ban money transfers to Somalia.",
-        "bullets_bn": [
-          "ট্রাম্প বলেছেন তিনি শিগগিরই সোমালিয়ায় তহবিল সীমিত করতে একটি নির্বাহী আদেশ জারি করবেন।",
-          "সোমালি আমেরিকানদের অপরাধপ্রবণ ও জালিয়াতি কারী বলে আক্রমণ করেছেন ট্রাম্প।",
-          "সাবেক প্রেসিডেন্ট জো বাইডেন সোমালি অভিবাসীদের কল্যাণ তহবিল থেকে বিলিয়ন ডলার চুরির সুযোগ করে দিয়েছেন বলে অভিযোগ করেছেন ট্রাম্প।"
-        ],
-        "bullets_en": [
-          "Trump signalled he would soon issue an executive order to restrict funds sent to Somalia.",
-          "Trump renewed attacks against members of the Somali American community, characterising them as fraudsters.",
-          "Trump named former US President Joe Biden as responsible for allowing Somali immigrants to steal welfare funds."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের যে অঙ্গরাজ্যে সবচেয়ে বেশি সোমালি জনগোষ্ঠীর বসবাস, সেই মিনেসোটার একটি কল্যাণ তহবিল জালিয়াতির কেলেঙ্কারির কথা এর আগেও বারবার উল্লেখ করেছেন ট্রাম্প। তাঁর দ্বিতীয় মেয়াদে সোমালি শরণার্থীদের বারবার সমালোচনা করেছেন তিনি এবং সোমালিদের এমন আবর্জনা হিসেবে অভিহিত করেছেন যারা যুক্তরাষ্ট্রে কোনো অবদান রাখে না।",
-        "details_en": "Trump has repeatedly cited a welfare fraud scandal in Minnesota, the state with the largest Somali population, as evidence of wrongdoing. Over the course of his second presidency, Trump has repeatedly smeared Somalis as garbage who contribute nothing to the US.",
-        "hook_bn": "সোমালিয়ায় অর্থ পাঠাতে নিষেধাজ্ঞা দেবেন ডোনাল্ড ট্রাম্প",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "নিষেধাজ্ঞার হুমকি",
-          "সোমালিয়ায় অর্থ",
-          "ডোনাল্ড ট্রাম্প"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T22:01:53.716763+00:00"
-      }
-    },
-    {
-      "story_id": "d621241e-a5a0-54e0-8aff-03058b252525",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
-      ],
-      "region": "international",
-      "tags": [
-        "#Ecuador",
-        "#ElNino",
-        "#Esmeraldas"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/pzwbv9/article71862986.ece/alternates/LANDSCAPE_1200/2026-12-27T190545Z_664673417_RC2FGPAEUNN1_RTRMADP_3_ECUADOR-LANDSLIDES.JPG",
-      "image_caption": null,
-      "published_at": "2026-12-27T19:22:47+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.1461,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
-          "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
-          "snippet": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইকুয়েডরের উপকূলে নৌকাডুবিতে নিহত অন্তত ছয় জন",
-        "title_en": "At least six killed as boat capsizes off Ecuador coast",
-        "summary_bn": "এল নিনো আবহাওয়ার কারণে ভারী বৃষ্টি ও বন্যার মধ্যে ইকুয়েডরের উপকূলে একটি নৌকাডুবিতে অন্তত ছয় জন নিহত এবং তিন জন নিখোঁজ রয়েছেন।",
-        "summary_en": "At least six people died and three are missing after a boat capsized off Ecuador's coast amid heavy rains and floods linked to El Nino.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T19:22:47+00:00",
-        "lead_bn": "এল নিনো আবহাওয়ার কারণে ভারী বৃষ্টি ও বন্যার মধ্যে ইকুয়েডরের উপকূলে একটি নৌকাডুবিতে অন্তত ছয় জন নিহত এবং তিন জন নিখোঁজ রয়েছেন।",
-        "lead_en": "At least six people died and three are missing after a boat capsized off Ecuador's coast amid heavy rains and floods linked to El Nino.",
-        "bullets_bn": [
-          "তাচিনা ও ফিলিস্তিনা শহরের মধ্যকার সামুদ্রিক রুটে এই দুর্ঘটনা ঘটে।",
-          "নৌকাটিতে মোট ১১ জন যাত্রী ছিলেন বলে কর্মকর্তারা জানিয়েছেন।",
-          "উত্তর ইকুয়েডরের উপকূলীয় এলাকায় সড়ক বন্ধ থাকায় যাত্রীরা সমুদ্রপথে ভ্রমণের সিদ্ধান্ত নেন।"
-        ],
-        "bullets_en": [
-          "The accident occurred along a maritime route connecting the cities of Tachina and Palestina.",
-          "There were ११ passengers on the boat, officials said.",
-          "Passengers decided to travel by sea due to road closures along northern Ecuador's coast."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এল নিনো আবহাওয়ার প্রভাবে ডিসেম্বরে ইকুয়েডর ও পেরুতে ভারী বৃষ্টিপাত হয়েছে, যা বিভিন্ন শহরে ভূমিধস ও বন্যার সৃষ্টি করেছে। চলতি সপ্তাহে প্রবল বৃষ্টির কারণে সৃষ্ট ভূমিধসে এস্মেরালদাস ও আতাকামেস শহরে বেশ কয়েকটি বাড়ি মাটিচাপা পড়ে ১৮ জনের মৃত্যু হয়। এস্মেরালদাসের পৌর সরকার বন্যার ঝুঁকিতে থাকা ১৫টি এলাকা খালি করার নির্দেশ দিয়েছে।",
-        "details_en": "The El Nino weather pattern has unleashed heavy rains in Ecuador and Peru in December, leading to landslides and floods. Earlier this week, mudslides buried several homes in Esmeraldas and Atacames, killing 18 people. The municipal government in Esmeraldas ordered the evacuation of 15 neighborhoods at risk of flooding.",
-        "hook_bn": "ইকুয়েডরে নৌকাডুবিতে নিহত ছয়",
-        "kicker_bn": "দুর্ঘটনা",
-        "beats_bn": [
-          "নৌকাডুবি",
-          "ইকুয়েডর",
-          "নিহত ছয়"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-27T22:01:53.716763+00:00"
-      }
-    },
-    {
-      "story_id": "ab56064f-83bb-5d70-a52b-1e2b74f5d759",
+      "story_id": "47eaed93-184c-5eab-bbaf-95ac8327ec3b",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -403,65 +88,290 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/guli-1.jpg",
+      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk4NDEwMzk4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-27T17:37:25+00:00",
+      "published_at": "2026-12-27T22:19:31+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 4.3628,
+      "importance_score": 6.0,
+      "rank_score": 3.5765,
       "sources": [
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/politics/post-1238304/",
-          "title": "ফরিদপুরে মহাসড়কে গোলাগুলি, আ.লীগ-বিএনপির ২ কর্মী গুলিবিদ্ধ",
-          "snippet": "ফরিদপুরে মহাসড়কে গোলাগুলি, আ.লীগ-বিএনপির ২ কর্মী গুলিবিদ্ধ"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1194623",
+          "title": "বেনাপোলে চুয়াডাঙ্গা জেলা যুবলীগের চার নেতা আটক",
+          "snippet": "বেনাপোলে চুয়াডাঙ্গা জেলা যুবলীগের চার নেতা আটক"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ফরিদপুরে মহাসড়কে গোলাগুলিতে দুই কর্মী গুলিবিদ্ধ",
-        "title_en": "Two activists shot in highway gunfire exchange in Faridpur",
-        "summary_bn": "ফরিদপুরের ভাঙ্গা উপজেলার ঢাকা-বরিশাল মহাসড়কে পালটাপালটি গোলাগুলির ঘটনায় আওয়ামী লীগ ও বিএনপির দুজন কর্মী গুলিবিদ্ধ হয়েছেন।",
-        "summary_en": "Two activists of Awami League and BNP were shot during a gunfire exchange on the Dhaka-Barishal highway in Faridpur's Bhanga upazila.",
+        "title_bn": "বেনাপোলে চুয়াডাঙ্গা জেলা যুবলীগের চার নেতা আটক",
+        "title_en": "Four Chuadanga district Jubo League leaders detained in Benapole",
+        "summary_bn": "কার্যক্রম নিষিদ্ধ চুয়াডাঙ্গা জেলা যুবলীগের চার নেতা বেনাপোলে আটক হয়ে গণধোলাইয়ের শিকার হয়েছেন।",
+        "summary_en": "Four leaders of the banned Chuadanga district Jubo League were detained and beaten by a mob in Benapole.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-27T17:37:25+00:00",
-        "lead_bn": "ফরিদপুরের ভাঙ্গা উপজেলার ঢাকা-বরিশাল মহাসড়কে পালটাপালটি গোলাগুলির ঘটনায় আওয়ামী লীগ ও বিএনপির দুজন কর্মী গুলিবিদ্ধ হয়েছেন।",
-        "lead_en": "Two activists of Awami League and BNP were shot during a gunfire exchange on the Dhaka-Barishal highway in Faridpur's Bhanga upazila.",
+        "published_at": "2026-12-27T22:19:31+00:00",
+        "lead_bn": "কার্যক্রম নিষিদ্ধ চুয়াডাঙ্গা জেলা যুবলীগের চার নেতা বেনাপোলে আটক হয়ে গণধোলাইয়ের শিকার হয়েছেন।",
+        "lead_en": "Four leaders of the banned Chuadanga district Jubo League were detained and beaten by a mob in Benapole.",
         "bullets_bn": [
-          "ঘটনাটি ঘটে ২৭ জুলাই সন্ধ্যা ৬টার দিকে ঢাকা-বরিশাল মহাসড়কের ভাঙ্গা উপজেলার হামিরদী বাসস্ট্যান্ড মসজিদ এলাকায়।",
-          "গুলিবিদ্ধ শামসুল মোল্যা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মী এবং ইমরান মির্জা বিএনপির কর্মী বলে জানা গেছে।",
-          "স্থানীয়দের দাবি, ঘটনাস্থলে একাধিক যানবাহন থেকে গুলি ও ককটেল বিস্ফোরণ ঘটানো হয়।"
+          "স্থানীয় বিএনপি নেতাকর্মীরা তাদের আটক করেন।",
+          "ঘটনাটি ঘটেছে বেনাপোল চেকপোস্ট গেটের কাছে।",
+          "পরে তাদের পুলিশে সোপর্দ করা হয়।"
         ],
         "bullets_en": [
-          "The incident occurred around 6:00 PM on July 27 near the Hamirdi bus stand mosque area on the Dhaka-Barishal highway in Bhanga upazila.",
-          "Injured Shamsul Mollah is a worker of the banned Awami League and Imran Mirza is a BNP worker.",
-          "Locals claimed that gunfire and multiple cocktail explosions took place from several vehicles at the scene."
+          "Local BNP activists detained them.",
+          "The incident took place near the Benapole checkpost gate.",
+          "They were later handed over to the police."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রত্যক্ষদর্শীদের বরাত দিয়ে জানা যায়, সন্ধ্যায় ওই এলাকায় কয়েকটি যানবাহন থেকে এলোপাতাড়ি গুলি ও ৮ থেকে ১০টি ককটেল বিস্ফোরিত হয়। পরে আওয়ামী লীগের দুই কর্মী পালটা গুলি চালালে দুই পক্ষের দুজন আহত হন। আহত শামসুল মোল্লাকে গোপালগঞ্জ মেডিকেল কলেজ হাসপাতালে এবং ইমরান মির্জাকে ফরিদপুর মেডিকেল কলেজ হাসপাতালে নেওয়া হয়। পরে ইমরান হাসপাতাল থেকে চলে যান।",
-        "details_en": "According to eyewitnesses, indiscriminate firing and 8 to 10 cocktail explosions occurred from several vehicles in the area in the evening. Later, two Awami League workers retaliated by firing, injuring two people from both sides. Injured Shamsul Mollah was taken to Gopalganj Medical College Hospital and Imran Mirza to Faridpur Medical College Hospital, from where Imran later left.",
-        "hook_bn": "ফরিদপুরে মহাসড়কে গোলাগুলি, গুলিবিদ্ধ দুই",
-        "kicker_bn": "সংঘর্ষ",
+        "details_bn": "যশোরের বেনাপোলে কার্যক্রম নিষিদ্ধ চুয়াডাঙ্গা জেলা যুবলীগের চার নেতা আটক হয়ে গণধোলাইয়ের শিকার হয়েছেন। স্থানীয় বিএনপির নেতাকর্মীরা তাদের আটক করে পরে পুলিশে সোপর্দ করেন।",
+        "details_en": "Four leaders of the banned Chuadanga district Jubo League were detained and subjected to mass beating in Benapole, Jashore. Local BNP activists detained them and later handed them over to the police.",
+        "hook_bn": "বেনাপোলে যুবলীগের চার নেতা আটক",
+        "kicker_bn": null,
         "beats_bn": [
-          "গোলাগুলি",
-          "ফরিদপুর মহাসড়ক",
-          "দুজন গুলিবিদ্ধ"
+          "চার নেতা আটক",
+          "বেনাপোলে যুবলীগ",
+          "পুলিশে সোপর্দ"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 7.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 8.0,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-27T22:01:53.716763+00:00"
+        "checked_at": "2026-12-27T22:26:59.994152+00:00"
+      }
+    },
+    {
+      "story_id": "3f11c1e3-3f58-53f8-b6ad-fd1ad901a6c2",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2Fe1duxc3t%2Fseminar.jpeg?w=1200&auto=format%2Ccompress",
+      "image_caption": null,
+      "published_at": "2026-12-27T21:33:24+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.4212,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/lrkw2qby3h",
+          "title": "দরিদ্র মানুষেরা ভাত খান ধনীদের কাছাকাছি, বড় ঘাটতি মাছ, মাংস ও ফলে",
+          "snippet": "দরিদ্র মানুষেরা ভাত খান ধনীদের কাছাকাছি, বড় ঘাটতি মাছ, মাংস ও ফলে"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দরিদ্র মানুষের পুষ্টির বড় ঘাটতি রয়েছে বলে গবেষণায় উঠে এসেছে",
+        "title_en": "Study reveals major nutritional deficiencies among poor people",
+        "summary_bn": "দেশের দরিদ্র মানুষের খাবারে ভাতের পরিমাণ ধনীদের কাছাকাছি থাকলেও মাছ, মাংস, ডিম ও ফলের ক্ষেত্রে তাঁদের বড় ঘাটতি রয়েছে।",
+        "summary_en": "Although rice consumption among the poor is close to the rich, they face major deficits in fish, meat, eggs, and fruit.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-27T21:33:24+00:00",
+        "lead_bn": "দেশের দরিদ্র মানুষের খাবারে ভাতের পরিমাণ ধনীদের কাছাকাছি থাকলেও মাছ, মাংস, ডিম ও ফলের ক্ষেত্রে তাঁদের বড় ঘাটতি রয়েছে।",
+        "lead_en": "Although rice consumption among the poor is close to the rich, they face major deficits in fish, meat, eggs, and fruit.",
+        "bullets_bn": [
+          "সবচেয়ে দরিদ্র ১০ শতাংশ মানুষ মাছ, মাংস, ডিম ও দুধের চাহিদার ২৫ শতাংশ পূরণ করতে পারেন।",
+          "প্রাপ্তবয়স্ক সদস্যপ্রতি মাসে ৮৮০ টাকা আর্থিক সহায়তা দেওয়ার প্রস্তাব এসেছে গবেষণায়।",
+          "নলেজ হাব ইনস্টিটিউটসহ তিনটি সংস্থার আয়োজনে এ সেমিনার অনুষ্ঠিত হয়।"
+        ],
+        "bullets_en": [
+          "The poorest 10 percent meet only 25 percent of their demand for fish, meat, eggs, and milk.",
+          "A study proposed providing financial assistance of 880 takas per adult member monthly.",
+          "The seminar was jointly organized by three institutions including Knowledge Hub Institute."
+        ],
+        "impact_bn": "প্রায় ১০ কোটি মানুষ পুষ্টিকর খাবার না পাওয়ার ঝুঁকিতে রয়েছেন।",
+        "impact_en": "Nearly 10 crore people are at risk of not getting nutritious food.",
+        "details_bn": "রাজধানীর মোহাম্মদপুরে নলেজ হাব ইনস্টিটিউটের সম্মেলনকক্ষে একটি সেমিনারে এ গবেষণা তথ্য তুলে ধরা হয়। খানা আয় ও ব্যয় জরিপ ২০২২-এর তথ্য বিশ্লেষণ করে দেখা গেছে, জরিপের আগের এক বছরে দেশের ২০ দশমিক ৫ শতাংশ পরিবার মাঝারি বা তীব্র খাদ্য অনিরাপত্তায় ছিল।",
+        "details_en": "These research findings were presented at a seminar in the conference room of Knowledge Hub Institute in Mohammadpur, Dhaka. Analyzing data from the Household Income and Expenditure Survey 2022, it was shown that 20.5 percent of families in the country faced moderate or severe food insecurity in the year prior to the survey.",
+        "hook_bn": "দরিদ্র মানুষের খাবারে পুষ্টির বড় ঘাটতি",
+        "kicker_bn": "গবেষণা তথ্য",
+        "beats_bn": [
+          "পুষ্টির ঘাটতি",
+          "দরিদ্র মানুষ",
+          "বড় গবেষণা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-27T22:26:59.994152+00:00"
+      }
+    },
+    {
+      "story_id": "5798b10e-e41a-530b-a999-8e21732a4b64",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "national",
+      "tags": [
+        "#TETON",
+        "#APICTAAwards",
+        "#BUET",
+        "#Jakarta"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/2026-12/ecgai.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-27T15:16:08+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 1.6523,
+      "sources": [
+        {
+          "name": "The Daily Star Tech",
+          "url": "https://www.thedailystar.net/news/technology/news/tetons-portable-ecg-secures-two-apicta-awards-jakarta-4371081",
+          "title": "TETON's portable ECG secures two APICTA awards in Jakarta",
+          "snippet": "TETON's portable ECG secures two APICTA awards in Jakarta"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "টেটনের বহনযোগ্য ইসিজি ডিভাইস জাকার্তায় দুটি এপিটকটা পুরস্কার জিতেছে।",
+        "title_en": "TETON's portable ECG secures two APICTA awards in Jakarta.",
+        "summary_bn": "ঢাকার প্রযুক্তি প্রতিষ্ঠান টেটনের তৈরি বহনযোগ্য ইসিজি ডিভাইস ইন্দোনেশিয়ার জাকার্তায় এশিয়া প্যাসিফিক আইসিটি অ্যালায়েন্স এপিটকটা প্রতিযোগিতায় দুটি বিভাগে চ্যাম্পিয়ন হয়েছে।",
+        "summary_en": "A portable electrocardiogram device developed by Dhaka-based technology company TETON has won champion titles in two categories at the APICTA Awards in Jakarta, Indonesia.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-27T15:16:08+00:00",
+        "lead_bn": "ঢাকার প্রযুক্তি প্রতিষ্ঠান টেটনের তৈরি বহনযোগ্য ইসিজি ডিভাইস ইন্দোনেশিয়ার জাকার্তায় এশিয়া প্যাসিফিক আইসিটি অ্যালায়েন্স এপিটকটা প্রতিযোগিতায় দুটি বিভাগে চ্যাম্পিয়ন হয়েছে।",
+        "lead_en": "A portable electrocardiogram device developed by Dhaka-based technology company TETON has won champion titles in two categories at the APICTA Awards in Jakarta, Indonesia.",
+        "bullets_bn": [
+          "মাইইসিজিএআই ডিভাইসটি এআই টেকনোলজি এবং কনজ্যুমার বিভাগে জিতেছে।",
+          "প্রতিযোগিতাটি ৮ থেকে ১১ ডিসেম্বর অনুষ্ঠিত হয়।",
+          "ডিভাইসটি ব্যবহারকারীদের হৃদস্পন্দনের বৈদ্যুতিক সংকেত রেকর্ড করতে এবং প্রায় ৩০ সেকেন্ডে স্মার্টফোনে রিপোর্ট পেতে সহায়তা করে।"
+        ],
+        "bullets_en": [
+          "The device, myECGai, won in the AI Technology and Consumer categories.",
+          "The competition was held from December 8 to 11.",
+          "It allows users to record their heart's electrical signals and receive a report on their smartphones in about 30 seconds."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রেস বিজ্ঞপ্তিতে বলা হয়, ডিভাইসটি বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় বুয়েটের সাথে সহযোগিতায় তৈরি এবং বাংলাদেশের ন্যাশনাল হার্ট ফাউন্ডেশন দ্বারা যাচাইকৃত। এর এআই সিস্টেম সাধারণ অনিয়মের জন্য ইসিজি রিডিং স্ক্রিন করে এবং ব্যবহারকারীরা চিকিৎসকদের সাথে রিপোর্ট শেয়ার করতে পারেন। কোম্পানিটি জানিয়েছে এটি চিকিৎসকের পরামর্শের বিকল্প নয়। প্রতিযোগিতায় ১৫টি সদস্য অর্থনীতির প্রায় ২৫০টি প্রকল্প প্রতিদ্বন্দ্বিতা করে এবং বাংলাদেশ ২০টি বিভাগে ২৯টি প্রকল্প জমা দিয়ে তিনটি চ্যাম্পিয়ন শিরোপা সহ ১২টি পুরস্কার জিতেছে।",
+        "details_en": "According to a press release, the device was developed in collaboration with Bangladesh University of Engineering and Technology and validated by the National Heart Foundation of Bangladesh. Its AI system screens ECG readings for common irregularities, and users can share reports with doctors, though the company says it is not a substitute for medical advice. About 250 projects from 15 member economies competed, and Bangladesh submitted 29 projects across 20 categories, winning 12 awards including three champion titles.",
+        "hook_bn": "জাকার্তায় পুরস্কার জিতেছে টেটনের ইসিজি ডিভাইস",
+        "kicker_bn": "নতুন অর্জন",
+        "beats_bn": [
+          "পুরস্কার জয়",
+          "জাকার্তা",
+          "টেটনের ইসিজি ডিভাইস"
+        ],
+        "share_value": false,
+        "question_bn": "স্মার্টফোনে স্বাস্থ্য পরীক্ষার এমন প্রযুক্তি স্বাস্থ্যসেবায় কতটা ভূমিকা রাখতে পারে বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-27T22:26:59.994152+00:00"
+      }
+    },
+    {
+      "story_id": "3054624c-77ce-50fc-bb35-3e7abb1e171e",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#USStorm",
+        "#WinterStorm",
+        "#BombCyclone"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-27T22:04:40+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.9626,
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+          "title": "US northeast braces for another powerful winter storm",
+          "snippet": "US northeast braces for another powerful winter storm"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্র ও কানাডায় শক্তিশালী শীতকালীন ঝড়ের পূর্বাভাস",
+        "title_en": "US and Canada brace for a powerful winter storm",
+        "summary_bn": "যুক্তরাষ্ট্রের উত্তর-পূর্বাঞ্চল ও কানাডায় একটি শক্তিশালী ঝড়ের পূর্বাভাস দেওয়া হয়েছে, যা ছুটির দিনের ভ্রমণে বিঘ্ন ঘটাতে পারে।",
+        "summary_en": "A powerful storm is forecast to hit the northeastern regions of the US and Canada, potentially disrupting holiday travel.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-27T22:04:40+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের উত্তর-পূর্বাঞ্চল ও কানাডায় একটি শক্তিশালী ঝড়ের পূর্বাভাস দেওয়া হয়েছে, যা ছুটির দিনের ভ্রমণে বিঘ্ন ঘটাতে পারে।",
+        "lead_en": "A powerful storm is forecast to hit the northeastern regions of the US and Canada, potentially disrupting holiday travel.",
+        "bullets_bn": [
+          "নর্থ ক্যারোলাইনা থেকে মেইন পর্যন্ত আটলান্টিক উপকূলে বরফ, বৃষ্টি ও ঘণ্টায় সর্বোচ্চ ৬০ মাইল বেগে বাতাস বয়ে যেতে পারে।",
+          "নিউ ইয়র্ক ও ওয়াশিংটন ডিসিসহ জনবহুল শহরগুলোতে ছয় কোটির বেশি মানুষ বন্যার সতর্কতার আওতায় রয়েছে।",
+          "ন্যাশনাল ওয়েদার সার্ভিস জানিয়েছে, ঝড়টি বোমা সাইক্লোনে রূপ নিয়ে দ্রুত তীব্র আকার ধারণ করতে পারে।"
+        ],
+        "bullets_en": [
+          "A nor'easter is expected to pelt the Atlantic coast from North Carolina to Maine with snow, rain, and winds up to 60mph.",
+          "More than 60 million people are under flood alerts issued for populated cities including New York and Washington DC.",
+          "The National Weather Service stated the storm has the potential to explosively intensify into a bomb cyclone."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "পূর্বাঞ্চলীয় উপকূলে ফ্লাইট ট্র্যাকিং সাইট ফ্লাইটঅ্যাওয়ারের তথ্য অনুযায়ী যুক্তরাষ্ট্রে চলাচলকারী বা বাইরে যাওয়ার সাড়ে পাঁচ হাজারের বেশি ফ্লাইট বিলম্বিত হয়েছে এবং তিন শতাধিক বাতিল হয়েছে।",
+        "details_en": "On the eastern seaboard, flight tracker site FlightAware reported more than 5,250 flights delayed and more than 300 cancelled travelling within, into, or out of the United States.",
+        "hook_bn": "যুক্তরাষ্ট্র ও কানাডায় শক্তিশালী শীতকালীন ঝড়",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "শক্তিশালী ঝড়",
+          "যুক্তরাষ্ট্র ও কানাডা",
+          "৬০ মিলিয়ন মানুষ"
+        ],
+        "share_value": true,
+        "question_bn": "যুক্তরাষ্ট্র বা কানাডার ঝড়ের এই পরিস্থিতিতে আপনার কোনো আত্মীয় বা পরিচিত কি আটকে পড়েছেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-27T22:26:59.994152+00:00"
       }
     }
   ]
