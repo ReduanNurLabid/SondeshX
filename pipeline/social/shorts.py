@@ -52,12 +52,18 @@ def youtube_title(story: dict) -> str:
 
 
 def youtube_description(story: dict, caption: str) -> str:
-    text = re.sub(r"[<>]", "", with_link(story, caption, f"{SITE_URL}/story/{story['story_id']}/"))
+    from pipeline.social.post_reel import source_line
+    text = with_link(story, caption, f"{SITE_URL}/story/{story['story_id']}/")
+    if source_line(story) not in text:
+        text += f"\n{source_line(story)}"
+    text = re.sub(r"[<>]", "", text)
     return text.encode()[:4900].decode(errors="ignore")   # the limit is 5000 bytes
 
 
 def tiktok_caption(story: dict, caption: str) -> str:
-    return with_link(story, caption, "sondesh.web.app")[:TIKTOK_LIMIT]
+    if reel_language.word(story, "link") in caption:     # a caption written in the Studio
+        caption = with_link(story, caption, "sondesh.web.app")
+    return caption[:TIKTOK_LIMIT]
 
 
 # ---------------------------------------------------------------- youtube

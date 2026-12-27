@@ -37,8 +37,6 @@ export const MOODS: [string, string][] = [
   ['uplifting', 'Uplifting'],
   ['sports', 'Sports'],
 ];
-export const LINK_LINES = { bn: 'পুরো খবরের লিংক কমেন্টে 👇', en: 'Full story link in the comments 👇' };
-const LINK_LINE = LINK_LINES.bn;
 
 function shrink(file: File, maxSide: number, quality: number): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -66,19 +64,9 @@ export async function shrinkAll(files: File[], budget: number): Promise<string[]
   throw new Error('The photos are too large together. Try fewer photos.');
 }
 
-/** The short caption the pipeline would write, to edit. */
+/** The caption the pipeline would write (the headline), to edit. */
 export function draftCaption(story: CapsuleStory, lang: 'bn' | 'en' = 'bn'): string {
-  const b: any = story.daily_buzz;
-  const f = (name: string) => b[`${name}_${lang}`];
-  const en = lang === 'en';
-  const parts = [f('title')];
-  if (f('question')) parts.push(`💬 ${f('question')}`);
-  parts.push(LINK_LINES[lang]);
-  const names = Array.from(new Set((story.sources || []).map((s) => s.name).filter(Boolean))).slice(0, 3);
-  if (names.length) parts.push(`${en ? 'Source' : 'সূত্র'}: ${names.join(', ')}`);
-  const tags = [en ? '#SondeshExpress' : '#সন্দেশএক্সপ্রেস', ...(story.tags || []).slice(0, 3).map((t) => (t.startsWith('#') ? t : `#${t}`))];
-  parts.push(tags.join(' '));
-  return parts.join('\n\n');
+  return (story.daily_buzz as any)[`title_${lang}`] || '';
 }
 
 interface RequestRow {
@@ -327,7 +315,7 @@ export const StudioPublish: React.FC<Props> = ({ story, onPhotosChange, onEditsC
           <>
             <textarea value={caption} onChange={(e) => setCaption(e.target.value)} rows={9} className={`${field} font-sans text-xs`} />
             <p className="font-sans text-[11px] text-on-surface-variant mt-1">
-              Keep “{LINK_LINE}” for Facebook (Instagram swaps it for “link in profile”). Music and photo credits are added automatically.
+              The headline is enough: the story link goes in the first comment. Music and photo credits are added automatically.
             </p>
           </>
         )}

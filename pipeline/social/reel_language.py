@@ -3,7 +3,6 @@ The language of a Reel: Bangla ("bn", the default and what automatic Reels use) 
 ("en", chosen by the team on Telegram). story["_lang"] carries the choice through rendering
 and posting. The English text is the story's own, fact-checked together with the Bangla.
 """
-import re
 from datetime import datetime, timedelta, timezone
 
 LANGUAGES = {"bn": "বাংলা", "en": "English"}
@@ -21,9 +20,7 @@ WORDS = {
 }
 OUTLETS = {"প্রথম আলো": "Prothom Alo", "প্রথম আলো রাজনীতি": "Prothom Alo", "ইত্তেফাক": "The Daily Ittefaq",
            "BBC News বাংলা": "BBC News Bangla", "DW বাংলা": "DW Bangla"}
-SECTION_TAGS = {"governance_law": "#Politics", "economy_business": "#Economy", "world_diplomacy": "#WorldNews",
-                "tech_innovation": "#Technology", "climate_environment": "#Climate", "society_education": "#Society",
-                "sports_fitness": "#Sports"}
+
 
 
 def of(story: dict) -> str:
@@ -51,11 +48,3 @@ def outlet(story: dict, name: str) -> str:
 def date_en(when: datetime) -> str:
     local = when.astimezone(timezone(timedelta(hours=6)))
     return f"{local.day} {local.strftime('%B %Y')}"
-
-
-def hashtags_en(story: dict) -> list:
-    tags = ["#SondeshExpress", SECTION_TAGS.get(story.get("primary_category") or "", "")]
-    topics = ["#" + re.sub(r"\W", "", str(t)) for t in story.get("tags") or []]
-    tags += [t for t in topics if re.fullmatch(r"#[A-Za-z]\w{2,}", t)][:3]
-    tags.append("#Bangladesh" if (story.get("region") or "national") == "national" else "#World")
-    return list({t.lower(): t for t in reversed(tags) if t}.values())[::-1]

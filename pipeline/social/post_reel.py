@@ -761,27 +761,16 @@ def mux(video: str, audio: str, duration: float, out_path: str):
 
 
 # ---------------------------------------------------------------- facebook
-CAPTION_TAGS = 4
-
-
 def build_caption(story: dict) -> str:
-    """Short: the headline, one question, where the full story is. The Reel tells the rest, and
-    Facebook hides everything after the first lines. No question under a death or disaster."""
-    text = lambda name: reel_language.field(story, name)
-    parts = [text("title")]
-    if not reel_opening.is_tragedy(story):
-        parts.append(f"💬 {text('question') or reel_language.word(story, 'question')}")
-    parts.append(reel_language.word(story, "link"))
-    names = source_names(story)
-    small = [f"{reel_language.word(story, 'source')}: {', '.join(names[:3])}"] if names else []
+    """Only the headline, and the music credit when the licence asks for it. The story link and
+    the newspapers are in the first comment."""
     credit = music_track(story)[1]
-    if credit:
-        small.append(credit)          # the licence asks for it
-    if small:
-        parts.append("\n".join(small))
-    tags = reel_language.hashtags_en(story) if reel_language.of(story) == "en" else build_hashtags(story)
-    parts.append(" ".join(tags[:CAPTION_TAGS]))
-    return "\n\n".join(parts)
+    return "\n\n".join([reel_language.field(story, "title")] + ([credit] if credit else []))
+
+
+def source_line(story: dict) -> str:
+    names = source_names(story)[:3]
+    return f"{reel_language.word(story, 'source')}: {', '.join(names)}" if names else ""
 
 
 def story_link(story: dict, tagged: bool = False, medium: str = "reel") -> str:
@@ -816,6 +805,8 @@ def comment_link(video_id: str, story: dict, medium: str = "reel") -> Optional[s
     still be processing right after upload, so this retries for about two minutes."""
     token = os.environ["FB_PAGE_TOKEN"]
     message = f"{reel_language.word(story, 'comment')}\n{story_link(story, tagged=True, medium=medium)}"
+    if source_line(story):
+        message += f"\n\n{source_line(story)}"
     last = ""
     for _ in range(8):
         r = requests.post(f"{GRAPH}/{video_id}/comments",

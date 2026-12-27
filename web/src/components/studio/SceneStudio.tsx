@@ -9,7 +9,7 @@ import {
 } from '../../services/reelSceneScript';
 import { loadSafeCanvasImage } from '../../services/imageLoader';
 import { cleanImage, MUSIC_START, musicFor, reelCandidates } from './ReelPreview';
-import { DOC_BUDGET, draftCaption, field, label, LINK_LINES, MAX_PHOTOS, MOODS, shrinkAll, StudioRequests } from './StudioPublish';
+import { DOC_BUDGET, draftCaption, field, label, MAX_PHOTOS, MOODS, shrinkAll, StudioRequests } from './StudioPublish';
 
 /**
  * The scene Reel in the Studio: preview, edit every scene, choose photos and language, publish.
@@ -475,7 +475,7 @@ export const SceneStudio: React.FC<Props> = ({ stories, initialStoryId }) => {
           </label>
           {customCaption !== null && <>
             <textarea value={customCaption} onChange={(e) => setCustomCaption(e.target.value)} rows={8} aria-label="Caption" className={`${field} font-sans text-xs`} />
-            <p className={`${small} mt-1`}>Keep “{LINK_LINES[lang]}” for Facebook; Instagram swaps it. Music and photo credits are added automatically.</p>
+            <p className={`${small} mt-1`}>The headline is enough: the story link goes in the first comment. Music and photo credits are added automatically.</p>
           </>}
         </section>
 

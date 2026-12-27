@@ -273,8 +273,7 @@ class Desk(test_team.Team):
                      post_reel.instagram_caption(story), post_reel.date_line(story)]
             for text in shown:
                 self.assertEqual(not any("\u0980" <= c <= "\u09ff" for c in text), english, text)
-        self.assertIn("পুরো খবরের লিংক কমেন্টে", shown[-3])
-        self.assertIn("লিংক প্রোফাইলে", shown[-2])
+        self.assertTrue(shown[-3].startswith("খবর a"))
 
     # what to collect
     def brief(self, reply):
