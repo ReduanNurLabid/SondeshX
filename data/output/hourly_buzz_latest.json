@@ -1,334 +1,412 @@
 {
-  "updated_at": "2026-12-28T12:00:54.481794",
-  "total_stories": 4,
+  "updated_at": "2026-12-28T13:01:01.454958",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "1cdf4281-f614-5ea8-a2d3-948eb4ef47ec",
-      "primary_category": "pop_culture",
+      "story_id": "f72e22b4-e392-5c33-abe5-107d878944a2",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "pop_culture",
+        "tech_innovation",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BRTA",
+        "#DrivingLicence",
+        "#TaxToken"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/2026-12/smart_card_diriving_license_bangladesh.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-28T11:48:13+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3537,
+      "sources": [
+        {
+          "name": "The Daily Star Tech",
+          "url": "https://www.thedailystar.net/news/technology/news/how-update-your-driving-licence-and-tax-token-online-4371891",
+          "title": "How to update your driving licence and tax token online",
+          "snippet": "How to update your driving licence and tax token online"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বিআরটিএ সেবা পোর্টালের মাধ্যমে অনলাইনে ড্রাইভিং লাইসেন্স ও ট্যাক্স টোকেন নবায়ন করা যাচ্ছে",
+        "title_en": "Driving licences and tax tokens can now be renewed online through the BRTA service portal",
+        "summary_bn": "বাংলাদেশ রোড ট্রান্সপোর্ট অথরিটি বা বিআরটিএ গাড়িচালকদের ও মালিকদের বাড়িতে বসে অনলাইনে আবেদন ও ফি পরিশোধের সুযোগ করে দিয়েছে।",
+        "summary_en": "The Bangladesh Road Transport Authority has enabled vehicle owners and drivers to submit applications and pay fees online from home.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-28T11:48:13+00:00",
+        "lead_bn": "বাংলাদেশ রোড ট্রান্সপোর্ট অথরিটি বা বিআরটিএ গাড়িচালকদের ও মালিকদের বাড়িতে বসে অনলাইনে আবেদন ও ফি পরিশোধের সুযোগ করে দিয়েছে।",
+        "lead_en": "The Bangladesh Road Transport Authority has enabled vehicle owners and drivers to submit applications and pay fees online from home.",
+        "bullets_bn": [
+          "আগ্রহী ব্যক্তিদের প্রথমে বিআরটিএ সার্ভিস পোর্টালের ওয়েবসাইটে গিয়ে জাতীয় পরিচয়পত্র ও এর সাথে যুক্ত মোবাইল নম্বর দিয়ে নিবন্ধন করতে হবে।",
+          "অপেক্ষাকৃত অপ্রাণ পেশাদার ড্রাইভিং লাইসেন্সের নবায়ন ফি ৪,১৫২ টাকা এবং ডাক মাশুল ৬০ টাকা নির্ধারণ করা হয়েছে।",
+          "অনলাইন আবেদন শেষ হলেও নতুন স্মার্ট কার্ডের জন্য বায়োমেট্রিক তথ্য দিতে নির্দিষ্ট বিআরটিএ সার্কেল অফিসে যেতে হতে পারে।"
+        ],
+        "bullets_en": [
+          "Users must first visit the BRTA service portal and register using their National Identity Card and associated mobile number.",
+          "The renewal fee for a non-professional driving licence is listed as BDT 4,152 alongside a postal charge of BDT 60.",
+          "Applicants may still need to visit a BRTA circle office to provide biometric information for the renewed smart card."
+        ],
+        "impact_bn": "যানবাহনের মালিক ও চালকেরা কাগজের কাজ, ব্যাংক পেমেন্ট ও বিআরটিএ অফিসে যাওয়ার ঝামেলা ছাড়াই বাড়ি থেকে লাইসেন্স ও ট্যাক্স টোকেন নবায়ন করতে পারছেন।",
+        "impact_en": "Vehicle owners and drivers can renew licences and tax tokens from home without dealing with paperwork, bank payments, and BRTA office visits.",
+        "details_bn": "অতীতে গাড়িচালকদের লাইসেন্স বা ট্যাক্স টোকেন নবায়নের জন্য কাগজপত্র সামলানো, ব্যাংকে টাকা জমা দেওয়া এবং বিআরটিএ অফিসে ঘুরে সম্পূর্ণ কর্মদিবস নষ্ট করতে হতো। এই ভোগান্তি কমাতে ধাপে ধাপে বিভিন্ন সেবা অনলাইন প্ল্যাটফর্মে নিয়ে এসেছে কর্তৃপক্ষ। পোর্টালের মাধ্যমে আবেদন করার পর ব্যাংক কার্ড কিংবা মোবাইল আর্থিক সেবার মাধ্যমে ফি পরিশোধ করা যায়।",
+        "details_en": "Previously, vehicle owners and drivers had to spend an entire working day dealing with paperwork, bank payments, and visits to BRTA offices to renew their documents. To reduce this hassle, authorities have gradually moved several services online. After applying through the portal, payments can be made using bank cards and mobile financial services.",
+        "hook_bn": "অনলাইনে নবায়ন করুন ড্রাইভিং লাইসেন্স",
+        "kicker_bn": "নতুন সেবা",
+        "beats_bn": [
+          "অনলাইন সেবা",
+          "বিআরটিএ",
+          "ড্রাইভিং লাইসেন্স"
+        ],
+        "share_value": true,
+        "question_bn": "আপনি কি অনলাইনে বিআরটিএ সেবা পোর্টাল ব্যবহার করে কখনো ড্রাইভিং লাইসেন্স বা ট্যাক্স টোকেন নবায়নের চেষ্টা করেছেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-28T13:03:15.028774+00:00"
+      }
+    },
+    {
+      "story_id": "91c04b2b-e30b-50e6-bfa8-2a02277033d1",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#JatiyaParty",
+        "#Kakrail",
+        "#BangladeshPolice"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/28/jatoya_party.jpeg",
+      "image_caption": null,
+      "published_at": "2026-12-28T12:20:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.1477,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/jatiya-party-central-office-kakrail-vandalised-1645491",
+          "title": "Jatiya Party central office in Kakrail vandalised",
+          "snippet": "Jatiya Party central office in Kakrail vandalised"
+        },
+        {
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/jzhuik3e8l",
+          "title": "এবার জাতীয় পার্টির কার্যালয়ে ভাঙচুর",
+          "snippet": "এবার জাতীয় পার্টির কার্যালয়ে ভাঙচুর"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/jatiya-party-central-office-vandalized/",
+          "title": "জাতীয় পার্টির কেন্দ্রীয় কার্যালয়ে ভাঙচুর",
+          "snippet": "জাতীয় পার্টির কেন্দ্রীয় কার্যালয়ে ভাঙচুর"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/508714",
+          "title": "এবার জাতীয় পার্টির প্রধান কার্যালয়ে ভাঙচুর, উত্তপ্ত কাকরাইল",
+          "snippet": "এবার জাতীয় পার্টির প্রধান কার্যালয়ে ভাঙচুর, উত্তপ্ত কাকরাইল"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজধানীর কাকরাইলে জাতীয় পার্টির কেন্দ্রীয় কার্যালয়ে ভাঙচুর চালানো হয়েছে",
+        "title_en": "Jatiya Party central office in Kakrail was vandalised",
+        "summary_bn": "রাজধানীর কাকরাইলে জাতীয় পার্টির কেন্দ্রীয় কার্যালয়ে ভাঙচুর চালিয়েছে একদল বিক্ষুব্ধ মানুষ।",
+        "summary_en": "An agitated group of people vandalised the Jatiya Party central office in the capital's Kakrail area.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-28T12:20:00+00:00",
+        "lead_bn": "রাজধানীর কাকরাইলে জাতীয় পার্টির কেন্দ্রীয় কার্যালয়ে ভাঙচুর চালিয়েছে একদল বিক্ষুব্ধ মানুষ।",
+        "lead_en": "An agitated group of people vandalised the Jatiya Party central office in the capital's Kakrail area.",
+        "bullets_bn": [
+          "বিক্ষুব্ধ মানুষেরা ব্যারিকেড ভেঙে লাঠিসোঁটা নিয়ে পার্টি অফিসের সামনে গিয়ে দরজা-জানা ভাঙচুর করেন।",
+          "প্রায় ১৫ মিনিট ধরে ভাঙচুর চলার পর পুলিশ সদস্যরা এসে বিক্ষোভকারীদের অফিসের সামনে থেকে সরিয়ে দেন।",
+          "ঘটনাস্থলে কোনো সংঘর্ষের খবর পাওয়া যায়নি এবং বিক্ষোভকারীদের রাজনৈতিক পরিচয় তাৎক্ষণিকভাবে নিশ্চিত হওয়া যায়নি।"
+        ],
+        "bullets_en": [
+          "Protesters broke through barricades and approached the party office with sticks, breaking its doors and windows.",
+          "After around 15 minutes of vandalism, police personnel pushed the protesters away from the front of the office.",
+          "No clashes were reported at the scene, and the organisational affiliations of the protesters could not be immediately confirmed."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এর আগে গুলিস্থানে নিষিদ্ধ ঘোষিত আওয়ামী লীগের কেন্দ্রীয় কার্যালয় ভেঙে ফেলার পর কাকরাইলে জাতীয় পার্টির কার্যালয়ের বাইরে পুলিশ সতর্কতামূলক নিরাপত্তা ব্যবস্থা নেয়। ঘটনার দিন বিকেল সাড়ে চারটার দিকে পুলিশ রাস্তার উভয় পাশে ব্যারিকেড দেয় এবং জলকামান মোতায়েন করে। বিকেল পৌনে ছয়টার সময়ও সেখানে কোনো ভাঙচুরের খবর পাওয়া যায়নি। পরে সন্ধ্যা ছয়টার দিকে ব্যারিকেড ভেঙে ভাঙচুর শুরু হলে পুলিশ পরিস্থিতি নিয়ন্ত্রণে আনে।",
+        "details_en": "Earlier, police had taken precautionary security measures outside the office following the demolition of the banned Awami League central office in Gulistan. Around 4:30pm, police placed barricades on both sides of the road and deployed a water cannon. No vandalism had been reported as of 5:45pm, before protesters broke through barricades around 6pm and police worked to control the situation.",
+        "hook_bn": "কাকরাইলে জাতীয় পার্টির কার্যালয়ে ভাঙচুর",
+        "kicker_bn": "বিক্ষোভ",
+        "beats_bn": [
+          "ভাঙচুর",
+          "জাতীয় পার্টির কার্যালয়",
+          "কাকরাইল"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-28T13:03:15.028774+00:00"
+      }
+    },
+    {
+      "story_id": "cb012f34-10f1-5422-9523-82622e5f7da3",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Entertainment",
-        "#Culture"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://media.channelionline.com/2023/11/tanjin-tisha-23-1-1200w.jpg?w=1200",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2Fq4sbsx5o%2FMohila-Somity-01.jpeg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-28T11:21:23+00:00",
+      "published_at": "2026-12-28T12:50:11+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4614,
+      "rank_score": 3.56,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/tanjin-tisha-gets-bail/",
-          "title": "জামিন পেলেন অভিনেত্রী তানজিন তিশা",
-          "snippet": "জামিন পেলেন অভিনেত্রী তানজিন তিশা"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/4t2es2jopj",
+          "title": "ধর্ষণের ভুক্তভোগীর এক–তৃতীয়াংশই ১৩ থেকে ১৮ বছরের, ৮৭ শতাংশ ধর্ষকই পরিচিত",
+          "snippet": "ধর্ষণের ভুক্তভোগীর এক–তৃতীয়াংশই ১৩ থেকে ১৮ বছরের, ৮৭ শতাংশ ধর্ষকই পরিচিত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জামিন পেলেন অভিনেত্রী তানজিন তিশা",
-        "title_en": "Actress Tanjin Tisha gets bail",
-        "summary_bn": "শাড়ি নিয়ে প্রতারণা ও বিশ্বাসভঙ্গের মামলায় গ্রেপ্তারি পরোয়ানা জারির এক দিনের মাথায় আদালতে হাজির হয়ে জামিন পেলেন অভিনেত্রী তানজিন তিশা।",
-        "summary_en": "Actress Tanjin Tisha appeared in court and secured bail a day after an arrest warrant was issued in a saree fraud and breach of trust case.",
+        "title_bn": "ধর্ষণের শিকার ভুক্তভোগীদের ৮৭ শতাংশই পরিচিত",
+        "title_en": "Eighty-seven percent of rape victims are known to the perpetrator",
+        "summary_bn": "বাংলাদেশ মহিলা পরিষদের প্রকাশিত গবেষণার প্রাথমিক ফলাফলে বলা হয়েছে, ধর্ষণের শিকার ভুক্তভোগীদের প্রায় ৩২ শতাংশই ১৩ থেকে ১৮ বছর বয়সী।",
+        "summary_en": "Bangladesh Mahila Parishad says nearly 32 percent of rape victims are between 13 and 18 years old, according to preliminary research results.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "pop_culture",
+          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-28T11:21:23+00:00",
-        "lead_bn": "শাড়ি নিয়ে প্রতারণা ও বিশ্বাসভঙ্গের মামলায় গ্রেপ্তারি পরোয়ানা জারির এক দিনের মাথায় আদালতে হাজির হয়ে জামিন পেলেন অভিনেত্রী তানজিন তিশা।",
-        "lead_en": "Actress Tanjin Tisha appeared in court and secured bail a day after an arrest warrant was issued in a saree fraud and breach of trust case.",
+        "published_at": "2026-12-28T12:50:11+00:00",
+        "lead_bn": "বাংলাদেশ মহিলা পরিষদের প্রকাশিত গবেষণার প্রাথমিক ফলাফলে বলা হয়েছে, ধর্ষণের শিকার ভুক্তভোগীদের প্রায় ৩২ শতাংশই ১৩ থেকে ১৮ বছর বয়সী।",
+        "lead_en": "Bangladesh Mahila Parishad says nearly 32 percent of rape victims are between 13 and 18 years old, according to preliminary research results.",
         "bullets_bn": [
-          "ঢাকার সংশ্লিষ্ট আদালতে আত্মসমর্পণ করে জামিনের আবেদন করেন তানজিন তিশা।",
-          "শুনানি শেষে আদালত তানজিন তিশার জামিন মঞ্জুর করেন।",
-          "অনলাইন ফ্যাশন পেজ অ্যাপোনিয়ার প্রশাসক আমিনুল ইসলাম অভিনেত্রীর বিরুদ্ধে মামলাটি করেন।"
+          "অপরাধীদের ৩৬ শতাংশই কম বয়সী তরুণ এবং ৮৭ শতাংশ ধর্ষকই ভুক্তভোগীর পরিচিত।",
+          "প্রায় ২৪ শতাংশ ধর্ষণের ঘটনা ঘটেছে ভুক্তভোগীর বাড়িতে।",
+          "৮ বিভাগের ১১টি জেলার ধর্ষণের মামলা ও আদালতের বিচারিক কার্যক্রম পর্যালোচনার ভিত্তিতে প্রতিবেদন তৈরি করা হয়েছে।"
         ],
         "bullets_en": [
-          "Tanjin Tisha surrendered and applied for bail at the relevant court in Dhaka.",
-          "The court granted bail to Tanjin Tisha following the hearing.",
-          "Aminul Islam, administrator of online fashion page Aponia, filed the case against the actress."
+          "Thirty-six percent of the offenders are young and 87 percent of rapists are known to the victim.",
+          "Nearly 24 percent of rape incidents took place at the victim's home.",
+          "The report was prepared based on the review of rape cases and judicial proceedings in 11 districts across 8 divisions."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "২৮ হাজার ৮০০ টাকার শাড়ি নিয়ে প্রতারণা ও বিশ্বাসভঙ্গের অভিযোগে করা মামলায় তানজিন তিশার জামিন বাতিল করে গ্রেপ্তারি পরোয়ানা জারির নির্দেশ দিয়েছিলেন ঢাকার মেট্রোপলিটন ম্যাজিস্ট্রেট কামাল উদ্দীনের আদালত। পরোয়ানা জারির খবর পেয়েও রাজধানীর চীন মৈত্রী সম্মেলন কেন্দ্রে আয়োজিত সিজেএফবি পারফরম্যান্স অ্যাওয়ার্ড অনুষ্ঠানে নাটকে অভিনয়ের জন্য পুরস্কার নিতে মঞ্চে ওঠেন তিনি। এ সময় নিজের বিরুদ্ধে ওঠা অভিযোগ ও মামলার প্রসঙ্গে কথা বলতে গিয়ে আবেগপ্রবণ হয়ে পড়েন অভিনেত্রী।",
-        "details_en": "The court of Dhaka Metropolitan Magistrate Kamal Uddin had cancelled Tanjin Tisha's bail and ordered an arrest warrant in a case filed over fraud and breach of trust involving a saree worth Tk 28,800. Despite news of the warrant, she attended the CJFB Performance Award ceremony at the China-Bangladesh Friendship Conference Centre in the capital to receive an acting award and became emotional while speaking about the allegations.",
-        "hook_bn": "'আমি সততার সঙ্গে লড়াই করব'",
-        "kicker_bn": "জামিন লাভ",
-        "beats_bn": [
-          "জামিন পেলেন",
-          "অভিনেত্রী তানজিন তিশা",
-          "প্রতারণার মামলা"
-        ],
+        "details_bn": "৮ বিভাগের ১১টি জেলার ধর্ষণের মামলা, নারী নির্যাতন–সংক্রান্ত প্রতিবেদন, আদালতের বিচারিক কার্যক্রম পর্যালোচনা ও ভুক্তভোগীদের সাক্ষাৎকারের ভিত্তিতে প্রতিবেদন তৈরি করা হয়েছে। ধর্ষণ ও ধর্ষণচেষ্টার শিকার ৭৩ জন ভুক্তভোগী গবেষণায় অংশ নেন। গবেষণার জন্য বিচারক, বিচারপতি, পুলিশ, চিকিৎসক, মনোরোগ বিশেষজ্ঞ ও আইনজীবীদের সাক্ষাৎকার নেওয়া হয়। গত বছরের সেপ্টেম্বর মাসে গবেষণাটি শুরু হয় এবং এখন তা চূড়ান্ত করে প্রকাশের অপেক্ষায় রয়েছে।",
+        "details_en": "The report was prepared based on the review of rape cases, reports on women repression, court judicial proceedings, and interviews of victims from 11 districts across 8 divisions. Seventy-three victims of rape and attempted rape participated in the research. Judges, justices, police, doctors, psychiatrists, and lawyers were also interviewed for the research, which began last September and is now awaiting final publication.",
+        "hook_bn": "ধর্ষণের ভুক্তভোগীর এক-তৃতীয়াংশই ১৩ থেকে ১৮ বছরের",
+        "kicker_bn": "গবেষণা প্রতিবেদন",
+        "beats_bn": null,
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-28T12:05:57.342800+00:00"
+        "checked_at": "2026-12-28T13:03:15.028774+00:00"
       }
     },
     {
-      "story_id": "ef9f5236-b896-5b3f-97f4-4d0029f79545",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#BangladeshBank",
-        "#DefaultedLoan",
-        "#AssociationOfBankersBangladesh"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/21/bangladesh_bank_1.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-28T11:50:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.1951,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/banking/bb-eases-lawsuit-rule-bad-loan-write-offs-above-tk5-lakh-1645461",
-          "title": "BB eases lawsuit rule for bad loan write-offs above Tk5 lakh",
-          "snippet": "BB eases lawsuit rule for bad loan write-offs above Tk5 lakh"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/bank/9v7r4353om",
-          "title": "মামলা ছাড়াই ৫ লাখ টাকার বেশি খেলাপি ঋণ অবলোপনের সুযোগ",
-          "snippet": "মামলা ছাড়াই ৫ লাখ টাকার বেশি খেলাপি ঋণ অবলোপনের সুযোগ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "৫ লাখ টাকার বেশি খেলাপি ঋণ অবলোপনে আদালতের মামলা সহজ করল বাংলাদেশ ব্যাংক",
-        "title_en": "Bangladesh Bank eases lawsuit rule for bad loan write-offs above Tk5 lakh",
-        "summary_bn": "বাংলাদেশ ব্যাংক ৫ লাখ টাকার বেশি খেলাপি ঋণ অবলোপনের ক্ষেত্রে আদালতের মামলা করার পূর্বশর্ত শিথিল করেছে।",
-        "summary_en": "Bangladesh Bank has relaxed the requirement to file court cases before writing off defaulted loans exceeding Tk5 lakh.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-28T11:50:00+00:00",
-        "lead_bn": "বাংলাদেশ ব্যাংক ৫ লাখ টাকার বেশি খেলাপি ঋণ অবলোপনের ক্ষেত্রে আদালতের মামলা করার পূর্বশর্ত শিথিল করেছে।",
-        "lead_en": "Bangladesh Bank has relaxed the requirement to file court cases before writing off defaulted loans exceeding Tk5 lakh.",
-        "bullets_bn": [
-          "আদালত বন্ধ থাকায় মামলা করা যায়নি এমন ক্ষেত্রে ব্যাংকগুলো এই সুবিধা পাবে।",
-          "কেন্দ্রীয় ব্যাংক অ্যাসোসিয়েশন অব ব্যাংকার্স, বাংলাদেশের আবেদনের পরিপ্রেক্ষিতে এই নির্দেশনা দিয়েছে।",
-          "আদালতের কার্যক্রম চালুর ৩০ দিনের মধ্যে খেলাপিদের বিরুদ্ধে মামলা করতে হবে।"
-        ],
-        "bullets_en": [
-          "Banks can write off eligible accounts where legal proceedings could not be initiated because courts were closed.",
-          "The central bank issued the directive following an application by the Association of Bankers, Bangladesh.",
-          "Banks must file cases against the borrowers within 30 days after court proceedings resume."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বাংলাদেশ ব্যাংক সব তফসিলি ব্যাংকের ব্যবস্থাপনা পরিচালক ও প্রধান নির্বাহী কর্মকর্তাদের কাছে পাঠানো এক চিঠিতে ঋণ আদায়ের কার্যক্রম জোরদার করার নির্দেশ দিয়েছে। অর্থ ঋণ আদালত আইন, ২০০৩ এবং বাংলাদেশ ব্যাংকের নীতিমালার অধীন মামলা করার প্রস্তুতি সম্পন্ন হলেও আদালত বন্ধ থাকায় যেসব আইনি কার্যক্রম শুরু করা যায়নি, সেগুলোর ক্ষেত্রে এই নিয়ম প্রযোজ্য। এছাড়া আগামী বছর থেকে আদালত বন্ধ হওয়ার আগেই ঋণ অবলোপনের জন্য চিহ্নিত গ্রাহকদের বিরুদ্ধে প্রয়োজনীয় আইনি প্রক্রিয়া সম্পন্ন করার নির্দেশ দেওয়া হয়েছে। সাধারণত প্রতি বছর জুনের প্রথম ১৫ দিন এবং ডিসেম্বরের শেষ ১৫ দিন দেওয়ানি আদালতের কার্যক্রম স্থগিত থাকে।",
-        "details_en": "The central bank sent a letter to the managing directors and chief executive officers of all scheduled banks, instructing them to strengthen loan recovery efforts. According to the letter, banks can write off accounts where preparatory steps for filing cases under the Money Loan Court Act, 2003 and Bangladesh Bank policies have been completed, but legal proceedings could not be initiated because courts were closed. The central bank also instructed banks to complete necessary legal procedures against borrowers identified for loan write-offs before courts close from next year. Civil court proceedings are generally suspended during the first 15 days of June and the last 15 days of December each year.",
-        "hook_bn": "৫ লাখ টাকার বেশি খেলাপি ঋণ অবলোপন",
-        "kicker_bn": "নতুন নির্দেশনা",
-        "beats_bn": [
-          "খেলাপি ঋণ",
-          "বাংলাদেশ ব্যাংক",
-          "৫ লাখ টাকা"
-        ],
-        "share_value": true,
-        "question_bn": "খেলাপি ঋণ আদায়ের ক্ষেত্রে কেন্দ্রীয় ব্যাংকের এই সিদ্ধান্ত ব্যাংক খাতের শৃঙ্খলা ফেরাতে কতটুকু ভূমিকা রাখবে বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-28T12:05:57.342800+00:00"
-      }
-    },
-    {
-      "story_id": "7e5e2c54-7589-519a-b1a1-d136753ffd4a",
+      "story_id": "5f81a42f-914c-56df-8b59-f85f36e564d1",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "economy_business",
-        "tech_innovation",
-        "governance_law"
+        "economy_business"
       ],
       "region": "international",
       "tags": [
-        "#DonaldTrump",
-        "#Taiwan",
-        "#USChinaTies",
-        "#ChipExports"
+        "#China",
+        "#Bangladesh",
+        "#SheikhHasina",
+        "#TariqueRahman"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/v3eohy/article71864331.ece/alternates/LANDSCAPE_1200/2026-12-28T041905Z_1954565629_RC2MEPASI87V_RTRMADP_3_USA-TRUMP-TAIWAN.JPG",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2023/06/14/china_bd.jpg",
       "image_caption": null,
-      "published_at": "2026-12-28T09:10:28+00:00",
+      "published_at": "2026-12-28T12:15:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.5813,
+      "importance_score": 5.75,
+      "rank_score": 3.1606,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
-          "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
-          "snippet": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-can-uphold-national-solidarity-stability-china-1645481",
+          "title": "Bangladesh can uphold national solidarity, stability: China",
+          "snippet": "Bangladesh can uphold national solidarity, stability: China"
         },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-          "snippet": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
-        },
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
-          "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
-          "snippet": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-          "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-          "snippet": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/international/508710",
+          "title": "হাসিনার দেশে ফেরার চেষ্টা নিয়ে যা বলছে চীন",
+          "snippet": "হাসিনার দেশে ফেরার চেষ্টা নিয়ে যা বলছে চীন"
         }
       ],
       "daily_buzz": {
-        "title_bn": "তাইওয়ানে চীনা আক্রমণ অবশ্যম্ভাবী সংক্রান্ত ট্রাম্পের বক্তব্য প্রত্যাখ্যান",
-        "title_en": "Taiwan rejects Trump remarks calling Chinese invasion inevitable after chip bill",
-        "summary_bn": "নতুন চিপ রপ্তানি নিয়ন্ত্রণের কারণে তাইওয়ানে চীনের হামলা অবশ্যম্ভাবী হয়ে উঠবে বলে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের দেওয়া বক্তব্য প্রত্যাখ্যান করেছে তাইওয়ান।",
-        "summary_en": "Taiwan has rejected U.S. President Donald Trump's remarks suggesting that new American chip export controls would make a Chinese invasion of Taiwan inevitable.",
+        "title_bn": "বাংলাদেশ জাতীয় সংহতি ও স্থিতিশীলতা বজায় রাখতে পারবে: চীন",
+        "title_en": "Bangladesh can uphold national solidarity, stability: China",
+        "summary_bn": "চীন গত ২৮ ডিসেম্বর আশা প্রকাশ করেছে যে বাংলাদেশ বর্তমান পরিস্থিতি সঠিকভাবে সামলে জাতীয় সংহতি ও স্থিতিশীলতা বজায় রাখতে পারবে।",
+        "summary_en": "China on 28 December expressed its optimism that Bangladesh can properly handle the current situation, and uphold national solidarity and stability.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "economy_business",
-          "tech_innovation",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-28T09:10:28+00:00",
-        "lead_bn": "নতুন চিপ রপ্তানি নিয়ন্ত্রণের কারণে তাইওয়ানে চীনের হামলা অবশ্যম্ভাবী হয়ে উঠবে বলে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের দেওয়া বক্তব্য প্রত্যাখ্যান করেছে তাইওয়ান।",
-        "lead_en": "Taiwan has rejected U.S. President Donald Trump's remarks suggesting that new American chip export controls would make a Chinese invasion of Taiwan inevitable.",
+        "published_at": "2026-12-28T12:15:00+00:00",
+        "lead_bn": "চীন গত ২৮ ডিসেম্বর আশা প্রকাশ করেছে যে বাংলাদেশ বর্তমান পরিস্থিতি সঠিকভাবে সামলে জাতীয় সংহতি ও স্থিতিশীলতা বজায় রাখতে পারবে।",
+        "lead_en": "China on 28 December expressed its optimism that Bangladesh can properly handle the current situation, and uphold national solidarity and stability.",
         "bullets_bn": [
-          "মার্কিন-চীন সম্পর্কে ঝুঁকির কথা তুলে ধরে ট্রাম্প চিপ রপ্তানি নিয়ন্ত্রণের বিলে সই না করলেও তা আইনে পরিণত হতে দিয়েছেন।",
-          "অ্যাক্সিওসের প্রতিবেদনে বলা হয়, ট্রাম্প আইনপ্রণেতাদের সতর্ক করেন যে এই পদক্ষেপ বেইজিংয়ের সঙ্গে তৃতীয় বিশ্বযুদ্ধ ও হামলা ডেকে আনতে পারে।",
-          "তাইওয়ানের পররাষ্ট্র মন্ত্রণালয় বলেছে, এই অসত্য বক্তব্য কৃত্রিম বুদ্ধিমত্তার প্রযুক্তিতে উভয় দেশের যৌথ নেতৃত্ব বজায় রাখতে সহায়ক নয়।"
+          "চীনের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র মাও নিং বেইজিংয়ে নিয়মিত প্রেস ব্রিফিংয়ে এই মন্তব্য করেন।",
+          "অন্য দেশের অভ্যন্তরীণ বিষয়ে চীন হস্তক্ষেপ না করার নীতি মেনে চলে বলে জানান মাও নিং।",
+          "সাবেক প্রধানমন্ত্রী শেখ হাসিনার বাংলাদেশে প্রবেশের চেষ্টা নিয়ে এক সাংবাদিকের প্রশ্নের জবাবে তিনি এই কথা বলেন।"
         ],
         "bullets_en": [
-          "Trump allowed a congressional bill tightening chip export controls to become law without his signature, citing U.S.-China relational risks.",
-          "Axios reported Trump warned lawmakers that the export rules could spark a conflict with Beijing leading to World War III and an invasion.",
-          "Taiwan's Foreign Ministry stated the false remarks do not help both nations jointly secure global leadership in democratic supply chains."
+          "Chinese Foreign Ministry Spokesperson Mao Ning made the remarks during a regular press conference in Beijing.",
+          "Mao Ning stated that China adheres to non-interference in other countries' internal affairs.",
+          "She made the comments while responding to a journalist's question about former prime minister Sheikh Hasina's attempt to enter Bangladesh."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মার্কিন কংগ্রেসে চিপ রপ্তানি বিধিনিষেধ কড়াকড়ির আইন বিপুল ভোটে পাস হয়। প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বেইজিংয়ের সঙ্গে সম্পর্কের ঝুঁকির কথা তুলে ধরে এতে স্বাক্ষর করতে অস্বীকৃতি জানান, তবে বিলটি আইনে পরিণত হওয়ার সুযোগ দেন। অ্যাক্সিওসের প্রতিবেদন অনুযায়ী, ট্রাম্প রিপাবলিকান আইনপ্রণেতাদের কাছে দাবি করেন যে এই পদক্ষেপ তাইওয়ানে চীনা আক্রমণ অবশ্যম্ভাবী করবে। তাইওয়ানের পররাষ্ট্র মন্ত্রণালয় ট্রাম্পের বক্তব্য প্রত্যাখ্যান করে নিজেদের স্বতন্ত্র পরিচয় বজায় রাখার ওপর জোর দেয়।",
-        "details_en": "The U.S. Congress overwhelmingly passed a bill tightening semiconductor export controls. President Donald Trump declined to sign the legislation, citing potential risks to relations with Beijing, but permitted it to become law. Axios reported Trump warned Republican lawmakers that the export controls would provoke China and render an invasion of Taiwan inevitable. Taiwan's Foreign Ministry rejected the statements, reaffirming its separate identity from China and calling the remarks unhelpful to democratic supply chain cooperation.",
-        "hook_bn": "'তাইওয়ানে আক্রমণ এখন অবশ্যম্ভাবী'",
-        "kicker_bn": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "বাংলাদেশ জাতীয় সংহতি বজায় রাখতে পারবে",
+        "kicker_bn": "চীন",
         "beats_bn": [
-          "আক্রমণ অবশ্যম্ভাবী",
-          "ট্রাম্পের দাবি",
-          "তাইওয়ানের প্রতিবাদ"
+          "জাতীয় সংহতি",
+          "বাংলাদেশ",
+          "চীনের আশা"
         ],
         "share_value": false,
-        "question_bn": "চিপ প্রযুক্তি নিয়ন্ত্রণ ও তাইওয়ান ইস্যুতে ট্রাম্পের এই মন্তব্যকে আপনি কীভাবে দেখছেন?"
+        "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 5,
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": true,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-28T12:05:57.342800+00:00"
+        "checked_at": "2026-12-28T13:03:15.028774+00:00"
       }
     },
     {
-      "story_id": "d4204e8f-b2d2-5d30-9b64-af9dc35351ba",
+      "story_id": "b13f71be-161c-5677-9e56-2400bf2e2f22",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law"
+        "governance_law",
+        "economy_business",
+        "pop_culture"
       ],
       "region": "international",
       "tags": [
-        "#Russia",
-        "#Ukraine",
-        "#Kyiv",
-        "#Zaporizhzhia"
+        "#BIMSTEC",
+        "#IndraManiPande",
+        "#RegionalCooperation"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/5v3osu/article71864931.ece/alternates/LANDSCAPE_1200/2026-12-27T192852Z_1782209123_RC2GGPAZ4X3I_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187509/bimst-ec.jpg",
       "image_caption": null,
-      "published_at": "2026-12-28T11:34:35+00:00",
+      "published_at": "2026-12-28T13:01:22.873192+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5056,
+      "importance_score": 5.25,
+      "rank_score": 2.7551,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-          "snippet": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bimstec-members-committed-to-regional-cooperation-despite-various-challenges",
+          "title": "BIMSTEC members committed to regional cooperation despite various challenges",
+          "snippet": "BIMSTEC members committed to regional cooperation despite various challenges"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/national/post-1238510/",
+          "title": "‘রাজনৈতিক টানাপোড়েন থাকলেও বিমসটেকের সহযোগিতা অব্যাহত থাকবে’",
+          "snippet": "‘রাজনৈতিক টানাপোড়েন থাকলেও বিমসটেকের সহযোগিতা অব্যাহত থাকবে’"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাশিয়ার হামলায় ইউক্রেনে চারজন নিহত এবং কিয়েভে বিদ্যুৎহীনতা দেখা দিয়েছে",
-        "title_en": "Russian strikes on Ukraine kill four and cause blackouts in Kyiv",
-        "summary_bn": "রাশিয়ার বোমা হামলায় চারজন নিহত এবং রাজধানী কিয়েভে বিদ্যুৎ সরবরাহ বন্ধ হয়ে গেছে বলে কর্মকর্তারা জানিয়েছেন।",
-        "summary_en": "Russian bombing of Ukraine killed four people and cut power in the capital, Kyiv, officials said.",
+        "title_bn": "রাজনৈতিক টানাপোড়েন সত্ত্বেও বিমসটেকের আঞ্চলিক সহযোগিতা অব্যাহত রয়েছে",
+        "title_en": "BIMSTEC regional cooperation remains ongoing despite political tensions",
+        "summary_bn": "বিমসটেক মহাসচিব ইন্দ্র মনি পান্ডে জানিয়েছেন যে রাজনৈতিক পরিবর্তন ও দ্বিপক্ষীয় সম্পর্কে টানাপোড়েন থাকলেও আঞ্চলিক সহযোগিতার ক্ষেত্রে সংস্থার কার্যক্রমে কোনো নেতিবাচক প্রভাব পড়বে না।",
+        "summary_en": "BIMSTEC Secretary General Indra Mani Pande stated that regional cooperation continues and political tensions do not negatively impact the organisation's activities.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law"
+          "governance_law",
+          "economy_business",
+          "pop_culture"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-28T11:34:35+00:00",
-        "lead_bn": "রাশিয়ার বোমা হামলায় চারজন নিহত এবং রাজধানী কিয়েভে বিদ্যুৎ সরবরাহ বন্ধ হয়ে গেছে বলে কর্মকর্তারা জানিয়েছেন।",
-        "lead_en": "Russian bombing of Ukraine killed four people and cut power in the capital, Kyiv, officials said.",
+        "published_at": "2026-12-28T13:01:22.873192+00:00",
+        "lead_bn": "বিমসটেক মহাসচিব ইন্দ্র মনি পান্ডে জানিয়েছেন যে রাজনৈতিক পরিবর্তন ও দ্বিপক্ষীয় সম্পর্কে টানাপোড়েন থাকলেও আঞ্চলিক সহযোগিতার ক্ষেত্রে সংস্থার কার্যক্রমে কোনো নেতিবাচক প্রভাব পড়বে না।",
+        "lead_en": "BIMSTEC Secretary General Indra Mani Pande stated that regional cooperation continues and political tensions do not negatively impact the organisation's activities.",
         "bullets_bn": [
-          "দক্ষিণ-পূর্বাঞ্চলের ঝাপোরিজ্জিয়া শহরে একটি বাড়িতে হামলায় তিনজন নিহত হয়েছেন।",
-          "উত্তর-পশ্চিমাঞ্চলের ঝাইতোমিরের পরিবহন অবকাঠামোতে আলাদা হামলায় একজন নিহত হয়েছেন।",
-          "ইউক্রেনের বৃহত্তম বেসরকারি জ্বালানি কোম্পানি ডিটেক জানিয়েছে, কিয়েভ ও এর আশপাশের অঞ্চলে ব্ল্যাকআউট দেখা দিয়েছে।"
+          "সদস্য দেশগুলোর মধ্যে রাজনৈতিক পরিবর্তন এবং দ্বিপক্ষীয় সম্পর্কের উত্থান-পতন রয়েছে।",
+          "সংস্থাটি দক্ষিণ ও দক্ষিণ-পূর্ব এশীয় দেশগুলোর মধ্যে সহযোগিতা প্রচারের একটি প্ল্যাটফর্ম হিসেবে কাজ করে।",
+          "সাত সদস্যের এই আঞ্চলিক জোটের সম্মিলিত জনসংখ্যা প্রায় একশ আশি কোটি।"
         ],
         "bullets_en": [
-          "A Russian strike on a house in Zaporizhzhia killed three people.",
-          "A separate attack on transport infrastructure in the Zhytomyr region killed one person.",
-          "Ukraine's largest private energy company, DTEK, said Russian attacks caused blackouts in Kyiv and surrounding regions."
+          "There are political changes and ups and downs in bilateral relations among member states.",
+          "The organisation serves as a platform to promote cooperation between South and Southeast Asian countries.",
+          "The seven-member regional grouping represents a combined population of around 1.8 billion."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রায় পাঁচ বছর আগে মস্কোর ইউক্রেন আক্রমণের মাধ্যমে শুরু হওয়া এই যুদ্ধ থামাতে মার্কিন নেতৃত্বাধীন কূটনৈতিক প্রচেষ্টা চলছে। এরই মধ্যে উভয় পক্ষের অব্যাহত হামলা চলছে। এর আগে জাতিসংঘের একটি সংস্থা জানিয়েছে, গত ছয় মাসে ঝাপোরিজ্জিয়া শহরে রাশিয়া হামলা উল্লেখযোগ্যভাবে বাড়িয়েছে।",
-        "details_en": "The continuing attacks are at odds with ongoing U.S.-led diplomatic efforts to secure a peace settlement to stop the almost five-year-old war that began with Moscow's 2022 invasion. A UN agency reported that Russia has significantly escalated its bombardment of Zaporizhzhia city over the past six months.",
-        "hook_bn": "ইউক্রেনে রাশিয়ার হামলায় চারজন নিহত",
-        "kicker_bn": null,
+        "details_bn": "বাংলাদেশ, ভারত, শ্রীলঙ্কা ও থাইল্যান্ডের উদ্যোগে ১৯৯৭ সালের জুন মাসে বিমসটেক প্রতিষ্ঠিত হয়। পরবর্তীতে ১৯৯৭ সালের ডিসেম্বরে মিয়ানমার এবং ২০০৪ সালে নেপাল ও ভুটান এর সদস্যপদ লাভ করে।",
+        "details_en": "BIMSTEC was established in June 1997 at the initiative of Bangladesh, India, Sri Lanka, and Thailand. Myanmar joined in December 1997, while Nepal and Bhutan became members in 2004.",
+        "hook_bn": "বিমসটেকের সহযোগিতা অব্যাহত থাকবে",
+        "kicker_bn": "আঞ্চলিক সহযোগিতা",
         "beats_bn": [
-          "চারজন নিহত",
-          "ইউক্রেনে রুশ হামলা",
-          "বিদ্যুৎহীন কিয়েভ"
+          "সহযোগিতা অব্যাহত",
+          "বিমসটেক",
+          "মহাসচিব পান্ডে"
         ],
         "share_value": false,
-        "question_bn": null
+        "question_bn": "আঞ্চলিক সহযোগিতার ক্ষেত্রে বৈশ্বিক চ্যালেঞ্জগুলো মোকাবিলায় বিমসটেকের ভূমিকা কতটা কার্যকর বলে আপনার মনে হয়?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-28T12:05:57.342800+00:00"
+        "checked_at": "2026-12-28T13:03:15.028774+00:00"
       }
     }
   ]
