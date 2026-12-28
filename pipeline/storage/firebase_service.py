@@ -116,67 +116,59 @@ def push_hourly_buzz_to_firestore(stories: List[Dict[str, Any]]) -> int:
     return count
 
 
-def get_recent_published_stories(limit: int = 30, max_age_hours: float = 30.0) -> List[Dict[str, Any]]:
+SITE_FEED = "https://sondesh.web.app/data/site-feed.json"
+SITE_FEED_MAX_AGE_HOURS = 3.0
+
+
+def site_feed_stories() -> Optional[List[Dict[str, Any]]]:
+    """The newest stories from the site's own hourly file, which costs no database reads.
+    None when the file cannot be read or is too old to show what is published."""
+    import requests
+    from datetime import timezone
+    try:
+        feed = requests.get(SITE_FEED, timeout=15).json()
+        made = datetime.fromisoformat(feed["generated_at"].replace("Z", "+00:00"))
+        if (datetime.now(timezone.utc) - made).total_seconds() > SITE_FEED_MAX_AGE_HOURS * 3600:
+            return None
+        return feed.get("daily_buzz") or None
+    except Exception as err:  # noqa: BLE001 - the caller decides what to do without it
+        print(f"[Site feed] Could not be read: {err}")
+        return None
+
+
+def get_recent_published_stories(limit: int = 30, max_age_hours: float = 30.0,
+                                 from_site: bool = False) -> List[Dict[str, Any]]:
     """
-    Fetches recent stories from Firestore 'daily_buzz' and 'hourly_buzz' collections
-    within the past 30 hours to maintain cross-run event memory and prevent duplicate story generation.
-    Falls back to data/output/hourly_buzz_latest.json if Firestore is unreachable.
+    Stories published in the last max_age_hours, newest first, so none is written twice.
+    Only those are read: the free plan allows 50,000 reads a day for everything together.
+    from_site: use the site's hourly file, and Firestore only when that file is too old.
+    Raises when neither can be read: publishing without knowing what is out makes repeats.
     """
     import json
-    stories = []
-    seen_ids = set()
+    from datetime import timedelta, timezone
+    since = datetime.now(timezone.utc) - timedelta(hours=max_age_hours)
 
-    try:
-        db = get_firestore_client()
-        # Fetch from daily_buzz
-        docs = db.collection("daily_buzz").order_by(
-            "published_at", direction=firestore.Query.DESCENDING
-        ).limit(limit).stream()
-        for doc in docs:
-            data = doc.to_dict()
-            s_id = data.get("story_id") or doc.id
-            pub_str = data.get("published_at") or data.get("publishedAt")
-            is_within_window = True
-            if pub_str and max_age_hours:
-                try:
-                    from datetime import datetime, timezone
-                    pub_dt = datetime.fromisoformat(pub_str.replace("Z", "+00:00"))
-                    if pub_dt.tzinfo is None:
-                        pub_dt = pub_dt.replace(tzinfo=timezone.utc)
-                    age_h = (datetime.now(timezone.utc) - pub_dt).total_seconds() / 3600.0
-                    if age_h > max_age_hours:
-                        is_within_window = False
-                except Exception:
-                    pass
-            if s_id and s_id not in seen_ids and is_within_window:
-                seen_ids.add(s_id)
-                stories.append(data)
-                
-        # Also check hourly_buzz
-        h_docs = db.collection("hourly_buzz").order_by(
-            "published_at", direction=firestore.Query.DESCENDING
-        ).limit(limit).stream()
-        for doc in h_docs:
-            data = doc.to_dict()
-            s_id = data.get("story_id") or doc.id
-            pub_str = data.get("published_at") or data.get("publishedAt")
-            is_within_window = True
-            if pub_str and max_age_hours:
-                try:
-                    from datetime import datetime, timezone
-                    pub_dt = datetime.fromisoformat(pub_str.replace("Z", "+00:00"))
-                    if pub_dt.tzinfo is None:
-                        pub_dt = pub_dt.replace(tzinfo=timezone.utc)
-                    age_h = (datetime.now(timezone.utc) - pub_dt).total_seconds() / 3600.0
-                    if age_h > max_age_hours:
-                        is_within_window = False
-                except Exception:
-                    pass
-            if s_id and s_id not in seen_ids and is_within_window:
-                seen_ids.add(s_id)
-                stories.append(data)
-    except Exception as e:
-        print(f"[Firebase] Warning: Could not fetch recent stories from Firestore: {e}")
+    def recent(story: dict) -> bool:
+        try:
+            at = datetime.fromisoformat(str(story.get("published_at") or story.get("publishedAt")).replace("Z", "+00:00"))
+        except ValueError:
+            return True
+        return (at if at.tzinfo else at.replace(tzinfo=timezone.utc)) >= since
+
+    found = site_feed_stories() if from_site else None
+    if found is None:
+        try:
+            docs = (get_firestore_client().collection("daily_buzz")
+                    .where(filter=firestore.FieldFilter("published_at", ">=", since.isoformat()))
+                    .order_by("published_at", direction=firestore.Query.DESCENDING).limit(limit).stream())
+            found = [{"story_id": d.id, **d.to_dict()} for d in docs]
+        except Exception as err:
+            print(f"[Firebase] Warning: Could not fetch recent stories from Firestore: {err}")
+            found = None if from_site else site_feed_stories()
+            if found is None:
+                raise RuntimeError("Cannot see which stories are already published; stopping so none is repeated") from err
+    stories = [s for s in found if recent(s)][:limit]
+    seen_ids = {s.get("story_id") for s in stories}
 
     # Fallback / augment with local JSON if available
     local_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "data", "output", "hourly_buzz_latest.json"))

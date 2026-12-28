@@ -128,6 +128,20 @@ def learned_section_bonus(db) -> dict:
     return bonus
 
 
+POSTED_DAYS = 10        # far longer than a story stays a candidate
+
+
+def posted_story_ids(db) -> set:
+    """Stories already posted. Only recent posts are read: the whole history grows for ever,
+    and only stories a few hours old are ever picked."""
+    since = (datetime.now(timezone.utc) - timedelta(days=POSTED_DAYS)).isoformat()
+    posted = set()
+    for d in (db.collection("social_posts").where(filter=firestore.FieldFilter("posted_at", ">=", since))
+              .select(["story_id"]).stream()):
+        posted |= {d.id, (d.to_dict() or {}).get("story_id")}
+    return posted
+
+
 def recent_posts(db, n: int = 3, platform: Optional[str] = None) -> List[dict]:
     docs = (db.collection("social_posts")
             .order_by("posted_at", direction=firestore.Query.DESCENDING).limit(n if not platform else 20).stream())
@@ -163,15 +177,13 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
         s["story_id"] = s.get("story_id") or story_id
         return s
 
-    posted = set()
-    for d in db.collection("social_posts").select(["story_id"]).stream():
-        posted.add(d.id)
-        posted.add((d.to_dict() or {}).get("story_id"))
+    posted = posted_story_ids(db)
     from pipeline.social.telegram_clips import rejected_stories
     posted |= rejected_stories(db)             # the editor said no to these
     cutoff = datetime.now(timezone.utc) - timedelta(hours=LOOKBACK_HOURS)
     docs = (
         db.collection("daily_buzz")
+        .where(filter=firestore.FieldFilter("published_at", ">=", cutoff.isoformat()))
         .order_by("published_at", direction=firestore.Query.DESCENDING)
         .limit(120)
         .stream()
