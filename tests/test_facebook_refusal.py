@@ -1,9 +1,10 @@
 """When Facebook refuses a Reel: its reason is shown, no token leaks, and it can be tried again."""
 import os
 import tempfile
+import unittest
 from unittest import mock
 
-from pipeline.social import post_reel
+from pipeline.social import facebook_connect, post_reel
 from pipeline.social import telegram_clips as tgc
 from tests import test_team
 from tests.test_reel_timing import CHAT
@@ -76,6 +77,34 @@ class Refusal(test_team.Team):
         self.story(); self.clip(chat=int(CHAT), status="approved_now")
         self.refuse(post_reel.requests.HTTPError("500"))
         self.assertEqual((self.status(), self.buttons(self.said(CHAT)[-1])), ("failed", []))
+
+
+class Connect(unittest.TestCase):
+    """facebook_connect: a lasting Page token, or a clear reason and nothing saved."""
+
+    def run_it(self, answer="2", **change):
+        replies = {"me/permissions": {"data": [{"permission": p, "status": "granted"} for p in facebook_connect.NEEDED]},
+                   "oauth/access_token": {"access_token": "long"},
+                   "me/accounts": {"data": [{"id": "1", "name": "Other", "access_token": "t1"},
+                                            {"id": "2", "name": "Sondesh Express", "access_token": "t2"}]},
+                   "debug_token": {"data": {"is_valid": True, "expires_at": 0}},
+                   "2": {"instagram_business_account": {"id": "9"}}, **change}
+
+        def get(url, params, timeout):
+            reply = replies[url.split(post_reel.GRAPH + "/")[1]]
+            return reply if isinstance(reply, Reply) else Reply(body=reply)
+        with mock.patch.object(facebook_connect.requests, "get", side_effect=get), mock.patch("builtins.print"):
+            return facebook_connect.connect("secret-token", "app", "app-secret", choose=lambda _: answer)
+
+    def test_it(self):
+        self.assertEqual(self.run_it(), {"id": "2", "name": "Sondesh Express", "token": "t2"})
+        for words, change in (("instagram_basic", {"me/permissions": {"data": []}}), ("no Page", {"me/accounts": {"data": []}}),
+                              ("runs out", {"debug_token": {"data": {"is_valid": True, "expires_at": 99}}}),
+                              ("not one of", {"answer": "5"}), ("Error validating", {"oauth/access_token": Reply(400, EXPIRED)})):
+            with self.subTest(words), self.assertRaises(SystemExit) as e:
+                self.run_it(**change)
+            self.assertIn(words, str(e.exception))
+            self.assertNotIn("secret", str(e.exception))
 
 
 # the parent's own tests already run in test_team
