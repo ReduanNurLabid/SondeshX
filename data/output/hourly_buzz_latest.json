@@ -1,82 +1,266 @@
 {
-  "updated_at": "2026-12-28T00:01:16.674494",
+  "updated_at": "2026-12-28T01:01:00.981645",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "3b2b2fa6-9f47-568c-800e-4383c9119d3c",
-      "primary_category": "governance_law",
+      "story_id": "050452a8-b161-53e1-b9c6-08b9b40c46c6",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "governance_law",
+        "world_diplomacy",
         "society_education",
-        "economy_business"
+        "pop_culture",
+        "sports_fitness"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Ramadan",
-        "#GovernmentOffices",
-        "#BangladeshCabinet"
+        "#Cameroon",
+        "#Yaounde",
+        "#Tiakola"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_e2ac493508676eb4b7a0ccc7457416da.jpg",
+      "image_url": "https://static.dw.com/image/80300905_6.jpg",
       "image_caption": null,
-      "published_at": "2026-12-28T00:01:35.232419+00:00",
+      "published_at": "2026-12-27T17:10:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8983,
+      "importance_score": 6.0,
+      "rank_score": 2.2859,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/government-offices-to-run-from-9am-to-330pm-during-ramadan",
-          "title": "Government offices to run from 9am to 3:30pm during Ramadan",
-          "snippet": "Government offices to run from 9am to 3:30pm during Ramadan"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+          "title": "Cameroon: Many killed in Tiakola concert crush",
+          "snippet": "Cameroon: Many killed in Tiakola concert crush"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+          "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+          "snippet": "At least 21 dead in crowd crush at rapper's concert in Cameroon"
+        },
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "snippet": "More than 20 killed in crush at Cameroon stadium before Tiakola concert"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রমজানে সরকারি অফিসের সময় নির্ধারণ করা হয়েছে সকাল ৯টা থেকে বিকেল সাড়ে ৩টা পর্যন্ত।",
-        "title_en": "Government office hours during Ramadan set from 9am to 3:30pm.",
-        "summary_bn": "রমজান মাসে সরকারি, আধা-সরকারি এবং স্বায়ত্তশাসিত অফিসগুলোর কার্যক্রম সকাল ৯টা থেকে বিকেল সাড়ে ৩টা পর্যন্ত চলবে।",
-        "summary_en": "Government, semi-government and autonomous offices will operate from 9am to 3:30pm during Ramadan.",
+        "title_bn": "ক্যামেরুনের রাজধানী ইয়াওন্দের একটি কনসার্টে পদদলিত হয়ে ২১ জনের মৃত্যু হয়েছে।",
+        "title_en": "At least 21 people died in a crowd crush at a concert in Cameroon.",
+        "summary_bn": "ক্যামেরুনের রাজধানী ইয়াওন্দের একটি সামরিক স্টেডিয়ামে ফরাসি র‍্যাপার তিয়াকোলার কনসার্টের আগে ভিড়ের মধ্যে পদদলিত হয়ে অন্তত ২১ জন নিহত হয়েছেন।",
+        "summary_en": "At least 21 people died and dozens were injured ahead of a planned performance by French-based rapper Tiakola in Yaounde, Cameroon.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "society_education",
+          "pop_culture",
+          "sports_fitness"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-27T17:10:00+00:00",
+        "lead_bn": "ক্যামেরুনের রাজধানী ইয়াওন্দের একটি সামরিক স্টেডিয়ামে ফরাসি র‍্যাপার তিয়াকোলার কনসার্টের আগে ভিড়ের মধ্যে পদদলিত হয়ে অন্তত ২১ জন নিহত হয়েছেন।",
+        "lead_en": "At least 21 people died and dozens were injured ahead of a planned performance by French-based rapper Tiakola in Yaounde, Cameroon.",
+        "bullets_bn": [
+          "ক্যামেরুনের প্রধানমন্ত্রীর কার্যালয়ের এক বিবৃতিতে জানানো হয়, এই হতাহতের সংখ্যা কেবল একটি প্রাথমিক হিসাব এবং বেশিরভাগ ভুক্তভোগীই তরুণ।",
+          "অনুষ্ঠানে অংশ নিতে চাওয়া মানুষের সংখ্যা ধারণার চেয়ে বেশি ছিল এবং ভক্তরা ছোট প্রবেশপথ দিয়ে ঢোকার চেষ্টা করলে এই দুর্ঘটনা ঘটে।",
+          "এই ঘটনার পর আরও ৩১ জন আহত অবস্থায় চিকিৎসাধীন রয়েছেন এবং তাদের অবস্থা আশঙ্কাজনক নয়।"
+        ],
+        "bullets_en": [
+          "A statement from Cameroon Prime Minister Joseph Ngute's office warned this was only a provisional toll and most victims were young.",
+          "Attendees and staff reported that thousands of fans tried to cram through small entry points and started pushing and shoving.",
+          "Another 31 people were injured in the incident and remain in non-critical condition."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ক্যামেরুনের রাজধানী ইয়াওন্দের নোয়া-এ কেল সামরিক স্টেডিয়ামে এই দুর্ঘটনা ঘটে। ফরাসি-কঙ্গোলিজ র‍্যাপার তিয়াকোলার এই কনসার্টে প্রায় ১৫ হাজার মানুষের সমাগম হওয়ার কথা ছিল। ক্যামেরুনের এই মর্মান্তিক ঘটনার আগে প্রতিবেশী নাইজেরিয়ায় পরপর দুই দিনে দুটি পদদলিত হয়ে মৃত্যুর ঘটনা ঘটেছিল।",
+        "details_en": "The incident took place at the Ngoa-Ekelle military stadium in Yaounde, which was scheduled to host French-Congolese rapper Tiakola with about 15,000 expected attendees. This incident followed two deadly stampedes in neighboring Nigeria on Friday and Saturday.",
+        "hook_bn": "কনসার্টের আগে পদদলিত হয়ে ২১ জনের মৃত্যু",
+        "kicker_bn": "দুর্ঘটনা",
+        "beats_bn": [
+          "২১ জনের মৃত্যু",
+          "ক্যামেরুন কনসার্ট",
+          "পদদলিত হওয়ার ঘটনা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-28T01:02:11.827389+00:00"
+      }
+    },
+    {
+      "story_id": "69dd447c-7d73-545f-a465-336f28016648",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#SheikhHasina",
+        "#BangladeshPolitics",
+        "#Benapole",
+        "#InternationalCrimesTribunal"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/wpdzg6/article71863150.ece/alternates/LANDSCAPE_1200/2026-12-27T225122Z_1039155932_RC2BGPAMSXJR_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
+      "image_caption": null,
+      "published_at": "2026-12-27T23:20:19+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 9.75,
+      "rank_score": 8.6219,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece",
+          "title": "Bangladesh on edge amid unrest ahead of Hasina’s planned return",
+          "snippet": "Bangladesh on edge amid unrest ahead of Hasina’s planned return"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+          "snippet": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/police-vehicle-set-on-fire-in-ctg",
+          "title": "Police vehicle set on fire in Ctg",
+          "snippet": "Police vehicle set on fire in Ctg"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/508547",
+          "title": "কুমিল্লায় বিএনপির বহরে নিষিদ্ধ ছাত্রলীগের হামলা, মোটরসাইকেলে আগুন",
+          "snippet": "কুমিল্লায় বিএনপির বহরে নিষিদ্ধ ছাত্রলীগের হামলা, মোটরসাইকেলে আগুন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শেখ হাসিনার সম্ভাব্য স্বদেশ প্রত্যাবর্তনকে কেন্দ্র করে উত্তপ্ত বাংলাদেশ",
+        "title_en": "Bangladesh on edge ahead of Sheikh Hasina's planned return",
+        "summary_bn": "বহিষ্কৃত প্রধানমন্ত্রী শেখ হাসিনার পরিকল্পিত স্বদেশ প্রত্যাবর্তনকে কেন্দ্র করে নিরাপত্তা জোরদার করা হয়েছে এবং দেশজুড়ে সহিংসতা ঘটেছে।",
+        "summary_en": "Bangladesh was on edge amid deepening political unrest as security was tightened ahead of ousted Prime Minister Sheikh Hasina's planned return.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law",
-          "society_education",
-          "economy_business"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-28T00:01:35.232419+00:00",
-        "lead_bn": "রমজান মাসে সরকারি, আধা-সরকারি এবং স্বায়ত্তশাসিত অফিসগুলোর কার্যক্রম সকাল ৯টা থেকে বিকেল সাড়ে ৩টা পর্যন্ত চলবে।",
-        "lead_en": "Government, semi-government and autonomous offices will operate from 9am to 3:30pm during Ramadan.",
+        "published_at": "2026-12-27T23:20:19+00:00",
+        "lead_bn": "বহিষ্কৃত প্রধানমন্ত্রী শেখ হাসিনার পরিকল্পিত স্বদেশ প্রত্যাবর্তনকে কেন্দ্র করে নিরাপত্তা জোরদার করা হয়েছে এবং দেশজুড়ে সহিংসতা ঘটেছে।",
+        "lead_en": "Bangladesh was on edge amid deepening political unrest as security was tightened ahead of ousted Prime Minister Sheikh Hasina's planned return.",
         "bullets_bn": [
-          "দাপ্তরিক কার্যক্রমের সময় থেকে নির্ধারণ করা হয়েছে এবং জোহরের নামাজের জন্য ১৫ মিনিট বিরতি থাকবে।",
-          "সচিবালয়ে প্রধানমন্ত্রীর নেতৃত্বে অনুষ্ঠিত জরুরি মন্ত্রিপরিষদের বৈঠকে এই সিদ্ধান্ত নেওয়া হয়।",
-          "ব্যাংক, বীমা, আর্থিক প্রতিষ্ঠানসহ অন্যান্য জরুরি সেবামূলক প্রতিষ্ঠানগুলো নিজেদের প্রয়োজন অনুযায়ী সময় নির্ধারণ করবে।"
+          "শেখ হাসিনা তার দলীয় ঘোষণায় ভারতের পশ্চিমবঙ্গ থেকে পেট্রাপোল-বেনাপোল সীমান্ত দিয়ে দেশে ফেরার ঘোষণা দিয়েছেন।",
+          "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের প্রধান প্রসিকিউটর আমিনুল ইসলাম বলেছেন, একজন দণ্ডিত ব্যক্তিকে অবিলম্বে গ্রেপ্তার করে ঢাকায় আনতে হবে।",
+          "যশোরে বেনাপোল সীমান্তের কাছে অজ্ঞাতপরিচয় ব্যক্তিদের গুলিতে ও ককটেল হামলায় পুলিশের এক উপপরিদর্শক নিহত হয়েছেন।"
         ],
         "bullets_en": [
-          "Offices will run from Sunday to Thursday with a 15-minute break for Zuhr prayers.",
-          "The decision came at an emergency cabinet meeting at the Secretariat, led by the prime minister.",
-          "Banks, insurance companies and other essential service providers will set their own schedules."
+          "Hasina vowed to cross into Bangladesh via the Petrapole-Benapole frontier from West Bengal, according to her party.",
+          "International Crimes Tribunal chief prosecutor Aminul Islam stated that a convicted person must be arrested immediately and taken to Dhaka.",
+          "Detective Branch Sub-Inspector Babla Das was killed while others were injured when attackers opened fire and hurled crude bombs at police in Jashore."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "শেখ হাসিনা দেশটিতে মৃত্যুদণ্ডের মুখোমুখি হওয়া সত্ত্বেও ভারত থেকে ফেরার ঘোষণা দিয়েছেন। অন্যদিকে ঢাকা জানিয়েছে, তার প্রত্যাবর্তনের ক্ষেত্রে দ্বিপক্ষীয় প্রত্যর্পণ চুক্তির আইনি প্রক্রিয়াই একমাত্র পথ। এদিকে দেশের বিভিন্ন স্থানে সহিংসতা ঘটে, যার মধ্যে চট্টগ্রামে পুলিশের একটি গাড়িতে আগুন দেওয়া হয় এবং কুমিল্লায় বিএনপির বহরে হামলা চালানো হয়।",
+        "details_en": "Notwithstanding a death sentence she faces, Hasina vowed to cross into Bangladesh from India, while Dhaka insisted that formal extradition through the legal treaty remains the option. Meanwhile, violence erupted in parts of the country including a police vehicle set on fire in Chattogram and an attack on a BNP convoy in Cumilla.",
+        "hook_bn": "বেনাপোলে পুলিশের উপপরিদর্শক নিহত",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "পুলিশ নিহত",
+          "বেনাপোল সীমান্ত",
+          "সহিংসতা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 9.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 10.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-28T01:02:11.827389+00:00"
+      }
+    },
+    {
+      "story_id": "20a81136-1877-5299-9585-ef5e22c30f50",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1693585172757-b9e057feb878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk4NDE5NzE4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-28T00:37:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.5,
+      "rank_score": 7.0549,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194627",
+          "title": "বিশেষ অভিযানে বেনাপোলে এসআরবির বিশাল বহর, নেতৃত্বে মহাপরিচালক",
+          "snippet": "বিশেষ অভিযানে বেনাপোলে এসআরবির বিশাল বহর, নেতৃত্বে মহাপরিচালক"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বেনাপোল সীমান্তে নিরাপত্তা জোরদার করা হয়েছে",
+        "title_en": "Security has been tightened at the Benapole border",
+        "summary_bn": "ভারতে অবস্থান করা ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে যশোরের বেনাপোল সীমান্তে নিরাপত্তা জোরদার করা হয়েছে।",
+        "summary_en": "Security has been tightened at the Benapole border in Jashore regarding the announcement of the return home of ousted former prime minister Sheikh Hasina, who is staying in India.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-28T00:37:00+00:00",
+        "lead_bn": "ভারতে অবস্থান করা ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে যশোরের বেনাপোল সীমান্তে নিরাপত্তা জোরদার করা হয়েছে।",
+        "lead_en": "Security has been tightened at the Benapole border in Jashore regarding the announcement of the return home of ousted former prime minister Sheikh Hasina, who is staying in India.",
+        "bullets_bn": [
+          "বিশেষ অভিযানে বেনাপোলে এসআরবির বিশাল বহr গেছে।",
+          "এই অভিযানে নেতৃত্ব দিচ্ছেন মহাপরিচালক।",
+          "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণাকে কেন্দ্র করে এই নিরাপত্তা জোরদার করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "A large convoy of SRB went to Benapole in a special operation.",
+          "The Director General is leading this operation.",
+          "Security has been tightened centring the announcement of the return home of ousted former prime minister Sheikh Hasina."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "রমজানে সরকারি অফিস চলবে ৯টা থেকে সাড়ে ৩টা",
-        "kicker_bn": "নতুন সময়",
-        "beats_bn": null,
-        "share_value": true,
-        "question_bn": "রমজানে সরকারি অফিসের এই সময়সূচি সম্পর্কে আপনার মতামত কী?"
+        "hook_bn": "বেনাপোল সীমান্তে নিরাপত্তা জোরদার",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "নিরাপত্তা জোরদার",
+          "বেনাপোল সীমান্ত",
+          "বিশেষ অভিযান"
+        ],
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 7.0,
+      "desk_importance": 8.0,
       "outlet_count": 1,
-      "trending": false,
+      "trending": true,
       "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-28T00:02:26.715989+00:00"
+        "checked_at": "2026-12-28T01:02:11.827389+00:00"
       }
     },
     {
-      "story_id": "c3ed8444-8ab5-58bb-89bc-3472e3d37dac",
+      "story_id": "3b82e6b0-7e3f-5b78-8a24-a15413d65626",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
@@ -84,61 +268,59 @@
       "region": "national",
       "tags": [
         "#BangladeshBank",
-        "#USDMart",
-        "#Remittance",
-        "#ForeignExchange"
+        "#Remittance"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187434/p1-bangladeshs-fx-movement-update.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_735714fa0ffc22cc3d4fb4bbb29b8447.jpg",
       "image_caption": null,
-      "published_at": "2026-12-28T00:01:35.232419+00:00",
+      "published_at": "2026-12-28T01:01:24.749758+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.0,
-      "rank_score": 4.8983,
+      "rank_score": 4.8984,
       "sources": [
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/economy/intl-payment-concerns-amid-ebbing-dollar-inflow",
-          "title": "Int’l payment concerns amid ebbing dollar inflow",
-          "snippet": "Int’l payment concerns amid ebbing dollar inflow"
+          "url": "https://thefinancialexpress.com.bd/economy/remittance-inflow-declines-by-247pc-in-december",
+          "title": "Remittance inflow declines by 24.7pc in December",
+          "snippet": "Remittance inflow declines by 24.7pc in December"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ডলারের সরবরাহ কমে যাওয়ায় বৈদেশিক পেমেন্ট নিয়ে ব্যাংকগুলোর উদ্বেগ",
-        "title_en": "Banks worry over international payments amid ebbing dollar inflow",
-        "summary_bn": "বৈদেশিক মুদ্রার সরবরাহ কমে যাওয়ায় এবং ওভারসিজ পেমেন্টের প্রতিশ্রুতি সামলাতে মার্কিন ডলার জোগাড় করতে গিয়ে দুশ্চিন্তায় পড়েছে ব্যাংকগুলো।",
-        "summary_en": "Commercial lenders worry about arranging US dollars to offset growing overseas payment commitments amid ebbing dollar inflow.",
+        "title_bn": "ডিসেম্বরে রেমিট্যান্স প্রবাহ ২৪.৭ শতাংশ কমেছে",
+        "title_en": "Remittance inflow declines by 24.7pc in December",
+        "summary_bn": "চলতি অর্থবছরের ডিসেম্বরের প্রথম ২৬ দিনে বাংলাদেশ ব্যাংক প্রকাশিত তথ্যানুযায়ী ২০২ কোটি ১ লাখ ডলার প্রবাসী আয় এসেছে।",
+        "summary_en": "Bangladesh received $2.021 billion in workers’ remittances during the first 26 days of December in the current fiscal year, according to Bangladesh Bank.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-28T00:01:35.232419+00:00",
-        "lead_bn": "বৈদেশিক মুদ্রার সরবরাহ কমে যাওয়ায় এবং ওভারসিজ পেমেন্টের প্রতিশ্রুতি সামলাতে মার্কিন ডলার জোগাড় করতে গিয়ে দুশ্চিন্তায় পড়েছে ব্যাংকগুলো।",
-        "lead_en": "Commercial lenders worry about arranging US dollars to offset growing overseas payment commitments amid ebbing dollar inflow.",
+        "published_at": "2026-12-28T01:01:24.749758+00:00",
+        "lead_bn": "চলতি অর্থবছরের ডিসেম্বরের প্রথম ২৬ দিনে বাংলাদেশ ব্যাংক প্রকাশিত তথ্যানুযায়ী ২০২ কোটি ১ লাখ ডলার প্রবাসী আয় এসেছে।",
+        "lead_en": "Bangladesh received $2.021 billion in workers’ remittances during the first 26 days of December in the current fiscal year, according to Bangladesh Bank.",
         "bullets_bn": [
-          "বাংলাদেশ ব্যাংক গভর্নর মোশতাকুর রহমানের কাছে একটি ব্যাংক আনুষ্ঠানিকভাবে চিঠি পাঠিয়েছে এবং অন্য তিনটি ব্যাংকের জ্যেষ্ঠ নির্বাহীরা তার সাথে সাক্ষাৎ করেছেন।",
-          "ডিসেম্বরে রেমিট্যান্স প্রবাহ ২৪.৭ শতাংশ কমে গেছে।",
-          "ডিসেম্বরের ২৪ তারিখে ইন্টারব্যাংক স্পট মার্কেটে ইউএসডি/বিডিটি এক্সচেঞ্জের ওয়েইটড অ্যাভারেজ প্রাইসিং বেড়ে ১২৫.৩৪ টাকায় দাঁড়িয়েছে।"
+          "গত অর্থবছরের একই সময়ের তুলনায় প্রবাসী আয়ের এই পরিমাণ ২৪.৭ শতাংশ কম।",
+          "গত অর্থবছরের সংশ্লিষ্ট সময়ে ২৬৮ কোটি ৬ লাখ ডলার রেমিট্যান্স এসেছিল।",
+          "চলতি অর্থবছরের পহেলা জুলাই থেকে ২৬ ডিসেম্বর পর্যন্ত মোট রেমিট্যান্স এসেছে ১ হাজার ৬৪৩ কোটি ২ লাখ ডলার।"
         ],
         "bullets_en": [
-          "One bank officially sent a letter to Bangladesh Bank Governor Md. Mostaqur Rahman and senior executives of three other leading banks met him.",
-          "Remittance inflow declined by 24.7pc in December.",
-          "The weighted average pricing of USD/BDT exchange on the interbank spot market rose to Tk 125.34 as on December 24."
+          "The figure reflects a 24.7 percent year-on-year decline compared to the corresponding period of the previous fiscal year.",
+          "The previous fiscal year saw $2.686 billion received during the December 1 to 26 period.",
+          "Total remittances from July 1 to December 26 stood at $16.432 billion."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ডিসেম্বর মাসের শেষ দিকে ব্যালেন্স শিট ক্লিনআপের আগে বৈদেশিক মুদ্রার বর্তমান স্টকে শর্ট পজিশনে থাকা ব্যাংকগুলো পেমেন্ট চাপ এড়াতে এবং এক্সচেঞ্জ রেটের অস্থিরতা রোধ করতে তাৎক্ষণিক নিয়ামক হস্তক্ষেপ চেয়েছে। বাজার খেলোয়াড়দের মতে, অপর্যাপ্ত সরবরাহ থাকা ব্যাংকগুলোর কাছে রেমিট্যান্সের জন্য এগ্রিগেটররা উচ্চ হার চার্জ করা শুরু করেছে।",
-        "details_en": "To buck currency crunch before December-ending balance-sheet cleanup, banks with short positions in foreign currencies sought regulatory intervention. Market players claimed aggregators started charging higher rates for remittance to banks with payment pressure.",
-        "hook_bn": "রেমিট্যান্স কমল ২৪ শতাংশ",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ডিসেম্বরে রেমিট্যান্স কমেছে ২৪.৭ শতাংশ",
+        "kicker_bn": "রেমিট্যান্স প্রবাহ",
         "beats_bn": [
-          "রেমিট্যান্স কমল",
-          "২৪ শতাংশ",
-          "ডিসেম্বর মাসে"
+          "রেমিট্যান্স কমেছে",
+          "ডিসেম্বর মাস",
+          "২৪.৭ শতাংশ"
         ],
-        "share_value": false,
-        "question_bn": "ডলারের বাজারের বর্তমান পরিস্থিতি আপনার ব্যবসায়ে বা লেনদেনে কী ধরনের প্রভাব ফেলছে?"
+        "share_value": true,
+        "question_bn": "আপনার ক্ষেত্রে কি এই সময়ে রেমিট্যান্স পাঠাতে কোনো সমস্যা হয়েছে?"
       },
       "desk_importance": 7.0,
       "outlet_count": 1,
@@ -146,243 +328,79 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-28T00:02:26.715989+00:00"
+        "checked_at": "2026-12-28T01:02:11.827389+00:00"
       }
     },
     {
-      "story_id": "53a5549f-cf2a-5536-bf07-d6984a1e4564",
+      "story_id": "25f0e13b-61bc-589a-a024-6fd69c4df73a",
       "primary_category": "economy_business",
       "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#BangladeshJute",
-        "#IndiaImports",
-        "#TradeDuty"
+        "#Economy",
+        "#Finance"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_4b78c22c612b38cf17c64cf8fb02dea2.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-27%2Fdtpjxypn%2Fsasun-bughdaryan-4Fl6tt8P0Xc-unsplash.jpg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-28T00:01:35.232419+00:00",
+      "published_at": "2026-12-27T22:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5988,
+      "importance_score": 5.0,
+      "rank_score": 2.1602,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/india-imposes-5-year-duties-on-jute-imports",
-          "title": "India imposes ‘5-year duties’ on jute imports",
-          "snippet": "India imposes ‘5-year duties’ on jute imports"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/religion/islam/jwqvbuat4r",
+          "title": "আয়কর ও ভ্যাট দিয়েছি, রমজানে কি আবার জাকাত দিতে হবে",
+          "snippet": "আয়কর ও ভ্যাট দিয়েছি, রমজানে কি আবার জাকাত দিতে হবে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশ ও নেপালের পাটপণ্যের ওপর ৫ বছরের শুল্ক আরোপ ভারতের",
-        "title_en": "India imposes five-year duties on jute imports from Bangladesh and Nepal",
-        "summary_bn": "ভারত বাংলাদেশ ও নেপাল থেকে আমদানি করা নির্বাচিত পাটপণ্যের ওপর পাঁচ বছরের জন্য কাউন্টারভেইলিং ডিউটিজ বা ভর্তুকি-বিরোধী শুল্ক আরোপ করেছে।",
-        "summary_en": "India has imposed countervailing duties for five years on selected jute products imported from Bangladesh and Nepal.",
+        "title_bn": "সরকারি কর দিলেও জাকাত মাফ হয় না",
+        "title_en": "Paying government taxes does not waive Zakat",
+        "summary_bn": "সমসাময়িক ইসলামিক ফিকহ একাডেমি, দারুল ইফতা ও আলেমদের মতে, সরকারি কর বা ট্যাক্স দিলে জাকাত মাফ হয় না এবং জাকাত আদায়ও হয় না।",
+        "summary_en": "According to contemporary Islamic fiqh academies, Darul Ifta and ulema, paying government taxes does not waive Zakat nor does it fulfill the obligation.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-28T00:01:35.232419+00:00",
-        "lead_bn": "ভারত বাংলাদেশ ও নেপাল থেকে আমদানি করা নির্বাচিত পাটপণ্যের ওপর পাঁচ বছরের জন্য কাউন্টারভেইলিং ডিউটিজ বা ভর্তুকি-বিরোধী শুল্ক আরোপ করেছে।",
-        "lead_en": "India has imposed countervailing duties for five years on selected jute products imported from Bangladesh and Nepal.",
+        "published_at": "2026-12-27T22:30:00+00:00",
+        "lead_bn": "সমসাময়িক ইসলামিক ফিকহ একাডেমি, দারুল ইফতা ও আলেমদের মতে, সরকারি কর বা ট্যাক্স দিলে জাকাত মাফ হয় না এবং জাকাত আদায়ও হয় না।",
+        "lead_en": "According to contemporary Islamic fiqh academies, Darul Ifta and ulema, paying government taxes does not waive Zakat nor does it fulfill the obligation.",
         "bullets_bn": [
-          "ডিসেম্বর ২৬ তারিখের অর্থ মন্ত্রণালয়ের প্রজ্ঞাপনে বাংলাদেশের পণ্যের জন্য প্রতি টনে ১০১ দশমিক ৫৪ থেকে ১৪০ দশমিক ০৪ ডলার এবং নেপালের জন্য ৫৪ দশমিক ৭৭ থেকে ৬০ দশমিক ৫৪ ডলার শুল্ক নির্ধারণ করা হয়েছে।",
-          "ভারতের ডিরেক্টরেট জেনারেল অব ট্রেড রেমিডিজের অনুসন্ধানে দেখা গেছে, বাংলাদেশ ও নেপালের উৎপাদক ও রপ্তানিকারকেরা রপ্তানি ভর্তুকি ও কর ছাড়ের সুবিধা পাচ্ছেন।",
-          "নতুন এই শুল্কের ফলে ভারতে বাংলাদেশি পাটপণ্যের রপ্তানি আরও ব্যয়বহুল হতে পারে।"
+          "কর ও জাকাত দুটি সম্পূর্ণ আলাদা বাধ্যবাধকতা এবং একটির পরিশোধ অন্যটির বিকল্প নয়।",
+          "কোরআনে নামাজের পাশাপাশি জাকাত আদায়ের নির্দেশ এসেছে সুরা বাকারার তেতাল্লিশ নম্বর আয়াতে।",
+          "সুরা তাওবার একশত তিন নম্বর আয়াতে নবীজিকে সম্পদ থেকে সাদাকা গ্রহণের নির্দেশ দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "A Dec 26 finance ministry notification sets duties of $101.54 to $140.04 per tonne on specified Bangladeshi products and $54.77 to $60.54 per tonne on those from Nepal.",
-          "India's Directorate General of Trade Remedies found that producers and exporters in Bangladesh and Nepal benefited from export subsidies and tax concessions.",
-          "The new duties add to existing trade barriers for Bangladeshi jute products, potentially making exports to India more expensive."
+          "Taxes and Zakat are two completely separate obligations and the payment of one is not a substitute for the other.",
+          "The directive to pay Zakat alongside prayer appears in verse forty-three of Surah Al-Baqarah.",
+          "Verse one hundred and three of Surah At-Tawbah instructs the Prophet to accept Sadaqah from wealth."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ভারতের ডিরেক্টরেট জেনারেল অব ট্রেড রেমিডিজের অনুসন্ধানে জানা যায়, আগের বাণিজ্য পদক্ষেপেও বাংলাদেশের আমদানি বাড়তে থাকায় অভ্যন্তরীণ দামে চাপ সৃষ্টি হচ্ছিল এবং কিছু ক্ষেত্রে দাম কাঁচা পাটের ন্যূনতম সমর্থন মূল্যের নিচে নেমে গিয়েছিল। এই নতুন শুল্ক ২০২০ সালের ডিসেম্বরে নির্দিষ্ট পণ্যগুলোর ওপর আরোপিত অ্যান্টি-ডাম্পিং শুল্কের পাশাপাশি কার্যকর হবে। এই পদক্ষেপে পশ্চিমবঙ্গের মিলগুলো উপকৃত হতে পারে বলে মিন্ট-এর প্রতিবেদনে বলা হয়েছে।",
-        "details_en": "India's Directorate General of Trade Remedies found that Bangladeshi imports continued to rise despite earlier trade measures, putting pressure on domestic prices, with prices falling below the minimum support price for raw jute in some instances. The new countervailing levies apply alongside anti-dumping duties imposed in December 2022. The move is likely to benefit mills in West Bengal, according to Mint.",
-        "hook_bn": "পাটপণ্যের ওপর পাঁচ বছরের শুল্ক ভারতের",
-        "kicker_bn": "দাম বাড়ছে",
+        "details_bn": "আয়কর রিটার্ন জমা দেওয়া আর রমজানে জাকাতের হিসাব মেলানোর সময় অনেকের মনে প্রশ্ন জাগে যে আয়ের বড় অংশ কর হিসেবে কেটে নেওয়ার পর আবার আড়াই শতাংশ জাকাত দিতে হবে কেন এবং কর দিলে জাকাত আদায় হয় কি না।",
+        "details_en": "When submitting income tax returns and calculating Zakat during Ramadan, the question arises for many why they must pay an additional two and a half percent Zakat after a large portion of their income is deducted as tax, and whether paying tax fulfills Zakat.",
+        "hook_bn": "কর দিলে কি জাকাত আদায় হয়",
+        "kicker_bn": "ইসলামী বিধান",
         "beats_bn": [
-          "পাঁচ বছরের শুল্ক",
-          "পাটপণ্যের ওপর",
-          "ভারতের সিদ্ধান্ত"
+          "কর দিলে",
+          "জাকাত",
+          "আদায় হয় না"
         ],
         "share_value": true,
-        "question_bn": "ভারতের এই শুল্ক আরোপের ফলে বাংলাদেশের পাট রপ্তানিতে কেমন প্রভাব পড়তে পারে বলে আপনার মনে হয়?"
+        "question_bn": "কর পরিশোধের পরও কি আপনি নিয়ম মেনে জাকাত হিসাব করেন?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-28T00:02:26.715989+00:00"
-      }
-    },
-    {
-      "story_id": "ba9b6d27-8e15-551e-a31a-e6fee6ad0b4e",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Ukraine",
-        "#Russia",
-        "#VolodymyrZelenskyy",
-        "#Bryansk"
-      ],
-      "image_url": "https://static.dw.com/image/80279921_6.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-27T17:38:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 2.9194,
-      "sources": [
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
-          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-          "snippet": "Ukraine strikes Russia with domestic ballistic missiles for first time"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-          "title": "Russian attacks kill at least 13 across Ukraine",
-          "snippet": "Russian attacks kill at least 13 across Ukraine"
-        },
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-          "snippet": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইউক্রেন প্রথমবারের মতো নিজ দেশের তৈরি ব্যালিস্টিক ক্ষেপণাস্ত্র দিয়ে রাশিয়ায় হামলা চালিয়েছে।",
-        "title_en": "Ukraine struck Russia with domestic ballistic missiles for the first time.",
-        "summary_bn": "ইউক্রেন জানিয়েছে, তারা প্রথমবারের মতো সম্পূর্ণ নিজেদের দেশের তৈরি ক্ষেপণাস্ত্র ব্যবহার করে রাশিয়ার অভ্যন্তরে একটি লক্ষ্যবস্তুতে হামলা চালিয়েছে।",
-        "summary_en": "Ukraine announced it struck a target inside Russia using only domestic missiles for the first time.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T17:38:00+00:00",
-        "lead_bn": "ইউক্রেন জানিয়েছে, তারা প্রথমবারের মতো সম্পূর্ণ নিজেদের দেশের তৈরি ক্ষেপণাস্ত্র ব্যবহার করে রাশিয়ার অভ্যন্তরে একটি লক্ষ্যবস্তুতে হামলা চালিয়েছে।",
-        "lead_en": "Ukraine announced it struck a target inside Russia using only domestic missiles for the first time.",
-        "bullets_bn": [
-          "প্রেসিডেন্ট ভলোদিমির জেলেনস্কি জানান, ইউক্রেনীয় প্রযুক্তির এফপি-৫, নেপচুন, সাপসান ও এফপি-৭ ক্ষেপণাস্ত্র রাশিয়ার ব্রায়ানস্ক অঞ্চলের ইলেকট্রোডেতাল কারখানায় আঘাত হানে।",
-          "ব্রায়ানস্কের গভর্নর ইগর কোভালচুক কারাচেব শহরে ক্ষেপণাস্ত্র হামলার বিষয়টি নিশ্চিত করে জানান যে হামলায় তিনজন নিহত হয়েছেন।",
-          "এদিকে রাশিয়ার হামলায় ইউক্রেনের রাজধানী কিয়েভে একজন নিহত এবং আরও ছয়জন আহত হয়েছেন বলে জানানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "President Volodymyr Zelenskyy said Ukrainian-built FP-5, Neptune, Sapsan, and FP-7 missiles struck the Elektrodetal factory in Russia's Bryansk region.",
-          "Bryansk Governor Egor Kovalchuk confirmed a missile strike in the town of Karachev and said three people were killed.",
-          "Meanwhile, Russian strikes on Kyiv killed one person and injured another six."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "রাশিয়ার ব্রায়ানস্ক অঞ্চলের ইলেকট্রোডেতাল কারখানাটি ইসকান্দার ও কিনঝাল ক্ষেপণাস্ত্রের গুরুত্বপূর্ণ যন্ত্রাংশ তৈরি করত, যা দিয়ে রাশিয়া ইউক্রেনের বিভিন্ন শহর ও গ্রামে হামলা চালাত বলে জানিয়েছে ইউক্রেন। প্রেসিডেন্ট জেলেনস্কি উল্লেখ করেন যে ২০২৬ সালের মধ্যে ইউক্রেনীয় ব্যালিস্টিক ক্ষেপণাস্ত্র অপারেশনাল ব্যবহারে আনার যে লক্ষ্য ছিল, তা অর্জিত হয়েছে। এর আগে ইউক্রেনীয় ক্ষেপণাস্ত্র দিয়ে রুশ দখলকৃত ইউক্রেনীয় ভূখণ্ডে সফল হামলা চালানোর একটি মাইলফলক অর্জিত হয়েছিল।",
-        "details_en": "The Elektrodetal factory in Russia's Bryansk region produced critical components for the Iskander and Kinzhal missiles used by Russia. President Zelenskyy stated that putting Ukrainian ballistic missiles into operational use was the task for 2026 and they achieved it. This followed an earlier milestone of a successful attack by a domestic missile against a Russian target in Russian-occupied territory of Ukraine.",
-        "hook_bn": "রাশিয়ায় ইউক্রেনের প্রথম দেশীয় ক্ষেপণাস্ত্র হামলা",
-        "kicker_bn": null,
-        "beats_bn": [
-          "দেশীয় ক্ষেপণাস্ত্র হামলা",
-          "রাশিয়ায় ইউক্রেন",
-          "নিহত তিনজন"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
-      "trending": true,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-28T00:02:26.715989+00:00"
-      }
-    },
-    {
-      "story_id": "462f03e0-6093-5ea6-9ccb-7243e63567d0",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#VaibhavSooryavanshi",
-        "#IndiaVsSriLanka",
-        "#T20Cricket"
-      ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2026-12/AFP__20261227__E3G674U__v1__HighRes__CricketIndSriT20.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-27T17:47:04+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 2.5094,
-      "sources": [
-        {
-          "name": "The Daily Star Sports",
-          "url": "https://www.thedailystar.net/sports/cricket/news/three-world-records-25-balls-sooryavanshi-lights-pune-india-sweep-sl-t20i-series-4371201",
-          "title": "Three world records in 25 balls: Sooryavanshi lights up Pune as India sweep SL T20I series",
-          "snippet": "Three world records in 25 balls: Sooryavanshi lights up Pune as India sweep SL T20I series"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সূর্যবংশীর বিশ্বরেকর্ড, শ্রীলঙ্কাকে হারিয়ে সিরিজ জিতেছে ভারত",
-        "title_en": "Sooryavanshi breaks world records, India sweeps T20I series against Sri Lanka",
-        "summary_bn": "ভারতের ১৫ বছর বয়সী ওপেনার বৈভব সূর্যবংশী পুনেতে শ্রীলঙ্কার বিপক্ষে তৃতীয় টি-টোয়েন্টি ম্যাচে ২৫ বলে ৬৬ রানের ইনিংসে তিনটি বিশ্বরেকর্ড গড়েছেন।",
-        "summary_en": "India teenage sensation Vaibhav Sooryavanshi broke three world records during a blistering 25-ball 66 against Sri Lanka in Pune.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-27T17:47:04+00:00",
-        "lead_bn": "ভারতের ১৫ বছর বয়সী ওপেনার বৈভব সূর্যবংশী পুনেতে শ্রীলঙ্কার বিপক্ষে তৃতীয় টি-টোয়েন্টি ম্যাচে ২৫ বলে ৬৬ রানের ইনিংসে তিনটি বিশ্বরেকর্ড গড়েছেন।",
-        "lead_en": "India teenage sensation Vaibhav Sooryavanshi broke three world records during a blistering 25-ball 66 against Sri Lanka in Pune.",
-        "bullets_bn": [
-          "বৈভব সূর্যবংশী ইনিংসের প্রথম দুই ওভারে সবচেয়ে বেশি রান ও ছক্কার পুরুষ টি-টোয়েন্টি রেকর্ড ভেঙেছেন।",
-          "তিনি সব ধরনের টি-টোয়েন্টি ক্রিকেটে ক্যালেন্ডার বছরে ১০০ ছক্কা হাঁকানো সর্বকনিষ্ঠ ব্যাটার হয়েছেন।",
-          "প্রথমে ব্যাট করে ভারত ছয় উইকেটে ২৫৯ রান করে এবং শ্রীলঙ্কাকে ১৯.৪ ওভারে ২৪২ রানে গুটিয়ে দেয়।"
-        ],
-        "bullets_en": [
-          "Sooryavanshi claimed the men's T20I records for the most runs and most sixes inside the first two overs.",
-          "He became the youngest batter to smash 100 sixes in a calendar year across all T20 cricket.",
-          "Batting first, India posted 259 for six and bundled out Sri Lanka for 242 in 19.4 overs."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মহারাষ্ট্র ক্রিকেট অ্যাসোসিয়েশন স্টেডিয়ামে অনুষ্ঠিত তৃতীয় ও শেষ টি-টোয়েন্টি ম্যাচে শ্রীলঙ্কাকে ১৭ রানে হারিয়ে তিন ম্যাচের সিরিজ ৩-০ ব্যবধানে জিতেছে ভারত। ম্যাচটিতে বৈভব সূর্যবংশী প্রথম দুই ওভারে ৪২ রান সংগ্রহ করেন এবং ১৭ বলে হাফ সেঞ্চুরি পূর্ণ করেন। এই বছর তিনি ১ হাজার ২০৪ রান করে পুরুষদের টি-টোয়েন্টিতে কমপক্ষে ১ হাজার রান করা ব্যাটারদের মধ্যে ক্যালেন্ডার বছরের সর্বোচ্চ স্ট্রাইক রেটের তালিকায় শীর্ষে উঠেছেন।",
-        "details_en": "India secured a 17-run victory in the third and final T20I at the Maharashtra Cricket Association Stadium in Pune to complete a 3-0 series sweep. Sooryavanshi raced to 42 runs in the first two overs and brought up his half-century in 17 deliveries. He also moved to the top of the all-time calendar-year strike-rate chart in men's T20s among batters with at least 1,000 runs, amassing 1,204 runs in 2026.",
-        "hook_bn": "রেকর্ড গড়ে ভারতের জয়",
-        "kicker_bn": "টি-টোয়েন্টি সিরিজ",
-        "beats_bn": [
-          "বিশ্বরেকর্ড",
-          "ভারত বনাম শ্রীলঙ্কা",
-          "১৭ রানে জয়"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-28T00:02:26.715989+00:00"
+        "checked_at": "2026-12-28T01:02:11.827389+00:00"
       }
     }
   ]
