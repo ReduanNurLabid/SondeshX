@@ -38,7 +38,7 @@ from firebase_admin import firestore
 from pipeline.collectors.photo_url import original_photo
 from pipeline.config import INTEREST_CATEGORIES
 from pipeline.storage.firebase_service import get_firestore_client
-from pipeline.social import reel_language, reel_opening, shorts
+from pipeline.social import own_video, reel_language, reel_opening, shorts
 from pipeline.social.hashtags import build_hashtags
 
 GRAPH = "https://graph.facebook.com/v23.0"
@@ -1378,6 +1378,8 @@ def _clip_and_story(db, clip_id: str):
     clip = ref.get().to_dict()
     if not clip:
         raise RuntimeError(f"Telegram clip {clip_id} not found")
+    if clip.get("media_type") == own_video.KIND:
+        return ref, clip, own_video.as_story(clip)
     story = pick_story(db, clip["story_id"])
     if not story:
         raise RuntimeError(f"story {clip['story_id']} not found")
@@ -1499,6 +1501,8 @@ def telegram_post(db, clip_id: str):
     video = os.path.join(workdir, "reel.mp4")
     try:
         tgc.download_file(clip["preview_file_id"], video)
+        if story.get("own_video"):
+            clip["duration_s"] = own_video.check_file(video)
         label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo", "studio_scenes") else "video")
         credit_line = f"\n\n{label}: {clip.get('credit')}" if clip.get("credit") else ""
         custom = (clip.get("caption") or "").strip()
@@ -1510,7 +1514,7 @@ def telegram_post(db, clip_id: str):
         tgc.tell_about_clip(db, clip, f"ফেসবুকে পোস্ট করা যায়নি: {str(err)[:300]}")
         raise
     print(f"Posted clip Reel: video_id {video_id}" if video_id else "Facebook skipped (not chosen in the Studio)")
-    comment_id = comment_link(video_id, story) if video_id else None
+    comment_id = comment_link(video_id, story) if video_id and not story.get("own_video") else None
     record = {
         "story_id": story["story_id"], "platform": "facebook_reel", "source": "telegram_clip",
         "clip_id": clip_id, "language": reel_language.of(story), "media_type": clip.get("media_type"), "video_id": video_id, "comment_id": comment_id,
@@ -1540,14 +1544,17 @@ def telegram_post(db, clip_id: str):
                    instagram=bool(record.get("instagram_media_id")))
     if "facebook" in platforms:
         # Footage may belong to someone else, and platforms close channels over copyright
-        # strikes: a person decides about those. Reels made from photos go by themselves.
+        # strikes: a person decides about those. Reels made from photos go by themselves, and so
+        # does a finished video: whoever approved it was asked about the rights.
         note += shorts.share(db, f"tg_{clip_id}", story, video, caption,
-                             auto=clip.get("media_type") in ("auto", "photo", "studio_photo", "studio_scenes"))
+                             auto=clip.get("media_type") in ("auto", "photo", "studio_photo", "studio_scenes", own_video.KIND))
     tgc.tell_about_clip(db, clip, note)
 
 
 def _music_credit_line(story: dict, caption: str) -> str:
     """The music licence credit, added to a custom caption that does not already carry it."""
+    if story.get("own_video"):             # its sound is its own
+        return ""
     credit = music_track(story)[1]
     return f"\n\n{credit}" if credit and credit not in caption else ""
 
@@ -1567,7 +1574,7 @@ def retry_instagram(db, clip_id: str):
     video = os.path.join(tempfile.mkdtemp(), "reel.mp4")
     tgc.download_file(clip["preview_file_id"], video)
     label = reel_language.word(story, "photo" if clip.get("media_type") in ("photo", "studio_photo", "studio_scenes") else "video")
-    caption = (instagram_caption(story) + f"\n\n{label}: {clip.get('credit')}")[:2200]
+    caption = (clip["caption"] if story.get("own_video") else instagram_caption(story) + f"\n\n{label}: {clip.get('credit')}")[:2200]
     media_id = post_instagram_reel(clip.get("fb_video_id") or "", caption, video)
     print(f"Posted on Instagram: media_id {media_id}")
     db.collection("social_posts").document(f"tg_{clip_id}").set(
