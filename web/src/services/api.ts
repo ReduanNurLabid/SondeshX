@@ -315,9 +315,13 @@ export async function fetchCurrentAffairsFeed(): Promise<CapsuleStory[]> {
     }
   }
 
+  // Firestore is asked only when the snapshot itself is missing. An empty list in it is an
+  // answer: asking the database on every visit used up the day's free reads.
+  const dossiers = snap ? [] : ['current_affairs_published', 'bcs_pro_published'];
+
   // 1. Try Firestore SDK on both current_affairs_published and bcs_pro_published
   try {
-    const collectionsToCheck = ['current_affairs_published', 'bcs_pro_published'];
+    const collectionsToCheck = dossiers;
     for (const collName of collectionsToCheck) {
       try {
         const snap = await getDocs(collection(db, collName));
@@ -344,7 +348,7 @@ export async function fetchCurrentAffairsFeed(): Promise<CapsuleStory[]> {
 
   // Also check doc 'latest' explicitly if collection queries were restricted
   if (storyMap.size === 0) {
-    for (const collName of ['current_affairs_published', 'bcs_pro_published']) {
+    for (const collName of dossiers) {
       try {
         const dRef = doc(db, collName, 'latest');
         const snap = await getDoc(dRef);
@@ -365,7 +369,7 @@ export async function fetchCurrentAffairsFeed(): Promise<CapsuleStory[]> {
 
   // 2. Try Firestore REST fallback if still empty
   if (storyMap.size === 0) {
-    for (const collName of ['current_affairs_published', 'bcs_pro_published']) {
+    for (const collName of dossiers) {
       try {
         const restDocs = await fetchFirestoreRest(collName, 20);
         for (const docData of restDocs) {

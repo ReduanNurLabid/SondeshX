@@ -8,14 +8,16 @@
 //   news-sitemap.xml       stories from the last 48 hours, for Google News
 //   feed.xml               RSS feed of the latest stories
 // If Firestore cannot be reached the build still succeeds with a home-only sitemap.
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const SITE_URL = 'https://sondesh.web.app';
 const SITE_NAME = 'সন্দেশ এক্সপ্রেস';
 const PROJECT = 'dorpon-a99a6';
-const MAX_STORIES = 600;   // stories with their own page and sitemap entry (about a week)
+const MAX_STORIES = 600;   // read once a day, so corrected or removed stories of the last week are seen
+const HOURLY_STORIES = 200; // read in the other runs; older pages come from the archive file
+const FULL_HOUR_UTC = 20;
 const FEED_STORIES = 200;  // stories in the front-page feed, which every visitor downloads
 const MAX_ARCHIVE = 5000;  // older stories keep their page; they come from the archive file, not from Firestore
 const MAX_WIRES = 60;      // hourly wire items in the snapshot
@@ -285,8 +287,10 @@ if (!headRe.test(template)) throw new Error('dist/index.html is missing the SEO-
 // and break the links in Facebook posts. A failed build leaves the live site as it is.
 let stories = [];
 try {
-  const fill = process.env.SEO_ARCHIVE && process.env.SEO_BOOTSTRAP === '1';
-  stories = await fetchStories(fill ? MAX_ARCHIVE : MAX_STORIES);
+  const file = process.env.SEO_ARCHIVE;
+  const kept = file && await access(file).then(() => true, () => false);
+  const full = !kept || new Date().getUTCHours() === FULL_HOUR_UTC;
+  stories = await fetchStories(file && process.env.SEO_BOOTSTRAP === '1' ? MAX_ARCHIVE : full ? MAX_STORIES : HOURLY_STORIES);
 } catch (err) {
   console.error(`[seo] ${err.message}`);
 }
@@ -297,8 +301,8 @@ if (stories.length === 0 && process.env.SEO_ALLOW_EMPTY !== '1') {
 
 // Public site data snapshot: readers load this file instead of querying Firestore,
 // so visits cost no database reads (the free plan allows 50,000 reads a day).
-const [wires, affairs, bcs] = await Promise.all([
-  queryLatest('hourly_buzz', MAX_WIRES).catch(() => []),
+const wires = stories.slice(0, MAX_WIRES); // hourly_buzz holds the same stories as daily_buzz
+const [affairs, bcs] = await Promise.all([
   listAll('current_affairs_published'),
   listAll('bcs_pro_published'),
 ]);
@@ -336,6 +340,6 @@ await writeFile(path.join(dist, 'index.html'), template
   .replace('<div id="root"></div>', () => `<div id="root">${listPage('এক মিনিটে বাংলাদেশ ও বিশ্বের খবর', stories.slice(0, 40))}</div>`));
 
 await writeFile(path.join(dist, 'sitemap.xml'), sitemap(pages));
-await writeFile(path.join(dist, 'news-sitemap.xml'), newsSitemap(stories));
+await writeFile(path.join(dist, 'news-sitemap.xml'), newsSitemap(pages));
 await writeFile(path.join(dist, 'feed.xml'), rss(stories));
 console.log(`[seo] wrote ${pages.length} story pages, ${SECTIONS.length} section pages, sitemap.xml, news-sitemap.xml, feed.xml, data/site-feed.json (${wires.length} wires, ${affairs.length + bcs.length} dossier docs)`);

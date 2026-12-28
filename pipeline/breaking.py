@@ -382,7 +382,7 @@ def check(db, now: Optional[datetime] = None) -> int:
               and not any(like.of(r["stems"], t) >= SAME for r in g for t in alerted)]
     print(f"Breaking news watch: {len(reports)} headlines, {len(groups)} new events to judge")
     if groups and not news_run_active():
-        published = get_recent_published_stories(limit=80, max_age_hours=30.0)
+        published = get_recent_published_stories(limit=80, max_age_hours=30.0, from_site=True)
         groups = [g for g in groups if not _known_story([r["article"] for r in g if r["article"]], published)][:8]
         answers = verdicts(groups, published[:60]) if groups else {}
         bd_day = lambda t: (datetime.fromisoformat(t) + timedelta(hours=6)).date()

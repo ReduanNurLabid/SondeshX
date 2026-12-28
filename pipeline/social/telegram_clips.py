@@ -864,16 +864,13 @@ def reel_candidates(db, n: int = DIGEST_SIZE) -> list:
     """Unposted, fact-checked stories from the last few hours, best Reel prospects first
     (the same score the automatic Reels use, including what past Reels taught us)."""
     from firebase_admin import firestore
-    from pipeline.social.post_reel import learned_section_bonus, reel_score
-    posted = set()
-    for d in db.collection("social_posts").select(["story_id"]).stream():
-        posted.add(d.id)
-        posted.add((d.to_dict() or {}).get("story_id"))
+    from pipeline.social.post_reel import learned_section_bonus, posted_story_ids, reel_score
+    posted = posted_story_ids(db)
     posted |= rejected_stories(db)
     since = _hours_ago(CANDIDATE_HOURS)
     stories = []
-    for d in (db.collection("daily_buzz").order_by("published_at", direction=firestore.Query.DESCENDING)
-              .limit(80).stream()):
+    for d in (db.collection("daily_buzz").where(filter=firestore.FieldFilter("published_at", ">=", since))
+              .order_by("published_at", direction=firestore.Query.DESCENDING).limit(80).stream()):
         st = d.to_dict()
         sid = st.get("story_id") or d.id
         buzz = st.get("daily_buzz") or {}
