@@ -789,20 +789,38 @@ def story_link(story: dict, tagged: bool = False, medium: str = "reel") -> str:
     return url + f"?utm_source=facebook&utm_medium={medium}&utm_campaign=auto_{medium}" if tagged else url
 
 
+class FacebookRefused(requests.HTTPError):
+    """Facebook said no before anything was published, so the same Reel may safely be tried again.
+    str() is Facebook's own reason, never the request, which can hold the access token."""
+
+
+def _facebook_ok(resp: requests.Response) -> requests.Response:
+    if resp.ok:
+        return resp
+    try:
+        error = resp.json().get("error") or {}
+    except ValueError:
+        error = {}
+    reason = error.get("message") or f"HTTP {resp.status_code}"
+    if error.get("code") == 190:
+        reason = f"ফেসবুকের সংযোগ কেটে গেছে, নতুন টোকেন লাগবে। ({reason})"
+    raise FacebookRefused(reason, response=resp)
+
+
 def upload_reel(video_path: str, caption: str) -> str:
     page_id = os.environ["FB_PAGE_ID"]
     token = os.environ["FB_PAGE_TOKEN"]
-    start = requests.post(f"{GRAPH}/{page_id}/video_reels",
-                          data={"upload_phase": "start", "access_token": token}, timeout=60)
-    start.raise_for_status()
+    start = _facebook_ok(requests.post(f"{GRAPH}/{page_id}/video_reels",
+                                       data={"upload_phase": "start", "access_token": token}, timeout=60))
     video_id, upload_url = start.json()["video_id"], start.json()["upload_url"]
 
     with open(video_path, "rb") as f:
-        requests.post(upload_url, data=f, timeout=300, headers={
+        _facebook_ok(requests.post(upload_url, data=f, timeout=300, headers={
             "Authorization": f"OAuth {token}", "offset": "0",
             "file_size": str(os.path.getsize(video_path)),
-        }).raise_for_status()
+        }))
 
+    # From here on a failure may still have published it, so it is not a FacebookRefused.
     requests.post(f"{GRAPH}/{page_id}/video_reels", timeout=60, data={
         "upload_phase": "finish", "video_id": video_id, "video_state": "PUBLISHED",
         "description": caption, "access_token": token,
@@ -1060,7 +1078,8 @@ def main():
             reel_slot.finish(db, story["story_id"], "failed", "Facebook upload failed")
         print(f"Facebook upload failed: {_graph_error_text(err.response)}")
         from pipeline.social.telegram_clips import notify_editor
-        notify_editor(f"⚠️ রিল পোস্ট হয়নি: {story['daily_buzz']['title_bn']}\n{_graph_error_text(err.response)[:300]}")
+        why = str(err) if isinstance(err, FacebookRefused) else _graph_error_text(err.response)
+        notify_editor(f"⚠️ রিল পোস্ট হয়নি: {story['daily_buzz']['title_bn']}\n{why[:300]}")
         sys.exit(1)
     print(f"Posted Reel: video_id {video_id}")
     comment_id = comment_link(video_id, story)
@@ -1127,7 +1146,7 @@ def instagram_user_id() -> str:
         return os.environ["IG_USER_ID"]
     r = requests.get(f"{GRAPH}/{os.environ['FB_PAGE_ID']}", timeout=30, params={
         "fields": "instagram_business_account", "access_token": os.environ["FB_PAGE_TOKEN"]})
-    r.raise_for_status()
+    _facebook_ok(r)
     ig = (r.json().get("instagram_business_account") or {}).get("id")
     if not ig:
         raise RuntimeError("no Instagram account is connected to the Facebook Page")
@@ -1509,6 +1528,11 @@ def telegram_post(db, clip_id: str):
         caption = (custom + _music_credit_line(story, custom) if custom else build_caption(story)) + credit_line
         platforms = clip.get("platforms") or ["facebook", "instagram"]
         video_id = upload_reel(video, caption) if "facebook" in platforms else None
+    except FacebookRefused as err:             # nothing went out: give the buttons back
+        tgc.move_clip(db, clip_id, "preview_sent", ("posting",), error=str(err)[:400])
+        _studio_status(db, clip, "failed", error=str(err)[:300])
+        tgc.offer_again(db, clip, f"ফেসবুক রিলটি নেয়নি, তাই কোথাও পোস্ট হয়নি।\n{str(err)[:300]}")
+        raise
     except Exception as err:
         ref.set({"status": "failed", "post_failed": True, "error": str(err)[:400]}, merge=True)
         tgc.tell_about_clip(db, clip, f"ফেসবুকে পোস্ট করা যায়নি: {str(err)[:300]}")
