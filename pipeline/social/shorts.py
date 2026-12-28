@@ -53,8 +53,9 @@ def youtube_title(story: dict) -> str:
 
 def youtube_description(story: dict, caption: str) -> str:
     from pipeline.social.post_reel import source_line
-    text = with_link(story, caption, f"{SITE_URL}/story/{story['story_id']}/")
-    if source_line(story) not in text:
+    own = story.get("own_video")          # a finished video has no page of its own
+    text = f"{caption}\n\n{SITE_URL}" if own else with_link(story, caption, f"{SITE_URL}/story/{story['story_id']}/")
+    if not own and source_line(story) not in text:
         text += f"\n{source_line(story)}"
     text = re.sub(r"[<>]", "", text)
     return text.encode()[:4900].decode(errors="ignore")   # the limit is 5000 bytes

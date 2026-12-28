@@ -5,13 +5,14 @@ Sondesh bot (several photos: a different one behind each key point), with the st
 link from sondesh.web.app in the caption (or picks one of the latest top stories from
 buttons). A Reel is rendered from the clip with the story's hook, key points, voice and
 music, sent back as a preview, and posted to Facebook and Instagram only after the
-editor taps "Post now" or "Post at next slot".
+editor taps "Post now" or "Post at next slot". A finished video can also go out unchanged
+("post as it is", own_video.py).
 
 This module is the light part that runs every few minutes (telegram_poll.yml): it
 reads new Telegram updates, keeps the queue in Firestore (collection telegram_clips)
 and starts the heavy render / post runs of facebook_reels.yml.
 
-Statuses: need_story -> rendering -> preview_sent -> approved_now | approved_slot
+Statuses: need_story (-> need_caption, for a finished video) -> rendering -> preview_sent -> approved_now | approved_slot
           -> posting -> posted; or cancelled / failed.
 """
 import os
@@ -23,7 +24,7 @@ from typing import Optional
 import requests
 
 from pipeline import news_requests
-from pipeline.social import photo_brief, reel_language, reel_slot, team
+from pipeline.social import own_video, photo_brief, reel_language, reel_slot, team
 from pipeline.storage.firebase_service import get_firestore_client
 
 API = "https://api.telegram.org"
@@ -124,7 +125,7 @@ def tell_about_clip(db, clip: dict, text: str):
         send(clip["chat_id"], text)
         return
     tell(clip["chat_id"], text)
-    title = story_title(db, clip.get("story_id") or "") or ""
+    title = clip_title(db, clip)
     notify_editor(f"{team.name_of(db, clip['chat_id'])} এর রিল: {title}\n{text}")
 
 
@@ -178,7 +179,15 @@ def latest_top_stories(db, n: int = 5) -> list:
     return stories[:n]
 
 
+def clip_title(db, clip: dict) -> str:
+    """The story's headline, or the first caption line of a video posted as it is."""
+    return own_video.headline(clip.get("caption") or "") if clip.get("media_type") == own_video.KIND \
+        else story_title(db, clip.get("story_id") or "") or ""
+
+
 def story_title(db, story_id: str) -> Optional[str]:
+    if not story_id:
+        return None
     snap = db.collection("daily_buzz").document(story_id).get()
     return (snap.to_dict() or {}).get("daily_buzz", {}).get("title_bn") if snap.exists else None
 
@@ -200,6 +209,7 @@ def _now() -> str:
 HELP_TEXT = ("ভিডিও (২০ এমবির কম) অথবা ১-৩টি ছবি একসঙ্গে পাঠান, ক্যাপশনে sondesh.web.app এর খবরের লিংক দিন। "
              "লিংক না দিলে সাম্প্রতিক খবর থেকে বেছে নিতে বলব। লিংকের পাশে লেখা থাকলে সেটা সূত্র হিসেবে দেখাবে। "
              "একাধিক ছবি দিলে প্রতিটি মূল তথ্যের সঙ্গে আলাদা ছবি দেখাবে। "
+             f"তৈরি ভিডিও হুবহু পোস্ট করতে লিংক ছাড়া, ক্যাপশনসহ পাঠিয়ে '{own_video.BUTTON}' চাপুন। "
              "/reels পাঠালে এখনই রিলের সম্ভাবনাময় খবরের তালিকা পাঠাব।\n"
              "⏳ পরের রিল: কোন রিল কখন যাবে, আর তা এখনই পোস্ট বা বন্ধ করা।\n"
              "➕ খবর দিন: কোনো শিরোনাম, লেখার অংশ বা সংবাদমাধ্যমের লিংক দিলে পরের আপডেটে খবরটি সাইটে তোলার চেষ্টা করব।")
@@ -266,10 +276,14 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
         return handle_invite(db, msg, text)    # strangers are ignored unless they bring an invite
     media = _media(msg)
     if not media:
+        plain = text.strip() and text.strip() not in MENU and not text.strip().startswith(("/", "／"))
+        owed = own_video.waiting_clip(db, chat_id)
+        if owed and plain:
+            return own_video.set_caption(db, chat_id, owed, text)
         waiting = waits_for_news(db, chat_id)
         if waiting:
             set_waiting_for_news(db, chat_id, False)
-        if waiting and text.strip() and text.strip() not in MENU and not text.strip().startswith(("/", "／")):
+        if waiting and plain:
             return take_news(db, chat_id, msg["message_id"], text)
         command = MENU.get(text.strip()) or text.strip().lstrip("/／").lower()
         if command.startswith(("reels", "candidates", "রিল")):
@@ -280,6 +294,7 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
         elif command == "next":
             show_next(db, chat_id, who)
         elif command == "add":
+            own_video.wait_for_caption(db, chat_id, "")
             set_waiting_for_news(db, chat_id, True)
             send(chat_id, ADD_NEWS, [[{"text": "📋 এআই প্রম্পট নিন", "callback_data": "np:news"}],
                                      [{"text": "✖ থাক", "callback_data": "nc:news"}]])
@@ -323,7 +338,7 @@ def handle_message(db, msg: dict, allowed: str, groups: Optional[dict] = None):
         return
     if news:
         return take_news(db, chat_id, msg["message_id"], text, [(kind, file_id)])
-    start_clip(db, chat_id, clip_id, [(kind, file_id)], text)
+    start_clip(db, chat_id, clip_id, [(kind, file_id)], text, video=own_video.facts(msg) if kind == "video" else None)
 
 
 # ---------------------------------------------------------------- the team
@@ -435,7 +450,7 @@ def story_clips(db, story_id: str) -> list:
 
 
 def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Optional[str] = None,
-               story_id: Optional[str] = None):
+               story_id: Optional[str] = None, video: Optional[dict] = None):
     videos = [f for k, f in items if k == "video"]
     kind = "video" if videos else "photo"
     file_ids = videos[:1] if videos else [f for _, f in items][:MAX_PHOTOS]
@@ -464,15 +479,22 @@ def start_clip(db, chat_id, clip_id: str, items: list, text: str, group_id: Opti
         return
 
     choices = latest_top_stories(db)
-    if not choices:
+    if video:                          # a finished video needs no story at all
+        clip.update(video=video, text=text or "")
+    if not choices and not video:
         send(chat_id, "কোনো খবর পাওয়া যায়নি। ক্যাপশনে sondesh.web.app এর খবরের লিংক দিয়ে আবার পাঠান।")
         return
     clip.update(status="need_story", choices=[s["story_id"] for s in choices])
     db.collection(COLLECTION).document(clip_id).set(clip)
     buttons = [[{"text": s["daily_buzz"]["title_bn"][:60], "callback_data": f"s:{clip_id}:{i}"}]
                for i, s in enumerate(choices)]
+    if video:
+        buttons.insert(0, [{"text": own_video.BUTTON, "callback_data": f"o:{clip_id}"}])
     buttons.append([{"text": "✖ Cancel", "callback_data": f"x:{clip_id}"}])
-    send(chat_id, f"এই {noun} কোন খবরের? বেছে নিন:", buttons)
+    ask = f"এই {noun} কোন খবরের? বেছে নিন:" if choices else "ভিডিওটি পেয়েছি।"
+    if video:
+        ask = "ভিডিওটি কি তৈরি, হুবহু পোস্ট হবে?" + (" নাকি কোনো খবরের রিল বানাব? বেছে নিন:" if choices else "")
+    send(chat_id, ask, buttons)
 
 
 def handle_callback(db, cb: dict, allowed: str):
@@ -537,6 +559,8 @@ def handle_callback(db, cb: dict, allowed: str):
     kind = parts[0]
     if kind == "x":
         cancel_clip(db, chat_id, who, clip)
+    elif kind == "o" and clip.get("status") == "need_story" and clip.get("video"):
+        own_video.choose(db, chat_id, clip)
     elif kind == "s" and clip.get("status") == "need_story":
         story_id = clip["choices"][int(parts[2])]
         ask = english_ready(db, story_id)
@@ -553,9 +577,9 @@ def handle_callback(db, cb: dict, allowed: str):
         if move_clip(db, clip["clip_id"], "rendering", ("need_lang",), lang=parts[-1]):
             start_render(db, clip["clip_id"])
             send(chat_id, f"{reel_language.LANGUAGES[parts[-1]]} রিল তৈরি হচ্ছে, কয়েক মিনিটের মধ্যে প্রিভিউ পাঠাব।")
-    elif kind == "a" and clip.get("status") in ("preview_sent", "approved_slot") and already_posted(db, clip["story_id"]):
+    elif kind == "a" and clip.get("status") in ("preview_sent", "approved_slot") and clip.get("story_id") and already_posted(db, clip["story_id"]):
         send(chat_id, "এই খবরের রিল আগেই পোস্ট হয়েছে, তাই আবার পোস্ট হবে না।")
-    elif kind == "a" and clip.get("status") in ("preview_sent", "approved_slot") and any(
+    elif kind == "a" and clip.get("status") in ("preview_sent", "approved_slot") and clip.get("story_id") and any(
             str(c["chat_id"]) != str(clip["chat_id"]) and c.get("status") in ("approved_now", "approved_slot", "posting", "posted")
             for c in story_clips(db, clip["story_id"])):
         send(chat_id, "এই খবরের আরেকজনের রিল আগেই অনুমোদন পেয়েছে, তাই এটি পোস্ট হবে না।")
@@ -571,7 +595,8 @@ def handle_callback(db, cb: dict, allowed: str):
                 print(f"Could not start posting {clip['clip_id']}: {err}")
                 send(chat_id, "পোস্ট শুরু করা যায়নি। একটু পরে আবার চাপুন।", approval_buttons(clip["clip_id"]))
                 return
-            send(chat_id, "পোস্ট করা হচ্ছে (ফেসবুক, তারপর ইনস্টাগ্রাম)।")
+            send(chat_id, "পোস্ট করা হচ্ছে (ফেসবুক, ইনস্টাগ্রাম, ইউটিউব, টিকটক)। কয়েক মিনিট লাগবে।"
+                 if clip.get("media_type") == own_video.KIND else "পোস্ট করা হচ্ছে (ফেসবুক, তারপর ইনস্টাগ্রাম)।")
         elif was == "approved_slot" or move_clip(db, clip["clip_id"], "approved_slot", ("preview_sent",)):
             send(chat_id, f"পরের রিল স্লটে পোস্ট হবে ({_clock_bn(next_slot_time())} এর দিকে)।",
                  [[{"text": "✖ বাতিল", "callback_data": f"x:{clip['clip_id']}"}]])
@@ -580,10 +605,10 @@ def handle_callback(db, cb: dict, allowed: str):
 
 
 # ---------------------------------------------------------------- stopping and changing Reels
-CLIP_STATE = {"need_story": "খবর বাছার অপেক্ষায়", "need_lang": "ভাষা বাছার অপেক্ষায়", "rendering": "তৈরি হচ্ছে", "preview_sent": "আপনার অনুমোদনের অপেক্ষায়",
+CLIP_STATE = {"need_story": "খবর বাছার অপেক্ষায়", "need_caption": "ক্যাপশনের অপেক্ষায়", "need_lang": "ভাষা বাছার অপেক্ষায়", "rendering": "তৈরি হচ্ছে", "preview_sent": "আপনার অনুমোদনের অপেক্ষায়",
               "approved_now": "এখনই পোস্ট হচ্ছে", "approved_slot": "পরের স্লটে যাবে", "posting": "এখনই পোস্ট হচ্ছে",
               "posted": "পোস্ট হয়ে গেছে", "cancelled": "আগেই বাতিল হয়েছে", "failed": "তৈরি বা পোস্ট করা যায়নি"}
-CAN_CANCEL = ("need_story", "need_lang", "rendering", "preview_sent", "approved_now", "approved_slot")
+CAN_CANCEL = ("need_story", "need_caption", "need_lang", "rendering", "preview_sent", "approved_now", "approved_slot")
 SLOT_HOURS = (9, 11, 13, 17, 19, 20, 21, 22)      # Bangladesh time, as in pipeline_cron.yml
 
 
@@ -645,7 +670,7 @@ def stop_clip(db, clip: dict) -> bool:
 
 
 def cancel_clip(db, chat_id, who: str, clip: dict):
-    title = story_title(db, clip.get("story_id") or "") or ""
+    title = clip_title(db, clip)
     if not stop_clip(db, clip):
         now = (db.collection(COLLECTION).document(clip["clip_id"]).get().to_dict() or {}).get("status")
         late = now in ("posting", "posted")
@@ -695,7 +720,7 @@ def show_next(db, chat_id, who: str):
     elif rec.get("status") == "posting":
         shown += 1
         send(chat_id, f"📤 এখন পোস্ট হচ্ছে: {rec.get('title', '')}")
-    clips = [d.to_dict() or {} for s in ("approved_now", "posting", "approved_slot", "preview_sent", "rendering", "need_lang", "need_story")
+    clips = [d.to_dict() or {} for s in ("approved_now", "posting", "approved_slot", "preview_sent", "rendering", "need_lang", "need_caption", "need_story")
              for d in db.collection(COLLECTION).where("status", "==", s).stream()]
     since, first_slot = _hours_ago(12), next_slot_clip(db)
     for clip in [c for c in clips if (c.get("updated_at") or c.get("created_at") or "") > since
@@ -710,7 +735,7 @@ def show_next(db, chat_id, who: str):
         if (may or mine) and status in CAN_CANCEL:
             buttons.append({"text": "✖ বাতিল", "callback_data": f"x:{cid}"})
         sender = "" if mine else f" ({team.name_of(db, clip['chat_id'])})"
-        send(chat_id, f"🎬 {story_title(db, clip.get('story_id') or '') or 'খবর বাছা হয়নি'}{sender}\n{state}।", [buttons] if buttons else None)
+        send(chat_id, f"🎬 {clip_title(db, clip) or 'খবর বাছা হয়নি'}{sender}\n{state}।", [buttons] if buttons else None)
     if not shown:
         send(chat_id, f"এখন কোনো রিল অপেক্ষায় নেই। পরের রিলের সময়: {_clock_bn(next_slot_time())}।\n"
                       "নিজে বাছতে চাইলে 🎯 রিলের খবর চাপুন।")
