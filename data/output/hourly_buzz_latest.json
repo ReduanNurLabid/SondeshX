@@ -1,353 +1,343 @@
 {
-  "updated_at": "2026-12-29T03:00:55.438452",
+  "updated_at": "2026-12-29T04:01:01.076064",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "cdba9b46-ed01-5eee-b631-4b41ada37677",
-      "primary_category": "sports_fitness",
+      "story_id": "146a8850-26f4-58fc-b15c-f6fbbd1a8ad7",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "sports_fitness",
+        "tech_innovation",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Technology",
+        "#Innovation"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2F7msdgqiy%2FMars.Nasa.png?w=1200&auto=format%2Ccompress",
+      "image_caption": null,
+      "published_at": "2026-12-29T02:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.2229,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/technology/science/brh1b13f59",
+          "title": "মঙ্গল গ্রহে ৫১১২ দিন থাকার রেকর্ড কিউরিওসিটির, পাঠাল নতুন সেলফি",
+          "snippet": "মঙ্গল গ্রহে ৫১১২ দিন থাকার রেকর্ড কিউরিওসিটির, পাঠাল নতুন সেলফি"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মঙ্গল গ্রহে ৫১১২ দিন পূর্ণ করল নাসার কিউরিওসিটি রোভার",
+        "title_en": "NASA Curiosity rover reaches 5112 Mars days milestone",
+        "summary_bn": "যুক্তরাষ্ট্রের মহাকাশ গবেষণা সংস্থা নাসার কিউরিওসিটি রোভার মঙ্গল গ্রহে ৫ হাজার ১১২ সল বা মঙ্গল দিন পূর্ণ করেছে।",
+        "summary_en": "NASA rover Curiosity has completed 5,112 Martian days on Mars.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-29T02:00:00+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের মহাকাশ গবেষণা সংস্থা নাসার কিউরিওসিটি রোভার মঙ্গল গ্রহে ৫ হাজার ১১২ সল বা মঙ্গল দিন পূর্ণ করেছে।",
+        "lead_en": "NASA rover Curiosity has completed 5,112 Martian days on Mars.",
+        "bullets_bn": [
+          "এই অর্জন উদ্‌যাপনে টানা পাঁচ বছর বিরতির পর ৫৭টি ছবি জোড়া দিয়ে রোভারটি নিজের একটি সেলফি তুলেছে।",
+          "১১ ডিসেম্বর ২০২৬ তারিখে ছবিটি তোলা হয় এবং ১৭ ডিসেম্বর দ্বিতীয় ধাপে মাস্টক্যাম দিয়ে আশপাশের দৃশ্য ধারণ করা হয়।",
+          "কিউরিওসিটি বর্তমানে মঙ্গল গ্রহের বুকে সবচেয়ে বেশি সময় ধরে চলা রোভার হিসেবে কাজ করে যাচ্ছে।"
+        ],
+        "bullets_en": [
+          "To celebrate the milestone, the rover took a self-portrait using 57 images after a five-year hiatus.",
+          "The picture was captured on December 11, 2026, with a second phase of imaging using the mastcam on December 17.",
+          "Curiosity is currently the longest-running rover operating on the surface of Mars."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "২০১২ সালে কিউরিওসিটি মঙ্গল গ্রহের গেইল ক্রেটারে অবতরণ করে। প্রাচীন মঙ্গলে অণুজীবের প্রাণ টিকে থাকতে পারত কি না এবং গ্রহের ভূপ্রকৃতি ও অতীত বুঝতে রোভারটি ছবি ও বৈজ্ঞানিক পর্যবেক্ষণ পাঠাচ্ছে। সম্প্রতি ২৬ আগস্ট মাউন্ট শার্পে আরোহণের সময় এটি ৩ হাজার ২৮১ ফুট উচ্চতায় পৌঁছায়।",
+        "details_en": "Curiosity landed in Gale Crater on Mars in 2012 to investigate the planet's geology and whether ancient Mars could have supported microbial life. The rover has been exploring the terrain and sending observations, recently reaching a height of 3,281 feet while ascending Mount Sharp on August 26.",
+        "hook_bn": "মঙ্গল গ্রহে ৫১১২ দিন কিউরিওসিটির",
+        "kicker_bn": "মঙ্গল অভিযান",
+        "beats_bn": [
+          "৫১১২ দিন",
+          "মঙ্গল গ্রহ",
+          "কিউরিওসিটি রোভার"
+        ],
+        "share_value": false,
+        "question_bn": "মঙ্গল গ্রহের এই ধরনের বৈজ্ঞানিক অর্জন নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-29T04:02:53.988685+00:00"
+      }
+    },
+    {
+      "story_id": "a07ab3e7-b10e-510c-ad3e-f2f9136ebeb7",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#Climate",
+        "#Environment"
+      ],
+      "image_url": "https://media.channelionline.com/2026/12/image-456474-1797171265.jpeg?w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-29T03:28:47+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.6694,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/new-year-cold-wave-increase/",
+          "title": "নতুন বছরের শুরুতেই শৈত্যপ্রবাহ, বাড়বে শীত",
+          "snippet": "নতুন বছরের শুরুতেই শৈত্যপ্রবাহ, বাড়বে শীত"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/508815",
+          "title": "এক দিনের ব্যবধানে তাপমাত্রা কমলো ১.৭ ডিগ্রি, বেড়েছে শীতের দাপট",
+          "snippet": "এক দিনের ব্যবধানে তাপমাত্রা কমলো ১.৭ ডিগ্রি, বেড়েছে শীতের দাপট"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নতুন বছরের শুরুতে শৈত্যপ্রবাহ ও শীত বাড়ার পূর্বাভাস দিয়েছে আবহাওয়া অধিদপ্তর",
+        "title_en": "Meteorological Department forecasts cold wave and drop in temperature at start of new year",
+        "summary_bn": "আবহাওয়া অধিদপ্তর জানিয়েছে, ৩১ ডিসেম্বর সারা দেশে তাপমাত্রা ১ থেকে ৩ ডিগ্রি সেলসিয়াস পর্যন্ত কমতে পারে এবং নতুন বছরের শুরুতে শৈত্যপ্রবাহ বয়ে যেতে পারে।",
+        "summary_en": "The Meteorological Department stated that temperatures across the country may fall by 1 to 3 degrees Celsius on December 31, with a cold wave expected at the start of the new year.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-29T03:28:47+00:00",
+        "lead_bn": "আবহাওয়া অধিদপ্তর জানিয়েছে, ৩১ ডিসেম্বর সারা দেশে তাপমাত্রা ১ থেকে ৩ ডিগ্রি সেলসিয়াস পর্যন্ত কমতে পারে এবং নতুন বছরের শুরুতে শৈত্যপ্রবাহ বয়ে যেতে পারে।",
+        "lead_en": "The Meteorological Department stated that temperatures across the country may fall by 1 to 3 degrees Celsius on December 31, with a cold wave expected at the start of the new year.",
+        "bullets_bn": [
+          "দেশের নদী অববাহিকা ও সংলগ্ন এলাকায় মধ্যরাত থেকে সকাল পর্যন্ত মাঝারি থেকে ঘন কুয়াশা পড়ার সম্ভাবনা রয়েছে।",
+          "নতুন বছরের শুরুতে দেশের পশ্চিম ও উত্তর-পশ্চিমাঞ্চলের ওপর দিয়ে মৃদু থেকে মাঝারি ধরনের শৈত্যপ্রবাহ বয়ে যাওয়ার আশঙ্কা রয়েছে।",
+          "এক দিনের ব্যবধানে তাপমাত্রা ১ দশমিক ৭ ডিগ্রি কমে যাওয়ার পর শীতের দাপট আরও বাড়ার এই পূর্বাভাস এলো।"
+        ],
+        "bullets_en": [
+          "Moderate to dense fog is likely to occur from midnight to morning over river basins and adjoining areas of the country.",
+          "A mild to moderate cold wave is feared to sweep over the western and northwestern regions of the country at the start of the new year.",
+          "This forecast of increased cold intensity comes after temperatures dropped by 1.7 degrees within a span of one day."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আবহাওয়া অধিদপ্তর জানিয়েছে, ২৯ ডিসেম্বর রাত থেকে তাপমাত্রা ধীরে ধীরে কমতে শুরু করতে পারে এবং ৩০ ডিসেম্বরও এই প্রবণতা অব্যাহত থাকবে। ৩১ ডিসেম্বর তাপমাত্রা তুলনামূলক বেশি কমতে পারে এবং ১ জানুয়ারি তাপমাত্রা আরও কিছুটা কমার সম্ভাবনা রয়েছে। জানুয়ারি বছরের শীতলতম মাস হওয়ায় এই মাসের শুরুতেই শৈত্যপ্রবাহ বয়ে যাওয়ার প্রবল সম্ভাবনা রয়েছে। তবে অন্যান্য বছরের তুলনায় এবার তীব্র শীতের সম্ভাবনা কম।",
+        "details_en": "The Meteorological Department stated that temperatures may begin to gradually decrease from the night of December 29, with this trend continuing on December 30. Temperatures may drop relatively more on December 31, with a further slight decrease likely on January 1. Since January is the coldest month of the year, there is a strong possibility of a cold wave sweeping across various regions at the very beginning of the month, though the likelihood of severe winter conditions is lower compared to other years.",
+        "hook_bn": "নতুন বছরের শুরুতে দেশে শৈত্যপ্রবাহের আশঙ্কা",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "শৈত্যপ্রবাহের আশঙ্কা",
+          "নতুন বছর",
+          "তাপমাত্রা পতন"
+        ],
+        "share_value": true,
+        "question_bn": "আপনার এলাকায় কি কুয়াশা ও শীতের প্রকোপ বাড়া শুরু হয়েছে?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-29T04:02:53.988685+00:00"
+      }
+    },
+    {
+      "story_id": "dd9c3765-341a-5ebb-a633-30c0a0223bcc",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#HumanTrafficking",
+        "#BRAC",
+        "#HomeMinistry",
+        "#Dhaka"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/29/human_trafficking_0.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-29T03:25:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4124,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/migration/social-resistance-stronger-enforcement-needed-combat-human-trafficking-1645781",
+          "title": "Social resistance, stronger enforcement needed to combat human trafficking",
+          "snippet": "Social resistance, stronger enforcement needed to combat human trafficking"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মানবপাচার রোধে সামাজিক প্রতিরোধ ও আইনি প্রয়োগের ওপর জোর",
+        "title_en": "Social resistance and stronger law enforcement needed against human trafficking",
+        "summary_bn": "বক্তারা বলেছেন, মানবপাচার ও অনিয়মিত অভিবাসন রোধে শক্তিশালী আইন প্রয়োগের পাশাপাশি সামাজিক প্রতিরোধ গড়ে তুলতে হবে।",
+        "summary_en": "Speakers said social resistance against human trafficking and irregular migration must go hand in hand with stronger law enforcement.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-29T03:25:00+00:00",
+        "lead_bn": "বক্তারা বলেছেন, মানবপাচার ও অনিয়মিত অভিবাসন রোধে শক্তিশালী আইন প্রয়োগের পাশাপাশি সামাজিক প্রতিরোধ গড়ে তুলতে হবে।",
+        "lead_en": "Speakers said social resistance against human trafficking and irregular migration must go hand in hand with stronger law enforcement.",
+        "bullets_bn": [
+          "বক্তারা বলেন, বিদেশে চাকরিপ্রার্থীদের নিরাপদ ও আইনি মাধ্যম ব্যবহার করা উচিত।",
+          "স্বরাষ্ট্র মন্ত্রণালয়ের যুগ্ম সচিব রেবেকা খান বলেন, মানবপাচার বাংলাদেশের আন্তর্জাতিক ভাবমূর্তি ক্ষুণ্ন করছে।",
+          "সিআইডির উপমহাপরিদর্শক মোহাম্মদ নজরুল ইসলাম আন্তর্জাতিক শ্রমবাজারের চাহিদা অনুযায়ী ভাষা ও বৃত্তিমূলক প্রশিক্ষণের আহ্বান জানান।"
+        ],
+        "bullets_en": [
+          "Speakers said people seeking overseas employment should use safe and legal channels.",
+          "Rebecca Khan, joint secretary of the Ministry of Home Affairs, said human trafficking was damaging Bangladesh's international image.",
+          "Mohammad Nazrul Islam, deputy inspector general of the Criminal Investigation Department, called for language and vocational training aligned with international labour market demands."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাজধানীর ব্র্যাক সেন্টার মিলনায়তনে ২৮ ডিসেম্বর নতুন আইন, নতুন কর্মপরিকল্পনা, নতুন সম্ভাবনা শীর্ষক এই জাতীয় সংলাপ অনুষ্ঠিত হয়। ব্র্যাকের মাইগ্রেশন প্রোগ্রামের উদ্যোগে অস্ট্রেলীয় সরকারের অর্থায়নে অ্যান্টি-হিউম্যান ট্রাফিকিং অ্যান্ড মাইগ্রেন্ট স্মাগলিং ক্যাম্পেইনের আওতায় এই সংলাপের আয়োজন করা হয়। ব্র্যাকের মাইগ্রেশন প্রোগ্রাম অ্যান্ড ইয়ুথ প্ল্যাটফর্মের সহযোগী পরিচালক শরিফুল ইসলাম হাসান মূল প্রবন্ধ উপস্থাপন করেন।",
+        "details_en": "The national dialogue titled New Law, New Action Plan, New Possibilities was held at the BRAC Centre auditorium on 28 December. It was organised by BRAC's Migration Programme under an anti-human trafficking and migrant smuggling campaign funded by the Australian government, with BRAC Migration Programme associate director Shariful Islam Hasan presenting the keynote address.",
+        "hook_bn": "মানবপাচার রোধে প্রয়োজন সামাজিক প্রতিরোধ ও আইন প্রয়োগ",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "মানবপাচার রোধ",
+          "জাতীয় সংলাপ",
+          "সামাজিক প্রতিরোধ"
+        ],
+        "share_value": true,
+        "question_bn": "নিরাপদ অভিবাসনের জন্য আর কী কী পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-29T04:02:53.988685+00:00"
+      }
+    },
+    {
+      "story_id": "88318a19-7b2e-5126-8d76-3c4724ffc6b3",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#CristianoRonaldo",
-        "#KylianMbappe",
-        "#AlNassr",
-        "#GlobeSoccerAwards"
+        "#Leverkusen",
+        "#Germany",
+        "#BuildingCollapse"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/2026-12/Mbappe-Ronaldo.JPG",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33193575d2-1798510901.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-29T02:57:53+00:00",
+      "published_at": "2026-12-29T03:20:50+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.7464,
+      "importance_score": 5.0,
+      "rank_score": 2.4027,
       "sources": [
         {
-          "name": "The Daily Star Sports",
-          "url": "https://www.thedailystar.net/sports/football/news/ronaldo-feels-pressure-the-road-1000-mbappe-hails-his-idol-4372436",
-          "title": "Ronaldo feels pressure on the road to 1,000 as Mbappe hails his idol",
-          "snippet": "Ronaldo feels pressure on the road to 1,000 as Mbappe hails his idol"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/sports/508802",
-          "title": "রোনালদোর আশা, এমবাপে শিগগিরই ব্যালন ডি’অর জিতবে",
-          "snippet": "রোনালদোর আশা, এমবাপে শিগগিরই ব্যালন ডি’অর জিতবে"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+          "title": "At least two dead, several missing in western Germany building collapse",
+          "snippet": "At least two dead, several missing in western Germany building collapse"
         }
       ],
       "daily_buzz": {
-        "title_bn": "১০০০ গোলের পথে থেকে চাপের মুখে আছেন ক্রিস্টিয়ানো রোনালদো।",
-        "title_en": "Cristiano Ronaldo feels pressure on the road to 1,000 career goals.",
-        "summary_bn": "ফুটবল ইতিহাসে প্রথম খেলোয়াড় হিসেবে ১০০০ ক্যারিয়ার গোলের মাইলফলকের দিকে দৌড়ালেও আট গোল দূরে দাঁড়িয়ে চাপ অনুভব করছেন ৪১ বছর বয়সী ক্রিস্টিয়ানো রোনালদো।",
-        "summary_en": "As he races towards becoming the first footballer to score 1,000 career goals, 41-year-old Cristiano Ronaldo said he is feeling pressure standing eight strikes short.",
+        "title_bn": "জার্মানির লেভারকুসেন শহরে আবাসিক ভবন ধসে অন্তত দুজন নিহত এবং বেশ কয়েকজন নিখোঁজ রয়েছেন।",
+        "title_en": "At least two dead and several missing after a residential building collapsed in Leverkusen, Germany.",
+        "summary_bn": "পশ্চিম জার্মানির লেভারকুসেন শহরে একটি আবাসিক ভবন ধসে পড়ার পর অন্তত দুজন নিহত এবং বেশ কয়েকজন নিখোঁজ রয়েছেন।",
+        "summary_en": "At least two people have been found dead and several are missing after a residential building collapsed in the city of Leverkusen, western Germany.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T02:57:53+00:00",
-        "lead_bn": "ফুটবল ইতিহাসে প্রথম খেলোয়াড় হিসেবে ১০০০ ক্যারিয়ার গোলের মাইলফলকের দিকে দৌড়ালেও আট গোল দূরে দাঁড়িয়ে চাপ অনুভব করছেন ৪১ বছর বয়সী ক্রিস্টিয়ানো রোনালদো।",
-        "lead_en": "As he races towards becoming the first footballer to score 1,000 career goals, 41-year-old Cristiano Ronaldo said he is feeling pressure standing eight strikes short.",
+        "published_at": "2026-12-29T03:20:50+00:00",
+        "lead_bn": "পশ্চিম জার্মানির লেভারকুসেন শহরে একটি আবাসিক ভবন ধসে পড়ার পর অন্তত দুজন নিহত এবং বেশ কয়েকজন নিখোঁজ রয়েছেন।",
+        "lead_en": "At least two people have been found dead and several are missing after a residential building collapsed in the city of Leverkusen, western Germany.",
         "bullets_bn": [
-          "দুবাইয়ে গ্লোব সকার অ্যাওয়ার্ডসে ফরাসি ফরোয়ার্ড কিলিয়ান এমবাপের সঙ্গে মঞ্চ ভাগ করে নেওয়ার সময় রোনালদো এই কথা বলেন।",
-          "রোনালদো গত মাসে তার আন্তর্জাতিক অবসরের ঘোষণা দিয়েছেন এবং সৌদি ক্লাব আল নাসরের হয়ে গত নয় ম্যাচে ১০ গোল করেছেন।",
-          "পাঁচবারের ব্যালন ডি'অর বিজয়ী রোনালদো গত ১২ ডিসেম্বর তার ৯৯২তম গোলটি করেন।"
+          "ধ্বস্তূপ থেকে জীবিত তিনজনকে উদ্ধার করে হাসপাতালে পাঠানো হয়েছে এবং একজন নিজের চেষ্টায় বেরিয়ে এসেছেন।",
+          "অগ্নিনির্বাপক বাহিনী রয়টার্সকে জানিয়েছে, ভবনটিতে ১৬ জন ছিলেন বলে তাদের ধারণা।",
+          "ঘটনাস্থলে প্রায় ৩০০ উদ্ধারকর্মী কাজ করছেন এবং কাউন্সেলররা মানসিক সহায়তা দিচ্ছেন।"
         ],
         "bullets_en": [
-          "Ronaldo made the comments at the Globe Soccer Awards in Dubai while sharing the stage with French striker Kylian Mbappe.",
-          "Ronaldo announced his international retirement last month and has netted 10 goals in his last nine appearances for Saudi club Al Nassr.",
-          "The five-time Ballon d'Or winner scored goal No. 992 on Dec. 12."
+          "Three people were pulled from the rubble alive and taken to hospital while a fourth freed themselves.",
+          "The fire department told Reuters it believed 16 people were in the building when it collapsed.",
+          "About 300 emergency workers were at the site and counsellors were providing emergency psychological assistance."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সৌদি প্রো লিগ ক্লাব আল নাসরে খেলা ক্রিস্টিয়ানো রোনালদো বলেন, এই ১০০০ গোলের মাইলফলকটি চ্যাম্পিয়ন্স লিগ জয় বা গোল্ডেন বলের চেয়েও তার জীবনের অন্যতম গুরুত্বপূর্ণ ট্রফি হবে। তিনি জানান, তিনি নিজে এবং বিশ্ব তার ওপর চাপ তৈরি করে, যা তিনি ভালোভাবে সামলাতে পারেন বলে বিশ্বাস করেন। এদিকে ঢাকাপোস্টের খবরে বলা হয়েছে, রোনালদো আশা প্রকাশ করেছেন যে এমবাপে শিগগিরই ব্যালন ডি’অর জিতবে।",
-        "details_en": "Cristiano Ronaldo, playing for Saudi Pro League club Al Nassr, said achieving the 1,000-goal milestone would be one of the most important trophies of his life, surpassing even a Champions League win or a Golden Ball. He stated that he puts pressure on himself and the world makes pressure on him, but he can handle it very well. Meanwhile, Dhaka Post reported that Ronaldo hopes Mbappe will win the Ballon d'Or soon.",
-        "hook_bn": "'আমি কিছুটা উদ্বিগ্ন বোধ করছি'",
-        "kicker_bn": "দুবাই",
+        "details_bn": "কোলন শহরের উত্তরে অবস্থিত লেভারকুসেনের আলকেনরাথ জেলায় চারতলা এই ভবনটি ধসে পড়ে। বেশ কয়েকজন স্থানীয় বাসিন্দা বিস্ফোরণের শব্দ শোনার কথা জানিয়েছেন। জার্মান গণমাধ্যম জানিয়েছে, ভবনটিতে প্রায় ১৫ জন বসবাস করতেন এবং ডিপিএ জানিয়েছে ১০ জন নিখোঁজ রয়েছেন। অগ্নিনির্বাপক বাহিনীর একজন মুখপাত্র এনটিভিকে জানিয়েছেন, উদ্ধারকর্মীরা ধ্বংসস্তূপের নিচে আটকা পড়া কয়েকজনের সঙ্গে কথা বলতে সক্ষম হয়েছেন। লেভারকুসেনের মেয়র স্টেফান হেব্বেল এই ঘটনাকে গভীর বেদনাদায়ক বলে উল্লেখ করেছেন।",
+        "details_en": "The four-storey building in Leverkusen’s Alkenrath district collapsed, with several nearby residents reporting explosions. German media said about 15 people lived in the building, and DPA reported that 10 people remained missing. A fire department spokesperson told broadcaster NTV that rescue workers had established speaking contact with some of those trapped in the rubble. Leverkusen Mayor Stefan Hebbel described the incident as a sad and distressing day for the city.",
+        "hook_bn": "জার্মানিতে ভবন ধসে নিহত দুই",
+        "kicker_bn": "ব্রেকিং",
         "beats_bn": [
-          "চাপের মুখে",
-          "ক্রিস্টিয়ানো রোনালদো",
-          "১০০০ গোলের লক্ষ্য"
+          "ভবন ধসে নিহত",
+          "জার্মানির লেভারকুসেন",
+          "নিহত দুই"
         ],
         "share_value": false,
-        "question_bn": "ক্রিস্টিয়ানো রোনালদো কি ফুটবলের ইতিহাসে প্রথম খেলোয়াড় হিসেবে ১০০০ গোলের এই মাইলফলক ছুঁতে পারবেন বলে আপনার মনে হয়?"
+        "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-29T03:02:41.903436+00:00"
-      }
-    },
-    {
-      "story_id": "03325192-e409-59a6-9ded-e43085922dd6",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#NBR",
-        "#TaxExemption",
-        "#TariqueRahman",
-        "#IMF"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_99cdd4ff5b6da4c1607bf7011ee10e31.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-29T03:01:08.507909+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5984,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/withdrawing-tax-exemptions-pm-asks-nbr-to-make-phased-plan",
-          "title": "Withdrawing tax exemptions: PM asks NBR to make phased plan",
-          "snippet": "Withdrawing tax exemptions: PM asks NBR to make phased plan"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ধাপে ধাপে কর অব্যাহতি প্রত্যাহারের পরিকল্পনা গড়ার নির্দেশ প্রধানমন্ত্রীর",
-        "title_en": "PM Tarique Rahman orders NBR to phase out tax exemptions without disruption",
-        "summary_bn": "কোনো খাত ক্ষতিগ্রস্ত না করে ধাপে ধাপে কর অব্যাহতি প্রত্যাহারের পরিকল্পনা করতে এনবিআরকে নির্দেশ দিয়েছেন প্রধানমন্ত্রী তারেক রহমান।",
-        "summary_en": "Prime Minister Tarique Rahman has instructed the National Board of Revenue to prepare a phased plan for withdrawing tax exemptions without causing abrupt disruptions to any sector.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-29T03:01:08.507909+00:00",
-        "lead_bn": "কোনো খাত ক্ষতিগ্রস্ত না করে ধাপে ধাপে কর অব্যাহতি প্রত্যাহারের পরিকল্পনা করতে এনবিআরকে নির্দেশ দিয়েছেন প্রধানমন্ত্রী তারেক রহমান।",
-        "lead_en": "Prime Minister Tarique Rahman has instructed the National Board of Revenue to prepare a phased plan for withdrawing tax exemptions without causing abrupt disruptions to any sector.",
-        "bullets_bn": [
-          "প্রস্তাবিত কর অব্যাহতি প্রত্যাহারের বাইরে থাকবে নিত্যপ্রয়োজনীয় পণ্য, শিক্ষা এবং স্বাস্থ্য খাত।",
-          "চার দশমিক সাত বিলিয়ন ডলারের আইএমএফ কর্মসূচি নিশ্চিত করতে এই সফর অত্যন্ত গুরুত্বপূর্ণ।",
-          "২০২৭ সালের ১৮ জানুয়ারি প্রতিনিধি দল আসার আগে আইএমএফের সঙ্গে ভার্চুয়াল বৈঠক করছেন সরকারি প্রতিনিধিরা।"
-        ],
-        "bullets_en": [
-          "Essential goods, education, and health sectors will remain outside the scope of the proposed tax exemption withdrawal plan.",
-          "The directive comes ahead of an IMF mission visit vital for securing a $4.7 billion financing programme.",
-          "Government representatives are holding virtual meetings with IMF officials before the delegation arrives on January 18, 2027."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "রাজস্ব আদায়ের অবস্থা জানাতে এবং আইএমএফের জন্য রাজস্ব-সংস্কারের রূপরেখা তৈরিতে দিকনির্দেশনা চাইতে এনবিআর প্রতিনিধি দল প্রধানমন্ত্রীর সঙ্গে বৈঠক করে। চার দশমিক সাত বিলিয়ন ডলারের সম্ভাব্য আইএমএফ কর্মসূচির অর্থায়ন নিশ্চিত করতে এই সফরটি গুরুত্বপূর্ণ। পলিসি এক্সচেঞ্জ বাংলাদেশের প্রতিষ্ঠাতা চেয়ারম্যান ড. মাসরুর রিয়াজ জানান, নতুন প্রবৃদ্ধির খাত চিহ্নিত করতে পাঁচ থেকে সাত বছরের কর অব্যাহতি কৌশল প্রয়োজন।",
-        "details_en": "The directive came during a meeting where NBR officials briefed the prime minister on revenue mobilisation and sought guidance on a roadmap for the IMF. The visit is crucial for securing financing under an upcoming $4.7 billion IMF-supported programme. Policy Exchange Bangladesh founding chairman Dr Masrur Reaz noted that a five-to-seven-year strategy is needed to identify growth sectors.",
-        "hook_bn": "ধাপে ধাপে কর অব্যাহতি প্রত্যাহারের নির্দেশ প্রধানমন্ত্রীর",
-        "kicker_bn": "নতুন নির্দেশ",
-        "beats_bn": [
-          "কর অব্যাহতি প্রত্যাহার",
-          "প্রধানমন্ত্রীর নির্দেশ",
-          "ধাপে ধাপে"
-        ],
-        "share_value": false,
-        "question_bn": "কর অব্যাহতি প্রত্যাহারের ক্ষেত্রে কোন কোন খাতকে অগ্রাধিকার দেওয়া উচিত বলে মনে করেন?"
-      },
-      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-29T03:02:41.903436+00:00"
+        "checked_at": "2026-12-29T04:02:53.988685+00:00"
       }
     },
     {
-      "story_id": "32a2ef5b-6ab4-532d-9435-931cf3d1a0ef",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#TariqueRahman",
-        "#SheikhHasina",
-        "#Bangladesh",
-        "#India"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_342da52997b41c9087038201ee07d2b8.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-29T03:01:08.507909+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5984,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/all-party-meet-urges-unconditional-unity-resistance-against-fascist-al",
-          "title": "All-party meet urges unconditional unity, resistance against fascist AL",
-          "snippet": "All-party meet urges unconditional unity, resistance against fascist AL"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সর্বদলীয় বৈঠকে ফ্যাসিস্ট আওয়ামী লীগের বিরুদ্ধে প্রতিরোধ গড়ে তোলার আহ্বান জানানো হয়েছে।",
-        "title_en": "All-party meeting urges unconditional unity and resistance against fascist AL.",
-        "summary_bn": "৪৪টি রাজনৈতিক দলের অংশগ্রহণে অনুষ্ঠিত সর্বদলীয় বৈঠকে শেখ হাসিনার প্রবেশের চেষ্টার তীব্র নিন্দা ও প্রতিরোধ গড়ে তোলার আহ্বান জানানো হয়েছে।",
-        "summary_en": "An all-party meeting comprising representatives of 44 political parties strongly condemned attempts to facilitate ousted prime minister Sheikh Hasina's entry.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-29T03:01:08.507909+00:00",
-        "lead_bn": "৪৪টি রাজনৈতিক দলের অংশগ্রহণে অনুষ্ঠিত সর্বদলীয় বৈঠকে শেখ হাসিনার প্রবেশের চেষ্টার তীব্র নিন্দা ও প্রতিরোধ গড়ে তোলার আহ্বান জানানো হয়েছে।",
-        "lead_en": "An all-party meeting comprising representatives of 44 political parties strongly condemned attempts to facilitate ousted prime minister Sheikh Hasina's entry.",
-        "bullets_bn": [
-          "বৈঠকে শেখ হাসিনাসহ অপরাধীদের আন্তর্জাতিক আইন অনুযায়ী দ্রুত প্রত্যর্পণের আহ্বান জানানো হয়।",
-          "ভারত সরকারের বিরুদ্ধে উসকানি ও সন্ত্রাসী কর্মকাণ্ডে সহায়তার ব্যাখা চাওয়ার আহ্বান জানানো হয়েছে।",
-          "বৈঠকে সভাপতিত্ব করেন প্রধানমন্ত্রী তারেক রহমান।"
-        ],
-        "bullets_en": [
-          "Participants called for swift extradition of convicted Hasina and her associates under international law.",
-          "The government was urged to seek an explanation from India over alleged support for anti-government propaganda.",
-          "The meeting was chaired by Prime Minister Tarique Rahman at his official residence, Jamuna."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সরকারি বাসভবন যমুনায় প্রধানমন্ত্রী তারেক রহমানের সভাপতিত্বে সর্বদলীয় এই কনক্লেভ বা বৈঠক অনুষ্ঠিত হয়। বৈঠকে দেশের বিভিন্ন স্থানে ঘটে যাওয়া নৈরাজ্য, নাশকতা, সন্ত্রাস ও হত্যাকাণ্ড নিয়ে আলোচনা করা হয়। অংশগ্রহণকারীরা বেনাপোল সীমান্ত দিয়ে সাবেক প্রধানমন্ত্রী শেখ হাসিনার প্রবেশের চেষ্টার তীব্র নিন্দা জানান।",
-        "details_en": "The meeting was chaired by Prime Minister Tarique Rahman at his official residence, Jamuna, with representatives of 44 political parties taking part. Participants discussed recent incidents of anarchy, sabotage, terrorism, and killings allegedly carried out under the instructions of ousted prime minister Sheikh Hasina and her associates.",
-        "hook_bn": "ফ্যাসিস্ট আওয়ামী লীগের বিরুদ্ধে সর্বদলীয় প্রতিরোধ",
-        "kicker_bn": "সর্বদলীয় বৈঠক",
-        "beats_bn": [
-          "প্রতিরোধের আহ্বান",
-          "সর্বদলীয় বৈঠক",
-          "৪৪ দলের অংশগ্রহণ"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-29T03:02:41.903436+00:00"
-      }
-    },
-    {
-      "story_id": "89b641fc-859d-5f8d-86af-e3a43beca90b",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business",
-        "sports_fitness"
-      ],
-      "region": "national",
-      "tags": [
-        "#MashrafeBinMortaza",
-        "#DhakaPolice",
-        "#CantonmentPoliceStation"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_48ae3f45300189627d9ff077f34e44ed.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-29T03:01:08.507909+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5984,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/db-chief-alleges-mashrafe-travelled-to-gopalganj-to-carry-out-terrorist-activities",
-          "title": "Mashrafe travelled to Gopalganj to carry out ‘terrorist activities’: DB chief",
-          "snippet": "Mashrafe travelled to Gopalganj to carry out ‘terrorist activities’: DB chief"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সাবেক ক্রিকেটার মাশরাফি ও তার বাবাকে গ্রেপ্তার করেছে ডিবি।",
-        "title_en": "Former cricketer Mashrafe and his father arrested by DB.",
-        "summary_bn": "সাবেক সংসদ সদস্য মাশরাফি বিন মোর্তজা সন্ত্রাসী কর্মকাণ্ড চালাতে গোপালগঞ্জ যাওয়ার পথে ব্যর্থ হয়ে মিরপুরে গ্রেপ্তার হয়েছেন বলে জানিয়েছে ঢাকা মেট্রোপলিটন পুলিশের গোয়েন্দা প্রধান।",
-        "summary_en": "Former MP Mashrafe Bin Mortaza was arrested in Mirpur after failing to reach Gopalganj to carry out terrorist activities, the Dhaka Metropolitan Police Detective Branch chief said.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business",
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-29T03:01:08.507909+00:00",
-        "lead_bn": "সাবেক সংসদ সদস্য মাশরাফি বিন মোর্তজা সন্ত্রাসী কর্মকাণ্ড চালাতে গোপালগঞ্জ যাওয়ার পথে ব্যর্থ হয়ে মিরপুরে গ্রেপ্তার হয়েছেন বলে জানিয়েছে ঢাকা মেট্রোপলিটন পুলিশের গোয়েন্দা প্রধান।",
-        "lead_en": "Former MP Mashrafe Bin Mortaza was arrested in Mirpur after failing to reach Gopalganj to carry out terrorist activities, the Dhaka Metropolitan Police Detective Branch chief said.",
-        "bullets_bn": [
-          "ডিবি প্রধান শফিকুল ইসলাম জানান, মাশরাফি সাম্প্রতিক সহিংসতায় অর্থায়ন ও সংগঠিত করার সাথে জড়িত ছিলেন।",
-          "ক্যান্টনমেন্ট থানায় সন্ত্রাসবিরোধী ও বিস্ফোরক আইনে দায়ের করা মামলার তদন্তে মাশরাফির সম্পৃক্ততা পাওয়া গেছে।",
-          "গুলশন বিভাগের একটি ডিবি দল মিরপুরের পল্লবীর বাসা থেকে মাশরাফি ও তার বাবা গোলাম মোর্তজা স্বপনকে গ্রেপ্তার করে।"
-        ],
-        "bullets_en": [
-          "DB chief Shafiqul Islam said Mashrafe was involved in financing and organising recent violent activities.",
-          "Investigators implicated Mashrafe while probing a case filed under the Anti-Terrorism Act and Explosives Act at Cantonment Police Station.",
-          "A DB team from the Gulshan Division arrested Mashrafe and his father Golam Mortaza Swapan from their home in Pallabi."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশ জানায়, সাবেক বাংলাদেশ ক্রিকেট দলের অধিনায়ক মাশরাফি গোপালগঞ্জে সন্ত্রাসী কর্মকাণ্ড চালানোর উদ্দেশ্যে রওনা হলেও তা করতে ব্যর্থ হন। এরপর তিনি মিরপুরের বাসায় ফিরে আসেন এবং রাতে ডিবি দলের হাতে গ্রেপ্তার হন। ক্যান্টনমেন্ট থানার মামলায় তাকে ও তার বাবা গোলাম মোর্তজা স্বপনকে গ্রেপ্তার দেখানো হয়েছে।",
-        "details_en": "Police stated that former Bangladesh cricket captain Mashrafe headed towards Gopalganj to carry out terrorist activities but failed to do so. He returned to his home in Mirpur and was arrested there by a DB team along with his father. Both have been shown arrested in a Cantonment Police Station case.",
-        "hook_bn": "নাশকতার অভিযোগে সাবেক ক্রিকেটার মাশরাফি গ্রেপ্তার",
-        "kicker_bn": "গ্রেপ্তার",
-        "beats_bn": [
-          "নাশকতার অভিযোগ",
-          "সাবেক ক্রিকেটার মাশরাফি",
-          "ডিবি কর্তৃক গ্রেপ্তার"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-29T03:02:41.903436+00:00"
-      }
-    },
-    {
-      "story_id": "ce448e77-253f-5d7e-b115-22ec886a3765",
+      "story_id": "4fec9c34-4dfa-5c5a-9d8f-e0cc7795d94e",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business",
         "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#AsiaMarkets",
+        "#CubaStrikes",
+        "#DonaldTrump",
+        "#WallStreet"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2020-10%2F1d63e6da-a8a2-4b30-a01c-0443c6229cd7%2Feditorial_3.png?w=1200&auto=format%2Ccompress",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-25T040836Z_404797083_RC2QUOAVE54V_RTRMADP_3_SOUTHKOREA-MARKETS-1798505383.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-29T02:44:32+00:00",
+      "published_at": "2026-12-29T02:30:44+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.7114,
+      "importance_score": 5.0,
+      "rank_score": 2.2896,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/opinion/editorial/okos65q2rl",
-          "title": "বাজার সম্প্রসারণ ও কর্মীর সুরক্ষায় নজর দিন",
-          "snippet": "বাজার সম্প্রসারণ ও কর্মীর সুরক্ষায় নজর দিন"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/probash/news/1195016",
-          "title": "বাংলাদেশ-মালয়েশিয়া চেম্বারের রজতজয়ন্তী উদযাপন",
-          "snippet": "বাংলাদেশ-মালয়েশিয়া চেম্বারের রজতজয়ন্তী উদযাপন"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+          "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+          "snippet": "Asia’s stock markets climb, shrugging off US strikes on Cuba"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বিদেশে কর্মী কমলেও বাড়ল প্রবাসী আয়",
-        "title_en": "Remittance increases despite decline in overseas workers",
-        "summary_bn": "বিদেশে কর্মী পাঠানোর হার প্রায় ৩৫ শতাংশ কমলেও দেশে প্রবাসী আয় বাড়ছে বলে রামরুর গবেষণা প্রতিবেদনে জানানো হয়েছে।",
-        "summary_en": "A research report by Ramru states that remittance is increasing even though the rate of sending workers abroad decreased by about 35 percent.",
+        "title_bn": "মার্কিন হামলার পর এশিয়ার শেয়ারবাজারে ঊর্ধ্বমুখী প্রবণতা দেখা গেছে।",
+        "title_en": "Asia stock markets climbed, shrugging off US strikes on Cuba.",
+        "summary_bn": "কিউবায় মার্কিন হামলার ফলে সৃষ্ট ভূরাজনৈতিক অনিশ্চয়তা উপেক্ষা করে এশিয়ার প্রধান শেয়ারবাজারগুলো ওপরে উঠেছে।",
+        "summary_en": "Asia's major stock markets climbed following overnight losses on Wall Street, shrugging off geopolitical uncertainty from US attacks on Cuba.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -355,40 +345,40 @@
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T02:44:32+00:00",
-        "lead_bn": "বিদেশে কর্মী পাঠানোর হার প্রায় ৩৫ শতাংশ কমলেও দেশে প্রবাসী আয় বাড়ছে বলে রামরুর গবেষণা প্রতিবেদনে জানানো হয়েছে।",
-        "lead_en": "A research report by Ramru states that remittance is increasing even though the rate of sending workers abroad decreased by about 35 percent.",
+        "published_at": "2026-12-29T02:30:44+00:00",
+        "lead_bn": "কিউবায় মার্কিন হামলার ফলে সৃষ্ট ভূরাজনৈতিক অনিশ্চয়তা উপেক্ষা করে এশিয়ার প্রধান শেয়ারবাজারগুলো ওপরে উঠেছে।",
+        "lead_en": "Asia's major stock markets climbed following overnight losses on Wall Street, shrugging off geopolitical uncertainty from US attacks on Cuba.",
         "bullets_bn": [
-          "এ বছর মোট কর্মীর ৫৩ শতাংশ সৌদি আরবে এবং প্রায় ৯১ শতাংশ শীর্ষ ১০টি গন্তব্যে গেছেন।",
-          "মালয়েশিয়ার জন্য নির্ধারিত ব্যয় ১ লাখ ৫৪ হাজার টাকা হলেও বাস্তবে কয়েক গুণ অর্থ নেওয়ার তথ্য এসেছে।",
-          "নভেম্বর পর্যন্ত পাঁচ হাজারের বেশি কর্মীর মরদেহ দেশে এসেছে এবং অধিকাংশ মৃত্যু স্বাভাবিক হিসেবে নথিভুক্ত হয়েছে।"
+          "তাইওয়ানের তাইয়েক সকালে লেনদেনের সময় ২ দশমিক ১ শতাংশ পর্যন্ত লাভ করেছে।",
+          "দক্ষিণ কোরিয়ার কোস্পি ১ দশমিক ৬ শতাংশ এবং জাপানের নিক্কেই ২২৫ ১ দশমিক ১ শতাংশ বৃদ্ধি পেয়েছে।",
+          "হংকংয়ের হ্যাং সেং ইনডেক্স শূন্য দশমিক ৯ শতাংশ এবং সাংহাইয়ের এসজেডএসই কম্পোনেন্ট ইনডেক্স শূন্য দশমিক ৩ শতাংশ বেড়েছে।"
         ],
         "bullets_en": [
-          "This year, 53 percent of total workers went to Saudi Arabia and nearly 91 percent went to the top 10 destinations.",
-          "Although the designated cost for Malaysia was 1 lakh 54 thousand Taka, reports indicate several times more money was taken in reality.",
-          "More than 5,000 workers' bodies arrived in the country until November, and most deaths were recorded as natural."
+          "Taiwan's Taiex gained as much as 2.1 percent in morning trading.",
+          "South Korea's benchmark Kospi rose 1.6 percent and Japan's Nikkei 225 climbed 1.1 percent.",
+          "Hong Kong's Hang Seng Index opened up 0.9 percent and the SZSE Component Index in Shanghai edged up 0.3 percent."
         ],
-        "impact_bn": "প্রবাসীদের পাঠানো অর্থ অর্থনীতিতে সহায়তা করলেও নতুন কর্মসংস্থানের সুযোগ সংকুচিত হওয়া ভবিষ্যতের জন্য উদ্বেগজনক।",
-        "impact_en": "While money sent by expatriates supports the economy, the shrinking of new employment opportunities is concerning for the future.",
-        "details_bn": "রামরুর গবেষণা প্রতিবেদনে এ বছর বিদেশে কর্মী যাওয়ার হার কমার তথ্য উঠে এসেছে। পাশাপাশি বাংলাদেশ ও মালয়েশিয়ার মধ্যে বাণিজ্য, বিনিয়োগ এবং অর্থনৈতিক সহযোগিতা সম্প্রসারণে ২৫ বছরের পথচলা পূর্ণ করেছে বাংলাদেশ-মালয়েশিয়া চেম্বার অব কমার্স অ্যান্ড ইন্ডাস্ট্রি।",
-        "details_en": "Ramru's research report revealed the decline in the rate of workers going abroad this year. Meanwhile, the Bangladesh-Malaysia Chamber of Commerce and Industry completed 25 years of journey in expanding trade, investment, and economic cooperation between Bangladesh and Malaysia.",
-        "hook_bn": "বিদেশে কর্মী কমলেও বাড়ল প্রবাসী আয়",
-        "kicker_bn": "সতর্কতা",
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কিউবার রাজধানী হাভানায় মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প একটি নৌশিপইয়ার্ড ও সামরিক স্থাপনায় হামলা করার নির্দেশ দেওয়ার পর মার্কিন শেয়ারবাজারে পতন ঘটেছিল। ওয়াল স্ট্রিটের বেঞ্চমার্ক এসঅ্যান্ডপি ৫০০ শূন্য দশমিক ২ শতাংশ এবং নাসডাক কম্পোজিট শূন্য দশমিক ৪ শতাংশ কমে বন্ধ হয়েছিল। ট্যুরিজম ও ভ্রমণ খাতের স্টকগুলোতে ব্যাপক পতন দেখা গেছে। ট্রাম্প জানিয়েছেন তিনি আর কোনো আক্রমণ চালানোর আশা করছেন না, তবে হাভানার সরকার হটাতে প্রশাসন সব পথ খোলা রাখতে পারে বলে সতর্ক করেছেন।",
+        "details_en": "The gains in Asia followed a dip in US stocks after US President Donald Trump ordered strikes on a naval shipyard and military installation in Havana. Wall Street's benchmark S&P 500 closed 0.2 percent lower, while the Nasdaq finished down 0.4 percent. Tourism and travel-linked stocks saw steeper losses. Trump said he did not expect further attacks on Cuba, but warned his administration may go all the way to topple the government.",
+        "hook_bn": "কিউবায় মার্কিন হামলার পর এশিয়ায় শেয়ারবাজার ঊর্ধ্বমুখী",
+        "kicker_bn": "শেয়ারবাজার",
         "beats_bn": [
-          "কর্মী কমেছে",
-          "বিদেশে",
-          "প্রবাসী আয় বেশি"
+          "শেয়ারবাজার ঊর্ধ্বমুখী",
+          "এশিয়ায় বাজার",
+          "মার্কিন হামলা"
         ],
-        "share_value": true,
-        "question_bn": "বিগত সময়ে অভিবাসন ব্যয় নিয়ন্ত্রণে কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+        "share_value": false,
+        "question_bn": "আপনার কি মনে হয় এই ভূরাজনৈতিক উত্তেজনার প্রভাব বৈশ্বিক অর্থনীতিতে দীর্ঘস্থায়ী হবে?"
       },
       "desk_importance": 5.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-29T03:02:41.903436+00:00"
+        "checked_at": "2026-12-29T04:02:53.988685+00:00"
       }
     }
   ]
