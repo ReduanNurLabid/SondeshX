@@ -1,69 +1,145 @@
 {
-  "updated_at": "2026-12-29T22:00:56.053502",
+  "updated_at": "2026-12-29T23:01:00.074832",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "ffe18910-593a-58f9-809c-37ea71f4e616",
-      "primary_category": "governance_law",
+      "story_id": "c7e7a005-c238-5ff2-babb-1e47a49902b8",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "governance_law",
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#MooreThreads",
+        "#S180",
+        "#GPU"
+      ],
+      "image_url": "https://cdn.mos.cms.futurecdn.net/8SCUbCfxhZjEsAooCBW2SV-1920-80.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-29T19:59:46+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.0977,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+          "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+          "snippet": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মোর থ্রেডস এস১৮০ গ্রাফিক্স কার্ড প্রকাশ করেছে",
+        "title_en": "Moore Threads reveals S180 graphics card",
+        "summary_bn": "চীনা কোম্পানি মোর থ্রেডস তাদের নতুন এস১৮০ গ্রাফিক্স কার্ড উন্মোচন করেছে, যাতে ৯৬ জিবি ভিরাম রয়েছে।",
+        "summary_en": "Chinese company Moore Threads has unveiled its new S180 graphics card featuring 96GB of VRAM.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-29T19:59:46+00:00",
+        "lead_bn": "চীনা কোম্পানি মোর থ্রেডস তাদের নতুন এস১৮০ গ্রাফিক্স কার্ড উন্মোচন করেছে, যাতে ৯৬ জিবি ভিরাম রয়েছে।",
+        "lead_en": "Chinese company Moore Threads has unveiled its new S180 graphics card featuring 96GB of VRAM.",
+        "bullets_bn": [
+          "কোম্পানিটি ডেভেলপার কনফারেন্সে এই জিপিইউর মোড়ক উন্মোচন করে।",
+          "এতে এনভিডার জিফোর্স আরটিএক্স ৫০৮০-এর সমকক্ষ তাত্ত্বিক পারফরম্যান্স রয়েছে।",
+          "কার্ডটি আধুনিক গেম এবং স্থানীয় এআই মডেল চালাতে সক্ষম।"
+        ],
+        "bullets_en": [
+          "The company unveiled the GPU at its developer conference.",
+          "It features theoretical performance aiming at Nvidia's GeForce RTX 5080.",
+          "The card is well-suited for running modern games and local AI models."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মোর থ্রেডস এমইউএসএ ডেভেলপার কনফারেন্সে এস১৮০ গ্রাফিক্স কার্ডটি সামনে আনে। একটি লাইভ স্ট্রিমে কোম্পানি জানায়, কার্ডটিতে হুয়াগাং আর্কিটেকচারের মাল্টি-ডাই জিপিইউ এবং ১৬টি চিপের সমন্বয়ে ৯৬ জিবি ভিরাম ব্যবহার করা হয়েছে। এটি ৯২০ জিবি/সেকেন্ড মেমোরি ব্যান্ডউইথ প্রদান করে এবং ৫৭.৬ টেরাফ্লপস এফপি৩২ পারফরম্যান্স দেয়।",
+        "details_en": "Moore Threads brought out the S180 graphics card at its MUSA Developer Conference. In a live stream, the company stated that the card uses a multi-die GPU built on the Huagang architecture and 96GB of VRAM built from 16 chips. It delivers 920 GB/s of memory bandwidth and 57.6 TFLOPS of FP32 performance.",
+        "hook_bn": "মোর থ্রেডসের নতুন এস১৮০ গ্রাফিক্স কার্ড",
+        "kicker_bn": "নতুন প্রযুক্তি",
+        "beats_bn": [
+          "গ্রাফিক্স কার্ড",
+          "মোর থ্রেডস",
+          "৯৬ জিবি ভিরাম"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-29T23:02:32.415833+00:00"
+      }
+    },
+    {
+      "story_id": "09899c75-8c1e-5af3-aa9f-b0d9e4bb1342",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#TariqueRahman",
-        "#NSI",
-        "#Bangladesh"
+        "#Bangladesh",
+        "#India",
+        "#SheikhHasina",
+        "#MinistryOfForeignAffairs"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_8ab6aefb06ad409a9f543485e083e13d.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187705/p1-lead-outline.jpg",
       "image_caption": null,
-      "published_at": "2026-12-29T22:01:08.996024+00:00",
+      "published_at": "2026-12-29T23:01:32.335120+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5971,
+      "rank_score": 3.5984,
       "sources": [
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/pm-hails-peoples-united-resistance-against-plots-by-ousted-fascist-forces",
-          "title": "PM hails people’s united resistance against plots by ousted fascist forces",
-          "snippet": "PM hails people’s united resistance against plots by ousted fascist forces"
+          "url": "https://thefinancialexpress.com.bd/national/bangladesh-condemns-india-managing-the-stage",
+          "title": "Bangladesh condemns India managing the stage",
+          "snippet": "Bangladesh condemns India managing the stage"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশকে আর কখনো কারও কাছে পদানত হতে দেওয়া হবে না: প্রধানমন্ত্রী",
-        "title_en": "Bangladesh will never be allowed to become a subservient state: PM",
-        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান বলেছেন, দেশের জনতা ক্ষমতাচ্যুত ফ্যাসিবাদী শক্তির ষড়যন্ত্র ও সীমান্ত অশান্ত করার চেষ্টা রুখে দিয়েছে।",
-        "summary_en": "Prime Minister Tarique Rahman said anti-fascist people have united to foil conspiracies by ousted fascist forces and thwarted border unrest attempts.",
+        "title_bn": "ভারত সীমান্ত সংলগ্ন এলাকায় শেখ হাসিনাকে নিয়ে ঘটিত ঘটনার প্রতিবাদ জানিয়েছে ঢাকা।",
+        "title_en": "Dhaka condemns incident involving Sheikh Hasina near the border managed by India.",
+        "summary_bn": "বেনাপোল-পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনাকে নিয়ে একটি পরিকল্পিত ঘটনার আয়োজনের বিষয়ে ভারত সরকারের ভূমিকার তীব্র নিন্দা জানিয়েছে বাংলাদেশ।",
+        "summary_en": "Bangladesh has strongly condemned India's role in facilitating a staged incident involving ousted prime minister Sheikh Hasina at the Benapole-Petrapole border.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
+          "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T22:01:08.996024+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান বলেছেন, দেশের জনতা ক্ষমতাচ্যুত ফ্যাসিবাদী শক্তির ষড়যন্ত্র ও সীমান্ত অশান্ত করার চেষ্টা রুখে দিয়েছে।",
-        "lead_en": "Prime Minister Tarique Rahman said anti-fascist people have united to foil conspiracies by ousted fascist forces and thwarted border unrest attempts.",
+        "published_at": "2026-12-29T23:01:32.335120+00:00",
+        "lead_bn": "বেনাপোল-পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনাকে নিয়ে একটি পরিকল্পিত ঘটনার আয়োজনের বিষয়ে ভারত সরকারের ভূমিকার তীব্র নিন্দা জানিয়েছে বাংলাদেশ।",
+        "lead_en": "Bangladesh has strongly condemned India's role in facilitating a staged incident involving ousted prime minister Sheikh Hasina at the Benapole-Petrapole border.",
         "bullets_bn": [
-          "প্রধানমন্ত্রী রাজধানীর সেগুনবাগিচায় জাতীয় নিরাপত্তা গোয়েন্দার প্রধান কার্যালয়ে সংস্থাটির ৫৪তম প্রতিষ্ঠাবার্ষিকীতে প্রধান অতিথির বক্তব্য দেন।",
-          "তারেক রহমান বলেন, গণতন্ত্রে রাজনৈতিক দলগুলোর মধ্যে মতপার্থক্য স্বাভাবিক হলেও ফ্যাসিবাদ ফেরাতে না দেওয়ার বিষয়ে সবাই ঐক্যবদ্ধ।",
-          "তিনি বলেন, সাম্প্রতিক ঘটনাগুলো প্রমাণ করেছে যে বাংলাদেশ আর কারও কাছে পদানত রাষ্ট্র হবে না।"
+          "পররাষ্ট্র মন্ত্রণালয়ের এক প্রেস বিজ্ঞপ্তিতে দ্বিপক্ষীয় সম্পর্ক রক্ষাকে আরও চ্যালেঞ্জিং বলে উল্লেখ করা হয়।",
+          "নিষিদ্ধ ঘোষিত আওয়ামী লীগের সমর্থকদের ব্যাপক সহিংসতা ও সন্ত্রাসের মধ্য দিয়ে এই ঘটনা ঘটেছে বলে জানানো হয়।",
+          "বাংলাদেশ আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল থেকে মানবতাবিরোধী অপরাধে শেখ হাসিনার সাজা ঘোষণা করেছে।"
         ],
         "bullets_en": [
-          "The premier addressed the 54th founding anniversary of the National Security Intelligence at its headquarters in Segunbagicha as chief guest.",
-          "Tarique Rahman said differences of opinion are natural in democracy, but pro-democracy people are united against the return of fascism.",
-          "He added that recent developments demonstrated that Bangladesh will never again become a subservient state to anyone."
+          "A press statement issued by the Ministry of Foreign Affairs stated that maintaining constructive bilateral relations has been made more challenging.",
+          "The government said the incident was preceded and accompanied by widespread violence and acts of terror by supporters of the Awami League.",
+          "Sheikh Hasina has been convicted of crimes against humanity by Bangladesh's International Crimes Tribunal."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বাংলাদেশ আর কখনো কারও কাছে পদানত হতে দেওয়া হবে না",
-        "kicker_bn": null,
+        "details_bn": "২০২৪ সালের অভ্যুত্থানকালীন দমনপীড়নের অভিযোগে গঠিত আন্তর্জাতিক অপরাধ ট্রাইব্যুনালে শেখ হাসিনা মানবতাবিরোধী অপরাধে দণ্ডিত হয়েছেন। সরকারের পক্ষ থেকে জানানো হয়, সহিংসতার ঘটনায় একজন পুলিশ সদস্যসহ নিরীহ মানুষের প্রাণহানি এবং সরকারি ও বেসরকারি সম্পত্তির ক্ষতি হয়েছে। ঢাকা দ্বিপক্ষীয় প্রত্যর্পণ চুক্তি অনুযায়ী তাকে ফেরত পাঠানোর জন্য নয়াদিল্লির প্রতি পুনরায় দাবি জানিয়েছে।",
+        "details_en": "Sheikh Hasina has been convicted of crimes against humanity by Bangladesh's International Crimes Tribunal over the 2024 uprising-time crackdown. The government stated that the violence resulted in the loss of innocent lives, including a serving police officer, and destruction of property. Dhaka reiterated its demand for her extradition in accordance with the bilateral extradition treaty.",
+        "hook_bn": "সীমান্তে হাসিনাকে নিয়ে ঘটনার নিন্দা ঢাকার",
+        "kicker_bn": "তীব্র নিন্দা",
         "beats_bn": [
-          "পদানত নয়",
-          "বাংলাদেশ",
-          "প্রধানমন্ত্রীর ঘোষণা"
+          "সীমান্তে ঘটনা",
+          "শেখ হাসিনা",
+          "ঢাকার নিন্দা"
         ],
         "share_value": false,
         "question_bn": null
@@ -71,14 +147,14 @@
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-29T22:02:36.122976+00:00"
+        "checked_at": "2026-12-29T23:02:32.415833+00:00"
       }
     },
     {
-      "story_id": "20e37068-14a0-577a-ab2d-2209c6140e13",
+      "story_id": "4453dd34-9340-5f60-80e9-6f5ec2e82d0e",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -88,124 +164,54 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/sheikh-hasina-a-20261230032847.jpg?cid=509045",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-29%2Fym6ckk6n%2F3.avif?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-29T21:28:47+00:00",
+      "published_at": "2026-12-29T21:03:57+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4868,
-      "sources": [
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/campus/509045",
-          "title": "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল",
-          "snippet": "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল",
-        "title_en": "Jahangirnagar University Chhatradol demolishes Sheikh Hasina mural with bulldozer",
-        "summary_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিয়েছে বিশ্ববিদ্যালয় শাখা ছাত্রদলের নেতাকর্মীরা।",
-        "summary_en": "Leaders and activists of Jahangirnagar University branch Chhatradol demolished a mural of Sheikh Hasina using a bulldozer.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-29T21:28:47+00:00",
-        "lead_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিয়েছে বিশ্ববিদ্যালয় শাখা ছাত্রদলের নেতাকর্মীরা।",
-        "lead_en": "Leaders and activists of Jahangirnagar University branch Chhatradol demolished a mural of Sheikh Hasina using a bulldozer.",
-        "bullets_bn": [
-          "জুলাই-২৪ জাগরণী হলের সামনে থাকা শেখ হাসিনার ম্যুরালটি ভাঙেন ছাত্রদলের নেতাকর্মীরা।",
-          "শাখা ছাত্রদলের আহ্বায়ক জহিরুদ্দিন মোহাম্মদ বাবর বলেন, ক্যাম্পাসে ফ্যাসিবাদের দালাল ও দোসরদের কোনো স্থান হবে না।",
-          "বিশ্ববিদ্যালয়ের প্রক্টর অধ্যাপক ড. মো. আব্দুল হালিম জানান, প্রক্টরিয়াল বডি এই ভাঙচুরের বিষয়ে অবগত ছিল না।"
-        ],
-        "bullets_en": [
-          "Chhatradol activists broke the mural of Sheikh Hasina in front of July-24 Jagoroni Hall.",
-          "Branch Chhatradol convener Jahiruddin Mohammad Babar said there will be no place for fascist agents on campus.",
-          "University Proctor Prof Dr Md Abdul Halim stated that the proctorial body was not aware of the vandalism."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এর আগে একদল শিক্ষার্থী শেখ মুজিব ও শেখ হাসিনার ম্যুরাল ভাঙতে গেলেও প্রয়োজনীয় সরঞ্জাম না থাকায় তা পুরোপুরি ভাঙা সম্ভব হয়নি। শাখা ছাত্রদলের আহ্বায়ক জানান, ক্যাম্পাসের প্রতিটি ম্যুরাল ধ্বংস করে মাটির সঙ্গে মিশিয়ে দেওয়া হবে।",
-        "details_en": "Earlier, a group of students went to break the murals of Sheikh Mujib and Sheikh Hasina, but could not completely break them due to lack of necessary equipment. The branch Chhatradol convener stated that every mural on campus will be destroyed and ground to dust.",
-        "hook_bn": "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল ভাঙল ছাত্রদল",
-        "kicker_bn": "জাবি",
-        "beats_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-29T22:02:36.122976+00:00"
-      }
-    },
-    {
-      "story_id": "2d3c97fc-776d-5643-a36d-ec0d7e3f44a1",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Climate",
-        "#Environment"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-29%2Foaaezuqb%2FJagonari-Dialogue.jpeg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-29T20:33:55+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3074,
+      "rank_score": 3.2133,
       "sources": [
         {
           "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/txdg8q7ps2",
-          "title": "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
-          "snippet": "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা"
+          "url": "https://www.prothomalo.com/bangladesh/t1xl5gdzck",
+          "title": "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
+          "snippet": "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দুর্যোগের সময় গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী",
-        "title_en": "Nearly eighty percent of women lack emergency maternity care during disasters",
-        "summary_bn": "দুর্যোগের সময় দেশের উপকূলীয়, নদী অববাহিকা ও হাওর অঞ্চলের প্রায় ৮০ শতাংশ নারী গর্ভকালীন জরুরি সেবা পান না বলে এক গবেষণায় উঠে এসেছে।",
-        "summary_en": "A study reveals that nearly 80 percent of women in coastal, river basin, and haor regions lack emergency maternity care during disasters.",
+        "title_bn": "দেশের ৭৫ কারাগারে বিশেষ সতর্কতা জারি ও দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
+        "title_en": "Special alert issued for seventy five prisons and orders given to deploy double guards",
+        "summary_bn": "কুষ্টিয়া জেলা কারাগারে দুই বন্দী নিহত হওয়ার পর দেশের ৭৫টি কারাগারে বিশেষ সতর্কতা জারি করে নিরাপত্তা জোরদার করতে দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ দিয়েছে কারা অধিদপ্তর।",
+        "summary_en": "Following the deaths of two inmates in Kushtia District Jail, the Prison Directorate has issued a special alert and ordered double guards deployed across seventy five prisons.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T20:33:55+00:00",
-        "lead_bn": "দুর্যোগের সময় দেশের উপকূলীয়, নদী অববাহিকা ও হাওর অঞ্চলের প্রায় ৮০ শতাংশ নারী গর্ভকালীন জরুরি সেবা পান না বলে এক গবেষণায় উঠে এসেছে।",
-        "lead_en": "A study reveals that nearly 80 percent of women in coastal, river basin, and haor regions lack emergency maternity care during disasters.",
+        "published_at": "2026-12-29T21:03:57+00:00",
+        "lead_bn": "কুষ্টিয়া জেলা কারাগারে দুই বন্দী নিহত হওয়ার পর দেশের ৭৫টি কারাগারে বিশেষ সতর্কতা জারি করে নিরাপত্তা জোরদার করতে দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ দিয়েছে কারা অধিদপ্তর।",
+        "lead_en": "Following the deaths of two inmates in Kushtia District Jail, the Prison Directorate has issued a special alert and ordered double guards deployed across seventy five prisons.",
         "bullets_bn": [
-          "বেসরকারি উন্নয়ন সংস্থা 'জাগো নারী' জলবায়ু পরিবর্তনজনিত প্রভাব ও প্রাকৃতিক দুর্যোগের ঝুঁকিতে থাকা ছয়টি জেলায় গবেষণাটি পরিচালনা করে।",
-          "গবেষণায় দেখা গেছে ৭৯ দশমিক ৭ শতাংশ গর্ভবর্তী নারী নিয়মিত প্রসবপূর্ব সেবা হারান এবং ৭৬ দশমিক ৭ শতাংশ নারী প্রয়োজনীয় ওষুধের সংকটে পড়েন।",
-          "চিকিৎসার ব্যয় মেটাতে ৩৯ দশমিক ১ শতাংশ গর্ভবতী নারী ঋণ করতে বাধ্য হন বলে গবেষণায় উল্লেখ করা হয়েছে।"
+          "সন্দেহজনক ওয়ার্ডগুলোতে দাঙ্গা মোকাবিলায় দায়িত্বপ্রাপ্ত সদস্যদের উপস্থিতি বাড়াতে বলা হয়েছে।",
+          "কারা অধিদপ্তরের অতিরিক্ত মহাপরিদর্শক কর্নেল সাইদুল ইসলাম প্রথম আলোকে বলেন ভবিষ্যতের বিশৃঙ্খলা এড়াতে এই সতর্কতা জারি করা হয়েছে।",
+          "কারা অধিদপ্তর দুই বন্দীর মৃত্যুর কারণ অনুসন্ধানে তিন সদস্যের তদন্ত কমিটি গঠন করেছে।"
         ],
         "bullets_en": [
-          "The NGO Jago Nari conducted the study in six districts at risk of climate change impacts and natural disasters.",
-          "The study found that 79.7 percent of pregnant women lose regular antenatal care and 76.7 percent face shortages of necessary medicine.",
-          "The study stated that 39.1 percent of pregnant women are forced to take loans to cover treatment costs."
+          "Instructions were given to increase the presence of riot control members in suspicious wards.",
+          "Additional Inspector General of Prisons Colonel Saidul Islam told Prothom Alo that this alert was issued to prevent future chaos.",
+          "The Prison Directorate formed a three member investigation committee to probe the deaths of the two inmates."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "জলবায়ু পরিবর্তনজনিত প্রভাব ও প্রাকৃতিক দুর্যোগের ঝুঁকিতে থাকা ছয় জেলার ছয়টি ইউনিয়নে জরিপটি চালানো হয়। এতে ১৫ থেকে ৪৯ বছর বয়সী ১ হাজার ৩২৭ জন নারী ও কিশোরী অংশ নেন। গবেষণায় অর্থায়ন করেছে প্যানারোমা গ্লোবাল নামের একটি বৈশ্বিক সংস্থা। উপকূলীয় অঞ্চলের বরগুনা ও সাতক্ষীরা, নদী অববাহিকার গাইবান্ধা ও কুড়িগ্রাম এবং হাওর অঞ্চলের সুনামগঞ্জ ও নেত্রকোনা জেলায় এই জরিপ চালানো হয়।",
-        "details_en": "The survey was conducted in six unions across six districts at risk of climate change and natural disasters, involving 1,327 women and adolescent girls aged 15 to 49. The study was funded by a global organization named Panorama Global. The survey was carried out in Barguna and Satkhira in the coastal region, Gaibandha and Kurigram in the river basin, and Sunamganj and Netrokona in the haor region.",
-        "hook_bn": "দুর্যোগে সেবা পান না ৮০ শতাংশ নারী",
-        "kicker_bn": "নতুন গবেষণা",
+        "details_bn": "দেশের ৭৫টি কারাগারের বন্দী ধারণক্ষমতা ৪৫ হাজার ১৮৬ জন হলেও সেখানে ১ লাখ ২০ হাজার বন্দী রয়েছেন। এর আগে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এবং এর সহযোগী ও ভ্রাতৃপ্রতিম সংগঠনের নেতা-কর্মীরা বিভিন্ন কারাগারে আটক থাকায় সারা দেশের কারাগারগুলোতে ইয়েলো সংকেত জারি করা হয়েছিল।",
+        "details_en": "The capacity of the seventy five prisons is forty five thousand one hundred eighty six inmates, but one hundred twenty thousand inmates were held there. Earlier, a yellow alert was issued across prisons as leaders and activists of the banned Awami League and its associated organizations are detained in various jails.",
+        "hook_bn": "কারাগারে বিশেষ সতর্কতা ও দ্বিগুণ কারারক্ষী মোতায়েন",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "সেবা পান না",
-          "দুর্যোগে নারী",
-          "আশি শতাংশ"
+          "বিশেষ সতর্কতা",
+          "৭৫ কারাগার",
+          "দ্বিগুণ কারারক্ষী"
         ],
         "share_value": false,
         "question_bn": null
@@ -216,71 +222,146 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-29T22:02:36.122976+00:00"
+        "checked_at": "2026-12-29T23:02:32.415833+00:00"
       }
     },
     {
-      "story_id": "4dcf37ea-14a9-5d65-9585-1e70d872dc63",
-      "primary_category": "world_diplomacy",
+      "story_id": "c1119815-d2c7-526e-8021-3a2f7a20f7d9",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
+        "economy_business",
+        "society_education",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#JohnsonAndJohnson",
-        "#TalcSettlement",
-        "#OvarianCancer"
+        "#UniversalPensionScheme",
+        "#NationalPensionAuthority",
+        "#BangladeshSecretariat"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/r72p51/article71870232.ece/alternates/LANDSCAPE_1200/2025-10-07T151240Z_8809158_RC227HAJFMBO_RTRMADP_3_J-J-TALC-VERDICT.JPG",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/29/09dee3c8-3c99-4b5f-8def-2d2ec3ea4e35.jpg",
       "image_caption": null,
-      "published_at": "2026-12-29T19:05:04+00:00",
+      "published_at": "2026-12-29T13:20:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.1085,
+      "rank_score": 1.4276,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
-          "title": "J&J moves ahead with $5.5 billion talc settlement",
-          "snippet": "J&J moves ahead with $5.5 billion talc settlement"
+          "name": "The Business Standard Health",
+          "url": "https://www.tbsnews.net/bangladesh/health/universal-pension-scheme-subscribers-get-discounts-4-hospitals-1646451",
+          "title": "Universal Pension Scheme subscribers to get discounts at 4 hospitals",
+          "snippet": "Universal Pension Scheme subscribers to get discounts at 4 hospitals"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ট্যালক নিষ্পত্তিতে ৫৫০ কোটি ডলার নিয়ে এগিয়ে যাচ্ছে জনসন অ্যান্ড জনসন",
-        "title_en": "J&J moves ahead with $5.5 billion talc settlement",
-        "summary_bn": "জনসন অ্যান্ড জনসন জানিয়েছে, তারা বেবি পাউডার এবং অন্যান্য ট্যালক পণ্য ডিম্বাশয়ের ক্যানসার ঘটিয়েছে এমন কয়েক হাজার মামলার ৫৫০ কোটি ডলারের নিষ্পত্তির দিকে এগিয়ে যাচ্ছে।",
-        "summary_en": "Johnson & Johnson said that it is moving ahead with a $5.5 billion settlement of tens of thousands of lawsuits alleging that its talc products cause ovarian cancer.",
+        "title_bn": "ইউনিভার্সাল পেনশন স্কিমের গ্রাহকেরা চার হাসপাতালে ছাড় পাবেন",
+        "title_en": "Universal Pension Scheme subscribers to get discounts at four hospitals",
+        "summary_bn": "সর্বজনীন পেনশন স্কিমের গ্রাহকেরা চারটি হাসপাতালে বিশেষ স্বাস্থ্যসেবা ও ছাড় পাবেন বলে চুক্তি স্বাক্ষরিত হয়েছে।",
+        "summary_en": "Subscribers to the Universal Pension Scheme will receive special healthcare benefits and discounts at four hospitals following signed agreements.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
+          "economy_business",
+          "society_education",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T19:05:04+00:00",
-        "lead_bn": "জনসন অ্যান্ড জনসন জানিয়েছে, তারা বেবি পাউডার এবং অন্যান্য ট্যালক পণ্য ডিম্বাশয়ের ক্যানসার ঘটিয়েছে এমন কয়েক হাজার মামলার ৫৫০ কোটি ডলারের নিষ্পত্তির দিকে এগিয়ে যাচ্ছে।",
-        "lead_en": "Johnson & Johnson said that it is moving ahead with a $5.5 billion settlement of tens of thousands of lawsuits alleging that its talc products cause ovarian cancer.",
+        "published_at": "2026-12-29T13:20:00+00:00",
+        "lead_bn": "সর্বজনীন পেনশন স্কিমের গ্রাহকেরা চারটি হাসপাতালে বিশেষ স্বাস্থ্যসেবা ও ছাড় পাবেন বলে চুক্তি স্বাক্ষরিত হয়েছে।",
+        "lead_en": "Subscribers to the Universal Pension Scheme will receive special healthcare benefits and discounts at four hospitals following signed agreements.",
         "bullets_bn": [
-          "কোম্পানিটি জানিয়েছে, তারা এই মামলাগুলোর প্রায় সব বাদীর কাছ থেকে সমর্থন পেয়েছে।",
-          "আইনজীবীদের মতে এই সমঝোতাটির মূল্য ৫৫৮ কোটি ডলার হতে পারে, তবে কোম্পানির মোট পরিশোধ ৫৫০ কোটি ডলারের কাছাকাছি থাকবে।",
-          "মামলা পরিচালনাকারী কোম্পানির ভাইস প্রেসিডেন্ট অভা ওয়াইন জানিয়েছেন, কোম্পানি ২০২৭ সালের প্রথম ত্রৈমাসিকে প্রথম ৩০০ কোটি ডলার পরিশোধ করবে।"
+          "জাতীয় পেনশন কর্তৃপক্ষের সঙ্গে স্বাস্থ্যসেবা প্রতিষ্ঠানগুলোর সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।",
+          "চুক্তি স্বাক্ষর অনুষ্ঠানে অর্থ বিভাগের সচিব ড. খায়েরুজ্জামান মোজুমদার উপস্থিত ছিলেন।",
+          "গ্রাহকেরা অংশগ্রহণকারী হাসপাতালগুলোতে চিকিৎসা সেবা নেওয়ার সময় বিশেষ সুবিধা ও ছাড় পাবেন।"
         ],
         "bullets_en": [
-          "The company said it has won support from nearly all of the plaintiffs in these cases.",
-          "Plaintiffs' attorneys said the deal was likely to be worth $5.8 billion, while J&J said its total payment will be in line with the approximately $5.5 billion previously announced.",
-          "Aviva Wein, J&J's vice president in charge of litigation, said that J&J will make its initial $3 billion settlement payment in the first quarter of 2027."
+          "Memorandums of understanding were signed between the National Pension Authority and the healthcare institutions.",
+          "Finance Division Secretary Dr Khairuzzaman Mozumder was present at the agreement signing ceremony.",
+          "Subscribers will receive special benefits and discounts when accessing medical services at the participating hospitals."
+        ],
+        "impact_bn": "এই উদ্যোগ গ্রাহকদের অবসরকালীন আর্থিক নিরাপত্তার পাশাপাশি স্বাস্থ্যসেবা প্রাপ্তি উন্নত করে সামাজিক সুরক্ষা ও সামগ্রিক কল্যাণ জোরদার করবে বলে আশা করা হচ্ছে।",
+        "impact_en": "The initiative is expected to complement subscribers' financial security during retirement by improving healthcare access, thereby strengthening social protection and overall welfare.",
+        "details_bn": "২৯ ডিসেম্বর বাংলাদেশ সচিবালয়ে অর্থ বিভাগের সম্মেলন কক্ষে জাতীয় পেনশন কর্তৃপক্ষের নির্বাহী চেয়ারম্যান ড. সুরতজ্জামান এবং সংশ্লিষ্ট প্রতিষ্ঠানগুলোর প্রতিনিধিদের মধ্যে এই সমঝোতা স্মারকগুলো স্বাক্ষরিত হয়। অংশগ্রহণকারী প্রতিষ্ঠানগুলো হলো ল্যাবএইড ক্যানসার হাসপাতাল, ল্যাবএইড গ্রুপ, ইউনিভার্সাল মেডিকেল কলেজ অ্যান্ড হাসপাতাল এবং জাপান বাংলাদেশ ফ্রেন্ডশিপ হাসপাতাল। অনুষ্ঠানে খায়েরুজ্জামান বলেন, এমন উদ্যোগ পেনশন স্কিমকে আরও জনবান্ধব ও কল্যাণমুখী করতে গুরুত্বপূর্ণ ভূমিকা পালন করবে।",
+        "details_en": "The MoUs were signed on 29 December at the Finance Division conference room in the Bangladesh Secretariat by National Pension Authority Executive Chairman Dr Suratuzzaman and representatives of the participating institutions, which include LabAid Cancer Hospital, LabAid Group, Universal Medical College and Hospital, and Japan Bangladesh Friendship Hospital. Speaking at the ceremony, Khairuzzaman said such initiatives would play an important role in making the pension scheme more people-friendly and welfare-oriented.",
+        "hook_bn": "পেনশন স্কিমের গ্রাহকদের চার হাসপাতালে ছাড়",
+        "kicker_bn": "বিশেষ ছাড়",
+        "beats_bn": [
+          "বিশেষ ছাড়",
+          "চার হাসপাতাল",
+          "পেনশন গ্রাহক"
+        ],
+        "share_value": true,
+        "question_bn": "সর্বজনীন পেনশন স্কিমের এই স্বাস্থ্যসেবা সুবিধা নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-29T23:02:32.415833+00:00"
+      }
+    },
+    {
+      "story_id": "862a7596-bdef-51ec-b2a6-8c3e56aec362",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#SouthSudan",
+        "#MSF",
+        "#DoctorsWithoutBorders"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2017/02/0e47fd5490604d55ac1aa92c04f2c7ae_8.jpeg?resize=1200%2C630",
+      "image_caption": null,
+      "published_at": "2026-12-29T20:01:23+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.101,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+          "title": "MSF suspends South Sudan clinics after staff attacks",
+          "snippet": "MSF suspends South Sudan clinics after staff attacks"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দক্ষিণ সুদানে চিকিৎসাকেন্দ্রে হামলার পর কার্যক্রম স্থগিত করেছে ডক্টরস উইদাউট বর্ডারস।",
+        "title_en": "Doctors Without Borders suspends South Sudan operations following staff attacks.",
+        "summary_bn": "কর্মীদের ওপর বন্দুকধারীদের হামলার পর দক্ষিণ সুদানের দুটি ক্লিনিকে কার্যক্রম অন্তত ছয় সপ্তাহের জন্য স্থগিত করেছে ডক্টরস উইদাউট বর্ডারস।",
+        "summary_en": "Doctors Without Borders has halted operations at two of its clinics in South Sudan for at least six weeks after staff attacks.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-29T20:01:23+00:00",
+        "lead_bn": "কর্মীদের ওপর বন্দুকধারীদের হামলার পর দক্ষিণ সুদানের দুটি ক্লিনিকে কার্যক্রম অন্তত ছয় সপ্তাহের জন্য স্থগিত করেছে ডক্টরস উইদাউট বর্ডারস।",
+        "lead_en": "Doctors Without Borders has halted operations at two of its clinics in South Sudan for at least six weeks after staff attacks.",
+        "bullets_bn": [
+          "এমএসএফের কর্মীরা গত ২৮ নভেম্বর এবং ১৮ ডিসেম্বর বন্দুকধারীর মুখে জিম্মি ও হয়রানির শিকার হন।",
+          "দক্ষিণ সুদানের বমা ও মারুওয়া এলাকায় এই ঘটনা ঘটে বলে জানিয়েছে আন্তর্জাতিক সহায়তা গোষ্ঠীটি।",
+          "কর্তৃপক্ষের কাছ থেকে বিশ্বাসযোগ্য ও টেকসই নিরাপত্তা নিশ্চয়তা না পাওয়া পর্যন্ত এই স্থগিতাদেশ বহাল থাকবে।"
+        ],
+        "bullets_en": [
+          "MSF staff members were held at gunpoint and harassed on November 28 and December 18.",
+          "The incidents occurred in Boma and nearby Maruwa in southeastern South Sudan, the aid group said.",
+          "The suspension will remain pending credible and sustained security guarantees from the authorities."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "জনসন অ্যান্ড জনসন দীর্ঘদিন ধরে দাবি করে আসছে যে তাদের ট্যালক পণ্যগুলো নিরাপদ এবং এতে অ্যাসবেস্টস ছিল না, এবং তারা পণ্যগুলো ক্যানসার সৃষ্টি করার অভিযোগ অস্বীকার করেছে। এই সমঝোতার ফলে কোম্পানিটি এই বিষয়টি পেছনে ফেলে জীবন রক্ষাকারী ওষুধ ও চিকিৎসা সরঞ্জাম তৈরির মিশনে মনোযোগ ধরে রাখতে পারবে বলে জানিয়েছে। বাদীপক্ষের আইনজীবীরা একে কয়েক হাজার নারী ও তাদের পরিবারের জন্য একটি ঐতিহাসিক জয় বলে অভিহিত করেছেন।",
-        "details_en": "J&J has long denied that its talc products caused cancer, saying that talc is safe and the products did not contain asbestos. The resolution allows the company to put this matter behind it and remain focused on its mission to develop medicines and devices that saves lives. Plaintiffs' attorneys described the deal as a momentous victory for tens of thousands of women and their families.",
-        "hook_bn": "'স্মরণীয় জয়'",
-        "kicker_bn": "নিষ্পত্তি",
+        "details_bn": "দক্ষিণ সুদানে সরকারি বাহিনী ও বিরোধী যোদ্ধাদের মধ্যে সংঘর্ষের কারণে এনজিও এবং জাতিসংঘেক সহায়তা কার্যক্রম ব্যাহত হয়েছে। সংঘাতের ফলে চিকিৎসাসেবা প্রায় ভেঙে পড়েছে এবং দেশটি এমএসএফের মতো আন্তর্জাতিক সহায়তার ওপর নির্ভরশীল।",
+        "details_en": "Months of clashes between government forces and opposition fighters have severely disrupted NGO and United Nations aid operations, leading to looted supplies and suspended food deliveries. Medical care in South Sudan has been in a severe crisis due to the fighting.",
+        "hook_bn": "দক্ষিণ সুদানে চিকিৎসাকেন্দ্রে হামলা, এমএসএফের কার্যক্রম স্থগিত",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "৫৫০ কোটি ডলার",
-          "ট্যালক সমঝোতা",
-          "জনসন অ্যান্ড জনসন"
+          "কার্যক্রম স্থগিত",
+          "দক্ষিণ সুদান",
+          "ছয় সপ্তাহ"
         ],
         "share_value": false,
         "question_bn": null
@@ -288,83 +369,10 @@
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-29T22:02:36.122976+00:00"
-      }
-    },
-    {
-      "story_id": "8c5f23f6-40ae-58a2-9a01-e4461c0123f6",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#SardarMdSakhawatHusain",
-        "#VitaminACampaign",
-        "#MinistryOfHealth"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/29/vitamin_a_campaigne.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-29T09:00:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 1.6958,
-      "sources": [
-        {
-          "name": "The Business Standard Health",
-          "url": "https://www.tbsnews.net/bangladesh/health/government-overcoming-obstacles-conduct-nationwide-vitamin-campaign-health",
-          "title": "Government overcoming obstacles to conduct nationwide vitamin A campaign: Health minister",
-          "snippet": "Government overcoming obstacles to conduct nationwide vitamin A campaign: Health minister"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "স্বাস্থ্যমন্ত্রী বলেছেন, সরকার বাধা সত্ত্বেও ভিটামিন এ ক্যাম্পেইন পরিচালনা করছে।",
-        "title_en": "Health minister says government is conducting vitamin A campaign despite obstacles.",
-        "summary_bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রী সরদার মো. সাখাওয়াত হোসেন বলেছেন, সব বাধা সত্ত্বেও সরকার দেশব্যাপী জাতীয় ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড পরিচালনা করছে।",
-        "summary_en": "Health and Family Welfare Minister Sardar Md Sakhawat Husain said the government is conducting the second round of the national vitamin A plus campaign nationwide despite obstacles.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-29T09:00:00+00:00",
-        "lead_bn": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রী সরদার মো. সাখাওয়াত হোসেন বলেছেন, সব বাধা সত্ত্বেও সরকার দেশব্যাপী জাতীয় ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড পরিচালনা করছে।",
-        "lead_en": "Health and Family Welfare Minister Sardar Md Sakhawat Husain said the government is conducting the second round of the national vitamin A plus campaign nationwide despite obstacles.",
-        "bullets_bn": [
-          "মন্ত্রী ঢাকার শহীদ আবু সাঈদ ইন্টারন্যাশনাল কনভেনশন সেন্টারে ক্যাম্পেইনের উদ্বোধন অনুষ্ঠানে বক্তব্য দেন।",
-          "প্রথম রাউন্ডে লক্ষ্যমাত্রার ৯৯ শতাংশের বেশি শিশুকে ভিটামিন এ ক্যাপসুল খাওয়ানো হয়েছে বলে তিনি জানান।",
-          "প্রধানমন্ত্রী তারেক রহমানের নেতৃত্বে বর্তমান সরকার এই কর্মসূচির ধারাবাহিকতা নিশ্চিত করবে বলে তিনি উল্লেখ করেন।"
-        ],
-        "bullets_en": [
-          "The minister spoke at the inauguration of the campaign at Shaheed Abu Sayeed International Convention Centre in Dhaka.",
-          "He said more than 99% of targeted children received vitamin A capsules during the first round.",
-          "He stated the current government under Prime Minister Tarique Rahman would ensure the continuity of the programme."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "স্বাস্থ্যমন্ত্রী জানান, আগের সরকার প্রতি ছয় মাস পর পর পরিচালিত এই কর্মসূচি ব্যাহত করেছিল। বর্তমান সরকারের অধীনে ভিটামিন এ ক্যাপসুল কর্মসূচি চালু রাখা হচ্ছে এবং নির্ধারিত দিনে কোনো শিশু ক্যাপসুল না পেলে পরবর্তী চার দিনের মধ্যে তা নিশ্চিত করার ব্যবস্থা নেওয়া হবে। অনুষ্ঠানে স্বাস্থ্য প্রতিমন্ত্রী ডা. এম এ মহিত এবং প্রধানমন্ত্রীর স্বাস্থ্য বিষয়ক বিশেষ সহকারী ডা. এস এম জিয়াউদ্দিন হায়দার বিশেষ অতিথি হিসেবে উপস্থিত ছিলেন।",
-        "details_en": "The health minister said the previous government had disrupted the programme, which is supposed to be conducted every six months. The current government under Prime Minister Tarique Rahman would ensure its continuity, with arrangements to administer capsules within four days to any child who misses the scheduled day. State Minister for Health Dr MA Muhit and PM's special assistant on health affairs Dr SM Ziauddin Haider attended as special guests.",
-        "hook_bn": "সব বাধা সত্ত্বেও ভিটামিন এ ক্যাম্পেইন চলছে",
-        "kicker_bn": "ভিটামিন এ ক্যাম্পেইন",
-        "beats_bn": [
-          "বাধা সত্ত্বেও",
-          "ভিটামিন এ ক্যাম্পেইন",
-          "চলছে কার্যক্রম"
-        ],
-        "share_value": true,
-        "question_bn": "আপনার এলাকার শিশু কি নির্ধারিত দিনে ভিটামিন এ ক্যাপসুল পেয়েছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-29T22:02:36.122976+00:00"
+        "checked_at": "2026-12-29T23:02:32.415833+00:00"
       }
     }
   ]
