@@ -24,6 +24,7 @@ import json
 import unicodedata
 import math
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -45,7 +46,13 @@ GRAPH = "https://graph.facebook.com/v23.0"
 SITE_URL = "https://sondesh.web.app"
 LOOKBACK_HOURS = 6
 MIN_IMPORTANCE = 6.5          # Reels
-MIN_APPEAL = 7.0              # Reels: only stories people stop for
+MIN_APPEAL = 8.0              # Reels: only stories people stop for; a weak slot stays empty
+# Useful to know, but nobody stops scrolling for them: a deadline moved, the day's rate.
+ROUTINE_NOTICES = (
+    r"(রিটার্ন|আবেদন|জমা|নিবন্ধন|দাখিল|হালনাগাদ|ফরম).*(সময়|মেয়াদ|তারিখ).*(বাড়|বৃদ্ধি|বর্ধিত|নির্ধারণ)",
+    r"(সময়|মেয়াদ).*(বাড়|বৃদ্ধি|বর্ধিত).*(রিটার্ন|আবেদন|জমা|নিবন্ধন|দাখিল|হালনাগাদ|ফরম)",
+    r"(ডলার|মুদ্রা|স্বর্ণ|সোনা|রুপা|সূচক|শেয়ারবাজার|ডিএসই).*(দর|দাম|বিনিময় হার|লেনদেন|সূচক|বেড়েছে|কমেছে|বাড়ল|কমল)",
+)
 MIN_PHOTO_IMPORTANCE = 7.0    # photo cards: important, text-led stories
 VOICE = "bn-BD-NabanitaNeural"
 GAP_SECONDS = 0.45
@@ -151,6 +158,21 @@ def recent_posts(db, n: int = 3, platform: Optional[str] = None) -> List[dict]:
     return posts[:n]
 
 
+def is_routine_notice(story: dict) -> bool:
+    title = reel_opening._plain((story.get("daily_buzz") or {}).get("title_bn") or "")
+    return any(re.search(reel_opening._plain(p), title) for p in ROUTINE_NOTICES)
+
+
+def photo_ready(db, story: dict) -> bool:
+    """Whether an automatic Reel of this story has a photo that is certain to be its own. Takes
+    newspapers that report another event out of `story` first (reel_photos.confirm)."""
+    from pipeline.social import reel_photos
+    script = reel_photos.confirm(db, story)
+    if not photo_usable(reel_image(story)):
+        return False
+    return not reel_opening.is_about_a_death(story) or bool(reel_photos.collect(story, script["same_event"]))
+
+
 def photo_score(story: dict) -> float:
     """Photo cards suit important, text-led stories; a real photo still helps."""
     return float(story.get("importance_score") or 0) + (0.5 if reel_image(story) else 0.0)
@@ -204,6 +226,8 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
             continue
         if fmt == "reel" and s.get("social_appeal") is not None and float(s["social_appeal"]) < MIN_APPEAL:
             continue
+        if fmt == "reel" and is_routine_notice(s):
+            continue
         s["story_id"] = sid
         candidates.append(s)
     if not candidates:
@@ -247,7 +271,7 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
         # automatic Reel needs a publisher photo that actually loads. If none of the
         # candidates has one, the slot is skipped and a better story is picked next time.
         if not ask_photos:
-            return next((s for s in pool if photo_usable(reel_image(s))), None)
+            return next((s for s in pool if photo_ready(db, s)), None)
         # Ask the editor on Telegram for more photos before an automatic Reel goes out,
         # even when the story has a publisher photo: a different photo behind each key
         # point holds viewers longer. The story is held (reel_slot.py) and the Telegram job
@@ -266,7 +290,7 @@ def pick_story(db, story_id: Optional[str] = None, fmt: str = "reel", ask_photos
         for s in pool:
             if tgc.clip_in_progress(db, s["story_id"]):
                 continue                       # the editor's own Reel for it is on its way
-            if not photo_usable(reel_image(s)):
+            if not photo_ready(db, s):
                 if not asked_without_photo and not tgc.photo_asked_at(db, s["story_id"]):
                     asked_without_photo = ask(s)
                 continue
@@ -1002,7 +1026,8 @@ def main():
         return
     print(f"Story: {story['daily_buzz']['title_bn']} (importance {story.get('importance_score')}, appeal {story.get('social_appeal')}, reel score {reel_score(story):.2f})")
 
-    from pipeline.social import reel_slot
+    from pipeline.social import reel_photos, reel_slot
+    reel_photos.confirm(db, story)             # also keeps other events out of the credits and the comment
     held = args.held and not args.dry_run
     if held:
         problem = held_problem(db, story)
@@ -1053,8 +1078,16 @@ def main():
         print(f"Practice Reel {args.out} ({seconds:.1f}s): {record}. Nothing was posted.")
         return
 
-    with tempfile.TemporaryDirectory() as workdir:
-        duration, record = render_automatic(db, story, args.base_url, workdir, args.out, voiced=not args.no_voice)
+    try:
+        with tempfile.TemporaryDirectory() as workdir:
+            duration, record = render_automatic(db, story, args.base_url, workdir, args.out, voiced=not args.no_voice)
+    except reel_photos.NoPhoto as err:
+        print(f"No Reel this slot: {err}.")
+        if held:
+            reel_slot.finish(db, story["story_id"], "failed", str(err))
+            from pipeline.social.telegram_clips import notify_editor
+            notify_editor(f"⚠️ রিল পোস্ট হয়নি, এই খবরের নিশ্চিত কোনো ছবি নেই: {story['daily_buzz']['title_bn']}")
+        return
     print(f"Rendered {args.out} ({os.path.getsize(args.out) // 1024} KB)")
 
     caption = build_caption(story)
@@ -1417,15 +1450,22 @@ def scene_design(clip: dict) -> bool:
 
 def render_automatic(db, story: dict, base_url: str, workdir: str, out_path: str, voiced: bool) -> tuple:
     """The Reel of an automatic slot: the scene design, or the earlier one if that fails or
-    REEL_DESIGN=classic. Returns (seconds, what to record about this Reel)."""
+    REEL_DESIGN=classic. Returns (seconds, what to record about this Reel). Raises NoPhoto
+    rather than show a picture that may belong to another story."""
+    from pipeline.social import reel_photos
+    reel_photos.confirm(db, story)
     if os.getenv("REEL_DESIGN", "scenes") != "classic":
         try:
             from pipeline.social import scene_reel
             scenes = os.path.join(workdir, "scenes")
             os.makedirs(scenes)
-            return scene_reel.render(db, story, base_url, scenes, out_path, use_voice=voiced)
+            return scene_reel.render(db, story, base_url, scenes, out_path, use_voice=voiced, need_photo=True)
+        except reel_photos.NoPhoto:
+            raise
         except Exception as err:  # noqa: BLE001 - the slot still gets its Reel
             print(f"New design failed, using the earlier one: {err}")
+    if not reel_image(story) or reel_opening.is_about_a_death(story):      # this design does not check faces
+        raise reel_photos.NoPhoto("the earlier design has no photo that is certain to be right")
     opening = reel_opening.prepare(db, story, voiced=voiced, photo_url=reel_image(story))
     voice, segments, duration = build_voiceover(story, workdir, use_voice=voiced, opening=opening["plan"])
     print(f"Soundtrack: {duration:.1f}s, {len(segments)} segments")

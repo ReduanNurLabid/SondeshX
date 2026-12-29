@@ -64,6 +64,14 @@ def is_tragedy(story: dict) -> bool:
     return _mentions(story_text(story), TRAGEDY_WORDS + DEATH_WORDS)
 
 
+def is_about_a_death(story: dict) -> bool:
+    """The headline or the hook reports a death: any face shown would look like the dead."""
+    from pipeline.social.post_reel import TRAGEDY_WORDS
+    b = story.get("daily_buzz") or {}
+    text = " ".join(b.get(k) or "" for k in ("title_bn", "hook_bn"))
+    return _mentions(text, TRAGEDY_WORDS + DEATH_WORDS)
+
+
 def is_sensitive(story: dict) -> bool:
     """Deaths, arrests and accusations: no automatic close-ups at all."""
     return is_tragedy(story) or _mentions(story_text(story), ACCUSATION_WORDS)

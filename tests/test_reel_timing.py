@@ -6,7 +6,7 @@ from unittest import mock
 
 import requests
 
-from pipeline.social import post_reel, reel_slot
+from pipeline.social import post_reel, reel_photos, reel_slot
 from pipeline.social import telegram_clips as tgc
 from tests.fakes import FakeDB, fake_change
 
@@ -303,6 +303,29 @@ class Slots(Base):
         self.slot()
         self.assertEqual(self.rec()["story_id"], "b")
         self.assertEqual(len(self.sent), 2)
+
+    def test_weak_and_routine_stories_leave_the_slot_empty(self):
+        self.story("a", title="আয়কর রিটার্ন জমার সময় ৩১ জানুয়ারি পর্যন্ত বাড়াল এনবিআর")
+        self.story("b", title="ডলারের দাম সামান্য বেড়েছে")
+        self.story("c")
+        self.db.data["daily_buzz"]["c"]["social_appeal"] = 7
+        self.slot()
+        self.assertEqual((self.rec(), self.sent, self.uploads), ({}, [], []))
+
+    def test_everyday_news_is_not_a_routine_notice(self):
+        for title in ("কালনা সেতু এলাকায় সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭", "জ্বালানি তেলের দাম লিটারে ১০ টাকা বাড়ল",
+                      "পেঁয়াজের দাম দ্বিগুণ", "শুল্ক ফাঁকির ৫০ কেজি সোনা জব্দ", "এইচএসসির ফল প্রকাশ"):
+            self.assertFalse(post_reel.is_routine_notice({"daily_buzz": {"title_bn": title}}), title)
+
+    def test_no_certain_photo_when_it_is_time_to_post(self):
+        self.story()
+        self.slot()
+        self.make_due()
+        self.assertTrue(tgc.start_due_reel(self.db))
+        with mock.patch("pipeline.social.scene_reel.render", side_effect=reel_photos.NoPhoto("none")):
+            self.run_job()
+        self.assertEqual((self.uploads, self.rec()["status"]), ([], "failed"))
+        self.assertIn("নিশ্চিত কোনো ছবি নেই", self.sent[-1]["text"])
 
     def test_no_photo_story_never_posts_alone_and_is_asked_once(self):
         self.story(image=None)

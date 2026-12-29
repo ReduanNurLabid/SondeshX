@@ -54,9 +54,10 @@ def parse_reply(text: str) -> Any:
         return json.loads(re.sub(r'(":\s*)P(\d+)(?=\s*[,}\]])', r"\1\2", text))
 
 
-def generate_json(prompt: str, api_key: Optional[str] = None, temperature: Optional[float] = None) -> Any:
+def generate_json(prompt: str, api_key: Optional[str] = None, temperature: Optional[float] = None,
+                  jpeg: Optional[bytes] = None) -> Any:
     """
-    Sends the prompt to Gemini and returns the parsed JSON reply.
+    Sends the prompt, with one picture if given, to Gemini and returns the parsed JSON reply.
     Raises RuntimeError when no key is configured or every key and model fails.
     """
     keys = gemini_api_keys(api_key)
@@ -66,6 +67,7 @@ def generate_json(prompt: str, api_key: Optional[str] = None, temperature: Optio
     from google import genai
     from google.genai import types
 
+    contents = [prompt, types.Part.from_bytes(data=jpeg, mime_type="image/jpeg")] if jpeg else prompt
     config_kwargs = {"response_mime_type": "application/json"}
     if temperature is not None:
         config_kwargs["temperature"] = temperature
@@ -83,7 +85,7 @@ def generate_json(prompt: str, api_key: Optional[str] = None, temperature: Optio
                 try:
                     resp = client.models.generate_content(
                         model=model_name,
-                        contents=prompt,
+                        contents=contents,
                         config=types.GenerateContentConfig(**config_kwargs),
                     )
                     if resp and resp.text:

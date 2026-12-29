@@ -263,7 +263,7 @@ def find_events(db, candidates: List[RawArticle], published: List[dict]) -> list
     """(request, event) for every open request found in the news. Requests not found, or
     already on the site, are answered here."""
     from pipeline.collectors.rss_fetcher import fetch_rss_candidates
-    from pipeline.processing import news_desk
+    from pipeline.processing import deduplicator, news_desk
     from pipeline.processing.llm import generate_json
     reqs = queued(db)[:PER_RUN]
     if not reqs:
@@ -285,8 +285,8 @@ def find_events(db, candidates: List[RawArticle], published: List[dict]) -> list
 
     shortlist: List[RawArticle] = [*linked.values(), *extra]
     for r in reqs:
-        words = news_desk._stems(URL.sub(" ", r["text"]))
-        scored = sorted(((len(words & news_desk._stems(f"{a.title} {a.summary_raw or ''}")), i, a)
+        words = deduplicator._stems(URL.sub(" ", r["text"]))
+        scored = sorted(((len(words & deduplicator._stems(f"{a.title} {a.summary_raw or ''}")), i, a)
                          for i, a in enumerate(pool.values())), key=lambda x: (-x[0], x[1]))
         shortlist += [a for n, _, a in scored[:15] if n >= 2 and all(a.url != s.url for s in shortlist)]
     published = published[:80]
@@ -308,7 +308,7 @@ def find_events(db, candidates: List[RawArticle], published: List[dict]) -> list
             members += [shortlist[i - 1] for i in news_desk._as_int_list(answer.get("articles") or [])
                         if 1 <= i <= len(shortlist)]
         else:
-            members += [a for a in shortlist if news_desk._similar_headlines(a.title, r["text"][:200])]
+            members += [a for a in shortlist if deduplicator.similar_headlines(a.title, r["text"][:200])]
         members = list({a.url: a for a in members}.values())
         old = news_desk._as_int_list(answer.get("published"))
         known = published[old[0] - 1] if old and 1 <= old[0] <= len(published) else None

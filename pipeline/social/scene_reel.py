@@ -175,17 +175,20 @@ async def _draw(request: dict, base_url: str, folder: str, frames: int):
 
 def render(db, story: dict, base_url: str, workdir: str, out_path: str,
            team: Optional[List[bytes]] = None, team_credit: str = "", studio: Optional[dict] = None,
-           use_voice: bool = True) -> tuple:
+           use_voice: bool = True, need_photo: bool = False) -> tuple:
     """Returns (seconds, what to record about this Reel). studio: a Studio request, whose
-    scenes and photos are used exactly as the editor left them."""
+    scenes and photos are used exactly as the editor left them. need_photo: raise NoPhoto
+    instead of making a Reel without one."""
     lang = reel_language.of(story)
     if studio:
         written = reel_script.from_studio(studio.get("scenes"))
         photos = reel_photos.from_studio(story, studio.get("reel_photos"), studio.get("photos") or [], studio.get("credit") or "")
     else:
-        script = reel_script.write(db, story)
+        script = reel_photos.confirm(db, story)
         written = script["scenes"]
         photos = reel_photos.collect(story, script["same_event"], team, team_credit)
+    if need_photo and not photos:
+        raise reel_photos.NoPhoto("no photo is certain to belong to this story")
     lines, voice = voice_lines([s["say"] for s in written], workdir, lang,
                                studio.get("voice", True) if studio else use_voice)
     scenes, voices, total = timeline(written, lines, len(photos))
