@@ -21,7 +21,8 @@ import requests
 
 from pipeline.config import DEFAULT_HEADERS, FEEDS, INTEREST_CATEGORIES, source_trust
 from pipeline.models import RawArticle
-from pipeline.processing.news_desk import _as_int_list, _known_story, _stems, outlet_key
+from pipeline.processing.deduplicator import _stems
+from pipeline.processing.news_desk import _as_int_list, _known_story, outlet_key
 
 WINDOW_MIN = 90             # reports of one event this close together
 MIN_OUTLETS = 3

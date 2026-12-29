@@ -1,4 +1,5 @@
 """Scene Reels: scripts stay inside the story, words and cuts follow the voice."""
+import copy
 import os
 import tempfile
 import unittest
@@ -147,6 +148,69 @@ class Photos(unittest.TestCase):
         self.assertEqual(self.collect([0], [own, own]), ["ছবি: রিমি", "ছবি: প্রথম আলো"])
 
 
+class OtherEvents(unittest.TestCase):
+    """The tax Reel of 29 Dec 2026 opened on cricket players: the first source was another story."""
+    def confirm(self, same_event, pages=None, sources=3, ai=True):
+        story = {"story_id": "tax", "image_url": "https://cricket.jpg", "daily_buzz": {
+                     "title_bn": "রিটার্ন জমার সময় বাড়ল", "title_en": "NBR extends deadline for income tax return submission", "bullets_bn": ["এক", "দুই"]},
+                 "sources": [{"name": "Sports", "title": "Smith leads Australia fightback with series on the line", "url": "https://s"},
+                             {"name": "FE", "title": "NBR extends deadline for income tax return submission again", "url": "https://fe"},
+                             {"name": "Channel i", "title": "রিটার্নের নতুন সময়সীমা", "url": "https://ci"}][:sources]}
+        db = FakeDB()
+        replies = [{"scenes": GOOD}, {"wrong_scenes": [], "same_event": same_event}] if ai else RuntimeError("quota")
+        with mock.patch("pipeline.processing.llm.generate_json", side_effect=replies) as asked, mock.patch("builtins.print"), \
+                mock.patch.object(reel_photos, "main_photo", side_effect=(pages or {}).get):
+            script = reel_photos.confirm(db, story)
+            self.assertIs(reel_photos.confirm(db, story), script)          # asked once
+        self.assertLessEqual(asked.call_count, 2)
+        return story, script
+
+    def test_first_source_of_another_event_loses_its_photo_and_its_credit(self):
+        story, script = self.confirm([2, 3], {"https://ci": "https://ci.jpg"})
+        self.assertEqual((story["image_url"], [s["name"] for s in story["sources"]]), ("https://ci.jpg", ["Channel i", "FE"]))
+        self.assertEqual(script["same_event"], [0, 1])
+
+    def test_right_first_source_keeps_its_photo(self):
+        story, _ = self.confirm([1, 2])
+        self.assertEqual((story["image_url"], len(story["sources"])), ("https://cricket.jpg", 2))
+
+    def test_nothing_matches_means_no_photo(self):
+        story, _ = self.confirm([])
+        self.assertEqual((story["image_url"], story["sources"]), (None, []))
+
+    def test_without_ai_only_close_headlines_count(self):
+        story, _ = self.confirm([], {"https://fe": "https://fe.jpg"}, ai=False)
+        self.assertEqual((story["image_url"], [s["name"] for s in story["sources"]]), ("https://fe.jpg", ["FE"]))
+        self.assertEqual(self.confirm([], sources=1, ai=False)[0]["image_url"], "https://cricket.jpg")
+
+
+class Faces(unittest.TestCase):
+    """The same day's Reel showed a minister's face while the voice said that a politician had died."""
+    def shown(self, answer, title="নেতা মারা গেছেন", faces=((0, 0, 200, 200),), team=None):
+        img = np.random.default_rng(1).integers(0, 255, (675, 1200, 3)).astype(np.uint8)
+        story = {"image_url": "https://main", "daily_buzz": {"title_bn": title}, "sources": [{"name": "A", "title": "শোক", "url": "https://a"}]}
+        with mock.patch("pipeline.social.reel_opening.best_photo", return_value=img), mock.patch("builtins.print"), \
+                mock.patch.object(reel_photos, "photo_words", return_value=""), \
+                mock.patch("pipeline.social.shot_finder.find_faces", return_value=list(faces)), \
+                mock.patch("pipeline.processing.llm.generate_json", side_effect=[answer]) as self.ai:
+            return len(reel_photos.collect(story, [0], team))
+
+    def test_only_the_person_who_died(self):
+        yes = {"people": 1, "headline_about": "death", "fits": True}
+        self.assertEqual(self.shown(yes), 1)
+        for change in ({"people": 2}, {"headline_about": "reaction"}, {"fits": False}, {"fits": "true"}):
+            self.assertEqual(self.shown({**yes, **change}), 0)
+        for answer in (RuntimeError("quota"), None, []):
+            self.assertEqual(self.shown(answer), 0)
+
+    def test_other_photos_and_the_teams_own_are_not_asked_about(self):
+        self.assertEqual(self.shown(None, title="সেতু বন্ধ"), 1)
+        self.assertEqual(self.shown(None, faces=()), 1)
+        self.assertEqual(self.shown(None, faces=((0, 0, 20, 20),)), 1)     # a crowd far away
+        own = cv2.imencode(".jpg", np.zeros((400, 700, 3), np.uint8))[1].tobytes()
+        self.assertEqual(self.shown(None, team=[own]), 1)
+
+
 class Preview(unittest.TestCase):
     def test_which_reels_get_the_scene_design(self):
         with mock.patch.dict(os.environ, {"REEL_DESIGN": "scenes"}):
@@ -160,15 +224,17 @@ class Preview(unittest.TestCase):
 
 
 class Automatic(unittest.TestCase):
-    def reel(self, design="scenes", fails=False, voiced=True):
+    def reel(self, design="scenes", fails=False, voiced=True, story=None):
         with tempfile.TemporaryDirectory() as work, mock.patch.dict(os.environ, {"REEL_DESIGN": design}), \
-                mock.patch.object(scene_reel, "render", side_effect=RuntimeError("no frames") if fails else None,
+                mock.patch("pipeline.processing.llm.generate_json", side_effect=[{"scenes": GOOD}, {"wrong_scenes": [], "same_event": [1]}]), \
+                mock.patch.object(scene_reel, "render", side_effect=RuntimeError("no frames") if fails is True else fails or None,
                                   return_value=(36.0, {"design": "scenes"})) as scenes, \
                 mock.patch.object(post_reel.reel_opening, "prepare",
                                   return_value={"photo": None, "plan": None, "record": {"opening": "classic"}}), \
                 mock.patch.object(post_reel, "build_voiceover", return_value=("a", [], 26.0)) as earlier, \
                 mock.patch.object(post_reel, "render_video"), mock.patch.object(post_reel, "mux"), mock.patch("builtins.print"):
-            return post_reel.render_automatic(FakeDB(), STORY, "url", work, "out", voiced), scenes, earlier
+            story = {**copy.deepcopy(STORY), "image_url": "https://main", **(story or {})}
+            return post_reel.render_automatic(FakeDB(), story, "url", work, "out", voiced), scenes, earlier
 
     def test_slots_use_the_scene_design_with_their_voice_setting(self):
         for voiced in (True, False):
@@ -182,6 +248,12 @@ class Automatic(unittest.TestCase):
         result, scenes, _ = self.reel(design="classic")
         self.assertEqual(result[0], 26.0)
         scenes.assert_not_called()
+
+    def test_no_reel_rather_than_a_doubtful_photo(self):
+        with self.assertRaises(reel_photos.NoPhoto):
+            self.reel(fails=reel_photos.NoPhoto("x"))
+        with self.assertRaises(reel_photos.NoPhoto):          # the earlier design does not check faces
+            self.reel(fails=True, story={"daily_buzz": {"title_bn": "নেতা মারা গেছেন"}})
 
 
 class Caption(unittest.TestCase):

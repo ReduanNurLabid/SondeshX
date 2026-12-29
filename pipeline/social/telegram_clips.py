@@ -129,6 +129,19 @@ def tell_about_clip(db, clip: dict, text: str):
     notify_editor(f"{team.name_of(db, clip['chat_id'])} এর রিল: {title}\n{text}")
 
 
+def offer_again(db, clip: dict, text: str):
+    """A Reel that was refused before it went out: the approval buttons again, for whoever may use them."""
+    chat, owner = clip["chat_id"], team.owner_id()
+    text = f"⚠️ {clip_title(db, clip)}\n{text}"
+    may = not owner or team.can_publish(team.role(db, chat))
+    if may:
+        tell(chat, f"{text}\n\nসমস্যা মিটলে আবার চাপুন:", approval_buttons(clip["clip_id"]))
+    else:
+        tell(chat, text)
+    if owner and str(owner) != str(chat):
+        tell(owner, f"{text}\n\nসমস্যা মিটলে আবার চাপুন:", approval_buttons(clip["clip_id"]))
+
+
 def deliver_preview(db, clip: dict, path: str, caption: str) -> str:
     """Sends the preview to whoever may approve it; returns Telegram's id of the video.
     A helper sees their Reel too, but the buttons go to the owner."""

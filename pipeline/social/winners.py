@@ -76,7 +76,8 @@ def newest_stories(db) -> List[dict]:
 def related(newest: List[dict], win: dict, taken: set) -> List[dict]:
     """Newer, fact-checked stories on the winner's event that were not judged before."""
     from pipeline.processing.llm import generate_json
-    from pipeline.processing.news_desk import _as_int_list, _stems
+    from pipeline.processing.deduplicator import _stems
+    from pipeline.processing.news_desk import _as_int_list
     words, judged = _stems(win["headline"]), set(win.get("judged") or [])
     found = []
     for s in newest:

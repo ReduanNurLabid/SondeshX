@@ -193,7 +193,8 @@ class Winners(test_team.Team):
             winners.run(self.db)
         self.assertEqual(self.buttons(self.said(CHAT)[0]), ["m:next"])
         self.assertEqual(winners.follow_ups(self.db), {"next"})
-        self.assertEqual(post_reel.pick_story(self.db)["story_id"], "next")
+        with mock.patch("pipeline.social.reel_photos.collect", return_value=[{"src": "x"}]):      # its photo may be shown
+            self.assertEqual(post_reel.pick_story(self.db)["story_id"], "next")
         self.reel("next", 100, 10)
         self.reel_posted(50, "again", story_id="next")
         self.assertEqual(winners.follow_ups(self.db), set())           # two went out today

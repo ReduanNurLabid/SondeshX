@@ -268,6 +268,15 @@ def from_studio(raws) -> List[dict]:
     return scenes
 
 
+def _alike(story: dict, titles: List[str]) -> List[int]:
+    """Without the AI check: the sources whose headline closely matches the story's own. The
+    only source of a story is the one it was written from."""
+    from pipeline.processing.deduplicator import similar_headlines
+    b = story.get("daily_buzz") or {}
+    own = [b.get("title_bn") or "", b.get("title_en") or ""]
+    return [n for n, t in enumerate(titles) if len(titles) == 1 or any(similar_headlines(t, o) for o in own)]
+
+
 def write(db, story: dict) -> dict:
     """{"scenes": [...], "same_event": [source numbers from 0], "written": bool}. Never raises."""
     source = story_text(story)
@@ -295,7 +304,8 @@ def write(db, story: dict) -> dict:
                 print(f"Script check removed scenes {wrong}")
             saved = {"key": key, "story_id": story["story_id"],
                      "scenes": [s for n, s in enumerate(scenes, 1) if n not in wrong],
-                     "same_event": [n - 1 for n in _as_int_list(check.get("same_event")) if 1 <= n <= len(titles)]}
+                     "same_event": [n - 1 for n in _as_int_list(check["same_event"]) if 1 <= n <= len(titles)]
+                     if isinstance(check.get("same_event"), list) else _alike(story, titles)}
             ref.set(saved)
         good = saved["scenes"]
         written = len(good) >= MIN_SCENES
@@ -305,4 +315,5 @@ def write(db, story: dict) -> dict:
                 "same_event": saved.get("same_event") or [], "written": written}
     except Exception as err:  # noqa: BLE001 - the checked key points always work
         print(f"Scene script unavailable, using the story's key points: {err}")
-        return {"scenes": [first, *body(points), *early, end_scene(story)], "same_event": [], "written": False}
+        return {"scenes": [first, *body(points), *early, end_scene(story)],
+                "same_event": _alike(story, titles), "written": False}

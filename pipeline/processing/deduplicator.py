@@ -15,6 +15,28 @@ class ClusteredEvent:
         self.rank_score: float = 1.0
         self.canonical_entities: Set[str] = set()
         self.region: str = getattr(primary_article, "region", "national") or "national"
+        self.match_confirmed = False  # sure enough of its published match to add sources to that story
+
+def headline_tokens(text: str) -> set:
+    return {w for w in re.findall(r"[\w\u0980-\u09FF]{3,}", (text or "").lower())}
+
+
+def _stems(text: str) -> set:
+    """Words cut to their first 4 characters, so Bengali inflections of one word
+    (ব্যবহার / ব্যবহারে, প্রণয়ন / প্রণয়নের) count as the same word."""
+    return {w[:4] for w in headline_tokens(text)}
+
+
+def similar_headlines(a: str, b: str) -> bool:
+    """Same-event check on two headlines in one language. Needs at least 4 stems on
+    both sides; matches on Jaccard >= 0.6, or when one headline is mostly contained in
+    the other (>= 0.75 of the shorter, with at least 5 shared stems)."""
+    ta, tb = _stems(a), _stems(b)
+    if len(ta) < 4 or len(tb) < 4:
+        return False
+    shared = len(ta & tb)
+    return shared / len(ta | tb) >= 0.6 or (shared >= 5 and shared / min(len(ta), len(tb)) >= 0.75)
+
 
 def extract_canonical_entities(text: str) -> Set[str]:
     """Extracts normalized entity slugs across English and Bengali text."""
@@ -194,6 +216,10 @@ def cluster_and_tag_articles(articles: List[RawArticle]) -> List[ClusteredEvent]
             
     # Calculate Base Importance and Time-Decayed Rank Score for each cluster
     for cluster in clusters:
+        # The rules above match topics; only reports whose headline agrees with the
+        # lead's count as the same event for writing, scoring and citing.
+        lead = cluster.articles[0]
+        cluster.articles = [lead] + [a for a in cluster.articles[1:] if similar_headlines(lead.title, a.title)]
         cluster_text = f"{cluster.primary_title} " + " ".join(a.title for a in cluster.articles)
         cluster.importance_score = compute_base_importance(
             cluster.primary_title,
