@@ -1,167 +1,85 @@
 {
-  "updated_at": "2026-12-30T07:01:01.525501",
-  "total_stories": 6,
+  "updated_at": "2026-12-30T08:00:59.362775",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "14d13663-2cd0-5395-ab0d-af1e8409e401",
-      "primary_category": "governance_law",
+      "story_id": "d44e00aa-4afd-560b-ae09-b251b88b813b",
+      "primary_category": "society_education",
       "interest_categories": [
+        "society_education",
         "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#KhaledaZia",
-        "#BNP",
-        "#TariqueRahman",
-        "#SalahuddinAhmed"
+        "#Bangladesh",
+        "#NationalAffairs"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187698/new-project-15.jpg",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/edu-20261230134046.jpg?cid=509137",
       "image_caption": null,
-      "published_at": "2026-12-30T07:01:35.037248+00:00",
+      "published_at": "2026-12-30T07:40:46+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.2525,
+      "importance_score": 6.0,
+      "rank_score": 3.5267,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/rizvi-says-khaleda-zia-embodied-the-qualities-of-a-good-politician",
-          "title": "Khaleda was a ‘good politician’: Rizvi",
-          "snippet": "Khaleda was a ‘good politician’: Rizvi"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/khaleda-zia-inspiration-us/",
-          "title": "বেগম খালেদা জিয়ার জীবন সংগ্রাম আমাদের প্রেরণা ও শক্তি: রিজভী",
-          "snippet": "বেগম খালেদা জিয়ার জীবন সংগ্রাম আমাদের প্রেরণা ও শক্তি: রিজভী"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/education/509137",
+          "title": "ভর্তি ও সেশন ফির নামে বাড়তি টাকা নিলে স্কুলের এমপিও বাতিল",
+          "snippet": "ভর্তি ও সেশন ফির নামে বাড়তি টাকা নিলে স্কুলের এমপিও বাতিল"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বিএনপি নেতারা খালেদা জিয়ার রাজনৈতিক অবদান স্মরণ করেছেন",
-        "title_en": "BNP leaders recalled Khaleda Zia’s political legacy",
-        "summary_bn": "বিএনপি নেতারা ঢাকায় এক স্মরণসভায় খালেদা জিয়ার রাজনৈতিক অবদান স্মরণ করেছেন এবং তার জীবনসংগ্রামকে প্রেরণা হিসেবে অভিহিত করেছেন।",
-        "summary_en": "BNP leaders recalled Khaleda Zia’s political legacy at a memorial meeting in Dhaka and described her struggle as an inspiration.",
+        "title_bn": "বেসরকারি স্কুল পুরোনো শিক্ষার্থীদের কাছ থেকে অতিরিক্ত ভর্তি ফি নিতে পারবে না",
+        "title_en": "Private schools cannot charge extra admission fees from old students",
+        "summary_bn": "শিক্ষা মন্ত্রণালয় জানিয়েছে, বেসরকারি শিক্ষাপ্রতিষ্ঠানে পুরোনো শিক্ষার্থীদের কাছ থেকে নতুন করে ভর্তি ফি বা অতিরিক্ত অর্থ নেওয়া যাবে না।",
+        "summary_en": "The education ministry stated that private educational institutions cannot collect new admission fees or extra money from old students.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
           "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-30T07:01:35.037248+00:00",
-        "lead_bn": "বিএনপি নেতারা ঢাকায় এক স্মরণসভায় খালেদা জিয়ার রাজনৈতিক অবদান স্মরণ করেছেন এবং তার জীবনসংগ্রামকে প্রেরণা হিসেবে অভিহিত করেছেন।",
-        "lead_en": "BNP leaders recalled Khaleda Zia’s political legacy at a memorial meeting in Dhaka and described her struggle as an inspiration.",
+        "published_at": "2026-12-30T07:40:46+00:00",
+        "lead_bn": "শিক্ষা মন্ত্রণালয় জানিয়েছে, বেসরকারি শিক্ষাপ্রতিষ্ঠানে পুরোনো শিক্ষার্থীদের কাছ থেকে নতুন করে ভর্তি ফি বা অতিরিক্ত অর্থ নেওয়া যাবে না।",
+        "lead_en": "The education ministry stated that private educational institutions cannot collect new admission fees or extra money from old students.",
         "bullets_bn": [
-          "প্রধানমন্ত্রী তারেক রহমান ঢাকার ফার্মগেটের কৃষিবিদ ইনস্টিটিউশন বাংলাদেশে অতিথিদের মধ্যে উপস্থিত ছিলেন।",
-          "সালাহউদ্দিন আহমেদ বলেছেন, গণতান্ত্রিক চর্চায় মানবতার পাশাপাশি সন্ত্রাসবাদীদের বিরুদ্ধে দৃঢ়তা বজায় রাখতে হবে।",
-          "রুহুল কবির রিজভী শেরেবাংলা নগরে জিয়া উদ্যানে খালেদা জিয়ার সমাধিতে শ্রদ্ধা নিবেদন ও ফাতেহা পাঠ করেন।"
+          "সেশন চার্জ, উন্নয়ন ফি বা অন্য কোনো নামে নির্ধারিত ফির অতিরিক্ত অর্থ নেওয়া যাবে না।",
+          "অতিরিক্ত অর্থ আদায়ের বিরুদ্ধে কঠোর ব্যবস্থা নিতে মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের পরিচালক এবং শিক্ষা বোর্ডের চেয়ারম্যানদের নির্দেশ দেওয়া হয়েছে।",
+          "নিয়ম অমান্য করলে সংশ্লিষ্ট শিক্ষাপ্রতিষ্ঠানের এমপিও, একাডেমিক স্বীকৃতি ও পাঠদানের অনুমতি বাতিলসহ শাস্তিমূলক ব্যবস্থা নেওয়া হবে।"
         ],
         "bullets_en": [
-          "Prime Minister Tarique Rahman sat among the guests at the Krishibid Institution Bangladesh in Farmgate.",
-          "Salahuddin Ahmed said democratic practices must combine humanity with firmness against terrorists.",
-          "Ruhul Kabir Rizvi paid tribute and offered Fateha at the grave of Khaleda Zia at Zia Udyan in Sher-e-Bangla Nagar."
+          "Extra money cannot be taken in the name of session charges, development fees, or any other specified fees.",
+          "The director of the Directorate of Secondary and Higher Education and the chairmen of education boards have been directed to take strict action against extra collection.",
+          "Violating the rules will result in punitive measures including cancellation of MPO, academic recognition, and teaching permission of the concerned institution."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঢাকার একটি স্মরণসভায় বিএনপি নেতারা সাবেক প্রধানমন্ত্রী খালেদা জিয়ার রাজনৈতিক অবদান ও গণতান্ত্রিক মূল্যবোধের প্রতি প্রতিশ্রুতির কথা স্মরণ করেন। এই অনুষ্ঠানে দলের শীর্ষস্থানীয় নেতারা অংশ নেন এবং দলের আদর্শ ও সংগ্রামের ওপর গুরুত্বারোপ করেন।",
-        "details_en": "BNP leaders recalled the political legacy and commitment to democratic values of former prime minister Khaleda Zia at a memorial meeting in Dhaka. Top party leaders attended the event and emphasized party ideals and struggles.",
-        "hook_bn": "সন্ত্রাসবাদীদের বিরুদ্ধে দৃঢ়তা বজায় রাখতে হবে",
-        "kicker_bn": null,
+        "details_bn": "শিক্ষা মন্ত্রণালয়ের মাধ্যমিক ও উচ্চ শিক্ষা বিভাগ এই নির্দেশনা জারি করেছে। মন্ত্রণালয় জানিয়েছে, টিউশন ফি নীতিমালা-২০২৪, বেসরকারি শিক্ষাপ্রতিষ্ঠানের আর্থিক স্বচ্ছতা ও জবাবদিহি সংক্রান্ত নীতিমালা-২০২৬ এবং শিক্ষার্থী ভর্তি নীতিমালা-২০২৭ জারি করা হয়েছে। তবে কিছু শিক্ষাপ্রতিষ্ঠান এসব নীতিমালা অমান্য করে অতিরিক্ত অর্থ আদায় করছে।",
+        "details_en": "The Secondary and Higher Education Division of the Ministry of Education issued this directive. The ministry stated that the Tuition Fee Policy-2024, the Policy on Financial Transparency and Accountability of Private Educational Institutions-2026, and the Student Admission Policy-2027 have been issued. However, some educational institutions are collecting extra money by disobeying these policies.",
+        "hook_bn": "অতিরিক্ত ভর্তি ফি নিলে স্কুলের এমপিও বাতিল",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "সন্ত্রাসবাদীদের বিরুদ্ধে",
-          "দৃঢ়তা বজায়",
-          "রাখতে হবে"
+          "অতিরিক্ত ফি",
+          "বেসরকারি স্কুল",
+          "এমপিও বাতিল"
         ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-30T07:03:07.616396+00:00"
-      }
-    },
-    {
-      "story_id": "65a81782-60e4-5edc-b596-33d6a0983d52",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#TariqueRahman",
-        "#NewDelhi",
-        "#RandhirJaiswal",
-        "#SheikhHasina"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_cf9a0759f593f8cb6542e592e2ceb9cb.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-30T07:01:35.037248+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5974,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/jaiswal-says-bangladesh-has-yet-to-formally-respond-to-indias-invitation-to-tarique",
-          "title": "Delhi says Dhaka yet to respond to India’s invitation to Tarique",
-          "snippet": "Delhi says Dhaka yet to respond to India’s invitation to Tarique"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "তারিকের সফর নিয়ে এখনো কোনো আনুষ্ঠানিক জবাব পায়নি ভারত",
-        "title_en": "India yet to receive formal response on Tarique visit",
-        "summary_bn": "ভারতের দেওয়া প্রধানমন্ত্রী তারিক রহমানের সফরের আমন্ত্রণে বাংলাদেশ এখনো কোনো আনুষ্ঠানিক জবাব বা প্রস্তাব দেয়নি বলে জানিয়েছেন দেশটির পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সওয়াল।",
-        "summary_en": "India has yet to receive a formal response or proposal from Bangladesh to its invitation for Prime Minister Tarique Rahman to visit New Delhi, Indian foreign ministry spokesperson Randhir Jaiswal has said.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-30T07:01:35.037248+00:00",
-        "lead_bn": "ভারতের দেওয়া প্রধানমন্ত্রী তারিক রহমানের সফরের আমন্ত্রণে বাংলাদেশ এখনো কোনো আনুষ্ঠানিক জবাব বা প্রস্তাব দেয়নি বলে জানিয়েছেন দেশটির পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সওয়াল।",
-        "lead_en": "India has yet to receive a formal response or proposal from Bangladesh to its invitation for Prime Minister Tarique Rahman to visit New Delhi, Indian foreign ministry spokesperson Randhir Jaiswal has said.",
-        "bullets_bn": [
-          "তারিকের ভারত সফর নিয়ে ভারতীয় পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সওয়াল জানান যে প্রস্তাবিত সফরটি আনুষ্ঠানিক কূটনৈতিক মাধ্যমে এগিয়ে যায়নি।",
-          "ফেব্রুয়ারির সংসদীয় নির্বাচনের পর বিএনপি সরকার গঠনের পরপরই তারিককে দ্বিপক্ষীয় সফরের আমন্ত্রণ জানিয়েছিল ভারত।",
-          "বিমসটেকের বর্তমান চেয়ার হিসেবে সেপ্টেম্বর মাসে নতুন দিল্লিতে অনুষ্ঠেয় ব্রিকস সম্মেলনের আউটরিচ সেশনেও তাকে আমন্ত্রণ জানানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "Indian foreign ministry spokesperson Randhir Jaiswal stated that the proposed trip has not advanced through formal diplomatic channels.",
-          "India invited Tarique for a bilateral visit soon after the BNP formed the government following February's parliamentary election.",
-          "He was also invited to the outreach session of the BRICS summit scheduled to be held in New Delhi in September, in his capacity as the current chair of BIMSTEC."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয়ের ব্রিফিংয়ে সাবেক প্রধানমন্ত্রী শেখ হাসিনার বাংলাদেশে ফিরে আসার ব্যর্থ চেষ্টা এবং তাকে ভারত কর্তৃক নিরাপত্তা দেওয়ার বিষয় নিয়ে প্রশ্ন ওঠে। শেখ হাসিনার ভারতে অবস্থান এবং তাকে প্রত্যর্পণের জন্য ঢাকার দাবির কারণে দুই প্রতিবেশী দেশের মধ্যে সম্পর্ক কিছুটা টানাপোড়েনের মধ্যে রয়েছে। প্রস্তাবিত এই সফরটি দুই দেশের মধ্যকার এই উত্তেজনা শিথিল করার সুযোগ তৈরি করতে পারত।",
-        "details_en": "The remarks came at a briefing in Delhi dominated by questions about former prime minister Sheikh Hasina's failed attempt to return to Bangladesh and India's decision to provide her security. Relations between the two neighbours have been strained by Hasina's presence in India and Dhaka's demand for her extradition, and the proposed visit could offer an opportunity to ease these tensions.",
-        "hook_bn": "তারিকের সফর নিয়ে আনুষ্ঠানিক জবাব মেলেনি",
-        "kicker_bn": "নতুন দিল্লি",
-        "beats_bn": [
-          "সফরের আমন্ত্রণ",
-          "নয়াদিল্লি",
-          "জবাব নেই"
-        ],
-        "share_value": false,
-        "question_bn": "ভারত ও বাংলাদেশের মধ্যকার কূটনৈতিক সম্পর্ক উন্নয়নে এই ধরনের উচ্চপর্যায়ের সফর কতটা ভূমিকা রাখতে পারে বলে আপনার মনে হয়?"
+        "share_value": true,
+        "question_bn": "আপনার প্রতিষ্ঠানে কি অতিরিক্ত ভর্তি ফি বা সেশন চার্জ নেওয়া হচ্ছে?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T07:03:07.616396+00:00"
+        "checked_at": "2026-12-30T08:03:06.144747+00:00"
       }
     },
     {
-      "story_id": "69ea10b0-0405-5e3c-9395-2f7018e185fb",
+      "story_id": "f2493d33-28df-5f2b-8fdf-4f6fb1b6ee39",
       "primary_category": "governance_law",
       "interest_categories": [
         "governance_law"
@@ -171,292 +89,139 @@
         "#Bangladesh",
         "#Governance"
       ],
-      "image_url": "https://images.unsplash.com/photo-1692599338360-2ed390c060d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk4NjE0MTU0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-30%2F82rkgl3i%2Fjessoredh055220261230img20261230101815815hdr.jpg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-30T06:53:46+00:00",
+      "published_at": "2026-12-30T07:24:28+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5704,
+      "importance_score": 7.0,
+      "rank_score": 4.7256,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1195510",
-          "title": "বিজিবির টহলের গুজবে মাঝরাতে মাইকিং, অস্ত্র হাতে মহাসড়কে গোপালগঞ্জবাসী",
-          "snippet": "বিজিবির টহলের গুজবে মাঝরাতে মাইকিং, অস্ত্র হাতে মহাসড়কে গোপালগঞ্জবাসী"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/8k66y2ywpp",
+          "title": "যশোরের পরিস্থিতি ধীরে ধীরে স্বাভাবিক হচ্ছে, সতর্ক অবস্থানে সেনাবাহিনী",
+          "snippet": "যশোরের পরিস্থিতি ধীরে ধীরে স্বাভাবিক হচ্ছে, সতর্ক অবস্থানে সেনাবাহিনী"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গোপালগঞ্জে বিজিবির টহলের গুজবে মাঝরাতে মাইকিং ও অস্ত্র হাতে মহাসড়কে এলাকাবাসী",
-        "title_en": "Gopalganj residents patrol highway with weapons after rumors of BGB patrol",
-        "summary_bn": "গোপালগঞ্জ সদর উপজেলার হরিদাসপুর এলাকায় বর্ডার গার্ড বাংলাদেশের সদস্যরা প্রবেশ করেছেন এবং টহল দিচ্ছেন এমন খবর ছড়িয়ে পড়লে মাঝরাতে মাইকিং করা হয় এবং লোকজন অস্ত্র হাতে মহাসড়কে অবস্থান নেন।",
-        "summary_en": "Residents took to the highway with weapons and made loudspeaker announcements at midnight after rumors spread that BGB members entered and patrolled Haridaspur.",
+        "title_bn": "যশোরের পরিস্থিতি স্বাভাবিক হচ্ছে, সতর্ক অবস্থানে সেনাবাহিনী",
+        "title_en": "Jessore situation is gradually returning to normal with army on alert",
+        "summary_bn": "বেনাপোল বন্দর দিয়ে ক্ষমতাচ্যুত শেখ হাসিনার ফেরার চেষ্টা নিয়ে উত্তেজনার পর যশোরের পরিস্থিতি ধীরে ধীরে স্বাভাবিক হচ্ছে এবং সেনাবাহিনী সতর্ক অবস্থানে রয়েছে।",
+        "summary_en": "The situation in Jessore is gradually returning to normal and the army remains on alert after tension over attempts by ousted Sheikh Hasina to return through Benapole port.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-30T06:53:46+00:00",
-        "lead_bn": "গোপালগঞ্জ সদর উপজেলার হরিদাসপুর এলাকায় বর্ডার গার্ড বাংলাদেশের সদস্যরা প্রবেশ করেছেন এবং টহল দিচ্ছেন এমন খবর ছড়িয়ে পড়লে মাঝরাতে মাইকিং করা হয় এবং লোকজন অস্ত্র হাতে মহাসড়কে অবস্থান নেন।",
-        "lead_en": "Residents took to the highway with weapons and made loudspeaker announcements at midnight after rumors spread that BGB members entered and patrolled Haridaspur.",
+        "published_at": "2026-12-30T07:24:28+00:00",
+        "lead_bn": "বেনাপোল বন্দর দিয়ে ক্ষমতাচ্যুত শেখ হাসিনার ফেরার চেষ্টা নিয়ে উত্তেজনার পর যশোরের পরিস্থিতি ধীরে ধীরে স্বাভাবিক হচ্ছে এবং সেনাবাহিনী সতর্ক অবস্থানে রয়েছে।",
+        "lead_en": "The situation in Jessore is gradually returning to normal and the army remains on alert after tension over attempts by ousted Sheikh Hasina to return through Benapole port.",
         "bullets_bn": [
-          "হরিদাসপুর এলাকায় বিজিবি আসার খবর ছড়িয়ে পড়ার পর মধ্যরাতে মাইকিং করা হয়।",
-          "খবর পাওয়ার পর স্থানীয় লোকজন অস্ত্র হাতে ঢাকা-খুলনা মহাসড়কে অবস্থান নেন।",
-          "পরে আইনশৃঙ্খলা রক্ষাকারী বাহিনী ও সেনাবাহিনী ঘটনাস্থলে পৌঁছে পরিস্থিতি শান্ত করে।"
+          "শহরের দোকানপাট খুলেছে এবং মানুষের চলাচল বেড়েছে বলে জানিয়েছে প্রথম আলো।",
+          "পুলিশ ২৭ থেকে ২৯ ডিসেম্বর পর্যন্ত তিন দিনে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ১০০ জনকে আটক করে গ্রেপ্তার দেখিয়েছে।",
+          "পরিস্থিতির অবনতির কারণে যশোরের পুলিশ সুপার সৈয়দ রফিকুল ইসলাম ও কোতোয়ালি থানার ভারপ্রাপ্ত কর্মকর্তা কবীর হোসেনকে প্রত্যাহার করা হয়েছে।"
         ],
         "bullets_en": [
-          "Loudspeaker announcements were made at midnight after rumors spread about the arrival of BGB in Haridaspur.",
-          "Following the news, local residents took up positions on the Dhaka-Khulna highway carrying weapons.",
-          "Law enforcement agencies and the army later arrived at the scene to calm the situation."
+          "Shops in the city have opened and movement of people has increased, according to Prothom Alo.",
+          "Police detained and arrested 100 members of the banned Awami League in three days from 27 to 29 December.",
+          "Jessore Superintendent of Police Syed Rafiqul Islam and Kotwali Police Station Officer-in-Charge Kabir Hossain have been withdrawn due to the deterioration of the situation."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গোপালগঞ্জ সদর উপজেলার হরিদাসপুর এলাকায় বর্ডার গার্ড বাংলাদেশের সদস্যরা প্রবেশ করেছেন এবং টহল দিচ্ছেন হঠাৎ এমন খবর ছড়িয়ে পড়লে এলাকায় চাঞ্চল্য সৃষ্টি হয়। এই খবরের ভিত্তিতে মাঝরাতে মাইকিং করা হয় এবং এলাকাবাসী অস্ত্র হাতে মহাসড়কে নেমে আসেন। পরে আইনশৃঙ্খলা রক্ষাকারী বাহিনী ও সেনাসদস্যরা ঘটনাস্থলে গিয়ে পরিস্থিতি নিয়ন্ত্রণে আনেন।",
-        "details_en": "A stir was created in the Haridaspur area of Gopalganj Sadar upazila after sudden rumors spread that BGB members had entered and were patrolling. Based on this news, announcements were made via loudspeakers at midnight, and residents took to the highway with weapons. Law enforcement and army personnel later went to the spot and brought the situation under control.",
-        "hook_bn": "অস্ত্র হাতে মহাসড়কে গোপালগঞ্জবাসী",
+        "impact_bn": "নিরাপত্তার কারণে যশোর থেকে পদ্মা সেতু হয়ে ঢাকায় বাস চলাচলের পরিবেশ তৈরি না হওয়ায় যাত্রীদের মাগুরা ও ভাঙ্গার মাধ্যমে যাতায়াত করতে হচ্ছে এবং খরচ ও সময় বাড়ছে।",
+        "impact_en": "As an environment for buses to run from Jessore to Dhaka via the Padma Bridge has not been created due to security reasons, passengers are traveling via Magura and Bhanga, increasing cost and time.",
+        "details_bn": "গত কয়েক দিন যশোরে অচলাবস্থা ছিল এবং ডিবি পুলিশের উপপরিদর্শক বাবলা দাস গুলিতে নিহত হওয়ার পর শহরের পরিস্থিতির অবনতি ঘটে, যার ফলে একাধিক প্রতিষ্ঠানে অগ্নিসংযোগ ও ভাঙচুরের ঘটনা ঘটে।",
+        "details_en": "There was a deadlock in Jessore for the past few days and the situation in the city deteriorated after DB police sub-inspector Babla Das was killed by bullets, leading to arson and vandalism at multiple establishments.",
+        "hook_bn": "সতর্ক অবস্থানে সেনাবাহিনী",
         "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "অস্ত্র হাতে",
-          "মহাসড়কে",
-          "গোপালগঞ্জবাসী"
+          "সতর্ক অবস্থানে",
+          "সেনাবাহিনী",
+          "যশোর"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T07:03:07.616396+00:00"
+        "checked_at": "2026-12-30T08:03:06.144747+00:00"
       }
     },
     {
-      "story_id": "2ae9422f-0a3e-5d80-a145-414eca88e93b",
-      "primary_category": "economy_business",
+      "story_id": "87d89346-8caf-5893-961e-de09f345fcd9",
+      "primary_category": "governance_law",
       "interest_categories": [
+        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#AmirKhosruMahmudChowdhury",
-        "#KalurghatBridge",
-        "#BangladeshSecretariat",
-        "#KAFCO"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/30/govt.jpg",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/faridpur-0-20261230132949.jpg?cid=509136",
       "image_caption": null,
-      "published_at": "2026-12-30T06:20:00+00:00",
+      "published_at": "2026-12-30T07:29:49+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4562,
+      "rank_score": 3.4898,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/govt-approves-tk1068cr-procurement-proposals-kalurghat-bridge-consultancy-1646921",
-          "title": "Govt approves Tk1,068cr procurement proposals, Kalurghat bridge consultancy",
-          "snippet": "Govt approves Tk1,068cr procurement proposals, Kalurghat bridge consultancy"
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/509136",
+          "title": "বরিশালসহ ২ মহাসড়ক বন্ধ, ভাঙ্গা এক্সপ্রেসওয়েতে টোল আদায় শুরু",
+          "snippet": "বরিশালসহ ২ মহাসড়ক বন্ধ, ভাঙ্গা এক্সপ্রেসওয়েতে টোল আদায় শুরু"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সরকারি ক্রয় কমিটির বৈঠকে ১ হাজার ৬৮ কোটি টাকার প্রস্তাব অনুমোদন",
-        "title_en": "Govt approves procurement proposals worth Tk1,068 crore including Kalurghat bridge consultancy",
-        "summary_bn": "৩০ ডিসেম্বর অনুষ্ঠিত সরকারি ক্রয় সংক্রান্ত মন্ত্রিসভা কমিটি প্রায় ১ হাজার ৬৮ কোটি টাকার বিভিন্ন ক্রয় প্রস্তাব অনুমোদন করেছে।",
-        "summary_en": "The Cabinet Committee on Government Purchase approved procurement proposals worth around Tk1,068 crore on 30 December.",
+        "title_bn": "ভাঙ্গা এক্সপ্রেসওয়েতে টোল আদায় শুরু হলেও বরিশাল ও খুলনা মহাসড়ক বন্ধ",
+        "title_en": "Toll collection begins on Bhanga expressway while Barishal and Khulna highways remain closed",
+        "summary_bn": "চার দিন বন্ধ থাকার পর ঢাকা-ভাঙ্গা এক্সপ্রেসওয়ের বগাইল টোল প্লাজায় সীমিত পরিসরে টোল আদায় শুরু হলেও বরিশাল ও খুলনাগামী মহাসড়কে যান চলাচল বন্ধ রয়েছে।",
+        "summary_en": "After remaining closed for four days, limited toll collection has begun at the Bogail toll plaza on the Dhaka-Banga expressway while Barishal and Khulna highways remain closed.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-30T06:20:00+00:00",
-        "lead_bn": "৩০ ডিসেম্বর অনুষ্ঠিত সরকারি ক্রয় সংক্রান্ত মন্ত্রিসভা কমিটি প্রায় ১ হাজার ৬৮ কোটি টাকার বিভিন্ন ক্রয় প্রস্তাব অনুমোদন করেছে।",
-        "lead_en": "The Cabinet Committee on Government Purchase approved procurement proposals worth around Tk1,068 crore on 30 December.",
+        "published_at": "2026-12-30T07:29:49+00:00",
+        "lead_bn": "চার দিন বন্ধ থাকার পর ঢাকা-ভাঙ্গা এক্সপ্রেসওয়ের বগাইল টোল প্লাজায় সীমিত পরিসরে টোল আদায় শুরু হলেও বরিশাল ও খুলনাগামী মহাসড়কে যান চলাচল বন্ধ রয়েছে।",
+        "lead_en": "After remaining closed for four days, limited toll collection has begun at the Bogail toll plaza on the Dhaka-Banga expressway while Barishal and Khulna highways remain closed.",
         "bullets_bn": [
-          "খাদ্যশস্য সংরক্ষণের জন্য ১ কোটি ৫০ কেজি ধারণক্ষমতার বস্তা কেনার প্রস্তাব অনুমোদিত হয়েছে।",
-          "বৈঠকে ৩ কোটি ২০ লাখ নতুন ৩০ কেজি ধারণক্ষমতার পাটজাত বস্তা কেনার অনুমোদন দেওয়া হয়েছে।",
-          "২০২৬-২৭ অর্থবছরের জন্য ৭০ হাজার টন দানাদার ইউরিয়া সার আমদানির দুটি প্রস্তাব অনুমোদিত হয়েছে।"
+          "সকাল ১০টা ১২ মিনিটে একটি বুথে প্রথম টোল আদায় শুরু হয় এবং সকাল ১১টা ২০ মিনিট পর্যন্ত চারটি বুথ চালু হয়।",
+          "বগাইল টোল প্লাজার ইনচার্জ নূর হোসেন জানিয়েছেন, এ টোল প্লাজায় মোট ১১টি বুথ রয়েছে এবং আজকের মধ্যেই সব কটি বুথ চালু করা সম্ভব হবে।",
+          "ঢাকা-বরিশাল মহাসড়কের দিগনগর এবং ঢাকা-খুলনা মহাসড়কের গোপালগঞ্জ অংশে প্রতিবন্ধকতা থাকায় ওই দুই পথে যান চলাচল বন্ধ রয়েছে।"
         ],
         "bullets_en": [
-          "A proposal to procure one crore 50-kg-capacity sacks for food grain storage was approved.",
-          "The committee approved the purchase of 3.20 crore new 30-kg-capacity jute sacks.",
-          "Two proposals to import a total of 70,000 tonnes of granular urea fertiliser for the 2026-27 fiscal year were approved."
+          "Toll collection began in one booth at 10:12 am and four booths were operational by 11:20 am.",
+          "Bogail toll plaza in-charge Nur Hossain stated that the plaza has a total of 11 booths and all will be operational within the day.",
+          "Traffic movement remains suspended on the Dhaka-Barishal highway at Dignanagar and on the Dhaka-Khulna highway in the Gopalganj section due to obstructions."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "অর্থমন্ত্রী আমীর খসরু মাহমুদ চৌধুরীর সভাপতিত্বে বাংলাদেশ সচিবালয়ে সরকারি ক্রয় সংক্রান্ত মন্ত্রিসভা কমিটির এই সভা অনুষ্ঠিত হয়। উন্মুক্ত দরপত্র পদ্ধতির ই-জিপিপি সিস্টেমের মাধ্যমে খাদ্য অধিদপ্তরের জন্য এই বস্তাগুলো কেনা হবে। প্রথম প্রস্তাবে ৫০টি প্যাকেজের জন্য ২১টি কোম্পানি এবং দ্বিতীয় প্রস্তাবে ৮০টি প্যাকেজের জন্য সমসংখ্যক কোম্পানি সুপারিশকৃত দরদাতা হিসেবে নির্বাচিত হয়েছে। এছাড়া কর্ণফুলী ফার্টিলাইজার কোম্পানি লিমিটেড এবং সৌদি আরবের সাবিক এগ্রি-নিউট্রিয়েন্টস কোম্পানি থেকে সার আমদানির দাম নির্ধারণ করা হয়েছে।",
-        "details_en": "Finance Minister Amir Khosru Mahmud Chowdhury presided over the committee meeting held at the Bangladesh Secretariat. The sacks for the Directorate General of Food will be procured through an open tender process using the e-GP system. A total of 21 companies were selected for the packages under the first and second proposals. Fertiliser purchase prices were set for supplies from Karnaphuli Fertiliser Company Limited and Saudi Arabia's SABIC Agri-Nutrients Company.",
-        "hook_bn": "এক হাজার আটষট্টি কোটি টাকার ক্রয় প্রস্তাব অনুমোদন",
-        "kicker_bn": "ক্রয় অনুমোদন",
-        "beats_bn": null,
-        "share_value": false,
-        "question_bn": "খাদ্যশস্য সংরক্ষণে পাট ও প্লাস্টিক বস্তার ব্যবহার নিয়ে আপনার মতামত কী?"
+        "details_bn": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মীদের হামলায় টোল প্লাজায় ব্যাপক ভাঙচুর চালানো হয়। এরপর থেকে সেখানে টোল আদায় বন্ধ ছিল। বর্তমানে ফরিদপুর, কুষ্টিয়া ও মেহেরপুর থেকে এক্সপ্রেসওয়ে হয়ে পদ্মা সেতু দিয়ে ঢাকামুখী যানবাহন চলাচল করছে এবং এক্সপ্রেসওয়েতে সেনাবাহিনীসহ আইনশৃঙ্খলা রক্ষায় নিয়োজিত বিভিন্ন বাহিনীর সদস্যরা টহল দিচ্ছেন।",
+        "details_en": "Following an attack and extensive vandalism at the toll plaza by activists of the banned Awami League toll collection had been suspended. Currently, vehicles are moving from Faridpur, Kushtia and Meherpur towards Dhaka via the expressway and Padma Bridge, with members of the army and various law enforcement agencies patrolling the expressway.",
+        "hook_bn": "ভাঙ্গা টোল প্লাজায় টোল আদায় শুরু",
+        "kicker_bn": "সড়ক যোগাযোগ",
+        "beats_bn": [
+          "টোল আদায় শুরু",
+          "ভাঙ্গা টোল প্লাজা",
+          "চারটি বুথ চালু"
+        ],
+        "share_value": true,
+        "question_bn": "আপনার এলাকার মহাসড়কে বর্তমানে যান চলাচল পরিস্থিতি কেমন রয়েছে?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T07:03:07.616396+00:00"
-      }
-    },
-    {
-      "story_id": "aaf7f5eb-c1f1-591d-9710-ed6d2b5b1452",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#Bangladesh",
-        "#SaudiArabia",
-        "#Houthi",
-        "#Riyadh"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/01/govt_0.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-30T06:20:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4002,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/bangladesh-condemns-houthi-attack-riyadh-1646906",
-          "title": "Bangladesh condemns Houthi attack on Riyadh",
-          "snippet": "Bangladesh condemns Houthi attack on Riyadh"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সৌদি আরবের রিয়াদে হুথি হামলার নিন্দা জানিয়েছে বাংলাদেশ।",
-        "title_en": "Bangladesh has condemned the Houthi attack on Riyadh in Saudi Arabia.",
-        "summary_bn": "সৌদির রাজধানী রিয়াদে হুথিদের ক্রুজ ক্ষেপণাস্ত্র হামলায় এক বাংলাদেশি নাগরিকসহ ২৪ জন আহত হয়েছেন।",
-        "summary_en": "A Houthi cruise missile attack on Saudi Arabia's capital Riyadh injured 24 people, including a Bangladeshi national.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-30T06:20:00+00:00",
-        "lead_bn": "সৌদির রাজধানী রিয়াদে হুথিদের ক্রুজ ক্ষেপণাস্ত্র হামলায় এক বাংলাদেশি নাগরিকসহ ২৪ জন আহত হয়েছেন।",
-        "lead_en": "A Houthi cruise missile attack on Saudi Arabia's capital Riyadh injured 24 people, including a Bangladeshi national.",
-        "bullets_bn": [
-          "২৬ ডিসেম্বর ঘটা এই হামলায় দুই নারী নিহত হয়েছেন।",
-          "বাংলাদেশি নাগরিক ও তার পরিবারের সঙ্গে যোগাযোগ রাখছে রিয়াদস্থ বাংলাদেশ দূতাবাস।",
-          "সব পক্ষকে সংযত থাকার এবং আলোচনার মাধ্যমে বিরোধ নিষ্পত্তির আহ্বান জানিয়েছে সরকার।"
-        ],
-        "bullets_en": [
-          "Two women were killed in the attack that took place on 26 December.",
-          "The Bangladesh Embassy in Riyadh is in contact with the affected citizen and their family.",
-          "The government urged all parties to exercise restraint and resolve differences through dialogue."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "৩০ ডিসেম্বর প্রকাশিত এক সরকারি বিবৃতিতে জানানো হয়, রিয়াদে হুথিদের ক্রুজ ক্ষেপণাস্ত্র হামলায় হতাহতের এই ঘটনা ঘটে। এতে বলা হয়, বেসামরিক নাগরিক এবং প্রবাসী শ্রমিকদের বিপন্ন করে এমন হামলা অবশ্যই বন্ধ হতে হবে। সরকার নিহতদের পরিবারের প্রতি সমবেদনা জানিয়েছে এবং আহতদের দ্রুত আরোগ্য কামনা করেছে।",
-        "details_en": "In a statement published on 30 December, the government said the Houthi cruise missile attack in Riyadh resulted in casualties. The statement added that attacks endangering civilians and expatriate workers must stop. The government expressed condolences to the bereaved families and wished a speedy recovery to the injured.",
-        "hook_bn": "রিয়াদে হুথি হামলায় আহত বাংলাদেশি",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "হুথি হামলা",
-          "সৌদি আরব",
-          "আহত বাংলাদেশি"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-30T07:03:07.616396+00:00"
-      }
-    },
-    {
-      "story_id": "2ee3125c-17ca-5a77-9081-21f3df9848b7",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#CityBank",
-        "#BangladeshBank",
-        "#EGM"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1607944024060-0450380ddd33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y2l0eSUyMGJhbmslMjByYWlzZSUyMGF1dGhvcmlzZWQlMjBidXNpbmVzc3xlbnwxfDB8fHwxNzk4NjE0MTg3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-30T05:25:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.5097,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/banking/city-bank-raise-authorised-capital-tk3000-crore-expand-board-1646826",
-          "title": "City Bank to raise authorised capital to Tk3,000 crore, expand board",
-          "snippet": "City Bank to raise authorised capital to Tk3,000 crore, expand board"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/economy/509132",
-          "title": "পরিচালনা পর্ষদে সদস্য ও অনুমোদিত মূলধন বাড়াবে সিটি ব্যাংক",
-          "snippet": "পরিচালনা পর্ষদে সদস্য ও অনুমোদিত মূলধন বাড়াবে সিটি ব্যাংক"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "অনুমোদিত মূলধন বাড়াবে সিটি ব্যাংক",
-        "title_en": "City Bank to raise authorised capital",
-        "summary_bn": "সিটি ব্যাংক পিএলসি তাদের অনুমোদিত মূলধন ১,০০০ কোটি টাকা বাড়িয়ে ৩,০০০ কোটি টাকা করার এবং পরিচালনা পর্ষদ বড় করার সিদ্ধান্ত নিয়েছে।",
-        "summary_en": "The City Bank PLC has decided to increase its authorised capital by Tk1,000 crore to Tk3,000 crore and expand its board.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-30T05:25:00+00:00",
-        "lead_bn": "সিটি ব্যাংক পিএলসি তাদের অনুমোদিত মূলধন ১,০০০ কোটি টাকা বাড়িয়ে ৩,০০০ কোটি টাকা করার এবং পরিচালনা পর্ষদ বড় করার সিদ্ধান্ত নিয়েছে।",
-        "lead_en": "The City Bank PLC has decided to increase its authorised capital by Tk1,000 crore to Tk3,000 crore and expand its board.",
-        "bullets_bn": [
-          "ব্যাংকের পর্ষদ বৈঠকে এই প্রস্তাব অনুমোদিত হয়েছে।",
-          "সাধারণ শেয়ারহোল্ডারদের অনুমোদন ও বাংলাদেশ ব্যাংকের সম্মতি সাপেক্ষে এই সিদ্ধান্ত কার্যকর হবে।",
-          "পরিবর্তন আনতে ব্যাংকের সংঘস্মারক ও সংঘবিধি সংশোধন করা হবে।"
-        ],
-        "bullets_en": [
-          "The proposals were approved at the bank board meeting.",
-          "The decision is subject to shareholder approval and Bangladesh Bank consent.",
-          "The bank will amend its Memorandum and Articles of Association to implement the changes."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "২৯ ডিসেম্বর অনুষ্ঠিত সভায় ব্যাংকের পর্ষদ এই প্রস্তাবগুলো অনুমোদন করে। এর আওতায় অনুমোদিত মূলধন ২,০০০ কোটি টাকা থেকে বাড়িয়ে ৩,০০০ কোটি টাকা করা হবে, যা প্রতিটি ১০ টাকার ২০০ কোটি সাধারণ শেয়ারে বিভক্ত ছিল। পাশাপাশি স্বতন্ত্র পরিচালক বাদে পরিচালক পর্ষদের সর্বোচ্চ সদস্য সংখ্যা আট থেকে বাড়িয়ে দশ জন করার সিদ্ধান্ত হয়েছে। শেয়ারহোল্ডারদের অনুমোদন নিতে ১৭ ফেব্রুয়ারি ২০২৭ তারিখে ডিজিটাল প্ল্যাটফর্মে বিশেষ সাধারণ সভা আহ্বান করা হয়েছে এবং সভার রেকর্ড ডেট নির্ধারণ করা হয়েছে ২০ জানুয়ারি ২০২৭।",
-        "details_en": "The bank's board approved the proposals at a meeting on 29 December. Under this, authorised capital will rise from Tk2,000 crore, divided into 200 crore ordinary shares of Tk10 each, to Tk3,000 crore. The board also approved increasing the maximum number of directors, excluding independent directors, from eight to ten. An EGM has been scheduled for 17 February 2027 via digital platform, with a record date of 20 January 2027.",
-        "hook_bn": "মূলধন বাড়াচ্ছে সিটি ব্যাংক",
-        "kicker_bn": "মূলধন বৃদ্ধি",
-        "beats_bn": [
-          "মূলধন বাড়াচ্ছে",
-          "সিটি ব্যাংক",
-          "৩,০০০ কোটি টাকা"
-        ],
-        "share_value": true,
-        "question_bn": "ব্যাংকের মূলধন বৃদ্ধি সাধারণ গ্রাহকের সেবায় কেমন প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 4.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-30T07:03:07.616396+00:00"
+        "checked_at": "2026-12-30T08:03:06.144747+00:00"
       }
     }
   ]
