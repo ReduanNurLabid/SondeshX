@@ -1,391 +1,414 @@
 {
-  "updated_at": "2026-12-30T15:00:54.009491",
-  "total_stories": 5,
+  "updated_at": "2026-12-30T16:00:57.770180",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "77f768e7-d98f-5f00-9c31-3e0c5d6e6f28",
+      "story_id": "1c82704c-5c1c-55e0-8fc2-9da3f2607eb8",
       "primary_category": "economy_business",
       "interest_categories": [
-        "economy_business",
-        "pop_culture",
-        "world_diplomacy"
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Gucci",
-        "#Kering",
-        "#LucaDeMeo"
+        "#BangladeshBank",
+        "#MonetaryPolicy",
+        "#Motijheel"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2026-12/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%20Monetary%20Policy%20Update.png",
       "image_caption": null,
-      "published_at": "2026-12-30T14:53:49+00:00",
+      "published_at": "2026-12-30T13:04:37+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.9979,
+      "importance_score": 6.0,
+      "rank_score": 3.0257,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "snippet": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/bangladesh-bank-announce-monetary-policy-jan-mar-tomorrow-4373741",
+          "title": "Bangladesh Bank to announce monetary policy for Jan-Mar tomorrow",
+          "snippet": "Bangladesh Bank to announce monetary policy for Jan-Mar tomorrow"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ধনী গ্রাহকদের গাভীর মতো দোহন করার মন্তব্যে ক্ষমা চাইলেন গুচির মালিক",
-        "title_en": "Gucci owner boss apologises after calling high spending clients cows to milk",
-        "summary_bn": "গুচির মালিক প্রতিষ্ঠান কেরিংয়ের প্রধান উচ্চ ব্যয়কারী গ্রাহকদের পাগল এবং গাভীর মতো দোহনযোগ্য মন্তব্য করার পর আনুষ্ঠানিকভাবে ক্ষমা চেয়েছেন।",
-        "summary_en": "The boss of Gucci owner Kering has apologised after leaked footage showed him saying high spending clients are crazy and can be milked like cows.",
+        "title_bn": "বাংলাদেশ ব্যাংক জানুয়ারি-মার্চ ত্রৈমাসিকের মুদ্রানীতি ঘোষণা করবে",
+        "title_en": "Bangladesh Bank to announce monetary policy for January-March",
+        "summary_bn": "বাংলাদেশ ব্যাংক ২০২৭ সালের জানুয়ারি-মার্চ প্রান্তিকের মুদ্রানীতি ঘোষণা করতে যাচ্ছে।",
+        "summary_en": "Bangladesh Bank will announce its Monetary Policy Statement for the January-March quarter of 2027.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "pop_culture",
-          "world_diplomacy"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-30T14:53:49+00:00",
-        "lead_bn": "গুচির মালিক প্রতিষ্ঠান কেরিংয়ের প্রধান উচ্চ ব্যয়কারী গ্রাহকদের পাগল এবং গাভীর মতো দোহনযোগ্য মন্তব্য করার পর আনুষ্ঠানিকভাবে ক্ষমা চেয়েছেন।",
-        "lead_en": "The boss of Gucci owner Kering has apologised after leaked footage showed him saying high spending clients are crazy and can be milked like cows.",
+        "published_at": "2026-12-30T13:04:37+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংক ২০২৭ সালের জানুয়ারি-মার্চ প্রান্তিকের মুদ্রানীতি ঘোষণা করতে যাচ্ছে।",
+        "lead_en": "Bangladesh Bank will announce its Monetary Policy Statement for the January-March quarter of 2027.",
         "bullets_bn": [
-          "লুকা দে মেও স্বীকার করেন তিনি সীমা লঙ্ঘন করেছেন এবং গ্রাহক ও দলের প্রতি বলা মন্তব্যের জন্য ক্ষমা চেয়েছেন।",
-          "ভিডিওতে দে মেওকে বছরে এক লাখ ইউরো পর্যন্ত ব্যয় করা গ্রাহকদের এক ধরনের মানসিক অসুস্থতা রয়েছে বলতে শোনা যায়।",
-          "ঘটনার পর কেরিংয়ের শেয়ার দর ৪ শতাংশ কমে ঘুরে দাঁড়ায়, তবে প্রধান শেয়ারহোল্ডার পরিবার তার প্রতি আস্থা জানিয়েছে।"
+          "বাংলাদেশ ব্যাংক আগামী কাল এক সংবাদ সম্মেলনে এই মুদ্রানীতি ঘোষণা করবে।",
+          "মতিঝিলে বাংলাদেশ ব্যাংকের সদর দপ্তরে দুপুর ২টায় সংবাদ সম্মেলনটি অনুষ্ঠিত হবে।",
+          "বাংলাদেশ ব্যাংকের যোগাযোগ ও প্রকাশনা বিভাগ থেকে একটি আমন্ত্রণের মাধ্যমে এই তথ্য জানানো হয়েছে।"
         ],
         "bullets_en": [
-          "Luca de Meo admitted he went too far during a tough time and apologised for his words about clients and teams.",
-          "Footage showed de Meo describing very important clients spending up to 100,000 euros annually as having some sort of pathology.",
-          "Kering shares fell by 4% before recovering slightly, while its main shareholding family expressed confidence in de Meo."
+          "Bangladesh Bank will announce the monetary policy at a press conference tomorrow.",
+          "The press conference will be held at 2 pm at the Bangladesh Bank headquarters in Motijheel.",
+          "This was informed through an invitation issued by the Department of Communications and Publications of Bangladesh Bank."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রতিষ্ঠানটির এক সভা থেকে সামাজিক মাধ্যমে ছড়িয়ে পড়া ভিডিওতে কেরিং প্রধান লুকা দে মেওকে বছরে ২০ হাজার থেকে এক লাখ ইউরো ব্যয়কারী গুরুত্বপূর্ণ গ্রাহকদের নিয়ে কথা বলতে দেখা যায়। দে মেও ক্ষমা চাওয়ার আগে প্রধান শেয়ারহোল্ডার পিনো পরিবার জানায়, তার ওপর তাদের আস্থা রয়েছে।",
-        "details_en": "Social media footage from a company meeting showed Kering chief Luca de Meo discussing very important clients who spend 20,000 to 100,000 euros a year. Before de Meo issued his apology, a spokesperson for the main shareholding Pinault family stated that the family still maintained confidence in him.",
-        "hook_bn": "'গ্রাহকদের গাভীর মতো দোহন করা যায়'",
-        "kicker_bn": null,
+        "details_bn": "বাংলাদেশ ব্যাংকের গভর্নর, ডেপুটি গভর্নর, নির্বাহী পরিচালক এবং গবেষণা বিভাগের কর্মকর্তারা সংবাদ সম্মেলনে উপস্থিত থাকবেন।",
+        "details_en": "The bank's senior officials, including the governor, deputy governors, executive directors and officials of the research department, will attend the press conference.",
+        "hook_bn": "বাংলাদেশ ব্যাংকের মুদ্রানীতি ঘোষণা আগামীকাল",
+        "kicker_bn": "নতুন তারিখ",
         "beats_bn": [
-          "গ্রাহকদের দোহন",
-          "গাভীর মতো",
-          "ক্ষমা চাইলেন প্রধান"
+          "মুদ্রানীতি ঘোষণা",
+          "বাংলাদেশ ব্যাংক",
+          "আগামীকাল দুপুর ২টা"
         ],
-        "share_value": false,
-        "question_bn": "বিলাসপণ্যের ব্র্যান্ড প্রধানের এমন মন্তব্যে গ্রাহক হিসেবে আপনার প্রতিক্রিয়া কী?"
+        "share_value": true,
+        "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T15:07:54.550866+00:00"
+        "checked_at": "2026-12-30T16:05:47.841032+00:00"
       }
     },
     {
-      "story_id": "4224fbe9-3bbb-5701-ae5e-2f5faee9516c",
-      "primary_category": "world_diplomacy",
+      "story_id": "1d76e2e5-96e4-548b-aec0-d37063d2d9c3",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy",
-        "society_education",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Remittance",
+        "#BangladeshBank"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187801/remitance-1.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-30T16:01:15.619468+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.2954,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/economy/remittance-inflow-rises-41pc-to-1674-billion-so-far",
+          "title": "Remittance inflow rises 4.1pc to $16.74 billion so far",
+          "snippet": "Remittance inflow rises 4.1pc to $16.74 billion so far"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "চলতি অর্থবছরের প্রথমার্ধে রেমিট্যান্স প্রবাহ বেড়েছে ৪ দশমিক ১ শতাংশ",
+        "title_en": "Remittance inflow rises 4.1pc to $16.74 billion so far",
+        "summary_bn": "চলতি অর্থবছরের জুলাই-ডিসেম্বর সময়ে দেশের রেমিট্যান্স প্রবাহ ৪ দশমিক ১ শতাংশ বেড়ে ১৬ দশমিক ৭৪ বিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "summary_en": "The country's inward remittance inflow reached $16.74 billion during the July-December period of the current fiscal year, registering a 4.1 percent growth.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-30T16:01:15.619468+00:00",
+        "lead_bn": "চলতি অর্থবছরের জুলাই-ডিসেম্বর সময়ে দেশের রেমিট্যান্স প্রবাহ ৪ দশমিক ১ শতাংশ বেড়ে ১৬ দশমিক ৭৪ বিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "lead_en": "The country's inward remittance inflow reached $16.74 billion during the July-December period of the current fiscal year, registering a 4.1 percent growth.",
+        "bullets_bn": [
+          "জুলাই থেকে ২৯ ডিসেম্বর পর্যন্ত সময়ে বাংলাদেশ ১৬ দশমিক ০৭৯ বিলিয়ন ডলার রেমিট্যান্স পেয়েছিল।",
+          "২০২৬ সালের সংশ্লিষ্ট সময়ে রেমিট্যান্স প্রবাহ দাঁড়িয়েছে ১৬ দশমিক ৭৩৯ বিলিয়ন ডলারে।",
+          "ডিসেম্বর মাসে রেমিট্যান্স প্রবাহ আগের বছরের একই সময়ের তুলনায় কমেছে।"
+        ],
+        "bullets_en": [
+          "Bangladesh received $16.079 billion in remittances during the period from July 1 to December 29, 2025.",
+          "The inflow stood at $16.739 billion during the corresponding period of 2026.",
+          "Remittance inflow witnessed a decline during December compared to the same period last year."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ডিসেম্বর ১ থেকে ২৯ তারিখের মধ্যে দেশ ২ দশমিক ৩২৩ বিলিয়ন ডলার রেমিট্যান্স পেয়েছে, যা আগের বছরের ডিসেম্বরের একই সময়ের ৩ দশমিক ০৪০ বিলিয়ন ডলারের তুলনায় ২৩ দশমিক ৬ শতাংশ কম। শুধু ২৯ ডিসেম্বর প্রবাসীরা ১০৯ মিলিয়ন ডলার রেমিট্যান্স পাঠিয়েছেন। ডিসেম্বরে প্রবাহ কমলেও সর্বশেষ তথ্য অনুযায়ী অর্থবছরের প্রথম ছয় মাসে সার্বিক রেমিট্যান্স আয় ইতিবাচক প্রবৃদ্ধি ধরে রেখেছে।",
+        "details_en": "The country received $2.323 billion in remittances during December 1-29, against $3.040 billion during the corresponding period of December 2025, marking a 23.6 percent decline. On December 29 alone, expatriate Bangladeshis sent home $109 million. Despite the lower inflow in December, the overall remittance earnings maintained a positive growth trend during the first six months, according to the latest data.",
+        "hook_bn": "রেমিট্যান্স প্রবাহ ১৬ দশমিক ৭৪ বিলিয়ন ডলার",
+        "kicker_bn": "অর্থনীতি",
+        "beats_bn": null,
+        "share_value": false,
+        "question_bn": "আপনার কি মনে হয় প্রবাসী আয় দেশের অর্থনীতিতে কীভাবে ভূমিকা রাখছে?"
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-30T16:05:47.841032+00:00"
+      }
+    },
+    {
+      "story_id": "e2b27a0f-f3eb-5ac4-8d5a-99c5805e70ff",
+      "primary_category": "governance_law",
+      "interest_categories": [
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/ukrine-20261230203012.jpg?cid=509258",
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/rajbari01-20261230214142.jpg?cid=509274",
       "image_caption": null,
-      "published_at": "2026-12-30T14:30:13+00:00",
+      "published_at": "2026-12-30T15:41:42+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.7471,
+      "importance_score": 4.8,
+      "rank_score": 2.2526,
       "sources": [
         {
           "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/international/509258",
-          "title": "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ",
-          "snippet": "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ"
+          "url": "https://www.dhakapost.com/country/509274",
+          "title": "রাজবাড়ী থেকে সাবেক এমপি নিক্সন চৌধুরীর এপিএস নজরুল গ্রেপ্তার",
+          "snippet": "রাজবাড়ী থেকে সাবেক এমপি নিক্সন চৌধুরীর এপিএস নজরুল গ্রেপ্তার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "চাকরির ফাঁদে ফেলে বাংলাদেশিদের ইউক্রেন যুদ্ধে পাঠানো হচ্ছে",
-        "title_en": "Bangladeshis sent to Ukraine war through job traps",
-        "summary_bn": "বেসামরিক চাকরির প্রতিশ্রুতি দিয়ে প্রতারণার মাধ্যমে বাংলাদেশিদের ইউক্রেনের সম্মুখসমরে পাঠানো হচ্ছে এবং যুদ্ধক্ষেত্রে তাদের সঙ্গে ক্রীতদাসের মতো আচরণ করা হচ্ছে।",
-        "summary_en": "Bangladeshis are being sent to the frontline of the Ukraine war through deception with civilian job promises and treated like slaves.",
+        "title_bn": "রাজবাড়ীতে সাবেক এমপি নিক্সন চৌধুরীর এপিএস নজরুল গ্রেপ্তার",
+        "title_en": "Former MP Nixon Chowdhury's APS Nazrul arrested in Rajbari",
+        "summary_bn": "রাজবাড়ীর গোয়ালন্দ উপজেলায় অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সংসদ সদস্য নিক্সন চৌধুরীর সহকারী একান্ত সচিব মো. নজরুল ইসলামকে গ্রেপ্তার করেছে জেলা গোয়েন্দা পুলিশ।",
+        "summary_en": "District detective police arrested Md Nazrul Islam, assistant private secretary of former Member of Parliament Nixon Chowdhury, during a drive in Goalandupazila of Rajbari.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-30T14:30:13+00:00",
-        "lead_bn": "বেসামরিক চাকরির প্রতিশ্রুতি দিয়ে প্রতারণার মাধ্যমে বাংলাদেশিদের ইউক্রেনের সম্মুখসমরে পাঠানো হচ্ছে এবং যুদ্ধক্ষেত্রে তাদের সঙ্গে ক্রীতদাসের মতো আচরণ করা হচ্ছে।",
-        "lead_en": "Bangladeshis are being sent to the frontline of the Ukraine war through deception with civilian job promises and treated like slaves.",
+        "published_at": "2026-12-30T15:41:42+00:00",
+        "lead_bn": "রাজবাড়ীর গোয়ালন্দ উপজেলায় অভিযান চালিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সংসদ সদস্য নিক্সন চৌধুরীর সহকারী একান্ত সচিব মো. নজরুল ইসলামকে গ্রেপ্তার করেছে জেলা গোয়েন্দা পুলিশ।",
+        "lead_en": "District detective police arrested Md Nazrul Islam, assistant private secretary of former Member of Parliament Nixon Chowdhury, during a drive in Goalandupazila of Rajbari.",
         "bullets_bn": [
-          "রাশিয়ায় পৌঁছে চুক্তিপত্রে সই করানোর পর নামমাত্র প্রশিক্ষণ দিয়ে বাংলাদেশিদের ইউক্রেনের সম্মুখসমরে পাঠানো হয়।",
-          "ইউক্রেনে অবস্থানকালে রুশ কমান্ডারেরা বাংলাদেশিদের সঙ্গে ক্রীতদাসসুলভ আচরণ করতেন এবং আদেশ অমান্য করলে পেটাতেন।",
-          "যুদ্ধের ময়দানে ইউক্রেনের ড্রোন হামলায় মোহন মিয়াজি নামে ৩১ বছর বয়সি এক বাংলাদেশি আহত হয়েছেন।"
+          "৩০ ডিসেম্বর বিকেল চারটার দিকে গোয়ালন্দ উপজেলার ছোট ভাকলা ইউনিয়নের চর আন্ধারমানিক গ্রামে অভিযান চালানো হয়।",
+          "গ্রেপ্তার মো. নজরুল ইসলাম ফরিদপুর জেলার সদরপুর থানার চর ডুবাইল গ্রামের মৃত সুলতান উদ্দিনের ছেলে।",
+          "রাজবাড়ীর পুলিশ সুপার মীর মনির হোসেন গ্রেপ্তারের বিষয়টি নিশ্চিত করেছেন।"
         ],
         "bullets_en": [
-          "After arriving in Russia and signing contracts, Bangladeshis were given nominal training and sent to the frontline in Ukraine.",
-          "Russian commanders treated Bangladeshis like slaves in Ukraine and beat them for disobeying orders.",
-          "Mohan Miyaji, a 31-year-old Bangladeshi, was injured in a Ukrainian drone attack on the battlefield."
+          "The drive was conducted around 4 pm on Wednesday 30 December at Char Andharmanik village in Chhotobhakla union of Goalando upazila.",
+          "Arrested Md Nazrul Islam is the son of the late Sultan Uddin from Char Dubail village of Sadarpur police station in Faridpur district.",
+          "Rajbari Superintendent of Police Mir Monir Hossain confirmed the arrest."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রুশ সেনাবাহিনীতে তৈরি হওয়া জনবলসংকট কাটাতে মস্কো বিদেশি নাগরিক নিয়োগের গতি বাড়িয়েছে। এই সুযোগে দালালরা বেসামরিক চাকরির লোভ দেখিয়ে বাংলাদেশিদের রাশিয়ায় নিয়ে যাচ্ছে এবং রুশ ভাষায় লেখা চুক্তিপত্রে সই করিয়ে তাদের সামরিক বাহিনীতে বাধ্য করছে। শুধু বাংলাদেশ নয়, ইন্দোনেশিয়া ও আফ্রিকার বিভিন্ন দেশের নাগরিকেরাও একই ফাঁদে পড়েছেন।",
-        "details_en": "To overcome manpower shortages in the Russian army, Moscow has increased the recruitment of foreign nationals. Taking advantage of this, brokers lure Bangladeshis to Russia with civilian job promises, make them sign contracts written in Russian, and force them into the military. Not only Bangladeshis, but citizens from Indonesia and various African countries have fallen into the same trap.",
-        "hook_bn": "ইউক্রেন যুদ্ধে বাংলাদেশিরা ক্রীতদাসের মতো নির্যাতিত",
-        "kicker_bn": "চাকরির ফাঁদ",
-        "beats_bn": [
-          "ক্রীতদাসের মতো আচরণ",
-          "ইউক্রেন যুদ্ধ",
-          "বাংলাদেশি নাগরিক"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-30T15:07:54.550866+00:00"
-      }
-    },
-    {
-      "story_id": "c5b11779-e6dd-524c-bfd4-9e893ee3c657",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#AliHossainFakir",
-        "#AhsanHabibPalash",
-        "#BangladeshPolice"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/30/igp_30_dec.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-30T14:25:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7654,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/igp-orders-tougher-action-against-terrorists-saboteurs-and-extortionists-1647451",
-          "title": "IGP orders tougher action against terrorists, saboteurs and extortionists",
-          "snippet": "IGP orders tougher action against terrorists, saboteurs and extortionists"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/igp-orders-strict-action-against-militants/",
-          "title": "শৈথিল্যের বিরুদ্ধে আইজিপির হুঁশিয়ারি",
-          "snippet": "শৈথিল্যের বিরুদ্ধে আইজিপির হুঁশিয়ারি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সন্ত্রাসী ও চাঁদাবাজদের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়ার নির্দেশ আইজিপির",
-        "title_en": "IGP orders tougher action against terrorists, saboteurs and extortionists",
-        "summary_bn": "পুলিশের মহাপরিদর্শক আলী হোসেন ফকির সন্ত্রাস ও চাঁদাবাজির বিরুদ্ধে কঠোর আইনগত ব্যবস্থা নিতে মাঠপর্যায়ের কর্মকর্তাদের নির্দেশ দিয়েছেন।",
-        "summary_en": "Inspector General of Police Ali Hossain Fakir directed field-level police officers to take strict legal action against terrorists and extortionists.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-30T14:25:00+00:00",
-        "lead_bn": "পুলিশের মহাপরিদর্শক আলী হোসেন ফকির সন্ত্রাস ও চাঁদাবাজির বিরুদ্ধে কঠোর আইনগত ব্যবস্থা নিতে মাঠপর্যায়ের কর্মকর্তাদের নির্দেশ দিয়েছেন।",
-        "lead_en": "Inspector General of Police Ali Hossain Fakir directed field-level police officers to take strict legal action against terrorists and extortionists.",
-        "bullets_bn": [
-          "পুলিশ সদর দপ্তরে অনুষ্ঠিত নভেম্বর মাসের অপরাধ পর্যালোচনা সভায় এই নির্দেশ দেওয়া হয়।",
-          "অপরাধীদের বিরুদ্ধে আইন প্রয়োগে কোনো ধরনের শৈথিল্য বরদাশত করা হবে না বলে হুঁশিয়ারি দেন আইজিপি।",
-          "মাদক বিস্তার আইন প্রয়োগকারী সংস্থার জন্য বড় চ্যালেঞ্জ উল্লেখ করে এর বিরুদ্ধে কঠোর ব্যবস্থা নেওয়ার আহ্বান জানানো হয়।"
-        ],
-        "bullets_en": [
-          "The instructions were given at the monthly crime review meeting for November held at Police Headquarters.",
-          "The IGP warned that there must be no laxity in enforcing the law against offenders.",
-          "Calling the spread of drugs a major challenge, officials called for strict action against it."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশ সদর দপ্তরে অনুষ্ঠিত নভেম্বর মাসের অপরাধ পর্যালোচনা সভায় অতিরিক্ত আইজিপি আহসান হাবিব পলাশ সভাপতিত্ব করেন। সভায় অপরাধীদের রাজনৈতিক পরিচয়ের ঊর্ধ্বে রেখে বিচারের আওতায় আনার কথা বলা হয়।",
-        "details_en": "Additional IGP Ahsan Habib Palash chaired the monthly crime review meeting for November at Police Headquarters, where officials stated that criminals should not be spared regardless of political affiliation.",
-        "hook_bn": "অপরাধীদের বিরুদ্ধে আইন প্রয়োগে কোনো শৈথিল্য নয়",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "কঠোর নির্দেশ",
-          "পুলিশ মহাপরিদর্শক",
-          "সন্ত্রাসী ও চাঁদাবাজ"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-30T15:07:54.550866+00:00"
-      }
-    },
-    {
-      "story_id": "99ed7097-c995-5846-bbf7-4fb0ccd548bc",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#Pakistan",
-        "#Bangladesh",
-        "#SugarExports",
-        "#TCB"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_da8d2aca569af092d74025c5cbeff908.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-30T15:01:18.673613+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5936,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/pakistan-clears-way-for-sugar-exports-to-bangladesh",
-          "title": "Pakistan clears way for sugar exports to Bangladesh",
-          "snippet": "Pakistan clears way for sugar exports to Bangladesh"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলাদেশকে চিনি রফতানির পথ পরিষ্কার করল পাকিস্তান",
-        "title_en": "Pakistan clears way for sugar exports to Bangladesh",
-        "summary_bn": "পাকিস্তান সরকার বাংলাদেশ সরকারের সঙ্গে সরকারি পর্যায়ে চিনি রফতানির পথ পরিষ্কার করেছে।",
-        "summary_en": "Pakistan has cleared the way for government-to-government sugar exports to Bangladesh.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-30T15:01:18.673613+00:00",
-        "lead_bn": "পাকিস্তান সরকার বাংলাদেশ সরকারের সঙ্গে সরকারি পর্যায়ে চিনি রফতানির পথ পরিষ্কার করেছে।",
-        "lead_en": "Pakistan has cleared the way for government-to-government sugar exports to Bangladesh.",
-        "bullets_bn": [
-          "বাণিজ্যিক লেনদেন সংক্রান্ত মন্ত্রিসভা কমিটি এই অনুমোদন দিয়েছে বলে জানিয়েছে দ্য এক্সপ্রেস ট্রিবিউন।",
-          "ট্রেডিং কর্পোরেশন অফ পাকিস্তান এবং ট্রেডিং কর্পোরেশন অফ বাংলাদেশের মধ্যে পাঁচ বছরের একটি সমঝোতা স্মারক সই হয়েছে।",
-          "এই উদ্যোগের উদ্দেশ্য সরকারি পর্যায়ে বাণিজ্য নতুন সুযোগ সৃষ্টি করা এবং আমদানির বিকল্প উৎস প্রসারিত করা।"
-        ],
-        "bullets_en": [
-          "The cabinet committee on commercial transactions gave the approval, according to The Express Tribune.",
-          "A five-year memorandum of understanding was signed between the Trading Corporation of Pakistan and the Trading Corporation of Bangladesh.",
-          "The initiative is intended to create new opportunities for government-to-government trade and expand alternative sources of imports."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এর আগে গত ২৯ নভেম্বর ঢাকায় ট্রেডিং কর্পোরেশন অফ বাংলাদেশ এবং ট্রেডিং কর্পোরেশন অফ পাকিস্তানের মধ্যে চাল, গম, চিনি, ভোজ্যতেল ও ডালসহ নিত্যপ্রয়োজনীয় পণ্যের বাণিজ্য নিয়ে একটি সমঝোতা স্মারক সই হয়। দ্য এক্সপ্রেস ট্রিবিউন জানিয়েছে, পাকিস্তানি চিনিকল মালিকরা সরকারের কাছে অতিরিক্ত ১০ লাখ টন চিনি কেনা এবং ৫ লাখ টন রফতানির অনুমতির দাবি জানিয়েছিল। পাকিস্তানি বাণিজ্য মন্ত্রণালয়ের কর্মকর্তাদের মতে, বাংলাদেশ বছরে প্রায় ১ লাখ ৮০ হাজার টন চিনি আমদানি করে।",
-        "details_en": "The Trading Corporation of Pakistan received the approval following a five-year memorandum of understanding signed with the Trading Corporation of Bangladesh in Dhaka on Nov 29, covering essentials including rice, wheat, sugar, edible oil and pulses. Pakistani sugar mill owners had threatened to stop buying sugarcane unless the government bought an additional 1 million tonnes of sugar and allowed exports of another 500,000 tonnes, while Pakistani commerce ministry officials stated Bangladesh imports around 180,000 tonnes of sugar annually.",
-        "hook_bn": "পাকিস্তানে বাংলাদেশের জন্য চিনি রফতানির অনুমোদন",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "রাজবাড়ীতে সাবেক এমপি নিক্সন চৌধুরীর এপিএস গ্রেপ্তার",
         "kicker_bn": null,
         "beats_bn": [
-          "চিনি রফতানির অনুমোদন",
-          "পাকিস্তান ও বাংলাদেশ",
-          "সরকারি পর্যায়ের বাণিজ্য"
+          "এপিএস গ্রেপ্তার",
+          "রাজবাড়ী গোয়ালন্দ",
+          "সাবেক এমপি নিক্সন"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T15:07:54.550866+00:00"
+        "checked_at": "2026-12-30T16:05:47.841032+00:00"
       }
     },
     {
-      "story_id": "f6285c20-7a10-5fde-9312-093a6bc759a8",
+      "story_id": "daf8bb0a-43f8-5093-ad06-027d7daf0527",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dGFyZWslMjByYWhtYW4lMjB3YW50cyUyMHdvcmslMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTg2NDY3MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2026-12-30T15:40:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 4.8,
+      "rank_score": 2.2489,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1195751",
+          "title": "বাবা-মায়ের স্বপ্ন পূরণে কাজ করতে চান তারেক রহমান, চাইলেন দোয়া",
+          "snippet": "বাবা-মায়ের স্বপ্ন পূরণে কাজ করতে চান তারেক রহমান, চাইলেন দোয়া"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাবা-মায়ের স্বপ্ন পূরণে কাজ করতে চান তারেক রহমান",
+        "title_en": "Tarek Rahman wants to work to fulfill parents' dreams",
+        "summary_bn": "তারেক রহমান বেগম খালেদা জিয়া এবং জিয়াউর রহমানের নীতি অনুসরণ করে দেশ পরিচালনা করতে দেশবাসীর কাছে দোয়া চেয়েছেন।",
+        "summary_en": "Tarek Rahman has sought the prayers of countrymen to run the country following the policies of Begum Khaleda Zia and Ziaur Rahman.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-30T15:40:00+00:00",
+        "lead_bn": "তারেক রহমান বেগম খালেদা জিয়া এবং জিয়াউর রহমানের নীতি অনুসরণ করে দেশ পরিচালনা করতে দেশবাসীর কাছে দোয়া চেয়েছেন।",
+        "lead_en": "Tarek Rahman has sought the prayers of countrymen to run the country following the policies of Begum Khaleda Zia and Ziaur Rahman.",
+        "bullets_bn": [
+          "তিনি বিএনপির প্রয়াত চেয়ারপারসন বেগম খালেদা জিয়ার নীতি ও আদর্শ অনুসরণের কথা বলেছেন।",
+          "তিনি শহীদ রাষ্ট্রপতি জিয়াউর রহমানের নীতি ও আদর্শ অনুসরণের কথাও উল্লেখ করেছেন।",
+          "তিনি বাবা-মায়ের স্বপ্ন পূরণে কাজ করার জন্য দেশবাসীর কাছে দোয়া চেয়েছেন।"
+        ],
+        "bullets_en": [
+          "He spoke about following the policies and ideals of late BNP chairperson Begum Khaleda Zia.",
+          "He also mentioned following the policies and ideals of martyred president Ziaur Rahman.",
+          "He sought the prayers of countrymen to work toward fulfilling his parents' dreams."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "বাবা-মায়ের স্বপ্ন পূরণে কাজ করতে চান তারেক রহমান",
+        "kicker_bn": null,
+        "beats_bn": [
+          "স্বপ্ন পূরণ",
+          "তারেক রহমান",
+          "দোয়া প্রার্থনা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-30T16:05:47.841032+00:00"
+      }
+    },
+    {
+      "story_id": "bb75a9ed-790e-5913-a0f8-1cb2aa0b8205",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
+        "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#UnitedNations",
-        "#UnitedStates",
-        "#Cuba",
-        "#France"
+        "#UAE",
+        "#Flydubai",
+        "#Israel",
+        "#Oman"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/big_3/public/images/2026/12/30/un_assembly.png",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b34e8380f-1798629432.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-30T14:20:00+00:00",
+      "published_at": "2026-12-30T11:51:06+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0531,
+      "importance_score": 3.4,
+      "rank_score": 0.9052,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/europe/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-1647446",
-          "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-          "snippet": "France, UK make rare break with NATO-ally US over Cuba strikes at UN"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+          "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+          "snippet": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের কিউবা হামলার বিরোধিতা করল যুক্তরাজ্য ও ফ্রান্স",
-        "title_en": "UK and France oppose US strikes on Cuba",
-        "summary_bn": "জাতিসংঘ নিরাপত্তা পরিষদের বৈঠকে যুক্তরাষ্ট্রের কিউবা হামলার নিন্দা জানিয়ে বিরল ভিন্নমত প্রকাশ করেছে যুক্তরাজ্য ও ফ্রান্স।",
-        "summary_en": "Britain and France refused to support US strikes on Cuba at a UN Security Council meeting.",
+        "title_bn": "দুবাই-ইসরায়েল ফ্লাইটের কো-পাইলটের বিরুদ্ধে বিচার শুরু করার নির্দেশ সংযুক্ত আরব আমিরাতের",
+        "title_en": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+        "summary_bn": "ইসরায়েলগামী একটি ফ্লাইটে হামলা ও বিমান ছিনতাই চেষ্টার অভিযোগে এক ব্যক্তির বিচার শুরুর নির্দেশ দিয়েছেন সংযুক্ত আরব আমিরাতের অ্যাটর্নি জেনারেল।",
+        "summary_en": "The attorney general of the United Arab Emirates has ordered that a man stand trial over allegations of attempting to crash a flight to Israel.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-30T14:20:00+00:00",
-        "lead_bn": "জাতিসংঘ নিরাপত্তা পরিষদের বৈঠকে যুক্তরাষ্ট্রের কিউবা হামলার নিন্দা জানিয়ে বিরল ভিন্নমত প্রকাশ করেছে যুক্তরাজ্য ও ফ্রান্স।",
-        "lead_en": "Britain and France refused to support US strikes on Cuba at a UN Security Council meeting.",
+        "published_at": "2026-12-30T11:51:06+00:00",
+        "lead_bn": "ইসরায়েলগামী একটি ফ্লাইটে হামলা ও বিমান ছিনতাই চেষ্টার অভিযোগে এক ব্যক্তির বিচার শুরুর নির্দেশ দিয়েছেন সংযুক্ত আরব আমিরাতের অ্যাটর্নি জেনারেল।",
+        "lead_en": "The attorney general of the United Arab Emirates has ordered that a man stand trial over allegations of attempting to crash a flight to Israel.",
         "bullets_bn": [
-          "ফ্রান্সের প্রতিনিধি জানান, আন্তর্জাতিক আইন লঙ্ঘন করে কিউবায় এই সামরিক পদক্ষেপ নেওয়া হয়েছে।",
-          "যুক্তরাজ্যের রাষ্ট্রদূত সারা ম্যাকইনটশ জানান, সামরিক পদক্ষেপের সপক্ষে কোনো প্রমাণ দেখা যায়নি।",
-          "যুক্তরাষ্ট্রের রাষ্ট্রদূত মাইক ওয়াল্টজ জানান, আমেরিকান হোমল্যান্ড রক্ষার্থে ডোনাল্ড ট্রাম্প এই পদক্ষেপ নিয়েছেন।"
+          "আমিরাতের সরকারি বার্তা সংস্থার তথ্য অনুযায়ী, প্রসিকিউশন এটিকে একটি পূর্বপরিকল্পিত সন্ত্রাসী ষড়যন্ত্র হিসেবে চিহ্নিত করেছে।",
+          "অভিযুক্ত ব্যক্তি ওমানি নাগরিক এবং গণমাধ্যমের প্রতিবেদন অনুযায়ী তার নাম হামাম আল-হাম্মামি।",
+          "অভিযুক্ত কো-পাইলট গত সেপ্টেম্বর মাসে দুবাই থেকে তেল আবিবগামী ফ্লাইটে ককপিটে তার সহকর্মীকে কোপানোর চেষ্টা করেছিলেন।"
         ],
         "bullets_en": [
-          "France's envoy stated the military action against Cuba was undertaken in violation of international law.",
-          "UK Ambassador Sarah MacIntosh stated they have not seen evidence to justify the military action.",
-          "US Ambassador Mike Waltz defended that Donald Trump acted to protect the American homeland."
+          "The Public Prosecution uncovered what was described as a premeditated terrorist plot, according to the Emirates News Agency.",
+          "Media reports have identified the accused man as an Omani national named Hamam al-Hammami.",
+          "In September, the co-pilot allegedly attacked his colleague in the cockpit on the Dubai to Tel Aviv flight."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের হামলাটি চার কিউবান ওয়্যারহাউস ইউনিট ও একটি সামরিক স্থাপনাসহ নেভাল শিপইয়ার্ডে আঘাত হানে। ফরাসি প্রেসিডেন্ট ইমানুয়েল ম্যাক্রোঁর মন্তব্যের জবাবে ডোনাল্ড ট্রাম্প বলেন, যুক্তরাষ্ট্রের গুরুত্বপূর্ণ স্বার্থসংশ্লিষ্ট বিষয়ে মন্তব্য করার মতো অবস্থান ফ্রান্সের নেই।",
-        "details_en": "The US strikes hit four warehouse units, a military facility and a naval shipyard. Donald Trump dismissed France's standing to comment on US interests following Emmanuel Macron's criticism.",
-        "hook_bn": "যুক্তরাষ্ট্রের কিউবা হামলার তীব্র বিরোধিতা",
-        "kicker_bn": "জাতিসংঘ",
+        "details_bn": "আক্রমণের সময় বিমানটি সৌদি আরবের আকাশসীমায় ছিল এবং সৌদির তাবুক বিমানবন্দরে নিরাপদে অবতরণ করে। প্রসিকিউশনের অভিযোগ, অভিযুক্ত ব্যক্তি ইসরায়েলের তেল আবিবের বেন গুরিয়ন বিমানবন্দরে বিমানটি বিধ্বস্ত করার পরিকল্পনা করেছিলেন। এছাড়া আল-কায়েদাকে প্রচার করার উদ্দেশ্যে তৈরি ভিডিও উপাদানও উদ্ধার করেছেন প্রসিকিউটররা। ২০২০ সালে সংযুক্ত আরব আমিরাত ও ইসরায়েলের সম্পর্ক স্বাভাবিক হওয়ার পর দুবাই ইসরায়েলিদের কাছে একটি জনপ্রিয় গন্তব্যে পরিণত হয়েছে।",
+        "details_en": "The airliner was in Saudi airspace when the attack took place and was safely landed at Tabuk airport in Saudi Arabia. UAE prosecutors allege the accused planned to crash the plane into Israel Ben Gurion airport in Tel Aviv. Prosecutors also discovered video material produced by the man intended to promote al-Qaeda. Dubai has become a popular destination for Israelis following a deal that normalised relations between the UAE and Israel in 2020.",
+        "hook_bn": "বিমানে হামলা ও ছিনতাই চেষ্টার বিচার",
+        "kicker_bn": "বিচার শুরু",
         "beats_bn": [
-          "যুক্তরাষ্ট্রের হামলা",
-          "জাতিসংঘে বিরোধ",
-          "কিউবা ইস্যু"
+          "হামলার চেষ্টা",
+          "ফ্লাইট ছিনতাই",
+          "বিচার শুরু"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T15:07:54.550866+00:00"
+        "checked_at": "2026-12-30T16:05:47.841032+00:00"
+      }
+    },
+    {
+      "story_id": "d97b86ea-2b8f-5209-bc0c-c39427a427ba",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Sudan",
+        "#Ethiopia",
+        "#MohieddinSalem",
+        "#RSF"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-30T15:25:56+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 1.7,
+      "rank_score": 0.2783,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+          "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+          "snippet": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সুদান দাবি করেছে ইথিওপিয়া বিদ্রোহী গোষ্ঠীকে তাদের ভূখণ্ড ব্যবহার করতে দিচ্ছে।",
+        "title_en": "Sudan claims Ethiopia has allowed rebel groups to use its territory.",
+        "summary_bn": "সুদানের পররাষ্ট্রমন্ত্রী মোহিদিন সালেম অভিযোগ করেছেন, ইথিওপিয়া বিদ্রোহী গোষ্ঠীকে তাদের ভূখণ্ড ব্যবহার করে প্রতিবেশী দেশে আক্রমণের সুযোগ করে দিয়েছে।",
+        "summary_en": "Sudanese Foreign Minister Mohieddin Salem accused Ethiopia of allowing rebel groups to use its territory to invade a neighbouring country.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-30T15:25:56+00:00",
+        "lead_bn": "সুদানের পররাষ্ট্রমন্ত্রী মোহিদিন সালেম অভিযোগ করেছেন, ইথিওপিয়া বিদ্রোহী গোষ্ঠীকে তাদের ভূখণ্ড ব্যবহার করে প্রতিবেশী দেশে আক্রমণের সুযোগ করে দিয়েছে।",
+        "lead_en": "Sudanese Foreign Minister Mohieddin Salem accused Ethiopia of allowing rebel groups to use its territory to invade a neighbouring country.",
+        "bullets_bn": [
+          "মোহিদিন সালেম বলেছেন সমস্ত প্রমাণ পূর্ব সীমান্তে একটি বিশ্বাসঘাতকতামূলক আগ্রাসনের ইঙ্গিত দিচ্ছে।",
+          "ইথিওপিয়ার পররাষ্ট্র মন্ত্রণালয় সংশ্লিষ্টতার অভিযোগ প্রত্যাখ্যান করেছে।",
+          "জাতিসংঘ নিরাপত্তা পরিষদ সম্প্রতি এই বিষয়ে একটি জরুরি বৈঠক করেছে।"
+        ],
+        "bullets_en": [
+          "Mohieddin Salem said all evidence points to a treacherous act of aggression along the eastern border.",
+          "Ethiopias Ministry of Foreign Affairs rejected accusations of involvement on Saturday.",
+          "The United Nations Security Council held an emergency meeting days later."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গাদারিফ রাজ্যের পূর্বাঞ্চলীয় শহর গাল্লাবাতে লড়াই শুরু হলে হাজার হাজার মানুষ ঘরবাড়ি ছাড়তে বাধ্য হয়। সুদানি সেনা ও বাসিন্দারা জানিয়েছে, ইথিওপিয়া থেকে আন্তঃসীমান্ত হামলা চালিয়ে আরএসএফ এই সংঘর্ষের সূত্রপাত করেছে। সুদান ও ইথিওপিয়া সীমান্তের কাছে সুদানি সেনাবাহিনী এবং আধা সামরিক বাহিনী র‌্যাপিড সাপোর্ট ফোর্সেসের মধ্যে সংঘর্ষের কয়েক দিন পর এই সাক্ষাৎকার নেওয়া হয়।",
+        "details_en": "Fighting broke out last Friday in Gallabat in the eastern state of Gadarif, forcing thousands from their homes. The Sudanese army and residents said the RSF instigated the clashes when it launched a cross-border attack from Ethiopia. The interview came just days after clashes erupted between the Sudanese army and the paramilitary Rapid Support Forces near the border between Sudan and Ethiopia.",
+        "hook_bn": "পূর্ব সীমান্তে বিশ্বাসঘাতকতামূলক আগ্রাসন চালিয়েছে ইথিওপিয়া",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "আগ্রাসন চালিয়েছে",
+          "পূর্ব সীমান্ত",
+          "ইথিওপিয়া"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-30T16:05:47.841032+00:00"
       }
     }
   ]
