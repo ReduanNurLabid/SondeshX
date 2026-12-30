@@ -304,6 +304,15 @@ class Slots(Base):
         self.assertEqual(self.rec()["story_id"], "b")
         self.assertEqual(len(self.sent), 2)
 
+    def test_only_the_same_place_or_topic_waits_not_the_whole_section(self):
+        self.reel_posted(120, hashtags=["#রাজনীতি", "#Governance", "#লালমনিরহাট"])
+        self.story("a", title="লালমনিরহাটে আবার গুলি")
+        self.story("b", importance=7, title="যশোরে সন্দেহভাজন আটক")
+        for sid in "ab":
+            self.db.data["daily_buzz"][sid]["tags"] = ["#Governance"]
+        self.slot()
+        self.assertEqual(self.rec()["story_id"], "b")
+
     def test_weak_and_routine_stories_leave_the_slot_empty(self):
         self.story("a", title="আয়কর রিটার্ন জমার সময় ৩১ জানুয়ারি পর্যন্ত বাড়াল এনবিআর")
         self.story("b", title="ডলারের দাম সামান্য বেড়েছে")
