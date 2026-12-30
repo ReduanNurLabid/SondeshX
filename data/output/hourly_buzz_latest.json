@@ -1,218 +1,312 @@
 {
-  "updated_at": "2026-12-30T00:01:01.191994",
-  "total_stories": 5,
+  "updated_at": "2026-12-30T01:00:51.545813",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "b32d0ffa-47c5-5916-b837-886fbbd0bef2",
-      "primary_category": "tech_innovation",
+      "story_id": "d9fab2a3-2502-5178-99e2-6e136aab965d",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "tech_innovation"
+        "world_diplomacy",
+        "society_education",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Google",
-        "#Gemini",
-        "#Alphabet",
-        "#Cybersecurity"
+        "#SheikhHasina",
+        "#India",
+        "#Bangladesh",
+        "#Petrapole"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/2026-08/Gemini.png",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187701/new-project-18.jpg",
       "image_caption": null,
-      "published_at": "2026-12-29T23:29:30+00:00",
+      "published_at": "2026-12-30T01:01:15.886912+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4237,
+      "importance_score": 9.0,
+      "rank_score": 8.0961,
       "sources": [
         {
-          "name": "The Daily Star Tech",
-          "url": "https://www.thedailystar.net/news/technology/news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-4373296",
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
-          "snippet": "Google says hacker stole code of two Gemini AI models in data breach"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/india-rejects-bangladeshs-allegations-over-hasinas-petrapole-appearance",
+          "title": "India rejects Bangladesh’s allegations over Hasina’s Petrapole appearance",
+          "snippet": "India rejects Bangladesh’s allegations over Hasina’s Petrapole appearance"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গুগলের কৃত্রিম বুদ্ধিমত্তা মডেলের কোড চুরির ঘটনা ঘটেছে",
-        "title_en": "Google says hacker stole code of two Gemini AI models",
-        "summary_bn": "একজন হ্যাকার গুগলের দুটি কৃত্রিম বুদ্ধিমত্তা মডেলের সফটওয়্যার কোড চুরি করেছে বলে কোম্পানিটি জানিয়েছে।",
-        "summary_en": "A hacker stole software code from two of Google's AI models, the company said.",
+        "title_bn": "শেখ হাসিনার পেট্রাপোল উপস্থিতি নিয়ে বাংলাদেশের অভিযোগ প্রত্যাখ্যান ভারতের",
+        "title_en": "India rejects Bangladesh allegations over Sheikh Hasina Petrapole appearance",
+        "summary_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় সাবেক প্রধানমন্ত্রী শেখ হাসিনার পেট্রাপোল সীমান্ত পরিস্থিতি নিয়ে বাংলাদেশের করা অভিযোগ সম্পূর্ণ ভিত্তিহীন বলে প্রত্যাখ্যান করেছে।",
+        "summary_en": "India's Ministry of External Affairs has completely rejected Bangladesh's allegations regarding the incident involving former prime minister Sheikh Hasina at the Petrapole border.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation"
+          "world_diplomacy",
+          "society_education",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T23:29:30+00:00",
-        "lead_bn": "একজন হ্যাকার গুগলের দুটি কৃত্রিম বুদ্ধিমত্তা মডেলের সফটওয়্যার কোড চুরি করেছে বলে কোম্পানিটি জানিয়েছে।",
-        "lead_en": "A hacker stole software code from two of Google's AI models, the company said.",
+        "published_at": "2026-12-30T01:01:15.886912+00:00",
+        "lead_bn": "ভারতের পররাষ্ট্র মন্ত্রণালয় সাবেক প্রধানমন্ত্রী শেখ হাসিনার পেট্রাপোল সীমান্ত পরিস্থিতি নিয়ে বাংলাদেশের করা অভিযোগ সম্পূর্ণ ভিত্তিহীন বলে প্রত্যাখ্যান করেছে।",
+        "lead_en": "India's Ministry of External Affairs has completely rejected Bangladesh's allegations regarding the incident involving former prime minister Sheikh Hasina at the Petrapole border.",
         "bullets_bn": [
-          "গ্রাহক বা প্রশিক্ষণের ডেটায় অননুমোদিত প্রবেশের কোনো লক্ষণ নেই বলে জানিয়েছে গুগল।",
-          "কর্মী পরিচয়ের শংসাপত্র ব্যবহার করে একটি দুর্বলতার সুযোগ নিয়ে ক্লাউড টেস্টিং পরিবেশে প্রবেশ করা হয়।",
-          "নিরাপত্তা বিশেষজ্ঞরা বলেছেন যে কী চুরি হয়েছে তার ওপর নির্ভর করছে এই ঘটনার গুরুত্ব।"
+          "নয়াদিল্লি জানিয়েছে, শেখ হাসিনা বাংলাদেশ সরকারের অনুরোধে এবং একটি বাংলাদেশ বিমান বাহিনীর বিমানে গত ২০২৪ সালের ৫ আগস্ট আইনগতভাবে ভারতে পৌঁছেছিলেন।",
+          "ভারত দাবি করেছে, শেখ হাসিনা গত ২৪ ডিসেম্বর বাংলাদেশে ফেরার স্বেচ্ছায় সিদ্ধান্তের কথা বাংলাদেশর পররাষ্ট্র সচিবকে জানিয়েছিলেন।",
+          "পশ্চিমবঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর আগের দিনের গ্রেপ্তারের পর নিরাপত্তা আশঙ্কার কারণে তার ফেরা ব্যাহত হয় বলে ভারত জানিয়েছে।"
         ],
         "bullets_en": [
-          "Google said there were no signs of unauthorized access to customer or training data.",
-          "A rogue actor exploited a vulnerability involving an employee credential to access a cloud testing environment.",
-          "Cybersecurity experts said the breach's severity depended on what exactly was stolen."
+          "New Delhi stated that Sheikh Hasina arrived in India legally on August 5, 2024, aboard a Bangladesh Air Force aircraft at the request of the Bangladesh government.",
+          "India claimed that Hasina voluntarily decided to return to Bangladesh and communicated her intention to the Bangladeshi foreign secretary on December 24.",
+          "India stated her return was interrupted by security concerns following arrests made by law enforcement authorities in West Bengal the previous day."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশনে একটি ফাইলিংয়ে এই নিরাপত্তা ঘটনার কথা জানিয়েছে অ্যালফাবেট। উন্নত প্রযুক্তি দীর্ঘদিন ধরে হ্যাকারদের গুপ্তচরবৃত্তির লক্ষ্যবস্তু হয়ে আসছে।",
-        "details_en": "Alphabet filed a disclosure on the breach with the US Securities and Exchange Commission, classified under rules for material cybersecurity incidents. Advanced technologies developed by AI firms have long been a focus of espionage.",
-        "hook_bn": "গুগলের কৃত্রিম বুদ্ধিমত্তা মডেলের কোড চুরি",
-        "kicker_bn": "সাইবার হামলা",
+        "details_bn": "ভারতের পক্ষ থেকে জানানো হয়, গণতান্ত্রিক দেশ হিসেবে এবং ঐতিহ্য অনুযায়ী শেখ হাসিনার অবস্থানের সময় তার ওপর কোনো নিষেধাজ্ঞা আরোপ করা হয়নি। গত ২৮ ডিসেম্বর তিনি পশ্চিমবঙ্গের পেট্রাপোল সীমান্ত পেরিয়ে বাংলাদেশে ফেরার চেষ্টা করেন। কিন্তু কঠোর নিরাপত্তাবেষ্টিত সীমান্ত অতিক্রমের সময় গেট বন্ধ পাওয়া যায় এবং দা ও বন্দুকধারী দুর্বৃত্তরা ভারতীয় ভূখণ্ডে ইটপাটকেল নিক্ষেপ করলে তিনি ভারতীয় দিকে ফিরে যেতে বাধ্য হন।",
+        "details_en": "New Delhi stated that as a democratic country, no restrictions were imposed on Hasina during her stay. She sought to return to Bangladesh through the Petrapole border crossing in West Bengal on December 28. However, India said her return was interrupted when the gates were found locked and machete and gun wielding miscreants were pelting stones into Indian territory, prompting her to return to the Indian side.",
+        "hook_bn": "পেট্রাপোল সীমান্তে শেখ হাসিনার ফেরা নিয়ে ভারতের বিবৃতি",
+        "kicker_bn": null,
         "beats_bn": [
-          "কোড চুরি",
-          "গুগল",
-          "কৃত্রিম বুদ্ধিমত্তা"
+          "ফেরা নিয়ে বিতর্ক",
+          "পেট্রাপোল সীমান্ত",
+          "ভারতের বিবৃতি"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 9.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T00:02:31.877722+00:00"
+        "checked_at": "2026-12-30T01:02:22.510898+00:00"
       }
     },
     {
-      "story_id": "fe931c91-ba08-573b-801d-2da28445908b",
-      "primary_category": "economy_business",
+      "story_id": "405b0bb3-e712-5704-ab93-e2a8f27ae120",
+      "primary_category": "pop_culture",
       "interest_categories": [
-        "economy_business",
-        "tech_innovation"
+        "pop_culture",
+        "world_diplomacy",
+        "tech_innovation",
+        "society_education"
       ],
       "region": "national",
       "tags": [
-        "#DarazBangladesh",
-        "#Layoffs"
+        "#GameOfThrones",
+        "#MountAndBlade",
+        "#WarnerBros"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/images/2023/02/07/daraz-bangladesh_0.jpg",
+      "image_url": "https://images.unsplash.com/photo-1757073797165-f03ce4f41608?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8d2FybmVyJTIwYnJvdGhlcnMlMjBzaHV0JTIwZG93biUyMGVudGVydGFpbm1lbnR8ZW58MXwwfHx8MTc5ODU5MjUxMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-29T11:17:08+00:00",
+      "published_at": "2026-12-29T17:47:27+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 1.1975,
+      "importance_score": 9.5,
+      "rank_score": 5.9411,
       "sources": [
         {
-          "name": "The Daily Star Tech",
-          "url": "https://www.thedailystar.net/news/technology/news/daraz-bangladesh-confirms-fresh-job-cuts-4372751",
-          "title": "Daraz Bangladesh confirms fresh job cuts",
-          "snippet": "Daraz Bangladesh confirms fresh job cuts"
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+          "title": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
+          "snippet": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringeme"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দারাজ বাংলাদেশ নতুন করে কর্মী ছাঁটাই শুরু করেছে",
-        "title_en": "Daraz Bangladesh confirms fresh job cuts",
-        "summary_bn": "অপারেটিং মডেল পরিবর্তনের অংশ হিসেবে নতুন করে কর্মী ছাঁটাইয়ের সিদ্ধান্ত নিয়েছে ই-কমার্স প্রতিষ্ঠান দারাজ বাংলাদেশ।",
-        "summary_en": "Daraz Bangladesh is making a fresh round of layoffs as part of changes to its operating model and organisational structure.",
+        "title_bn": "ওয়ার্নার ব্রাদার্স গেম অব থ্রোনস মড বন্ধ করে দিয়েছে।",
+        "title_en": "Warner Brothers shut down Game of Thrones mod.",
+        "summary_bn": "মাউন্ট অ্যান্ড ব্লেড কমিউনিটিতে বিরোধের জেরে জনপ্রিয় গেম অব থ্রোনস মড বন্ধ করে দিয়েছে ওয়ার্নার ব্রাদার্স।",
+        "summary_en": "A dispute in the Mount and Blade community led Warner Bros. to shut down a popular Game of Thrones mod.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "tech_innovation"
+          "pop_culture",
+          "world_diplomacy",
+          "tech_innovation",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T11:17:08+00:00",
-        "lead_bn": "অপারেটিং মডেল পরিবর্তনের অংশ হিসেবে নতুন করে কর্মী ছাঁটাইয়ের সিদ্ধান্ত নিয়েছে ই-কমার্স প্রতিষ্ঠান দারাজ বাংলাদেশ।",
-        "lead_en": "Daraz Bangladesh is making a fresh round of layoffs as part of changes to its operating model and organisational structure.",
+        "published_at": "2026-12-29T17:47:27+00:00",
+        "lead_bn": "মাউন্ট অ্যান্ড ব্লেড কমিউনিটিতে বিরোধের জেরে জনপ্রিয় গেম অব থ্রোনস মড বন্ধ করে দিয়েছে ওয়ার্নার ব্রাদার্স।",
+        "lead_en": "A dispute in the Mount and Blade community led Warner Bros. to shut down a popular Game of Thrones mod.",
         "bullets_bn": [
-          "কতজন কর্মী চাকরি হারাচ্ছেন কিংবা কোন বিভাগগুলো ক্ষতিগ্রস্ত হয়েছে, তা প্রকাশ করেনি প্রতিষ্ঠানটি।",
-          "প্রভাবিত কর্মীদের আইনগত প্রয়োজনের অতিরিক্ত বিচ্ছেদ প্যাকেজ দেওয়া হবে বলে জানিয়েছে দারাজ।",
-          "গ্রাহক, বিক্রেতা ও ব্যবসায়িক অংশীদারদের চাহিদায় সম্পদ ব্যবহারের কথা জানিয়েছে প্রতিষ্ঠানটি।"
+          "কপিরাইট লঙ্ঘন এবং বিগট্রি বা কুসংস্কারের অভিযোগের ভিত্তিতে মডটি সরিয়ে নেওয়া হয়েছে।",
+          "ওয়ার্নার ব্রাদার্স এই পদক্ষেপটি নিয়েছে বলে জানানো হয়েছে।",
+          "মাউন্ট অ্যান্ড ব্লেড টু গেমের জন্য মডটি তৈরি করা হয়েছিল।"
         ],
         "bullets_en": [
-          "The company did not disclose how many employees would lose jobs or which departments were affected.",
-          "Affected employees will receive separation packages that exceed statutory requirements, according to Daraz.",
-          "Daraz said it would direct its resources towards the needs of customers, sellers and business partners."
+          "The mod was taken down amid allegations of copyright infringement and bigotry.",
+          "Warner Bros. is said to have shut down the mod.",
+          "The mod was made for Mount and Blade 2."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "চলতি বছরের মে মাসে প্রায় ১০০ কর্মীকে ছাঁটাই করেছিল দারাজ। পরে জুনে দেশ ছাড়ার গুঞ্জন অস্বীকার করে প্রতিষ্ঠানটি, যা ১৬টি ডেলিভারি হাব বন্ধের পর ছড়িয়েছিল। এর আগে ২০২৩ এবং ২০২৪ সালেও কর্মী ছাঁটাই করেছিল তারা। ২০২৪ সালের ফেব্রুয়ারিতে জানা গিয়েছিল, এই ছাঁটাই প্রায় ৯০০ পূর্ণকালীন কর্মীর ৩৫ শতাংশ পর্যন্ত প্রভাবিত করতে পারে।",
-        "details_en": "The announcement comes months after the company reportedly laid off around 100 employees in May. In June, Daraz denied rumours that it was leaving Bangladesh, speculation that grew after it closed 16 of its 100 delivery hubs. The company also cut jobs in 2023 and 2024, with sources earlier indicating potential impacts on 35 percent of its roughly 900 full-time staff.",
-        "hook_bn": "দারাজে নতুন করে কর্মী ছাঁটাই",
-        "kicker_bn": null,
+        "details_bn": "মাউন্ট অ্যান্ড ব্লেড কমিউনিটিতে একটি বিরোধের কারণে এই পরিস্থিতি তৈরি হয়। এর ফলে ওয়ার্নার ব্রাদার্স জনপ্রিয় গেম অব থ্রোনস মড বন্ধ করতে বাধ্য হয়।",
+        "details_en": "A dispute in the Mount and Blade community is said to have led Warner Bros. to shut down a popular Game of Thrones mod.",
+        "hook_bn": "বন্ধ হলো গেম অব থ্রোনস মড",
+        "kicker_bn": "কপিরাইট লঙ্ঘন",
         "beats_bn": [
-          "কর্মী ছাঁটাই",
-          "দারাজ বাংলাদেশ",
-          "নতুন সিদ্ধান্ত"
+          "মড বন্ধ",
+          "ওয়ার্নার ব্রাদার্স",
+          "কপিরাইট লঙ্ঘন"
         ],
         "share_value": false,
-        "question_bn": "অনলাইন কেনাকাটার এই বাজারে ই-কমার্স খাতের এই পরিস্থিতিকে আপনি কীভাবে দেখছেন?"
+        "question_bn": "জনপ্রিয় গেমের মড বন্ধ হয়ে যাওয়া নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 5.0,
+      "desk_importance": 9.0,
       "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
+      "trending": true,
+      "social_appeal": 9.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T00:02:31.877722+00:00"
+        "checked_at": "2026-12-30T01:02:22.510898+00:00"
       }
     },
     {
-      "story_id": "b3c924f0-51f6-5ef9-a401-a1fdd775a55c",
-      "primary_category": "tech_innovation",
+      "story_id": "5c4ad24c-c96e-5f30-9f5a-505056e592f9",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "tech_innovation"
+        "climate_environment",
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#BRACFisheriesEnterprise",
-        "#DITECH",
-        "#Robonexus"
+        "#Climate",
+        "#Environment"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2026-12/MoU.jpg",
+      "image_url": "https://images.unsplash.com/photo-1612180451145-6d883a0b88b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmVycnklMjBzZXJ2aWNlcyUyMGRhdWxhdGRpYSUyMHBhdHVyaWElMjBlbnZpcm9ubWVudHxlbnwxfDB8fHwxNzk4NTkyNTIwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-29T10:19:24+00:00",
+      "published_at": "2026-12-30T00:32:55+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 1.1327,
+      "importance_score": 6.25,
+      "rank_score": 3.7993,
       "sources": [
         {
-          "name": "The Daily Star Tech",
-          "url": "https://www.thedailystar.net/news/technology/news/brac-fisheries-enterprise-and-ditech-sign-mou-roll-out-robonexuss-smart-aquaculture-solution-4372691",
-          "title": "BRAC Fisheries Enterprise and DITECH sign MoU to roll out Robonexus’s smart aquaculture solution",
-          "snippet": "BRAC Fisheries Enterprise and DITECH sign MoU to roll out Robonexus’s smart aquaculture solution"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1195393",
+          "title": "ঘন কুয়াশায় দৌলতদিয়া-পাটুরিয়া রুটে ফেরি চলাচল বন্ধ",
+          "snippet": "ঘন কুয়াশায় দৌলতদিয়া-পাটুরিয়া রুটে ফেরি চলাচল বন্ধ"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/509054",
+          "title": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
+          "snippet": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ব্র্যাক ফিশারিজ ও ডিকটেক স্মার্ট অ্যাকুয়াকালচার সলিউশন চালু করতে সমঝোতা স্মারক সই করেছে।",
-        "title_en": "BRAC Fisheries Enterprise and DITECH sign MoU to roll out smart aquaculture solution.",
-        "summary_bn": "ব্র্যাক ফিশারিজ এন্টারপ্রাইজ এবং ডেক্কো আইএসএইচও টেকনোলজিস লিমিটেড রোবোনাক্সাসের আইওটি-ভিত্তিক স্মার্ট অ্যাকুয়াকালচার সলিউশন বাস্তবায়নে একটি সমঝোতা স্মারক সই করেছে।",
-        "summary_en": "BRAC Fisheries Enterprise and Dekko ISHO Technologies Ltd. signed a Memorandum of Understanding to implement Robonexus’s IoT-based Smart Aquaculture Solution.",
+        "title_bn": "ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া নৌরুটে ফেরি চলাচল বন্ধ রয়েছে।",
+        "title_en": "Ferry services on the Daulatdia-Paturia route remain suspended due to dense fog.",
+        "summary_bn": "ঘন কুয়াশার কারণে দেশের দক্ষিণ-পশ্চিমঞ্চলের গুরুত্বপূর্ণ প্রবেশদ্বার হিসেবে পরিচিত দৌলতদিয়া-পাটুরিয়া নৌরুটে ফেরি চলাচল বন্ধ রয়েছে।",
+        "summary_en": "Ferry services on the Daulatdia-Paturia route, known as an important gateway to the southwestern region of the country, are suspended due to dense fog.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation"
+          "climate_environment",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T10:19:24+00:00",
-        "lead_bn": "ব্র্যাক ফিশারিজ এন্টারপ্রাইজ এবং ডেক্কো আইএসএইচও টেকনোলজিস লিমিটেড রোবোনাক্সাসের আইওটি-ভিত্তিক স্মার্ট অ্যাকুয়াকালচার সলিউশন বাস্তবায়নে একটি সমঝোতা স্মারক সই করেছে।",
-        "lead_en": "BRAC Fisheries Enterprise and Dekko ISHO Technologies Ltd. signed a Memorandum of Understanding to implement Robonexus’s IoT-based Smart Aquaculture Solution.",
+        "published_at": "2026-12-30T00:32:55+00:00",
+        "lead_bn": "ঘন কুয়াশার কারণে দেশের দক্ষিণ-পশ্চিমঞ্চলের গুরুত্বপূর্ণ প্রবেশদ্বার হিসেবে পরিচিত দৌলতদিয়া-পাটুরিয়া নৌরুটে ফেরি চলাচল বন্ধ রয়েছে।",
+        "lead_en": "Ferry services on the Daulatdia-Paturia route, known as an important gateway to the southwestern region of the country, are suspended due to dense fog.",
         "bullets_bn": [
-          "সমঝোতা স্মারক সই অনুষ্ঠানে রোবোনাক্সাস ডিকটেক-এর প্রযুক্তি অংশীদার হিসেবে কাজ করার কথা জানানো হয়।",
-          "ঢাকায় ব্র্যাক ফিশারিজ এন্টারপ্রাইজ কার্যালয়ে এই সমঝোতা স্মারক সই অনুষ্ঠান অনুষ্ঠিত হয়।",
-          "উভয় প্রতিষ্ঠানের কর্মকর্তারা এই সহযোগিতায় উপস্থিত ছিলেন।"
+          "ঘন কুয়াশার কারণে দৌলতদিয়া-পাটুরিয়া নৌরুটে ফেরি চলাচল বন্ধ রাখা হয়েছে।",
+          "দৌলতদিয়া-পাটুরিয়া রুটটি দেশের দক্ষিণ-পশ্চিমঞ্চলের একটি গুরুত্বপূর্ণ প্রবেশদ্বার হিসেবে পরিচিত।",
+          "ফেরি চলাচল বন্ধ থাকার বিষয়টি জাগো নিউজ ২৪ এবং ঢাকা পোস্টের প্রতিবেদনে জানানো হয়েছে।"
         ],
         "bullets_en": [
-          "Robonexus will serve as the Technology Partner of DITECH under this collaboration according to the press release.",
-          "The MoU signing ceremony took place at the BRAC Fisheries Enterprise office in Dhaka.",
-          "Officials and representatives from both organisations attended the ceremony."
+          "Ferry operations have been halted on the Daulatdia-Paturia route due to dense fog.",
+          "The Daulatdia-Paturia route is known as an important gateway to the southwestern region of the country.",
+          "The suspension of ferry services was reported in Jago News 24 and Dhaka Post."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "স্মার্ট অ্যাকুয়াকালচার সলিউশন চালু করতে ব্র্যাক ও ডিকটেক চুক্তি",
+        "hook_bn": "দৌলতদিয়া-পাটুরিয়া নৌরুটে ফেরি চলাচল বন্ধ",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "ফেরি চলাচল বন্ধ",
+          "দৌলতদিয়া-পাটুরিয়া নৌরুট",
+          "ঘন কুয়াশা"
+        ],
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-30T01:02:22.510898+00:00"
+      }
+    },
+    {
+      "story_id": "f3056373-f902-5bfa-8b7a-19ca981e886a",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#AnindaIslamAmit",
+        "#DMCH",
+        "#Jashore",
+        "#Narail"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187702/new-project-19.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-30T01:01:15.886912+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4988,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/amit-visits-injured-police-member-others-at-dmch",
+          "title": "Amit visits injured police member, others at DMCH",
+          "snippet": "Amit visits injured police member, others at DMCH"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আহত পুলিশ ও রাজনৈতিক কর্মীদের দেখতে ঢাকা মেডিকেল কলেজ হাসপাতালে গেলেন অনিন্দ্য ইসলাম অমিত।",
+        "title_en": "Aninda Islam Amit visits injured police member and others at DMCH.",
+        "summary_bn": "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের প্রতিমন্ত্রী অনিন্দ্য ইসলাম অমিত ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন আহতদের দেখতে যান।",
+        "summary_en": "State Minister for Power, Energy and Mineral Resources Aninda Islam Amit visited Dhaka Medical College Hospital to see injured individuals.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-30T01:01:15.886912+00:00",
+        "lead_bn": "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয়ের প্রতিমন্ত্রী অনিন্দ্য ইসলাম অমিত ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন আহতদের দেখতে যান।",
+        "lead_en": "State Minister for Power, Energy and Mineral Resources Aninda Islam Amit visited Dhaka Medical College Hospital to see injured individuals.",
+        "bullets_bn": [
+          "প্রতিমন্ত্রী হাসপাতালের নিবিড় পরিচর্যা কেন্দ্রে যশার সিভিল সার্জনের গাড়ির চালক জিয়াকে দেখেন।",
+          "তিনি যশোরে পুলিশের ওপর গুলিবর্ষণে আহত গোয়েন্দা শাখা কনস্টেবল শেখ আসাদুল ইসলাম আসাদের খোঁজ নেন।",
+          "তিনি কালনা সেতুর কাছে আহত নড়াইল লোহাগাড়ার বিএনপি কর্মী আমিনুল মোল্লার চিকিৎসার খোঁজ নেন।"
+        ],
+        "bullets_en": [
+          "The state minister visited Zia, the driver of the Jashore Civil Surgeon vehicle, in the hospital Intensive Care Unit.",
+          "He enquired about the condition of Detective Branch constable Sheikh Asadul Islam Asad, who was injured in a shooting.",
+          "He enquired about the treatment of Aminul Mollah, a BNP activist from Lohagara in Narail who was seriously injured."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "যশোরে সিভিল সার্জনের গাড়িতে বোমা হামলা এবং পুলিশের ওপর গুলিবর্ষণের ঘটনা ঘটে। একই হামলায় সাব-ইনস্পেক্টর বাবলা দাস নিহত হন এবং বেশ কয়েকজন পুলিশ সদস্য আহত হন। অপরদিকে নড়াইল লোহাগাড়ার কালনা সেতুর কাছে বিএনপি কর্মী আমিনুল মোল্লা হামলায় গুরুতর আহত হন।",
+        "details_en": "Miscreants carried out a bomb attack on the Jashore Civil Surgeon vehicle and a shooting incident on police in Jashore, killing Sub-Inspector Babla Das and injuring several personnel. A BNP activist was also injured in an attack near Kalna Bridge in Narail.",
+        "hook_bn": "ঢাকায় চিকিৎসাধীন আহতদের দেখতে গেলেন প্রতিমন্ত্রী",
         "kicker_bn": null,
         "beats_bn": [
-          "স্মার্ট অ্যাকুয়াকালচার",
-          "ব্র্যাক ও ডিকটেক",
-          "চুক্তি সই"
+          "চিকিৎসাধীন আহত",
+          "ঢাকা মেডিকেল",
+          "প্রতিমন্ত্রী অমিত"
         ],
         "share_value": false,
-        "question_bn": "প্রযুক্তির ব্যবহার কীভাবে বাংলাদেশের মৎস্য ও জলজ চাষ শিল্পকে এগিয়ে নিতে পারে বলে আপনি মনে করেন?"
+        "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -220,157 +314,160 @@
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T00:02:31.877722+00:00"
+        "checked_at": "2026-12-30T01:02:22.510898+00:00"
       }
     },
     {
-      "story_id": "4c948278-1d32-5473-bd80-4f2322bac778",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
-      ],
-      "region": "international",
-      "tags": [
-        "#Houthis",
-        "#SaudiArabia",
-        "#Yemen",
-        "#RedSea"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1592487501226-7ed5e5dc80f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZGlwbG9tYWN5JTIwd29ybGQlMjBwb2xpdGljcyUyMGZsYWd8ZW58MXwwfHx8MTc5ODU4ODkzMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-29T23:52:09+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.567,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece",
-          "title": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
-          "snippet": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সৌদি আরবের জ্বালানি স্থাপনায় হামলা চালিয়েছে ইয়েমেনের হুথিরা।",
-        "title_en": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia.",
-        "summary_bn": "ইয়েমেনের হুথিরা জানিয়েছে, তারা গত ২৯ ডিসেম্বর দক্ষিণ সৌদি আরবের নাজরান ও জাজান অঞ্চলের জ্বালানি স্থাপনায় হামলা চালিয়েছে।",
-        "summary_en": "Yemen’s Houthis said late on Tuesday they had attacked energy facilities in the southern Saudi regions of Najran and Jazan.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-29T23:52:09+00:00",
-        "lead_bn": "ইয়েমেনের হুথিরা জানিয়েছে, তারা গত ২৯ ডিসেম্বর দক্ষিণ সৌদি আরবের নাজরান ও জাজান অঞ্চলের জ্বালানি স্থাপনায় হামলা চালিয়েছে।",
-        "lead_en": "Yemen’s Houthis said late on Tuesday they had attacked energy facilities in the southern Saudi regions of Najran and Jazan.",
-        "bullets_bn": [
-          "হামলার লক্ষ্য ছিল ইয়াংবু শহরের পূর্বে অবস্থিত আরামকোর একটি পাম্পিং স্টেশন।",
-          "সৌদি আরবের লোহিত সাগরের সব বন্দর অবিলম্বে খালি করার নির্দেশ দিয়েছে হুথিরা।",
-          "জেদ্দাসহ সাতটি সৌদি বন্দর খালি করার জন্য হুথি পরিচালিত মানবিক অপারেশন সমন্বয় কেন্দ্র নোটিশ দিয়েছে।"
-        ],
-        "bullets_en": [
-          "The attack also targeted an Aramco pumping station east of Yanbu, Saudi Arabia's key Red Sea oil export hub.",
-          "The Houthis called for the immediate evacuation of all Saudi ports on the Red Sea.",
-          "A notice issued by the Houthi-run Humanitarian Operations Coordination Centre covered seven Saudi ports."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ইয়েমেনের লোহিত সাগর উপকূলে ইরান সমর্থিত গোষ্ঠীটি কৌশলগত এলাকা দখলের পর থেকে সৌদি আরব ও হুথিদের মধ্যে লড়াই তীব্র হয়েছে। আরব উপদ্বীপের পশ্চিম দিকে তারা বাব আল-মান্দেব প্রণালীর দিকে অগ্রসর হচ্ছিল। পারস্য উপসাগরের হরমুজ প্রণালীর বিকল্প হিসেবে পারস্য উপসাগরীয় তেল উৎপাদকদের জন্য লোহিত সাগরের প্রবেশাধিকার অত্যন্ত গুরুত্বপূর্ণ।",
-        "details_en": "Fighting between Saudi Arabia and the Houthis has intensified since the Iran-aligned group captured strategic areas along Yemen’s Red Sea coast in September, advancing towards the Bab el-Mandeb Strait on the western side of the Arabian Peninsula. Red Sea access is essential for Gulf oil producers as an alternative to the Strait of Hormuz on the other side of the peninsula.",
-        "hook_bn": "সৌদি বন্দরে হুথিদের হামলার হুঁশিয়ারি",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "জ্বালানি স্থাপনায় হামলা",
-          "সৌদি আরব",
-          "সাত বন্দর খালি"
-        ],
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-30T00:02:31.877722+00:00"
-      }
-    },
-    {
-      "story_id": "a8bd19ea-f9c0-5f41-b72d-307e686e7059",
+      "story_id": "12da7666-6e03-5fe5-9e28-e2e498f49f38",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#DonaldTrump",
-        "#Israel",
-        "#Cuba",
-        "#Iran"
+        "#Russia",
+        "#Kyiv",
+        "#VolodymyrZelenskyy",
+        "#VitaliKlitschko"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/3nw6pn/article71870445.ece/alternates/LANDSCAPE_1200/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE.JPG",
+      "image_url": "https://th-i.thgim.com/public/incoming/htpk3j/article71871113.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_52487.jpg",
       "image_caption": null,
-      "published_at": "2026-12-29T23:19:03+00:00",
+      "published_at": "2026-12-30T00:50:29+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3994,
+      "importance_score": 6.0,
+      "rank_score": 3.5611,
       "sources": [
         {
           "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say/article71870412.ece",
-          "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-          "snippet": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say"
+          "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
+          "title": "Russia fires missiles on Kyiv, hours before New Year truce",
+          "snippet": "Russia fires missiles on Kyiv, hours before New Year truce"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কিউবায় ড্রোন হুমকির অভিযোগে ডোনাল্ড ট্রাম্পকে গোয়েন্দা তথ্য দিয়েছিল ইসরায়েল।",
-        "title_en": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say.",
-        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প গত বছর ইসরায়েলি গোয়েন্দা তথ্য পেয়েছিলেন যে ইরান কিউবায় ড্রোন সরবরাহ করেছে।",
-        "summary_en": "U.S. President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba.",
+        "title_bn": "নতুন বছরের চুক্তির আগে কিয়েভে রাশিয়ার ক্ষেপণাস্ত্র হামলা",
+        "title_en": "Russia fires missiles on Kyiv before New Year truce",
+        "summary_bn": "রাশিয়ার একটি ক্ষেপণাস্ত্র হামলায় ৩০ ডিসেম্বর ২০২৬ তারিখে ইউক্রেনের রাজধানী কিয়েভে বিস্ফোরণ ঘটে।",
+        "summary_en": "Blasts rang out over the Ukrainian capital on December 30, 2026 from a Russian missile attack.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-29T23:19:03+00:00",
-        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প গত বছর ইসরায়েলি গোয়েন্দা তথ্য পেয়েছিলেন যে ইরান কিউবায় ড্রোন সরবরাহ করেছে।",
-        "lead_en": "U.S. President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba.",
+        "published_at": "2026-12-30T00:50:29+00:00",
+        "lead_bn": "রাশিয়ার একটি ক্ষেপণাস্ত্র হামলায় ৩০ ডিসেম্বর ২০২৬ তারিখে ইউক্রেনের রাজধানী কিয়েভে বিস্ফোরণ ঘটে।",
+        "lead_en": "Blasts rang out over the Ukrainian capital on December 30, 2026 from a Russian missile attack.",
         "bullets_bn": [
-          "ইসরায়েলি গোয়েন্দা তথ্যে ইঙ্গিত দেওয়া হয়েছিল যে একটি লক্ষ্য হতে পারে ফ্লোরিডায় ডোনাল্ড ট্রাম্পের মার-আ-লাগো বাসভবন।",
-          "কিউবার সামরিক সুবিধার ওপর চালানো বিমান হামলার পক্ষে যুক্তি দিয়েছেন ডোনাল্ড ট্রাম্প ও তাঁর সহযোগীরা।",
-          "মার্কিন গোয়েন্দা প্রতিবেদন গত বছরের মূল ইসরায়েলি প্রতিবেদনটিকে সমর্থন করেনি।"
+          "কিয়েভের দ্নিপ্রো নদীর পূর্ব তীরে দুটি স্থানে আঘাতের ঘটনা রেকর্ড করা হয়েছে বলে জানান মেয়র ভিটালি ক্লিটশকো।",
+          "যুক্তরাষ্ট্রের মধ্যস্থতায় একটি ৪৮ ঘণ্টার যুদ্ধবিরতি ৩০ ডিসেম্বর ২০২৬ তারিখে স্থানীয় সময় ২১:০১ জিএমটিতে কার্যকর হওয়ার কথা রয়েছে।",
+          "দ্বিতীয় বিশ্বযুদ্ধের পর ইউরোপের সবচেয়ে রক্তক্ষয়ী এই যুদ্ধ বন্ধে দীর্ঘমেয়াদি কোনো চুক্তি বা যুদ্ধবিরতির অগ্রগতি হয়নি।"
         ],
         "bullets_en": [
-          "The intelligence suggested that one of the targets could be Mr. Trump’s Mar-a-Lago residence in Florida.",
-          "Mr. Trump and his aides have justified air strikes against Cuban military facilities by arguing that the country's drone program posed a danger.",
-          "U.S. intelligence reporting over the last year has not corroborated the original Israeli report."
+          "Hits were recorded at two sites on the eastern bank of the Dnipro river, Kyiv Mayor Vitali Klitschko said.",
+          "A 48-hour pause in fighting is due to come into effect at 2101 GMT on December 30, 2026, brokered by the United States.",
+          "There has been no progress towards a long-term ceasefire or deal to end the war, Europe's bloodiest since World War II."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মার্কিন জাতীয় নিরাপত্তা দলের সদস্যরা ২০২৫ সালের গ্রীষ্মে ওভাল অফিসে ক্যাবিনেট সদস্য ও অন্যান্য কর্মকর্তাদের উপস্থিতিতে ডোনাল্ড ট্রাম্পকে এই গোয়েন্দা তথ্য জানান। কিউবার ড্রোন প্রযুক্তি আদিম ও পুরোনো বলে মনে করেন মার্কিন গোয়েন্দা বিভাগের পরিচিত বিশেষজ্ঞরা ও আইনপ্রণেতারা। হাভানায় একটি কথিত ড্রোন কারখানায় হামলার সিদ্ধান্তে ইসরায়েলি গোয়েন্দা তথ্য কোনো ভূমিকা রেখেছিল কি না, তা নির্ধারণ করতে পারেনি রয়টার্স। মার্কিন গোয়েন্দা তথ্য ইঙ্গিত করে যে কিউবা ইরান থেকে প্রযুক্তি অর্জনের চেষ্টা করেছে, তবে ড্রোন সরবরাহ বা ইরানের সেগুলো দিয়ে যুক্তরাষ্ট্র আক্রমণের পরিকল্পনার বিষয়টি নিশ্চিত করে না।",
-        "details_en": "Members of Mr. Trump’s national security team informed him of the Israeli intelligence over the summer of 2025 during Oval Office meetings. Experts and lawmakers have cast doubt on the threat, saying Cuba's drone technology appears rudimentary. Reuters could not determine what role Israeli intelligence played in the decision to attack Havana. U.S. intelligence indicates Cuba attempted to acquire technology from Iran but does not confirm drone delivery.",
-        "hook_bn": "কিউবায় ড্রোন হুমকির তথ্য দিয়েছিল ইসরায়েল",
-        "kicker_bn": "গোয়েন্দা তথ্য",
+        "details_bn": "যুক্তরাষ্ট্রের মধ্যস্থতায় ক্রিসমাস ও নতুন বছরের জন্য তিনটি যুদ্ধবিরতির মধ্যে এটি দ্বিতীয় যুদ্ধবিরতি। এর আগে প্রেসিডেন্ট ভলোদিমির জেলেনস্কি সতর্ক করেছিলেন যে ক্রিসমাসের আগের মতো এবারও নতুন বছরের ছুটির আগে ইউক্রেনের ওপর বড় ধরনের হামলা চালাবে রাশিয়া।",
+        "details_en": "This is the second of three Christmas and New Year ceasefires brokered by the United States. President Volodymyr Zelenskyy had warned that Russia would launch a major strike on Ukraine ahead of the truce, just as it did ahead of a Christmas truce.",
+        "hook_bn": "কিয়েভে রাশিয়ার ক্ষেপণাস্ত্র হামলা",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "ড্রোন হুমকি",
-          "ইসরায়েল ও কিউবা",
-          "গোয়েন্দা তথ্য"
+          "ক্ষেপণাস্ত্র হামলা",
+          "কিয়েভ",
+          "রাশিয়ার হামলা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-30T01:02:22.510898+00:00"
+      }
+    },
+    {
+      "story_id": "b7c3271f-625f-537f-9d09-17a555a5c57b",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "international",
+      "tags": [
+        "#Meta",
+        "#AlexandrWang",
+        "#TheNewYorkTimes"
+      ],
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "image_caption": null,
+      "published_at": "2026-12-29T22:44:41+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.1909,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "snippet": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "snippet": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মেটার এআই প্রধান মানুষ সম্পর্কে অবমূল্যায়নমূলক মন্তব্য করেছেন",
+        "title_en": "Meta AI chief made derogatory remarks about humans",
+        "summary_bn": "মেটার এআই প্রধান আলেকজান্ডার ওয়াং এক ব্যক্তিগত অনুষ্ঠানে মানবজাতিকে বোকা বলে মন্তব্য করেছেন এবং কৃত্রিম বুদ্ধিমত্তার ভবিষ্যৎ নিয়ে পূর্বাভাস দিয়েছেন।",
+        "summary_en": "Meta AI chief Alexandr Wang called humans stupid at a private event and made predictions about the future of artificial intelligence.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-29T22:44:41+00:00",
+        "lead_bn": "মেটার এআই প্রধান আলেকজান্ডার ওয়াং এক ব্যক্তিগত অনুষ্ঠানে মানবজাতিকে বোকা বলে মন্তব্য করেছেন এবং কৃত্রিম বুদ্ধিমত্তার ভবিষ্যৎ নিয়ে পূর্বাভাস দিয়েছেন।",
+        "lead_en": "Meta AI chief Alexandr Wang called humans stupid at a private event and made predictions about the future of artificial intelligence.",
+        "bullets_bn": [
+          "দ্য নিউ ইয়র্ক টাইমসের প্রাপ্ত একটি রেকর্ডিংয়ে এই মন্তব্যগুলো পাওয়া গেছে।",
+          "আলেকজান্ডার ওয়াং বলেছেন এআই ব্যবসা তৈরিতে মানুষের চেয়ে ভালো হবে।",
+          "তিনি এমন এক সমাজের ভবিষ্যদ্বাণী করেছেন যেখানে মানুষ কাজ করবে না।"
+        ],
+        "bullets_en": [
+          "The remarks were found in a recording obtained by The New York Times.",
+          "Alexandr Wang said AI will be better at building businesses than humans.",
+          "He predicted a society where humans do not work."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মেটার ২৯ বছর বয়সী এআই প্রধান আলেকজান্ডার ওয়াং এই বছরের একটি ব্যক্তিগত অনুষ্ঠানে স্টার্টআপ প্রতিষ্ঠাতাদের সামনে এই বক্তব্য দেন। দ্য নিউ ইয়র্ক টাইমসের প্রতিবেদন অনুযায়ী, তিনি বলেন যে তার কোম্পানি ও অন্যদের তৈরি এআই একসময় মানুষের সক্ষমতাকে ছাড়িয়ে যাবে। টেকক্রাঞ্চ জানিয়েছে, মেটা এতদিন এআই সম্পর্কে একটি সুন্দর গল্প প্রচার করে আসছে, তবে এর প্রধান এআই কর্মকর্তা ব্যক্তিগতভাবে ভিন্ন চিত্র তুলে ধরেছেন।",
+        "details_en": "Meta's 29-year-old AI chief Alexandr Wang made these remarks in front of startup founders at a private event this year. According to The New York Times, he said the AI developed by his company and others will eventually outrun human capabilities. TechCrunch reported that while Meta has been selling a sunny story about AI, its chief AI officer painted a different picture in private.",
+        "hook_bn": "'মানুষ এত বোকা'",
+        "kicker_bn": null,
+        "beats_bn": [
+          "মানুষ",
+          "বোকা",
+          "মেটা প্রধান"
         ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-30T00:02:31.877722+00:00"
+        "checked_at": "2026-12-30T01:02:22.510898+00:00"
       }
     }
   ]
