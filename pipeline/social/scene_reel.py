@@ -41,7 +41,7 @@ def _estimated_words(text: str, length: float, silences: list) -> list:
     return out
 
 
-def _gemini_lines(texts: list, workdir: str, english: bool) -> Optional[list]:
+def _gemini_lines(texts: list, workdir: str, english: bool, voice: str = "Orus") -> Optional[list]:
     """[{path, length, words, exact}] cut at real pauses, or None."""
     raw, cuts = os.path.join(workdir, "voice_raw.wav"), []
 
@@ -49,23 +49,36 @@ def _gemini_lines(texts: list, workdir: str, english: bool) -> Optional[list]:
         cuts[:] = [post_reel._boundaries(texts, post_reel.media_duration(path), post_reel._silences(path))]
         return cuts[0] is not None
 
-    model = post_reel._gemini_speech(texts, raw, english, cuttable)
+    model = post_reel._gemini_speech(texts, raw, english, cuttable, voice)
     if not model:
         return None
     edges, out = [0.0, *cuts[0], post_reel.media_duration(raw)], []
-    for n, text in enumerate(texts):
-        path = os.path.join(workdir, f"line{n}.wav")
-        post_reel._voice_piece(path, raw, edges[n], edges[n + 1])
+    paths = [os.path.join(workdir, f"line{n}.wav") for n in range(len(texts))]
+
+    def cut(tempo: float):
+        for n, path in enumerate(paths):
+            post_reel._voice_piece(path, raw, edges[n], edges[n + 1], tempo)
+
+    cut(1.0)
+    pace = sum(len(t) for t in texts) / sum(post_reel.media_duration(p) for p in paths)      # without the pauses between lines
+    slowest, fastest = post_reel.TTS_PACE
+    tempo = min(max(slowest, min(fastest, pace)) / pace, post_reel.TEMPO[1])
+    tempo = max(tempo, post_reel.TEMPO[0])
+    changed = abs(tempo - 1) > 0.02
+    if changed:
+        cut(tempo)
+    print(f"Voice {voice}: read at {pace:.1f} letters a second" + (f", set to {pace * tempo:.1f}" if changed else ""))
+    for path, text in zip(paths, texts):
         seconds = post_reel.media_duration(path)
         out.append({"path": path, "length": seconds, "exact": False, "model": model,
                     "words": _estimated_words(text, seconds, post_reel._silences(path))})
     return out
 
 
-def voice_lines(texts: list, workdir: str, lang: str, use_voice: bool = True) -> tuple:
+def voice_lines(texts: list, workdir: str, lang: str, use_voice: bool = True, voice: str = "Orus") -> tuple:
     """(lines, which voice). Without a Gemini voice the Reel is text with music, timed for
     reading: a robotic backup voice cost viewers' trust."""
-    lines = _gemini_lines(texts, workdir, lang == "en") if use_voice else None
+    lines = _gemini_lines(texts, workdir, lang == "en", voice) if use_voice else None
     if lines:
         return lines, "gemini"
     print("Scene Reel without a voice: " + ("no clean recording" if use_voice else "music only was chosen"))
@@ -189,8 +202,9 @@ def render(db, story: dict, base_url: str, workdir: str, out_path: str,
         photos = reel_photos.collect(story, script["same_event"], team, team_credit)
     if need_photo and not photos:
         raise reel_photos.NoPhoto("no photo is certain to belong to this story")
+    speaker = post_reel.next_voice(db)
     lines, voice = voice_lines([s["say"] for s in written], workdir, lang,
-                               studio.get("voice", True) if studio else use_voice)
+                               studio.get("voice", True) if studio else use_voice, speaker)
     scenes, voices, total = timeline(written, lines, len(photos))
     print(f"Scene Reel: {' > '.join(s['kind'] for s in scenes)}; {len(photos)} photos; voice: {voice}; {total:.1f}s")
 
@@ -214,4 +228,4 @@ def render(db, story: dict, base_url: str, workdir: str, out_path: str,
                     "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out_path], check=True)
     story["_voice_used"] = voice != "none"
     return total, {"design": "scenes", "reel_photos": len(photos), "reel_voice": voice, "voice_model": lines[0].get("model"),
-                   "scene_kinds": [s["kind"] for s in scenes]}
+                   **({"tts_voice": speaker} if voice != "none" else {}), "scene_kinds": [s["kind"] for s in scenes]}

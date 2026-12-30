@@ -356,8 +356,9 @@ def photo_usable(url: Optional[str]) -> bool:
 TTS_MODELS = ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts")
 TTS_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 TTS_TIME_LIMIT = 420      # seconds for all tries together: the Reel must still make its slot
-TTS_VOICE = os.getenv("REEL_TTS_VOICE") or "Orus"    # the owner's choice, 28 Dec 2026; "Sulafat" is the clear female one
-TTS_MANNER = "deep, strong male" if TTS_VOICE in ("Orus", "Charon") else "confident, clear"
+VOICES = {"Orus": "deep, strong male", "Sulafat": "warm, clear female"}      # Reels take turns
+TTS_PACE = (13.5, 15.5)   # letters a second: easy to follow, and still inside 45 s. The model's own pace varies a lot
+TEMPO = (0.82, 1.15)      # changing a recording's speed more than this would be heard
 TTS_RATE = 24000
 
 
@@ -387,21 +388,32 @@ def _script_parts(story: dict) -> list:
     return parts
 
 
-def _speech_request(key: str, model: str, texts: list, english: bool) -> bytes:
+def next_voice(db) -> str:
+    """The voice for this Reel: the other one than the last posted Reel had. The repo variable
+    REEL_TTS_VOICE keeps every Reel on one voice."""
+    fixed = os.getenv("REEL_TTS_VOICE")
+    if fixed:
+        return fixed
+    names = list(VOICES)
+    last = next((p["tts_voice"] for p in recent_posts(db, 10) if p.get("tts_voice") in VOICES), names[0])
+    return names[(names.index(last) + 1) % len(names)]
+
+
+def _speech_request(key: str, model: str, texts: list, english: bool, voice: str) -> bytes:
     """One reading of the whole script: 16-bit mono sound at TTS_RATE."""
-    # Brisk, confident delivery (about 170 words a minute): short news videos lose
-    # viewers in a slow read. The first line is the hook, so it is read with energy.
+    # An even, natural read: viewers found the earlier "brisk" one too fast to follow.
+    manner = VOICES.get(voice, "confident, clear")
     if model.startswith("gemini-2.5"):      # the older model takes its instructions in the prompt
         from google import genai
         from google.genai import types
-        prompt = (f"Read this {'English' if english else 'Bangla'} news script aloud as a {TTS_MANNER} Bangladeshi TV news anchor, "
-                  "at a brisk news pace, about 170 words a minute, with energy on the first line. "
+        prompt = (f"Read this {'English' if english else 'Bangla'} news script aloud as a {manner} Bangladeshi TV news anchor, "
+                  "at a calm, natural pace, about 135 words a minute, saying every word clearly. "
                   "After each paragraph, stop and stay silent for two full seconds before the next one. "
                   "Read only the script.\n\n" + "\n\n".join(texts))
         config = types.GenerateContentConfig(
             response_modalities=["AUDIO"],
             speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
-                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=TTS_VOICE))),
+                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice))),
         )
         client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=120_000))   # keep a reference: a discarded client closes its connection
         resp = client.models.generate_content(model=model, contents=prompt, config=config)
@@ -411,9 +423,9 @@ def _speech_request(key: str, model: str, texts: list, english: bool) -> bytes:
         "model": model,
         "input": [{"type": "user_input", "content": [{
             "type": "text", "text": "\n\n<long pause>\n\n".join(texts),
-            "annotations": [{"type": "speech_metadata", "style": f"{TTS_MANNER} Bangladeshi TV news anchor, brisk pace"}]}]}],
+            "annotations": [{"type": "speech_metadata", "style": f"{manner} Bangladeshi TV news anchor, calm and natural pace, every word clear"}]}]}],
         "response_format": {"type": "audio"},
-        "generation_config": {"speech_config": [{"voice": TTS_VOICE}]}})
+        "generation_config": {"speech_config": [{"voice": voice}]}})
     if resp.status_code != 200:
         raise RuntimeError(f"{resp.status_code} {resp.text}")
     sound = [c["data"] for step in resp.json().get("steps", []) if step.get("type") == "model_output"
@@ -429,7 +441,7 @@ def _speech_request(key: str, model: str, texts: list, english: bool) -> bytes:
         return w.readframes(w.getnframes())
 
 
-def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None) -> Optional[str]:
+def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None, voice: str = "Orus") -> Optional[str]:
     """Reads all parts in one request, with a clear pause between parts. Tries each model on
     each configured key; returns the model that spoke, or None when none gives a good recording.
     usable: a last check of the recording, given its path."""
@@ -448,7 +460,7 @@ def _gemini_speech(texts: list, out_wav: str, english: bool = False, usable=None
                 print("Gemini voice: out of time")
                 return None
             try:
-                pcm = _speech_request(key, model, texts, english)
+                pcm = _speech_request(key, model, texts, english, voice)
                 seconds = len(pcm) / (2 * TTS_RATE)
                 if not 0.6 * expected <= seconds <= longest:
                     print(f"{model}: {seconds:.1f}s for about {expected:.0f}s of script; rejected")
@@ -635,11 +647,11 @@ def _page_turn(path: str) -> bool:
     return True
 
 
-def _voice_piece(path: str, src: str, start: float, end: float):
+def _voice_piece(path: str, src: str, start: float, end: float, tempo: float = 1.0):
     trim = ("silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.08,areverse,"
             "silenceremove=start_periods=1:start_threshold=-40dB:start_silence=0.15,areverse")
     _ff("-ss", f"{start}", "-to", f"{end}", "-i", src, "-af",
-        f"{trim},volume=1.5,aresample=48000,aformat=channel_layouts=stereo", path)
+        f"{trim},atempo={tempo:.3f},volume=1.5,aresample=48000,aformat=channel_layouts=stereo", path)
 
 
 def _mix(voices: list, sfx: list, bed: str, total: float, out: str):
@@ -681,7 +693,7 @@ def build_voiceover(story: dict, workdir: str, use_voice: bool = True, opening: 
     if voiced:
         speech_len = media_duration(raw)
         cuts = _boundaries(texts, speech_len, _silences(raw))
-        print(f"Voice: Gemini {TTS_VOICE}" + ("" if cuts is not None else ", in one piece (no clear pauses to cut at)"))
+        print("Voice: Gemini" + ("" if cuts is not None else ", in one piece (no clear pauses to cut at)"))
     elif use_voice:
         print("Voice: none (Gemini gave no usable voice); on-screen text with music only")
     story["_voice_used"] = voiced

@@ -278,7 +278,7 @@ class Voice(unittest.TestCase):
         """answers: seconds of sound, or an error, for each request in turn."""
         asked, left = [], list(answers)
 
-        def request(key, model, texts, english):
+        def request(key, model, texts, english, voice):
             asked.append((model, key))
             answer = left.pop(0)
             if isinstance(answer, str):
@@ -302,6 +302,31 @@ class Voice(unittest.TestCase):
     def test_a_recording_that_cannot_be_cut_is_read_again(self):
         verdicts = iter([False, True])
         self.assertEqual(len(self.speak([21.0, 21.0], lambda path: next(verdicts))[1]), 2)
+
+    def test_voices_take_turns(self):
+        db = FakeDB()
+        post = lambda sid, at, **k: db.collection("social_posts").document(sid).set({"posted_at": at, **k})
+        with mock.patch.dict(os.environ, {"REEL_TTS_VOICE": ""}):
+            self.assertEqual(post_reel.next_voice(db), "Sulafat")        # every Reel so far had Orus
+            post("a", "2026-12-30T10", tts_voice="Sulafat")
+            self.assertEqual(post_reel.next_voice(db), "Orus")
+            post("b", "2026-12-30T11")                                    # music only, or somebody's own video
+            self.assertEqual(post_reel.next_voice(db), "Orus")
+            post("c", "2026-12-30T12", tts_voice="Orus")
+            self.assertEqual(post_reel.next_voice(db), "Sulafat")
+        with mock.patch.dict(os.environ, {"REEL_TTS_VOICE": "Charon"}):
+            self.assertEqual(post_reel.next_voice(db), "Charon")
+
+    def test_every_reading_is_brought_to_an_easy_pace(self):
+        texts, tempos = ["ক" * 100, "খ" * 100], []
+        for seconds, tempo in ((5.5, 15.5 / (200 / 11)), (7.0, None), (3.0, 0.82), (8.0, 13.5 / 12.5), (12.0, 1.15)):
+            tempos.clear()
+            with mock.patch.object(post_reel, "_gemini_speech", side_effect=lambda t, p, e, usable, v: usable(p) and "m"), \
+                    mock.patch.object(post_reel, "_boundaries", return_value=[5.0]), mock.patch.object(post_reel, "_silences", return_value=[]), \
+                    mock.patch.object(post_reel, "media_duration", return_value=seconds), mock.patch("builtins.print"), \
+                    mock.patch.object(post_reel, "_voice_piece", side_effect=lambda *a: tempos.append(a[4])):
+                scene_reel._gemini_lines(texts, "x", False)
+            self.assertEqual([round(t, 3) for t in tempos], [1.0, 1.0] + ([round(tempo, 3)] * 2 if tempo else []))
 
     def test_gives_up_when_nothing_works(self):
         ok, asked = self.speak(["429 quota"] * 6)
