@@ -184,8 +184,9 @@ FOCUS_COOLDOWN_HOURS = 6
 def focus_tags(tags: List[str]) -> set:
     """The tags that say what a post is about (places, people, topics), without the
     brand, section and audience tags every post shares."""
-    from pipeline.social.hashtags import BRAND, SECTION_TAGS
-    shared = {BRAND.lower(), "#বাংলাদেশ", "#বিশ্ব", *(t.lower() for t in SECTION_TAGS.values())}
+    from pipeline.social.hashtags import BRAND, GENERIC, SECTION_TAGS, SECTION_WORDS
+    shared = {BRAND.lower(), "#বাংলাদেশ", "#বিশ্ব", *(t.lower() for t in SECTION_TAGS.values()),
+              *SECTION_WORDS, *GENERIC}
     return {t.lower() for t in tags if t.lower() not in shared}
 
 

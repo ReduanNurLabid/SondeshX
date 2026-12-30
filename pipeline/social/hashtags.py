@@ -35,6 +35,11 @@ PLACES = [
     "নেত্রকোনা",
 ]
 
+# Whole sections in English, which a story gets when it has no tags of its own. They may be
+# shown, but two stories that share one are not about the same thing.
+SECTION_WORDS = {"#governance", "#politics", "#law", "#economy", "#bangladesheconomy", "#finance", "#business", "#geopolitics",
+                 "#diplomacy", "#nationalaffairs", "#technology", "#tech", "#innovation", "#science", "#climate",
+                 "#environment", "#society", "#education", "#sports", "#culture", "#entertainment"}
 GENERIC = {"#bangladesh", "#news", "#bangladeshnews", "#breakingnews", "#dhaka", "#world", "#worldnews"}
 
 
