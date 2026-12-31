@@ -1,460 +1,380 @@
 {
-  "updated_at": "2026-12-31T19:00:53.441864",
-  "total_stories": 6,
+  "updated_at": "2026-12-31T20:00:51.652680",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "14d4b0bc-ab0e-5631-a954-967f996cd951",
-      "primary_category": "pop_culture",
+      "story_id": "93b07b22-4b0b-5742-a35b-8b113368a1f9",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "pop_culture",
+        "sports_fitness",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BKSP",
+        "#WomensHockey",
+        "#BRACBank"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/2026-12/Aparajeyo%20Alo.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-31T13:51:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 1.75,
+      "sources": [
+        {
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/more-sports/news/bksp-crowned-champions-womens-hockey-development-cup-4374616",
+          "title": "BKSP crowned champions of women’s hockey development cup",
+          "snippet": "BKSP crowned champions of women’s hockey development cup"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বিকেএসপি উইমেন্স হকি ডেভেলপমেন্ট কাপের চ্যাম্পিয়ন হয়েছে",
+        "title_en": "BKSP crowned champions of women hockey development cup",
+        "summary_bn": "মওলানা ভাসানী হকি স্টেডিয়ামে জোন-২ দলকে ৬-০ গোলে হারিয়ে ব্র্যাক ব্যাংক অপরাজিত আলো উইমেন্স হকি ডেভেলপমেন্ট কাপ ২০২৬-এর শিরোপা জিতেছে বিকেএসপি।",
+        "summary_en": "BKSP clinched the title of the BRAC Bank Aparajeyo Alo Women Hockey Development Cup 2026 with a 6-0 victory over Zone-2.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T13:51:17+00:00",
+        "lead_bn": "মওলানা ভাসানী হকি স্টেডিয়ামে জোন-২ দলকে ৬-০ গোলে হারিয়ে ব্র্যাক ব্যাংক অপরাজিত আলো উইমেন্স হকি ডেভেলপমেন্ট কাপ ২০২৬-এর শিরোপা জিতেছে বিকেএসপি।",
+        "lead_en": "BKSP clinched the title of the BRAC Bank Aparajeyo Alo Women Hockey Development Cup 2026 with a 6-0 victory over Zone-2.",
+        "bullets_bn": [
+          "বিকেএসপির প্রিয়ান্তী মোদক ফাইনালে হ্যাট্রিক করেছেন এবং জোন-২-এর অর্পিতা পাল টুর্নামেন্টের সেরা খেলোয়াড় হয়েছেন।",
+          "জোন-২ দলের মাহুয়া সেরা গোলরক্ষক এবং বিকেএসপির নাদিরা তালুকদার ইমা টুর্নামেন্টের সর্বোচ্চ গোলদাতা হয়েছেন।",
+          "ব্র্যাক ব্যাংকের ব্যবস্থাপনা পরিচালক ও প্রধান নির্বাহী কর্মকর্তা তারেক রিফাত উল্লাহ খান বিজয়ীদের মাঝে পুরস্কার বিতরণ করেন।"
+        ],
+        "bullets_en": [
+          "Priyanti Modak of BKSP scored a hattrick in the final while Zone-2 player Arpita Pal received the player of the tournament award.",
+          "Zone-2 teammate Mahua was named best goalkeeper and BKSP player Nadira Talukder Ima finished as the tournament highest scorer.",
+          "BRAC Bank PLC managing director and CEO Tareq Refat Ullah Khan handed over the prizes to the winners."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "হকি টুর্নামেন্টের ফাইনালে বিকেএসপির জয়",
+        "kicker_bn": "হকি টুর্নামেন্ট",
+        "beats_bn": [
+          "ফাইনালে জয়",
+          "বিকেএসপি",
+          "৬-০ গোল"
+        ],
+        "share_value": false,
+        "question_bn": "নারী হকি উন্নয়নে এমন টুর্নামেন্ট কতটা ভূমিকা রাখছে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T20:02:32.540286+00:00"
+      }
+    },
+    {
+      "story_id": "3c0fdb3e-c511-5ce2-b375-e98800c5aa23",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#NSA",
+        "#CISA",
+        "#NIST",
+        "#AI"
+      ],
+      "image_url": "https://cdn.mos.cms.futurecdn.net/aQBvudA5G9cbEMbhQSGxE6-1920-80.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-31T19:52:04+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.5,
+      "rank_score": 5.5727,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+          "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+          "snippet": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediat"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কৃত্রিম বুদ্ধিমত্তার কারণে ক্রিপ্টোগ্রাফির দুর্বলতা চিহ্নিত করেছে পাঁচ মার্কিন সংস্থা",
+        "title_en": "Five US agencies confirm AI discovered cryptographic weaknesses",
+        "summary_bn": "পাঁচটি মার্কিন যুক্তরাষ্ট্রীয় সংস্থা জানিয়েছে যে কৃত্রিম বুদ্ধিমত্তা পাবলিক-কি ক্রিপ্টোগ্রাফির দুর্বলতা আবিষ্কার করেছে এবং অবিলম্বে উত্তরণের তাগিদ দেওয়া হয়েছে।",
+        "summary_en": "Five U.S. federal agencies warned that artificial intelligence discovered weaknesses in public-key cryptography, urging an accelerated transition.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T19:52:04+00:00",
+        "lead_bn": "পাঁচটি মার্কিন যুক্তরাষ্ট্রীয় সংস্থা জানিয়েছে যে কৃত্রিম বুদ্ধিমত্তা পাবলিক-কি ক্রিপ্টোগ্রাফির দুর্বলতা আবিষ্কার করেছে এবং অবিলম্বে উত্তরণের তাগিদ দেওয়া হয়েছে।",
+        "lead_en": "Five U.S. federal agencies warned that artificial intelligence discovered weaknesses in public-key cryptography, urging an accelerated transition.",
+        "bullets_bn": [
+          "ডিসেম্বর ৩০ তারিখে প্রকাশিত এই সতর্কবার্তায় ডিএসএ এবং প্রাইম ফিল্ড এলিপটিক কার্ভ ক্রিপ্টোগ্রাফি উল্লেখ করা হয়েছে।",
+          "অফিস অফ দ্য ডিরেক্টর অফ ন্যাশনাল ইন্টেলিজেন্স এবং সাইবার সিকিউরিটি অ্যান্ড ইনফ্রাস্ট্রাকচার সিকিউরিটি এজেন্সিসহ পাঁচটি সংস্থা বিবৃতিটি প্রকাশ করে।",
+          "মার্কিন সরকার জানিয়েছে যে ঐতিহ্যবাহী এনক্রিপশন পদ্ধতির প্রতি কৃত্রিম বুদ্ধিমত্তার হুমকি অবিলম্বে এবং ব্যাপক নয়।"
+        ],
+        "bullets_en": [
+          "The warning issued on December 30 called for mitigation of DSA and prime field elliptic curve cryptography.",
+          "Five agencies including the Office of the Director of National Intelligence and CISA issued the joint statement.",
+          "The U.S. government maintains that the threat AI poses to traditional encryption methods is not immediate and widespread."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "নিরাপত্তায় দুর্বলতা শনাক্ত করেছে কৃত্রিম বুদ্ধিমত্তা",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "দুর্বলতা শনাক্ত",
+          "কৃত্রিম বুদ্ধিমত্তা",
+          "মার্কিন সংস্থা"
+        ],
+        "share_value": true,
+        "question_bn": "সাইবার নিরাপত্তায় কৃত্রিম বুদ্ধিমত্তার এই প্রভাব নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T20:02:32.540286+00:00"
+      }
+    },
+    {
+      "story_id": "8f9358bd-2fcb-504d-9c49-556d20e746eb",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "governance_law",
+        "pop_culture"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#NationalAffairs"
+      ],
+      "image_url": "https://sarabangla.net/wp-content/uploads/2026/12/baby-1.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-31T17:56:10+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.3419,
+      "sources": [
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/bangladesh/post-1239879/",
+          "title": "পঞ্চগড়ে মাথার খুলি ছাড়াই নবজাতকের জন্ম",
+          "snippet": "পঞ্চগড়ে মাথার খুলি ছাড়াই নবজাতকের জন্ম"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পঞ্চগড়ে মাথার খুলি ছাড়াই জন্ম নিয়েছে এক নবজাতক",
+        "title_en": "A newborn has been born without a skull in Panchagarh.",
+        "summary_bn": "পঞ্চগড় সদর উপজেলায় মস্তিষ্কের ওপরের অংশে খুলি ছাড়াই এক নবজাতকের জন্ম হয়েছে।",
+        "summary_en": "A newborn has been born without the upper part of the skull in Panchagarh Sadar Upazila.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "governance_law",
+          "pop_culture"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T17:56:10+00:00",
+        "lead_bn": "পঞ্চগড় সদর উপজেলায় মস্তিষ্কের ওপরের অংশে খুলি ছাড়াই এক নবজাতকের জন্ম হয়েছে।",
+        "lead_en": "A newborn has been born without the upper part of the skull in Panchagarh Sadar Upazila.",
+        "bullets_bn": [
+          "৩০ ডিসেম্বর হাড়িভাসা ইউনিয়নের ঘাগড়াপাড়া গ্রামে শিশুটির জন্ম হয়।",
+          "চিকিৎসক মনোয়ারুল ইসলাম জানান, মস্তিষ্কের ওপরের অংশে খুলি না থাকার এ অবস্থাকে অ্যানেনসেফালি বলা হয়।",
+          "উন্নত চিকিৎসার জন্য শিশুটিকে রংপুরে নেওয়ার পরামর্শ দিয়েছেন চিকিৎসকেরা।"
+        ],
+        "bullets_en": [
+          "The baby was born on December 30 in Ghagrapara village of Haribhasa union.",
+          "Child specialist Monowarul Islam stated that this condition of lacking a skull on the upper part of the brain is called anencephaly.",
+          "Doctors have advised taking the baby to Rangpur for advanced treatment."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "পঞ্চগড় আধুনিক সদর হাসপাতালের স্পেশাল কেয়ার নিউবর্ন ইউনিটে নবজাতককে নেওয়ার পর পরীক্ষা-নিরীক্ষা শেষে তাকে রংপুরে রেফার করা হয়। গর্ভাবস্থায় আলট্রাসনোগ্রাম পরীক্ষায় শিশুটির মাথার খুলিতে অস্বাভাবিকতা ধরা পড়েছিল। শিশুটির বাবা রুবেল ইসলাম জানান, মাথায় জটিলতা থাকলেও শরীরের অন্যান্য অবস্থা আপাতত স্বাভাবিক মনে হচ্ছে।",
+        "details_en": "After taking the newborn to the Special Care Newborn Unit of Panchagarh Modern Sadar Hospital and conducting tests, doctors referred the baby to Rangpur. An abnormality in the baby's skull was detected during an ultrasonogram test during pregnancy. The baby's father, Rubel Islam, said that despite the complication in the head, other physical conditions currently appear normal.",
+        "hook_bn": "মাথার খুলি ছাড়াই নবজাতকের জন্ম পঞ্চগড়ে",
+        "kicker_bn": null,
+        "beats_bn": [
+          "খুলি ছাড়া জন্ম",
+          "নবজাতক",
+          "পঞ্চগড়"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T20:02:32.540286+00:00"
+      }
+    },
+    {
+      "story_id": "c30ded4f-96b4-551a-a406-c8cfa25d415c",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#AwamiLeague",
+        "#Jashore",
+        "#Police"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/31/babla_das.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-31T17:45:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.2955,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/over-100-banned-al-activists-accused-babla-das-murder-case-1648556",
+          "title": "Over 100 banned AL activists accused in Babla Das murder case",
+          "snippet": "Over 100 banned AL activists accused in Babla Das murder case"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যশোরে পুলিশ সদস্য হত্যা মামলায় শতাধিক আওয়ামী লীগ নেতাকর্মী অভিযুক্ত।",
+        "title_en": "Over 100 Awami League activists accused in Jashore police murder case.",
+        "summary_bn": "যশোরে দায়িত্ব পালনকালে পুলিশ সদস্য হত্যা মামলায় নিষিদ্ধ ঘোষিত আওয়ামী লীগের শতাধিক নেতাকর্মীকে আসামি করা হয়েছে।",
+        "summary_en": "A case has been filed against more than 100 Awami League activists over the killing of a police officer in Jashore.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T17:45:00+00:00",
+        "lead_bn": "যশোরে দায়িত্ব পালনকালে পুলিশ সদস্য হত্যা মামলায় নিষিদ্ধ ঘোষিত আওয়ামী লীগের শতাধিক নেতাকর্মীকে আসামি করা হয়েছে।",
+        "lead_en": "A case has been filed against more than 100 Awami League activists over the killing of a police officer in Jashore.",
+        "bullets_bn": [
+          "যশোর কোতোয়ালি মডেল থানায় মামলাটি দায়ের করেন ডিবি এসআই সামিউল ইসলাম।",
+          "তদন্তের স্বার্থে আসামিদের নাম প্রকাশ করা হচ্ছে না বলে জানিয়েছেন ওসি বদরুজ্জামান মোল্লা।",
+          "পুলিশের ওপর হামলা ও সহিংসতার ঘটনায় পৃথক অভিযানে চারজনকে গ্রেপ্তার করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "The case was lodged at Jashore Kotwali Model Police Station by DB SI Samiul Islam.",
+          "OC Badruzzaman Molla said accused names are withheld in the interest of the investigation.",
+          "Four people have been arrested in separate drives over the violence and attacks."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণার পর যশোরে সংঘর্ষ ও সহিংসতার ঘটনা ঘটে। আইনশৃঙ্খলা রক্ষায় দায়িত্ব পালনের সময় গুলিবিদ্ধ হয়ে যশোর জেলা গোয়েন্দা পুলিশের উপপরিদর্শক বাবলা দাস নিহত হন। পরে হাসপাতালে চিকিৎসাধীন অবস্থায় তার মৃত্যু হয়। এ ঘটনায় পুলিশ, রাজনৈতিক কর্মী ও সাধারণ মানুষ আহত হন।",
+        "details_en": "Tensions escalated in Jashore following the ousted former prime minister's return announcement, leading to attacks and vandalism. SI Babla Das was shot while on duty maintaining law and order, and later died at the hospital. Police personnel, political activists, and members of the public were injured in the violence.",
+        "hook_bn": "যশোরে পুলিশ হত্যা মামলায় শতাধিক আওয়ামী লীগ নেতাকর্মী অভিযুক্ত",
+        "kicker_bn": null,
+        "beats_bn": [
+          "পুলিশ হত্যা মামলা",
+          "যশোর",
+          "শতাধিক আসামি"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T20:02:32.540286+00:00"
+      }
+    },
+    {
+      "story_id": "382b30a8-ed93-5be3-a43e-97059cd47c4b",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#GrandTheftAuto6",
-        "#GeorgeAnthonyRichardson",
-        "#RockstarGames"
+        "#Gaza",
+        "#WestBank",
+        "#Israel"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363654988019-1798614614.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-31T17:09:13+00:00",
+      "published_at": "2026-12-31T19:25:01+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.2432,
+      "rank_score": 2.4131,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-          "snippet": "Actor sues over Grand Theft Auto 6 character's resemblance to him"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+          "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+          "snippet": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গ্র্যান্ড থেফট অটো ৬ গেমের চরিত্রের সাদৃশ্য নিয়ে অভিনেতার মামলা",
-        "title_en": "Actor sues over Grand Theft Auto 6 character resemblance",
-        "summary_bn": "অভিনেতা জর্জ অ্যান্থনি রিচার্ডসন গ্র্যান্ড থেফট অটো ৬ গেমের নির্মাতাদের বিরুদ্ধে মামলা করেছেন, কারণ গেমের একটি চরিত্রের সঙ্গে তার মুখের ও শারীরিক মিল রয়েছে।",
-        "summary_en": "Actor George Anthony Richardson has sued the makers of Grand Theft Auto 6, claiming a character bears a substantial resemblance to him.",
+        "title_bn": "ফিলিস্তিনিদের মানবাধিকার লঙ্ঘনের পরিস্থিতিতে কোনো পরিবর্তন আসেনি বলে জানিয়েছে জাতিসংঘ।",
+        "title_en": "UN says nothing has changed in Israeli violations of Palestinian rights.",
+        "summary_bn": "জাতিসংঘের মানবাধিকার অফিস জানিয়েছে, ইসরায়েল গাজার ফিলিস্তিনিদের জন্য এমন জীবনযাত্রার পরিস্থিতি তৈরি করছে যা তাদের বেঁচে থাকার সঙ্গে ক্রমবর্ধমানভাবে অসামঞ্জস্যপূর্ণ।",
+        "summary_en": "The UN Human Rights Office said Israel is imposing living conditions on Palestinians in Gaza that are increasingly incompatible with their survival.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "pop_culture",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T17:09:13+00:00",
-        "lead_bn": "অভিনেতা জর্জ অ্যান্থনি রিচার্ডসন গ্র্যান্ড থেফট অটো ৬ গেমের নির্মাতাদের বিরুদ্ধে মামলা করেছেন, কারণ গেমের একটি চরিত্রের সঙ্গে তার মুখের ও শারীরিক মিল রয়েছে।",
-        "lead_en": "Actor George Anthony Richardson has sued the makers of Grand Theft Auto 6, claiming a character bears a substantial resemblance to him.",
+        "published_at": "2026-12-31T19:25:01+00:00",
+        "lead_bn": "জাতিসংঘের মানবাধিকার অফিস জানিয়েছে, ইসরায়েল গাজার ফিলিস্তিনিদের জন্য এমন জীবনযাত্রার পরিস্থিতি তৈরি করছে যা তাদের বেঁচে থাকার সঙ্গে ক্রমবর্ধমানভাবে অসামঞ্জস্যপূর্ণ।",
+        "lead_en": "The UN Human Rights Office said Israel is imposing living conditions on Palestinians in Gaza that are increasingly incompatible with their survival.",
         "bullets_bn": [
-          "জর্জ অ্যান্থনি রিচার্ডসন দাবি করেছেন যে তিনি গেমটির জন্য মোশন ক্যাপচার স্ক্যানিং ও রেকর্ডিংয়ে অংশ নিয়েছিলেন।",
-          "ববি আইকে নামের চরিত্রটি এক হাজারেরও বেশি মানুষের সঙ্গে গেমের ক্রেডিট তালিকায় স্থানীয় জনসংখ্যা হিসেবে অন্তর্ভুক্ত রয়েছে।",
-          "প্রতিষ্ঠানটি রিচার্ডসনের অবয়ব ব্যবহারের কথা অস্বীকার করেছে এবং অন্য একজন অভিনেতা চরিত্রটিতে অভিনয় করেছেন।"
+          "অফিস প্রধান অজিত সুংঘাই জানান, মানবাধিকারের পরিস্থিতিতে কোনো পরিবর্তন আসেনি এবং একই ধরনের লঙ্ঘন ও অবিরাম হত্যা অব্যাহত রয়েছে।",
+          "ফিলিস্তিনি স্বাস্থ্য মন্ত্রণালয়ের উদ্ধৃতি দিয়ে বিবৃতিতে বলা হয়, ২০২৩ সালের অক্টোবর থেকে গাজায় ইসরায়েলের যুদ্ধে ৭৫,০০০ ফিলিস্তিনি নিহত হয়েছেন।",
+          "অধিকৃত পশ্চিম তীরে ইসরায়েলি বাহিনী ২০২৬ সালে ৭৯ ফিলিস্তিনিকে হত্যা করেছে বলে জানিয়েছে অফিসটি।"
         ],
         "bullets_en": [
-          "George Anthony Richardson stated he took part in motion capture scanning and recording for the game.",
-          "The character Boobie Ike is listed in the game's credits among more than 1,000 people billed as the local population.",
-          "The company denied using Richardson's likeness and a different actor is credited with playing the character."
+          "Office head Ajith Sunghay stated that the human rights situation has not changed, with the same violations and endless killings continuing.",
+          "The statement cited the Palestinian Health Ministry saying Israel's war has killed 75,000 Palestinians in Gaza since October 2023.",
+          "The office stated that Israeli forces killed 79 Palestinians in the occupied West Bank in 2026."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "রিচার্ডসন জানান, তিনি ২০২২ ও ২০২৩ সালে টেক টু প্রডাকশন্সের সঙ্গে সই করা চুক্তিতে প্রধান পারফর্মার হিসেবে মনোনীত হয়েছিলেন এবং একই সঙ্গে স্থানীয় জনসংখ্যা শব্দটি ব্যবহার করা হয়েছিল। রিচার্ডসন বলেন, তিনি শারীরিক পারফরম্যান্স সংক্রান্ত প্রক্রিয়া ও মোশন ক্যাপচার প্রস্তুতিসহ অন্যান্য স্ক্যানিং ও রেকর্ডিংয়ের কাজ করেছেন। ববি আইকে চরিত্রটিকে রকটসের গেমস স্থানীয় ভাইস সিটি লিজেন্ড হিসেবে বর্ণনা করেছে। গেমটিতে চরিত্রটিতে অভিনয়ের জন্য মাইক ফরবস নামক অন্য এক অভিনেতাকে কৃতিত্ব দেওয়া হয়েছে এবং তিনি এক্স-এ এক পোস্টে নিজেকে আসল ববি আইকে বলে ঘোষণা দিয়েছেন।",
-        "details_en": "Richardson said contracts he signed with Take 2 Productions in 2022 and 2023 designated him as a principal performer while also using the term local population. Richardson said he took part in physical performance-related procedures, motion-capture preparation, and other scanning and recording work. Boobie Ike is described by Rockstar Games as a local Vice City legend. Actor Mike Forbs, credited with playing the character, declared he was the real Boobie Ike in a post on X responding to the lawsuit.",
-        "hook_bn": "গ্র্যান্ড থেফট অটো ৬ চরিত্রের বিরুদ্ধে মামলা",
-        "kicker_bn": "মামলা",
-        "beats_bn": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "'কিচ্ছু বদলায়নি মানবাধিকারের পরিস্থিতিতে'",
+        "kicker_bn": null,
+        "beats_bn": [
+          "কোনো পরিবর্তন নেই",
+          "মানবাধিকার পরিস্থিতি",
+          "জাতিসংঘের বক্তব্য"
+        ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 3.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T19:02:13.254151+00:00"
-      }
-    },
-    {
-      "story_id": "bd037f40-cb4e-556a-9052-5fee3a847706",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Economy",
-        "#Finance"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1580519542036-c47de6196ba5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Zm9yZWlnbiUyMGV4Y2hhbmdlJTIwcmVzZXJ2ZXMlMjBjb3VudHJ5JTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5ODc0MDE0NHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2026-12-31T17:37:09+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 8.0,
-      "rank_score": 5.8992,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/economy/news/1196146",
-          "title": "২৮ বিলিয়ন ডলারের ঘরে নামলো বৈদেশিক মুদ্রার রিজার্ভ",
-          "snippet": "২৮ বিলিয়ন ডলারের ঘরে নামলো বৈদেশিক মুদ্রার রিজার্ভ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "দেশের বৈদেশিক মুদ্রার রিজার্ভ ২৮ বিলিয়ন ডলারের ঘরে নেমেছে।",
-        "title_en": "Foreign exchange reserves of the country dropped to the twenty-eight billion dollar mark.",
-        "summary_bn": "দেশের বৈদেশিক মুদ্রার রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে নেমেছে এবং রিজার্ভে নিম্নমুখী প্রবণতা অব্যাহত রয়েছে।",
-        "summary_en": "The country's foreign exchange reserves decreased and dropped to the twenty-eight billion dollar mark, with a downward trend continuing.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T17:37:09+00:00",
-        "lead_bn": "দেশের বৈদেশিক মুদ্রার রিজার্ভ কমে ২৮ বিলিয়ন ডলারের ঘরে নেমেছে এবং রিজার্ভে নিম্নমুখী প্রবণতা অব্যাহত রয়েছে।",
-        "lead_en": "The country's foreign exchange reserves decreased and dropped to the twenty-eight billion dollar mark, with a downward trend continuing.",
-        "bullets_bn": [
-          "ডলারের চাহিদা মেটাতে কেন্দ্রীয় ব্যাংকের ধারাবাহিক বিক্রি অব্যাহত রয়েছে।",
-          "সাম্প্রতিক সময়ে প্রবাসী আয়ে ভাটা পড়েছে।",
-          "ডলার বিক্রি ও প্রবাসী আয় কমার কারণে রিজার্ভ কমেছে।"
-        ],
-        "bullets_en": [
-          "The central bank continues continuous sales to meet the demand for dollars.",
-          "Remittances have experienced a downturn in recent times.",
-          "Reserves decreased due to dollar sales and declining remittances."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "দেশের বৈদেশিক মুদ্রার রিজার্ভে নিম্নমুখী প্রবণতা অব্যাহত রয়েছে। ডলারের চাহিদা মেটাতে কেন্দ্রীয় ব্যাংকের ধারাবাহিক বিক্রি এবং প্রবাসী আয়ে সাম্প্রতিক সময়ে ভাটা পড়ায় রিজার্ভ কমেছে।",
-        "details_en": "A downward trend continues in the country's foreign exchange reserves. Reserves decreased due to continuous sales by the central bank to meet the demand for dollars and a recent downturn in remittances.",
-        "hook_bn": "২৮ বিলিয়ন ডলারের ঘরে বৈদেশিক মুদ্রার রিজার্ভ",
-        "kicker_bn": "রিজারার্ভ কমেছে",
-        "beats_bn": [
-          "রিজারার্ভ কমেছে",
-          "কেন্দ্রীয় ব্যাংক",
-          "২৮ বিলিয়ন ডলার"
-        ],
-        "share_value": false,
-        "question_bn": "বৈদেশিক মুদ্রার রিজার্ভ হ্রাসের এই প্রবণতা দেশের অর্থনীতিতে কী প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 8.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T19:02:13.254151+00:00"
-      }
-    },
-    {
-      "story_id": "743b2c65-96df-5f1a-8e84-c26aeaa804a9",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-23%2F7pu2jjyk%2FWhatsApp-Image-2026-11-23-at-12.46.48-PM.jpeg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-31T18:53:07+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.2126,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/ku8taj3ahz",
-          "title": "খুলনা রেঞ্জের ডিআইজি এলেন ঢাকা রেঞ্জের দায়িত্বে, শরীয়তপুর-ময়মনসিংহের এসপিও বদল",
-          "snippet": "খুলনা রেঞ্জের ডিআইজি এলেন ঢাকা রেঞ্জের দায়িত্বে, শরীয়তপুর-ময়মনসিংহের এসপিও বদল"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1196144",
-          "title": "খুলনা রেঞ্জের ডিআইজি রেজা ঢাকায়, রংপুরে বাশার",
-          "snippet": "খুলনা রেঞ্জের ডিআইজি রেজা ঢাকায়, রংপুরে বাশার"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "খুলনা রেঞ্জের ডিআইজি এলেন ঢাকা রেঞ্জে, ১৩ কর্মকর্তা বদলি",
-        "title_en": "Khulna range DIG transferred to Dhaka range as 13 officials reshuffled",
-        "summary_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের পৃথক প্রজ্ঞাপনে পুলিশের ১৩ ঊর্ধ্বতন কর্মকর্তাকে বিভিন্ন ইউনিটে বদলি করা হয়েছে।",
-        "summary_en": "Thirteen senior police officials have been transferred to different units in separate notifications from the Home Ministry.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T18:53:07+00:00",
-        "lead_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের পৃথক প্রজ্ঞাপনে পুলিশের ১৩ ঊর্ধ্বতন কর্মকর্তাকে বিভিন্ন ইউনিটে বদলি করা হয়েছে।",
-        "lead_en": "Thirteen senior police officials have been transferred to different units in separate notifications from the Home Ministry.",
-        "bullets_bn": [
-          "খুলনা রেঞ্জের ডিআইজি মো. রেজাউল করিমকে ঢাকা রেঞ্জের ডিআইজির দায়িত্ব দেওয়া হয়েছে।",
-          "ঢাকা রেঞ্জের ডিআইজি মো. মোস্তাফিজুর রহমানকে পুলিশ সদর দপ্তরে বদলি করা হয়েছে।",
-          "শরীয়তপুর, ময়মনসিংহ, যশোর ও নড়াইল জেলায় নতুন পুলিশ সুপার (এসপি) নিয়োগ দেওয়া হয়েছে।"
-        ],
-        "bullets_en": [
-          "Khulna range DIG Md. Rezaul Karim has been assigned as the Dhaka range DIG.",
-          "Dhaka range DIG Md. Mostafizur Rahman has been transferred to Police Headquarters.",
-          "New Superintendents of Police have been appointed in Shariatpur, Mymensingh, Jashore and Narail districts."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের প্রজ্ঞাপনে পুলিশ সদর দপ্তর, ডিএমপি, সিআইডি এবং বিভিন্ন রেঞ্জের ১৩ জন ঊর্ধ্বতন কর্মকর্তাকে বদলি করা হয়। এর মধ্যে ছয়জন পুলিশ সুপার পদমর্যাদার কর্মকর্তাকে বিভিন্ন জেলায় ও ইউনিটে নতুন দায়িত্ব দেওয়া হয়েছে।",
-        "details_en": "Thirteen senior officials of the Police Headquarters, DMP, CID and various ranges were transferred through Home Ministry notifications. Among them, six officials holding the rank of Superintendent of Police were assigned to new duties in various districts and units.",
-        "hook_bn": "পুলিশের ১৩ ঊর্ধ্বতন কর্মকর্তার বদলি",
-        "kicker_bn": "বদলি",
-        "beats_bn": [
-          "পুলিশের বদলি",
-          "স্বরাষ্ট্র মন্ত্রণালয়",
-          "১৩ কর্মকর্তা"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T19:02:13.254151+00:00"
-      }
-    },
-    {
-      "story_id": "49527314-6eb2-5892-82fc-980305bc707b",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "tech_innovation"
-      ],
-      "region": "national",
-      "tags": [
-        "#ElizabethHolmes",
-        "#Theranos",
-        "#EdwardDavila"
-      ],
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
-      "image_caption": null,
-      "published_at": "2026-12-31T18:13:23+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.6769,
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-          "snippet": "Elizabeth Holmes heads into 2027 still fighting her conviction"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "এলিজাবেথ হোমসের সাজা বাতিলের আবেদন বিচারাধীন",
-        "title_en": "Elizabeth Holmes asks federal judge to throw out conviction",
-        "summary_bn": "থেরানোসের প্রতিষ্ঠাতা এলিজাবেথ হোমস তার সাজা বাতিল বা নতুন শুনানির জন্য একজন বিচারকের কাছে আবেদন করেছেন।",
-        "summary_en": "Theranos founder Elizabeth Holmes has asked a federal judge to throw out her conviction or hold a hearing.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "tech_innovation"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T18:13:23+00:00",
-        "lead_bn": "থেরানোসের প্রতিষ্ঠাতা এলিজাবেথ হোমস তার সাজা বাতিল বা নতুন শুনানির জন্য একজন বিচারকের কাছে আবেদন করেছেন।",
-        "lead_en": "Theranos founder Elizabeth Holmes has asked a federal judge to throw out her conviction or hold a hearing.",
-        "bullets_bn": [
-          "তার নতুন আইনজীবীরা দুই কোটি আটাশ লাখ ফাইলের নতুন ল্যাব ডেটা দাখিল করেছেন।",
-          "প্রসিকিউটর এই দাবিগুলোকে পুরনো যুক্তির নতুন রূপ বলে অভিহিত করেছেন।",
-          "আগামী ৯ ফেব্রুয়ারি পরবর্তী স্ট্যাটাস কনফারেন্স অনুষ্ঠিত হওয়ার কথা রয়েছে।"
-        ],
-        "bullets_en": [
-          "Her new lawyers point to more than 28 million files of lab data.",
-          "A prosecutor called her claims a repackaged version of old arguments.",
-          "The next status conference is scheduled for February 9."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বিনিয়োগকারীদের সঙ্গে প্রতারণার দায়ে টেক্সাসে প্রায় ১১ বছরের সাজা ভোগ করছেন থেরানোসের প্রতিষ্ঠাতা এলিজাবেথ হোমস। এর আগে গত বছর একটি ফেডারেল আপিল আদালত তার আপিল খারিজ করে দিয়েছিল।",
-        "details_en": "The Theranos founder is serving a roughly 11-year sentence in Texas for defrauding investors. A federal appeals court already rejected her appeal last year.",
-        "hook_bn": "নতুন প্রমাণ যুগান্তকারী",
-        "kicker_bn": "নতুন শুনানির আবেদন",
-        "beats_bn": [
-          "নতুন প্রমাণ",
-          "এলিজাবেথ হোমস",
-          "যুগান্তকারী দাবি"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T19:02:13.254151+00:00"
-      }
-    },
-    {
-      "story_id": "05408b63-8486-564d-a5c0-01277d06c0aa",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "world_diplomacy",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fosakcccf%2Fcumilla1.jpg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-31T17:00:01+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 4.6749,
-      "sources": [
-        {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/bangladesh/district/l21o1q91s3",
-          "title": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা",
-          "snippet": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1196147",
-          "title": "২৮ ডিসেম্বর শেখ হাসিনাকে পুশইনের চেষ্টা করেছিল ভারত: নাহিদ ইসলাম",
-          "snippet": "২৮ ডিসেম্বর শেখ হাসিনাকে পুশইনের চেষ্টা করেছিল ভারত: নাহিদ ইসলাম"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "শেখ হাসিনাকে পুশ ইন বাংলাদেশ দখলের পরিকল্পনা ছিল: নাহিদ ইসলাম",
-        "title_en": "Pushing in Sheikh Hasina was a plan to occupy Bangladesh: Nahid Islam",
-        "summary_bn": "জাতীয় নাগরিক পার্টির আহ্বায়ক নাহিদ ইসলাম বলেছেন, সীমান্ত দিয়ে শেখ হাসিনাকে পুশ ইন করার চেষ্টা বাংলাদেশ দখল ও বিচ্ছিন্ন করার পরিকল্পনা ছিল।",
-        "summary_en": "National Citizen Party convener Nahid Islam said that the attempt to push in Sheikh Hasina through the border was a plan to occupy and isolate Bangladesh.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "world_diplomacy",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T17:00:01+00:00",
-        "lead_bn": "জাতীয় নাগরিক পার্টির আহ্বায়ক নাহিদ ইসলাম বলেছেন, সীমান্ত দিয়ে শেখ হাসিনাকে পুশ ইন করার চেষ্টা বাংলাদেশ দখল ও বিচ্ছিন্ন করার পরিকল্পনা ছিল।",
-        "lead_en": "National Citizen Party convener Nahid Islam said that the attempt to push in Sheikh Hasina through the border was a plan to occupy and isolate Bangladesh.",
-        "bullets_bn": [
-          "কুমিল্লার দেবীদ্বার উপজেলা কেন্দ্রীয় শহীদ মিনারে আধিপত্যবাদবিরোধী সমাবেশে প্রধান অতিথির বক্তব্যে তিনি এ কথা বলেন।",
-          "বাংলাদেশি জনগণ ও দেশের সার্বভৌমত্ব রক্ষা করতে হবে এবং শুধু সরকারের ওপর ভরসা করা যাবে না বলে উল্লেখ করেন তিনি।",
-          "লালমনিরহাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত হওয়ার ঘটনায় তিনি সীমান্ত বাহিনীকে পাল্টা আঘাতের প্রস্তুতি নেওয়ার আহ্বান জানান।"
-        ],
-        "bullets_en": [
-          "He made the remarks as the chief guest at an anti-hegemony rally at the central Shaheed Minar of Debidwar upazila in Cumilla.",
-          "He mentioned that the Bangladeshi people and the country's sovereignty must be protected and one cannot rely solely on the government.",
-          "Regarding the killing of a Bangladeshi by BSF gunfire at the Lalmonirhat border, he called on the border forces to prepare for a counter-attack."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "কুমিল্লার দেবীদ্বার উপজেলা কেন্দ্রীয় শহীদ মিনারে জাতীয় নাগরিক পার্টির দেবীদ্বার উপজেলা শাখা আধিপত্যবাদবিরোধী এই সমাবেশের আয়োজন করে। সমাবেশে এনসিপির আহ্বায়ক ও জাতীয় সংসদের বিরোধীদলীয় চিফ হুইপ নাহিদ ইসলাম প্রধান অতিথির বক্তব্যে ভারত কর্তৃক শেখ হাসিনাকে পুশ ইনের চেষ্টার প্রসঙ্গ তুলে দেশের সার্বভৌমত্ব ও সীমান্ত নিরাপত্তা নিয়ে বিভিন্ন মন্তব্য করেন।",
-        "details_en": "The anti-hegemony rally was organized by the Debidwar upazila branch of the National Citizen Party at the central Shaheed Minar of Debidwar upazila in Cumilla. Speaking as the chief guest at the rally, NCP convener and opposition Chief Whip in Parliament Nahid Islam raised the issue of India's attempt to push in Sheikh Hasina and made various comments regarding the country's sovereignty and border security.",
-        "hook_bn": "'বাংলাদেশ দখল করার পরিকল্পনা ছিল'",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "দখলের পরিকল্পনা",
-          "নাহিদ ইসলাম",
-          "সীমান্ত পুশ ইন"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T19:02:13.254151+00:00"
-      }
-    },
-    {
-      "story_id": "9e084c23-7d6e-5b86-be46-56ca5d5b41e6",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#NewYearCelebration",
-        "#World",
-        "#2027"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/01/new_year1.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-31T18:15:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4415,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/pictures-world-rings-2027-celebrations-1648576",
-          "title": "In pictures: The world rings in 2027 with celebrations",
-          "snippet": "In pictures: The world rings in 2027 with celebrations"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বিশ্বজুড়ে উৎসবের মধ্য দিয়ে ২০২৭ সালকে বরণ করা হয়েছে।",
-        "title_en": "The world rings in 2027 with celebrations.",
-        "summary_bn": "বিশ্বজুড়ে বিভিন্ন সময় অঞ্চলে ঘড়ির কাঁটা মধ্যরাতে পৌঁছানোর পর মানুষ আনন্দ, আশা ও উৎসবের মধ্য দিয়ে ২০২৭ সালকে বরণ করে নিয়েছে।",
-        "summary_en": "As the clock struck midnight across different time zones, people around the world welcomed 2027 with celebrations.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T18:15:00+00:00",
-        "lead_bn": "বিশ্বজুড়ে বিভিন্ন সময় অঞ্চলে ঘড়ির কাঁটা মধ্যরাতে পৌঁছানোর পর মানুষ আনন্দ, আশা ও উৎসবের মধ্য দিয়ে ২০২৭ সালকে বরণ করে নিয়েছে।",
-        "lead_en": "As the clock struck midnight across different time zones, people around the world welcomed 2027 with celebrations.",
-        "bullets_bn": [
-          "ঘড়ির কাঁটা মধ্যরাতে পৌঁছানোর পর বিশ্বের মানুষ ২০২৭ সালকে বরণ করেছে।",
-          "নতুন বছরকে স্বাগত জানাতে মানুষ উৎসবে সমবেত হয়েছিল।",
-          "আনন্দ, আশা ও উৎসবের মধ্য দিয়ে নতুন বছরের সূচনা চিহ্নিত করা হয়েছে।"
-        ],
-        "bullets_en": [
-          "People around the world welcomed 2027 as the clock struck midnight.",
-          "Individuals gathered to mark the start of the new year.",
-          "Festivities were marked with joy and hope."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বিশ্বজুড়ে উৎসবে বরণ হলো ২০২৭ সাল",
-        "kicker_bn": "নতুন বছর",
-        "beats_bn": [
-          "উৎসবে বরণ",
-          "বিশ্বজুড়ে",
-          "২০২৭ সাল"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T19:02:13.254151+00:00"
+        "checked_at": "2026-12-31T20:02:32.540286+00:00"
       }
     }
   ]
