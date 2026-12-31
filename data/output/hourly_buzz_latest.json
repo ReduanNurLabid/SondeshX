@@ -1,67 +1,66 @@
 {
-  "updated_at": "2026-12-31T05:01:18.799135",
+  "updated_at": "2026-12-31T06:00:58.195814",
   "total_stories": 6,
   "stories": [
     {
-      "story_id": "6b5c482d-aadf-576e-aab2-5effa6c7f029",
-      "primary_category": "tech_innovation",
+      "story_id": "01cf5551-dfe3-5893-b828-65181dce53d7",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "tech_innovation"
+        "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Woolworths",
-        "#CyberAttack",
-        "#Australia"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8dmVoaWN1bGFyJTIwbW92ZW1lbnQlMjBzdGFydHMlMjB0aHJvdWdoJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk4Njk2OTIxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-31T01:52:39+00:00",
+      "published_at": "2026-12-31T05:57:13+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.0001,
+      "rank_score": 3.584,
       "sources": [
         {
-          "name": "BBC Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-          "snippet": "Australian supermarket giant Woolworths says cyber-attack cost it $647m"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1195861",
+          "title": "চারদিন পর কালনা মধুমতি সেতু দিয়ে যানচলাচল শুরু",
+          "snippet": "চারদিন পর কালনা মধুমতি সেতু দিয়ে যানচলাচল শুরু"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সাইবার হামলায় অস্ট্রেলীয় সুপারমার্কেট জায়ান্ট উলওয়ার্থসের ৬৪ কোটি ৭০ লাখ ডলার ক্ষতি",
-        "title_en": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-        "summary_bn": "সাইবার হামলার শিকার হয়ে অনলাইন কার্যক্রম বন্ধ রাখতে বাধ্য হওয়ার পর অস্ট্রেলিয়ার খুচরা বিক্রেতা প্রতিষ্ঠান উলওয়ার্থস একশ কোটি অস্ট্রেলীয় ডলার ক্ষতির কথা জানিয়েছে।",
-        "summary_en": "Australian retail giant Woolworths has revealed A$1bn in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.",
+        "title_bn": "কালনা মধুমতি সেতু দিয়ে যানচলাচল শুরু হয়েছে",
+        "title_en": "Vehicular movement starts through Kalna Madhumati Bridge",
+        "summary_bn": "টানা চারদিন বন্ধ থাকার পর কালনা মধুমতি সেতু দিয়ে যানচলাচল শুরু হয়েছে।",
+        "summary_en": "Vehicular movement has started through the Kalna Madhumati Bridge after remaining closed for four consecutive days.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T01:52:39+00:00",
-        "lead_bn": "সাইবার হামলার শিকার হয়ে অনলাইন কার্যক্রম বন্ধ রাখতে বাধ্য হওয়ার পর অস্ট্রেলিয়ার খুচরা বিক্রেতা প্রতিষ্ঠান উলওয়ার্থস একশ কোটি অস্ট্রেলীয় ডলার ক্ষতির কথা জানিয়েছে।",
-        "lead_en": "Australian retail giant Woolworths has revealed A$1bn in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.",
+        "published_at": "2026-12-31T05:57:13+00:00",
+        "lead_bn": "টানা চারদিন বন্ধ থাকার পর কালনা মধুমতি সেতু দিয়ে যানচলাচল শুরু হয়েছে।",
+        "lead_en": "Vehicular movement has started through the Kalna Madhumati Bridge after remaining closed for four consecutive days.",
         "bullets_bn": [
-          "ডিসেম্বরের শুরুতে চৌদ্দ মিলিয়ন গ্রাহকের তথ্য ধারণকারী একটি তথ্যভাণ্ডারে লঙ্ঘন ঘটেছিল বলে প্রতিষ্ঠানটি ঘোষণা করে।",
-          "ক্ষতির সবচেয়ে বড় প্রভাব পড়েছিল আট থেকে ত্রিশ ডিসেম্বরের মধ্যে, যা বড়দিনের আগের সপ্তাহে চরমে পৌঁছায়।",
-          "উলওয়ার্থসের অনলাইন কেনাকাটা জানুয়ারির শেষের নাগাদ পুনর্বহাল হবে বলে প্রতিষ্ঠানটি জানিয়েছে।"
+          "শেখ হাসিনার দেশে ফেরাকে ঘিরে সহিংসতার আশঙ্কায় সেতু দিয়ে যানচলাচল বন্ধ ছিল।",
+          "নড়াইলের কালনা মধুমতি সেতু দিয়ে এই যানচলাচল শুরু হয়েছে।",
+          "টানা চারদিন এ জেলায় যানচলাচল বন্ধ রাখা হয়েছিল।"
         ],
         "bullets_en": [
-          "The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
-          "On Thursday it said the worst impact of its losses, between 8 and 30 December, were in the week before Christmas as customer demand peaked.",
-          "The company said it expected online shopping at Woolworths to be restored by the end of January."
+          "Vehicular movement through the bridge was suspended due to fears of violence surrounding Sheikh Hasina's return to the country.",
+          "This vehicular movement has started through the Kalna Madhumati Bridge in Narail.",
+          "Vehicular movement in this district remained suspended for four consecutive days."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "অস্ট্রেলিয়ার সর্ববৃহৎ সুপারমার্কেট শিকল প্রতিষ্ঠানটি জানায় যে তারা আরও সম্ভাব্য অননুমোদিত কার্যকলাপ সনাক্ত করার পরে উলওয়ার্থস এবং বিগ ডব্লিউ ডিপার্টমেন্ট স্টোরগুলির ওয়েবসাইট এবং মিলরান ডেলিভারি পরিষেবা বন্ধ করে দেয়। মোট পরিমাণের প্রায় আটষট্টি কোটি অস্ট্রেলীয় ডলার অস্ট্রেলিয়ায় খাদ্য বিক্রির সাথে সম্পর্কিত। বিগ ডব্লিউ ডিপার্টমেন্ট স্টোরের আশি মিলিয়ন অস্ট্রেলীয় ডলার এবং নিউজিল্যান্ডের খাদ্য কার্যক্রমের নব্বই মিলিয়ন নিউজিল্যান্ড ডলার ক্ষতি হয়েছে। শারীরিক দোকানগুলো খোলা থাকলেও বিতরণ নেটওয়ার্কে বিঘ্ন ঘটে।",
-        "details_en": "The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached. Days later, it said it had detected further potential unauthorised activity and shut the Woolworths and Big W department store websites and Milkrun delivery service. Around A$860m of the total figure was related to food sales in Australia, the company's largest source of revenue.",
-        "hook_bn": "সাইবার হামলায় উলওয়ার্থসের ৬৪ কোটি ৭০ লাখ ক্ষতি",
-        "kicker_bn": "সাইবার হামলা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "কালনা মধুমতি সেতু দিয়ে যানচলাচল শুরু",
+        "kicker_bn": null,
         "beats_bn": [
-          "সাইবার হামলা",
-          "উলওয়ার্থস",
-          "৬৪ কোটি ক্ষতি"
+          "যানচলাচল শুরু",
+          "কালনা মধুমতি সেতু",
+          "চারদিন পর"
         ],
         "share_value": false,
         "question_bn": null
@@ -72,307 +71,321 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T05:02:17.125982+00:00"
+        "checked_at": "2026-12-31T06:02:31.066534+00:00"
       }
     },
     {
-      "story_id": "d72b2d62-1189-5482-b602-912fbed2d471",
-      "primary_category": "governance_law",
+      "story_id": "b2167523-8f8d-5825-8087-cc6be31c2554",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-02%2F7b3kk4q2%2FChildDeath.avif?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-31T04:29:35+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.7494,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/c1z2zq2juc",
-          "title": "নামাজ শেষে বাড়ি ফিরে দেখেন মেঝেতে স্ত্রী ও ছেলের রক্তাক্ত লাশ",
-          "snippet": "নামাজ শেষে বাড়ি ফিরে দেখেন মেঝেতে স্ত্রী ও ছেলের রক্তাক্ত লাশ"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বরিশালে বসতঘর থেকে মা ও ছেলের রক্তাক্ত লাশ উদ্ধার করেছে পুলিশ",
-        "title_en": "Police recover bloodstained bodies of mother and son from a house in Barishal",
-        "summary_bn": "বরিশালের গৌরনদী উপজেলায় একটি বসতঘর থেকে মাহফুজা বেগম ও তাঁর ছয় বছর বয়সী ছেলে তুহিনের রক্তাক্ত লাশ উদ্ধার করেছে পুলিশ।",
-        "summary_en": "Police recovered the bloodstained bodies of Mahfuza বেগম and her six-year-old son Tuhin from a homestead in Gournadi upazila of Barishal.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T04:29:35+00:00",
-        "lead_bn": "বরিশালের গৌরনদী উপজেলায় একটি বসতঘর থেকে মাহফুজা বেগম ও তাঁর ছয় বছর বয়সী ছেলে তুহিনের রক্তাক্ত লাশ উদ্ধার করেছে পুলিশ।",
-        "lead_en": "Police recovered the bloodstained bodies of Mahfuza বেগম and her six-year-old son Tuhin from a homestead in Gournadi upazila of Barishal.",
-        "bullets_bn": [
-          "মিথুন সরদার এশার নামাজ শেষে বাড়ি ফিরে ঘরের মেঝেতে স্ত্রীর এবং অন্য স্থানে ছেলের রক্তাক্ত লাশ দেখতে পান।",
-          "পরে তুহিনকে গৌরনদী উপজেলা স্বাস্থ্য কমপ্লেক্সে নেওয়া হলে চিকিৎসক তাঁকে মৃত ঘোষণা করেন।",
-          "পুলিশের বরিশাল রেঞ্জের অতিরিক্ত উপমহাপরিদর্শক ও পুলিশ সুপারসহ ঊর্ধ্বতন কর্মকর্তারা ঘটনাস্থল পরিদর্শন করেছেন।"
-        ],
-        "bullets_en": [
-          "Mithun Sardar found his wife's bloodstained body on the floor and his son's at another spot inside the room after returning home from Isha prayers.",
-          "Tuhin was later taken to Gournadi Upazila Health Complex where doctors declared the child dead.",
-          "Senior police officials including Additional DIG of Barishal range and Superintendent of Police visited the scene."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পারিবারিক সূত্রে জানা যায়, রাত আটটার দিকে এশার নামাজ শেষে বাড়ি ফিরে ঘরের মধ্যে স্ত্রীকে রক্তাক্ত অবস্থায় মেঝেতে পড়ে থাকতে দেখেন মিথুন সরদার। এ সময় ছেলেকেও ঘরের মধ্যে পৃথক স্থানে রক্তাক্ত অবস্থায় পড়ে দেখতে পান তিনি। গৌরনদী মডেল থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) তারিক হাসান জানান, প্রাথমিকভাবে ধারণা করা হচ্ছে মা ও ছেলেকে হত্যা করা হয়েছে এবং ঘটনার প্রকৃত রহস্য উদ্‌ঘাটনে পুলিশ তদন্ত শুরু করেছে।",
-        "details_en": "According to family sources, Mithun Sardar returned home around 8:00 PM after Isha prayers and found his wife lying bloodstained on the floor and his son in another spot inside the room. Gournadi Model Police Station Officer-in-Charge (OC) Tariq Hasan said it is initially suspected that the mother and son were murdered, and police have started an investigation to uncover the true mystery of the incident.",
-        "hook_bn": "গৌরনদীতে মা ও ছেলের রক্তাক্ত লাশ উদ্ধার",
-        "kicker_bn": null,
-        "beats_bn": [
-          "রক্তাক্ত লাশ উদ্ধার",
-          "গৌরনদী উপজেলা",
-          "মা ও ছেলে"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T05:02:17.125982+00:00"
-      }
-    },
-    {
-      "story_id": "e7be8cae-063b-53cd-bd62-08a99c842802",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fdicbw6n7%2Fsunamganjdh053220261231img20261231003158.jpg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-31T04:09:07+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.6568,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/3obveoxc4z",
-          "title": "সুনামগঞ্জে দুই উপজেলা নির্বাচন কর্মকর্তাকে মারধর, যুবক গ্রেপ্তার",
-          "snippet": "সুনামগঞ্জে দুই উপজেলা নির্বাচন কর্মকর্তাকে মারধর, যুবক গ্রেপ্তার"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তাকে মারধরের অভিযোগে যুবক গ্রেপ্তার",
-        "title_en": "Youth arrested for assaulting two election officers in Sunamganj",
-        "summary_bn": "পুলিশ সুনামগঞ্জ পৌর শহরের পৃথক স্থানে দুই উপজেলা নির্বাচন কর্মকর্তাকে মারধরের অভিযোগে এনামুল হক নামের এক যুবককে গ্রেপ্তার করেছে।",
-        "summary_en": "Police arrested a youth named Enamul Haque on charges of assaulting two upazila election officers at separate places in Sunamganj municipal town.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T04:09:07+00:00",
-        "lead_bn": "পুলিশ সুনামগঞ্জ পৌর শহরের পৃথক স্থানে দুই উপজেলা নির্বাচন কর্মকর্তাকে মারধরের অভিযোগে এনামুল হক নামের এক যুবককে গ্রেপ্তার করেছে।",
-        "lead_en": "Police arrested a youth named Enamul Haque on charges of assaulting two upazila election officers at separate places in Sunamganj municipal town.",
-        "bullets_bn": [
-          "আহত দুই কর্মকর্তা হলেন বিশ্বম্ভরপুর উপজেলা নির্বাচন কর্মকর্তা মোহন চন্দ্র সরকার ও জামালগঞ্জ উপজেলা নির্বাচন কর্মকর্তা আবদুস সালাম।",
-          "জেলা নির্বাচন কর্মকর্তা শুকুর মাহমুদ মিঞা জানান, একজন মাদকাসক্ত যুবক এ ঘটনা ঘটিয়েছেন এবং এর সঙ্গে নির্বাচনের কোনো সংযোগ নেই।",
-          "সুনামগঞ্জ সদর মডেল থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) আরিফুল ইসলাম জানান, গ্রেপ্তার যুবকের বিরুদ্ধে থানায় ১৮টি মামলা রয়েছে।"
-        ],
-        "bullets_en": [
-          "The two injured officers are Bishwambharpur upazila election officer Mohan Chandra Sarkar and Jamalganj upazila election officer Abdus Salam.",
-          "District election officer Shukur Mahmud Miah stated that a drug-addicted youth committed the incident and it has no connection to the election.",
-          "Sunamganj Sadar Model Police Station officer-in-charge (OC) Ariful Islam said the arrested youth has 18 cases against him at the police station."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মোহন চন্দ্র সরকার সুরমা মার্কেট থেকে হেঁটে আলফাত স্কয়ারের দিকে যাওয়ার সময় বাঁশের লাঠি নিয়ে তাঁর ওপর হামলা করা হয়। অন্যদিকে, আবদুস সালাম জামালগঞ্জ থেকে মোটরসাইকেলে ফেরার পথে সুনামগঞ্জ-সিলেট সড়কের জামতলা এলাকায় হামলার শিকার হন। সদর হাসপাতালে প্রাথমিক চিকিৎসা নেওয়া দুই কর্মকর্তা থানায় অভিযোগ দিয়েছেন।",
-        "details_en": "Mohan Chandra Sarkar was attacked with a bamboo stick while walking from Surma Market towards Alfat Square. Meanwhile, Abdus Salam was attacked in the Jamtala area of the Sunamganj-Sylhet road while returning from Jamalganj on a motorcycle. The two officers, who took primary treatment at the sadar hospital, have filed a complaint at the police station.",
-        "hook_bn": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তাকে মারধর",
-        "kicker_bn": null,
-        "beats_bn": [
-          "মারধর",
-          "সুনামগঞ্জ",
-          "দুই নির্বাচন কর্মকর্তা"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T05:02:17.125982+00:00"
-      }
-    },
-    {
-      "story_id": "b392b048-2f47-53dc-9738-4d488526e083",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#AlJazeera",
-        "#Sudan",
-        "#Gedaref",
-        "#RSF"
+        "#BangladeshBank",
+        "#RemittanceRate",
+        "#ForeignExchange"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/qsuekq/article71875130.ece/alternates/LANDSCAPE_1200/2026-12-10T180711Z_613204069_RC2V6IA9YXJX_RTRMADP_3_UN-SECRETARYGENERAL.JPG",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2022/10/27/image-90440-1666873321.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T02:28:08+00:00",
+      "published_at": "2026-12-31T05:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.2253,
+      "importance_score": 6.0,
+      "rank_score": 3.4914,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece",
-          "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
-          "snippet": "Drone attack on Sudan near Ethiopia border kills cameraman"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/bb-sells-445m-three-days-remittance-dollar-rate-stays-above-tk126-1647731",
+          "title": "BB sells $445m in three days, but remittance dollar rate stays above Tk126",
+          "snippet": "BB sells $445m in three days, but remittance dollar rate stays above Tk126"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সুদানের Gedaref-এ ড্রোন হামলায় আল জাজিরার ক্যামেরাম্যান নিহত",
-        "title_en": "Al Jazeera cameraman killed in drone attack in Sudan's Gedaref",
-        "summary_bn": "সুদানের পূর্বাঞ্চলীয় শহর Gedaref-এ ড্রোন হামলায় কাতারভিত্তিক সংবাদমাধ্যম আল জাজিরার এক ক্যামেরাম্যান নিহত হয়েছেন।",
-        "summary_en": "A drone strike in the eastern Sudanese city of Gedaref killed a cameraman working for Al Jazeera.",
+        "title_bn": "বাংলাদেশ ব্যাংক চারশ পয়তাল্লিশ মিলিয়ন ডলার বিক্রি করলেও রেমিট্যান্সের দর ঊর্ধ্বমুখী",
+        "title_en": "BB sells 445m dollars but remittance rate stays above 126 taka",
+        "summary_bn": "বাংলাদেশ ব্যাংক রিজার্ভ থেকে চারশ পয়তাল্লিশ মিলিয়ন ডলার বিক্রি করার পরও বাণিজ্যিক ব্যাংকগুলোতে রেমিট্যান্স ডলারের দর একশ ছাব্বিশ টাকার বেশি রয়েছে।",
+        "summary_en": "Bangladesh Bank sold $445 million from reserves, yet commercial banks continue to buy remittance dollars at more than Tk126 each.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T02:28:08+00:00",
-        "lead_bn": "সুদানের পূর্বাঞ্চলীয় শহর Gedaref-এ ড্রোন হামলায় কাতারভিত্তিক সংবাদমাধ্যম আল জাজিরার এক ক্যামেরাম্যান নিহত হয়েছেন।",
-        "lead_en": "A drone strike in the eastern Sudanese city of Gedaref killed a cameraman working for Al Jazeera.",
+        "published_at": "2026-12-31T05:30:00+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংক রিজার্ভ থেকে চারশ পয়তাল্লিশ মিলিয়ন ডলার বিক্রি করার পরও বাণিজ্যিক ব্যাংকগুলোতে রেমিট্যান্স ডলারের দর একশ ছাব্বিশ টাকার বেশি রয়েছে।",
+        "lead_en": "Bangladesh Bank sold $445 million from reserves, yet commercial banks continue to buy remittance dollars at more than Tk126 each.",
         "bullets_bn": [
-          "আল জাজিরার ক্যামেরাম্যান আল-তিয়্যেব হাসান Gedaref শহরের একটি হোটেলে ড্রোন হামলায় নিহত হয়েছেন।",
-          "একটি নিরাপত্তা সূত্র জানিয়েছে, এই হামলায় হোটেলের বেশ কয়েকজন অতিথি আহত হয়েছেন।",
-          "আল জাজিরার পক্ষ থেকে জানানো হয়েছে, ক্যামেরাম্যান আল-তিয়্যেব হাসানের মৃত্যুর পর হোটেলটিতে দ্বিতীয় আরেকটি ড্রোন আঘাত হেনেছে।"
+          "বাংলাদেশ ব্যাংক বাণিজ্যিক ব্যাংকগুলোর সরকারি ঋণপত্র পরিশোধের চাহিদা মেটাতে এই ডলার বিক্রি করেছে।",
+          "বাণিজ্যিক ব্যাংকগুলো এক্সচেঞ্জ হাউসগুলো থেকে প্রতি ডলার একশ ছাব্বিশ টাকা কুড়ি পয়সা থেকে একশ ছাব্বিশ টাকা ত্রিশ পয়সায় কিনেছে।",
+          "বাংলাদেশ ব্যাংকের এক ঊর্ধ্বতন কর্মকর্তা জানিয়েছেন, রিজার্ভ থেকে ডলার বিক্রি করা হয় যাতে বিনিময় হার নিয়ন্ত্রণে থাকে।"
         ],
         "bullets_en": [
-          "Al Jazeera cameraman Al-Tayeb Hassan was killed after a drone targeted a hotel in Gedaref city.",
-          "A security source stated that several guests at the hotel were injured in the attack.",
-          "Al Jazeera reported that a second drone targeted the hotel following the cameraman's death."
+          "The central bank sold dollars to state-owned and private commercial banks to meet government LC payment obligations amid mounting demand.",
+          "Commercial banks bought remittance houses at Tk126.20-126.30, which is higher than their BC selling rate.",
+          "A senior central bank official stated that the central bank sells dollars from reserves to contain the exchange rate and control inflation."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সুদানের সেনাবাহিনী ও আধাসামরিক বাহিনী Rapid Support Forces (RSF)-এর মধ্যে ২০২৩ সালের এপ্রিল মাস থেকে যুদ্ধ চলছে। সম্প্রতি Gedaref রাজ্যের Gallabat সীমান্ত শহরের কাছে তীব্র সংঘর্ষের খবর পাওয়া গেছে। সুদান সেনাবাহিনীর তথ্য অনুযায়ী, RSF যোদ্ধারা ইথিওপিয়া থেকে সীমান্ত অতিক্রম করে সেনা অবস্থানে হামলা চালিয়েছে।",
-        "details_en": "The Rapid Support Forces and Sudan's army have been at war since April 2023. Deadly clashes erupted near the eastern border town of Gallabat in Gedaref state, where the army said RSF fighters crossed from Ethiopia to attack its positions.",
-        "hook_bn": "সুদানে ড্রোন হামলায় ক্যামেরাম্যান নিহত",
-        "kicker_bn": null,
+        "details_bn": "বাণিজ্যিক ব্যাংকগুলোর বিল ফর কালেকশন বিক্রয় হার একশ পঁচিশ টাকা পঞ্চাশ পয়সা থেকে একশ পঁচিশ টাকা ষাট পয়সা হলেও তারা এর চেয়ে বেশি দরে রেমিট্যান্স কিনছে। শক্তিশালী পেমেন্টের চাহিদার কারণে বাংলাদেশ ব্যাংকের সাম্প্রতিক পদক্ষেপ সত্ত্বেও ডলারের দর ঊর্ধ্বমুখী রয়েছে। পেমেন্টের ভারসাম্যর চলতি হিসাবের ভারসাম্যে দুই বিলিয়ন ডলারের ঘাটতি রয়েছে এবং এই ঘাটতি থাকা পর্যন্ত ডলারের দর উচ্চ থাকার আশঙ্কা রয়েছে।",
+        "details_en": "Despite recent Bangladesh Bank measures, strong payment demand is keeping the dollar rate under upward pressure. Commercial banks bought remittance dollars 60-70 paisa above their BC selling rate of Tk125.50-125.60. A senior commercial bank official noted that the current account balance under the balance of payments was in a $2 billion deficit and the rate would likely remain elevated.",
+        "hook_bn": "রেমিট্যান্স ডলারের দর একশ ছাব্বিশ টাকার বেশি",
+        "kicker_bn": "দাম বাড়ছে",
         "beats_bn": [
-          "ড্রোন হামলা",
-          "সুদানের Gedaref",
-          "ক্যামেরাম্যান নিহত"
+          "রেমিট্যান্স ডলার",
+          "একশ ছাব্বিশ টাকা",
+          "ঊর্ধ্বমুখী দর"
         ],
-        "share_value": false,
-        "question_bn": null
+        "share_value": true,
+        "question_bn": "ব্যাংকগুলোতে ডলারের চড়া দাম আপনাদের দৈনন্দিন খরচ বা আমদানিতে কীভাবে প্রভাব ফেলছে বলে আপনার মনে হয়?"
       },
-      "desk_importance": 7.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T05:02:17.125982+00:00"
+        "checked_at": "2026-12-31T06:02:31.066534+00:00"
       }
     },
     {
-      "story_id": "fde33455-1d1d-5cd5-8321-e6161a24b78f",
+      "story_id": "5dcba75c-1cda-5136-b4f5-8a1ce0a0caf3",
       "primary_category": "climate_environment",
       "interest_categories": [
-        "climate_environment",
-        "world_diplomacy",
-        "pop_culture"
+        "climate_environment"
       ],
       "region": "national",
       "tags": [
         "#Climate",
         "#Environment"
       ],
-      "image_url": "https://sarabangla.net/wp-content/uploads/2026/04/air-pollution.jpeg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fx9ttq5kn%2FWinter.jfif?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-31T04:22:40+00:00",
+      "published_at": "2026-12-31T04:59:18+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.068,
+      "importance_score": 6.0,
+      "rank_score": 3.3897,
       "sources": [
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/post-1239539/",
-          "title": "বছরের শেষ দিনেও বিষাক্ত ঢাকার বাতাস",
-          "snippet": "বছরের শেষ দিনেও বিষাক্ত ঢাকার বাতাস"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/environment/260oaeq8po",
+          "title": "তাপমাত্রা আরও কমল দেশজুড়ে, বাড়ল রাজধানীতে: শৈত্যপ্রবাহ আসছে",
+          "snippet": "তাপমাত্রা আরও কমল দেশজুড়ে, বাড়ল রাজধানীতে: শৈত্যপ্রবাহ আসছে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বছরের শেষ দিনেও ঢাকার বাতাস খুব অস্বাস্থ্যকর",
-        "title_en": "Dhaka air remains very unhealthy on the last day of the year",
-        "summary_bn": "বছরের শেষ দিনেও ঢাকার বায়ুমান সূচক বা একিউআই স্কোর ছিল ২১৫, যা খুব অস্বাস্থ্যকর হিসেবে বিবেচিত হয়।",
-        "summary_en": "The air quality index or AQI score of Dhaka was 215 on the last day of the year, considered very unhealthy.",
+        "title_bn": "দেশের বিভিন্ন স্থানে তাপমাত্রা কমল, রাজধানীতে বাড়ল",
+        "title_en": "Temperature drops across parts of the country while rising in Dhaka",
+        "summary_bn": "দেশের বিভিন্ন স্থানে সর্বনিম্ন তাপমাত্রা খানিকটা কমলেও রাজধানীসহ কিছু এলাকায় তা বৃদ্ধি পেয়েছে এবং কোথাও কোথাও শৈত্যপ্রবাহ বয়ে যেতে পারে।",
+        "summary_en": "The minimum temperature decreased slightly in various parts of the country, while increasing in Dhaka and some other areas, with cold waves expected.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
-          "world_diplomacy",
-          "pop_culture"
+          "climate_environment"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T04:22:40+00:00",
-        "lead_bn": "বছরের শেষ দিনেও ঢাকার বায়ুমান সূচক বা একিউআই স্কোর ছিল ২১৫, যা খুব অস্বাস্থ্যকর হিসেবে বিবেচিত হয়।",
-        "lead_en": "The air quality index or AQI score of Dhaka was 215 on the last day of the year, considered very unhealthy.",
+        "published_at": "2026-12-31T04:59:18+00:00",
+        "lead_bn": "দেশের বিভিন্ন স্থানে সর্বনিম্ন তাপমাত্রা খানিকটা কমলেও রাজধানীসহ কিছু এলাকায় তা বৃদ্ধি পেয়েছে এবং কোথাও কোথাও শৈত্যপ্রবাহ বয়ে যেতে পারে।",
+        "lead_en": "The minimum temperature decreased slightly in various parts of the country, while increasing in Dhaka and some other areas, with cold waves expected.",
         "bullets_bn": [
-          "বৈশ্বিক বায়ুমান পর্যবেক্ষণকারী প্ল্যাটফর্মের লাইভ র‍্যাংকিংয়ে ঢাকার অবস্থান ছিল পঞ্চম।",
-          "২৯৭ স্কোর নিয়ে বিশ্বের সবচেয়ে দূষিত শহরের শীর্ষে রয়েছে পাকিস্তানের লাহোর।",
-          "পরিবেশবিদ ও জনস্বাস্থ্য বিশেষজ্ঞরা ঢাকার বাতাসের এই ভয়াবহ পরিস্থিতি নিয়ে গভীর উদ্বেগ প্রকাশ করেছেন।"
+          "কুড়িগ্রামের রাজারহাটে দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে ১১ দশমিক ৬ ডিগ্রি সেলসিয়াস।",
+          "রাজধানীর সর্বনিম্ন তাপমাত্রা বেড়ে ১৯ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
+          "সিলেট ও চট্টগ্রাম অঞ্চলসহ দেশের বেশির ভাগ স্থানে তাপমাত্রা কমেছে বলে জানিয়েছে আবহাওয়া অধিদপ্তর।"
         ],
         "bullets_en": [
-          "Dhaka ranked fifth in the live ranking of the global air quality monitoring platform.",
-          "Lahore in Pakistan topped the world's most polluted cities list with a score of 297.",
-          "Environmentalists and public health experts expressed deep concern over the terrible air situation in Dhaka."
+          "The country's lowest temperature was recorded at 11.6 degrees Celsius in Kurigram's Rajarhat.",
+          "The minimum temperature in the capital increased and was recorded at 19 degrees Celsius.",
+          "The Department of Meteorology stated that temperatures dropped in most places, including the Sylhet and Chattogram regions."
         ],
-        "impact_bn": "দুর্যোগপূর্ণ সময়ে নাগরিকদের ব্যক্তিগত সুরক্ষার জন্য বাইরে বের হলে মানসম্মত মাস্ক ব্যবহার করার এবং ঘরের দরজা-জানালা বন্ধ রাখার পরামর্শ দিয়েছেন বিশেষজ্ঞরা।",
-        "impact_en": "Experts advised citizens to use standard masks when going out and keep doors and windows closed during this disaster period for personal protection.",
-        "details_bn": "শীত মৌসুমে বৃষ্টির অভাব এবং উত্তর দিক থেকে আসা শুষ্ক বাতাসের কারণে ধুলাবালি ও দূষিত কণা বাতাসে দীর্ঘক্ষণ ভেসে থাকে। তবে প্রাকৃতিক কারণের চেয়েও মানবসৃষ্ট দূষণই ঢাকার বাতাসকে বেশি বিষাক্ত করে তুলছে বলে জানিয়েছেন বিশেষজ্ঞরা।",
-        "details_en": "Due to the lack of rain in the winter season and dry wind coming from the north, dust and polluted particles float in the air for a long time. However, experts stated that man-made pollution is making Dhaka's air more toxic than natural causes.",
-        "hook_bn": "বছরের শেষ দিনেও বিষাক্ত ঢাকার বাতাস",
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আবহাওয়া অধিদপ্তর জানিয়েছে, পঞ্চগড়ের তেঁতুলিয়ায় সর্বনিম্ন তাপমাত্রা ১০ দশমিক ৮ ডিগ্রি সেলসিয়াস ছিল। মৌলভীবাজারের শ্রীমঙ্গল, সিলেট, রাঙামাটি এবং খুলনা বিভাগেও তাপমাত্রা কমেছে। আবহাওয়া অধিদপ্তরের জ্যেষ্ঠ আবহাওয়াবিদ মো. বজলুর রশীদ জানিয়েছেন, তাপমাত্রা কমে যাওয়ার এ প্রবণতা অব্যাহত থাকতে পারে এবং দেশের কয়েকটি স্থানে মৃদু শৈত্যপ্রবাহ বয়ে যেতে পারে, যা দু–তিন দিনের বেশি স্থায়ী হওয়ার সম্ভাবনা কম।",
+        "details_en": "The Meteorological Department reported that the lowest temperature was 10.8 degrees Celsius in Panchagarh's Tetulia. Temperatures also decreased in Moulvibazar's Srimangal, Sylhet, Rangamati, and the Khulna division. Senior meteorologist Md. Bazlur Rashid stated that this downward trend in temperature may continue and mild cold waves may sweep over several places, which are unlikely to last for more than two to three days.",
+        "hook_bn": "দেশের বিভিন্ন স্থানে তাপমাত্রা কমল",
         "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "বিষাক্ত বাতাস",
-          "রাজধানী ঢাকা",
-          "একিউআই ২১৫"
+          "তাপমাত্রা কমল",
+          "দেশজুড়ে",
+          "শৈত্যপ্রবাহ আসছে"
         ],
         "share_value": true,
-        "question_bn": "আপনার এলাকার বাতাসের অবস্থা কেমন? কমেন্টে জানান।"
+        "question_bn": "আপনার এলাকায় কি শীতের আমেজ শুরু হয়েছে?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
-      "trending": true,
+      "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T05:02:17.125982+00:00"
+        "checked_at": "2026-12-31T06:02:31.066534+00:00"
       }
     },
     {
-      "story_id": "f5c5e7a5-3f2a-5db1-9ac7-24cecede15a1",
+      "story_id": "4714bd15-4461-5d38-9be5-bb0fb9f641d5",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Linux",
+        "#Proton",
+        "#Steam",
+        "#PC"
+      ],
+      "image_url": "https://cdn.mos.cms.futurecdn.net/igBtr3u3sJwekoRA2kuqRE-2560-80.png",
+      "image_caption": null,
+      "published_at": "2026-12-30T16:19:01+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.5,
+      "rank_score": 3.272,
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
+          "title": "The definition of a PC is changing, and I don't mind",
+          "snippet": "The definition of a PC is changing, and I don't mind"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "লিনাক্স গেমিংয়ের বিস্তারে বদলাচ্ছে পার্সোনাল কম্পিউটারের পরিচিতি",
+        "title_en": "The concept of a personal computer is changing with Linux gaming expansion",
+        "summary_bn": "প্রোটনসহ বিভিন্ন সামঞ্জস্যের স্তরের কল্যাণে লিনাক্স অপারেটিং সিস্টেমে গেম খেলার প্রচলন বাড়ছে এবং পার্সোনাল কম্পিউটারের প্রচলিত ধারণা বদলে যাচ্ছে।",
+        "summary_en": "Gaming on Linux is growing due to compatibility layers like Proton, shifting the traditional concept of what constitutes a personal computer.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-30T16:19:01+00:00",
+        "lead_bn": "প্রোটনসহ বিভিন্ন সামঞ্জস্যের স্তরের কল্যাণে লিনাক্স অপারেটিং সিস্টেমে গেম খেলার প্রচলন বাড়ছে এবং পার্সোনাল কম্পিউটারের প্রচলিত ধারণা বদলে যাচ্ছে।",
+        "lead_en": "Gaming on Linux is growing due to compatibility layers like Proton, shifting the traditional concept of what constitutes a personal computer.",
+        "bullets_bn": [
+          "উবুন্টু অপারেটিং সিস্টেমে কাজ করতে টার্মিনালে বেশি কমান্ড ব্যবহার করতে হয়নি এবং এটি স্বাভাবিক নিয়মে কাজ করেছে।",
+          "ভালভ, কোডউইভার্স ও সহযোগীরা প্রোটন তৈরির মাধ্যমে ব্যবহারকারীর সামান্য ইনপুটে লিনাক্সে উইন্ডোজ গেম চালানো সম্ভব করেছে।",
+          "ভালভের উৎপাদিত স্টিম ফ্রেম ডিভাইসে স্ন্যাপড্রাগন সিস্টেম-অন-চিপ এবং স্টিম অপারেটিং সিস্টেম ব্যবহার করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "Running Ubuntu required few terminal commands, and the operating system functioned normally as expected.",
+          "Valve, CodeWeavers and co. made Windows games runnable on Linux with minimal user input using Proton.",
+          "Valve produces the Steam Frame device featuring a Snapdragon system-on-chip and SteamOS operating system."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ব্যবহারকারী কাজের ল্যাপটপ উবুন্টুতে স্থানান্তরের পর লিনাক্স ব্যবহারের অভিজ্ঞতা অর্জন করেন। বিভিন্ন সামঞ্জস্যের স্তর এবং প্রোটন, লেপ্টন ও এফইএক্স প্রযুক্তির কারণে এক্স৮৬ কোড এআরএম কোডে রূপান্তরিত হয়ে স্টিম ফ্রেমের মতো ডিভাইসে রিয়েল-টাইমে গেম চালানো সহজ হয়েছে।",
+        "details_en": "The user shifted their work laptop to Ubuntu and experienced using Linux over nine months. Technologies like Proton, Lepton and FEX act as translation layers to recombobulate x86 code into Arm-friendly code on devices like the Steam Frame.",
+        "hook_bn": "বদলে যাচ্ছে পার্সোনাল কম্পিউটারের পরিচিতি",
+        "kicker_bn": "প্রযুক্তি",
+        "beats_bn": [
+          "বদলে যাচ্ছে",
+          "কম্পিউটার",
+          "নতুন প্রযুক্তি"
+        ],
+        "share_value": false,
+        "question_bn": "আপনি কি কখনো লিনাক্স অপারেটিং সিস্টেম ব্যবহার করেছেন?"
+      },
+      "desk_importance": 8.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T06:02:31.066534+00:00"
+      }
+    },
+    {
+      "story_id": "60db70e4-e124-5933-be48-1c1289e62ff0",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#China",
+        "#Cuba",
+        "#DonaldTrump"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/31/lmqumdtbablxde4igx35tkdlua.png",
+      "image_caption": null,
+      "published_at": "2026-12-31T05:05:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.75,
+      "rank_score": 5.6865,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/china-joins-global-condemnation-us-attack-trump-vows-free-cuba-1647801",
+          "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+          "snippet": "China joins global condemnation of US attack as Trump vows a 'free Cuba'"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+          "snippet": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/usa/5bv3nq9rqf",
+          "title": "মার্কিন সাম্রাজ্যবাদের কাছে মাথা নত করব না: কিউবার প্রেসিডেন্ট",
+          "snippet": "মার্কিন সাম্রাজ্যবাদের কাছে মাথা নত করব না: কিউবার প্রেসিডেন্ট"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "কিউবায় মার্কিন হামলার নিন্দা জানাল চীন",
+        "title_en": "China joins global condemnation of US attack on Cuba",
+        "summary_bn": "কিউবায় মার্কিন সামরিক হামলার নিন্দা জানিয়েছে চীন ও বিশ্বের বিভিন্ন দেশ, অন্যদিকে প্রেসিডেন্ট ট্রাম্প আরো হামলার সম্ভাবনার কথা বলেছেন।",
+        "summary_en": "China and countries worldwide condemned the US military attack on Cuba, while President Trump raised the possibility of further attacks.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T05:05:00+00:00",
+        "lead_bn": "কিউবায় মার্কিন সামরিক হামলার নিন্দা জানিয়েছে চীন ও বিশ্বের বিভিন্ন দেশ, অন্যদিকে প্রেসিডেন্ট ট্রাম্প আরো হামলার সম্ভাবনার কথা বলেছেন।",
+        "lead_en": "China and countries worldwide condemned the US military attack on Cuba, while President Trump raised the possibility of further attacks.",
+        "bullets_bn": [
+          "যুক্তরাষ্ট্রের এই হামলাকে আন্তর্জাতিক আইনের লঙ্ঘন বলে অভিহিত করেছেন ফরাসি প্রেসিডেন্ট ইমানুয়েল মাখোঁ।",
+          "কিউবার স্বাধীনতার প্রতি সমর্থন জানিয়ে চীন যুক্তরাষ্ট্রকে উত্তেজনা এড়িয়ে আলোচনায় ফেরার আহ্বান জানিয়েছে।",
+          "কিউবার রাজধানী হাভানার বন্দরে মার্কিন যুদ্ধবিমান মোতায়েন রয়েছে এবং কিউবা জানিয়েছে তারা বলপ্রয়োগের মুখে আলোচনা করবে না।"
+        ],
+        "bullets_en": [
+          "French President Emmanuel Macron said the attack violated international law.",
+          "China supported Cuba's independence and urged the US to avoid further escalation and return to talks.",
+          "US warplanes were in Havana's port and Cuba stated it will not hold discussions under coercion."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাষ্ট্রীয় সম্পত্তির বিষয়ে আলোচনা ভেঙে যাওয়ার পর এবং মাসের পর মাস ধরে চলা জ্বালানি নিষেধাজ্ঞার কারণে কিউবায় চরম অর্থনৈতিক সংকট ও বিদ্যুৎ বিপর্যয় দেখা দেওয়ার প্রেক্ষাপটে এই সামরিক হামলা চালায় যুক্তরাষ্ট্র। হামলাটি ঘটানোর পর হাভানার অ্যান্টি-ইম্পেরিয়ালিস্ট স্কয়ারে বিক্ষোভ করেছেন স্থানীয় লোকজন।",
+        "details_en": "The US strikes followed the collapse of negotiations over state assets and months of pressure, including a fuel embargo that triggered severe blackouts and an economic crisis in Cuba. Following the military action, crowds gathered to protest at Anti-Imperialist Square in Havana.",
+        "hook_bn": "কিউবায় মার্কিন সামরিক হামলা",
+        "kicker_bn": null,
+        "beats_bn": [
+          "মার্কিন হামলা",
+          "কিউবা",
+          "আন্তর্জাতিক নিন্দা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 3,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T06:02:31.066534+00:00"
+      }
+    },
+    {
+      "story_id": "83d03e42-2ab1-5f1d-876b-b0c572f01af8",
       "primary_category": "climate_environment",
       "interest_categories": [
         "climate_environment",
@@ -380,29 +393,30 @@
       ],
       "region": "international",
       "tags": [
-        "#Indonesia",
-        "#Earthquake",
-        "#Java"
+        "#IndiaWeather",
+        "#ColdWave",
+        "#KashmirSnowfall",
+        "#LadakhAvalanche"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/3vaw7s/article71875301.ece/alternates/LANDSCAPE_1200/iStock-2172126887%204.jpg",
+      "image_url": "https://static.dw.com/image/80323685_6.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T04:20:20+00:00",
+      "published_at": "2026-12-31T05:38:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4584,
+      "importance_score": 5.5,
+      "rank_score": 2.9564,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/magnitude-6-earthquake-strikes-off-indonesias-java-island/article71875295.ece",
-          "title": "Magnitude 6 earthquake strikes off Indonesia's Java island",
-          "snippet": "Magnitude 6 earthquake strikes off Indonesia's Java island"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/india-news-severe-cold-wave-disrupt-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf",
+          "title": "India news: Severe cold wave disrupt northern India's New Year plans",
+          "snippet": "India news: Severe cold wave disrupt northern India's New Year plans"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইন্দোনেশিয়ার জাভা দ্বীপে ৬ মাত্রার ভূমিকম্প আঘাত হেনেছে।",
-        "title_en": "Magnitude 6 earthquake strikes off Indonesia's Java island.",
-        "summary_bn": "ইন্দোনেশিয়ার পূর্ব জাভা উপকূলে ৬ মাত্রার একটি শক্তিশালী ভূমিকম্প আঘাত হেনেছে এবং এতে ভবন ক্ষতিগ্রস্ত হয়েছে।",
-        "summary_en": "A strong magnitude 6 earthquake struck off Indonesia's East Java coast, damaging buildings.",
+        "title_bn": "উত্তর ভারতে তীব্র শীতে নতুন বছরের পরিকল্পনা ব্যাহত",
+        "title_en": "Severe cold wave disrupts northern India's New Year plans",
+        "summary_bn": "উত্তর ভারতে তীব্র ঠান্ডা ও ঘন কুয়াশার কারণে নতুন বছরের পরিকল্পনা ব্যাহত হয়েছে।",
+        "summary_en": "A severe cold front bringing dense fog and frigid conditions has disrupted New Year plans across northern India.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -410,40 +424,40 @@
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T04:20:20+00:00",
-        "lead_bn": "ইন্দোনেশিয়ার পূর্ব জাভা উপকূলে ৬ মাত্রার একটি শক্তিশালী ভূমিকম্প আঘাত হেনেছে এবং এতে ভবন ক্ষতিগ্রস্ত হয়েছে।",
-        "lead_en": "A strong magnitude 6 earthquake struck off Indonesia's East Java coast, damaging buildings.",
+        "published_at": "2026-12-31T05:38:00+00:00",
+        "lead_bn": "উত্তর ভারতে তীব্র ঠান্ডা ও ঘন কুয়াশার কারণে নতুন বছরের পরিকল্পনা ব্যাহত হয়েছে।",
+        "lead_en": "A severe cold front bringing dense fog and frigid conditions has disrupted New Year plans across northern India.",
         "bullets_bn": [
-          "ইউএস জিওলজিক্যাল সার্ভে প্রথমে মাত্রা ৬ দশমিক ১ জানালেও পরে তা সংশোধন করে ৬ দশমিক শূন্য নির্ধারণ করে।",
-          "ভূমিকম্পটির উৎপত্তিস্থল ছিল পূর্ব জাভার বয়োলাঙ্গু থেকে প্রায় ১৪৬ কিলোমিটার দক্ষিণে ৬৭ কিলোমিটার গভীরে।",
-          "স্থানীয় দুর্যোগ সংস্থা জানিয়েছে, এ ঘটনায় এখন পর্যন্ত কোনো হতাহতের খবর পাওয়া যায়নি।"
+          "দিল্লি, হরিয়ানা, পাঞ্জাব, উত্তর প্রদেশ এবং বিহারে অতি ঘন কুয়াশার জন্য কমলা সতর্কতা জারি করা হয়েছে।",
+          "লাদাখের মিনারমার্গে হিমবাহ ধসের পর ভারতীয় সেনাবাহিনী উদ্ধার অভিযান জোরদার করেছে।",
+          "ভারত-নিয়ন্ত্রিত কাশ্মীরে গত সপ্তাহে ভারী তুষারপাতে অন্তত ২৫ জনের মৃত্যু হয়েছে।"
         ],
         "bullets_en": [
-          "The U.S. Geological Survey initially reported a magnitude of 6.1 before revising it down to 6.0.",
-          "The epicentre was about 146 kilometres south of Boyolangu, East Java, at a depth of 67 kilometres.",
-          "No casualties have been reported, according to the local disaster agency."
+          "Delhi, Haryana, Punjab, Uttar Pradesh and Bihar are facing orange alerts for very dense fog.",
+          "The Indian Army has intensified rescue operations after an avalanche in Minamarg.",
+          "Heavy snowfall has killed at least 25 people in India-administered Kashmir over the past week."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইন্দোনেশিয়ার জলবায়ু ও আবহাওয়া সংস্থা বিএমকেজি জানিয়েছে, স্থানীয় সময় ৩১ ডিসেম্বর সকাল ৯টা ১৬ মিনিটে এই ভূকম্পন অনুভূত হয়। পূর্ব জাভার তুলুঙ্গাগুং ও পর্যটনকেন্দ্র যোগকার্তায় কম্পন জোরালোভাবে অনুভূত হয় এবং লম্বক ও বালিতেও তা সামান্য অনুভূত হয়।",
-        "details_en": "The quake struck at 9.16 a.m. local time on December 31, according to Indonesia's climate and weather agency, BMKG. The tremor was felt strongly in Yogyakarta and slightly in Lombok and Bali.",
-        "hook_bn": "জাভা দ্বীপে ৬ মাত্রার ভূমিকম্প",
-        "kicker_bn": "ভূমিকম্প",
+        "details_bn": "আবহাওয়া দপ্তরের পূর্বাভাস অনুযায়ী, উত্তর ভারতে ঘন কুয়াশা ও ঠান্ডা পরিস্থিতি নতুন বছরের দিন পর্যন্ত অব্যাহত থাকতে পারে। জম্মু ও কাশ্মীর, হিমাচল প্রদেশ এবং উত্তরাখণ্ডের কিছু অংশে আরও তুষারপাত ও বৃষ্টির সম্ভাবনা রয়েছে। দিল্লির ইন্দিরা গান্ধী আন্তর্জাতিক বিমানবন্দরে কুয়াশার কারণে ফ্লাইট বিলম্বের খবর পাওয়া গেছে। প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে, লাদাখের মিনারমার্গে ৬৩ জনকে উদ্ধার করা হয়েছে এবং ছয়টি মরদেহ উদ্ধার করা হয়েছে। এছাড়া তুষারপাত ও ভূমিধসের কারণে শত শত পর্যটক এবং বাসিন্দা আটকা পড়েছেন। হিমাচল প্রদেশের কিনৌর জেলায় বরফে পিছলে একটি গাড়ি খাদে পড়ে দুইজন মারা গেছেন।",
+        "details_en": "According to the weather department, the cold front bringing dense fog and frigid conditions is expected to continue through New Year's Day. Further snowfall and rain are expected in parts of Jammu and Kashmir, Himachal Pradesh and Uttarakhand. Delhi's Indira Gandhi International Airport reported flight delays due to dense fog. The Defense Ministry reported that 63 people were rescued and six bodies were recovered in Minamarg, Ladakh. Heavy snowfall and landslides have also left hundreds of tourists and residents stranded, while a vehicle skidded on black ice in Kinnaur district, killing two people.",
+        "hook_bn": "উত্তর ভারতে তীব্র শীতে বিপর্যস্ত জনজীবন",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "৬ মাত্রার ভূমিকম্প",
-          "জাভা দ্বীপ",
-          "ভবন ক্ষতিগ্রস্ত"
+          "তীব্র শীত",
+          "উত্তর ভারত",
+          "২৫ জনের মৃত্যু"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
+      "trending": true,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T05:02:17.125982+00:00"
+        "checked_at": "2026-12-31T06:02:31.066534+00:00"
       }
     }
   ]
