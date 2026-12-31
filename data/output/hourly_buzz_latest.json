@@ -1,315 +1,377 @@
 {
-  "updated_at": "2026-12-31T03:00:55.446257",
-  "total_stories": 4,
+  "updated_at": "2026-12-31T04:00:59.284293",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "89f7e93d-9dcf-5ab3-8963-a406bebe73ef",
-      "primary_category": "tech_innovation",
+      "story_id": "4cdf69e6-f86d-5020-879b-988d87e76ae8",
+      "primary_category": "society_education",
       "interest_categories": [
-        "tech_innovation",
-        "economy_business"
+        "society_education",
+        "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Google",
-        "#GeminiAI",
-        "#FBI"
+        "#HSCExam",
+        "#BangladeshEducation",
+        "#EducationMinistry"
       ],
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-01%2Fffyei7of%2FFaridpurDH1292.jpg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-30T14:28:47+00:00",
+      "published_at": "2026-12-31T02:49:18+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 1.742,
+      "importance_score": 7.25,
+      "rank_score": 4.9009,
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "snippet": "Google’s Gemini AI code breach is being investigated by the FBI"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/education/examination/sxdfwzbobc",
+          "title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফলাফল আজ, শিক্ষার্থীরা পাবেন যেভাবে",
+          "snippet": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফলাফল আজ, শিক্ষার্থীরা পাবেন যেভাবে"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/hsc-supplementary-exam-result-published-today/",
+          "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল আজ, জানবেন যেভাবে",
+          "snippet": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল আজ, জানবেন যেভাবে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জেমিনি এআই কোড চুরির ঘটনা তদন্ত করছে এফবিআই।",
-        "title_en": "The FBI is investigating the Gemini AI code breach.",
-        "summary_bn": "গুগলের জেমিনি এআই মডেলের কোড চুরির সাইবার হামলার ঘটনা তদন্ত করছে এফবিআই।",
-        "summary_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from Gemini AI models.",
+        "title_bn": "৩১ ডিসেম্বর ২০২৬ তারিখে এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফলাফল প্রকাশ করা হবে",
+        "title_en": "HSC supplementary exam results will be published on December 31, 2026",
+        "summary_bn": "২০২৬ সালের এইচএসসি ও সমমান সাপ্লিমেন্টারি পরীক্ষার ফলাফল ৩১ ডিসেম্বর ২০২৬ তারিখে দুপুর সাড়ে ১২টায় প্রকাশ করা হবে।",
+        "summary_en": "Results of the 2026 HSC and equivalent supplementary examinations will be published on December 31, 2026, at 12:30 PM.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "economy_business"
+          "society_education",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-30T14:28:47+00:00",
-        "lead_bn": "গুগলের জেমিনি এআই মডেলের কোড চুরির সাইবার হামলার ঘটনা তদন্ত করছে এফবিআই।",
-        "lead_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from Gemini AI models.",
+        "published_at": "2026-12-31T02:49:18+00:00",
+        "lead_bn": "২০২৬ সালের এইচএসসি ও সমমান সাপ্লিমেন্টারি পরীক্ষার ফলাফল ৩১ ডিসেম্বর ২০২৬ তারিখে দুপুর সাড়ে ১২টায় প্রকাশ করা হবে।",
+        "lead_en": "Results of the 2026 HSC and equivalent supplementary examinations will be published on December 31, 2026, at 12:30 PM.",
         "bullets_bn": [
-          "সাইবার হামলায় গুগলের সম্প্রতি মুক্তি পাওয়া দুটি জেমিনি এআই মডেলের কোড চুরি হয়েছে।",
-          "ফাইন্যান্সিয়াল টাইমস সূত্রের বরাতে এ তথ্য জানিয়েছে।",
-          "ঘটনা সমাধানে গুগলের সঙ্গে কাজ করছে এফবিআই।"
+          "রাজধানীর সেগুনবাগিচায় আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউটের অডিটোরিয়ামে ফলাফল প্রকাশ অনুষ্ঠান আয়োজন করা হয়েছে।",
+          "শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন অনুষ্ঠানে উপস্থিত থাকবেন।",
+          "শিক্ষার্থীরা ওয়েবসাইট ও এসএমএসের মাধ্যমে ফলাফল জানতে পারবেন।"
         ],
         "bullets_en": [
-          "The cyberattack enabled hackers to steal code from two recently released Gemini AI models.",
-          "The Financial Times reported the information citing a person familiar with the matter.",
-          "Google is working with the agency to resolve the incident."
+          "The result publication ceremony is organized at the International Mother Language Institute auditorium in Segunbagicha, Dhaka.",
+          "Education and Primary and Mass Education Minister A N M Ehsanul Haque Milan will be present at the event.",
+          "Students will be able to know the results through websites and SMS."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রতিবেদনে বলা হয়েছে, জেমিনি ফোর হাইড্রোজেন এবং কার্বন মডেল থেকে ঠিক কী পরিমাণ তথ্য চুরি হয়েছে তা এখনো নিশ্চিত করা যায়নি।",
-        "details_en": "The extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
-        "hook_bn": "গুগলের জেমিনি এআই কোড চুরির তদন্ত শুরু",
-        "kicker_bn": "তদন্ত",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফলাফল প্রকাশ ৩১ ডিসেম্বর",
+        "kicker_bn": "ফলাফল প্রকাশ",
         "beats_bn": [
-          "কোড চুরি",
-          "গুগল জেমিনি",
-          "এফবিআই তদন্ত"
+          "ফলাফল প্রকাশ",
+          "এইচএসসি সাপ্লিমেন্টারি",
+          "৩১ ডিসেম্বর"
+        ],
+        "share_value": true,
+        "question_bn": "আপনার বা আপনার পরিচিত কারও কি এই পরীক্ষায় অংশ নেওয়ার কথা রয়েছে?"
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T04:02:34.563596+00:00"
+      }
+    },
+    {
+      "story_id": "59108865-7ac2-5839-b73c-9bd8c9c9c17a",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshEconomy",
+        "#BankingCrisis",
+        "#Inflation"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/31/p-1_feature.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-31T04:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 8.0,
+      "rank_score": 6.3876,
+      "sources": [
+        {
+          "name": "The Business Standard Economy",
+          "url": "https://www.tbsnews.net/economy/weaker-across-all-fronts-economy-ends-2026-key-challenges-unresolved-1647691",
+          "title": "'Weaker across all fronts': Economy ends 2026 with key challenges unresolved",
+          "snippet": "'Weaker across all fronts': Economy ends 2026 with key challenges unresolved"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "অর্থনীতি দুর্বল অবস্থায় ২০২৬ সাল শেষ করেছে।",
+        "title_en": "Economy ends 2026 in a weaker position.",
+        "summary_bn": "বাংলাদেশের অর্থনীতি ২০২৬ সাল শুরু হওয়ার চেয়ে দুর্বল অবস্থানে শেষ করেছে এবং প্রায় সব প্রধান সামষ্টিক অর্থনৈতিক সূচক অবনতি হয়েছে।",
+        "summary_en": "Bangladesh's economy ends 2026 in a weaker position than it began, with nearly every major macroeconomic indicator deteriorating.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T04:00:00+00:00",
+        "lead_bn": "বাংলাদেশের অর্থনীতি ২০২৬ সাল শুরু হওয়ার চেয়ে দুর্বল অবস্থানে শেষ করেছে এবং প্রায় সব প্রধান সামষ্টিক অর্থনৈতিক সূচক অবনতি হয়েছে।",
+        "lead_en": "Bangladesh's economy ends 2026 in a weaker position than it began, with nearly every major macroeconomic indicator deteriorating.",
+        "bullets_bn": [
+          "খেলাপি ঋণ ছাড়ের পরেও প্রায় ৩৪ শতাংশে উন্নীত হয়েছে এবং সামগ্রিক মূলধন পর্যাপ্ততা ঋণাত্মক হয়েছে।",
+          "বেসরকারি খাতের ঋণপ্রবাহ টানা আট মাস ৫ শতাংশের নিচে রয়েছে, যা একটি ঐতিহাসিক সর্বনিন্ম।",
+          "আন্তর্জাতিক মুদ্রা তহবিল বা আইএমএফ এবং বিশ্ব ব্যাংক যথাক্রমে ৩.২ শতাংশ ও ৩.৪ শতাংশে পূর্বাভাস কমিয়েছে।"
+        ],
+        "bullets_en": [
+          "Non-performing loans have climbed to nearly 34 percent despite relaxed rules, and overall capital adequacy turned negative.",
+          "Private sector credit growth stayed below 5 percent for eight consecutive months, a historic low.",
+          "The IMF and the World Bank lowered their forecasts to 3.2 percent and 3.4 percent respectively."
+        ],
+        "impact_bn": "আমানতকারীরা ব্যাংকগুলোতে তীব্র উত্তোলনের নিষেধাজ্ঞার মুখোমুখি হচ্ছেন এবং টাকা মার্কিন ডলারের বিপরীতে অবমূল্যায়িত হয়েছে।",
+        "impact_en": "Depositors face severe withdrawal restrictions and the taka has slipped against the US dollar.",
+        "details_bn": "বিশ্লেষকদের মতে আসন্ন সরকার একটি ভঙ্গুর অর্থনীতি উত্তরাধিকার সূত্রে পেলেও বিগত বছরে অর্থবহ কোনো অগ্রগতি হয়নি। শ্লথ প্রবৃদ্ধি, বেসরকারি খাতের ঋণের ঐতিহাসিক সর্বনিন্ম, উচ্চ মূল্যস্ফীতি, উচ্চ সুদের হার এবং গভীর ব্যাংকিং সংকট আর্থিক ব্যবস্থাকে চাপে ফেলেছে। বাহ্যিক খাতে রপ্তানি হ্রাস পাওয়ায় চলতি হিসাব ঘাটতিতে পড়েছে এবং বৈদেশিক মুদ্রার রিজার্ভ সংকুচিত হয়েছে। আন্তর্জাতিক রেটিং এজেন্সি মুডিস সামষ্টিক অর্থনৈতিক প্রফাইলকে খুব দুর্বল প্লাস হিসেবে শ্রেণীবদ্ধ করেছে।",
+        "details_en": "Analysts say little meaningful progress has been made over the past year despite the incoming government inheriting a fragile economy. Sluggish growth, historic lows in private sector credit, stubbornly high inflation, elevated interest rates, and a deepening banking crisis have strained the financial system. The external sector saw declining exports pushing the current account into deficit and squeezing foreign exchange reserves. Moody's now classifies Bangladesh's macroeconomic profile as Very Weak plus.",
+        "hook_bn": "অর্থনীতি দুর্বল অবস্থায় ২০২৬ সাল শেষ করেছে",
+        "kicker_bn": "অর্থনীতি",
+        "beats_bn": [
+          "দুর্বল অর্থনীতি",
+          "বাংলাদেশ",
+          "২০২৬ সাল"
         ],
         "share_value": false,
-        "question_bn": "এআই মডেলগুলোর নিরাপত্তা জোরদারে প্রযুক্তি প্রতিষ্ঠানগুলোর কী করা উচিত বলে আপনি মনে করেন?"
+        "question_bn": "আপনার কি মনে হয় আগামী দিনে ব্যাংকিং খাতের সংকট কাটানো সম্ভব হবে?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 8.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T03:03:51.514704+00:00"
+        "checked_at": "2026-12-31T04:02:34.563596+00:00"
       }
     },
     {
-      "story_id": "98bf233b-d375-5303-b296-69ee40dacde9",
+      "story_id": "8a52e586-82a9-5519-adb7-e0b81ba0cf13",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#US",
-        "#USTR",
-        "#Tariff"
+        "#BangladeshEconomy",
+        "#PoliticalUnrest",
+        "#BusinessUncertainty",
+        "#SheikhHasina"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_1703e9e928fcaea191380f80fcfe57e9.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_2fc8c359fd6580a97cbfa95fdb81d081.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T03:01:12.324439+00:00",
+      "published_at": "2026-12-31T04:01:25.591644+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.0,
-      "rank_score": 4.8925,
+      "rank_score": 4.8971,
       "sources": [
         {
           "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/bangladesh-to-contest-us-proposal-for-up-to-18-per-cent-tariff",
-          "title": "Bangladesh to contest US proposal for up to 18 per cent tariff",
-          "snippet": "Bangladesh to contest US proposal for up to 18 per cent tariff"
+          "url": "https://thefinancialexpress.com.bd/economy/unrest-at-home-and-beyond-casts-shadow-on-economic-outlook",
+          "title": "Unrest at home and beyond casts shadow on economic outlook",
+          "snippet": "Unrest at home and beyond casts shadow on economic outlook"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের ১৮ শতাংশ পর্যন্ত অতিরিক্ত শুল্কের প্রস্তাবের বিরুদ্ধে লড়বে বাংলাদেশ",
-        "title_en": "Bangladesh to contest US proposal for up to 18 per cent tariff",
-        "summary_bn": "মার্কিন বাণিজ্য দপ্তরের অতিরিক্ত শুল্ক প্রস্তাবের বিরুদ্ধে নিজেদের ডেটা ব্যবহার করে লড়াই করবে বাংলাদেশ।",
-        "summary_en": "Bangladesh will challenge a US proposal to impose an additional tariff of up to 18 per cent on its exports, using Washington's own data.",
+        "title_bn": "রাজনৈতিক অনিশ্চয়তা বাংলাদেশের অর্থনৈতিক পুনরুদ্ধারকে বাধাগ্রস্ত করছে",
+        "title_en": "Political uncertainty is hindering Bangladesh economic recovery",
+        "summary_bn": "রাজনৈতিক অনিশ্চয়তা বাংলাদেশের অর্থনৈতিক পুনরুদ্ধারের পথে বড় বাধা হয়ে দাঁড়িয়েছে, যা ব্যবসা ও বিনিয়োগের পরিবেশকে ক্ষতিগ্রস্ত করছে।",
+        "summary_en": "Political uncertainty is running into a staggering obstacle for Bangladesh economic recovery, undermining business confidence and investment.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T03:01:12.324439+00:00",
-        "lead_bn": "মার্কিন বাণিজ্য দপ্তরের অতিরিক্ত শুল্ক প্রস্তাবের বিরুদ্ধে নিজেদের ডেটা ব্যবহার করে লড়াই করবে বাংলাদেশ।",
-        "lead_en": "Bangladesh will challenge a US proposal to impose an additional tariff of up to 18 per cent on its exports, using Washington's own data.",
+        "published_at": "2026-12-31T04:01:25.591644+00:00",
+        "lead_bn": "রাজনৈতিক অনিশ্চয়তা বাংলাদেশের অর্থনৈতিক পুনরুদ্ধারের পথে বড় বাধা হয়ে দাঁড়িয়েছে, যা ব্যবসা ও বিনিয়োগের পরিবেশকে ক্ষতিগ্রস্ত করছে।",
+        "lead_en": "Political uncertainty is running into a staggering obstacle for Bangladesh economic recovery, undermining business confidence and investment.",
         "bullets_bn": [
-          "কমার্স মিনিস্টার খন্দকার আবদুল মুক্তাদিরের সভাপতিত্বে গত ২২ ডিসেম্বর অনুষ্ঠিত এক আন্তঃমন্ত্রণালয় সভায় এই সিদ্ধান্ত নেওয়া হয়।",
-          "বাণিজ্য মন্ত্রণালয় আগামী ৫ জানুয়ারি যুক্তরাষ্ট্রের বাণিজ্য প্রতিনিধির দপ্তরে তাদের পজিশন পেপার অনলাইনে দাখিল করবে।",
-          "যুক্তরাষ্ট্রের বাণিজ্য প্রতিনিধি গত ২৫ নভেম্বর একটি সেকশন ৩০১ তদন্তের পর এই শুল্ক প্রস্তাব করে।"
+          "রাজনৈতিক অস্থিরতা, সহিংসতা এবং বাণিজ্যিক কার্যক্রমে ব্যাঘাত ব্যবসায়িক আস্থা কমিয়ে দিচ্ছে।",
+          "দ্রব্যমূল্যের ঊর্ধ্বগতি ও ইউটিলিটি খরচ বৃদ্ধি পরিবারের বাজেট সংকুচিত করেছে।",
+          "দক্ষিণ করিডোরে বাণিজ্যিক কার্যক্রমে ব্যাঘাত ঘটানোর ফলে পরিবহন আরও ঝুঁকিপূর্ণ হয়েছে।"
         ],
         "bullets_en": [
-          "The decision came at an inter-ministerial meeting on December 22, chaired by Commerce Minister Khandakar Abdul Muktadir.",
-          "The commerce ministry will file its position paper online with the United States Trade Representative by January 5, 2027.",
-          "The USTR proposed the tariff on November 25 following a Section 301 investigation into structural excess capacity."
+          "Escalating tensions, violence and disruptions to commercial activities are undermining business confidence.",
+          "Persistently high prices of essentials and rising utility costs have squeezed household budgets.",
+          "Commercial activities along the southern corridor have been disrupted, making transportation riskier."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের বাণিজ্য প্রতিনিধি গত ২৫ নভেম্বর কাঠামোগত অতিরিক্ত সক্ষমতা এবং উৎপাদন বিষয়ক একটি সেকশন ৩০১ তদন্তের পর এই শুল্ক প্রস্তাব দেয়। বিদ্যমান মোস্ট ফেভারড নেশন হারের অতিরিক্ত হিসেবে এই শুল্ক চার্জ করা হবে এবং কিছু পণ্যের জন্য ছাড় থাকবে। এদিকে বাংলাদেশ ২০২১ থেকে ২০২৫ সাল পর্যন্ত ধারাবাহিকভাবে সামগ্রিক পণ্য বাণিজ্য ঘাটতির মুখোমুখি হয়েছে এবং ২০২৫-২৬ অর্থবছরে এই ঘাটতি ২৭ দশমিক ২৯ বিলিয়ন ডলারে পৌঁছেছে।",
-        "details_en": "The USTR proposed the tariff on November 25 following a Section 301 investigation into structural excess capacity and production in manufacturing sectors. It would be charged over and above existing Most Favoured Nation rates with exemptions for certain items. Meanwhile, Bangladesh ran an overall merchandise trade deficit consistently between 2021 and 2025, reaching $27.29 billion in the 2025-26 fiscal year.",
-        "hook_bn": "যুক্তরাষ্ট্রের অতিরিক্ত শুল্কের প্রস্তাবের বিরুদ্ধে লড়বে বাংলাদেশ",
-        "kicker_bn": "বাণিজ্য সংবাদ",
+        "impact_bn": "দ্রব্যমূল্য ও ইউটিলিটি খরচ বৃদ্ধি পাওয়ায় সাধারণ মানুষের পারিবারিক বাজেট সংকুচিত হয়ে পড়েছে।",
+        "impact_en": "Persistently high prices of essentials and rising utility costs have squeezed household budgets for ordinary people.",
+        "details_bn": "রাজনৈতিক স্বৈরাচার যুগের অবসান হওয়া সত্ত্বেও রাজনৈতিক অনিশ্চয়তা বাংলাদেশের অর্থনৈতিক পুনরুদ্ধারে বাধা সৃষ্টি করছে। বিনিয়োগ, শিল্প উৎপাদন এবং অভ্যন্তরীণ চাহিদা বৃদ্ধির জন্য সংগ্রাম করার সময় ব্যবসা ও শ্রম অসন্তোষ নতুন ঝুঁকি তৈরি করেছে। পাশাপাশি ভারতের দিক থেকে সাবেক প্রধানমন্ত্রী শেখ হাসিনার প্রত্যাবর্তনের সাম্প্রতিক উত্তেজনা দক্ষিণ করিডোরে বাণিজ্যিক কার্যক্রমে ব্যাঘাত ঘটিয়েছে এবং মহাসড়কে পণ্য পরিবহনে চালকদের অনীহা তৈরি করেছে।",
+        "details_en": "Despite an end to an era of political despotism, political uncertainty is running into a staggering obstacle for Bangladesh economic recovery. Investment, industrial production and domestic demand are struggling for a pickup while political and labour unrest add risks. Recent tensions surrounding deposed prime minister Sheikh Hasina attempted return from India have disrupted commercial activities along the southern corridor and made transportation riskier.",
+        "hook_bn": "রাজনৈতিক অনিশ্চয়তায় বাংলাদেশের অর্থনৈতিক পুনরুদ্ধার বাধাগ্রস্ত",
+        "kicker_bn": "অর্থনীতি",
         "beats_bn": [
-          "যুক্তরাষ্ট্রের প্রস্তাব",
-          "অতিরিক্ত শুল্ক",
-          "লড়বে বাংলাদেশ"
+          "রাজনৈতিক অনিশ্চয়তা",
+          "অর্থনৈতিক পুনরুদ্ধার",
+          "বাধাগ্রস্ত"
         ],
-        "share_value": true,
-        "question_bn": "যুক্তরাষ্ট্রের এই অতিরিক্ত শুল্ক প্রস্তাব বাংলাদেশের রপ্তানি বাণিজ্যে কেমন প্রভাব ফেলতে পারে বলে আপনি মনে করেন?"
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T03:03:51.514704+00:00"
+        "checked_at": "2026-12-31T04:02:34.563596+00:00"
       }
     },
     {
-      "story_id": "0bd0dd39-b190-5c9c-a413-e2dece432940",
-      "primary_category": "world_diplomacy",
+      "story_id": "e6422b67-1f0a-5e3d-b507-81b187e21680",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
+        "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Houthi",
-        "#Riyadh",
-        "#SaudiArabia",
-        "#OilPrices"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/4cbyf2/article71875138.ece/alternates/LANDSCAPE_1200/2026-12-30T134236Z_222305981_RC2DIPAEZD91_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ.JPG",
+      "image_url": "https://images.unsplash.com/photo-1525598912003-663126343e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Zm9ybWVyJTIwamFzaG9yZSUyMHVucmVhY2hhYmxlJTIwcGhvbmUlMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTg2ODk3NDN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-31T02:35:07+00:00",
+      "published_at": "2026-12-31T03:41:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8036,
+      "importance_score": 7.0,
+      "rank_score": 4.8019,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/article71875136.ece",
-          "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-          "snippet": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh"
-        },
-        {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1195804",
-          "title": "বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে",
-          "snippet": "বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/international/509330",
-          "title": "সৌদির ২ বন্দর, বিমানবন্দর ও বিদ্যুৎকেন্দ্রে হামলার দাবি হুথিদের",
-          "snippet": "সৌদির ২ বন্দর, বিমানবন্দর ও বিদ্যুৎকেন্দ্রে হামলার দাবি হুথিদের"
+          "url": "https://www.jagonews24.com/national/news/1195817",
+          "title": "যশোরে সহিংসতার মধ্যে ৪ ঘণ্টা ফোনে পাওয়া যায়নি পুলিশ সুপারকে",
+          "snippet": "যশোরে সহিংসতার মধ্যে ৪ ঘণ্টা ফোনে পাওয়া যায়নি পুলিশ সুপারকে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রিয়াদে হুথিদের হামলার পর বিশ্ববাজারে তেলের দাম বেড়েছে",
-        "title_en": "Oil prices rise after fresh Houthi strikes on Riyadh",
-        "summary_bn": "সৌদির রাজধানী রিয়াদে হুথিদের নতুন হামলার পর বিশ্ববাজারে জ্বালানি তেলের দাম ২ শতাংশের বেশি বৃদ্ধি পেয়েছে।",
-        "summary_en": "Oil prices rose more than 2% following fresh Houthi strikes on Riyadh, prompting Saudi authorities to issue an alert.",
+        "title_bn": "যশোরে সহিংসতার দিনে চার ঘণ্টা ফোনে পাওয়া যায়নি তৎকালীন এসপিকে",
+        "title_en": "Former SP of Jashore unreachable by phone for four hours during violence",
+        "summary_bn": "যশোরে সহিংসতা ও ডিবির এসআই নিহতের দিন চার ঘণ্টা ফোনে পাওয়া যায়নি তৎকালীন এসপি সৈয়দ রফিকুল ইসলামকে।",
+        "summary_en": "Former SP Syed Rafiqul Islam was unreachable by phone for four hours on the day of violence and DB SI killing in Jashore.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "climate_environment"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T02:35:07+00:00",
-        "lead_bn": "সৌদির রাজধানী রিয়াদে হুথিদের নতুন হামলার পর বিশ্ববাজারে জ্বালানি তেলের দাম ২ শতাংশের বেশি বৃদ্ধি পেয়েছে।",
-        "lead_en": "Oil prices rose more than 2% following fresh Houthi strikes on Riyadh, prompting Saudi authorities to issue an alert.",
+        "published_at": "2026-12-31T03:41:00+00:00",
+        "lead_bn": "যশোরে সহিংসতা ও ডিবির এসআই নিহতের দিন চার ঘণ্টা ফোনে পাওয়া যায়নি তৎকালীন এসপি সৈয়দ রফিকুল ইসলামকে।",
+        "lead_en": "Former SP Syed Rafiqul Islam was unreachable by phone for four hours on the day of violence and DB SI killing in Jashore.",
         "bullets_bn": [
-          "ব্রেন্ট ক্রুড ফিউচার্স ব্যারেলপ্রতি ২ ডলার ১ সেন্ট বা ২ দশমিক ৪ শতাংশ বেড়ে ৮৬ ডলার ৩৩ সেন্ট হয়েছে।",
-          "যুক্তরাষ্ট্রের ওয়েস্ট টেক্সাস ইন্টারমিডিয়েট ফিউচার্স ব্যারেলপ্রতি ১ ডলার ৮২ সেন্ট বা ২ দশমিক ৪ শতাংশ বেড়ে ৭৮ ডলার ১৮ সেন্ট হয়েছে।",
-          "সৌদি কর্তৃপক্ষ আল মাজদৌল টাওয়ার খালি করার হুথিদের আহ্বানের পর সম্ভাব্য বিপদের সতর্কতা জারি করেছিল।"
+          "পুলিশ সদর দপ্তরের বৈঠকে এই তথ্য জানা যায়।",
+          "তৎকালীন এসপি সৈয়দ রফিকুল ইসলামকে চার ঘণ্টা ফোনে পাওয়া যায়নি।",
+          "ঘটনার দিন যশোরে সহিংসতা ও ডিবির এসআই নিহত হন।"
         ],
         "bullets_en": [
-          "Brent crude futures rose $2.01, or 2.4%, to $86.33 a barrel.",
-          "U.S. West Texas Intermediate futures rose $1.82, or 2.4%, to $78.18.",
-          "Saudi authorities issued an alert after a Houthi warning urged people to evacuate Al Majdoul Tower in Riyadh."
+          "This information was revealed at a police headquarters meeting.",
+          "Then SP SyedRafiqul Islam could not be reached by phone for four hours.",
+          "Violence and the killing of a DB SI occurred in Jashore on the day of the incident."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইয়েমেনের হুথিদের সঙ্গে সৌদি আরবের সংঘাত মার্কিন-ইসরায়েলি যুদ্ধের ফল, যা শুরু হয়েছিল ফেব্রুয়ারির শেষের দিকে। এই যুদ্ধ কৌশলগত জলপথের মাধ্যমে চালান সীমিত করে জ্বালানি বাজার অস্থিতিশীল করে তুলেছে। হুথিরা সৌদি অঞ্চলের জ্বালানি স্থাপনা এবং লোহিত সাগর উপকূলের আরামকো শোধনাগারে হামলার দাবি করেছে।",
-        "details_en": "The conflict between the Houthis and Saudi Arabia is a spillover from the U.S.-Israeli war on Iran, which started in late February. The war has rattled energy markets by restricting shipments through strategic waterways. The Houthis claimed they have been intensifying attacks on energy facilities in Saudi regions and an Aramco pumping station.",
-        "hook_bn": "রিয়াদে হুথিদের হামলা, তেলের দাম বৃদ্ধি",
-        "kicker_bn": "দাম বাড়ছে",
-        "beats_bn": [
-          "তেলের দাম বৃদ্ধি",
-          "রিয়াদে হামলা",
-          "হুথিদের আক্রমণ"
-        ],
-        "share_value": true,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "যশোরে সহিংসতার দিন চার ঘণ্টা এসপিকে পাওয়া যায়নি",
+        "kicker_bn": "পুলিশ সদর দপ্তর",
+        "beats_bn": null,
+        "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
+      "desk_importance": 7.0,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T03:03:51.514704+00:00"
+        "checked_at": "2026-12-31T04:02:34.563596+00:00"
       }
     },
     {
-      "story_id": "07100c6e-3666-5b7f-a1af-1f1fb76d4a76",
+      "story_id": "d7e0551d-faad-5d3f-8297-1e68a6b83107",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Mozambique",
-        "#Niassa",
-        "#CaboDelgado"
+        "#XiJinping",
+        "#VladimirPutin",
+        "#China",
+        "#Russia"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
+      "image_url": "https://th-i.thgim.com/public/news/international/4tsw0i/article71875183.ece/alternates/LANDSCAPE_1200/Putin-Xi.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T01:16:09+00:00",
+      "published_at": "2026-12-31T03:04:26+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.2561,
+      "importance_score": 6.0,
+      "rank_score": 3.4058,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-          "snippet": "Bishop says more than 30 Christians beheaded in Mozambique"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/xi-jinping-tells-vladimir-putin-will-maintain-close-exchanges-in-2027-state-media/article71875178.ece",
+          "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
+          "snippet": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মোজাম্বিকে গির্জা থেকে অপহৃত ৩৪ খ্রিস্টানকে শিরশ্ছেদ করে হত্যা",
-        "title_en": "More than 30 Christians beheaded after church abductions in Mozambique",
-        "summary_bn": "উত্তর মোজাম্বিকে তিনটি গির্জা থেকে বন্দুকধারীদের হাতে অপহৃত ৩৪ জনের মৃতদেহ শিরশ্ছেদ করা অবস্থায় পাওয়া গেছে বলে জানিয়েছেন এক ক্যাথলিক বিশপ।",
-        "summary_en": "A Catholic bishop said the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches in northern Mozambique.",
+        "title_bn": "রাশিয়ার প্রেসিডেন্ট পুতিনের সঙ্গে ঘনিষ্ঠ সম্পর্ক বজায় রাখতে চান জিনপিং",
+        "title_en": "Xi Jinping told Vladimir Putin he wants to maintain close ties",
+        "summary_bn": "ডিসেম্বর ৩১, ২০২৬ তারিখে রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিনের সঙ্গে নতুন বছরের শুভেচ্ছা বিনিময়ের পর চীনা প্রেসিডেন্ট শি জিনপিং জানিয়েছেন যে তিনি ২০২৭ সালে ঘনিষ্ঠ সম্পর্ক বজায় রাখতে চান।",
+        "summary_en": "Chinese President Xi Jinping told Russian counterpart Vladimir Putin on December 31, 2026, that he wanted to maintain close ties in 2027 after exchanging New Year greetings.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T01:16:09+00:00",
-        "lead_bn": "উত্তর মোজাম্বিকে তিনটি গির্জা থেকে বন্দুকধারীদের হাতে অপহৃত ৩৪ জনের মৃতদেহ শিরশ্ছেদ করা অবস্থায় পাওয়া গেছে বলে জানিয়েছেন এক ক্যাথলিক বিশপ।",
-        "lead_en": "A Catholic bishop said the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches in northern Mozambique.",
+        "published_at": "2026-12-31T03:04:26+00:00",
+        "lead_bn": "ডিসেম্বর ৩১, ২০২৬ তারিখে রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিনের সঙ্গে নতুন বছরের শুভেচ্ছা বিনিময়ের পর চীনা প্রেসিডেন্ট শি জিনপিং জানিয়েছেন যে তিনি ২০২৭ সালে ঘনিষ্ঠ সম্পর্ক বজায় রাখতে চান।",
+        "lead_en": "Chinese President Xi Jinping told Russian counterpart Vladimir Putin on December 31, 2026, that he wanted to maintain close ties in 2027 after exchanging New Year greetings.",
         "bullets_bn": [
-          "নিয়ামসা প্রদেশের একটি প্রত্যন্ত গ্রামের গির্জায় ২০ ডিসেম্বরের প্রার্থনার সময় এই হামলা চালানো হয়।",
-          "লিচিংগার বিশপ আতানাসিও আমোসে কানিরা জানান, আরও মানুষকে ধরে নিয়ে যাওয়া হয়েছে এবং মৃতের সংখ্যা বাড়তে পারে।",
-          "এই সহিংসতার কারণে ১ হাজার ৮০০ জনের বেশি মানুষ তাদের বাড়িঘর ছেড়ে পালাতে বাধ্য হয়েছে।"
+          "জিনপিং বলেন যে তিনি পুতিনের সঙ্গে ঘনিষ্ঠ যোগাযোগ বজায় রেখে চীন-রাশিয়া সম্পর্ককে সঠিক পথে এগিয়ে নিতে চান।",
+          "সিসিটিভি জানিয়েছে যে দ্বিপক্ষীয় বাণিজ্য নতুন ঐতিহাসিক উচ্চতায় পৌঁছেছে এবং জ্বালানি সহযোগিতা অবিচলভাবে এগিয়ে গেছে।",
+          "চীনা প্রিমিয়ার লি চিয়াং রুশ প্রতিপক্ষ মিখাইল মিশুস্তিনকে জানান যে দ্বিপক্ষীয় সম্পর্ক আরও দ্রুত উন্নয়নের নতুন পর্যায়ে প্রবেশ করেছে।"
         ],
         "bullets_en": [
-          "The attack took place during prayers on 20 December at a remote village in Niassa province.",
-          "The Bishop of Lichinga, Atanásio Amosse Canira, said more people had been seized and the death toll is likely to rise.",
-          "The violence has forced more than 1,800 people to flee their homes."
+          "Xi said he is willing to maintain close exchanges with Putin to guide China-Russia relations steadily in the right direction.",
+          "CCTV reported that bilateral trade reached a new historical high while energy cooperation steadily advanced.",
+          "Chinese Premier Li Qiang told Mikhail Mishustin that China-Russia relations have entered a new stage of faster development."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মোজাম্বিকের সরকার এই সহিংসতা ও ধর্মীয় নিপীড়নের নিন্দা জানিয়েছে। ক্যাবো দেলগাদো প্রদেশে প্রায় এক দশক ধরে ইসলামপন্থী বিদ্রোহের সঙ্গে লড়ছে মোজাম্বিক এবং এই সংঘাত পার্শ্ববর্তী প্রদেশগুলোতেও ছড়িয়ে পড়েছে।",
-        "details_en": "The Mozambican government has condemned the violence and religious persecution. Mozambique has been battling an Islamist insurgency in Cabo Delgado province for nearly a decade, which has spilled into neighbouring provinces.",
-        "hook_bn": "মোজাম্বিকে গির্জা থেকে অপহৃত ৩৪ জনের শিরশ্ছেদ",
-        "kicker_bn": null,
+        "details_bn": "চীন রাশিয়ার সবচেয়ে গুরুত্বপূর্ণ বৈদেশিক অংশীদার হিসেবে বিবেচিত হয়। ইউরোপীয় ইউনিয়ন বেইজিংকে মস্কোর ইউক্রেন যুদ্ধের একটি নির্ণায়ক সহায়ক হিসেবে অভিহিত করেছে।",
+        "details_en": "China is Russia’s most important foreign partner, with the European Union calling Beijing a decisive enabler of Moscow’s war in Ukraine.",
+        "hook_bn": "পুতিনের সঙ্গে সম্পর্ক বজায় রাখবেন জিনপিং",
+        "kicker_bn": "দ্বিপক্ষীয় সম্পর্ক",
         "beats_bn": [
-          "শিরশ্ছেদ",
-          "মোজাম্বিক",
-          "৩৪ জনের মৃতদেহ"
+          "ঘনিষ্ঠ সম্পর্ক",
+          "জিনপিং ও পুতিন",
+          "নতুন বছর"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T03:03:51.514704+00:00"
+        "checked_at": "2026-12-31T04:02:34.563596+00:00"
       }
     }
   ]
