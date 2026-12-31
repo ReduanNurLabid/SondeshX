@@ -1,326 +1,154 @@
 {
-  "updated_at": "2026-12-31T09:00:58.594323",
-  "total_stories": 6,
+  "updated_at": "2026-12-31T10:01:13.590956",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "5e3cf832-f91b-50ca-8203-04836f53b5eb",
-      "primary_category": "society_education",
+      "story_id": "3ded14fa-67ea-55f8-bfb8-9136e5f2282e",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fy7dqytci%2FEhsanul-Hoque-Milon.jpeg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2026-12-31T08:46:06+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 9.0,
-      "rank_score": 7.9775,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/education/examination/qqhrf6u5q0",
-          "title": "এইচএসসি–সমমানের সম্পূরক পরীক্ষায় পাসের হার ৬৫.৪৭ শতাংশ",
-          "snippet": "এইচএসসি–সমমানের সম্পূরক পরীক্ষায় পাসের হার ৬৫.৪৭ শতাংশ"
-        },
-        {
-          "name": "The Daily Star Education",
-          "url": "https://www.thedailystar.net/news/education/news/madrasa-board-tops-hsc-supplementary-exams-7984-pass-rate-4374406",
-          "title": "Madrasa board tops HSC supplementary exams with 79.84% pass rate",
-          "snippet": "Madrasa board tops HSC supplementary exams with 79.84% pass rate"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/education/news/231829-pass-hsc-supplementary-exams-23-get-gpa-5-4374396",
-          "title": "231,829 pass HSC supplementary exams; 23 get GPA-5",
-          "snippet": "231,829 pass HSC supplementary exams; 23 get GPA-5"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/education/news/1195930",
-          "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষায় পাস ২ লাখ ৩১ হাজার ৮২৯ জন",
-          "snippet": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষায় পাস ২ লাখ ৩১ হাজার ৮২৯ জন"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "এইচএসসি সম্পূরক পরীক্ষার ফল প্রকাশ, পাসের হার ৬৫.৪৭ শতাংশ",
-        "title_en": "HSC supplementary exam results published with 65.47 percent pass rate",
-        "summary_bn": "এ বছরের এইচএসসি ও সমমানের সম্পূরক পরীক্ষায় গড় পাসের হার ৬৫ দশমিক ৪৭ শতাংশ এবং জিপিএ ফাইভ পেয়েছেন ২৩ জন পরীক্ষার্থী।",
-        "summary_en": "The average pass rate in this year's HSC and equivalent supplementary examinations is 65.47 percent with 23 students achieving GPA-5.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T08:46:06+00:00",
-        "lead_bn": "এ বছরের এইচএসসি ও সমমানের সম্পূরক পরীক্ষায় গড় পাসের হার ৬৫ দশমিক ৪৭ শতাংশ এবং জিপিএ ফাইভ পেয়েছেন ২৩ জন পরীক্ষার্থী।",
-        "lead_en": "The average pass rate in this year's HSC and equivalent supplementary examinations is 65.47 percent with 23 students achieving GPA-5.",
-        "bullets_bn": [
-          "শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন রাজধানীর আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউটে এই পরীক্ষার ফলাফল প্রকাশ করেন।",
-          "সাড়ে তিন লাখের বেশি পরীক্ষার্থী নিয়ে দেশের ১১টি শিক্ষা বোর্ডের ৬২৮টি কেন্দ্রে ১ ডিসেম্বর থেকে ১৫ ডিসেম্বর পর্যন্ত এ পরীক্ষা অনুষ্ঠিত হয়।",
-          "সম্পূরক পরীক্ষার ফলাফল প্রকাশের পর এখন এইচএসসিতে পাস করা শিক্ষার্থীর তথ্য বদলে গেছে।"
-        ],
-        "bullets_en": [
-          "Education Minister ANM Ehsanul Hoque Milan published the results at the International Mother Language Institute in the capital.",
-          "Over 3.5 lakh candidates took the exams across 628 centers under 11 education boards from December 1 to December 15.",
-          "Following the publication of the supplementary exam results, the data of students who passed the HSC exams has now changed."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "এর আগে ৩১ অক্টোবর প্রকাশিত ১১টি শিক্ষা বোর্ডের অধীন ১২ লাখ ৪০ হাজার ৭৯৮ পরীক্ষার্থীর ফলাফলে প্রায় অর্ধেক পরীক্ষার্থী অকৃতকার্য হন এবং ৪০ হাজারের বেশি জিপিএ-৫ পান। পরে পুনর্নিরীক্ষা ও পুনর্মূল্যায়নে আরও কিছু শিক্ষার্থী পাস ও জিপিএ-৫ পান। সম্পূরক পরীক্ষায় অংশ নেন এক বা দুই বিষয়ে অকৃতকার্য হওয়া শিক্ষার্থীরা, যার মধ্যে দুই লাখ ৯৮ হাজার ৪০ জন এক বিষয়ে এবং এক লাখ ২৪ হাজার ৮৬৫ জন দুই বিষয়ে অকৃতকার্য হয়েছিলেন।",
-        "details_en": "In the earlier results published on October 31 for 12,40,798 candidates under 11 education boards, nearly half failed and over 40,000 got GPA-5, with some later passing through re-evaluation. Supplementary exams were taken by students who failed in one or two subjects, including 2,98,040 in one subject and 1,24,865 in two subjects.",
-        "hook_bn": "এইচএসসি সম্পূরক পরীক্ষার ফল প্রকাশ, পাস ৬৫ শতাংশ",
-        "kicker_bn": "ফলাফল প্রকাশ",
-        "beats_bn": [
-          "সম্পূরক ফল প্রকাশ",
-          "এইচএসসি পরীক্ষা",
-          "৬৫.৪৭ শতাংশ পাস"
-        ],
-        "share_value": false,
-        "question_bn": "সম্পূরক পরীক্ষার এই ফলাফল আপনার পরিচিত কোনো শিক্ষার্থীর উচ্চশিক্ষার প্রস্তুতিতে কীভাবে প্রভাব ফেলবে বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 8.0,
-      "outlet_count": 4,
-      "trending": true,
-      "social_appeal": 9.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T09:02:35.033455+00:00"
-      }
-    },
-    {
-      "story_id": "876e9bae-9dbd-5d11-8c99-67cb56d65c5d",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#AinOSalishKendra",
         "#MobViolence",
-        "#Bangladesh",
-        "#HumanRights"
+        "#MSF",
+        "#Bangladesh"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/02/16/mob_violence.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/2026-12/mob-beat.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T07:35:00+00:00",
+      "published_at": "2026-12-31T07:24:58+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.0,
-      "rank_score": 5.8861,
+      "importance_score": 8.25,
+      "rank_score": 5.8399,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/mob-violence-kills-least-228-people-across-bangladesh-2026-ask-1647971",
-          "title": "Mob violence deaths rise 15.7% to 228 in Bangladesh in 2026: ASK",
-          "snippet": "Mob violence deaths rise 15.7% to 228 in Bangladesh in 2026: ASK"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/mob-violence-deaths-double-year-msf-4374336",
+          "title": "Mob violence deaths double in a year: MSF",
+          "snippet": "Mob violence deaths double in a year: MSF"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/jdhpnt7eqr",
+          "title": "বছরজুড়ে মব সহিংসতায় ১১৩ জন, রাজনৈতিক সহিংসতায় ১৪৭ জন নিহত",
+          "snippet": "বছরজুড়ে মব সহিংসতায় ১১৩ জন, রাজনৈতিক সহিংসতায় ১৪৭ জন নিহত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বাংলাদেশে ২০২৬ সালে গণপিটুনিতে মৃত্যু বেড়ে ২২৮ জন হয়েছে",
-        "title_en": "Mob violence deaths rise to 228 in Bangladesh in 2026",
-        "summary_bn": "আইন ও সালিশ কেন্দ্রের বার্ষিক মানবাধিকার পর্যালোচনা অনুযায়ী, বাংলাদেশে ২০২৬ সালে গণপিটুনিতে অন্তত ২২৮ জন নিহত হয়েছেন।",
-        "summary_en": "At least 228 people were killed in mob violence across Bangladesh in 2026, according to Ain o Salish Kendra.",
+        "title_bn": "মব সহিংসতার মৃত্যু ও সংখ্যালঘু সম্প্রদায়ের ওপর হামলা দ্বিগুণ হয়েছে: এমএসএফ",
+        "title_en": "Mob violence deaths and minority community attacks doubled: MSF",
+        "summary_bn": "মানবাধিকার সংস্কৃতি ফাউন্ডেশনের প্রতিবেদন অনুযায়ী, দেশে চলতি বছর মব সহিংসতার ঘটনা ও সংখ্যালঘু সম্প্রদায়ের ওপর হামলা ব্যাপকভাবে বৃদ্ধি পেয়েছে।",
+        "summary_en": "Mob violence and attacks on minority communities rose sharply in Bangladesh this year, according to a monitoring report by Manabadhikar Shongskriti Foundation.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T07:35:00+00:00",
-        "lead_bn": "আইন ও সালিশ কেন্দ্রের বার্ষিক মানবাধিকার পর্যালোচনা অনুযায়ী, বাংলাদেশে ২০২৬ সালে গণপিটুনিতে অন্তত ২২৮ জন নিহত হয়েছেন।",
-        "lead_en": "At least 228 people were killed in mob violence across Bangladesh in 2026, according to Ain o Salish Kendra.",
+        "published_at": "2026-12-31T07:24:58+00:00",
+        "lead_bn": "মানবাধিকার সংস্কৃতি ফাউন্ডেশনের প্রতিবেদন অনুযায়ী, দেশে চলতি বছর মব সহিংসতার ঘটনা ও সংখ্যালঘু সম্প্রদায়ের ওপর হামলা ব্যাপকভাবে বৃদ্ধি পেয়েছে।",
+        "lead_en": "Mob violence and attacks on minority communities rose sharply in Bangladesh this year, according to a monitoring report by Manabadhikar Shongskriti Foundation.",
         "bullets_bn": [
-          "২০২৬ সালে গণপিটুনিতে মৃত্যুর সংখ্যা আগের বছরের তুলনায় ১৫ দশমিক ৭৪ শতাংশ বেড়েছে।",
-          "সবচেয়ে বেশি ৮১টি মৃত্যুর ঘটনা ঘটেছে ঢাকা বিভাগে এবং ৫৫টি চট্টগ্রাম বিভাগে।",
-          "অপরাধমূলক অভিযোগের তদন্ত ও ন্যায়বিচার নিশ্চিত করা রাষ্ট্রের দায়িত্ব বলে জানিয়েছে মানবাধিকার সংস্থাটি।"
+          "চলতি বছর মব সহিংসতার ঘটনা বেড়ে ৭১৯টিতে পৌঁছেছে এবং এই সহিংসতায় মৃত্যুর সংখ্যা বেড়ে ৩৩৫ জনে দাঁড়িয়েছে।",
+          "সংখ্যালঘু সম্প্রদায়ের ওপর হামলা বেড়ে ৩২২টিতে পৌঁছেছে বলে জানিয়েছে মানবাধিকার সংস্কৃতি ফাউন্ডেশন।",
+          "ঢাকা রিপোর্টার্স ইউনিটিতে আয়োজিত এক সংবাদ সম্মেলনে প্রতিবেদনটি উপস্থাপন করেন সংগঠনের প্রজেক্ট কো-অর্ডিনেটর সাফিয়া হাসিন।"
         ],
         "bullets_en": [
-          "Mob violence deaths in 2026 increased by 15.74 percent compared to the previous year.",
-          "The highest number of 81 deaths occurred in Dhaka Division, with 55 in Chattogram.",
-          "The human rights organisation stated that investigating criminal allegations and ensuring justice are the state's responsibility."
+          "The country recorded 719 incidents of mob violence this year, and deaths from such violence jumped to 335.",
+          "Attacks on minority communities climbed to 322, according to the Manabadhikar Shongskriti Foundation report.",
+          "MSF Project Coordinator Safia Hasin presented the report at a press conference at Dhaka Reporters Unity."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মানবাধিকার সংস্থা আইন ও সালিশ কেন্দ্রের প্রকাশিত পর্যালোচনা অনুযায়ী, ধর্মীয় অপরাধ, রাজনৈতিক বিরোধ এবং অন্যান্য অভিযোগে মানুষ দলবদ্ধ হামলার শিকার হন। সামাজিক যোগাযোগমাধ্যমে ছড়ানো গুজব এবং উসকানি সহিংসতার পরিবেশ তৈরিতে ভূমিকা রেখেছে। এ ছাড়া আইনশৃঙ্খলা রক্ষাকারী বাহিনীর ধীরগতির হস্তক্ষেপ পরিস্থিতিকে আরও অবনতি করেছে।",
-        "details_en": "According to the review published by Ain o Salish Kendra, people faced collective assaults over religious offences, political disputes, and other accusations. Rumours and unverified information on social media contributed to violence, while delayed intervention by law enforcement further worsened the situation.",
-        "hook_bn": "গণপিটুনিতে মৃত্যু বেড়ে ২২৮ জন",
-        "kicker_bn": "মানবাধিকার প্রতিবেদন",
+        "details_bn": "মানবাধিকার সংস্কৃতি ফাউন্ডেশনের প্রতিবেদন অনুযায়ী, চলতি বছর কারাগারে মৃত্যুর সংখ্যা বেড়ে ১৮০ জনে দাঁড়িয়েছে। এর মধ্যে ঢাকা কেন্দ্রীয় কারাগারে সর্বোচ্চ ৮৬ জনের মৃত্যু হয়েছে। এছাড়া গুলিবর্ষণের ঘটনা বেড়ে ৪২টি হয়েছে এবং সাংবাদিকদের ওপর হামলা ২৮৫টিতে দাঁড়িয়েছে। পাশাপাশি রাজনৈতিক সহিংসতার ৬৫৯টি ঘটনায় ১১২ জন নিহত এবং ৪ হাজার ২০১ জন আহত হয়েছেন।",
+        "details_en": "According to the MSF report, deaths in prison custody rose to 180, with Dhaka Central Jail recording the highest number at 86. Shooting incidents increased to 42, while attacks on journalists fell slightly to 285. MSF also documented 659 incidents of political violence, leaving 112 people dead and 4,201 injured.",
+        "hook_bn": "মব সহিংসতার মৃত্যু দ্বিগুণ হয়েছে",
+        "kicker_bn": "প্রতিবেদন",
         "beats_bn": [
-          "গণপিটুনিতে মৃত্যু",
-          "বাংলাদেশে",
-          "২২৮ জন"
+          "মৃত্যু দ্বিগুণ",
+          "মব সহিংসতা",
+          "৩৩৫ জন নিহত"
         ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 8.0,
-      "outlet_count": 1,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T09:02:35.033455+00:00"
+        "checked_at": "2026-12-31T10:04:53.000445+00:00"
       }
     },
     {
-      "story_id": "f72535e4-e584-5caa-a792-f169c9452855",
-      "primary_category": "governance_law",
+      "story_id": "3c0b3e78-7516-51c7-82bc-92c419ef36b8",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law",
-        "economy_business",
-        "world_diplomacy"
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#SheikhHasina",
-        "#InternationalCrimesTribunal",
-        "#AwamiLeague",
-        "#AminulIslam"
+        "#BangladeshBank",
+        "#PadmaBank"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/very_big_1/public/images/2026/06/29/chief_prosecutor_aminul_islam.jpg",
+      "image_url": "https://images.unsplash.com/photo-1722871514484-0dc5ef084ecc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMGJhbmslMjBkZWNpZGVzJTIwbGlxdWlkYXRlJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5ODcxMTQ3MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-31T08:45:00+00:00",
+      "published_at": "2026-12-31T09:40:42+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.5,
-      "rank_score": 5.534,
+      "importance_score": 7.25,
+      "rank_score": 5.1395,
       "sources": [
         {
+          "name": "The Daily Star Business",
+          "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446",
+          "title": "Bangladesh Bank to liquidate Padma Bank",
+          "snippet": "Bangladesh Bank to liquidate Padma Bank"
+        },
+        {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/hasina-would-have-been-arrested-if-she-crossed-bangladesh-chief-prosecutor-1648051",
-          "title": "Hasina would have been arrested if she crossed into Bangladesh: Chief prosecutor",
-          "snippet": "Hasina would have been arrested if she crossed into Bangladesh: Chief prosecutor"
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-bank-decides-shut-down-padma-bank-governor-1648076",
+          "title": "Bangladesh Bank decides to shut down Padma Bank: Governor",
+          "snippet": "Bangladesh Bank decides to shut down Padma Bank: Governor"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শেখ হাসিনাকে গ্রেপ্তারের প্রস্তুতি ছিল প্রসিকিউশনের",
-        "title_en": "Prosecution was prepared to arrest Sheikh Hasina",
-        "summary_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের প্রধান প্রসিকিউটর মো. আমিনুল ইসলাম জানিয়েছেন, গত ২৮ ডিসেম্বর সাবেক প্রধানমন্ত্রী শেখ হাসিনা বেনাপোল সীমান্ত দিয়ে দেশে প্রবেশ করলে তাকে গ্রেপ্তারের প্রস্তুতি ছিল।",
-        "summary_en": "International Crimes Tribunal Chief Prosecutor Md Aminul Islam said authorities were prepared to arrest former prime minister Sheikh Hasina if she entered through the Benapole border.",
+        "title_bn": "পদ্মা ব্যাংক অবসায়ন করার সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক",
+        "title_en": "Bangladesh Bank decides to liquidate Padma Bank",
+        "summary_bn": "সংকটগ্রস্ত পদ্মা ব্যাংক অবসায়ন করার সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক।",
+        "summary_en": "Bangladesh Bank has decided to liquidate crisis-hit Padma Bank.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "economy_business",
-          "world_diplomacy"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T08:45:00+00:00",
-        "lead_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের প্রধান প্রসিকিউটর মো. আমিনুল ইসলাম জানিয়েছেন, গত ২৮ ডিসেম্বর সাবেক প্রধানমন্ত্রী শেখ হাসিনা বেনাপোল সীমান্ত দিয়ে দেশে প্রবেশ করলে তাকে গ্রেপ্তারের প্রস্তুতি ছিল।",
-        "lead_en": "International Crimes Tribunal Chief Prosecutor Md Aminul Islam said authorities were prepared to arrest former prime minister Sheikh Hasina if she entered through the Benapole border.",
+        "published_at": "2026-12-31T09:40:42+00:00",
+        "lead_bn": "সংকটগ্রস্ত পদ্মা ব্যাংক অবসায়ন করার সিদ্ধান্ত নিয়েছে বাংলাদেশ ব্যাংক।",
+        "lead_en": "Bangladesh Bank has decided to liquidate crisis-hit Padma Bank.",
         "bullets_bn": [
-          "প্রধান প্রসিকিউটর জানান, হাসিনাকে গ্রেপ্তারের একটি পরোয়ানা সীমান্তে পাঠানো হয়েছিল এবং তিনি বেনাপোল পরিদর্শন করেছেন।",
-          "তিনি বলেন, ভারতে হাসিনার কার্যক্রম রাষ্ট্রদ্রোহিতা এবং তার ফেরা সাপেক্ষে মৃত্যুদণ্ড কার্যকর করতে হবে।",
-          "তিনি আরও জানান, জুলাই অভ্যুত্থানে মানবতাবিরোধী অপরাধের দায়ে আওয়ামী লীগের সংগঠনের বিচার এখন অবধারিত।"
+          "কেন্দ্রীয় ব্যাংকের কর্মকর্তারা দ্য ডেইলি স্টারকে বিষয়টি নিশ্চিত করেছেন।",
+          "বাংলাদেশ ব্যাংকের গভর্নর জানিয়েছেন কেন্দ্রীয় ব্যাংক একটি ব্যাংক অবসায়ন করার সিদ্ধান্ত নিয়েছে।",
+          "তবে গভর্নর সাংবাদিকদের সাথে কথা বলার সময় কোনো ব্যাংকের নাম উল্লেখ করেননি।"
         ],
         "bullets_en": [
-          "The chief prosecutor said an arrest warrant was sent to the border and he visited Benapole.",
-          "He said Hasina's activities in India are sedition and authorities would have to carry out her death sentence upon return.",
-          "He also said a trial of the Awami League as an organisation for crimes against humanity during the July uprising is now inevitable."
+          "Central bank officials confirmed the news to The Daily Star.",
+          "The Bangladesh Bank governor told journalists that the central bank had decided to liquidate a bank.",
+          "The governor, however, did not mention the bank's name."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "সীমান্তে গ্রেপ্তারি পরোয়ানা পাঠানো হয়েছিল",
-        "kicker_bn": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল",
+        "hook_bn": "পদ্মা ব্যাংক বন্ধের সিদ্ধান্ত বাংলাদেশ ব্যাংকের",
+        "kicker_bn": "নতুন সিদ্ধান্ত",
         "beats_bn": [
-          "গ্রেপ্তারি পরোয়ানা",
-          "বেনাপোল সীমান্ত",
-          "প্রধান প্রসিকিউটর"
+          "বন্ধের সিদ্ধান্ত",
+          "বাংলাদেশ ব্যাংক",
+          "পদ্মা ব্যাংক"
         ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T09:02:35.033455+00:00"
-      }
-    },
-    {
-      "story_id": "10965d66-656b-5069-84c1-195782816f35",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#IslamiAndolanBangladesh",
-        "#IndianHighCommission",
-        "#Dhaka"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/31/5e618961-ee40-4d62-8270-3d90fece9b5a.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-31T08:20:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.25,
-      "rank_score": 5.0483,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/police-block-islami-andolan-march-towards-indian-high-commission-1648036",
-          "title": "Police block Islami Andolan march towards Indian High Commission",
-          "snippet": "Police block Islami Andolan march towards Indian High Commission"
-        },
-        {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/politics/v9lz3vpsuz",
-          "title": "মালিবাগে ভারতীয় দূতাবাস অভিমুখী ইসলামী আন্দোলনের মিছিলে পুলিশের বাধা",
-          "snippet": "মালিবাগে ভারতীয় দূতাবাস অভিমুখী ইসলামী আন্দোলনের মিছিলে পুলিশের বাধা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারতীয় দূতাবাস অভিমুখী ইসলামী আন্দোলনের মিছিলে পুলিশের বাধা",
-        "title_en": "Police block Islami Andolan march towards Indian High Commission",
-        "summary_bn": "ভারতীয় দূতাবাস ঘেরাওয়ের কর্মসূচিতে অংশ নেওয়া ইসলামী আন্দোলন বাংলাদেশের নেতাকর্মীদের মিছিল পল্টন থেকে মালিবাগে পৌঁছালে পুলিশ ব্যারিকেড দিয়ে থামিয়ে দেয়।",
-        "summary_en": "Police blocked a procession by Islami Andolan Bangladesh as leaders and activists marched towards the Indian High Commission in Dhaka to stage a sit-in protest.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "world_diplomacy",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T08:20:00+00:00",
-        "lead_bn": "ভারতীয় দূতাবাস ঘেরাওয়ের কর্মসূচিতে অংশ নেওয়া ইসলামী আন্দোলন বাংলাদেশের নেতাকর্মীদের মিছিল পল্টন থেকে মালিবাগে পৌঁছালে পুলিশ ব্যারিকেড দিয়ে থামিয়ে দেয়।",
-        "lead_en": "Police blocked a procession by Islami Andolan Bangladesh as leaders and activists marched towards the Indian High Commission in Dhaka to stage a sit-in protest.",
-        "bullets_bn": [
-          "দিল্লির ষড়যন্ত্রের প্রতিবাদে দলটির নেতাকর্মীরা পল্টনে জমায়েত হয়ে মালিবাগের দিকে যাত্রা করেছিলেন।",
-          "ইসলামী আন্দোলন বাংলাদেশের আমির ও চরমোনাই পির মুফতি সৈয়দ মুহাম্মাদ রেজাউল করীম কর্মসূচিটি নেতৃত্ব দেন।",
-          "ডিএমপির মতিঝিল জোনের সহকারী পুলিশ কমিশনার হুসাইন মুহাম্মদ ফারাবী জানান, মালিবাগ রেল ক্রসিংয়ের কাছে মিছিলটি থামানোর পর তারা চলে যায়।"
-        ],
-        "bullets_en": [
-          "Party leaders and activists gathered in Paltan to take part in the programme to surround the Indian High Commission, protesting Delhi's conspiracy.",
-          "The programme was led by Islami Andolan Bangladesh Ameer and Charmonai Pir Mufti Syed Muhammad Rezaul Karim.",
-          "Husain Muhammad Farabi, assistant commissioner of police for the Motijheel zone, said the procession was stopped near the Malibagh rail crossing and then left."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মিছিলটিতে অংশগ্রহণকারীরা দলীয় ও জাতীয় পতাকা বহন করেন এবং অনেকে 'ভারতীয় আগ্রাসন বন্ধ কর' লেখা প্ল্যাকার্ড হাতে নেন। ইসলামী আন্দোলন বাংলাদেশের আমির মুফতি সৈয়দ মুহাম্মাদ রেজাউল করীম বলেন, বাংলাদেশের বিরুদ্ধে ষড়যন্ত্রকারীদের বিষদাঁত উপড়ে ফেলতে হবে।",
-        "details_en": "Participants carried party and national flags, and many held placards bearing the slogan, \"Stop Indian aggression\". Islami Andolan Bangladesh Ameer Mufti Syed Muhammad Rezaul Karim said that the poison teeth of conspirators against Bangladesh must be uprooted.",
-        "hook_bn": "ভারতীয় দূতাবাস অভিমুখে ইসলামী আন্দোলনের মিছিলে পুলিশের বাধা",
-        "kicker_bn": null,
-        "beats_bn": [
-          "পুলিশের বাধা",
-          "ইসলামী আন্দোলন",
-          "মালিবাগ রেল ক্রসিং"
-        ],
-        "share_value": false,
-        "question_bn": null
+        "share_value": true,
+        "question_bn": "পদ্মা ব্যাংক বন্ধের এই সিদ্ধান্ত দেশের ব্যাংকিং খাতে কী ধরনের প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
       },
       "desk_importance": 7.0,
       "outlet_count": 2,
@@ -328,169 +156,260 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T09:02:35.033455+00:00"
+        "checked_at": "2026-12-31T10:04:53.000445+00:00"
       }
     },
     {
-      "story_id": "a9e1b293-e80d-5ce7-ae50-c4a8f8662f43",
+      "story_id": "643183a5-1721-5089-abce-b7b2b94384b6",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
         "economy_business",
-        "tech_innovation"
+        "governance_law",
+        "pop_culture"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#DonaldTrump",
-        "#China",
-        "#UnitedStates"
+        "#TariqueRahman",
+        "#BrentChristensen",
+        "#BangladeshUS"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/cg5g1d/article71876000.ece/alternates/LANDSCAPE_1200/AFP_E3PN9G3.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/31/7468161.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T08:43:16+00:00",
+      "published_at": "2026-12-31T08:15:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5358,
+      "importance_score": 6.75,
+      "rank_score": 4.1022,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
-          "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
-          "snippet": "Trump signs bill banning Chinese car sales in U.S. for 15 years"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-us-ambassador-discuss-trade-investment-border-security-1648026",
+          "title": "PM, US ambassador discuss trade, investment, border security",
+          "snippet": "PM, US ambassador discuss trade, investment, border security"
         },
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
-          "title": "US: Trump signs bill banning Chinese cars until 2042",
-          "snippet": "US: Trump signs bill banning Chinese cars until 2042"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/us-ambassador-meets-pm-discuss-dfc-financing-trade-and-defence-investment-4374351",
+          "title": "US ambassador meets PM, discuss DFC financing, trade and defence investment",
+          "snippet": "US ambassador meets PM, discuss DFC financing, trade and defence investment"
         },
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "snippet": "Trump signs legislation to ban Chinese cars from US market"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/pm-us-ambassador-discuss-trade-investment-border-security",
+          "title": "PM, US ambassador discuss trade, investment, border security",
+          "snippet": "PM, US ambassador discuss trade, investment, border security"
+        },
+        {
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/uncategorized/post-1239626/",
+          "title": "প্রধানমন্ত্রীর সঙ্গে মার্কিন রাষ্ট্রদূতের বৈঠক, বিনিয়োগ নিয়ে আলোচনা",
+          "snippet": "প্রধানমন্ত্রীর সঙ্গে মার্কিন রাষ্ট্রদূতের বৈঠক, বিনিয়োগ নিয়ে আলোচনা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রে চীনা গাড়ি বিক্রি নিষিদ্ধ করে আইন সই করেছেন ট্রাম্প",
-        "title_en": "Trump signs bill banning Chinese car sales in US",
-        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প যুক্তরাষ্ট্রে চীনা গাড়ি বিক্রি নিষিদ্ধ করে একটি আইনে সই করেছেন, যার ফলে কমপক্ষে ২০৪২ সাল পর্যন্ত এই নিষেধাজ্ঞা বলবৎ থাকবে।",
-        "summary_en": "U.S. President Donald Trump signed legislation banning the sale of Chinese automobiles in the United States until at least 2042.",
+        "title_bn": "প্রধানমন্ত্রী ও মার্কিন রাষ্ট্রদূতের বাণিজ্য ও বিনিয়োগ নিয়ে আলোচনা",
+        "title_en": "PM and US ambassador discuss trade and investment",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান ও যুক্তরাষ্ট্রের রাষ্ট্রদূত ব্রেন্ট ক্রিসেনসেন বাণিজ্য, বিনিয়োগ এবং সীমান্ত নিরাপত্তা জোরদার করার বিষয়ে আলোচনা করেছেন।",
+        "summary_en": "Prime Minister Tarique Rahman and US Ambassador Brent Christensen discussed trade, investment, and strengthening border security.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
           "economy_business",
-          "tech_innovation"
+          "governance_law",
+          "pop_culture"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T08:43:16+00:00",
-        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প যুক্তরাষ্ট্রে চীনা গাড়ি বিক্রি নিষিদ্ধ করে একটি আইনে সই করেছেন, যার ফলে কমপক্ষে ২০৪২ সাল পর্যন্ত এই নিষেধাজ্ঞা বলবৎ থাকবে।",
-        "lead_en": "U.S. President Donald Trump signed legislation banning the sale of Chinese automobiles in the United States until at least 2042.",
+        "published_at": "2026-12-31T08:15:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান ও যুক্তরাষ্ট্রের রাষ্ট্রদূত ব্রেন্ট ক্রিসেনসেন বাণিজ্য, বিনিয়োগ এবং সীমান্ত নিরাপত্তা জোরদার করার বিষয়ে আলোচনা করেছেন।",
+        "lead_en": "Prime Minister Tarique Rahman and US Ambassador Brent Christensen discussed trade, investment, and strengthening border security.",
         "bullets_bn": [
-          "কানেক্টেড ভেহিকল সিকিউরিটি অ্যাক্ট অব ২০২৬ আইনের আওতায় চীনা প্রযুক্তিসম্পন্ন গাড়ির আমদানি, উৎপাদন ও বিক্রি নিষিদ্ধ করা হয়েছে।",
-          "যুক্তরাষ্ট্রের মোটরশিল্প রক্ষায় বড় পদক্ষেপ হিসেবে এই আইন প্রণয়ন করা হয়েছে, যাতে রিপাবলিকান ও ডেমোক্রেটিক উভয় দলের আইনপ্রণেতাদের সমর্থন ছিল।",
-          "এই পদক্ষেপের তীব্র সমালোচনা করে বেইজিং জানিয়েছে যে তারা নিজেদের স্বার্থ রক্ষা করবে।"
+          "বৈঠকটি সচিবালয়ে প্রধানমন্ত্রীর কার্যালয়ে অনুষ্ঠিত হয় এবং তারা ইংরেজি নববর্ষের শুভেচ্ছা বিনিময় করেন।",
+          "যুক্তরাষ্ট্রের রাষ্ট্রদূত শ্রম সংক্রান্ত বিভিন্ন বিষয়ে কার্যকর ব্যবস্থা নেওয়ার জন্য প্রধানমন্ত্রীকে ধন্যবাদ জানান।",
+          "যুক্তরাষ্ট্রের আন্তর্জাতিক উন্নয়ন অর্থায়ন করপোরেশনের অর্থায়নের পরবর্তী পর্যায় নিয়ে আলোচনা করা হয়।"
         ],
         "bullets_en": [
-          "The Connected Vehicle Security Act of 2026 bans the importation, manufacture and sale of vehicles linked to China.",
-          "The legislation received large bipartisan support from U.S. lawmakers to protect the American automotive industry.",
-          "China criticized the move and stated that it would defend its interests."
+          "The meeting was held at the Prime Minister's Office at the Secretariat, where they exchanged New Year greetings.",
+          "The US ambassador thanked the Prime Minister for taking effective measures regarding various labor-related issues.",
+          "They discussed the next phase of financing from the US International Development Finance Corporation."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "জাতীয় নিরাপত্তাজনিত উদ্বেগের কারণে মার্কিন যুক্তরাষ্ট্র সম্প্রতি চীনা প্রযুক্তি ও পণ্যের ওপর নিষেধাজ্ঞা আরোপ করছে। এর আগে চিপ প্রস্তুতকারক এনভিদিয়া সংক্রান্ত কেলেঙ্কারি এবং চীনে সেমিকন্ডাক্টর চিপ পাচারের ঘটনা ঘটেছিল।",
-        "details_en": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China.",
-        "hook_bn": "'আমেরিকান শিল্প বিক্রি করার যুগ শেষ'",
-        "kicker_bn": "নতুন আইন",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "বাণিজ্য ও বিনিয়োগ নিয়ে প্রধানমন্ত্রীর বৈঠক",
+        "kicker_bn": null,
         "beats_bn": [
-          "চীনে তৈরি গাড়ি",
-          "যুক্তরাষ্ট্র নিষেধাজ্ঞা",
-          "২০৪২ সাল পর্যন্ত"
+          "বাণিজ্য আলোচনা",
+          "প্রধানমন্ত্রীর কার্যালয়",
+          "মার্কিন রাষ্ট্রদূত"
         ],
         "share_value": false,
-        "question_bn": "মার্কিন যুক্তরাষ্ট্রের এই সিদ্ধান্তের ফলে বৈশ্বিক বাণিজ্যে কী ধরনের প্রভাব পড়তে পারে বলে আপনার মনে হয়?"
+        "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 3,
+      "outlet_count": 4,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T09:02:35.033455+00:00"
+        "checked_at": "2026-12-31T10:04:53.000445+00:00"
       }
     },
     {
-      "story_id": "17c4728f-335d-585c-88e8-f5878b8989ad",
+      "story_id": "9e9570ad-7de8-54cb-83bb-f0825badc9b6",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#HormuzStrait",
-        "#Iran",
-        "#USMilitary"
+        "#Havana",
+        "#Cuba",
+        "#UnitedStates",
+        "#DonaldTrump"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/h40lr2/article71875727.ece/alternates/LANDSCAPE_1200/2026-12-09T100406Z_1404178326_RC2EINAQ9TKO_RTRMADP_3_YEAR-END-2026-PHOTOS-STORIES.JPG",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b352cacb465-1798646956.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2026-12-31T07:35:56+00:00",
+      "published_at": "2026-12-31T07:24:23+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3139,
+      "importance_score": 6.5,
+      "rank_score": 3.6231,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875716.ece",
-          "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-          "snippet": "Iran says seven tankers caught fire after hitting naval mines in Hormuz"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+          "title": "Who can hold the US accountable for the Havana strike?",
+          "snippet": "Who can hold the US accountable for the Havana strike?"
         }
       ],
       "daily_buzz": {
-        "title_bn": "হরমুজ প্রণালীতে সামুদ্রিক মাইনে আঘাত হেনে সাতটি ট্যাংকার পুড়ে গেছে বলে জানিয়েছে ইরান।",
-        "title_en": "Iran says seven tankers caught fire after hitting naval mines in Hormuz.",
-        "summary_bn": "ডিসেম্বর ৩০, ২০২৬ তারিখ রাত সাড়ে এগারোটার পর হরমুজ প্রণালীতে সামুদ্রিক মাইনে আঘাত হেনে সাতটি ট্যাংকার পুড়ে গেছে বলে জানিয়েছে ইরানের সেনাবাহিনী।",
-        "summary_en": "Seven tankers caught fire after hitting naval mines in the Strait of Hormuz since 11:30 p.m. on December 30, 2026, Iranian state media quoted the country’s army as saying.",
+        "title_bn": "হাভানা বন্দরে মার্কিন সামরিক হামলা আন্তর্জাতিক আইনের লঙ্ঘন",
+        "title_en": "US military strike on Havana harbour violates international law",
+        "summary_bn": "যুক্তরাষ্ট্র গত ২৮ ডিসেম্বর হাভানা বন্দরে কোনো উসকানি ছাড়াই সামরিক হামলা চালিয়েছে, যা ওয়াশিংটনের সঙ্গে সংঘাতের বিপজ্জনক বৃদ্ধি।",
+        "summary_en": "The United States conducted an unprovoked military strike on Havana harbour on December 28, marking a dangerous escalation of conflict.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T07:35:56+00:00",
-        "lead_bn": "ডিসেম্বর ৩০, ২০২৬ তারিখ রাত সাড়ে এগারোটার পর হরমুজ প্রণালীতে সামুদ্রিক মাইনে আঘাত হেনে সাতটি ট্যাংকার পুড়ে গেছে বলে জানিয়েছে ইরানের সেনাবাহিনী।",
-        "lead_en": "Seven tankers caught fire after hitting naval mines in the Strait of Hormuz since 11:30 p.m. on December 30, 2026, Iranian state media quoted the country’s army as saying.",
+        "published_at": "2026-12-31T07:24:23+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র গত ২৮ ডিসেম্বর হাভানা বন্দরে কোনো উসকানি ছাড়াই সামরিক হামলা চালিয়েছে, যা ওয়াশিংটনের সঙ্গে সংঘাতের বিপজ্জনক বৃদ্ধি।",
+        "lead_en": "The United States conducted an unprovoked military strike on Havana harbour on December 28, marking a dangerous escalation of conflict.",
         "bullets_bn": [
-          "ইরানি রাষ্ট্রীয় গণমাধ্যমে প্রকাশিত প্রতিবেদনের এই তথ্য স্বাধীনভাবে যাচাই করতে পারেনি রয়টার্স।",
-          "প্রণালীতে মাইনে পাতার চেষ্টার সময় একটি ইরানি সামুদ্রিক ড্রোন ধ্বংস করার কথা জানিয়েছে মার্কিন সামরিক বাহিনী।",
-          "প্রণালীর সমস্ত প্রধান ট্রানজিট রুট এই বছরের শুরুতে মাইনমুক্ত করা হয়েছে বলে জানিয়েছে মার্কিন সেন্ট্রাল কমান্ড।"
+          "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প দাবি করেছেন যে এই হামলায় একটি আক্রমণাত্মক সামরিক সক্ষমতা ধ্বংস হয়েছে।",
+          "কিউবার প্রেসিডেন্ট মিগুয়েল দিয়াজ-ক্যানেল যুক্তরাষ্ট্রের ওপর হামলার কোনো পরিকল্পনার কথা অস্বীকার করেছেন।",
+          "কিউবা কূটনৈতিক সম্পর্ক ছিন্ন করা এবং অভিবাসী প্রত্যাবর্তন ফ্লাইট স্থগিত করার ঘোষণা দিয়েছে।"
         ],
         "bullets_en": [
-          "Reuters could not independently verify the report published by Iranian state media.",
-          "The U.S. military said it had destroyed an Iranian sea drone suspected of attempting to lay mines in the strait.",
-          "U.S. Central Command said all primary transit routes had been cleared of mines earlier this year."
+          "President Donald Trump claimed the strike had eliminated an offensive military capability.",
+          "Cuban President Miguel Diaz-Canel denied that his country had any intention of attacking the US.",
+          "Cuba has announced the severing of diplomatic relations and the suspension of migrant return flights."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ডিসেম্বরে এর আগে প্রণালীতে পাঁচটি ট্যাংকার সামুদ্রিক মাইনে আঘাত হানার ইরানের রেভল্যুশনারি গার্ডের দাবি অস্বীকার করেছিল মার্কিন সেন্ট্রাল কমান্ড। তারা জানিয়েছিল যে এই বছরের শুরুতে প্রণালীর সমস্ত প্রধান ট্রানজিট রুট মাইনমুক্ত করা হয়েছিল।",
-        "details_en": "Earlier this month, U.S. Central Command disputed claims by Iran’s Revolutionary Guards that five tankers had struck naval mines in the strait, saying all primary transit routes had been cleared of mines earlier this year.",
-        "hook_bn": "হরমুজ প্রণালীতে সাত ট্যাংকারে আগুন",
-        "kicker_bn": null,
+        "details_bn": "ঐতিহাসিক মনরো ডকট্রিন আমেরিকার ওপর মার্কিন আধিপত্য পুনরুত্থান এবং কারাকাস ও হাভানায় রাজনৈতিক ছাড় আদায়ের প্রচেষ্টার ভূরাজনৈতিক পটভূমি যোগ করে। ওয়াশিংটনের জবরদস্তিমূলক নীতি, ভেনেজুয়েলায় সামরিক হস্তক্ষেপ এবং জাতিসংঘের সদস্য রাষ্ট্রের এক রাষ্ট্রপতির অপহরণ এই ব্যাখ্যাকে আরও শক্তিশালী করে।",
+        "details_en": "The historical Monroe Doctrine provides the geopolitical backdrop to the Trump administration’s efforts to reassert US hegemony in the Americas and force political concessions. Washington’s coercive policies towards Cuba, military intervention in Venezuela and kidnapping of the sitting president of a sovereign UN member state reinforce this interpretation.",
+        "hook_bn": "হাভানা বন্দরে যুক্তরাষ্ট্রের সামরিক হামলা",
+        "kicker_bn": "আন্তর্জাতিক",
         "beats_bn": [
-          "সাত ট্যাংকারে আগুন",
-          "হরমুজ প্রণালী",
-          "মাইনে আঘাত"
+          "সামরিক হামলা",
+          "হাভানা বন্দর",
+          "যুক্তরাষ্ট্র"
         ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T10:04:53.000445+00:00"
+      }
+    },
+    {
+      "story_id": "8cd5c1fc-7ee2-5336-a6d1-56798732a1c2",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Turkey",
+        "#Georgia",
+        "#Erzurum",
+        "#Tortum"
+      ],
+      "image_url": "https://static.dw.com/image/80323936_6.jpg",
+      "image_caption": null,
+      "published_at": "2026-12-31T08:31:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.2858,
+      "sources": [
+        {
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
+          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+          "snippet": "Turkey bus crash kills more than 20 on New Year's tour to Georgia"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+          "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+          "snippet": "Bus crash in eastern Turkiye kills at least 23 people, injures 25"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "তুরস্কে বাস দুর্ঘটনায় নিহত ২৩",
+        "title_en": "Turkey bus crash kills 23",
+        "summary_bn": "তুরস্কে পর্যটকবাহী একটি বাস খাদדে পড়ে ২৩ জন নিহত এবং ২৫ জন আহত হয়েছেন।",
+        "summary_en": "A tourist bus crashed in Turkey, killing 23 people and injuring 25 others.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T08:31:00+00:00",
+        "lead_bn": "তুরস্কে পর্যটকবাহী একটি বাস খাদדে পড়ে ২৩ জন নিহত এবং ২৫ জন আহত হয়েছেন।",
+        "lead_en": "A tourist bus crashed in Turkey, killing 23 people and injuring 25 others.",
+        "bullets_bn": [
+          "বাসটি জর্জিয়ার তিবলিসিতে নববর্ষের উদযাপনের উদ্দেশ্যে যাচ্ছিল।",
+          "গভর্নর আইদিন বারুস জানান, অপর্যাপ্ত ড্রাইভিং এর কারণ হতে পারে।",
+          "দুর্ঘটনাটি ঘটেছে এরজুরুম-র্ত্তুম মহাসড়কে।"
+        ],
+        "bullets_en": [
+          "The bus was traveling to Tbilisi, Georgia, for New Year celebrations.",
+          "Governor Aydin Barus stated the accident may have resulted from inadequate driving.",
+          "The accident occurred on the Erzurum-Tortum highway."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাসটি দক্ষিণ-পূর্ব তুরস্কের দিয়ারবাকির শহর থেকে রওনা হয়েছিল এবং এটি সাতটি কোচের একটি দলের অংশ ছিল। বাসটিতে ৪৫ জন যাত্রী এবং তিনজন কর্মী ছিলেন। এটি Erzurum-Tortum মহাসড়ক থেকে পিছলে প্রায় ৫০ মিটার গভীর খাদে পড়ে যায়। ঘটনাস্থলেই কুড়িজন মারা যান এবং হাসপাতালে নেওয়ার পর আরও তিনজন মারা যান। দুর্ঘটনাস্থলে পুলিশ, অ্যাম্বুলেন্স এবং দুর্যোগ মোকাবেলা দলসহ প্রায় ২৫০ জন উদ্ধারকর্মী কাজ করেছেন।",
+        "details_en": "The bus had departed from the southeastern city of Diyarbakir and was part of a group of seven coaches. It was carrying 45 passengers and three staff members. The vehicle skidded off the Erzurum-Tortum highway and plunged an estimated 50 meters into a ravine. Twenty people died at the scene, and three more died in the hospital. Around 250 rescuers, including police, ambulance, and disaster response teams, were dispatched.",
+        "hook_bn": "তুরস্কে বাস খাদে পড়ে নিহত ২৩",
+        "kicker_bn": null,
+        "beats_bn": [
+          "বাস দুর্ঘটনা",
+          "তুরস্ক",
+          "২৩ নিহত"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T09:02:35.033455+00:00"
+        "checked_at": "2026-12-31T10:04:53.000445+00:00"
       }
     }
   ]
