@@ -1,376 +1,315 @@
 {
-  "updated_at": "2026-12-31T02:00:54.506359",
-  "total_stories": 5,
+  "updated_at": "2026-12-31T03:00:55.446257",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "7206c6f7-1db6-5944-a0b4-216d33655188",
-      "primary_category": "governance_law",
+      "story_id": "89f7e93d-9dcf-5ab3-8963-a406bebe73ef",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "governance_law",
+        "tech_innovation",
         "economy_business"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#KhaledaZia",
-        "#BNP",
-        "#TariqueRahman"
+        "#Google",
+        "#GeminiAI",
+        "#FBI"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_176daa57e32a5764c9d8695af01463eb.jpg",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_caption": null,
-      "published_at": "2026-12-31T02:01:31.934942+00:00",
+      "published_at": "2026-12-30T14:28:47+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.0,
-      "rank_score": 6.3969,
+      "importance_score": 6.0,
+      "rank_score": 1.742,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/khaleda-zia-remembered-with-tributes-prayers-on-first-death-anniversary",
-          "title": "Khaleda Zia remembered with tributes, prayers on first death anniversary",
-          "snippet": "Khaleda Zia remembered with tributes, prayers on first death anniversary"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "snippet": "Google’s Gemini AI code breach is being investigated by the FBI"
         }
       ],
       "daily_buzz": {
-        "title_bn": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিভিন্ন কর্মসূচি পালিত হয়েছে",
-        "title_en": "Khaleda Zia remembered with tributes and prayers on first death anniversary",
-        "summary_bn": "বিএনপি ও বিভিন্ন সংগঠনের উদ্যোগে শ্রদ্ধা, স্মরণসভা ও বিশেষ দোয়ার মধ্য দিয়ে সাবেক প্রধানমন্ত্রী ও বিএনপি চেয়ারপারসন বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী পালিত হয়েছে।",
-        "summary_en": "The first death anniversary of former Prime Minister and BNP Chairperson Begum Khaleda Zia was observed with tributes, memorial meetings and special prayers.",
+        "title_bn": "জেমিনি এআই কোড চুরির ঘটনা তদন্ত করছে এফবিআই।",
+        "title_en": "The FBI is investigating the Gemini AI code breach.",
+        "summary_bn": "গুগলের জেমিনি এআই মডেলের কোড চুরির সাইবার হামলার ঘটনা তদন্ত করছে এফবিআই।",
+        "summary_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from Gemini AI models.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
+          "tech_innovation",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T02:01:31.934942+00:00",
-        "lead_bn": "বিএনপি ও বিভিন্ন সংগঠনের উদ্যোগে শ্রদ্ধা, স্মরণসভা ও বিশেষ দোয়ার মধ্য দিয়ে সাবেক প্রধানমন্ত্রী ও বিএনপি চেয়ারপারসন বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী পালিত হয়েছে।",
-        "lead_en": "The first death anniversary of former Prime Minister and BNP Chairperson Begum Khaleda Zia was observed with tributes, memorial meetings and special prayers.",
+        "published_at": "2026-12-30T14:28:47+00:00",
+        "lead_bn": "গুগলের জেমিনি এআই মডেলের কোড চুরির সাইবার হামলার ঘটনা তদন্ত করছে এফবিআই।",
+        "lead_en": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from Gemini AI models.",
         "bullets_bn": [
-          "প্রধানমন্ত্রী তারেক রহমান শহীদ প্রেসিডেন্ট জিয়াউর রহমান ও খালেদা জিয়ার কবরে শ্রদ্ধা জানান।",
-          "রাজধানীর নয়াপল্টনে বিএনপির কেন্দ্রীয় কার্যালয়ে একটি দোয়া মাহফিল অনুষ্ঠিত হয়।",
-          "ঢাকা জেলা বিএনপি বাংলাদেশ শিশু একাডেমিতে স্মরণসভা ও খাবার বিতরণ কর্মসূচি পালন করে।"
+          "সাইবার হামলায় গুগলের সম্প্রতি মুক্তি পাওয়া দুটি জেমিনি এআই মডেলের কোড চুরি হয়েছে।",
+          "ফাইন্যান্সিয়াল টাইমস সূত্রের বরাতে এ তথ্য জানিয়েছে।",
+          "ঘটনা সমাধানে গুগলের সঙ্গে কাজ করছে এফবিআই।"
         ],
         "bullets_en": [
-          "Prime Minister Tarique Rahman paid tribute at the graves of Shaheed President Ziaur Rahman and Khaleda Zia.",
-          "A doa mahfil was organised at the BNP central office in Nayapaltan.",
-          "Dhaka district BNP arranged a memorial meeting and food distribution programme at the Bangladesh Shishu Academy."
+          "The cyberattack enabled hackers to steal code from two recently released Gemini AI models.",
+          "The Financial Times reported the information citing a person familiar with the matter.",
+          "Google is working with the agency to resolve the incident."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী পালিত",
-        "kicker_bn": "স্মরণসভা",
+        "details_bn": "প্রতিবেদনে বলা হয়েছে, জেমিনি ফোর হাইড্রোজেন এবং কার্বন মডেল থেকে ঠিক কী পরিমাণ তথ্য চুরি হয়েছে তা এখনো নিশ্চিত করা যায়নি।",
+        "details_en": "The extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.",
+        "hook_bn": "গুগলের জেমিনি এআই কোড চুরির তদন্ত শুরু",
+        "kicker_bn": "তদন্ত",
         "beats_bn": [
-          "মৃত্যুবার্ষিকী পালিত",
-          "খালেদা জিয়া",
-          "বিএনপি ও সংগঠন"
+          "কোড চুরি",
+          "গুগল জেমিনি",
+          "এফবিআই তদন্ত"
         ],
         "share_value": false,
-        "question_bn": null
+        "question_bn": "এআই মডেলগুলোর নিরাপত্তা জোরদারে প্রযুক্তি প্রতিষ্ঠানগুলোর কী করা উচিত বলে আপনি মনে করেন?"
       },
-      "desk_importance": 8.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T02:02:46.292825+00:00"
+        "checked_at": "2026-12-31T03:03:51.514704+00:00"
       }
     },
     {
-      "story_id": "6e65d3e7-b31c-598a-b0db-a56c6b98e910",
+      "story_id": "98bf233b-d375-5303-b296-69ee40dacde9",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#InvestBangladesh",
-        "#FDI",
-        "#BangladeshEconomy"
+        "#Bangladesh",
+        "#US",
+        "#USTR",
+        "#Tariff"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/very_big_1/public/images/2026/11/08/p3_sabinco_plans_big_info-1.png",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_1703e9e928fcaea191380f80fcfe57e9.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T01:05:00+00:00",
+      "published_at": "2026-12-31T03:01:12.324439+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.0,
-      "rank_score": 4.6382,
+      "rank_score": 4.8925,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/invest-bangladesh-confirms-over-670m-fdi-pipeline-tops-2b-1647661",
-          "title": "Invest Bangladesh confirms over $670m in FDI as pipeline tops $2b",
-          "snippet": "Invest Bangladesh confirms over $670m in FDI as pipeline tops $2b"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/bangladesh-to-contest-us-proposal-for-up-to-18-per-cent-tariff",
+          "title": "Bangladesh to contest US proposal for up to 18 per cent tariff",
+          "snippet": "Bangladesh to contest US proposal for up to 18 per cent tariff"
         }
       ],
       "daily_buzz": {
-        "title_bn": "বিনিয়োগ উন্নয়নে ৬৭ কোটি ডলারের বেশি বৈদেশিক বিনিয়োগ নিশ্চিত করেছে ইনভেস্ট বাংলাদেশ",
-        "title_en": "Invest Bangladesh confirms over $670m in FDI as pipeline tops $2b",
-        "summary_bn": "দেশের বিনিয়োগ প্রচার সংস্থা ইনভেস্ট বাংলাদেশ এ বছর ৬০ হাজারেরও বেশি কর্মসংস্থানের সম্ভাবনায় ৬৭ কোটি ডলারের বেশি বৈদেশিক সরাসরি বিনিয়োগ নিশ্চিত করেছে।",
-        "summary_en": "Invest Bangladesh confirmed over $670 million in foreign direct investment this year with the potential to create over 60,000 jobs.",
+        "title_bn": "যুক্তরাষ্ট্রের ১৮ শতাংশ পর্যন্ত অতিরিক্ত শুল্কের প্রস্তাবের বিরুদ্ধে লড়বে বাংলাদেশ",
+        "title_en": "Bangladesh to contest US proposal for up to 18 per cent tariff",
+        "summary_bn": "মার্কিন বাণিজ্য দপ্তরের অতিরিক্ত শুল্ক প্রস্তাবের বিরুদ্ধে নিজেদের ডেটা ব্যবহার করে লড়াই করবে বাংলাদেশ।",
+        "summary_en": "Bangladesh will challenge a US proposal to impose an additional tariff of up to 18 per cent on its exports, using Washington's own data.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T01:05:00+00:00",
-        "lead_bn": "দেশের বিনিয়োগ প্রচার সংস্থা ইনভেস্ট বাংলাদেশ এ বছর ৬০ হাজারেরও বেশি কর্মসংস্থানের সম্ভাবনায় ৬৭ কোটি ডলারের বেশি বৈদেশিক সরাসরি বিনিয়োগ নিশ্চিত করেছে।",
-        "lead_en": "Invest Bangladesh confirmed over $670 million in foreign direct investment this year with the potential to create over 60,000 jobs.",
+        "published_at": "2026-12-31T03:01:12.324439+00:00",
+        "lead_bn": "মার্কিন বাণিজ্য দপ্তরের অতিরিক্ত শুল্ক প্রস্তাবের বিরুদ্ধে নিজেদের ডেটা ব্যবহার করে লড়াই করবে বাংলাদেশ।",
+        "lead_en": "Bangladesh will challenge a US proposal to impose an additional tariff of up to 18 per cent on its exports, using Washington's own data.",
         "bullets_bn": [
-          "সংস্থাটির বিনিয়োগ পাইপলাইন এ বছর দুই বিলিয়ন ডলার ছাড়িয়েছে এবং বেসরকারি খাতের উত্থাপিত ২৮টি বিষয়ের মধ্যে ২১টিতে ব্যবস্থা নেওয়া হয়েছে।",
-          "ইনভেস্ট বাংলাদেশের সদস্য নাহিয়ান রহমান রোচি বলেছেন, বৈশ্বিক অনিশ্চয়তা ও রাজনৈতিক পরিবর্তনের মধ্যেও বিনিয়োগ প্রতিশ্রুতিতে উল্লেখযোগ্য অগ্রগতি হয়েছে।",
-          "আসছে বছর ব্যবসা শুরু ও পরিচালনা পদ্ধতি সহজীকরণ এবং রাষ্ট্রায়ত্ত প্রতিষ্ঠানের বাণিজ্যিকীকরণকে অগ্রাধিকার দেওয়া হবে।"
+          "কমার্স মিনিস্টার খন্দকার আবদুল মুক্তাদিরের সভাপতিত্বে গত ২২ ডিসেম্বর অনুষ্ঠিত এক আন্তঃমন্ত্রণালয় সভায় এই সিদ্ধান্ত নেওয়া হয়।",
+          "বাণিজ্য মন্ত্রণালয় আগামী ৫ জানুয়ারি যুক্তরাষ্ট্রের বাণিজ্য প্রতিনিধির দপ্তরে তাদের পজিশন পেপার অনলাইনে দাখিল করবে।",
+          "যুক্তরাষ্ট্রের বাণিজ্য প্রতিনিধি গত ২৫ নভেম্বর একটি সেকশন ৩০১ তদন্তের পর এই শুল্ক প্রস্তাব করে।"
         ],
         "bullets_en": [
-          "The agency's investment pipeline exceeded $2 billion during the year, while action was taken on 21 of the 28 issues raised by the private sector.",
-          "Invest Bangladesh member Nahian Rahman Rochi said significant progress had been made in turning potential into commitments despite uncertainties and political transition.",
-          "Next year will prioritize simplifying business procedures, accelerating commercialization of state-owned enterprises, and preparing for LDC graduation."
+          "The decision came at an inter-ministerial meeting on December 22, chaired by Commerce Minister Khandakar Abdul Muktadir.",
+          "The commerce ministry will file its position paper online with the United States Trade Representative by January 5, 2027.",
+          "The USTR proposed the tariff on November 25 following a Section 301 investigation into structural excess capacity."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "বিনিয়োগ পাইপলাইন ছাড়াল দুই বিলিয়ন ডলার",
-        "kicker_bn": "বিনিয়োগ সংবাদ",
+        "details_bn": "যুক্তরাষ্ট্রের বাণিজ্য প্রতিনিধি গত ২৫ নভেম্বর কাঠামোগত অতিরিক্ত সক্ষমতা এবং উৎপাদন বিষয়ক একটি সেকশন ৩০১ তদন্তের পর এই শুল্ক প্রস্তাব দেয়। বিদ্যমান মোস্ট ফেভারড নেশন হারের অতিরিক্ত হিসেবে এই শুল্ক চার্জ করা হবে এবং কিছু পণ্যের জন্য ছাড় থাকবে। এদিকে বাংলাদেশ ২০২১ থেকে ২০২৫ সাল পর্যন্ত ধারাবাহিকভাবে সামগ্রিক পণ্য বাণিজ্য ঘাটতির মুখোমুখি হয়েছে এবং ২০২৫-২৬ অর্থবছরে এই ঘাটতি ২৭ দশমিক ২৯ বিলিয়ন ডলারে পৌঁছেছে।",
+        "details_en": "The USTR proposed the tariff on November 25 following a Section 301 investigation into structural excess capacity and production in manufacturing sectors. It would be charged over and above existing Most Favoured Nation rates with exemptions for certain items. Meanwhile, Bangladesh ran an overall merchandise trade deficit consistently between 2021 and 2025, reaching $27.29 billion in the 2025-26 fiscal year.",
+        "hook_bn": "যুক্তরাষ্ট্রের অতিরিক্ত শুল্কের প্রস্তাবের বিরুদ্ধে লড়বে বাংলাদেশ",
+        "kicker_bn": "বাণিজ্য সংবাদ",
         "beats_bn": [
-          "বিনিয়োগ পাইপলাইন",
-          "ইনভেস্ট বাংলাদেশ",
-          "দুই বিলিয়ন ডলার"
+          "যুক্তরাষ্ট্রের প্রস্তাব",
+          "অতিরিক্ত শুল্ক",
+          "লড়বে বাংলাদেশ"
         ],
-        "share_value": false,
-        "question_bn": "বিদেশি বিনিয়োগ বাড়াতে সরকারের পক্ষ থেকে আর কী কী পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+        "share_value": true,
+        "question_bn": "যুক্তরাষ্ট্রের এই অতিরিক্ত শুল্ক প্রস্তাব বাংলাদেশের রপ্তানি বাণিজ্যে কেমন প্রভাব ফেলতে পারে বলে আপনি মনে করেন?"
       },
       "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 8.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T02:02:46.292825+00:00"
+        "checked_at": "2026-12-31T03:03:51.514704+00:00"
       }
     },
     {
-      "story_id": "134e567c-3727-5cef-b374-35ee766e35b9",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/kushtia1-20261231074720.jpg?cid=509318",
-      "image_caption": null,
-      "published_at": "2026-12-31T01:47:20+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5494,
-      "sources": [
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/509318",
-          "title": "১০ বন্দির নাম উল্লেখ করে মামলা, আসামি আরও ১ হাজার",
-          "snippet": "১০ বন্দির নাম উল্লেখ করে মামলা, আসামি আরও ১ হাজার"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "কুষ্টিয়া কারাগারে বন্দিদের মামলায় আসামি এক হাজার",
-        "title_en": "One thousand accused in case over Kushtia jail unrest",
-        "summary_bn": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিদ্রোহ, বিশৃঙ্খলা ও অগ্নিসংযোগের ঘটনায় ১০ বন্দির নাম উল্লেখ করে অজ্ঞাতনামা আরও ৯০০ থেকে ১ হাজার বন্দির বিরুদ্ধে মামলা হয়েছে।",
-        "summary_en": "A case has been filed against 10 named prisoners and 900 to 1,000 unidentified prisoners over rebellion, chaos, and arson at Kushtia District Jail.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T01:47:20+00:00",
-        "lead_bn": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিদ্রোহ, বিশৃঙ্খলা ও অগ্নিসংযোগের ঘটনায় ১০ বন্দির নাম উল্লেখ করে অজ্ঞাতনামা আরও ৯০০ থেকে ১ হাজার বন্দির বিরুদ্ধে মামলা হয়েছে।",
-        "lead_en": "A case has been filed against 10 named prisoners and 900 to 1,000 unidentified prisoners over rebellion, chaos, and arson at Kushtia District Jail.",
-        "bullets_bn": [
-          "কারাগারের ভারপ্রাপ্ত জেলার শিল্পী আক্তার বাদী হয়ে কুষ্টিয়া মডেল থানায় ৩০ ডিসেম্বর দুপুরে মামলাটি করেন।",
-          "মামলায় বিশৃঙ্খলা সৃষ্টি, অগ্নিসংযোগ, কারারক্ষীদের জিম্মি করা এবং শৃঙ্খলাবিরোধী কর্মকাণ্ডে জড়িত থাকার অভিযোগ আনা হয়েছে।",
-          "বিশৃঙ্খলার ২৪ ঘণ্টার মধ্যেই জেল সুপার ও জেলারকে সরিয়ে নতুন কর্মকর্তাদের দায়িত্ব দেওয়া হয়েছে।"
-        ],
-        "bullets_en": [
-          "Acting Jailer Shilpi Akhter filed the case at Kushtia Model Police Station 30 December.",
-          "The case accuses them of creating chaos, arson, taking prison guards hostage, and violating prison discipline.",
-          "Within 24 hours of the unrest, the jail superintendent and jailer were removed and new officials were assigned."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিদ্রোহ, বিশৃঙ্খলা, অগ্নিসংযোগ ও পালানোর চেষ্টার ঘটনায় এই মামলা হয়। ঘটনার দুই দিন পর ৩০ ডিসেম্বর দুপুরে কুষ্টিয়া মডেল থানায় মামলাটি দায়ের করা হয়। কুষ্টিয়া মডেল থানার ভারপ্রাপ্ত কর্মকর্তা জাকির হোসেন মামলার বিষয়টি নিশ্চিত করে জানান যে আসামিরা সবাই কারাগারের ভেতরে থাকা বন্দি এবং পুরো ঘটনার তদন্ত চলছে। এদিকে বিশৃঙ্খলার ঘটনার ২৪ ঘণ্টার মধ্যেই স্বরাষ্ট্র মন্ত্রণালয় ও কারা অধিদপ্তরের পৃথক প্রজ্ঞাপনে কুষ্টিয়া জেলা কারাগারের জেল সুপার ও জেলারকে সরিয়ে নতুন দুই কর্মকর্তাকে দায়িত্ব দেওয়া হয়। কর্মকর্তাদের সরিয়ে নেওয়ার বিষয়টি কুষ্টিয়ার অতিরিক্ত জেলা ম্যাজিস্ট্রেট জাকির হোসেন নিশ্চিত করেন।",
-        "details_en": "The case was filed following rebellion, chaos, arson, and escape attempts by prisoners at Kushtia District Jail. The case was lodged at Kushtia Model Police Station on the afternoon of 30 December, two days after the incident. Kushtia Model Police Station Officer-in-Charge Zakir Hossain confirmed the matter, stating that all accused are prisoners inside the jail and the full incident is under investigation. Meanwhile, within 24 hours of the chaos, separate notifications from the Ministry of Home Affairs and the Department of Prisons removed the jail superintendent and jailer, assigning two new officials. Additional District Magistrate of Kushtia Zakir Hossain confirmed the removal of the officials.",
-        "hook_bn": "কুষ্টিয়া কারাগারে বিদ্রোহ ও অগ্নিসংযোগের ঘটনা",
-        "kicker_bn": "কারাগারে বিশৃঙ্খলা",
-        "beats_bn": [
-          "विद्रोह व অগ্নিসংযোগ",
-          "কুষ্টিয়া কারাগার",
-          "এক হাজার আসামি"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T02:02:46.292825+00:00"
-      }
-    },
-    {
-      "story_id": "5498174a-8878-5342-a0de-92cda5916877",
+      "story_id": "0bd0dd39-b190-5c9c-a413-e2dece432940",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law"
+        "climate_environment"
       ],
       "region": "international",
       "tags": [
-        "#DonaldTrump",
-        "#Iran",
-        "#Israel"
+        "#Houthi",
+        "#Riyadh",
+        "#SaudiArabia",
+        "#OilPrices"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/yh2m79/article71875088.ece/alternates/LANDSCAPE_1200/AP12_30_2026_000002B.jpg",
+      "image_url": "https://th-i.thgim.com/public/incoming/4cbyf2/article71875138.ece/alternates/LANDSCAPE_1200/2026-12-30T134236Z_222305981_RC2DIPAEZD91_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ.JPG",
       "image_caption": null,
-      "published_at": "2026-12-31T01:38:18+00:00",
+      "published_at": "2026-12-31T02:35:07+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5187,
+      "importance_score": 6.25,
+      "rank_score": 3.8036,
       "sources": [
         {
           "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
-          "title": "Trump mulling new attacks on Iran: reports",
-          "snippet": "Trump mulling new attacks on Iran: reports"
+          "url": "https://www.thehindu.com/news/international/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/article71875136.ece",
+          "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+          "snippet": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1195804",
+          "title": "বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে",
+          "snippet": "বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/international/509330",
+          "title": "সৌদির ২ বন্দর, বিমানবন্দর ও বিদ্যুৎকেন্দ্রে হামলার দাবি হুথিদের",
+          "snippet": "সৌদির ২ বন্দর, বিমানবন্দর ও বিদ্যুৎকেন্দ্রে হামলার দাবি হুথিদের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে নতুন সামরিক হামলার কথা বিবেচনা করছেন।",
-        "title_en": "U.S. President Donald Trump is considering new military strikes against Iran.",
-        "summary_bn": "মার্কিন গণমাধ্যমের প্রতিবেদনে বলা হয়েছে, যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে নতুন সামরিক হামলার কথা বিবেচনা করছেন।",
-        "summary_en": "U.S. President Donald Trump is considering new military strikes against Iran, according to U.S. media reports.",
+        "title_bn": "রিয়াদে হুথিদের হামলার পর বিশ্ববাজারে তেলের দাম বেড়েছে",
+        "title_en": "Oil prices rise after fresh Houthi strikes on Riyadh",
+        "summary_bn": "সৌদির রাজধানী রিয়াদে হুথিদের নতুন হামলার পর বিশ্ববাজারে জ্বালানি তেলের দাম ২ শতাংশের বেশি বৃদ্ধি পেয়েছে।",
+        "summary_en": "Oil prices rose more than 2% following fresh Houthi strikes on Riyadh, prompting Saudi authorities to issue an alert.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law"
+          "climate_environment"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T01:38:18+00:00",
-        "lead_bn": "মার্কিন গণমাধ্যমের প্রতিবেদনে বলা হয়েছে, যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে নতুন সামরিক হামলার কথা বিবেচনা করছেন।",
-        "lead_en": "U.S. President Donald Trump is considering new military strikes against Iran, according to U.S. media reports.",
+        "published_at": "2026-12-31T02:35:07+00:00",
+        "lead_bn": "সৌদির রাজধানী রিয়াদে হুথিদের নতুন হামলার পর বিশ্ববাজারে জ্বালানি তেলের দাম ২ শতাংশের বেশি বৃদ্ধি পেয়েছে।",
+        "lead_en": "Oil prices rose more than 2% following fresh Houthi strikes on Riyadh, prompting Saudi authorities to issue an alert.",
         "bullets_bn": [
-          "ফ্লোরিডার মার-এ-লাগোতে ডোনাল্ড ট্রাম্প তাঁর জাতীয় নিরাপত্তা দলের সঙ্গে একটি বৈঠক আহ্বান করেছেন।",
-          "ওহাইওতে মার্কিন কর্মকর্তাদের সঙ্গে ইসরায়েলি জাতীয় নিরাপত্তা প্রতিনিধি দলের একটি বৈঠক অনুষ্ঠিত হয়েছে।",
-          "ইরানি হামলা এবং তেহরানের পক্ষ থেকে কোনো সাড়া না পাওয়ায় মার্কিন প্রশাসনের কর্মকর্তারা হতাশ হয়েছেন।"
+          "ব্রেন্ট ক্রুড ফিউচার্স ব্যারেলপ্রতি ২ ডলার ১ সেন্ট বা ২ দশমিক ৪ শতাংশ বেড়ে ৮৬ ডলার ৩৩ সেন্ট হয়েছে।",
+          "যুক্তরাষ্ট্রের ওয়েস্ট টেক্সাস ইন্টারমিডিয়েট ফিউচার্স ব্যারেলপ্রতি ১ ডলার ৮২ সেন্ট বা ২ দশমিক ৪ শতাংশ বেড়ে ৭৮ ডলার ১৮ সেন্ট হয়েছে।",
+          "সৌদি কর্তৃপক্ষ আল মাজদৌল টাওয়ার খালি করার হুথিদের আহ্বানের পর সম্ভাব্য বিপদের সতর্কতা জারি করেছিল।"
         ],
         "bullets_en": [
-          "Donald Trump was convening a meeting on Iran with his national security team at Mar-a-Lago.",
-          "U.S. officials led by Vice-President J.D. Vance met in Ohio with an Israeli national security delegation.",
-          "U.S. administration officials have grown frustrated over Iranian attacks and a lack of a response from Tehran."
+          "Brent crude futures rose $2.01, or 2.4%, to $86.33 a barrel.",
+          "U.S. West Texas Intermediate futures rose $1.82, or 2.4%, to $78.18.",
+          "Saudi authorities issued an alert after a Houthi warning urged people to evacuate Al Majdoul Tower in Riyadh."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মার্কিন গণমাধ্যমের প্রতিবেদনে জানানো হয়, হরমোজ প্রণালীতে ইরানি হামলা এবং ১০ মাসের সংঘাত বন্ধের আলোচনায় তেহরানের পক্ষ থেকে সাড়া না দেওয়ায় মার্কিন প্রশাসনের কর্মকর্তারা সাম্প্রতিক সপ্তাহগুলোতে হতাশ হয়েছেন। এর আগে ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইজেনকোট মার-এ-লাগোতে ডোনাল্ড ট্রাম্পের সঙ্গে সাক্ষাৎ করেছিলেন। তবে কিউবার একটি সামরিক ঘাঁটিতে বোমা হামলার কয়েক দিন পরেই এই নতুন হামলার বিষয়টি বিবেচনা করা হচ্ছে।",
-        "details_en": "U.S. administration officials have grown frustrated in recent weeks over Iranian attacks in the Strait of Hormuz and a lack of a response from Tehran over negotiations about ending the simmering 10-month conflict. This followed a meeting between Israel's new Prime Minister Gadi Eisenkot and Mr. Trump at Mar-a-Lago, and came just days after Mr. Trump ordered the bombardment of a military facility in Cuba.",
-        "hook_bn": "ইরানে নতুন মার্কিন হামলার কথা ভাবছেন ট্রাম্প",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "ইয়েমেনের হুথিদের সঙ্গে সৌদি আরবের সংঘাত মার্কিন-ইসরায়েলি যুদ্ধের ফল, যা শুরু হয়েছিল ফেব্রুয়ারির শেষের দিকে। এই যুদ্ধ কৌশলগত জলপথের মাধ্যমে চালান সীমিত করে জ্বালানি বাজার অস্থিতিশীল করে তুলেছে। হুথিরা সৌদি অঞ্চলের জ্বালানি স্থাপনা এবং লোহিত সাগর উপকূলের আরামকো শোধনাগারে হামলার দাবি করেছে।",
+        "details_en": "The conflict between the Houthis and Saudi Arabia is a spillover from the U.S.-Israeli war on Iran, which started in late February. The war has rattled energy markets by restricting shipments through strategic waterways. The Houthis claimed they have been intensifying attacks on energy facilities in Saudi regions and an Aramco pumping station.",
+        "hook_bn": "রিয়াদে হুথিদের হামলা, তেলের দাম বৃদ্ধি",
+        "kicker_bn": "দাম বাড়ছে",
         "beats_bn": [
-          "নতুন হামলা",
-          "মার্কিন যুক্তরাষ্ট্র",
-          "ইরান"
+          "তেলের দাম বৃদ্ধি",
+          "রিয়াদে হামলা",
+          "হুথিদের আক্রমণ"
         ],
-        "share_value": false,
+        "share_value": true,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 1,
+      "outlet_count": 3,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T02:02:46.292825+00:00"
+        "checked_at": "2026-12-31T03:03:51.514704+00:00"
       }
     },
     {
-      "story_id": "fcd7ec00-5e17-5559-87d2-0b40588dc533",
+      "story_id": "07100c6e-3666-5b7f-a1af-1f1fb76d4a76",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
+        "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Gadarif",
-        "#Sudan",
-        "#Ethiopia",
-        "#RapidSupportForces"
+        "#Mozambique",
+        "#Niassa",
+        "#CaboDelgado"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2020/11/AP_20329708515079.jpg?resize=1920%2C1440",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T00:06:23+00:00",
+      "published_at": "2026-12-31T01:16:09+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2207,
+      "importance_score": 5.0,
+      "rank_score": 2.2561,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-          "title": "Why does Gadarif matter in Sudan’s war?",
-          "snippet": "Why does Gadarif matter in Sudan’s war?"
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "snippet": "Bishop says more than 30 Christians beheaded in Mozambique"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সুদানের গ্যাডারিফ রাজ্যে সীমান্ত সংঘর্ষ নিয়ে উদ্বেগ বাড়ছে",
-        "title_en": "Fears rise over border clashes in Sudan's Gadarif state",
-        "summary_bn": "সুদানের অন্যতম গুরুত্বপূর্ণ কৃষি অঞ্চল গ্যাডারিফে সীমান্ত সংঘর্ষের কারণে দেশের পূর্বভাগে নতুন যুদ্ধফ্রন্ট তৈরি হওয়ার শঙ্কা দেখা দিয়েছে।",
-        "summary_en": "Fighting near Sudan's border with Ethiopia in the agricultural region of Gadarif has raised fears of a new war front.",
+        "title_bn": "মোজাম্বিকে গির্জা থেকে অপহৃত ৩৪ খ্রিস্টানকে শিরশ্ছেদ করে হত্যা",
+        "title_en": "More than 30 Christians beheaded after church abductions in Mozambique",
+        "summary_bn": "উত্তর মোজাম্বিকে তিনটি গির্জা থেকে বন্দুকধারীদের হাতে অপহৃত ৩৪ জনের মৃতদেহ শিরশ্ছেদ করা অবস্থায় পাওয়া গেছে বলে জানিয়েছেন এক ক্যাথলিক বিশপ।",
+        "summary_en": "A Catholic bishop said the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches in northern Mozambique.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T00:06:23+00:00",
-        "lead_bn": "সুদানের অন্যতম গুরুত্বপূর্ণ কৃষি অঞ্চল গ্যাডারিফে সীমান্ত সংঘর্ষের কারণে দেশের পূর্বভাগে নতুন যুদ্ধফ্রন্ট তৈরি হওয়ার শঙ্কা দেখা দিয়েছে।",
-        "lead_en": "Fighting near Sudan's border with Ethiopia in the agricultural region of Gadarif has raised fears of a new war front.",
+        "published_at": "2026-12-31T01:16:09+00:00",
+        "lead_bn": "উত্তর মোজাম্বিকে তিনটি গির্জা থেকে বন্দুকধারীদের হাতে অপহৃত ৩৪ জনের মৃতদেহ শিরশ্ছেদ করা অবস্থায় পাওয়া গেছে বলে জানিয়েছেন এক ক্যাথলিক বিশপ।",
+        "lead_en": "A Catholic bishop said the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches in northern Mozambique.",
         "bullets_bn": [
-          "সুদান অভিযোগ করেছে যে ইথিওপিয়া তাদের ভূখণ্ড থেকে আধাসামরিক র‍্যাপিড সাপোর্ট ফোর্সেসকে কার্যক্রম চালাতে দিচ্ছে।",
-          "ইথিওপিয়া সুদান সরকারের এই অভিযোগ অস্বীকার করেছে।",
-          "এই সংঘর্ষের ফলে ইথিওপিয়ার সঙ্গে সুদানের ক্রমবর্ধমান সম্পর্কের টানাপোড়েন স্পষ্ট হয়ে উঠেছে।"
+          "নিয়ামসা প্রদেশের একটি প্রত্যন্ত গ্রামের গির্জায় ২০ ডিসেম্বরের প্রার্থনার সময় এই হামলা চালানো হয়।",
+          "লিচিংগার বিশপ আতানাসিও আমোসে কানিরা জানান, আরও মানুষকে ধরে নিয়ে যাওয়া হয়েছে এবং মৃতের সংখ্যা বাড়তে পারে।",
+          "এই সহিংসতার কারণে ১ হাজার ৮০০ জনের বেশি মানুষ তাদের বাড়িঘর ছেড়ে পালাতে বাধ্য হয়েছে।"
         ],
         "bullets_en": [
-          "Sudan has accused Ethiopia of allowing the paramilitary Rapid Support Forces to operate from its territory.",
-          "Addis Ababa has denied the allegation made by Sudan.",
-          "The clashes have brought Sudan's increasingly strained relations with neighbouring Ethiopia into focus."
+          "The attack took place during prayers on 20 December at a remote village in Niassa province.",
+          "The Bishop of Lichinga, Atanásio Amosse Canira, said more people had been seized and the death toll is likely to rise.",
+          "The violence has forced more than 1,800 people to flee their homes."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গ্যাডারিফ বা আল-কাদারফ পূর্ব সুদানের একটি রাজ্য, যা ইথিওপিয়ার সঙ্গে আন্তর্জাতিক সীমান্ত ভাগ করে নেয় এবং এর রাজধানী গ্যাডারিফ শহর। এই রাজ্যের গ্যালাবাত সীমান্ত ক্রসিং দুই দেশের মধ্যে বাণিজ্য ও চলাচলের একটি গুরুত্বপূর্ণ পথ। এছাড়া সড়কপথ গ্যাডারিফকে কাসালা এবং সুদানের মূল সমুদ্রবন্দর পোর্ট সুদানের সঙ্গে যুক্ত করেছে, যা যুদ্ধের সময় আন্তর্জাতিকভাবে স্বীকৃত সরকারের প্রধান প্রশাসনিক কেন্দ্র হিসেবে কাজ করছে।",
-        "details_en": "Gadarif, also known as Al-Qadarif, is a state in eastern Sudan that shares an international border with Ethiopia, with Gadarif city as its capital. The Gallabat border crossing in the state is important for trade and movement between the two countries. Roads connect Gadarif to Kassala and Port Sudan, which serves as the principal administrative centre for the internationally recognised government.",
-        "hook_bn": "সুদানের গ্যাডারিফে সীমান্ত সংঘর্ষ নিয়ে উদ্বেগ",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "মোজাম্বিকের সরকার এই সহিংসতা ও ধর্মীয় নিপীড়নের নিন্দা জানিয়েছে। ক্যাবো দেলগাদো প্রদেশে প্রায় এক দশক ধরে ইসলামপন্থী বিদ্রোহের সঙ্গে লড়ছে মোজাম্বিক এবং এই সংঘাত পার্শ্ববর্তী প্রদেশগুলোতেও ছড়িয়ে পড়েছে।",
+        "details_en": "The Mozambican government has condemned the violence and religious persecution. Mozambique has been battling an Islamist insurgency in Cabo Delgado province for nearly a decade, which has spilled into neighbouring provinces.",
+        "hook_bn": "মোজাম্বিকে গির্জা থেকে অপহৃত ৩৪ জনের শিরশ্ছেদ",
+        "kicker_bn": null,
         "beats_bn": [
-          "সীমান্ত সংঘর্ষ",
-          "গ্যাডারিফ রাজ্য",
-          "যুদ্ধফ্রন্টের শঙ্কা"
+          "শিরশ্ছেদ",
+          "মোজাম্বিক",
+          "৩৪ জনের মৃতদেহ"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T02:02:46.292825+00:00"
+        "checked_at": "2026-12-31T03:03:51.514704+00:00"
       }
     }
   ]
