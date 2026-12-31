@@ -1,299 +1,451 @@
 {
-  "updated_at": "2026-12-31T16:00:53.642499",
-  "total_stories": 5,
+  "updated_at": "2026-12-31T17:00:50.483473",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "14b93d4c-e791-5d71-b909-875c8c5e9988",
-      "primary_category": "sports_fitness",
+      "story_id": "65e1896e-dd15-5cab-be04-8a748520a10a",
+      "primary_category": "pop_culture",
       "interest_categories": [
-        "sports_fitness",
-        "world_diplomacy"
+        "pop_culture",
+        "tech_innovation"
       ],
       "region": "international",
       "tags": [
-        "#Sports",
-        "#BangladeshCricket"
+        "#Rockstar",
+        "#Entertainment",
+        "#Culture"
       ],
-      "image_url": "https://media.channelionline.com/2026/12/oly-cric.jpg?w=1200",
+      "image_url": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y2luZW1hJTIwbXVzaWMlMjBzdGFnZXxlbnwxfDB8fHwxNzk4NzM2NTA2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-31T15:16:55+00:00",
+      "published_at": "2026-12-31T15:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.4473,
+      "importance_score": 5.0,
+      "rank_score": 2.2236,
       "sources": [
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/olympics-los-angeles-bangladesh-lead-sports/",
-          "title": "অলিম্পিক ক্রিকেটে যে ৫ দল নিশ্চিত, বাছাই খেলবে বাংলাদেশ",
-          "snippet": "অলিম্পিক ক্রিকেটে যে ৫ দল নিশ্চিত, বাছাই খেলবে বাংলাদেশ"
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
+          "title": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
+          "snippet": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us"
         }
       ],
       "daily_buzz": {
-        "title_bn": "অলিম্পিক ক্রিকেটে সরাসরি পাঁচ দল নিশ্চিত, বাছাই খেলবে বাংলাদেশ",
-        "title_en": "Five teams secure direct qualification for Olympic cricket, Bangladesh to play qualifiers",
-        "summary_bn": "ক্রিকেট অলিম্পিকে ফেরার পর লস অ্যাঞ্জেলেস গেমসের জন্য ছেলেদের বিভাগে সরাসরি জায়গা নিশ্চিত করেছে পাঁচটি দল এবং বাংলাদেশ খেলবে বাছাইপর্বে।",
-        "summary_en": "Following cricket's return to the Olympics, five teams secured direct qualification for the Los Angeles Games men's division, and Bangladesh will play the qualifiers.",
+        "title_bn": "মারা যাওয়া বন্ধুর জন্য জিটিএ সিক্স খেলছেন এক ব্যক্তি",
+        "title_en": "Person plays GTA 6 for a friend who died before release",
+        "summary_bn": "অপেক্ষার অবসান না হতেই মারা যাওয়া বন্ধুর সম্মানে তাঁর জন্য জিটিএ সিক্স খেলছেন এক ব্যক্তি।",
+        "summary_en": "A person is playing GTA 6 for their friend who died before the game's release.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness",
-          "world_diplomacy"
+          "pop_culture",
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T15:16:55+00:00",
-        "lead_bn": "ক্রিকেট অলিম্পিকে ফেরার পর লস অ্যাঞ্জেলেস গেমসের জন্য ছেলেদের বিভাগে সরাসরি জায়গা নিশ্চিত করেছে পাঁচটি দল এবং বাংলাদেশ খেলবে বাছাইপর্বে।",
-        "lead_en": "Following cricket's return to the Olympics, five teams secured direct qualification for the Los Angeles Games men's division, and Bangladesh will play the qualifiers.",
+        "published_at": "2026-12-31T15:00:00+00:00",
+        "lead_bn": "অপেক্ষার অবসান না হতেই মারা যাওয়া বন্ধুর সম্মানে তাঁর জন্য জিটিএ সিক্স খেলছেন এক ব্যক্তি।",
+        "lead_en": "A person is playing GTA 6 for their friend who died before the game's release.",
         "bullets_bn": [
-          "ছেলের বিভাগে সরাসরি জায়গা পাওয়া দলগুলো হলো যুক্তরাষ্ট্র, গ্রেট ব্রিটেন, ভারত, অস্ট্রেলিয়া ও সাউথ আফ্রিকা।",
-          "ছেলেদের ষষ্ঠ ও শেষ টিকিটের লড়াইয়ের আট দলের বাছাই আয়োজন করবে বাংলাদেশ।",
-          "আইসিসি চেয়ারম্যান জয় শাহ এটিকে ঐতিহাসিক প্রত্যাবর্তনের মাইলফলক বলেছেন।"
+          "অপেক্ষা অনেক দীর্ঘ হওয়ায় বন্ধুর মৃত্যুর তিন মাস পর গেমটি খেলছেন ওই ব্যক্তি।",
+          "রকস্টারের বহুল প্রতীক্ষিত গেমটি দুজনের হয়ে খেলছেন তিনি।",
+          "মারা যাওয়া বন্ধুর স্মৃতি ধরে রাখতে গেমটি উভয়ের জন্য খেলা হচ্ছে।"
         ],
         "bullets_en": [
-          "The teams that secured direct qualification in the men's division are the United States, Great Britain, India, Australia, and South Africa.",
-          "Bangladesh will host the eight-team qualifier for the sixth and final men's ticket.",
-          "ICC Chairman Jay Shah called this a milestone of historic return."
+          "The person is playing the game three months after the death of their friend.",
+          "The wait for the much-anticipated Rockstar game was too long.",
+          "The player states they are playing for both of them."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "বাছাই খেলবে বাংলাদেশ",
-        "kicker_bn": "অলিম্পিক ক্রিকেট",
+        "hook_bn": "বন্ধুর জন্য জিটিএ সিক্স খেলছেন এক ব্যক্তি",
+        "kicker_bn": null,
         "beats_bn": [
-          "বাছাই খেলবে",
-          "বাংলাদেশ",
-          "অলিম্পিক ক্রিকেট"
+          "জিটিএ সিক্স খেলা",
+          "মারা যাওয়া বন্ধু",
+          "দুইজনের জন্য"
         ],
-        "share_value": true,
-        "question_bn": "অলিম্পিক ক্রিকেটে বাংলাদেশের সরাসরি খেলা উচিত ছিল বলে কি আপনি মনে করেন?"
+        "share_value": false,
+        "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T16:02:41.533394+00:00"
+        "checked_at": "2026-12-31T17:02:16.526200+00:00"
       }
     },
     {
-      "story_id": "d2d148f1-442c-5eb8-95fc-89dcdcdf5671",
+      "story_id": "a808b31e-0dda-5c82-9509-d3481cd2f252",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#ConsumerRights",
-        "#Dhaka",
-        "#MarketMonitoring",
-        "#DNCRP"
+        "#BangladeshBank",
+        "#MonetaryPolicy"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/12/31/dncrp_raid.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187914/er.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T15:40:00+00:00",
+      "published_at": "2026-12-31T17:01:11.572426+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8247,
+      "importance_score": 7.0,
+      "rank_score": 4.8976,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/consumer-rights-directorate-fines-30-establishments-tk239-lakh-dhaka-13-districts-1648501",
-          "title": "Consumer rights directorate fines 30 establishments Tk2.39 lakh in Dhaka, 13 districts",
-          "snippet": "Consumer rights directorate fines 30 establishments Tk2.39 lakh in Dhaka, 13 districts"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/economy/news/1196132",
-          "title": "দাম ও ওজনে কারচুপি: ১৩ জেলায় ৩০ প্রতিষ্ঠানকে জরিমানা",
-          "snippet": "দাম ও ওজনে কারচুপি: ১৩ জেলায় ৩০ প্রতিষ্ঠানকে জরিমানা"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/economy/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets",
+          "title": "BB cuts policy rate, drops loan targets",
+          "snippet": "BB cuts policy rate, drops loan targets"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ভোক্তা অধিদপ্তরের অভিযানে ৩০ প্রতিষ্ঠানকে ২ লাখ ৩৯ হাজার ৫০০ টাকা জরিমানা",
-        "title_en": "Consumer rights directorate fines 30 establishments Tk239,500 during drives",
-        "summary_bn": "রাজধানীসহ ১৩ জেলায় বাজার মনিটরিং ও নিত্যপণ্যের সরবরাহ নিশ্চিত করতে অভিযান চালিয়ে ৩০টি প্রতিষ্ঠানকে মোট ২ লাখ ৩৯ হাজার ৫০০ টাকা জরিমানা করেছে ভোক্তা অধিকার সংরক্ষণ অধিদপ্তর।",
-        "summary_en": "The Directorate of National Consumer Rights Protection fined 30 establishments a total of Tk239,500 during market-monitoring drives in the capital and 13 districts.",
+        "title_bn": "বাংলাদেশ ব্যাংক নতুন মুদ্রানীতিতে নীতি সুদহার কমিয়েছে এবং ঋণ লক্ষ্যমাত্রা বাদ দিয়েছে।",
+        "title_en": "Bangladesh Bank cuts policy rate and drops credit growth targets in new monetary policy.",
+        "summary_bn": "বাংলাদেশ ব্যাংক নতুন মুদ্রানীতিতে নীতি সুদহার ৫০ ভিত্তি পয়েন্ট কমানোর সিদ্ধান্ত বহাল রেখেছে এবং পাবলিক ও বেসরকারি খাতের ঋণ প্রবৃদ্ধির লক্ষ্যমাত্রা বাদ দিয়েছে।",
+        "summary_en": "Bangladesh Bank has unveiled its new monetary policy, upholding a decision to cut the policy interest rate by 50 basis points and dropping credit growth targets.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T15:40:00+00:00",
-        "lead_bn": "রাজধানীসহ ১৩ জেলায় বাজার মনিটরিং ও নিত্যপণ্যের সরবরাহ নিশ্চিত করতে অভিযান চালিয়ে ৩০টি প্রতিষ্ঠানকে মোট ২ লাখ ৩৯ হাজার ৫০০ টাকা জরিমানা করেছে ভোক্তা অধিকার সংরক্ষণ অধিদপ্তর।",
-        "lead_en": "The Directorate of National Consumer Rights Protection fined 30 establishments a total of Tk239,500 during market-monitoring drives in the capital and 13 districts.",
+        "published_at": "2026-12-31T17:01:11.572426+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংক নতুন মুদ্রানীতিতে নীতি সুদহার ৫০ ভিত্তি পয়েন্ট কমানোর সিদ্ধান্ত বহাল রেখেছে এবং পাবলিক ও বেসরকারি খাতের ঋণ প্রবৃদ্ধির লক্ষ্যমাত্রা বাদ দিয়েছে।",
+        "lead_en": "Bangladesh Bank has unveiled its new monetary policy, upholding a decision to cut the policy interest rate by 50 basis points and dropping credit growth targets.",
         "bullets_bn": [
-          "সবজি ও ভোজ্যতেলসহ নিত্যপণ্যের দাম এবং সরবরাহ তদারকি করতে একযোগে ২১টি টিম এই অভিযান পরিচালনা করে।",
-          "অভিযানে নির্ধারিত মূল্যের বেশি নেওয়া, ওজনে কারচুপি এবং পণ্যের দামের তালিকা প্রদর্শন না করার মতো বিষয়গুলো নজরদারি করা হয়।",
-          "অভিযানের সময় ব্যবসায়ীদের কৃত্রিম সংকট তৈরি না করতে এবং দৃশ্যমান স্থানে মূল্যতালিকা প্রদর্শন করতে সতর্ক করা হয়েছে।"
+          "জানুয়ারি থেকে মার্চ ত্রৈমাসিকের জন্য ঘোষিত নতুন নীতিমালায় প্রথমবারের মতো ঋণ প্রবৃদ্ধির দুটি সূচকই বাদ দেওয়া হয়েছে।",
+          "কেন্দ্রীয় ব্যাংকের তথ্য অনুযায়ী, নভেম্বর মাসের শেষে বেসরকারি খাতের ঋণ প্রবৃদ্ধি সাড়ে ৪ শতাংশের নিচে নেমে গেছে।",
+          "বেসরকারি ঋণপ্রবাহ ৭ শতাংশ হবে বলে পূর্বাভাস দিয়েছেন ডেপুটি গভর্নর হাবিবুর রহমান।"
         ],
         "bullets_en": [
-          "Twenty-one teams carried out simultaneous drives to monitor the prices and supply of vegetables, edible oil and other essential commodities.",
-          "The operations targeted overcharging, inaccurate weights and measures, and the failure to display updated price lists.",
-          "Traders were warned against creating artificial shortages and were instructed to display updated price lists in visible places."
+          "The policy announced for the January-March quarter omits both credit benchmarks for the first time.",
+          "Private sector credit growth stood below 4.5 percent at the end of November, according to central bank briefing data.",
+          "Deputy Governor Habibur Rahman said private sector credit flow is being projected at 7 percent."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ভোক্তা অধিকার সংরক্ষণ অধিদপ্তর জানিয়েছে, মেয়াদোত্তীর্ণ পণ্য, নকল ও ভেজাল পণ্য বিক্রি এবং হোটেল-রেস্তোরাঁয় নিয়মের ব্যত্যয় রোধে এই অভিযান চালানো হয়। অভিযানে সংশ্লিষ্ট সরকারি দপ্তরের প্রতিনিধি, আইনশৃঙ্খলা রক্ষাকারী বাহিনী, স্বাস্থ্য পরিদর্শক, ক্যাব এবং ব্যবসায়িক সংগঠনের প্রতিনিধিরা সহযোগিতা করেন। এছাড়া ক্রেতা ও বিক্রেতাদের মধ্যে সচেতনতা বাড়াতে লিফলেট ও প্রচারপত্র বিতরণ করা হয়।",
-        "details_en": "The directorate stated that the operations also targeted the sale of expired goods and medicines, counterfeit and adulterated products, and violations at hotels and restaurants. Representatives of government departments, law enforcement, health inspectors, CAB and trade bodies assisted the teams, while leaflets were distributed to raise awareness.",
-        "hook_bn": "ভোক্তা অধিদপ্তরের অভিযানে ৩০ প্রতিষ্ঠানকে জরিমানা",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": null,
+        "details_bn": "বেসরকারি খাতের ঋণ প্রবৃদ্ধি গত কয়েক মাস ধরে ৫ শতাংশের নিচে রয়েছে। ঋণ ও বিনিয়োগ বাড়াতে নানা উদ্যোগ নেওয়া সত্ত্বেও এবং ৬০ হাজার কোটি টাকার ঋণ প্যাকেজ ঘোষণা করা সত্ত্বেও এই প্রবৃদ্ধি মন্থর রয়ে গেছে।",
+        "details_en": "Private sector credit growth has remained below 5 percent for several months. Despite multiple measures to boost lending and investment, including a Tk 600 billion loan package, credit growth remains sluggish.",
+        "hook_bn": "সুদহার কমাল বাংলাদেশ ব্যাংক",
+        "kicker_bn": "নতুন নীতি",
+        "beats_bn": [
+          "সুদহার কমল",
+          "বাংলাদেশ ব্যাংক",
+          "ঋণ লক্ষ্যমাত্রা বাদ"
+        ],
         "share_value": true,
-        "question_bn": "আপনার এলাকার বাজারে নিত্যপণ্যের দাম ও ওজন ঠিক রাখতে নিয়মিত অভিযান চালানো প্রয়োজন বলে কি মনে করেন?"
+        "question_bn": "বেসরকারি খাতের বিনিয়োগ বাড়াতে কেন্দ্রীয় ব্যাংকের এই পদক্ষেপ কতটা কার্যকর হবে বলে আপনার মনে হয়?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
+      "desk_importance": 7.0,
+      "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T16:02:41.533394+00:00"
+        "checked_at": "2026-12-31T17:02:16.526200+00:00"
       }
     },
     {
-      "story_id": "000893e5-1439-59da-b652-ac7b06fa41cb",
-      "primary_category": "society_education",
+      "story_id": "d5159d55-23e7-54a3-bcb5-6da737c1a7a4",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
-        "governance_law"
+        "governance_law",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
         "#Bangladesh",
-        "#NationalAffairs"
+        "#Governance"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Fr1skepce%2Fbbariadh051720261231img-20261231-wa0056.jpg?w=1200&auto=format%2Ccompress",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2Frxe6dw2a%2FGonotantrik-Juktofront-Press-Conference-.jpg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-31T15:14:23+00:00",
+      "published_at": "2026-12-31T14:01:34+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.7315,
+      "importance_score": 7.5,
+      "rank_score": 4.7295,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/gbfn5e637a",
-          "title": "ব্রাহ্মণবাড়িয়ায় লেবেল ক্রসিংয়ে অটোরিকশা-ইজিবাইক-মোটরসাইকেলকে ট্রেনের ধাক্কা, নারী নিহত",
-          "snippet": "ব্রাহ্মণবাড়িয়ায় লেবেল ক্রসিংয়ে অটোরিকশা-ইজিবাইক-মোটরসাইকেলকে ট্রেনের ধাক্কা, নারী নিহত"
+          "name": "প্রথম আলো রাজনীতি",
+          "url": "https://www.prothomalo.com/politics/zl661egz0s",
+          "title": "বাংলাদেশের রাজনীতিতে ‘ভারতের হস্তক্ষেপ’ বন্ধের দাবি গণতান্ত্রিক যুক্ত ফ্রন্টের",
+          "snippet": "বাংলাদেশের রাজনীতিতে ‘ভারতের হস্তক্ষেপ’ বন্ধের দাবি গণতান্ত্রিক যুক্ত ফ্রন্টের"
         },
         {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/train-hits-5-vehicles-1-killed/",
-          "title": "ট্রেনের ধাক্কায় দুমড়ে-মুচড়ে গেল ৫ যানবাহন, নিহত ১",
-          "snippet": "ট্রেনের ধাক্কায় দুমড়ে-মুচড়ে গেল ৫ যানবাহন, নিহত ১"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+          "title": "Bangladesh police halt Islamist march toward Indian mission in Dhaka",
+          "snippet": "Bangladesh police halt Islamist march toward Indian mission in Dhaka"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ব্রাহ্মণবাড়িয়ায় ট্রেনের ধাক্কায় নিহত ১, আহত ৫",
-        "title_en": "One killed and five injured in train collision in Brahmanbaria",
-        "summary_bn": "ব্রাহ্মণবাড়িয়া জেলা শহরের পৈরতলা লেবেল ক্রসিংয়ে ট্রেনের ধাক্কায় সিএনজিচালিত অটোরিকশার এক নারী যাত্রী নিহত এবং পাঁচজন আহত হয়েছেন।",
-        "summary_en": "A woman passenger was killed and five others were injured after a train hit three CNG-run autorickshaws, an easy bike, and a motorcycle at the Pairtola level crossing in Brahmanbaria town.",
+        "title_bn": "গণতান্ত্রিক যুক্তফ্রন্ট বাংলাদেশের রাজনীতিতে ভারতীয় হস্তক্ষেপ বন্ধের দাবি জানিয়েছে",
+        "title_en": "Gonotontrik Jukto Front demanded halt to Indian interference in politics",
+        "summary_bn": "বাংলাদেশের অভ্যন্তরীণ রাজনীতিতে ভারতীয় হস্তক্ষেপ বন্ধ এবং আওয়ামী লীগের সহিংস রাজনীতির অবসানের দাবি জানিয়েছে গণতান্ত্রিক যুক্তফ্রন্ট।",
+        "summary_en": "Gonotontrik Jukto Front demanded a halt to Indian interference in Bangladesh politics and an end to Awami League politics.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "governance_law"
+          "governance_law",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T15:14:23+00:00",
-        "lead_bn": "ব্রাহ্মণবাড়িয়া জেলা শহরের পৈরতলা লেবেল ক্রসিংয়ে ট্রেনের ধাক্কায় সিএনজিচালিত অটোরিকশার এক নারী যাত্রী নিহত এবং পাঁচজন আহত হয়েছেন।",
-        "lead_en": "A woman passenger was killed and five others were injured after a train hit three CNG-run autorickshaws, an easy bike, and a motorcycle at the Pairtola level crossing in Brahmanbaria town.",
+        "published_at": "2026-12-31T14:01:34+00:00",
+        "lead_bn": "বাংলাদেশের অভ্যন্তরীণ রাজনীতিতে ভারতীয় হস্তক্ষেপ বন্ধ এবং আওয়ামী লীগের সহিংস রাজনীতির অবসানের দাবি জানিয়েছে গণতান্ত্রিক যুক্তফ্রন্ট।",
+        "lead_en": "Gonotontrik Jukto Front demanded a halt to Indian interference in Bangladesh politics and an end to Awami League politics.",
         "bullets_bn": [
-          "দুর্ঘটনায় একটি অটোরিকশা ও একটি মোটরসাইকেল দুমড়েমুচড়ে প্রায় দেড় শ থেকে দুই শ গজ দূরত্বে ছিটকে পড়ে।",
-          "আহত ব্যক্তিরা ব্রাহ্মণবাড়িয়া জেনারেল হাসপাতালে চিকিৎসাধীন আছেন।",
-          "ঘটনার পর থেকে পৈরতলা লেবেল ক্রসিং এলাকার গেটম্যান রাসেল মিয়া পলাতক রয়েছেন।"
+          "যুক্তফ্রন্টের সমন্বয়ক আবদুল্লাহ ক্বাফী রতন বলেন শেখ হাসিনার প্রত্যর্পণের আবেদন ঝুলিয়ে রেখে তাঁকে পেট্রাপোল সীমান্তে রাজনৈতিক বক্তব্য দেওয়ার সুযোগ দেওয়া হয়েছে।",
+          "সংবাদ সম্মেলনে বলা হয় গত দেড় মাসে প্রাণঘাতী অস্ত্রের আঘাতে অন্তত ৪২ জন নিহত হয়েছেন এবং নিরপেক্ষ তদন্ত দাবি করা হয়।",
+          "যুক্তফ্রন্ট ভারতের সঙ্গে সমতা ও পারস্পরিক মর্যাদার ভিত্তিতে বন্ধুত্বপূর্ণ সম্পর্ক গড়ার ওপর গুরুত্ব দিয়েছে।"
         ],
         "bullets_en": [
-          "An autorickshaw and a motorcycle were mangled and hurled about 150 to 200 yards away alongside the railway tracks.",
-          "The injured individuals are undergoing treatment at Brahmanbaria General Hospital.",
-          "Gatekeeper Russel Mia of the Pairtola level crossing area has been on the run since the incident."
+          "Front coordinator Abdullah Kafi Ratan said Hasina was allowed to speak at Petrapole border keeping extradition plea pending.",
+          "The press conference stated at least forty-two people were killed by lethal weapons in the past month and a half.",
+          "The front emphasized building friendly relations with India on the basis of equality and mutual respect."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "পৈরতলা লেবেল ক্রসিংয়ে ট্রেনের ধাক্কায় নিহত ১",
-        "kicker_bn": "দুর্ঘটনা",
+        "details_bn": "ঢাকার মুক্তিভবনের মৈত্রী মিলনায়তনে আয়োজিত সংবাদ সম্মেলনে দেশের আইনশৃঙ্খলা ও রাজনৈতিক পরিস্থিতিসহ সার্বিক বিষয়ে ফ্রন্টের অবস্থান জানানো হয়। এতে বাসদ, বিপ্লবী কমিউনিস্ট লীগ ও জাতীয় গণফ্রন্টসহ বিভিন্ন দলের নেতারা উপস্থিত ছিলেন। এছাড়া পুলিশ ঢাকায় ভারতীয় মিশনের দিকে ইসলামি আন্দোলনের কর্মী ও সমর্থকদের মিছিল আটকে দেয়।",
+        "details_en": "The press conference at Maitree Auditorium in Mukti Bhaban announced the front stance on law and order and political situation. Leaders of various parties including Basad attended. Police also blocked a march by Islami Andolan supporters toward the Indian mission in Dhaka.",
+        "hook_bn": "রাজনীতিতে ভারতীয় হস্তক্ষেপ বন্ধের দাবি যুক্তফ্রন্টের",
+        "kicker_bn": "দাবি",
         "beats_bn": [
-          "ট্রেনের ধাক্কা",
-          "পৈরতলা ক্রসিং",
-          "নিহত ১"
+          "হস্তক্ষেপ বন্ধ",
+          "যুক্তফ্রন্ট দাবি",
+          "রাজনৈতিক পরিস্থিতি"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T17:02:16.526200+00:00"
+      }
+    },
+    {
+      "story_id": "c2931146-4ae9-5ada-828e-8a2846c05939",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-09-08%2Fwsmitgaj%2F1.avif?w=1200&auto=format%2Ccompress",
+      "image_caption": null,
+      "published_at": "2026-12-31T16:45:05+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.75,
+      "rank_score": 4.484,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/8acp3bpxo1",
+          "title": "সিলেট সীমান্তে বিএসএফ সদস্যের অনুপ্রবেশ, আটক করল বিজিবি",
+          "snippet": "সিলেট সীমান্তে বিএসএফ সদস্যের অনুপ্রবেশ, আটক করল বিজিবি"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/509553",
+          "title": "সিলেটের তামাবিল সীমান্তে অনুপ্রবেশ, বিজিবির হাতে বিএসএফ সদস্য আটক",
+          "snippet": "সিলেটের তামাবিল সীমান্তে অনুপ্রবেশ, বিজিবির হাতে বিএসএফ সদস্য আটক"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সিলেটের গোয়াইনঘাট সীমান্তে অস্ত্রসহ বিএসএফ সদস্য আটক",
+        "title_en": "BSF member detained with weapon at Sylhet Gowainghat border",
+        "summary_bn": "সিলেটের গোয়াইনঘাট উপজেলার তামাবিল সীমান্ত এলাকা থেকে অস্ত্রসহ ভারতীয় সীমান্তরক্ষী বাহিনীর এক সদস্যকে আটক করেছে বর্ডার গার্ড বাংলাদেশ।",
+        "summary_en": "Border Guard Bangladesh has detained an armed Indian Border Security Force member from the Tamabil border area in Sylhet Gowainghat upazila.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T16:45:05+00:00",
+        "lead_bn": "সিলেটের গোয়াইনঘাট উপজেলার তামাবিল সীমান্ত এলাকা থেকে অস্ত্রসহ ভারতীয় সীমান্তরক্ষী বাহিনীর এক সদস্যকে আটক করেছে বর্ডার গার্ড বাংলাদেশ।",
+        "lead_en": "Border Guard Bangladesh has detained an armed Indian Border Security Force member from the Tamabil border area in Sylhet Gowainghat upazila.",
+        "bullets_bn": [
+          "সন্ধ্যায় উপজেলার সোনাটিলা সীমান্ত এলাকায় অনুপ্রবেশ করার পর ওই বিএসএফ সদস্যকে আটক করা হয়।",
+          "আটক বিএসএফ সদস্যের নাম ও পদবি তাৎক্ষণিকভাবে জানা যায়নি।",
+          "এ ঘটনায় দুই দেশের সীমান্তরক্ষী বাহিনীর মধ্যে যোগাযোগের উদ্যোগ নেওয়া হয়েছে।"
+        ],
+        "bullets_en": [
+          "The BSF member was detained after trespassing into the Sonatila border area of the upazila in the evening.",
+          "The name and rank of the detained BSF member were not known immediately.",
+          "Initiatives have been taken for communication between the border guard forces of the two countries in this regard."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বর্ডার গার্ড বাংলাদেশের সিলেট ব্যাটালিয়নের অধিনায়ক লেফটেন্যান্ট কর্নেল নূর উদ্দিন আহমাদ জানান, ওই বিএসএফ সদস্য ভুলক্রমে বাংলাদেশ সীমান্তের অভ্যন্তরে চলে এসেছিলেন। বিজিবির সদস্যরা তাঁকে ক্যাম্পে রেখেছেন এবং এ বিষয়ে পতাকা বৈঠকের আহ্বান জানানো হয়েছে। বৈঠক শেষে পরবর্তী কার্যক্রম নেওয়া হবে।",
+        "details_en": "Border Guard Bangladesh Sylhet Battalion Commander Lieutenant Colonel Nur Uddin Ahmad stated that the BSF member had mistakenly entered inside the Bangladesh border. BGB members have kept him at the camp and a flag meeting has been called regarding the matter, with subsequent actions to be taken after the meeting.",
+        "hook_bn": "সিলেট সীমান্তে অস্ত্রসহ বিএসএফ সদস্য আটক",
+        "kicker_bn": "সীমান্ত পরিস্থিতি",
+        "beats_bn": [
+          "অস্ত্রসহ আটক",
+          "বিএসএফ সদস্য",
+          "সিলেট সীমান্ত"
         ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 2,
-      "trending": false,
+      "trending": true,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T16:02:41.533394+00:00"
+        "checked_at": "2026-12-31T17:02:16.526200+00:00"
       }
     },
     {
-      "story_id": "7c7c8ecd-5bff-52c3-8e43-a0f658b5595b",
-      "primary_category": "economy_business",
+      "story_id": "c4c54c88-549d-5af3-84a8-ca469909f097",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
+        "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#ForeignAid",
-        "#BangladeshEconomy",
-        "#DevelopmentAssistance"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187912/doller-tk.jpg",
+      "image_url": "https://images.unsplash.com/photo-1614610741181-2bce5e06976d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z292ZXJubWVudCUyMHJlbW92ZWQlMjBkZXB1dHklMjBjb21taXNzaW9uZXJzJTIwZ292ZXJubWVudHxlbnwxfDB8fHwxNzk4NzM2NTMxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2026-12-31T16:01:17.470640+00:00",
+      "published_at": "2026-12-31T16:38:31+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5978,
+      "importance_score": 6.75,
+      "rank_score": 4.4558,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/economy/bangladeshs-foreign-aid-commitments-rise-to-295b-in-5-months-disbursement-falls-31pc",
-          "title": "Bangladesh’s foreign aid commitments rise to $2.95b in 5 months",
-          "snippet": "Bangladesh’s foreign aid commitments rise to $2.95b in 5 months"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1196141",
+          "title": "এবার সরানো হলো যশোর ও নড়াইলের ডিসি",
+          "snippet": "এবার সরানো হলো যশোর ও নড়াইলের ডিসি"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/national/509552",
+          "title": "যশোর ও নড়াইলের ডিসিকে সরিয়ে দিল সরকার",
+          "snippet": "যশোর ও নড়াইলের ডিসিকে সরিয়ে দিল সরকার"
         }
       ],
       "daily_buzz": {
-        "title_bn": "চলতি অর্থবছরের প্রথম ৫ মাসে বিদেশি সহায়তার প্রতিশ্রুতি বেড়েছে",
-        "title_en": "Foreign aid commitments rise in first five months of current fiscal year",
-        "summary_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বাংলাদেশ ২.৯৫ বিলিয়ন ডলারের বিদেশি সহায়তার প্রতিশ্রুতি পেয়েছে, যা আগের অর্থবছরের একই সময়ের তুলনায় ৪৮.৬ শতাংশ বেশি।",
-        "summary_en": "Bangladesh secured $2.95 billion in foreign assistance commitments during the first five months of the current fiscal year, marking a 48.6 per cent increase.",
+        "title_bn": "যশোর ও নড়াইলের জেলা প্রশাসককে সরিয়ে দেওয়া হয়েছে।",
+        "title_en": "The government has removed the deputy commissioners of Jashore and Narail.",
+        "summary_bn": "যশোর ও নড়াইলের জেলা প্রশাসককে সরিয়ে দিয়েছে সরকার।",
+        "summary_en": "The government has removed the deputy commissioners of Jashore and Narail.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T16:01:17.470640+00:00",
-        "lead_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বাংলাদেশ ২.৯৫ বিলিয়ন ডলারের বিদেশি সহায়তার প্রতিশ্রুতি পেয়েছে, যা আগের অর্থবছরের একই সময়ের তুলনায় ৪৮.৬ শতাংশ বেশি।",
-        "lead_en": "Bangladesh secured $2.95 billion in foreign assistance commitments during the first five months of the current fiscal year, marking a 48.6 per cent increase.",
+        "published_at": "2026-12-31T16:38:31+00:00",
+        "lead_bn": "যশোর ও নড়াইলের জেলা প্রশাসককে সরিয়ে দিয়েছে সরকার।",
+        "lead_en": "The government has removed the deputy commissioners of Jashore and Narail.",
         "bullets_bn": [
-          "চলতি অর্থবছরের জুলাই থেকে নভেম্বর সময়ের এই প্রতিশ্রুতি আগের অর্থবছরের একই সময়ের ১.৯৯ বিলিয়ন ডলারের তুলনায় বেশি।",
-          "এই বৃদ্ধির পুরোটিই এসেছে প্রকল্প সহায়তার মাধ্যমে, কারণ কোনো সময়ের মধ্যেই খাদ্য সহায়তার কোনো প্রতিশ্রুতি রেকর্ড করা হয়নি।",
-          "প্রতিশ্রুতির মধ্যে ০.২১ বিলিয়ন ডলার অনুদান এবং ২.৭৪ বিলিয়ন ডলার ঋণ হিসেবে এসেছে।"
+          "যশোরের জেলা প্রশাসক মোহাম্মদ আশেক হাসানকে বিশেষ ভারপ্রাপ্ত কর্মকর্তা করা হয়েছে।",
+          "নড়াইলের জেলা প্রশাসক মোহাম্মদ আবদুল ছালামকে জনপ্রশাসন মন্ত্রণালয়ে বদলি করা হয়েছে।",
+          "যশোর ও নড়াইলের ডিসিদের সরিয়ে দেওয়ার বিষয়টি সরকার বাস্তবায়ন করেছে।"
         ],
         "bullets_en": [
-          "Total commitments stood at $2.95 billion compared with $1.99 billion during the same period of the previous fiscal year.",
-          "The increase was driven entirely by project assistance, as no commitments were recorded under the food assistance category.",
-          "Of the total commitments, $0.21 billion came as grants and $2.74 billion was committed as loans."
+          "Jashore Deputy Commissioner Mohammad Asheq Hasan has been made an officer on special duty.",
+          "Narail Deputy Commissioner Mohammad Abdul Salam has been assigned to the Ministry of Public Administration.",
+          "The government implemented the removal of the deputy commissioners of Jashore and Narail."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "জুলাই থেকে নভেম্বর সময়ের প্রোভিজোনাল মাসিক প্রতিবেদন অনুযায়ী, প্রতিশ্রুতি বাড়লেও বিদেশি সহায়তার প্রকৃত ছাড় প্রায় ৩১ শতাংশ কমে গেছে। বাংলাদেশ ১.৩৫ বিলিয়ন ডলার বিদেশি সহায়তা পেয়েছে, যা আগের অর্থবছরের একই সময়ে ছিল ১.৯৫ বিলিয়ন ডলার।",
-        "details_en": "According to the provisional monthly report, actual disbursement of foreign aid declined by nearly 31 per cent. Bangladesh received $1.35 billion down from $1.95 billion in the previous fiscal year.",
-        "hook_bn": "বিদেশি সহায়তার প্রতিশ্রুতি বেড়েছে ৪৮ শতাংশ",
-        "kicker_bn": "বিদেশি সহায়তা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "যশোর ও নড়াইলের ডিসি বদলি",
+        "kicker_bn": null,
         "beats_bn": [
-          "প্রতিশ্রুতি বেড়েছে",
-          "বিদেশি সহায়তা",
-          "৪৮ শতাংশ বেশি"
+          "ডিসি বদলি",
+          "যশোর ও নড়াইল",
+          "সরকারের সিদ্ধান্ত"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2026-12-31T17:02:16.526200+00:00"
+      }
+    },
+    {
+      "story_id": "499c37e1-620d-5387-9648-c57407e58464",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#MSF",
+        "#Israel",
+        "#UNICEF",
+        "#Gaza"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261107__D6QM2T9__v1__HighRes__PalestinianIsraelConflictGaza-1794117635.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2026-12-31T15:49:08+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3571,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+          "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+          "snippet": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইসরায়েলের ইউনিসেফ পর্ষদ পদের সমালোচনা এমএসএফ প্রধানের",
+        "title_en": "MSF chief criticises Israel UNICEF board seat",
+        "summary_bn": "ডক্টরস উইদাউট বর্ডারস ফ্রান্সের প্রেসিডেন্ট ইজাবেল দেফৌরনি ইসরায়েলকে জাতিসংঘের শিশু বিষয়ক সংস্থার নির্বাহী বোর্ডে নিয়োগ দেওয়ার সিদ্ধান্তকে অগ্রহণযোগ্য ও অর্থহীন বলে অভিহিত করেছেন।",
+        "summary_en": "Doctors Without Borders France President Isabelle Defourny called Israel's appointment to the United Nations children's agency executive board unacceptable and absurd.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2026-12-31T15:49:08+00:00",
+        "lead_bn": "ডক্টরস উইদাউট বর্ডারস ফ্রান্সের প্রেসিডেন্ট ইজাবেল দেফৌরনি ইসরায়েলকে জাতিসংঘের শিশু বিষয়ক সংস্থার নির্বাহী বোর্ডে নিয়োগ দেওয়ার সিদ্ধান্তকে অগ্রহণযোগ্য ও অর্থহীন বলে অভিহিত করেছেন।",
+        "lead_en": "Doctors Without Borders France President Isabelle Defourny called Israel's appointment to the United Nations children's agency executive board unacceptable and absurd.",
+        "bullets_bn": [
+          "ইসরায়েল থেকে ইউনিসেফের ওয়েস্টার্ন ইউরোপিয়ান অ্যান্ড আদার্স গ্রুপের প্রতিনিধি হিসেবে এক বছরের মেয়াদে কাজ শুরু করতে যাচ্ছে।",
+          "ইজাবেল দেফৌরনি এক বিবৃতিতে বলেন, এই নিয়োগ ইউনিসেফের লক্ষ্যের সরাসরি পরিপন্থী এবং শিশু সুরক্ষার আন্তর্জাতিক প্রতিশ্রুতির বিশ্বাসযোগ্যতাকে ক্ষুণ্ন করে।",
+          "তিনি গাজায় অবরোধ তুলে নেওয়া এবং ফিলিস্তিনি শিশুদের ওপর চালানো হত্যাযজ্ঞের জন্য দায়ী রাষ্ট্রকে শিশু সুরক্ষা নীতি প্রণয়ন পর্ষদে স্বাগত জানানোর সমালোচনা করেন।"
+        ],
+        "bullets_en": [
+          "Israel is set to begin its yearlong term on Friday as a representative of UNICEF's Western European and Others Group.",
+          "Isabelle Defourny said in a statement that the appointment directly contradicts UNICEF's mission and undermines child protection commitments.",
+          "She criticised welcoming the state responsible for Gaza massacres onto a child protection policy body and urged lifting the blockade."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এমএসএফ ফ্রান্সের প্রধান জানান, ফিলিস্তিনি শিশুদের ওপর ইসরায়েলের এই সামরিক অভিযানের ফলে সৃষ্ট ধ্বংসযজ্ঞের মধ্যে বেঁচে থাকা শিশুরা রোগব্যাধি ও জোরপূর্বক বাস্তুচ্যুতির শিকার হচ্ছে এবং চিকিৎসকেরা অঙ্গহানি, দগ্ধ হওয়া ও অন্যান্য গুরুতর জখমের চিকিৎসা অব্যাহত রেখেছেন।",
+        "details_en": "The MSF France head noted that children who survived massacres face illness and forced displacement amid devastation, while MSF teams continue treating children with amputations and severe injuries.",
+        "hook_bn": "'এই নিয়োগ অগ্রহণযোগ্য ও অর্থহীন'",
+        "kicker_bn": "জাতিসংঘ",
+        "beats_bn": [
+          "অগ্রহণযোগ্য নিয়োগ",
+          "ইসরায়েল ও ইউনিসেফ",
+          "এমএসএফ প্রধান"
         ],
         "share_value": false,
         "question_bn": null
@@ -301,90 +453,10 @@
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2026-12-31T16:02:41.533394+00:00"
-      }
-    },
-    {
-      "story_id": "5b738d9d-f9e0-516d-a4d2-0eb194ca1279",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Havana",
-        "#Cuba",
-        "#DonaldTrump",
-        "#US"
-      ],
-      "image_url": "https://static.dw.com/image/80324414_6.jpg",
-      "image_caption": null,
-      "published_at": "2026-12-31T15:46:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5452,
-      "sources": [
-        {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
-          "title": "After US airstrikes, an uneasy calm in Havana",
-          "snippet": "After US airstrikes, an uneasy calm in Havana"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-          "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-          "snippet": "‘I just want it to end’: Cubans reflect on the US strikes in Havana"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "হাভানায় মার্কিন বিমান হামলার পর থমথমে পরিস্থিতি বিরাজ করছে",
-        "title_en": "An uneasy calm follows US airstrikes in Havana",
-        "summary_bn": "কিউবার হাভানার একটি সামরিক ঘাঁটিতে যুক্তরাষ্ট্রের বিমান হামলার পর জীবনযাত্রা স্বাভাবিক হলেও বাসিন্দাদের মধ্যে আতঙ্ক ও উত্তেজনা রয়েছে।",
-        "summary_en": "Life in Cuba's capital is largely back to normal following US airstrikes on a military compound, but tension remains among residents.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2026-12-31T15:46:00+00:00",
-        "lead_bn": "কিউবার হাভানার একটি সামরিক ঘাঁটিতে যুক্তরাষ্ট্রের বিমান হামলার পর জীবনযাত্রা স্বাভাবিক হলেও বাসিন্দাদের মধ্যে আতঙ্ক ও উত্তেজনা রয়েছে।",
-        "lead_en": "Life in Cuba's capital is largely back to normal following US airstrikes on a military compound, but tension remains among residents.",
-        "bullets_bn": [
-          "কাসাব্লাঙ্কা এলাকার বাসিন্দারা জানান, কাছের একটি স্থানে যুক্তরাষ্ট্রের বোমা হামলায় তারা আতঙ্কিত হয়ে পড়েছিলেন।",
-          "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প আক্রমণকে সরাসরি হুমকি হিসেবে বর্ণনা করে কিউবার ড্রোন অস্ত্রাগারকে দায়ী করেছেন।",
-          "ভাইস প্রেসিডেন্ট জেডি ভ্যান্স ট্রাম্পের ঘোষণা করা হামলার সময় জনসমক্ষে আসেননি।"
-        ],
-        "bullets_en": [
-          "Residents in the Casablanca neighbourhood say they were terrified by the US bombing campaign at a nearby site.",
-          "US President Donald Trump justified the attack by citing an offensive Cuban drone arsenal that posed a direct threat.",
-          "Vice President JD Vance has stayed out of public view since the announcement of the strikes."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প, মারিও রুবিও এবং পিট হেগসেথ হাভানায় হামলার পক্ষে অবস্থান নিয়েছেন। হাভানার সামরিক কম্পাউন্ডে মার্কিন বিমান হামলার পর বন্দরের বাজার ও ক্যাফেগুলো খোলা রয়েছে এবং মানুষ কাজে যোগ দিচ্ছে। তবে বাসিন্দারা নতুন করে বোমা হামলা বা আকাশসীমা লঙ্ঘনের আশঙ্কা প্রকাশ করেছেন।",
-        "details_en": "US President Donald Trump, Mario Rubio and Pete Hegseth have defended the attack. Markets and cafes in Havana are open and people are going to work following the airstrikes on the military compound, though residents expressed fear of further bombing.",
-        "hook_bn": "বম পড়বে কি না জানি না",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "বোমা হামলা",
-          "হাভানা",
-          "আতঙ্কিত মানুষ"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2026-12-31T16:02:41.533394+00:00"
+        "checked_at": "2026-12-31T17:02:16.526200+00:00"
       }
     }
   ]
