@@ -1,69 +1,71 @@
 {
-  "updated_at": "2027-01-01T05:00:53.382090",
-  "total_stories": 4,
+  "updated_at": "2027-01-01T06:00:46.115412",
+  "total_stories": 2,
   "stories": [
     {
-      "story_id": "d8dcfdfd-6806-5b88-887f-4c862dfb1d56",
-      "primary_category": "sports_fitness",
+      "story_id": "96deb4b1-e5de-5084-bf18-696b131183be",
+      "primary_category": "climate_environment",
       "interest_categories": [
-        "sports_fitness"
+        "climate_environment",
+        "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Sports",
-        "#BangladeshCricket"
+        "#Climate",
+        "#Environment"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fvsvcd0y3%2FND-JJGABRIEL-GettyImages-2271231275.webp?w=1200&auto=format%2Ccompress",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fxb1bwhse%2FWinter-1.jfif?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2027-01-01T02:57:00+00:00",
+      "published_at": "2027-01-01T05:37:48+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.2171,
+      "rank_score": 2.4425,
       "sources": [
         {
           "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/f6uzwk60v0",
-          "title": "‘কিড মেসি’ গ্যাব্রিয়েল এখন রিয়াল মাদ্রিদের",
-          "snippet": "‘কিড মেসি’ গ্যাব্রিয়েল এখন রিয়াল মাদ্রিদের"
+          "url": "https://www.prothomalo.com/bangladesh/environment/s0360pkei7",
+          "title": "রাজধানীসহ বিভিন্ন স্থানে বেড়েছে শীত",
+          "snippet": "রাজধানীসহ বিভিন্ন স্থানে বেড়েছে শীত"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রিয়াল মাদ্রিদে যোগ দিলেন উইঙ্গার জে জে গ্যাব্রিয়েল",
-        "title_en": "Winger JJ Gabriel has joined Real Madrid",
-        "summary_bn": "ম্যানচেস্টার ইউনাইটেড ছাড়ার ঘোষণা দেওয়ার এক মাস পর 'কিড মেসি' খ্যাত ১৬ বছর বয়সী উইঙ্গার জে জে গ্যাব্রিয়েল তিন বছরের চুক্তিতে রিয়াল মাদ্রিদে যোগ দিয়েছেন।",
-        "summary_en": "One month after announcing his departure from Manchester United, 16-year-old winger JJ Gabriel, known as Kid Messi, has joined Real Madrid on a three-year contract.",
+        "title_bn": "রাজধানীসহ দেশের বিভিন্ন স্থানে শীত বেড়েছে",
+        "title_en": "Winter cold increases in Dhaka and various parts of the country",
+        "summary_bn": "রাজধানীসহ দেশের বিভিন্ন স্থানে তাপমাত্রা কমে শীত বেড়েছে এবং রাজশাহীতে দেশের সর্বনিম্ন তাপমাত্রা ৯ দশমিক ৪ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
+        "summary_en": "Temperature has decreased and winter cold has increased in Dhaka and various parts of the country, with Rajshahi recording the lowest temperature at 9.4 degrees Celsius.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness"
+          "climate_environment",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T02:57:00+00:00",
-        "lead_bn": "ম্যানচেস্টার ইউনাইটেড ছাড়ার ঘোষণা দেওয়ার এক মাস পর 'কিড মেসি' খ্যাত ১৬ বছর বয়সী উইঙ্গার জে জে গ্যাব্রিয়েল তিন বছরের চুক্তিতে রিয়াল মাদ্রিদে যোগ দিয়েছেন।",
-        "lead_en": "One month after announcing his departure from Manchester United, 16-year-old winger JJ Gabriel, known as Kid Messi, has joined Real Madrid on a three-year contract.",
+        "published_at": "2027-01-01T05:37:48+00:00",
+        "lead_bn": "রাজধানীসহ দেশের বিভিন্ন স্থানে তাপমাত্রা কমে শীত বেড়েছে এবং রাজশাহীতে দেশের সর্বনিম্ন তাপমাত্রা ৯ দশমিক ৪ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
+        "lead_en": "Temperature has decreased and winter cold has increased in Dhaka and various parts of the country, with Rajshahi recording the lowest temperature at 9.4 degrees Celsius.",
         "bullets_bn": [
-          "উভয় ক্লাবের চমৎকার প্রাতিষ্ঠানিক সম্পর্কের কাঠামোর মধ্যে সমঝোতার মাধ্যমে এই দলবদল সম্পন্ন হয়।",
-          "রিয়াল মাদ্রিদের বিবৃতিতে জানানো হয়, গ্যাব্রিয়েল ক্লাবটির যুব একাডেমিতে যোগ দেবেন।",
-          "ইনস্টাগ্রাম পোস্টে গ্যাব্রিয়েল উল্লেখ করেন যে রিয়াল মাদ্রিদে সই করা তাঁর জন্য বিশাল সম্মানের বিষয়।"
+          "রাজশাহীতে তাপমাত্রা কমে মৃদু শৈত্যপ্রবাহ বইলেও মাত্র একটি স্টেশনে তাপমাত্রা কমে যাওয়ায় একে শৈত্যপ্রবাহ বলছে না আবহাওয়া অধিদপ্তর।",
+          "রাজধানীতে এক দিনের মধ্যে তাপমাত্রা প্রায় তিন ডিগ্রি সেলসিয়াস কমে ১৬ দশমিক ৫ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
+          "জানুয়ারি মাসে অন্তত তিনটি শৈত্যপ্রবাহ বয়ে যেতে পারে বলে দীর্ঘমেয়াদি আবহাওয়ার পূর্বাভাসে জানিয়েছে আবহাওয়া অধিদপ্তর।"
         ],
         "bullets_en": [
-          "The transfer was completed through an agreement within the framework of excellent institutional relations between both clubs.",
-          "Real Madrid stated that Gabriel will join the club's youth academy.",
-          "Gabriel noted in an Instagram post that signing for Real Madrid is a huge honor for him."
+          "Although a mild cold wave is blowing in Rajshahi due to dropping temperatures, the Met Office is not calling it a cold wave as the temperature dropped at only one station.",
+          "In Dhaka, the temperature dropped by nearly three degrees Celsius in one day to record 16.5 degrees Celsius.",
+          "The Department of Meteorology stated in its long-term weather forecast that at least three cold waves may sweep across the country in January."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "রিয়াল মাদ্রিদে যোগ দিলেন জে জে গ্যাব্রিয়েল",
-        "kicker_bn": null,
+        "details_bn": "আবহাওয়া অধিদপ্তরের দীর্ঘমেয়াদি পূর্বাভাস অনুযায়ী, চলতি জানুয়ারি মাসে তাপমাত্রা স্বাভাবিকের চেয়ে একটু বেশিই থাকতে পারে এবং ঘন কুয়াশার কারণে কোনো কোনো সময় শীতের অনুভূতি বাড়তে পারে। আবহাওয়াবিদ মো. ওমর ফারুক জানান, আগামীকাল দেশের দক্ষিণ-পশ্চিমাঞ্চলে তাপমাত্রা আরও কমতে পারে এবং উত্তরাঞ্চলে বাড়তে পারে।",
+        "details_en": "According to the long-term weather forecast of the Department of Meteorology, temperatures in January may remain slightly higher than normal, and the feeling of cold may increase at times due to dense fog. Meteorologist Md. Omar Faruq stated that tomorrow temperatures might decrease further in the southwestern part of the country and increase in the northern region.",
+        "hook_bn": "রাজশাহীতে সর্বনিম্ন তাপমাত্রা ৯.৪ ডিগ্রি সেলসিয়াস",
+        "kicker_bn": "শীতের পূর্বাভাস",
         "beats_bn": [
-          "যোগ দিলেন",
-          "জে জে গ্যাব্রিয়েল",
-          "রিয়াল মাদ্রিদ"
+          "সর্বনিম্ন তাপমাত্রা",
+          "রাজশাহী",
+          "৯.৪ ডিগ্রি"
         ],
         "share_value": false,
-        "question_bn": "ম্যানচেস্টার ইউনাইটেড ছেড়ে রিয়াল মাদ্রিদে জে জে গ্যাব্রিয়েলের যোগ দেওয়াকে আপনি কীভাবে দেখছেন?"
+        "question_bn": "আপনার এলাকায় কি শীতের প্রকোপ বেশি অনুভূত হচ্ছে?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -71,228 +73,83 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T05:02:07.663639+00:00"
+        "checked_at": "2027-01-01T06:02:43.414465+00:00"
       }
     },
     {
-      "story_id": "a50d01ac-2545-5c81-857d-9495b3849b78",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#ForeignLoan",
-        "#DebtServicing",
-        "#ERD",
-        "#ForeignReserves"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_13f4687fe556b27129575a8db9662bfc.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-01T05:01:19.676585+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8979,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/debt-repayments-outpace-foreign-loan-inflows-in-jul-nov-fy27",
-          "title": "Debt repayments outpace foreign loan inflows in Jul-Nov FY27",
-          "snippet": "Debt repayments outpace foreign loan inflows in Jul-Nov FY27"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বিদেশি ঋণের কিস্তি পরিশোধের পরিমাণ ছাড়াল নতুন ঋণ ছাড়কে।",
-        "title_en": "Foreign loan repayments outpace fresh disbursements in July-November.",
-        "summary_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বিদেশি ঋণের আসল ও সুদ বাবদ পরিশোধের পরিমাণ নতুন ছাড় পাওয়া ঋণের তুলনায় প্রায় ৬৭ কোটি ডলার বেশি হয়েছে।",
-        "summary_en": "Bangladesh repaid around $670 million more in principal and interest on foreign loans than it received in fresh loan disbursements during the first five months of the current fiscal year.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T05:01:19.676585+00:00",
-        "lead_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বিদেশি ঋণের আসল ও সুদ বাবদ পরিশোধের পরিমাণ নতুন ছাড় পাওয়া ঋণের তুলনায় প্রায় ৬৭ কোটি ডলার বেশি হয়েছে।",
-        "lead_en": "Bangladesh repaid around $670 million more in principal and interest on foreign loans than it received in fresh loan disbursements during the first five months of the current fiscal year.",
-        "bullets_bn": [
-          "অর্থনৈতিক সম্পর্ক বিভাগের অর্থনৈতিক তথ্যানুযায়ী, জুলাই থেকে নভেম্বর সময়ে উন্নয়ন সহযোগীরা ১৩৫ কোটি ডলার ছাড় করেছে।",
-          "আলোচ্য সময়ে সরকার বিদেশি ঋণ পরিশোধে প্রায় ২০২ কোটি ডলার ব্যয় করেছে, যার মধ্যে ১৩০ কোটি ডলার আসল ও ৭১ কোটি ১৭ লাখ ডলার সুদ।",
-          "ঋণ পরিশোধ ও ছাড়ের অনুপাত প্রায় ১৫০ শতাংশে দাঁড়িয়েছে, যার ফলে বৈদেশিক মুদ্রার রিজার্ভের ওপর অতিরিক্ত চাপ তৈরি হয়েছে।"
-        ],
-        "bullets_en": [
-          "External development partners disbursed $1.35 billion in loans between July and November, according to Economic Relations Division data.",
-          "The government spent around $2.02 billion on foreign debt servicing, including $1.30 billion in principal and $711.73 million in interest.",
-          "The debt repayment-to-disbursement ratio stood at around 150 per cent, putting additional pressure on foreign exchange reserves."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "অর্থনৈতিক সম্পর্ক বিভাগের প্রকাশিত প্রোভিশনাল তথ্যে দেখা গেছে, আগের অর্থবছরের একই সময়ের তুলনায় চলতি অর্থবছরের প্রথম পাঁচ মাসে প্রকৃত বিদেশি ঋণ ছাড় ৩২ শতাংশের বেশি কমে ১৩৫ কোটি ডলারে নেমেছে। একই সময়ে বৈদেশিক ঋণ পরিশোধের খরচ মূলত আসল ও সুদ পরিশোধ বাড়ার কারণে অব্যাহতভাবে বৃদ্ধি পেয়েছে, যেখানে আগের অর্থবছরের একই সময়ে মোট পরিশোধের পরিমাণ ছিল ১৮৯ কোটি ডলার।",
-        "details_en": "Actual foreign loan disbursements fell by more than 32 per cent to $1.35 billion during the July-November period from $1.99 billion in the corresponding period of the previous fiscal year, while total debt servicing expenditure rose from $1.89 billion, according to provisional Economic Relations Division data.",
-        "hook_bn": "বিদেশি ঋণ পরিশোধ ছাড়াল নতুন ঋণ",
-        "kicker_bn": "ঋণ পরিশোধ",
-        "beats_bn": [
-          "ঋণ পরিশোধ বেশি",
-          "বিদেশি ঋণ",
-          "৬৭ কোটি ডলার"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T05:02:07.663639+00:00"
-      }
-    },
-    {
-      "story_id": "4ec23407-792d-5e8b-b02b-298d8405e2d8",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#BangladeshBank",
-        "#Taka",
-        "#REER"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_e02cebaf3cd6dc6e9b1c8bf1ee46e88b.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-01T05:01:19.676585+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5985,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/overvaluation-of-taka-eases",
-          "title": "Overvaluation of Taka eases",
-          "snippet": "Overvaluation of Taka eases"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নভেম্বরে টাকার অতিমূল্যায়ন কিছুটা কমেছে",
-        "title_en": "Overvaluation of Taka eases slightly in November",
-        "summary_bn": "বাংলাদেশ ব্যাংকের সর্বশেষ তথ্য অনুযায়ী, নভেম্বরে দেশের প্রকৃত কার্যকর বিনিময় হার ১ দশমিক ১২ শতাংশ কমে যাওয়ায় টাকার অতিমূল্যায়ন কিছুটা হ্রাস পেয়েছে।",
-        "summary_en": "The overvaluation of the taka eased slightly in November with the real effective exchange rate declining by 1.12 per cent, according to Bangladesh Bank.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T05:01:19.676585+00:00",
-        "lead_bn": "বাংলাদেশ ব্যাংকের সর্বশেষ তথ্য অনুযায়ী, নভেম্বরে দেশের প্রকৃত কার্যকর বিনিময় হার ১ দশমিক ১২ শতাংশ কমে যাওয়ায় টাকার অতিমূল্যায়ন কিছুটা হ্রাস পেয়েছে।",
-        "lead_en": "The overvaluation of the taka eased slightly in November with the real effective exchange rate declining by 1.12 per cent, according to Bangladesh Bank.",
-        "bullets_bn": [
-          "নভেম্বরে প্রকৃত কার্যকর বিনিময় হার বা রিউয়ার কমে ১০৬ দশমিক ৯৪ পয়েন্টে দাঁড়িয়েছে, যা অক্টোবরে ছিল ১০৮ দশমিক ১৫।",
-          "প্রধান বাণিজ্য অংশীদারদের মুদ্রার বিপরীতে টাকা প্রায় ৭ শতাংশ অতিমূল্যায়িত রয়েছে বলে সর্বশেষ তথ্যে দেখা গেছে।",
-          "টাকার বিনিময় হারের এই গতিশীলতা বৈদেশিক মূল্য প্রতিযোগিতায় কিছুটা উন্নতির ইঙ্গিত দেয়।"
-        ],
-        "bullets_en": [
-          "The real effective exchange rate stood at 106.94 in November, down from 108.15 in October, according to the central bank.",
-          "The latest reading suggests that the taka remained overvalued by nearly 7.0 per cent against major trading partners.",
-          "The movement indicates a modest improvement in the country's external price competitiveness, although the local currency remains significantly overvalued."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "প্রকৃত কার্যকর বিনিময় হার হলো একটি আন্তর্জাতিকভাবে স্বীকৃত নির্দেশক, যা প্রধান বাণিজ্য অংশীদারদের মুদ্রার বিপরীতে দেশের মুদ্রার আপেক্ষিক মান মূল্যায়নে ব্যবহৃত হয়। এটি অংশীদার মুদ্রার বাণিজ্য-ভারযুক্ত আন্দোলন এবং মুদ্রাস্ফীতির পার্থক্যের জন্য নামমাত্র বিনিময় হার সমন্বয় করে। উচ্চ প্রকৃত কার্যকর বিনিময় হার দেশীয় উৎপাদিত পণ্য বিদেশি ক্রেতাদের কাছে অপেক্ষাকৃত ব্যয়বহুল করে তোলে, যা রপ্তানি প্রতিযোগিতাকে ক্ষুণ্ণ করতে পারে।",
-        "details_en": "The REER is an internationally recognised indicator used to assess the relative value of a country's currency against those of its major trading partners. It adjusts the nominal exchange rate for differences in inflation and trade-weighted movements in partner currencies. A persistently elevated REER makes domestically produced goods relatively more expensive for overseas buyers, potentially undermining export competitiveness.",
-        "hook_bn": "নভেম্বরে কমেছে টাকার অতিমূল্যায়ন",
-        "kicker_bn": null,
-        "beats_bn": [
-          "অতিমূল্যায়ন কমল",
-          "নভেম্বর মাস",
-          "বাংলাদেশ ব্যাংক"
-        ],
-        "share_value": false,
-        "question_bn": "টাকার অতিমূল্যায়ন কমার এই প্রবণতা দেশের সামগ্রিক আমদানির ওপর কী প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T05:02:07.663639+00:00"
-      }
-    },
-    {
-      "story_id": "8150ef5b-0ce1-52db-b5ce-74e1ba64ddb5",
+      "story_id": "c2d0b0dd-088a-58ef-976e-a36164863293",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy"
+        "world_diplomacy",
+        "society_education"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#LaiChingTe",
+        "#DonaldTrump",
+        "#Taiwan",
+        "#China"
       ],
-      "image_url": "https://images.unsplash.com/photo-1642864835712-a9e172ceeafe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YXR0YWNrJTIwb2lsJTIwdGFua2VyJTIwc3RyYWl0JTIwZGlwbG9tYWN5fGVufDF8MHx8fDE3OTg3Nzk3Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://th-i.thgim.com/public/incoming/fenv0o/article71879165.ece/alternates/LANDSCAPE_1200/2027-01-01T012843Z_1213507520_RC2CJPAOUI63_RTRMADP_3_NEW-YEAR-TAIWAN.JPG",
       "image_caption": null,
-      "published_at": "2027-01-01T04:16:21+00:00",
+      "published_at": "2027-01-01T05:30:11+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.446,
+      "rank_score": 3.4915,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1196185",
-          "title": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা, নিখোঁজ ২ ভারতীয় নাবিক",
-          "snippet": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা, নিখোঁজ ২ ভারতীয় নাবিক"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece",
+          "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
+          "snippet": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark"
         }
       ],
       "daily_buzz": {
-        "title_bn": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা, নিখোঁজ দুই ভারতীয় নাবিক",
-        "title_en": "Attack on oil tanker in Strait of Hormuz, two Indian sailors missing",
-        "summary_bn": "হরমুজ প্রণালিতে একটি তেলবাহী জাহাজে হামলার ঘটনায় দুই ভারতীয় নাবিকসহ তিনজন নিখোঁজ হয়েছেন।",
-        "summary_en": "Three people, including two Indian sailors, are missing following an attack on an oil tanker in the Strait of Hormuz.",
+        "title_bn": "তাইওয়ান ও চীনকে এক করে দেখা যাবে না: তাইওয়ানের প্রেসিডেন্ট",
+        "title_en": "Taiwan-made and China-made must not be confused: Taiwan President",
+        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মন্তব্যের প্রতিক্রিয়ায় তাইওয়ানের প্রেসিডেন্ট লাই চিং-তে বলেছেন, তাইওয়ান ও চীনের উৎপাদিত পণ্য সম্পূর্ণ আলাদা।",
+        "summary_en": "Taiwan President Lai Ching-te rejected U.S. President Donald Trump’s characterisation of Taiwan and its semiconductor industry, saying it was basically not factual.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "world_diplomacy",
+          "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T04:16:21+00:00",
-        "lead_bn": "হরমুজ প্রণালিতে একটি তেলবাহী জাহাজে হামলার ঘটনায় দুই ভারতীয় নাবিকসহ তিনজন নিখোঁজ হয়েছেন।",
-        "lead_en": "Three people, including two Indian sailors, are missing following an attack on an oil tanker in the Strait of Hormuz.",
+        "published_at": "2027-01-01T05:30:11+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মন্তব্যের প্রতিক্রিয়ায় তাইওয়ানের প্রেসিডেন্ট লাই চিং-তে বলেছেন, তাইওয়ান ও চীনের উৎপাদিত পণ্য সম্পূর্ণ আলাদা।",
+        "lead_en": "Taiwan President Lai Ching-te rejected U.S. President Donald Trump’s characterisation of Taiwan and its semiconductor industry, saying it was basically not factual.",
         "bullets_bn": [
-          "এ ঘটনায় দুই ভারতীয় নাবিকসহ তিনজন নিখোঁজ হয়েছেন।",
-          "আক্রান্ত জাহাজটিতে মোট ১৩ জন ভারতীয় নাবিক ছিলেন।",
-          "ঘটনাটি হরমুজ প্রণালিতে তেলবাহী জাহাজে ঘটিত হয়েছে।"
+          "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প তাইওয়ানকে চীনের অংশ হিসেবে উল্লেখ করেছিলেন।",
+          "তাইওয়ানের প্রেসিডেন্ট লাই চিং-তে বলেন, তাইওয়ান ও চীন সম্পূর্ণ আলাদা।",
+          "তাইওয়ানের প্রেসিডেন্ট জানান, তাইওয়ানের সেমিকন্ডাক্টর শিল্প ৪০ বছরের যৌথ প্রচেষ্টার ফল।"
         ],
         "bullets_en": [
-          "Three people including two Indian sailors went missing in the incident.",
-          "There were a total of 13 Indian sailors on the attacked ship.",
-          "The incident occurred on an oil tanker in the Strait of Hormuz."
+          "U.S. President Donald Trump earlier referred to Taiwan as part of China in a social media post.",
+          "Taiwan President Lai Ching-te stated that Taiwan and China are completely different.",
+          "Mr. Lai said Taiwan's semiconductor industry resulted from joint effort over forty years."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা",
-        "kicker_bn": "হামলা",
+        "hook_bn": "'তাইওয়ান ও চীন সম্পূর্ণ আলাদা'",
+        "kicker_bn": "বক্তব্য",
         "beats_bn": [
-          "তেলবাহী জাহাজে হামলা",
-          "হরমুজ প্রণালি",
-          "নিখোঁজ ২ ভারতীয়"
+          "তাইওয়ান ও চীন",
+          "সম্পূর্ণ আলাদা",
+          "প্রেসিডেন্ট লাই"
         ],
         "share_value": false,
-        "question_bn": null
+        "question_bn": "তাইওয়ান ও চীনের প্রযুক্তিগত পণ্যের ভিন্নতা নিয়ে আপনার মতামত কী?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T05:02:07.663639+00:00"
+        "checked_at": "2027-01-01T06:02:43.414465+00:00"
       }
     }
   ]
