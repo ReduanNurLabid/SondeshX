@@ -1,333 +1,187 @@
 {
-  "updated_at": "2027-01-01T03:00:58.861046",
-  "total_stories": 5,
+  "updated_at": "2027-01-01T04:00:48.804904",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "d6f4fb93-f97b-5ed4-9af2-e781dcc71289",
-      "primary_category": "pop_culture",
+      "story_id": "399c5f1c-e3a8-58dc-b2d2-2d90502c3dfb",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "pop_culture",
-        "governance_law"
+        "tech_innovation"
       ],
       "region": "national",
       "tags": [
-        "#Entertainment",
-        "#Culture"
+        "#Anthropic",
+        "#Claude",
+        "#UmberFinch"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F22pbdv5v%2Fcb7c7968-6c5c-4df5-af13-69635e24bdf0.jpg?w=1200&auto=format%2Ccompress",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg",
       "image_caption": null,
-      "published_at": "2027-01-01T02:00:00+00:00",
+      "published_at": "2026-12-31T17:32:23+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.3558,
+      "rank_score": 1.3643,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/entertainment/dhallywood/kyo56pwp4q",
-          "title": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
-          "snippet": "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+          "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
+          "snippet": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঢালিউডে নতুন সিনেমা নিয়ে আসছেন শাকিব, নিশো ও সিয়াম",
-        "title_en": "Shakib, Nisho and Siyam to bring new movies to Dhallywood",
-        "summary_bn": "জনপ্রিয় তারকারা নতুন সিনেমা নিয়ে বড় পর্দায় ফিরছেন এবং ঈদুল ফিতর ও ঈদুল আজহাকে ঘিরে প্রস্তুতি নিচ্ছেন নির্মাতারা।",
-        "summary_en": "Popular stars are returning to the big screen with new movies, and filmmakers are preparing around Eid-ul-Fitr and Eid-ul-Adha.",
+        "title_bn": "ক্লোড ব্যবহারকারীরা অ্যানথ্রপিকের বিরুদ্ধে মামলা করেছেন",
+        "title_en": "Claude users file lawsuit against Anthropic",
+        "summary_bn": "টেক্সাস ও মিশিগানের দুই ব্যবহারকারী গোপন স্ক্যানিং সফটওয়্যার ব্যবহারের অভিযোগে অ্যানথ্রপিকের বিরুদ্ধে একটি শ্রেণিগত মামলা দায়ের করেছেন।",
+        "summary_en": "Two users from Texas and Michigan filed a class action lawsuit against Anthropic over hidden scanning software.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "pop_culture",
-          "governance_law"
+          "tech_innovation"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T02:00:00+00:00",
-        "lead_bn": "জনপ্রিয় তারকারা নতুন সিনেমা নিয়ে বড় পর্দায় ফিরছেন এবং ঈদুল ফিতর ও ঈদুল আজহাকে ঘিরে প্রস্তুতি নিচ্ছেন নির্মাতারা।",
-        "lead_en": "Popular stars are returning to the big screen with new movies, and filmmakers are preparing around Eid-ul-Fitr and Eid-ul-Adha.",
+        "published_at": "2026-12-31T17:32:23+00:00",
+        "lead_bn": "টেক্সাস ও মিশিগানের দুই ব্যবহারকারী গোপন স্ক্যানিং সফটওয়্যার ব্যবহারের অভিযোগে অ্যানথ্রপিকের বিরুদ্ধে একটি শ্রেণিগত মামলা দায়ের করেছেন।",
+        "lead_en": "Two users from Texas and Michigan filed a class action lawsuit against Anthropic over hidden scanning software.",
         "bullets_bn": [
-          "শাকিব খান অভিনীত ও মেহদী হাসান পরিচালিত রাজ্য সিনেমাটি নানা জটিলতায় শুটিং শেষ না হওয়ায় ঈদে মুক্তি পাচ্ছে না।",
-          "রায়হান রাফীর পরিচালনায় প্রেমিক সিনেমায় অভিনয় করছেন আরিফিন শুভ, শরীফুল রাজ, সাবিলা নূর ও আফসান আরা বিন্দু।",
-          "ভিকির পরিচালনায় খলনায়ক সিনেমায় আফরান নিশোর সঙ্গে আরও অভিনয় করছেন তমা মির্জা, চঞ্চল চৌধুরী ও শহীদুজ্জামান সেলিম।"
+          "আম্বার ফিঞ্চ নামের সফটওয়্যারটি হার্ডওয়্যার শনাক্তকারী, নেটওয়ার্কের বিবরণ এবং সেশনের কার্যক্রম রেকর্ড করতে পারত।",
+          "অ্যানথ্রপিক জানিয়েছে, এটি দশ শতাংশের কম অ্যাকাউন্টে চালানো জালিয়াতি রোধের একটি পরীক্ষা ছিল।",
+          "ক্যালিফোর্নিয়ার উত্তর জেলা আদালতে দাখিল করা অভিযোগে এগারোটি কারণের কথা উল্লেখ করা হয়েছে।"
         ],
         "bullets_en": [
-          "The movie Rajjo starring Shakib Khan and directed by Mehedi Hasan will not release on Eid as shooting could not be finished due to various complications.",
-          "Arefin Shuvo, Shariful Razz, Sabila Nur and Afsan Ara Bindu are acting in the movie PremiK directed by Raihan Rafi.",
-          "Toma Mirza, Chanchal Chowdhury and Shahiduzzaman Selim are also starring alongside Afran Nisho in the movie Kholnayak directed by Vicky."
+          "The software named Umber Finch could log hardware identifiers, network details, and session activity.",
+          "Anthropic stated this was a fraud prevention test run across fewer than ten percent of accounts.",
+          "The complaint filed in the Northern District of California pleads eleven causes of action."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঢালিউডে ২০২৭ সাল হতে পারে বড় তারকাদের প্রত্যাবর্তন ও নতুন গল্পের পরীক্ষার বছর। ঈদের বাইরেও কিছু বড় সিনেমা মুক্তির পরিকল্পনা করছেন নির্মাতারা। বিভিন্ন সিনেমায় অ্যাকশন, মনস্তাত্ত্বিক থ্রিলার, রোমান্টিক এবং সায়েন্স ফিকশন ঘরানার আয়োজন রয়েছে।",
-        "details_en": "The year 2027 in Dhallywood could be a year of the return of major stars and experimentation with new stories. Filmmakers are also planning to release some big movies outside of Eid. Various movies feature action, psychological thriller, romantic and science fiction genres.",
-        "hook_bn": "বড় পর্দায় ফিরছেন শাকিব নিশো ও সিয়াম",
-        "kicker_bn": "নতুন সিনেমা",
+        "details_bn": "আম্বার ফিঞ্চ গত পনেরো ডিসেম্বর একটি ডেস্কটপ আপডেটের মাধ্যমে চালু করা হয়েছিল এবং এটি ব্যবহারকারীর সম্মতি ছাড়াই সক্রিয় হতো। লিটলোডারসিসির প্রধান ডেভেলপারের মাধ্যমে এক্সে প্রকাশের পর ব্যবহারকারীরা বিষয়টি জানতে পারেন। পরবর্তীতে অ্যানথ্রপিক সফটওয়্যারটি অপসারণের ঘোষণা দেয় এবং সংগৃহীত তথ্য মুছে ফেলার প্রতিশ্রুতি দেয়।",
+        "details_en": "Umber Finch was introduced in a desktop update on December fifteen and operated without user consent. Users only became aware after it was reported on X by the principal developer of LiteLoaderCC. Anthropic later announced the removal of Umber Finch and promised to delete collected information.",
+        "hook_bn": "গোপন সফটওয়্যার ব্যবহারের অভিযোগে অ্যানথ্রপিকের বিরুদ্ধে মামলা",
+        "kicker_bn": "আইনি পদক্ষেপ",
         "beats_bn": [
-          "ফিরছেন তারকারা",
-          "বড় পর্দা",
-          "নতুন সিনেমা"
+          "গোপন সফটওয়্যার",
+          "অ্যানথ্রপিক মামলা",
+          "ব্যবহারকারী ক্ষোভ"
         ],
         "share_value": false,
-        "question_bn": "আসন্ন ঈদে কোন সিনেমাটি দেখার জন্য আপনি সবচেয়ে বেশি অপেক্ষা করছেন?"
+        "question_bn": "প্রযুক্তি প্রতিষ্ঠানগুলোর গোপন ডেটা সংগ্রহ রোধে ব্যবহারকারীদের আরও কী ধরনের আইনি সুরক্ষা থাকা উচিত বলে আপনি মনে করেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T03:02:17.649022+00:00"
+        "checked_at": "2027-01-01T04:01:55.910915+00:00"
       }
     },
     {
-      "story_id": "7da040f5-bd1f-59a6-9511-09098ddb58b5",
-      "primary_category": "economy_business",
+      "story_id": "75a42e11-5f93-5604-819f-75916b7b79c6",
+      "primary_category": "tech_innovation",
       "interest_categories": [
+        "tech_innovation",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Economy",
-        "#Finance"
+        "#OpenAI",
+        "#Anthropic",
+        "#RiemannHypothesis"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-30%2Fhnzo4465%2FWhatsApp-Image-2026-12-30-at-6.59.24-PM.jpeg?w=1200&auto=format%2Ccompress",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
       "image_caption": null,
-      "published_at": "2027-01-01T02:00:00+00:00",
+      "published_at": "2026-12-31T19:27:58+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 8.0,
-      "rank_score": 6.031,
+      "importance_score": 7.0,
+      "rank_score": 2.9887,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/economics/w0pdwdonq5",
-          "title": "রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা",
-          "snippet": "রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "title": "AI is coming up with math that even experts find strange",
+          "snippet": "AI is coming up with math that even experts find strange"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রপ্তানি ও প্রবাসী আয় বাড়লেও অর্থনীতির ভেতরে পুরোনো দুর্বলতা রয়ে গেছে।",
-        "title_en": "Old weaknesses remain inside the economy despite growth in exports and remittances.",
-        "summary_bn": "দেশের অর্থনীতিতে বৈদেশিক মুদ্রার রিজার্ভ বাড়লেও রাজস্ব আদায় ঘাটতি ও খেলাপি ঋণের সংকট রয়েছে।",
-        "summary_en": "Although foreign exchange reserves are increasing, the national economy faces revenue deficits and default loan crises.",
+        "title_bn": "কৃত্রিম বুদ্ধিমত্তার তৈরি করা গণিত দেখে বিস্মিত বিশেষজ্ঞরা",
+        "title_en": "AI is coming up with math that even experts find strange",
+        "summary_bn": "ওপেনএআইয়ের কৃত্রিম বুদ্ধিমত্তা এজেন্টরা গণিত ও কম্পিউটার বিজ্ঞানে নতুন সাফল্যের সন্ধানে কাজ শুরু করেছে।",
+        "summary_en": "OpenAI turned its AI agents loose to go hunting for breakthroughs in math and computer science.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "tech_innovation",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T02:00:00+00:00",
-        "lead_bn": "দেশের অর্থনীতিতে বৈদেশিক মুদ্রার রিজার্ভ বাড়লেও রাজস্ব আদায় ঘাটতি ও খেলাপি ঋণের সংকট রয়েছে।",
-        "lead_en": "Although foreign exchange reserves are increasing, the national economy faces revenue deficits and default loan crises.",
+        "published_at": "2026-12-31T19:27:58+00:00",
+        "lead_bn": "ওপেনএআইয়ের কৃত্রিম বুদ্ধিমত্তা এজেন্টরা গণিত ও কম্পিউটার বিজ্ঞানে নতুন সাফল্যের সন্ধানে কাজ শুরু করেছে।",
+        "lead_en": "OpenAI turned its AI agents loose to go hunting for breakthroughs in math and computer science.",
         "bullets_bn": [
-          "বাংলাদেশ ব্যাংকের তথ্য অনুযায়ী গত ৩০ ডিসেম্বর মোট রিজার্ভ ছিল ৩৩ দশমিক ৩১ বিলিয়ন ডলার।",
-          "বেসরকারি গবেষণা প্রতিষ্ঠান সানেমের নির্বাহী পরিচালক সেলিম রায়হান জানান যে বিনিয়োগ ও রাজস্ব আদায় পরিস্থিতি সন্তোষজনক নয়।",
-          "ইরান যুদ্ধের কারণে জ্বালানিসহ বিভিন্ন পণ্য আমদানির জন্য বছরজুড়েই ডলারের চাহিদা রয়েছে।"
+          "টেন্সর জ্যামিতি ব্যবহার করে এআই রিমানের অনুমান সমাধান করেছে।",
+          "অক্সফোর্ডের সংখ্যা তাত্ত্বিক জেমস মেনার্ড বলেছেন নতুন গণিতটি তাঁর কাছে সম্পূর্ণ অদ্ভুত ঠেকছে।",
+          "মানুষ এখনো বড় প্রশ্নগুলো তৈরি করছে এবং পদার্থবিদ্যা ও জীববিদ্যা কৃত্রিম বুদ্ধিমত্তার জন্য আরও কঠিন হবে।"
         ],
         "bullets_en": [
-          "According to Bangladesh Bank data, total reserves stood at 33.31 billion dollars on December 30.",
-          "Selim Raihan, executive director of private research organization Sanem, stated that investment and revenue collection situations are not satisfactory.",
-          "Due to the Iran war, the demand for dollars persisted throughout the year for importing fuel and various goods."
+          "Using tensor geometry, the AI agents cracked the Riemann hypothesis.",
+          "Oxford number theorist James Maynard says the math looks totally strange to him.",
+          "Humans still came up with the big questions, and physics and biology will be tougher for AI."
         ],
-        "impact_bn": "মূল্যস্ফীতি এখনো আট শতাংশের আশপাশে থাকায় চাল, তেল, ডিম, মাছ-মাংসসহ নিত্যপণ্যের দামে সাধারণ মানুষ স্বস্তিতে নেই।",
-        "impact_en": "As inflation remains around eight percent, ordinary people are not comfortable with the prices of daily necessities including rice, oil, eggs, fish, and meat.",
-        "details_bn": "বৈদেশিক মুদ্রার রিজার্ভ নিয়ে আপাতত স্বস্তি থাকলেও রাজস্ব আদায়ে বড় ঘাটতি, ব্যাংক খাতে খেলাপি ঋণের পাহাড়, বেসরকারি বিনিয়োগে স্থবিরতা এবং উন্নয়ন প্রকল্প বাস্তবায়নে ধীরগতি রয়েছে। মূল্যস্ফীতি এখনো আট শতাংশের আশপাশে রয়েছে এবং শীত মৌসুমেও শাকসবজির দাম কমছে না। বেসরকারি খাতে ঋণের প্রবৃদ্ধি ৩৩ বছরের মধ্যে সর্বনিম্ন পর্যায়ে নেমেছে এবং ব্যাংক খাতের মোট ঋণের প্রায় এক-তৃতীয়াংশ এখন খেলাপি।",
-        "details_en": "Although there is temporary relief regarding foreign exchange reserves, there are large deficits in revenue collection, a mountain of defaulted loans in the banking sector, stagnation in private investment, and slow implementation of development projects. Inflation still hovers around eight percent, and vegetable prices are not dropping even in the winter season. Private sector credit growth has dropped to a 33-year low, and nearly one-third of total loans in the banking sector are now classified as default.",
-        "hook_bn": "নতুন সরকার সংকটকালীন অর্থনীতি উত্তরাধিকার হিসেবে পেয়েছে",
-        "kicker_bn": "অর্থনীতি",
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ওপেনএআইয়ের এজেন্টরা কম্পিউটার চিপের ভেতরের লজিক সার্কিট নিয়ে কাজ করার পর এই পদ্ধতি তৈরি করে এবং পরে অ্যালজেব্রা সমস্যা ও রিমানের অনুমানের ক্ষেত্রে একই কৌশল প্রয়োগ করে। এর তিন সপ্তাহ আগে অ্যানথ্রোপিকের একজন গবেষক ক্লাউড সফটওয়্যার ব্যবহার করে একটি প্রমাণের ঘোষণা দেন। অন্যদিকে স্ট্যানফোর্ডের গবেষক আলেসান্দ্রো মাসুলোর একটি প্রমাণ এআই-মুক্ত বলে বর্ণনা করা হয়েছে। গুগলের এআই গবেষণা টুল জেমিনি নোটবুকের লেখক স্টিভেন জনসন জানান, বেশিরভাগ ধারণাই পুরনোর সংমিশ্রণ এবং দরকারী হলে সেগুলোকে নতুন ধারণা হিসেবে দেখতে হবে।",
+        "details_en": "The method grew out of the AI's work on logic circuits inside computer chips before being applied to an algebra problem and the Riemann hypothesis. An Anthropic researcher previously announced a proof using Claude software, while Stanford researcher Alessandro Masullo released an AI-free proof. Google AI research tool writer Steven Johnson notes that most ideas are remixes of older ones.",
+        "hook_bn": "গণিতের নতুন তত্ত্ব তৈরি করছে কৃত্রিম বুদ্ধিমত্তা",
+        "kicker_bn": null,
         "beats_bn": [
-          "সংকটকালীন অর্থনীতি",
-          "নতুন সরকার",
-          "উত্তরাধিকার"
+          "গণিতের নতুন তত্ত্ব",
+          "কৃত্রিম বুদ্ধিমত্তা",
+          "বিশেষজ্ঞরা বিস্মিত"
         ],
         "share_value": false,
-        "question_bn": "চলতি বছরে আপনার দৈনন্দিন খরচে নিত্যপণ্যের দাম কেমন প্রভাব ফেলেছে বলে আপনার মনে হয়?"
+        "question_bn": null
       },
-      "desk_importance": 8.0,
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T03:02:17.649022+00:00"
+        "checked_at": "2027-01-01T04:01:55.910915+00:00"
       }
     },
     {
-      "story_id": "0b2f37bb-1c3a-5548-b3bc-484ddddf8bcb",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Dhaka",
-        "#Delhi"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/181d/live/f45822c0-0586-11f2-8482-2dd20daf0072.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-01T02:55:59+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.2018,
-      "sources": [
-        {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cm5yy4nx2lngo?at_medium=RSS&at_campaign=rss",
-          "title": "পত্রিকা: 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'",
-          "snippet": "পত্রিকা: 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা",
-        "title_en": "Dhaka diversifies foreign ties amid persistent tensions with Delhi",
-        "summary_bn": "বিশ্বরাজনীতির অস্থিরতা আর ভারতের সঙ্গে সম্পর্কের টানাপোড়েন ২০২৬ সালে বাংলাদেশের পররাষ্ট্রনীতিকে নতুন দিকে নিয়ে যাচ্ছে।",
-        "summary_en": "Global political instability and tensions with India are steering Bangladesh foreign policy in a new direction in 2026.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T02:55:59+00:00",
-        "lead_bn": "বিশ্বরাজনীতির অস্থিরতা আর ভারতের সঙ্গে সম্পর্কের টানাপোড়েন ২০২৬ সালে বাংলাদেশের পররাষ্ট্রনীতিকে নতুন দিকে নিয়ে যাচ্ছে।",
-        "lead_en": "Global political instability and tensions with India are steering Bangladesh foreign policy in a new direction in 2026.",
-        "bullets_bn": [
-          "অর্থনীতি ও নিরাপত্তা ঠিক রাখতে একাধিক দেশের সঙ্গে সম্পর্ক বাড়াচ্ছে বাংলাদেশ।",
-          "প্রধানমন্ত্রী তারেক রহমানের সরকার চীন, জাপান ও তুরস্কের সঙ্গে সম্পর্ক ঘনিষ্ঠ করছে।",
-          "যুক্তরাষ্ট্রের সঙ্গে অর্থনৈতিক সম্পর্ক এবং দক্ষিণ এশিয়ার দেশগুলোর সঙ্গে যোগাযোগ বাড়ানো হচ্ছে।"
-        ],
-        "bullets_en": [
-          "Bangladesh is expanding ties with multiple countries to maintain economy and security.",
-          "Prime Minister Tarique Rahman government is closer ties with China, Japan and Turkey.",
-          "Economic ties with the US and communication with South Asian countries are increasing."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বিশ্বরাজনীতির অস্থিরতা ও ভারতের সঙ্গে সম্পর্কের টানাপোড়েনের প্রেক্ষাপটে বাংলাদেশ কোনো একটি বড় শক্তির পক্ষে পুরোপুরি না গিয়ে সব দেশের সঙ্গেই কাজের সম্পর্ক রাখতে চাইছে। তবে এই ভারসাম্য বজায় রাখা সহজ নয় এবং দিল্লির সঙ্গে টানাপোড়েন আঞ্চলিক রাজনীতিতে প্রভাব ফেলছে। অন্যদিকে, গোপালগঞ্জ, নড়াইল, খুলনা ও মাদারীপুরের বিভিন্ন এলাকায় যানবাহন ও মানুষের চলাচল বেড়েছে এবং গুরুত্বপূর্ণ সড়ক ও মোড়ে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্যরা টহল দিচ্ছেন।",
-        "details_en": "Amid global instability and tensions with India, Bangladesh seeks working relations with all countries rather than aligning fully with a major power. However, maintaining this balance is not easy, and tensions with Delhi affect regional politics. Meanwhile, vehicle and pedestrian movement increased in areas of Gopalganj, Narail, Khulna and Madaripur, with law enforcement personnel patrolling important roads and intersections.",
-        "hook_bn": "গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল স্বাভাবিক",
-        "kicker_bn": "স্বস্তি",
-        "beats_bn": [
-          "যান চলাচল স্বাভাবিক",
-          "গোপালগঞ্জ হয়ে",
-          "১১ জেলার"
-        ],
-        "share_value": true,
-        "question_bn": "আপনার এলাকায় যাতায়াত ব্যবস্থার বর্তমান পরিস্থিতি কেমন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T03:02:17.649022+00:00"
-      }
-    },
-    {
-      "story_id": "b112f873-585d-5d6d-8c76-48d9c6083759",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-02-01%2Fk2fgwruv%2Fd521d2b8-562d-4cf5-9850-ce92ed594c2a.jfif?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-01T03:00:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8999,
-      "sources": [
-        {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/politics/50thxatrkq",
-          "title": "জুলাই সনদ ও গণভোট বাস্তবায়নে সরকারকে চাপে রাখতেই ঢাকায় সমাবেশ করছে জামায়াত",
-          "snippet": "জুলাই সনদ ও গণভোট বাস্তবায়নে সরকারকে চাপে রাখতেই ঢাকায় সমাবেশ করছে জামায়াত"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1196170",
-          "title": "জামায়াতের সমাবেশে গাইবান্ধা থেকে যাচ্ছে ৬০ বাস",
-          "snippet": "জামায়াতের সমাবেশে গাইবান্ধা থেকে যাচ্ছে ৬০ বাস"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "জুলাই সনদ ও গণভোট বাস্তবায়নের দাবিতে ঢাকায় জামায়াতের সমাবেশ",
-        "title_en": "Jamaat holds rally in Dhaka demanding July charter and referendum implementation",
-        "summary_bn": "জুলাই জাতীয় সনদ ও গণভোটের রায় বাস্তবায়নে সরকারের ওপর চাপ ধরে রাখতে রাজধানীতে জাতীয় সমাবেশের আয়োজন করছে বাংলাদেশ জামায়াতে ইসলামী।",
-        "summary_en": "Bangladesh Jamaat-e-Islami is organizing a national rally in the capital to maintain pressure on the government to implement the July national charter and referendum.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T03:00:00+00:00",
-        "lead_bn": "জুলাই জাতীয় সনদ ও গণভোটের রায় বাস্তবায়নে সরকারের ওপর চাপ ধরে রাখতে রাজধানীতে জাতীয় সমাবেশের আয়োজন করছে বাংলাদেশ জামায়াতে ইসলামী।",
-        "lead_en": "Bangladesh Jamaat-e-Islami is organizing a national rally in the capital to maintain pressure on the government to implement the July national charter and referendum.",
-        "bullets_bn": [
-          "জামায়াতের কেন্দ্রীয় নির্বাহী পরিষদের সভা শেষে জানানো হয়, সমাবেশে জুলাই সনদ ও গণভোট বাস্তবায়ন হবে প্রধান দাবি।",
-          "জামায়াতের গাইবান্ধা থেকে নেতাকর্মীরা ঢাকার সমাবেশে যোগ দিতে রওনা হয়েছেন।",
-          "দাবি মেনে না নিলে বিরোধীদলীয় নেতা ও জামায়াতের আমির শফিকুর রহমান আন্দোলনের পরবর্তী কর্মসূচি ঘোষণা করতে পারেন।"
-        ],
-        "bullets_en": [
-          "Following the central executive council meeting, Jamaat stated that implementing the July charter and referendum will be the main demand.",
-          "Leaders and activists from Gaibandha have started their journey to join the Dhaka rally.",
-          "If demands are not met, opposition leader and Jamaat Ameer Shafiqur Rahman may announce further movement programs."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সংসদের প্রধান বিরোধী দলটি আগামী ২ জানুয়ারি রাজধানীর সোহরাওয়ার্দী উদ্যানে এই জমায়েতের আয়োজন করছে। ৪ জানুয়ারি জাতীয় সংসদের অধিবেশন শুরু হওয়ার কথা রয়েছে, যেখানে সংবিধান সংশোধনের বিল উত্থাপিত হতে পারে। জামায়াত ও জাতীয় নাগরিক পার্টিসহ বিরোধী জোট গণভোটের রায়ের আলোকে সংবিধান সংস্কার পরিষদ গঠনের দাবি জানিয়ে আসছে। অন্যদিকে সরকার জাতীয় সংসদের মাধ্যমে সংবিধান সংশোধন করতে চায় এবং এ লক্ষ্যে গঠিত বিশেষ কমিটির খসড়া প্রতিবেদন আগামী অধিবেশনে উপস্থাপন করা হতে পারে।",
-        "details_en": "The main opposition party in parliament is organizing this gathering at Suhrawardy Udyan in the capital on January 2. The national parliament session is scheduled to begin on January 4, where a constitutional amendment bill may be introduced. Jamaat and opposition alliances, including the National Citizen Party, have been demanding the formation of a constitutional reform council based on the referendum verdict. Meanwhile, the government wants to amend the constitution through the national parliament, and a draft report by a special committee formed for this purpose may be presented in the upcoming session.",
-        "hook_bn": "জুলাই সনদ বাস্তবায়নে ঢাকায় জামায়াতের সমাবেশ",
-        "kicker_bn": "জাতীয় সমাবেশ",
-        "beats_bn": [
-          "জুলাই সনদ বাস্তবায়ন",
-          "ঢাকার সমাবেশ",
-          "জামায়াতে ইসলামী"
-        ],
-        "share_value": false,
-        "question_bn": "জুলাই সনদ ও গণভোট বাস্তবায়নের দাবি নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T03:02:17.649022+00:00"
-      }
-    },
-    {
-      "story_id": "8fa326b4-62be-5b37-b8a5-04e58eec75d8",
+      "story_id": "a34430d8-95ce-59bc-b7a8-5eaf89712a09",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#Cuba",
+        "#UnitedStates",
+        "#CarlosFernandezdeCossio",
+        "#Havana"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-31%2F79i6qzmk%2Fchina-war-2027.jpg?w=1200&auto=format%2Ccompress",
+      "image_url": "https://th-i.thgim.com/public/incoming/30cv42/article71878852.ece/alternates/LANDSCAPE_1200/APTOPIX_Cuba_US_35142.jpg",
       "image_caption": null,
       "published_at": "2027-01-01T02:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3924,
+      "importance_score": 6.5,
+      "rank_score": 3.7587,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/asia/mjykfhknc8",
-          "title": "তাইওয়ান দখলে চীনের প্রস্তুতি: কেন বড় যুদ্ধে জড়িয়ে পড়তে পারে যুক্তরাষ্ট্র, জাপান ও রাশিয়া",
-          "snippet": "তাইওয়ান দখলে চীনের প্রস্তুতি: কেন বড় যুদ্ধে জড়িয়ে পড়তে পারে যুক্তরাষ্ট্র, জাপান ও রাশিয়া"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
+          "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+          "snippet": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence"
         }
       ],
       "daily_buzz": {
-        "title_bn": "তাইওয়ান নিয়ে বড় সংঘাতের আশঙ্কায় যুক্তরাষ্ট্র, জাপান ও রাশিয়া",
-        "title_en": "US, Japan and Russia risk major conflict over Taiwan",
-        "summary_bn": "চীন তাইওয়ানে হামলার প্রস্তুতি নেওয়ায় সম্ভাব্য এই সংঘাত মোকাবিলায় প্রস্তুত হচ্ছে তাইওয়ান ও তার মিত্ররা।",
-        "summary_en": "Taiwan and its allies are preparing to counter a potential conflict as China prepares to attack Taiwan.",
+        "title_bn": "কিউবায় মার্কিন হামলার পর সংলাপের ইঙ্গিত দিয়েছেন দেশটির উপপররাষ্ট্রমন্ত্রী।",
+        "title_en": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence.",
+        "summary_bn": "মার্কিন হামলার কয়েক দিন পর কিউবার উপপররাষ্ট্রমন্ত্রী কার্লোস ফের্নান্দেস দে কোস্রিও কাঠামোগত ও দায়িত্বশীল সংলাপের সম্ভাবনার কথা জানিয়েছেন।",
+        "summary_en": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío has said the possibility of structured and responsible dialogue exists days after U.S. strikes.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -335,28 +189,100 @@
         ],
         "read_time_seconds": 60,
         "published_at": "2027-01-01T02:00:00+00:00",
-        "lead_bn": "চীন তাইওয়ানে হামলার প্রস্তুতি নেওয়ায় সম্ভাব্য এই সংঘাত মোকাবিলায় প্রস্তুত হচ্ছে তাইওয়ান ও তার মিত্ররা।",
-        "lead_en": "Taiwan and its allies are preparing to counter a potential conflict as China prepares to attack Taiwan.",
+        "lead_bn": "মার্কিন হামলার কয়েক দিন পর কিউবার উপপররাষ্ট্রমন্ত্রী কার্লোস ফের্নান্দেস দে কোস্রিও কাঠামোগত ও দায়িত্বশীল সংলাপের সম্ভাবনার কথা জানিয়েছেন।",
+        "lead_en": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío has said the possibility of structured and responsible dialogue exists days after U.S. strikes.",
         "bullets_bn": [
-          "মার্কিন গোয়েন্দা তথ্যের বরাতে জানানো হয়, চীনের ২০২৭ সালের মধ্যে তাইওয়ানে আক্রমণ করার পরিকল্পনা রয়েছে।",
-          "ইউরোপ ও মধ্যপ্রাচ্যের সংঘাতে মার্কিন অস্ত্রের মজুতে টান পড়ায় প্রতিশ্রুত অস্ত্রের অপেক্ষায় রয়েছে তাইওয়ান।",
-          "নেদারল্যান্ডসের দ্য হেগে ডাচ পার্লামেন্টে আইপ্যাকের সম্মেলনে তাইওয়ানের ওপর আসন্ন হুমকি নিয়ে আলোচনা হয়েছে।"
+          "কোস্রিও বলেছেন, যুক্তরাষ্ট্রকে আলোচনায় বসার সদিচ্ছা দেখাতে হবে এবং কিউবা ও আন্তর্জাতিক আইনকে শ্রদ্ধা জানাতে হবে।",
+          "যুক্তরাষ্ট্রের অভিযানের পর হাভানায় সড়কে সেনা টহল এবং মূল স্থানগুলোতে সামরিক যান মোতায়েন করা হয়েছে।",
+          "যুক্তরাষ্ট্রের এই হামলা ১৯৬১ সালের বে অব পিগস অভিযানের পর কিউবায় সবচেয়ে বড় সামরিক পদক্ষেপ।"
         ],
         "bullets_en": [
-          "US intelligence indicated that China plans to fully prepare to attack Taiwan by 2027.",
-          "Taiwan is awaiting promised US weapons as supplies have been strained by conflicts in Europe and the Middle East.",
-          "The upcoming threat to Taiwan was discussed at an IPAC conference held in the Dutch Parliament in The Hague."
+          "Cossío stressed that the U.S. needed to be willing to engage and respect Cuba and international law.",
+          "Soldiers patrolled the streets of Havana and military vehicles were stationed at key locations following the strikes.",
+          "The strikes marked the most significant known military action against Cuba since the 1961 Bay of Pigs invasion."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "প্রায় ছয় বছর আগে একজন মার্কিন সামরিক কমান্ডার ২০২৭ সালের মধ্যে তাইওয়ানে আক্রমণের প্রস্তুতি নেওয়ার বিষয়ে সতর্ক করেছিলেন। গত মাসে ডাচ পার্লামেন্টে আইপ্যাকের সম্মেলনে ৪০টির বেশি দেশের প্রায় ৩০০ পার্লামেন্ট সদস্য অংশ নেন। বেইজিংয়ের সামরিক অবরোধের মুখে প্রথম ৭২ ঘণ্টায় বিশ্বের প্রতিক্রিয়া কী হবে, তা নিয়ে উদ্বেগ রয়েছে।",
-        "details_en": "About six years ago, a US military commander warned about preparations to attack Taiwan by 2027. Last month, nearly 300 parliamentarians from over 40 countries attended the IPAC conference at the Dutch Parliament. Concerns remain over how the world would react in the first 72 hours of a military blockade by Beijing.",
-        "hook_bn": "তাইওয়ানে হামলার প্রস্তুতি নিচ্ছে চীন",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আদেশে রাজধানী হাভানার একটি নৌ শিপইয়ার্ডে বিমান হামলা চালানো হয়। ট্রাম্প দাবি করেছিলেন, ওই স্থানটি মার্কিন যুক্তরাষ্ট্রের জন্য সরাসরি হুমকি সৃষ্টিকারী ক্ষেপণাস্ত্র ও ড্রোন কর্মসূচির লক্ষ্যবস্তু ছিল। এই ঘটনায় একজন আহত হন এবং হাভানার বাসিন্দাদের মধ্যে আতঙ্ক ছড়িয়ে পড়ে।",
+        "details_en": "U.S. President Donald Trump ordered predawn airstrikes on a naval shipyard in Havana. Trump claimed it targeted a missile and drone programme posing a direct threat to the U.S. One person was injured, causing confusion and fear among residents.",
+        "hook_bn": "গঠনমূলক সংলাপের সম্ভাবনা রয়েছে কিউবায়",
+        "kicker_bn": null,
+        "beats_bn": null,
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T04:01:55.910915+00:00"
+      }
+    },
+    {
+      "story_id": "2aa2637a-8779-54a5-807e-f03c63995c4c",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/7dd4/live/a9ef6f50-058f-11f2-857b-116d6e26972c.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-01T03:37:21+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5173,
+      "sources": [
+        {
+          "name": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss",
+          "title": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?",
+          "snippet": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প কানাডার গাড়ির ওপর শুল্ক বাড়িয়েছেন",
+        "title_en": "US President Donald Trump increased tariffs on Canadian cars",
+        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প কানাডীয় গাড়ি আমদানির ওপর যুক্তরাষ্ট্রের শুল্ক আরও ১০ শতাংশ বাড়িয়েছেন।",
+        "summary_en": "US President Donald Trump has increased US tariffs on Canadian car imports by an additional 10 percent.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T03:37:21+00:00",
+        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প কানাডীয় গাড়ি আমদানির ওপর যুক্তরাষ্ট্রের শুল্ক আরও ১০ শতাংশ বাড়িয়েছেন।",
+        "lead_en": "US President Donald Trump has increased US tariffs on Canadian car imports by an additional 10 percent.",
+        "bullets_bn": [
+          "ট্রাম্প একটি ঘোষণাপত্রে স্বাক্ষর করে গাড়ির শুল্ক ২৫ শতাংশ থেকে বাড়িয়ে ৩৫ শতাংশ করেছেন।",
+          "এক সপ্তাহের মধ্যে গাড়ির এই নতুন শুল্ক কার্যকর হবে।",
+          "কানাডীয় অটোমোবাইল যন্ত্রাংশের ওপরও ৩৫ শতাংশ শুল্ক আরোপ করা হবে।"
+        ],
+        "bullets_en": [
+          "Trump signed a proclamation on Thursday increasing car tariffs from 25 percent to 35 percent.",
+          "The new car tariffs will take effect within a week.",
+          "A 35 percent tariff will also be imposed on Canadian automobile parts."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ওয়াশিংটন এবং অটোয়া দুই পক্ষকেই একটি বাণিজ্য চুক্তির বিষয়ে ইতিবাচক মনে হলেও কিছু গুরুত্বপূর্ণ বিষয়ে এখনো সমাধান হয়নি। এর আগে অগাস্টে কানাডা ও যুক্তরাষ্ট্রের মধ্যে বাণিজ্য আলোচনা ভেস্তে যাওয়ার পর ট্রাম্প গাড়ির শুল্ক ৫০ শতাংশ পর্যন্ত বাড়ানোর হুমকি দিয়েছিলেন। হোয়াইট হাউস জানিয়েছে, ট্রাম্প মার্কিন অটোমোবাইল শিল্পকে লক্ষ্য করে কানাডার পাল্টা শুল্ক মোকাবিলা করতে এই পদক্ষেপ নিচ্ছেন।",
+        "details_en": "While Washington and Ottawa both appeared positive about a trade deal, some key issues remained unresolved. Earlier in August, after trade talks between Canada and the US collapsed, Trump had threatened to raise car tariffs by up to 50 percent. The White House stated that Trump is taking these steps to protect the US automobile industry and counter Canada's retaliatory tariffs.",
+        "hook_bn": "কানাডার গাড়ির ওপর শুল্ক বাড়ালেন ট্রাম্প",
+        "kicker_bn": "শুল্ক বৃদ্ধি",
         "beats_bn": [
-          "হামলার প্রস্তুতি",
-          "তাইওয়ান",
-          "চীন"
+          "শুল্ক বৃদ্ধি",
+          "কানাডার গাড়ি",
+          "৩৫ শতাংশ"
         ],
         "share_value": false,
         "question_bn": null
@@ -364,10 +290,10 @@
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T03:02:17.649022+00:00"
+        "checked_at": "2027-01-01T04:01:55.910915+00:00"
       }
     }
   ]
