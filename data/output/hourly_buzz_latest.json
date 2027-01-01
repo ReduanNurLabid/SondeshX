@@ -1,223 +1,217 @@
 {
-  "updated_at": "2027-01-01T21:01:09.113469",
-  "total_stories": 3,
+  "updated_at": "2027-01-01T22:00:48.985079",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "af74992b-034f-5405-a2ce-bec0491da575",
-      "primary_category": "society_education",
+      "story_id": "b75089b3-875a-5cf3-931a-1928adeb2d32",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "society_education",
+        "tech_innovation",
         "pop_culture"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
+        "#PlaudAI",
+        "#DataBreach",
+        "#VoiceRecorder"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2025-06-11%2Fi3ca133o%2FChatGPT-Image-Jun-11-2025-121956-PM.png?w=1200&auto=format%2Ccompress",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
       "image_caption": null,
-      "published_at": "2027-01-01T20:04:41+00:00",
+      "published_at": "2027-01-01T21:08:31+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6087,
+      "importance_score": 5.0,
+      "rank_score": 2.3746,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87",
-          "title": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা, দুই যুবক নিহত",
-          "snippet": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা, দুই যুবক নিহত"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/news/capital/post-1240144/",
-          "title": "ডেমরায় সড়ক দুর্ঘটনায় মোটরসাইকেল আরোহী ২ যুবক নিহত",
-          "snippet": "ডেমরায় সড়ক দুর্ঘটনায় মোটরসাইকেল আরোহী ২ যুবক নিহত"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "snippet": "Plaud says a hacker may have accessed your private recordings and conversations"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ডেমরায় গাড়ির ধাক্কায় মোটরসাইকেলের দুই আরোহী নিহত",
-        "title_en": "Two motorcycle riders killed in Demra vehicle collision",
-        "summary_bn": "রাজধানীর ডেমরায় একটি অজ্ঞাত গাড়ির ধাক্কায় মোটরসাইকেলের দুই আরোহী নিহত হয়েছেন এবং একজন আহত হয়েছেন।",
-        "summary_en": "Two motorcycle riders were killed and another was injured when an unknown vehicle hit their motorcycle in Demra, Dhaka.",
+        "title_bn": "প্লাড এআই রেকর্ডারের তথ্য ফাঁস করেছে হ্যাকার",
+        "title_en": "Plaud says a hacker may have accessed private recordings",
+        "summary_bn": "প্লাড এআই ভয়েস রেকর্ডারের ব্যক্তিগত রেকর্ডিং, ট্রান্সক্রিপশন এবং এআই সারসংক্ষেপ কোনো হ্যাকার এক্সেস করে থাকতে পারে বলে প্রতিষ্ঠানটি ঘোষণা করেছে।",
+        "summary_en": "Plaud announced that a hacker may have accessed a complete recording, transcription, and AI summary from its voice recorder.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
+          "tech_innovation",
           "pop_culture"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T20:04:41+00:00",
-        "lead_bn": "রাজধানীর ডেমরায় একটি অজ্ঞাত গাড়ির ধাক্কায় মোটরসাইকেলের দুই আরোহী নিহত হয়েছেন এবং একজন আহত হয়েছেন।",
-        "lead_en": "Two motorcycle riders were killed and another was injured when an unknown vehicle hit their motorcycle in Demra, Dhaka.",
+        "published_at": "2027-01-01T21:08:31+00:00",
+        "lead_bn": "প্লাড এআই ভয়েস রেকর্ডারের ব্যক্তিগত রেকর্ডিং, ট্রান্সক্রিপশন এবং এআই সারসংক্ষেপ কোনো হ্যাকার এক্সেস করে থাকতে পারে বলে প্রতিষ্ঠানটি ঘোষণা করেছে।",
+        "lead_en": "Plaud announced that a hacker may have accessed a complete recording, transcription, and AI summary from its voice recorder.",
         "bullets_bn": [
-          "দিবাগত রাতে সুলতানা কামাল সেতুর পশ্চিম পাশে এই দুর্ঘটনা ঘটে।",
-          "নিহত দুজন হলেন শ্রাবণ ও রাইয়ান এবং আহত হয়েছেন নাজমুল।",
-          "তাঁরা সবাই নারায়ণগঞ্জের রূপগঞ্জে রূপচাঁদা কোম্পানিতে চাকরি করতেন।"
+          "প্লাড এআই ভয়েস রেকর্ডারের মাধ্যমে ব্যক্তিগত রেকর্ড করা তথ্য হ্যাকারের হাতে পৌঁছে থাকতে পারে।",
+          "তথ্য ফাঁসের এই ঘটনাটি প্লাড নিজেই ঘোষণা করেছে।",
+          "ব্যবহারকারীদের রেকর্ড করা কথাবার্তা, ট্রান্সক্রিপ্ট ও এআই সারসংক্ষেপ হ্যাকারের এক্সেসে চলে যাওয়ার আশঙ্কা রয়েছে।"
         ],
         "bullets_en": [
-          "The accident occurred on the western side of the Sultana Kamal Bridge late Friday night.",
-          "The deceased are Shrabon and Raiyan, and the injured person is Nazmul.",
-          "All of them worked at Rupchanda Company in Rupganj, Narayanganj."
+          "A hacker may now have a complete recording, transcription, and AI summary of user conversations.",
+          "Plaud just announced the data breach involving user data access.",
+          "The breach involves recordings made using the Plaud AI voice recorder."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঢাকা মেডিকেল কলেজ হাসপাতাল পুলিশ ক্যাম্পের ইনচার্জ পরিদর্শক মো. হাবিবুর রহমান মৃত্যুর বিষয়টি নিশ্চিত করে জানান, মৃতদেহ দুটি ময়নাতদন্তের জন্য হাসপাতালের মর্গে রাখা হয়েছে এবং বিষয়টি সংশ্লিষ্ট থানাকে জানানো হয়েছে। আহত ব্যক্তি ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন রয়েছেন।",
-        "details_en": "Dhaka Medical College Hospital police camp in-charge Inspector Md. Habibur Rahman confirmed the deaths, stating that the bodies were kept in the hospital morgue for autopsy and the concerned police station was informed. The injured person is undergoing treatment at Dhaka Medical College Hospital.",
-        "hook_bn": "ডেমরায় গাড়ির ধাক্কায় দুই মোটরসাইকেল আরোহী নিহত",
-        "kicker_bn": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "প্লাডের তথ্য ফাঁস করেছে হ্যাকার",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "গাড়ির ধাক্কা",
-          "ডেমরা",
-          "দুই নিহত"
+          "তথ্য ফাঁস",
+          "প্লাড এআই",
+          "হ্যাকার হামলা"
         ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T21:02:30.619510+00:00"
-      }
-    },
-    {
-      "story_id": "0ca7e335-a742-5ba8-a5a1-dda7539195e9",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-03-19%2Fm9d2xyad%2FUntitled-2.jpg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-01T20:08:09+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3741,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/n0mqi2a9n8",
-          "title": "এক দিনে ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু",
-          "snippet": "এক দিনে ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু হয়েছে",
-        "title_en": "Two prisoners died at Dhaka Central Jail",
-        "summary_bn": "ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু হয়েছে, যাঁদের মধ্যে একজন হাসপাতালে চিকিৎসাধীন অবস্থায় এবং অপরজন হাসপাতালে নেওয়ার পর মারা যান।",
-        "summary_en": "Two prisoners have died at Dhaka Central Jail, with one passing away while undergoing treatment at a hospital and the other upon arrival.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T20:08:09+00:00",
-        "lead_bn": "ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু হয়েছে, যাঁদের মধ্যে একজন হাসপাতালে চিকিৎসাধীন অবস্থায় এবং অপরজন হাসপাতালে নেওয়ার পর মারা যান।",
-        "lead_en": "Two prisoners have died at Dhaka Central Jail, with one passing away while undergoing treatment at a hospital and the other upon arrival.",
-        "bullets_bn": [
-          "মারা যাওয়া দুই বন্দীর একজন হাজতি ইমান আলী এবং অপরজন কয়েদি কবির শেখ।",
-          "ইমান আলী কারাগারে অসুস্থ হয়ে পড়লে তাঁকে ঢাকা মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়।",
-          "কারা অধিদপ্তরের উপতত্ত্বাবধায়ক মো. মাসুদ হাসান জানান, ইমান আলী এবং কবির শেখ বিভিন্ন রোগে ভুগছিলেন।"
-        ],
-        "bullets_en": [
-          "The two deceased prisoners are detainee Iman Ali and convict Kabir Sheikh.",
-          "Iman Ali was admitted to Dhaka Medical College Hospital after falling ill at the prison.",
-          "Prison Directorate Deputy Superintendent Md. Masud Hasan stated that the prisoners were suffering from illnesses."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আইন ও সালিশ কেন্দ্রের (আসক) তথ্য অনুযায়ী, ২০২৬ সালে দেশের বিভিন্ন কারাগারে ৪৪৪ জন বন্দীর মৃত্যু হয়েছে। ইমান আলী সাভার থানার একটি হত্যা মামলাসহ দুটি মামলায় গ্রেপ্তার ছিলেন এবং কবির শেখ ঢাকার নবাবগঞ্জ থানার একটি ডাকাতি মামলায় ১০ বছরের সাজাপ্রাপ্ত ছিলেন।",
-        "details_en": "According to Ain o Salish Kendra (ASK), 444 prisoners died in various prisons across the country in 2026. Iman Ali was arrested in two cases including a murder case at Savar police station, and Kabir Sheikh was serving a 10-year sentence in a robbery case at Nawabganj police station.",
-        "hook_bn": "ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু",
-        "kicker_bn": null,
-        "beats_bn": [
-          "বন্দীর মৃত্যু",
-          "ঢাকা কেন্দ্রীয় কারাগার",
-          "দুই বন্দী"
-        ],
-        "share_value": false,
-        "question_bn": null
+        "share_value": true,
+        "question_bn": "ব্যক্তিগত গোপনীয়তা সুরক্ষায় এআই ডিভাইস ব্যবহারে আপনার কী করা উচিত বলে মনে করেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T21:02:30.619510+00:00"
+        "checked_at": "2027-01-01T22:02:19.952255+00:00"
       }
     },
     {
-      "story_id": "18285832-ce8b-588a-9deb-0cd6c6a394e4",
+      "story_id": "74d6aa7e-1482-55b4-b3b8-d3c9afce8de4",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#UKEmbassy",
-        "#Iran",
-        "#ForeignOffice",
-        "#US"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2025-10-17%2Fq0swco33%2F2.avif?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2027-01-01T20:52:08+00:00",
+      "published_at": "2027-01-01T14:21:59+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4768,
+      "importance_score": 6.5,
+      "rank_score": 2.7134,
       "sources": [
         {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-          "snippet": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/oql8pl9bgv",
+          "title": "মোদিকে তারেক রহমানের জামদানির কুর্তা পাঠানো কূটনৈতিক শিষ্টাচার: জয়সোয়াল",
+          "snippet": "মোদিকে তারেক রহমানের জামদানির কুর্তা পাঠানো কূটনৈতিক শিষ্টাচার: জয়সোয়াল"
         }
       ],
       "daily_buzz": {
-        "title_bn": "নিরাপত্তাজনিত কারণে ইরান থেকে ব্রিটিশ দূতাবাসের কর্মীদের সাময়িক প্রত্যাহার",
-        "title_en": "Staff temporarily pulled out of UK embassy in Iran",
-        "summary_bn": "নিরাপত্তাজনিত কারণে ইরানের ব্রিটিশ দূতাবাস থেকে কর্মীদের সাময়িক প্রত্যাহার করা হয়েছে বলে জানিয়েছে ফরেন অফিস।",
-        "summary_en": "Staff at the British embassy in Iran have been temporarily withdrawn on security grounds, the Foreign Office has said.",
+        "title_bn": "ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে জামদানির কুর্তা পাঠিয়েছেন তারেক রহমান",
+        "title_en": "Tarique Rahman sends Jamdani kurta to Indian Prime Minister Narendra Modi",
+        "summary_bn": "নতুন বছরের শুভেচ্ছা জানিয়ে ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে জামদানির কুর্তা পাঠিয়েছেন বাংলাদেশের প্রধানমন্ত্রী তারেক রহমান।",
+        "summary_en": "Bangladesh Prime Minister Tarique Rahman sent a Jamdani kurta and new year greetings to Indian Prime Minister Narendra Modi.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T20:52:08+00:00",
-        "lead_bn": "নিরাপত্তাজনিত কারণে ইরানের ব্রিটিশ দূতাবাস থেকে কর্মীদের সাময়িক প্রত্যাহার করা হয়েছে বলে জানিয়েছে ফরেন অফিস।",
-        "lead_en": "Staff at the British embassy in Iran have been temporarily withdrawn on security grounds, the Foreign Office has said.",
+        "published_at": "2027-01-01T14:21:59+00:00",
+        "lead_bn": "নতুন বছরের শুভেচ্ছা জানিয়ে ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে জামদানির কুর্তা পাঠিয়েছেন বাংলাদেশের প্রধানমন্ত্রী তারেক রহমান।",
+        "lead_en": "Bangladesh Prime Minister Tarique Rahman sent a Jamdani kurta and new year greetings to Indian Prime Minister Narendra Modi.",
         "bullets_bn": [
-          "ফরেন অফিসের ওয়েবসাইটের একটি আপডেটে জানানো হয়েছে যে এই পদক্ষেপটি একটি সতর্কতামূলক ব্যবস্থা হিসেবে নেওয়া হয়েছে।",
-          "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন, ইরানের বিরুদ্ধে নতুন হামলার চিন্তাভাবনার খবরের পর কোনো কিছু আসন্ন নয়।",
-          "ইরানের পররাষ্ট্রমন্ত্রী আব্বাস আরাকচি সতর্ক করে বলেছেন যে তার দেশের সশস্ত্র বাহিনী যেকোনো নতুন আগ্রাসন মোকাবিলায় প্রস্তুত।"
+          "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল এই উপহার পাঠানোকে কূটনৈতিক শিষ্টাচার বলে অভিহিত করেছেন।",
+          "সার্কভুক্ত দেশের সরকার ও রাষ্ট্রপ্রধানদের পাশাপাশি ৭৭ জন বিদেশি কূটনীতিক এই নববর্ষের উপহার পেয়েছেন।",
+          "বাংলাদেশ হাইকমিশনের পক্ষ থেকে উপহারটি ভারতের পররাষ্ট্র মন্ত্রণালয়ে পৌঁছে দেওয়া হয়।"
         ],
         "bullets_en": [
-          "An update on the Foreign Office website said the action had been taken as a precautionary measure.",
-          "US President Donald Trump said there was nothing imminent planned against Iran following reports of renewed strikes.",
-          "Iranian Foreign Minister Abbas Araghchi warned that his country's armed forces were locked and loaded to confront any new aggression."
+          "Indian Ministry of External Affairs spokesperson Randhir Jaiswal described sending the gift as diplomatic etiquette.",
+          "Along with heads of government and state of SAARC countries, 77 foreign diplomats received this new year gift.",
+          "The gift was delivered to the Indian Ministry of External Affairs by the Bangladesh High Commission."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "তেহরানের দূতাবাস থেকে এর আগে ফেব্রুয়ারিতে যুক্তরাষ্ট্র ও ইসরায়েলি হামলা শুরুর ঠিক আগে এবং জুলাই মাসে শত্রুতা পুনরায় শুরুর সময়ও কর্মীরা সাময়িকভাবে প্রত্যাহার করা হয়েছিল। ফরেন অফিসের ভ্রমণ পরামর্শে আগেই ইরানে ভ্রমণ না করার কথা বলা হয়েছে এবং এর ওয়েবসাইটে উল্লেখ করা হয়েছে যে মধ্যপ্রাচ্যের পরিস্থিতি অত্যন্ত অনিশ্চয়তাপূর্ণ এবং হঠাৎ উত্তেজনা বৃদ্ধির ঝুঁকি বেশি রয়েছে। সর্বাত্মক শত্রুতার অবসান ঘটলেও যুক্তরাষ্ট্র ও ইরান পর্যায়ক্রমে হামলা চালিয়ে যাচ্ছে।",
-        "details_en": "Staff at the embassy in Tehran were previously withdrawn on a temporary basis in February, shortly before US-Israeli attacks on Iran, and in July when hostilities restarted. Foreign Office advice against travelling to Iran was already in place, with the website noting the Middle East context remains deeply unpredictable and the risk of sudden escalation is high. While all-out hostilities have ended, the US and Iran continue to exchange intermittent strikes.",
-        "hook_bn": "ইরান থেকে ব্রিটিশ দূতাবাসের কর্মীদের সাময়িক প্রত্যাহার",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "ভারতের সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে দেশে ফেরানোর ব্যর্থ চেষ্টার পর দুই দেশের সম্পর্কে টানাপড়েন সৃষ্টি হয়। এর আগে বিমসটেকের চেয়ারম্যান হিসেবে বাংলাদেশের প্রধানমন্ত্রীকে ভারতের ব্রিকস আউটরিচে আমন্ত্রণ জানানো হলেও তিনি যাননি।",
+        "details_en": "Tensions arose in bilateral relations following a failed attempt to bring back former Prime Minister Sheikh Hasan to the country. Earlier, Bangladesh's Prime Minister was invited to the BRICS outreach by India as BIMSTEC chair but did not attend.",
+        "hook_bn": "মোদিকে জামদানির কুর্তা পাঠালেন তারেক রহমান",
+        "kicker_bn": "কূটনৈতিক শিষ্টাচার",
         "beats_bn": [
-          "কর্মী প্রত্যাহার",
-          "ব্রিটিশ দূতাবাস",
-          "ইরান"
+          "জামদানির কুর্তা",
+          "নরেন্দ্র মোদি",
+          "তারেক রহমান"
         ],
         "share_value": false,
         "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T22:02:19.952255+00:00"
+      }
+    },
+    {
+      "story_id": "3fa43210-0de8-55bb-b6d1-3cb64b8bd1d7",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#MirzaFakhrulIslamAlamgir",
+        "#Purbachal",
+        "#Bangladesh"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187999/fakhrul-president-ditf.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-01T22:01:33.576068+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.499,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/president-inaugurates-31st-intl-trade-fair",
+          "title": "President inaugurates 31st int’l trade fair",
+          "snippet": "President inaugurates 31st int’l trade fair"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "অর্থনৈতিক প্রবৃদ্ধির জন্য রাজনৈতিক স্থিতিশীলতা জরুরি: রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর",
+        "title_en": "Political stability is crucial for economic growth: President Mirza Fakhrul Islam Alamgir",
+        "summary_bn": "পূর্বাচলে ৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা-২০২৭ উদ্বোধনকালে রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর বলেছেন, দেশের অর্থনৈতিক প্রবৃদ্ধি অর্জনে রাজনৈতিক স্থিতিশীলতা অত্যন্ত গুরুত্বপূর্ণ।",
+        "summary_en": "President Mirza Fakhrul Islam Alamgiralong has said political stability is crucial to accelerate the country’s economic growth while inaugurating the 31st Dhaka International Trade Fair-2027 in Purbachal.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T22:01:33.576068+00:00",
+        "lead_bn": "পূর্বাচলে ৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা-২০২৭ উদ্বোধনকালে রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর বলেছেন, দেশের অর্থনৈতিক প্রবৃদ্ধি অর্জনে রাজনৈতিক স্থিতিশীলতা অত্যন্ত গুরুত্বপূর্ণ।",
+        "lead_en": "President Mirza Fakhrul Islam Alamgiralong has said political stability is crucial to accelerate the country’s economic growth while inaugurating the 31st Dhaka International Trade Fair-2027 in Purbachal.",
+        "bullets_bn": [
+          "রাজনৈতিক সংস্কৃতির ইতিবাচক পরিবর্তন ছাড়া দেশের সম্ভাবনা কাজে লাগিয়ে কাঙ্ক্ষিত অগ্রগতি অর্জন কঠিন হবে বলে তিনি মন্তব্য করেন।",
+          "সংসদকে কেন্দ্র করে সংলাপের মাধ্যমে রাজনৈতিক সমস্যা সমাধানের আহ্বান জানান রাষ্ট্রপতি।",
+          "অর্থনীতিকে গতিশীল রাখতে এবং বিনিয়োগ বাড়াতে রাজনৈতিক ও সংশ্লিষ্ট সব পক্ষকে একসঙ্গে কাজ করার তাগিদ দেওয়া হয়।"
+        ],
+        "bullets_en": [
+          "He stated that desired progress will be difficult to achieve without positive changes to the political culture.",
+          "The President urged resolving political problems through dialogue with Parliament serving as the focal point.",
+          "Political and all concerned parties were called upon to work together to keep the economy moving and increase investment."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ঢাকার পূর্বাচলে বাংলাদেশ-চীন মৈত্রী প্রদর্শনী কেন্দ্রে ৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা-২০২৭ এর উদ্বোধনী অনুষ্ঠানে রাষ্ট্রপতি বলেন, আন্দোলন, সংগ্রাম ও নির্বাচনের পর দেশ এগিয়ে নেওয়ার সুযোগ তৈরি হলেও নানা সমস্যা সামনে এসেছে। প্রথমে জ্বালানি সংকট, পরবর্তীতে যুক্তরাষ্ট্র-ইরান যুদ্ধ এবং সম্প্রতি তৈরি পোশাক খাত ও রাজনৈতিক অস্থিতিশীলতা অর্থনীতিকে ব্যাহত করেছে।",
+        "details_en": "Speaking at the opening of the 31st Dhaka International Trade Fair-2027 at the Bangladesh-China Friendship Exhibition Centre in Purbachal, the President said that after the movement, struggle and election, various problems have surfaced, including an energy crisis, the US-Iran war, and impacts on the readymade garments sector and political instability.",
+        "hook_bn": "'রাজনৈতিক সংস্কৃতির পরিবর্তন ছাড়া অগ্রগতি সম্ভব নয়'",
+        "kicker_bn": "বাণিজ্য মেলা",
+        "beats_bn": [
+          "সংস্কৃতির পরিবর্তন",
+          "রাষ্ট্রপতি",
+          "বাণিজ্য মেলা"
+        ],
+        "share_value": false,
+        "question_bn": "দেশের অর্থনীতিকে গতিশীল রাখতে রাজনৈতিক দলগুলোর মধ্যে সংলাপ কতটা জরুরি বলে আপনি মনে করেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -225,7 +219,155 @@
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T21:02:30.619510+00:00"
+        "checked_at": "2027-01-01T22:02:19.952255+00:00"
+      }
+    },
+    {
+      "story_id": "5ed1248e-c74e-5bcf-a502-61ee264f0a9c",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#Google",
+        "#Pixel11"
+      ],
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200",
+      "image_caption": null,
+      "published_at": "2027-01-01T18:03:32+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 3.3585,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "snippet": "Google raises Pixel 11 prices by up to $350"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "পিক্সেল ১১ ফোনের দাম বাড়িয়ে দিল গুগল",
+        "title_en": "Google raises Pixel 11 prices across lineup",
+        "summary_bn": "গুগল তাদের পিক্সেল ১১ হ্যান্ডসেটের দাম বাড়িয়ে দিয়েছে এবং ৫১২ জিবি মডেলের দাম বেড়ে ১০৯৯ ডলারে দাঁড়িয়েছে।",
+        "summary_en": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T18:03:32+00:00",
+        "lead_bn": "গুগল তাদের পিক্সেল ১১ হ্যান্ডসেটের দাম বাড়িয়ে দিয়েছে এবং ৫১২ জিবি মডেলের দাম বেড়ে ১০৯৯ ডলারে দাঁড়িয়েছে।",
+        "lead_en": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099.",
+        "bullets_bn": [
+          "দাম বৃদ্ধির এই বিষয়টি প্রথমে দেখতে পায় টমস গাইড ও ড্রয়েড লাইফ।",
+          "সবচেয়ে বেশি দাম বেড়েছে পিক্সেল ১১ প্রো মডেলগুলোর।",
+          "বেজ পিক্সেল ১১ প্রো মডেলের দাম ১০৯৯ ডলার থেকে বেড়ে ১১৯৯ ডলার হয়েছে।"
+        ],
+        "bullets_en": [
+          "The price changes were spotted earlier by Tom’s Guide and Droid Life.",
+          "The price increases impact the Pixel 11 Pro models the most.",
+          "The base Pixel 11 Pro with 256GB of storage has jumped from $1,099 to $1,199."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গুগল পিক্সেল ১১ প্রো ১ টিবি সংস্করণের দাম সবচেয়ে বেশি বেড়েছে, যা আগের ১৪৪৯ ডলার থেকে বেড়ে ১৭৯৯ ডলারে পৌঁছেছে এবং এটি আগের দামের চেয়ে ৩৫০ ডলার বেশি।",
+        "details_en": "The 1TB version of the Pixel 11 Pro now costs $350 more, going from $1,449 to $1,799.",
+        "hook_bn": "পিক্সেল ১১ ফোনের দাম বাড়াল গুগল",
+        "kicker_bn": "দাম বাড়ছে",
+        "beats_bn": [
+          "দাম বাড়ল",
+          "পিক্সেল ১১",
+          "গুগল"
+        ],
+        "share_value": true,
+        "question_bn": "স্মার্টফোনের দাম বেড়ে যাওয়ায় আপনার পসন্দ বা কেনার সিদ্ধান্তে কেমন প্রভাব পড়বে?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T22:02:19.952255+00:00"
+      }
+    },
+    {
+      "story_id": "6d3d45d4-52f3-5786-a62a-6bd77f7506b5",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Gaza",
+        "#Israel",
+        "#Hamas",
+        "#GadiEisenkot"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-01T20:09:27+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.2305,
+      "sources": [
+        {
+          "name": "BBC World News",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "snippet": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গাজায় ইসরায়েলি হামলায় ১৮ ফিলিস্তিনি নিহত",
+        "title_en": "Israeli attacks kill 18 Palestinians in Gaza",
+        "summary_bn": "নতুন বছর শুরুর দিনে গাজায় ইসরায়েলি বিমান ও আর্টিলারি হামলায় ১৮ ফিলিস্তিনি নিহত হয়েছেন বলে চিকিৎসাসূত্র জানিয়েছে।",
+        "summary_en": "Eighteen Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T20:09:27+00:00",
+        "lead_bn": "নতুন বছর শুরুর দিনে গাজায় ইসরায়েলি বিমান ও আর্টিলারি হামলায় ১৮ ফিলিস্তিনি নিহত হয়েছেন বলে চিকিৎসাসূত্র জানিয়েছে।",
+        "lead_en": "Eighteen Palestinians have been killed by Israeli air strikes and artillery attacks in Gaza as the new year began, according to medical sources.",
+        "bullets_bn": [
+          "গাজীট সিটিতে একটি বাড়িতে ইসরায়েলি শেলে দুই শিশু ও এক নারীসহ এক পরিবারের সাত সদস্য নিহত হন।",
+          "ইসরায়েলি সামরিক বাহিনী জানিয়েছে, তারা হামাসের সামরিক শাখার পাঁচ সদস্যসহ পাঁচজনের বেশি 'সন্ত্রাসীকে' লক্ষ্যবস্তু করেছে।",
+          "নতুন প্রধানমন্ত্রী গাদি আইজেনকোট গাজায় হামাসের শাসন অবসানের ঘোষণা দেওয়ার পর থেকে প্রায় প্রতিদিন হামলা চলছে।"
+        ],
+        "bullets_en": [
+          "Seven members of one family, including two children and a woman, were killed by Israeli shelling on a home in Gaza City.",
+          "The Israeli military said it had targeted more than five terrorists, including five men identified as members of Hamas's military wing.",
+          "There have been near daily Israeli attacks since new Prime Minister Gadi Eisenkot took office vowing to end Hamas rule in Gaza."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নতুন প্রধানমন্ত্রী গাদি আইজেনকোট গাজায় হামাসের শাসন অবসানের ঘোষণা দেওয়ার পর থেকে প্রায় প্রতিদিন ইসরায়েলি হামলা চলছে। ফিলিস্তিনি স্বাস্থ্য কর্মকর্তাদের মতে, ডজনখানেক ফিলিস্তিনি নিহত হয়েছেন, যাদের মধ্যে অন্তত আটটি শিশু ও চারজন নারী রয়েছেন। ইসরায়েলি সামরিক বাহিনী অন্তত ২৪ জন নিহত ব্যক্তির নাম উল্লেখ করেছে, যাদের তারা ফিলিস্তিনি সশস্ত্র গোষ্ঠী হামাস ও ইসলামিক জিহাদের সদস্য বলে দাবি করেছে। অন্যদিকে হামাস বেসামরিক লোকজনের ওপর আরও হামলার জন্য ইসরায়েলকে যুদ্ধবিরতি ব্যবহার করার অভিযোগ করেছে।",
+        "details_en": "There have been near daily Israeli attacks since new Prime Minister Gadi Eisenkot took office vowing to end Hamas rule in Gaza. Dozens of Palestinians have been killed, among them at least eight children and four women, according to Palestinian health officials. The Israeli military has named at least 24 people killed it says were members of the Palestinian armed groups Hamas and Islamic Jihad, while Hamas has accused Israel of using the ceasefire as cover for further attacks on civilians.",
+        "hook_bn": "গাজায় ইসরায়েলি হামলায় নিহত ১৮",
+        "kicker_bn": null,
+        "beats_bn": [
+          "নিহত ১৮",
+          "ইসরায়েলি হামলা",
+          "গাজা"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T22:02:19.952255+00:00"
       }
     }
   ]
