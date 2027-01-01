@@ -1,9 +1,241 @@
 {
-  "updated_at": "2027-01-01T17:00:52.393685",
+  "updated_at": "2027-01-01T18:00:52.180787",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "b3c4c66a-b71f-5ef6-9c61-28c41a82d6a3",
+      "story_id": "6afc07d2-ea64-565c-93f9-14b00772ad6b",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation"
+      ],
+      "region": "international",
+      "tags": [
+        "#Anthropic",
+        "#Sift",
+        "#Claude"
+      ],
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_caption": null,
+      "published_at": "2027-01-01T16:56:47+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.349,
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "snippet": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "অ্যানথ্রপিক ভুলবশত চ্যাট ও অবস্থান তথ্য পাঠিয়েছে বলে জানিয়েছে",
+        "title_en": "Anthropic says it unintentionally sent chat and location data",
+        "summary_bn": "অ্যানথ্রপিক জানিয়েছে তারা দুই বছরের বেশি সময় ধরে ক্লাউড চ্যাট শিরোনাম ও অবস্থান ডেটা তৃতীয় পক্ষের প্ল্যাটফর্মে পাঠিয়েছে।",
+        "summary_en": "Anthropic said it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift for more than two years.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T16:56:47+00:00",
+        "lead_bn": "অ্যানথ্রপিক জানিয়েছে তারা দুই বছরের বেশি সময় ধরে ক্লাউড চ্যাট শিরোনাম ও অবস্থান ডেটা তৃতীয় পক্ষের প্ল্যাটফর্মে পাঠিয়েছে।",
+        "lead_en": "Anthropic said it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift for more than two years.",
+        "bullets_bn": [
+          "তথ্যগুলো প্রতারণা রোধকারী প্ল্যাটফর্ম শিফট-এর কাছে পাঠানো হয়েছিল।",
+          "অ্যানথ্রপিক এক আপডেটে জানায় শিফট-এর এই ডেটার কোনো প্রয়োজন ছিল না এবং তাদের পাঠানো উচিত হয়নি।",
+          "এই বিষয়টি সম্পর্কে এর আগে অ্যাক্সিওস ও বিজনেস ইনসাইডার প্রতিবেদন প্রকাশ করেছিল।"
+        ],
+        "bullets_en": [
+          "The data was sent to the third-party fraud prevention platform Sift.",
+          "Anthropic wrote in an update that Sift does not need all this data and they should not have sent it.",
+          "The information was reported earlier by Axios and Business Insider."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "অ্যানথ্রপিক এক আপডেটে জানিয়েছে তারা দুই বছরের বেশি সময় ধরে ক্লাউড চ্যাট শিরোনাম ও অবস্থান ডেটা তৃতীয় পক্ষের প্রতারণা রোধকারী প্ল্যাটফর্ম শিফট-এর কাছে পাঠিয়েছে। শিফট-এর ওয়েবসাইট অনুযায়ী তারা ব্যবহারকারীরা কীভাবে প্ল্যাটফর্মের সাথে যোগাযোগ করে সেই সম্পর্কিত তথ্য সংগ্রহ করে।",
+        "details_en": "Anthropic wrote in an update that it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift for more than two years. Sifts website states that it collects information about how users interact with a platform, as reported earlier by Axios and Business Insider.",
+        "hook_bn": "তথ্য পাঠিয়েছে অ্যানথ্রপিক",
+        "kicker_bn": null,
+        "beats_bn": [
+          "তথ্য পাঠিয়েছে",
+          "অ্যানথ্রপিক",
+          "চ্যাট ও অবস্থান"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T18:01:56.475599+00:00"
+      }
+    },
+    {
+      "story_id": "4f895fa6-65b7-57e1-bb65-8a5acb1cb9d8",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1692599338360-2ed390c060d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGFybGlhbWVudCUyMGxhdyUyMGNvdXJ0JTIwYmFuZ2xhZGVzaHxlbnwxfDB8fHwxNzk4ODI2NDk2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2027-01-01T17:40:56+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.1533,
+      "sources": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196392",
+          "title": "গোপালগঞ্জে ১৪৪ ধারা জারি",
+          "snippet": "গোপালগঞ্জে ১৪৪ ধারা জারি"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/509736",
+          "title": "গোপালগঞ্জে ১৪৪ ধারা জারি",
+          "snippet": "গোপালগঞ্জে ১৪৪ ধারা জারি"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গোপালগঞ্জে ১৪৪ ধারা জারি করা হয়েছে",
+        "title_en": "Section 144 imposed in Gopalganj",
+        "summary_bn": "আইন-শৃঙ্খলা পরিস্থিতির অবনতি হওয়ায় গোপালগঞ্জে ১৪৪ ধারা জারি করেছে জেলা প্রশাসন।",
+        "summary_en": "The district administration has imposed Section 144 in Gopalganj due to the deterioration of the law and order situation.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T17:40:56+00:00",
+        "lead_bn": "আইন-শৃঙ্খলা পরিস্থিতির অবনতি হওয়ায় গোপালগঞ্জে ১৪৪ ধারা জারি করেছে জেলা প্রশাসন।",
+        "lead_en": "The district administration has imposed Section 144 in Gopalganj due to the deterioration of the law and order situation.",
+        "bullets_bn": [
+          "গোপালগঞ্জ জেলা প্রশাসনের ফেসবুক পেজে এই ১৪৪ ধারা জারির বিষয়টি জানানো হয়েছে।",
+          "আইন-শৃঙ্খলা পরিস্থিতির অবনতির কারণে এই সিদ্ধান্ত নেওয়া হয়েছে।",
+          "জেলা প্রশাসনের পক্ষ থেকে এই সংক্রান্ত পোস্ট প্রকাশ করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "The imposition of Section 144 was announced on the Facebook page of the Gopalganj district administration.",
+          "This decision was taken due to the deterioration of the law and order situation.",
+          "A post regarding this matter was published by the district administration."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "গোপালগঞ্জে ১৪৪ ধারা জারি",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "১৪৪ ধারা জারি",
+          "গোপালগঞ্জ",
+          "জেলা প্রশাসন"
+        ],
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T18:01:56.475599+00:00"
+      }
+    },
+    {
+      "story_id": "caccfcdd-587f-5312-8dc4-153df7b41d4e",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#DhakaMetropolitanPolice",
+        "#HomeMinistry",
+        "#SheikhHasina"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2022/05/10/arrest-tbs.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-01T15:35:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 4.5649,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/law-order/dmp-arrests-392-24hrs-joint-forces-detain-29-17-operations-nationwide-1649026",
+          "title": "DMP arrests 392 in 24hrs; joint forces detain 29 in 17 operations nationwide",
+          "snippet": "DMP arrests 392 in 24hrs; joint forces detain 29 in 17 operations nationwide"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/gfqjpehycr",
+          "title": "পুলিশের অভিযানে ৬১০, গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযানে গ্রেপ্তার ২৯",
+          "snippet": "পুলিশের অভিযানে ৬১০, গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযানে গ্রেপ্তার ২৯"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ঢাকায় ৩৯২ ও দেশজুড়ে যৌথ বাহিনীর অভিযানে ২৯ জন গ্রেপ্তার",
+        "title_en": "DMP arrests 392 and joint forces detain 29 nationwide",
+        "summary_bn": "ঢাকা মেট্রোপলিটন পুলিশ ১ জানুয়ারি সকাল আটটা পর্যন্ত চব্বিশ ঘণ্টায় নিষিদ্ধ সংগঠনের সদস্যসহ ৩৯২ জনকে গ্রেপ্তার করেছে এবং যৌথ বাহিনী ১৭টি অভিযানে ২৯ জনকে আটক করেছে।",
+        "summary_en": "The Dhaka Metropolitan Police arrested 392 people, including banned organisation members, in 24 hours preceding 8am on 1 January, while joint forces detained 29 in 17 operations.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T15:35:00+00:00",
+        "lead_bn": "ঢাকা মেট্রোপলিটন পুলিশ ১ জানুয়ারি সকাল আটটা পর্যন্ত চব্বিশ ঘণ্টায় নিষিদ্ধ সংগঠনের সদস্যসহ ৩৯২ জনকে গ্রেপ্তার করেছে এবং যৌথ বাহিনী ১৭টি অভিযানে ২৯ জনকে আটক করেছে।",
+        "lead_en": "The Dhaka Metropolitan Police arrested 392 people, including banned organisation members, in 24 hours preceding 8am on 1 January, while joint forces detained 29 in 17 operations.",
+        "bullets_bn": [
+          "স্বরাষ্ট্র মন্ত্রণালয় এক খুদে বার্তায় যৌথ বাহিনীর ১৭টি অভিযানে ২৯ জন আটকের কথা জানিয়েছে।",
+          "ডিএমপির গণমাধ্যম উপকমিশনার মোফিচুল ইসলামের পাঠানো সংবাদ বিজ্ঞপ্তিতে গ্রেপ্তারের এই সংখ্যা জানানো হয়।",
+          "পুলিশের পক্ষ থেকে জানানো হয়, রাজধানীতে অপরাধপ্রবণ এলাকাগুলোতে ব্লক রেইড ও বিশেষ অভিযান চালানো হচ্ছে।"
+        ],
+        "bullets_en": [
+          "The Ministry of Home Affairs stated in a text message that joint forces detained 29 people in 17 operations.",
+          "The arrest figures were announced in a press release issued by Deputy Commissioner of Media Mofizul Islam.",
+          "Police stated that block raids and special drives are being conducted across crime-prone areas in the capital."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "গত ২৮ ডিসেম্বর সাবেক প্রধানমন্ত্রী শেখ হাসিনার বাংলাদেশে ফেরার চেষ্টার সময় দেশের বিভিন্ন স্থানে অস্থিরতা শুরু হয়। ছাত্র-জনতার অভ্যুত্থানে ২০২৪ সালের ৫ আগস্ট পদত্যাগ করে ভারতে পালিয়ে যাওয়া শেখ হাসিনা সীমান্ত পর্যন্ত পৌঁছালেও পরে প্রবেশ না করে ফিরে যান। এই ঘটনার পর দেশের বিভিন্ন স্থানে অভিযানের কারণে সন্দেহভাজন নাশকতাকারীরা ঢাকায় লুকিয়ে পড়ার চেষ্টা করছে বলে গোয়েন্দা তথ্য পায় পুলিশ।",
+        "details_en": "Unrest broke out in several parts of the country on 28 December amid former prime minister Sheikh Hasina's attempted return. Hasina, who fled to India on 5 August 2024 following a student-led uprising, reached the border but turned back. Following operations in different parts of the country, police received intelligence that suspected saboteurs were trying to hide in the capital.",
+        "hook_bn": "ঢাকায় ৩৯২ জন গ্রেপ্তার",
+        "kicker_bn": "বিশেষ অভিযান",
+        "beats_bn": [
+          "৩৯২ জন গ্রেপ্তার",
+          "ঢাকা মেট্রোপলিটন পুলিশ",
+          "বিশেষ অভিযান"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T18:01:56.475599+00:00"
+      }
+    },
+    {
+      "story_id": "64001e89-b87d-5b0c-a35c-673471f48808",
       "primary_category": "society_education",
       "interest_categories": [
         "society_education",
@@ -11,29 +243,35 @@
       ],
       "region": "national",
       "tags": [
-        "#NationalEmergencyService999",
-        "#NewYear",
-        "#Dhaka"
+        "#PadmaBridge",
+        "#BangladeshRailway",
+        "#RuposhiBanglaExpress"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187979/new-project-28.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/07/19/train_unb_img.jpg",
       "image_caption": null,
-      "published_at": "2027-01-01T17:01:16.670131+00:00",
+      "published_at": "2027-01-01T15:50:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4988,
+      "importance_score": 6.25,
+      "rank_score": 3.4418,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/new-year-celebrations-689-calls-hit-emergency-line-over-noise-complaints-lantern-fires",
-          "title": "689 emergency calls over New Year noise, fires",
-          "snippet": "689 emergency calls over New Year noise, fires"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/train-services-resume-through-gopalganj-after-17-day-suspension-1649061",
+          "title": "Train services via Padma Bridge resume after 17 days",
+          "snippet": "Train services via Padma Bridge resume after 17 days"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196387",
+          "title": "বেনাপোল-যশোর-নড়াইল-ঢাকা রুটে ফিরলো রূপসী বাংলা",
+          "snippet": "বেনাপোল-যশোর-নড়াইল-ঢাকা রুটে ফিরলো রূপসী বাংলা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "থার্টি ফার্স্ট নাইট উদযাপনের সময় গোলমালে ৯৯৯ নম্বরে ৬৮৯ কল",
-        "title_en": "999 receives 689 calls over noise and fires during New Year celebrations",
-        "summary_bn": "থার্টি ফার্স্ট নাইট উদযাপনের সময় গোলমাল, আতশবাজি, উচ্চস্বরে গান এবং ফানুসের আগুনে সৃষ্ট অগ্নিকাণ্ডের অভিযোগে জাতীয় জরুরি সেবা ৯৯৯ নম্বরে ৬৮৯টি কল এসেছে।",
-        "summary_en": "Bangladesh’s National Emergency Service 999 has received 689 calls over noise, fireworks, loud music and sky lantern fires during New Year celebrations.",
+        "title_bn": "পদ্মা সেতু দিয়ে ১৭ দিন পর ট্রেন চলাচল শুরু",
+        "title_en": "Train services via Padma Bridge resume after 17 days",
+        "summary_bn": "হিংস্রতা ও নিরাপত্তার উদ্বেগের কারণে ১৭ দিন স্থগিত থাকার পর ১ জানুয়ারি পদ্মা সেতু রুটে ট্রেন চলাচল আবার শুরু হয়েছে।",
+        "summary_en": "Train services on the Padma Bridge route resumed on 1 January after a 17-day suspension due to violence and security concerns.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -41,349 +279,114 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T17:01:16.670131+00:00",
-        "lead_bn": "থার্টি ফার্স্ট নাইট উদযাপনের সময় গোলমাল, আতশবাজি, উচ্চস্বরে গান এবং ফানুসের আগুনে সৃষ্ট অগ্নিকাণ্ডের অভিযোগে জাতীয় জরুরি সেবা ৯৯৯ নম্বরে ৬৮৯টি কল এসেছে।",
-        "lead_en": "Bangladesh’s National Emergency Service 999 has received 689 calls over noise, fireworks, loud music and sky lantern fires during New Year celebrations.",
+        "published_at": "2027-01-01T15:50:00+00:00",
+        "lead_bn": "হিংস্রতা ও নিরাপত্তার উদ্বেগের কারণে ১৭ দিন স্থগিত থাকার পর ১ জানুয়ারি পদ্মা সেতু রুটে ট্রেন চলাচল আবার শুরু হয়েছে।",
+        "lead_en": "Train services on the Padma Bridge route resumed on 1 January after a 17-day suspension due to violence and security concerns.",
         "bullets_bn": [
-          "এই তালিকার মধ্যে ফানুস থেকে লাগা দুটি অগ্নিকাণ্ডের খবরও অন্তর্ভুক্ত রয়েছে।",
-          "৯৯৯ নম্বরের গণমাধ্যম ও জনসংযোগ কর্মকর্তা পুলিশ পরিদর্শক আনোয়ার সাত্তার এক বিবৃতিতে এই তথ্য জানান।",
-          "দেশজুড়ে আসা এই কলের মধ্যে ঢাকা মেট্রোপলিটন এলাকা থেকেই এসেছে ২৬৭টি কল।"
+          "বাংলাদেশ রেলওয়ের সিদ্ধান্ত অনুযায়ী ঢাকা-বেনাপোল রুটের আন্তঃনগর রূপসী বাংলা এক্সপ্রেস চলাচল শুরু করেছে।",
+          "নিরাপত্তার কারণে আপাতত ভাঙ্গাসহ তিনটি স্টেশনে ট্রেন থামবে না বলে বাংলাদেশ রেলওয়ের নিয়ন্ত্রণ আদেশে জানানো হয়েছে।",
+          "বাংলাদেশ রেলওয়ের জনসংযোগ ও পরিবহন কর্মকর্তা আনিসুর রহমান জানিয়েছেন, এই রুটে আন্তঃনগর ট্রেন চলাচল ধাপে ধাপে শুরু হচ্ছে।"
         ],
         "bullets_en": [
-          "The tally includes reports of two fires caused by the lanterns.",
-          "Police Inspector Anwar Sattar, media and public relations officer of 999, said this in a statement on Friday.",
-          "Out of the calls received from across the country, 267 came from the Dhaka metropolitan area."
+          "Following a decision by Bangladesh Railway, the intercity Ruposhi Bangla Express on the Dhaka-Benapole route resumed operations.",
+          "According to a control order issued by Bangladesh Railway, trains will not stop at three specified stations due to security concerns.",
+          "Bangladesh Railway Public Relations and Transport Officer Anisur Rahman said intercity train services on the route began resuming in phases."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "পুলিশ থানাগুলোয় টহল গাড়ি ও জনবলের ঘাটতি থাকায় কিছু ক্ষেত্রে জরুরি সেবার সাড়ায় বিলম্ব হয়েছে। ঘটনার পরিধি এবং এই স্বল্পতার কারণে ৯৯৯ থেকে তাৎক্ষণিকভাবে সংশ্লিষ্ট থানায় যোগাযোগ করা হলেও সাড়া দিতে দেরি হয়। তবে গোলমাল, আতশবাজি এবং উচ্চস্বরে গান বাজানোর অভিযোগগুলোর জন্য আলাদা কোনো হিসাব পাওয়া যায়নি।",
-        "details_en": "Police stations were short of patrol vehicles and personnel, which slowed the response in some cases. The service immediately contacted the relevant stations, but the scale of incidents and shortages caused delays. No separate count is available for noise, fireworks and loud music complaints.",
-        "hook_bn": "থার্টি ফার্স্ট নাইটে ৯৯৯ নম্বরে ৬৮৯ কল",
-        "kicker_bn": "জরুরি সেবা",
+        "impact_bn": "খুলনা, যশোর, বেনাপোল ও অন্যান্য দক্ষিণাঞ্চলের যাত্রীরা রেল সেবা পেলেও ভাঙ্গা জংশন এবং মুকসুদপুর ও কাশিয়ানী স্টেশনের স্থানীয় যাত্রীরা আপাতত এই তিনটি স্টেশনে ট্রেন থেকে উঠতে বা নামতে পারবেন না।",
+        "impact_en": "While passengers travelling to Khulna, Jashore, Benapole and other southern destinations will have access to rail services, local passengers will not be able to board or get off trains at the three specified stations.",
+        "details_bn": "নিরাপত্তার উদ্বেগের কারণে ঢাকার সঙ্গে গোপালগঞ্জের মধ্যে চলাচলকারী অভিযাত্রী কমিউটার ট্রেন পরবর্তী সময়ে চালু হবে। এ ছাড়া রাজশাহী ও গোপালগঞ্জের টুঙ্গিপাড়ার মধ্যে চলাচলকারী টুঙ্গিপাড়া এক্সপ্রেস আপাতত শুধু রাজশাহী ও রাজবাড়ীর মধ্যে চলবে এবং রাজবাড়ী ও টুঙ্গিপাড়ার মধ্যে চলাচলকারী কয়েকটি স্থানীয় ট্রেন পরবর্তী নির্দেশ না দেওয়া পর্যন্ত স্থগিত থাকবে।",
+        "details_en": "The Abhijatri commuter train operating between Dhaka and Gopalganj will resume services at a later date. The Tungipara Express will run only between Rajshahi and Rajbari for the time being, while several local trains operating between Rajbari and Tungipara will remain suspended until further notice.",
+        "hook_bn": "পদ্মা সেতু দিয়ে ১৭ দিন পর ট্রেন চলাচল শুরু",
+        "kicker_bn": "নতুন তারিখ",
         "beats_bn": [
-          "৬৮৯ কল",
-          "৯৯৯ নম্বর",
-          "থার্টি ফার্স্ট নাইট"
+          "ট্রেন চলাচল শুরু",
+          "পদ্মা সেতু",
+          "১৭ দিন পর"
         ],
-        "share_value": false,
-        "question_bn": "আপনার এলাকায় থার্টি ফার্স্ট নাইট উদযাপনের সময় কি এ ধরনের কোনো ঘটনা ঘটেছে?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T17:02:25.024241+00:00"
-      }
-    },
-    {
-      "story_id": "7357e4e9-9bbd-540b-bccc-103b0924c681",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fecxgu1e8%2FDU.jpg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-01T14:14:54+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.1151,
-      "sources": [
-        {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/politics/8u6uxupfhe",
-          "title": "প্রতিষ্ঠাবার্ষিকীর সমাবেশ শেষে টিএসসি এলাকায় ছাত্রদলের দুই পক্ষের সংঘর্ষ",
-          "snippet": "প্রতিষ্ঠাবার্ষিকীর সমাবেশ শেষে টিএসসি এলাকায় ছাত্রদলের দুই পক্ষের সংঘর্ষ"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/chhatra-dal-factions-clash-near-dus-tsc-after-48th-founding-anniversary-rally-1648976",
-          "title": "Chhatra Dal factions clash near DU's TSC after 48th founding anniversary rally",
-          "snippet": "Chhatra Dal factions clash near DU's TSC after 48th founding anniversary rally"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "টিএসসি এলাকায় ছাত্রদলের দুই পক্ষের সংঘর্ষ",
-        "title_en": "Chhatra Dal factions clash near TSC",
-        "summary_bn": "রাজধানীর টিএসসি-সংলগ্ন এলাকায় ছাত্রদলের প্রতিষ্ঠাবার্ষিকীর সমাবেশ শেষে সংগঠনটির দুই পক্ষের মধ্যে সংঘর্ষ ও মারধরের ঘটনা ঘটেছে।",
-        "summary_en": "Activists of two factions of Chhatra Dal clashed near the TSC area after the founding anniversary rally.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T14:14:54+00:00",
-        "lead_bn": "রাজধানীর টিএসসি-সংলগ্ন এলাকায় ছাত্রদলের প্রতিষ্ঠাবার্ষিকীর সমাবেশ শেষে সংগঠনটির দুই পক্ষের মধ্যে সংঘর্ষ ও মারধরের ঘটনা ঘটেছে।",
-        "lead_en": "Activists of two factions of Chhatra Dal clashed near the TSC area after the founding anniversary rally.",
-        "bullets_bn": [
-          "ছাত্রদলের ৪৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে কেন্দ্রীয় শহীদ মিনারে এ ছাত্রসমাবেশ আয়োজিত হয়েছিল।",
-          "সমাবেশস্থলে বসার জায়গা নিয়ে প্রথমে দুই পক্ষের মধ্যে বিরোধ, ধাক্কাধাক্কি ও বোতল-ছোড়াছুড়ির ঘটনা ঘটে।",
-          "সংঘর্ষে দুই পক্ষের কয়েকজন আহত হয়েছেন এবং একজনকে রিকশায় করে হাসপাতালে নিয়ে যেতে দেখা গেছে।"
-        ],
-        "bullets_en": [
-          "The student rally was organised at the Central Shaheed Minar to mark the 48th founding anniversary of Chhatra Dal.",
-          "A dispute over seating arrangements at the venue initially led to pushing, shoving and bottle-throwing.",
-          "Several activists from both sides were injured in the clash, and one person was seen being taken to hospital by rickshaw."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "জাতীয়তাবাদী ছাত্রদলের ৪৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে আয়োজিত ছাত্রসমাবেশে প্রধান অতিথি হিসেবে উপস্থিত ছিলেন প্রধানমন্ত্রী ও বিএনপির চেয়ারম্যান তারেক রহমান। সমাবেশ শেষে বিকেল সোয়া পাঁচটার দিকে টিএসসি-সংলগ্ন এলাকায় দুই পক্ষের মধ্যে সংঘর্ষ বাধে। ঢাকা বিশ্ববিদ্যালয় শাখা ছাত্রদলের নেতা-কর্মীরা এক পক্ষে এবং সরকারি তিতুমীর কলেজ ও সরকারি বাঙলা কলেজ শাখা ছাত্রদলের নেতা-কর্মীরা অপর পক্ষে ছিলেন। এ সময় লাঠি ও পাইপ হাতে কয়েকজন নেতা-কর্মীকে অন্যদের মারধর করতে দেখা যায়।",
-        "details_en": "Prime Minister and BNP Chairman Tarique Rahman attended the student rally as the chief guest for the 48th founding anniversary of Jatiyatabadi Chhatra Dal. The clash broke out near the TSC area at around 5:15 pm after the rally ended. Activists of the Dhaka University branch of Chhatra Dal were on one side, while activists from the Government Titumir College and Government Bangla College branches were on the other. During the incident, several leaders and activists were seen beating others with sticks and pipes.",
-        "hook_bn": "টিএসসি এলাকায় ছাত্রদলের দুই পক্ষের সংঘর্ষ",
-        "kicker_bn": null,
-        "beats_bn": [
-          "সংঘর্ষ",
-          "টিএসসি এলাকা",
-          "ছাত্রদলের দুই পক্ষ"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T17:02:25.024241+00:00"
-      }
-    },
-    {
-      "story_id": "becdc095-f67d-53d6-b35a-363a21cc8223",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1734196242004-9efe25f2cc13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8ZmF0aGVyJTIwYWNjdXNlZCUyMGtpbGxpbmclMjBzb24lMjBnb3Zlcm5tZW50fGVufDF8MHx8fDE3OTg4MjI5Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2027-01-01T16:50:01+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.8624,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1196385",
-          "title": "টাঙ্গাইলে ২০ হাজার টাকার জন্য ছেলেকে হত্যা করলো বাবা",
-          "snippet": "টাঙ্গাইলে ২০ হাজার টাকার জন্য ছেলেকে হত্যা করলো বাবা"
-        },
-        {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/509733",
-          "title": "টাকা চুরির দায়ে ছেলেকে পিটিয়ে হত্যার অভিযোগ বাবা বিরুদ্ধে",
-          "snippet": "টাকা চুরির দায়ে ছেলেকে পিটিয়ে হত্যার অভিযোগ বাবা বিরুদ্ধে"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "টাঙ্গাইলে ২০ হাজার টাকার জন্য ছেলেকে হত্যার অভিযোগ বাবার বিরুদ্ধে",
-        "title_en": "Father accused of killing son over twenty thousand taka in Tangail",
-        "summary_bn": "টাঙ্গাইলের সখীপুরে ২০ হাজার টাকার জন্য নীরব হোসেন নামে এক কিশোরকে পিটিয়ে হত্যার অভিযোগ উঠেছে তার বাবা সোহেল মিয়ার বিরুদ্ধে।",
-        "summary_en": "A father named Sohel Mia has been accused of beating his teenage son Nira Hossain to death over twenty thousand taka in Sakhipur, Tangail.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T16:50:01+00:00",
-        "lead_bn": "টাঙ্গাইলের সখীপুরে ২০ হাজার টাকার জন্য নীরব হোসেন নামে এক কিশোরকে পিটিয়ে হত্যার অভিযোগ উঠেছে তার বাবা সোহেল মিয়ার বিরুদ্ধে।",
-        "lead_en": "A father named Sohel Mia has been accused of beating his teenage son Nira Hossain to death over twenty thousand taka in Sakhipur, Tangail.",
-        "bullets_bn": [
-          "নিহত নীরব হোসেনের বয়স ১৩ বছর এবং অভিযুক্ত বাবা সোহেল মিয়ার বয়স ৪০ বছর।",
-          "আরেক প্রতিবেদনে টাকা চুরির দায়ে ছেলেকে পিটিয়ে হত্যার অভিযোগ করা হয়েছে।",
-          "ঘটনাটি টাঙ্গাইলের সখীপুর উপজেলায় ঘটেছে বলে জানানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "The deceased teenager Nira Hossain was thirteen years old and the accused father Sohel Mia was forty years old.",
-          "Another report accused the father of beating his son to death on the charge of stealing money.",
-          "It was reported that the incident took place in Sakhipur upazila of Tangail."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "সখীপুরে ছেলেকে পিটিয়ে হত্যার অভিযোগ বাবার বিরুদ্ধে",
-        "kicker_bn": null,
-        "beats_bn": [
-          "হত্যার অভিযোগ",
-          "সখীপুর",
-          "ছেলের মৃত্যু"
-        ],
-        "share_value": false,
-        "question_bn": null
+        "share_value": true,
+        "question_bn": "পদ্মা সেতু রুটে ট্রেন চলাচল শুরু হওয়ায় আপনার যাতায়াতে কী ধরনের সুবিধা হলো?"
       },
       "desk_importance": 6.0,
       "outlet_count": 2,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T17:02:25.024241+00:00"
+        "checked_at": "2027-01-01T18:01:56.475599+00:00"
       }
     },
     {
-      "story_id": "92f2cf99-4879-515a-b363-997870b0d036",
-      "primary_category": "world_diplomacy",
+      "story_id": "092fa80b-eb6d-50b7-acad-38d0bfe51f4f",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
+        "sports_fitness"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#BangladeshArmy",
+        "#BangladeshAnsar",
+        "#FederationCup",
+        "#TableTennis"
       ],
-      "image_url": "https://images.unsplash.com/photo-1740220520787-92e84c27a15c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8eWVhciUyMGJlZ2lucyUyMGdhemElMjB0aHJvdWdoJTIwZGlwbG9tYWN5fGVufDF8MHx8fDE3OTg4MjI5NDB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_url": "https://www.thedailystar.net/sites/default/files/2027-01/WhatsApp%20Image%202027-01-01%20at%208.14.59%20PM.jpeg",
       "image_caption": null,
-      "published_at": "2027-01-01T15:59:04+00:00",
+      "published_at": "2027-01-01T14:29:33+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3892,
+      "importance_score": 5.0,
+      "rank_score": 2.0386,
       "sources": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1196379",
-          "title": "শোক, মৃত্যু ও ধ্বংসের মধ্য দিয়ে গাজায় নতুন বছরের শুরু",
-          "snippet": "শোক, মৃত্যু ও ধ্বংসের মধ্য দিয়ে গাজায় নতুন বছরের শুরু"
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/more-sports/news/bangladesh-army-sweep-federation-cup-table-tennis-titles-4375281",
+          "title": "Bangladesh Army sweep Federation Cup table tennis titles",
+          "snippet": "Bangladesh Army sweep Federation Cup table tennis titles"
         }
       ],
       "daily_buzz": {
-        "title_bn": "শোক, মৃত্যু ও ধ্বংসের মধ্য দিয়ে গাজায় নতুন বছরের শুরু",
-        "title_en": "New year begins in Gaza through grief, death and destruction",
-        "summary_bn": "২০২৭ সালের প্রথম দিনেই উপত্যকাজুড়ে ইসরায়েলি হামলায় প্রাণ হারিয়েছেন বহু বেসামরিক মানুষ।",
-        "summary_en": "On the first day of the year 2027, many civilian lives were lost in Israeli attacks across the valley.",
+        "title_bn": "বাংলাদেশ সেনাবাহিনী ফেডারেশন কাপ টেবিল টেনিসের পুরুষ ও নারী উভয় শিরোপা জিতেছে।",
+        "title_en": "Bangladesh Army sweep Federation Cup table tennis titles.",
+        "summary_bn": "বাংলাদেশ সেনাবাহিনী বাংলাদেশ আনসারকে ৩-১ ব্যবধানে পরাজিত করে ফেডারেশন কাপ টেবিল টেনিস টুর্নামেন্টের পুরুষ ও নারী উভয় শিরোপা অর্জন করেছে।",
+        "summary_en": "Bangladesh Army clinched both the men's and women's titles at the Federation Cup Table Tennis Tournament, defeating Bangladesh Ansar by 3-1 margins.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
+          "sports_fitness"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T15:59:04+00:00",
-        "lead_bn": "২০২৭ সালের প্রথম দিনেই উপত্যকাজুড়ে ইসরায়েলি হামলায় প্রাণ হারিয়েছেন বহু বেসামরিক মানুষ।",
-        "lead_en": "On the first day of the year 2027, many civilian lives were lost in Israeli attacks across the valley.",
+        "published_at": "2027-01-01T14:29:33+00:00",
+        "lead_bn": "বাংলাদেশ সেনাবাহিনী বাংলাদেশ আনসারকে ৩-১ ব্যবধানে পরাজিত করে ফেডারেশন কাপ টেবিল টেনিস টুর্নামেন্টের পুরুষ ও নারী উভয় শিরোপা অর্জন করেছে।",
+        "lead_en": "Bangladesh Army clinched both the men's and women's titles at the Federation Cup Table Tennis Tournament, defeating Bangladesh Ansar by 3-1 margins.",
         "bullets_bn": [
-          "গাজায় নতুন বছরের শুরু হয়েছে আরও শোক, মৃত্যু ও ধ্বংসের মধ্য দিয়ে।",
-          "২০২৭ সালের প্রথম দিনেই উপত্যকাজুড়ে ইসরায়েলি হামলা চালানো হয়।",
-          "ইসরায়েলি হামলায় উপত্যকাজুড়ে বহু বেসামরিক মানুষ প্রাণ হারিয়েছেন।"
+          "পুরুষদের ফাইনালে সেনাবাহিনীর মহুতাসিন আহমেদ হৃদয় ও রামহিমলিয়ান বাউম জয়লাভ করেন।",
+          "নারীদের ফাইনালে সেনাবাহিনীর খই খই সাই মারমা ও রেশমি তঞ্চঙ্গ্যা জয় পান।",
+          "পুরুষদের তৃতীয় স্থান নির্ধারণী ম্যাচে বিকেএসপি আলফা স্ট্রাইকার্সকে এবং নারীদের বিভাগে বিকেএসপি সিনিয়র বিকেএসপি জুনিয়রকে হারায়।"
         ],
         "bullets_en": [
-          "The new year in Gaza began with more grief, death and destruction.",
-          "Israeli attacks were carried out across the valley on the first day of the year 2027.",
-          "Many civilian lives were lost across the valley due to Israeli attacks."
+          "In the men's final, Army's Muhotasin Ahmed Ridoy and Ramhimlian Bawm secured victories.",
+          "In the women's final, Army's Khoy Khoy Sai Marma and Reshmi Tanchangya claimed wins.",
+          "In the third-place playoffs, BKSP defeated Alpha Strikers in the men's section and BKSP Senior beat BKSP Junior in the women's."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "গাজায় ইসরায়েলি হামলায় মৃত্যু ও ধ্বংস",
-        "kicker_bn": null,
+        "details_bn": "পল্টনের শহীদ তাজউদ্দিন আহমেদ ইনডোর স্টেডিয়ামে অনুষ্ঠিত এই টুর্নামেন্টের ফাইনালে আনসার তীব্র প্রতিদ্বন্দ্বিতা গড়লেও সেনাবাহিনীর জাতীয় প্যাডারদের আটকাতে পারেনি। পুরুষদের ফাইনালে আনসারের নাফিজ ইকবাল এবং নারীদের ফাইনালে সাদিয়া রহমান মৌ নিজ নিজ ম্যাচে জয় পেলেও সেনাবাহিনী সামগ্রিক বিজয়ে শিরোপা নিশ্চিত করে।",
+        "details_en": "Held at the Shaheed Tajuddin Ahmed Indoor Stadium in Paltan, Ansar put up a fight in both finals yet could not contain Army's national paddlers. Ansar's Nafiz Iqbal in the men's section and Sadia Rahman Mou in the women's won their matches, but Army secured the titles overall.",
+        "hook_bn": "ফেডারেশন কাপ টেবিল টেনিসে সেনাবাহিনীর দ্বিমুকুট",
+        "kicker_bn": "টেবিল টেনিস",
         "beats_bn": [
-          "মৃত্যু ও ধ্বংস",
-          "গাজা",
-          "ইসরায়েলি হামলা"
+          "দ্বিমুকুট জয়",
+          "বাংলাদেশ সেনাবাহিনী",
+          "ফেডারেশন কাপ"
         ],
         "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T17:02:25.024241+00:00"
-      }
-    },
-    {
-      "story_id": "d57729b3-d553-57c4-b37c-c2e27d2032ac",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#LosAngeles",
-        "#NationalWeatherService",
-        "#California"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-01T16:37:30+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.9552,
-      "sources": [
-        {
-          "name": "BBC World News",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "title": "Powerful storm threatens second tornado near Los Angeles",
-          "snippet": "Powerful storm threatens second tornado near Los Angeles"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "লস অ্যাঞ্জেলেসে দ্বিতীয় টর্নেডোর ঝুঁকির সতর্কবার্তা দিল আবহাওয়া অধিদপ্তর",
-        "title_en": "Weather service warns of potential second tornado in Los Angeles",
-        "summary_bn": "লস অ্যাঞ্জেলেস এলাকায় দ্বিতীয় একটি টর্নেডো আঘাত হানতে পারে বলে সতর্ক করেছেন কর্মকর্তারা।",
-        "summary_en": "Officials have warned a second tornado could hit the Los Angeles area as a powerful storm continues.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T16:37:30+00:00",
-        "lead_bn": "লস অ্যাঞ্জেলেস এলাকায় দ্বিতীয় একটি টর্নেডো আঘাত হানতে পারে বলে সতর্ক করেছেন কর্মকর্তারা।",
-        "lead_en": "Officials have warned a second tornado could hit the Los Angeles area as a powerful storm continues.",
-        "bullets_bn": [
-          "যুক্তরাষ্ট্রের ন্যাশনাল ওয়েদার সার্ভিস লস অ্যাঞ্জেলেস কাউন্টির জন্য টর্নেডো সতর্কতা জারি করেছে।",
-          "এর আগে আল্টাদেনায় একটি টর্নেডো আঘাত হানে, যার গতিবেগ ছিল ঘণ্টায় অন্তত ৭৫ মাইল।",
-          "দক্ষিণ ক্যালিফোর্নিয়ার কিছু অংশে একটি বন্যা সতর্কতা বহাল রয়েছে এবং জীবননাশক পরিস্থিতির আশঙ্কা করা হচ্ছে।"
-        ],
-        "bullets_en": [
-          "The National Weather Service issued a tornado warning for Los Angeles County.",
-          "A previous tornado tore through nearby Altadena at a speed of at least 75mph.",
-          "A flood watch remains in effect for parts of southern California amid warnings of life-threatening conditions."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "থেকে শুরু হওয়া শক্তিশালী আবহাওয়া সিস্টেমে উচ্চ বাতাস ও ভারী বৃষ্টির ফলে আকস্মিক বন্যা এবং ভূমিধসের সৃষ্টি হয়েছে। অনলাইনে শেয়ার করা ছবিতে দেখা গেছে, শহরের রাস্তায় উড়ে যাওয়া গাছপালা গাড়ি এবং ফুটপাতে আছড়ে পড়ছে। আল্টাদেনায় আঘাত হানা টর্নেডোটি এফ শূন্য মাত্রার ছিল, যা টর্নেডো স্কেলের সর্বনিম্ন রেটিং।",
-        "details_en": "Since the weather system has left a trail of destruction with high winds and heavy rain triggering flash floods and mudslides. Images show downed trees being tossed along city streets and smashing into cars. While the storm is rated an F0, the lowest rating on a tornado scale, it is relatively unusual for the area.",
-        "hook_bn": "লস অ্যাঞ্জেলেসে দ্বিতীয় টর্নেডোর আশঙ্কা",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "টর্নেডোর আশঙ্কা",
-          "লস অ্যাঞ্জেলেস",
-          "দ্বিতীয় ঝড়"
-        ],
-        "share_value": false,
-        "question_bn": null
+        "question_bn": "টেবিল টেনিসে সেনাবাহিনীর এই পারফরম্যান্স নিয়ে আপনার মতামত কী?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
-      "trending": true,
+      "trending": false,
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T17:02:25.024241+00:00"
+        "checked_at": "2027-01-01T18:01:56.475599+00:00"
       }
     }
   ]
