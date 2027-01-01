@@ -1,70 +1,69 @@
 {
-  "updated_at": "2027-01-01T04:00:48.804904",
+  "updated_at": "2027-01-01T05:00:53.382090",
   "total_stories": 4,
   "stories": [
     {
-      "story_id": "399c5f1c-e3a8-58dc-b2d2-2d90502c3dfb",
-      "primary_category": "tech_innovation",
+      "story_id": "d8dcfdfd-6806-5b88-887f-4c862dfb1d56",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "tech_innovation"
+        "sports_fitness"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#Anthropic",
-        "#Claude",
-        "#UmberFinch"
+        "#Sports",
+        "#BangladeshCricket"
       ],
-      "image_url": "https://cdn.mos.cms.futurecdn.net/uspghMRRak5KCns9UMYngD-1920-80.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fvsvcd0y3%2FND-JJGABRIEL-GettyImages-2271231275.webp?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2026-12-31T17:32:23+00:00",
+      "published_at": "2027-01-01T02:57:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 1.3643,
+      "rank_score": 2.2171,
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
-          "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
-          "snippet": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/f6uzwk60v0",
+          "title": "‘কিড মেসি’ গ্যাব্রিয়েল এখন রিয়াল মাদ্রিদের",
+          "snippet": "‘কিড মেসি’ গ্যাব্রিয়েল এখন রিয়াল মাদ্রিদের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ক্লোড ব্যবহারকারীরা অ্যানথ্রপিকের বিরুদ্ধে মামলা করেছেন",
-        "title_en": "Claude users file lawsuit against Anthropic",
-        "summary_bn": "টেক্সাস ও মিশিগানের দুই ব্যবহারকারী গোপন স্ক্যানিং সফটওয়্যার ব্যবহারের অভিযোগে অ্যানথ্রপিকের বিরুদ্ধে একটি শ্রেণিগত মামলা দায়ের করেছেন।",
-        "summary_en": "Two users from Texas and Michigan filed a class action lawsuit against Anthropic over hidden scanning software.",
+        "title_bn": "রিয়াল মাদ্রিদে যোগ দিলেন উইঙ্গার জে জে গ্যাব্রিয়েল",
+        "title_en": "Winger JJ Gabriel has joined Real Madrid",
+        "summary_bn": "ম্যানচেস্টার ইউনাইটেড ছাড়ার ঘোষণা দেওয়ার এক মাস পর 'কিড মেসি' খ্যাত ১৬ বছর বয়সী উইঙ্গার জে জে গ্যাব্রিয়েল তিন বছরের চুক্তিতে রিয়াল মাদ্রিদে যোগ দিয়েছেন।",
+        "summary_en": "One month after announcing his departure from Manchester United, 16-year-old winger JJ Gabriel, known as Kid Messi, has joined Real Madrid on a three-year contract.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation"
+          "sports_fitness"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T17:32:23+00:00",
-        "lead_bn": "টেক্সাস ও মিশিগানের দুই ব্যবহারকারী গোপন স্ক্যানিং সফটওয়্যার ব্যবহারের অভিযোগে অ্যানথ্রপিকের বিরুদ্ধে একটি শ্রেণিগত মামলা দায়ের করেছেন।",
-        "lead_en": "Two users from Texas and Michigan filed a class action lawsuit against Anthropic over hidden scanning software.",
+        "published_at": "2027-01-01T02:57:00+00:00",
+        "lead_bn": "ম্যানচেস্টার ইউনাইটেড ছাড়ার ঘোষণা দেওয়ার এক মাস পর 'কিড মেসি' খ্যাত ১৬ বছর বয়সী উইঙ্গার জে জে গ্যাব্রিয়েল তিন বছরের চুক্তিতে রিয়াল মাদ্রিদে যোগ দিয়েছেন।",
+        "lead_en": "One month after announcing his departure from Manchester United, 16-year-old winger JJ Gabriel, known as Kid Messi, has joined Real Madrid on a three-year contract.",
         "bullets_bn": [
-          "আম্বার ফিঞ্চ নামের সফটওয়্যারটি হার্ডওয়্যার শনাক্তকারী, নেটওয়ার্কের বিবরণ এবং সেশনের কার্যক্রম রেকর্ড করতে পারত।",
-          "অ্যানথ্রপিক জানিয়েছে, এটি দশ শতাংশের কম অ্যাকাউন্টে চালানো জালিয়াতি রোধের একটি পরীক্ষা ছিল।",
-          "ক্যালিফোর্নিয়ার উত্তর জেলা আদালতে দাখিল করা অভিযোগে এগারোটি কারণের কথা উল্লেখ করা হয়েছে।"
+          "উভয় ক্লাবের চমৎকার প্রাতিষ্ঠানিক সম্পর্কের কাঠামোর মধ্যে সমঝোতার মাধ্যমে এই দলবদল সম্পন্ন হয়।",
+          "রিয়াল মাদ্রিদের বিবৃতিতে জানানো হয়, গ্যাব্রিয়েল ক্লাবটির যুব একাডেমিতে যোগ দেবেন।",
+          "ইনস্টাগ্রাম পোস্টে গ্যাব্রিয়েল উল্লেখ করেন যে রিয়াল মাদ্রিদে সই করা তাঁর জন্য বিশাল সম্মানের বিষয়।"
         ],
         "bullets_en": [
-          "The software named Umber Finch could log hardware identifiers, network details, and session activity.",
-          "Anthropic stated this was a fraud prevention test run across fewer than ten percent of accounts.",
-          "The complaint filed in the Northern District of California pleads eleven causes of action."
+          "The transfer was completed through an agreement within the framework of excellent institutional relations between both clubs.",
+          "Real Madrid stated that Gabriel will join the club's youth academy.",
+          "Gabriel noted in an Instagram post that signing for Real Madrid is a huge honor for him."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "আম্বার ফিঞ্চ গত পনেরো ডিসেম্বর একটি ডেস্কটপ আপডেটের মাধ্যমে চালু করা হয়েছিল এবং এটি ব্যবহারকারীর সম্মতি ছাড়াই সক্রিয় হতো। লিটলোডারসিসির প্রধান ডেভেলপারের মাধ্যমে এক্সে প্রকাশের পর ব্যবহারকারীরা বিষয়টি জানতে পারেন। পরবর্তীতে অ্যানথ্রপিক সফটওয়্যারটি অপসারণের ঘোষণা দেয় এবং সংগৃহীত তথ্য মুছে ফেলার প্রতিশ্রুতি দেয়।",
-        "details_en": "Umber Finch was introduced in a desktop update on December fifteen and operated without user consent. Users only became aware after it was reported on X by the principal developer of LiteLoaderCC. Anthropic later announced the removal of Umber Finch and promised to delete collected information.",
-        "hook_bn": "গোপন সফটওয়্যার ব্যবহারের অভিযোগে অ্যানথ্রপিকের বিরুদ্ধে মামলা",
-        "kicker_bn": "আইনি পদক্ষেপ",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "রিয়াল মাদ্রিদে যোগ দিলেন জে জে গ্যাব্রিয়েল",
+        "kicker_bn": null,
         "beats_bn": [
-          "গোপন সফটওয়্যার",
-          "অ্যানথ্রপিক মামলা",
-          "ব্যবহারকারী ক্ষোভ"
+          "যোগ দিলেন",
+          "জে জে গ্যাব্রিয়েল",
+          "রিয়াল মাদ্রিদ"
         ],
         "share_value": false,
-        "question_bn": "প্রযুক্তি প্রতিষ্ঠানগুলোর গোপন ডেটা সংগ্রহ রোধে ব্যবহারকারীদের আরও কী ধরনের আইনি সুরক্ষা থাকা উচিত বলে আপনি মনে করেন?"
+        "question_bn": "ম্যানচেস্টার ইউনাইটেড ছেড়ে রিয়াল মাদ্রিদে জে জে গ্যাব্রিয়েলের যোগ দেওয়াকে আপনি কীভাবে দেখছেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -72,71 +71,72 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T04:01:55.910915+00:00"
+        "checked_at": "2027-01-01T05:02:07.663639+00:00"
       }
     },
     {
-      "story_id": "75a42e11-5f93-5604-819f-75916b7b79c6",
-      "primary_category": "tech_innovation",
+      "story_id": "a50d01ac-2545-5c81-857d-9495b3849b78",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "tech_innovation",
-        "economy_business"
+        "economy_business",
+        "world_diplomacy"
       ],
       "region": "national",
       "tags": [
-        "#OpenAI",
-        "#Anthropic",
-        "#RiemannHypothesis"
+        "#ForeignLoan",
+        "#DebtServicing",
+        "#ERD",
+        "#ForeignReserves"
       ],
-      "image_url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_13f4687fe556b27129575a8db9662bfc.jpg",
       "image_caption": null,
-      "published_at": "2026-12-31T19:27:58+00:00",
+      "published_at": "2027-01-01T05:01:19.676585+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 7.0,
-      "rank_score": 2.9887,
+      "rank_score": 4.8979,
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-          "title": "AI is coming up with math that even experts find strange",
-          "snippet": "AI is coming up with math that even experts find strange"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/debt-repayments-outpace-foreign-loan-inflows-in-jul-nov-fy27",
+          "title": "Debt repayments outpace foreign loan inflows in Jul-Nov FY27",
+          "snippet": "Debt repayments outpace foreign loan inflows in Jul-Nov FY27"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কৃত্রিম বুদ্ধিমত্তার তৈরি করা গণিত দেখে বিস্মিত বিশেষজ্ঞরা",
-        "title_en": "AI is coming up with math that even experts find strange",
-        "summary_bn": "ওপেনএআইয়ের কৃত্রিম বুদ্ধিমত্তা এজেন্টরা গণিত ও কম্পিউটার বিজ্ঞানে নতুন সাফল্যের সন্ধানে কাজ শুরু করেছে।",
-        "summary_en": "OpenAI turned its AI agents loose to go hunting for breakthroughs in math and computer science.",
+        "title_bn": "বিদেশি ঋণের কিস্তি পরিশোধের পরিমাণ ছাড়াল নতুন ঋণ ছাড়কে।",
+        "title_en": "Foreign loan repayments outpace fresh disbursements in July-November.",
+        "summary_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বিদেশি ঋণের আসল ও সুদ বাবদ পরিশোধের পরিমাণ নতুন ছাড় পাওয়া ঋণের তুলনায় প্রায় ৬৭ কোটি ডলার বেশি হয়েছে।",
+        "summary_en": "Bangladesh repaid around $670 million more in principal and interest on foreign loans than it received in fresh loan disbursements during the first five months of the current fiscal year.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "economy_business"
+          "economy_business",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2026-12-31T19:27:58+00:00",
-        "lead_bn": "ওপেনএআইয়ের কৃত্রিম বুদ্ধিমত্তা এজেন্টরা গণিত ও কম্পিউটার বিজ্ঞানে নতুন সাফল্যের সন্ধানে কাজ শুরু করেছে।",
-        "lead_en": "OpenAI turned its AI agents loose to go hunting for breakthroughs in math and computer science.",
+        "published_at": "2027-01-01T05:01:19.676585+00:00",
+        "lead_bn": "চলতি অর্থবছরের প্রথম পাঁচ মাসে বিদেশি ঋণের আসল ও সুদ বাবদ পরিশোধের পরিমাণ নতুন ছাড় পাওয়া ঋণের তুলনায় প্রায় ৬৭ কোটি ডলার বেশি হয়েছে।",
+        "lead_en": "Bangladesh repaid around $670 million more in principal and interest on foreign loans than it received in fresh loan disbursements during the first five months of the current fiscal year.",
         "bullets_bn": [
-          "টেন্সর জ্যামিতি ব্যবহার করে এআই রিমানের অনুমান সমাধান করেছে।",
-          "অক্সফোর্ডের সংখ্যা তাত্ত্বিক জেমস মেনার্ড বলেছেন নতুন গণিতটি তাঁর কাছে সম্পূর্ণ অদ্ভুত ঠেকছে।",
-          "মানুষ এখনো বড় প্রশ্নগুলো তৈরি করছে এবং পদার্থবিদ্যা ও জীববিদ্যা কৃত্রিম বুদ্ধিমত্তার জন্য আরও কঠিন হবে।"
+          "অর্থনৈতিক সম্পর্ক বিভাগের অর্থনৈতিক তথ্যানুযায়ী, জুলাই থেকে নভেম্বর সময়ে উন্নয়ন সহযোগীরা ১৩৫ কোটি ডলার ছাড় করেছে।",
+          "আলোচ্য সময়ে সরকার বিদেশি ঋণ পরিশোধে প্রায় ২০২ কোটি ডলার ব্যয় করেছে, যার মধ্যে ১৩০ কোটি ডলার আসল ও ৭১ কোটি ১৭ লাখ ডলার সুদ।",
+          "ঋণ পরিশোধ ও ছাড়ের অনুপাত প্রায় ১৫০ শতাংশে দাঁড়িয়েছে, যার ফলে বৈদেশিক মুদ্রার রিজার্ভের ওপর অতিরিক্ত চাপ তৈরি হয়েছে।"
         ],
         "bullets_en": [
-          "Using tensor geometry, the AI agents cracked the Riemann hypothesis.",
-          "Oxford number theorist James Maynard says the math looks totally strange to him.",
-          "Humans still came up with the big questions, and physics and biology will be tougher for AI."
+          "External development partners disbursed $1.35 billion in loans between July and November, according to Economic Relations Division data.",
+          "The government spent around $2.02 billion on foreign debt servicing, including $1.30 billion in principal and $711.73 million in interest.",
+          "The debt repayment-to-disbursement ratio stood at around 150 per cent, putting additional pressure on foreign exchange reserves."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ওপেনএআইয়ের এজেন্টরা কম্পিউটার চিপের ভেতরের লজিক সার্কিট নিয়ে কাজ করার পর এই পদ্ধতি তৈরি করে এবং পরে অ্যালজেব্রা সমস্যা ও রিমানের অনুমানের ক্ষেত্রে একই কৌশল প্রয়োগ করে। এর তিন সপ্তাহ আগে অ্যানথ্রোপিকের একজন গবেষক ক্লাউড সফটওয়্যার ব্যবহার করে একটি প্রমাণের ঘোষণা দেন। অন্যদিকে স্ট্যানফোর্ডের গবেষক আলেসান্দ্রো মাসুলোর একটি প্রমাণ এআই-মুক্ত বলে বর্ণনা করা হয়েছে। গুগলের এআই গবেষণা টুল জেমিনি নোটবুকের লেখক স্টিভেন জনসন জানান, বেশিরভাগ ধারণাই পুরনোর সংমিশ্রণ এবং দরকারী হলে সেগুলোকে নতুন ধারণা হিসেবে দেখতে হবে।",
-        "details_en": "The method grew out of the AI's work on logic circuits inside computer chips before being applied to an algebra problem and the Riemann hypothesis. An Anthropic researcher previously announced a proof using Claude software, while Stanford researcher Alessandro Masullo released an AI-free proof. Google AI research tool writer Steven Johnson notes that most ideas are remixes of older ones.",
-        "hook_bn": "গণিতের নতুন তত্ত্ব তৈরি করছে কৃত্রিম বুদ্ধিমত্তা",
-        "kicker_bn": null,
+        "details_bn": "অর্থনৈতিক সম্পর্ক বিভাগের প্রকাশিত প্রোভিশনাল তথ্যে দেখা গেছে, আগের অর্থবছরের একই সময়ের তুলনায় চলতি অর্থবছরের প্রথম পাঁচ মাসে প্রকৃত বিদেশি ঋণ ছাড় ৩২ শতাংশের বেশি কমে ১৩৫ কোটি ডলারে নেমেছে। একই সময়ে বৈদেশিক ঋণ পরিশোধের খরচ মূলত আসল ও সুদ পরিশোধ বাড়ার কারণে অব্যাহতভাবে বৃদ্ধি পেয়েছে, যেখানে আগের অর্থবছরের একই সময়ে মোট পরিশোধের পরিমাণ ছিল ১৮৯ কোটি ডলার।",
+        "details_en": "Actual foreign loan disbursements fell by more than 32 per cent to $1.35 billion during the July-November period from $1.99 billion in the corresponding period of the previous fiscal year, while total debt servicing expenditure rose from $1.89 billion, according to provisional Economic Relations Division data.",
+        "hook_bn": "বিদেশি ঋণ পরিশোধ ছাড়াল নতুন ঋণ",
+        "kicker_bn": "ঋণ পরিশোধ",
         "beats_bn": [
-          "গণিতের নতুন তত্ত্ব",
-          "কৃত্রিম বুদ্ধিমত্তা",
-          "বিশেষজ্ঞরা বিস্মিত"
+          "ঋণ পরিশোধ বেশি",
+          "বিদেশি ঋণ",
+          "৬৭ কোটি ডলার"
         ],
         "share_value": false,
         "question_bn": null
@@ -147,142 +147,141 @@
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T04:01:55.910915+00:00"
+        "checked_at": "2027-01-01T05:02:07.663639+00:00"
       }
     },
     {
-      "story_id": "a34430d8-95ce-59bc-b7a8-5eaf89712a09",
+      "story_id": "4ec23407-792d-5e8b-b02b-298d8405e2d8",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshBank",
+        "#Taka",
+        "#REER"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_e02cebaf3cd6dc6e9b1c8bf1ee46e88b.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-01T05:01:19.676585+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5985,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/overvaluation-of-taka-eases",
+          "title": "Overvaluation of Taka eases",
+          "snippet": "Overvaluation of Taka eases"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নভেম্বরে টাকার অতিমূল্যায়ন কিছুটা কমেছে",
+        "title_en": "Overvaluation of Taka eases slightly in November",
+        "summary_bn": "বাংলাদেশ ব্যাংকের সর্বশেষ তথ্য অনুযায়ী, নভেম্বরে দেশের প্রকৃত কার্যকর বিনিময় হার ১ দশমিক ১২ শতাংশ কমে যাওয়ায় টাকার অতিমূল্যায়ন কিছুটা হ্রাস পেয়েছে।",
+        "summary_en": "The overvaluation of the taka eased slightly in November with the real effective exchange rate declining by 1.12 per cent, according to Bangladesh Bank.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T05:01:19.676585+00:00",
+        "lead_bn": "বাংলাদেশ ব্যাংকের সর্বশেষ তথ্য অনুযায়ী, নভেম্বরে দেশের প্রকৃত কার্যকর বিনিময় হার ১ দশমিক ১২ শতাংশ কমে যাওয়ায় টাকার অতিমূল্যায়ন কিছুটা হ্রাস পেয়েছে।",
+        "lead_en": "The overvaluation of the taka eased slightly in November with the real effective exchange rate declining by 1.12 per cent, according to Bangladesh Bank.",
+        "bullets_bn": [
+          "নভেম্বরে প্রকৃত কার্যকর বিনিময় হার বা রিউয়ার কমে ১০৬ দশমিক ৯৪ পয়েন্টে দাঁড়িয়েছে, যা অক্টোবরে ছিল ১০৮ দশমিক ১৫।",
+          "প্রধান বাণিজ্য অংশীদারদের মুদ্রার বিপরীতে টাকা প্রায় ৭ শতাংশ অতিমূল্যায়িত রয়েছে বলে সর্বশেষ তথ্যে দেখা গেছে।",
+          "টাকার বিনিময় হারের এই গতিশীলতা বৈদেশিক মূল্য প্রতিযোগিতায় কিছুটা উন্নতির ইঙ্গিত দেয়।"
+        ],
+        "bullets_en": [
+          "The real effective exchange rate stood at 106.94 in November, down from 108.15 in October, according to the central bank.",
+          "The latest reading suggests that the taka remained overvalued by nearly 7.0 per cent against major trading partners.",
+          "The movement indicates a modest improvement in the country's external price competitiveness, although the local currency remains significantly overvalued."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রকৃত কার্যকর বিনিময় হার হলো একটি আন্তর্জাতিকভাবে স্বীকৃত নির্দেশক, যা প্রধান বাণিজ্য অংশীদারদের মুদ্রার বিপরীতে দেশের মুদ্রার আপেক্ষিক মান মূল্যায়নে ব্যবহৃত হয়। এটি অংশীদার মুদ্রার বাণিজ্য-ভারযুক্ত আন্দোলন এবং মুদ্রাস্ফীতির পার্থক্যের জন্য নামমাত্র বিনিময় হার সমন্বয় করে। উচ্চ প্রকৃত কার্যকর বিনিময় হার দেশীয় উৎপাদিত পণ্য বিদেশি ক্রেতাদের কাছে অপেক্ষাকৃত ব্যয়বহুল করে তোলে, যা রপ্তানি প্রতিযোগিতাকে ক্ষুণ্ণ করতে পারে।",
+        "details_en": "The REER is an internationally recognised indicator used to assess the relative value of a country's currency against those of its major trading partners. It adjusts the nominal exchange rate for differences in inflation and trade-weighted movements in partner currencies. A persistently elevated REER makes domestically produced goods relatively more expensive for overseas buyers, potentially undermining export competitiveness.",
+        "hook_bn": "নভেম্বরে কমেছে টাকার অতিমূল্যায়ন",
+        "kicker_bn": null,
+        "beats_bn": [
+          "অতিমূল্যায়ন কমল",
+          "নভেম্বর মাস",
+          "বাংলাদেশ ব্যাংক"
+        ],
+        "share_value": false,
+        "question_bn": "টাকার অতিমূল্যায়ন কমার এই প্রবণতা দেশের সামগ্রিক আমদানির ওপর কী প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T05:02:07.663639+00:00"
+      }
+    },
+    {
+      "story_id": "8150ef5b-0ce1-52db-b5ce-74e1ba64ddb5",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#Cuba",
-        "#UnitedStates",
-        "#CarlosFernandezdeCossio",
-        "#Havana"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/30cv42/article71878852.ece/alternates/LANDSCAPE_1200/APTOPIX_Cuba_US_35142.jpg",
+      "image_url": "https://images.unsplash.com/photo-1642864835712-a9e172ceeafe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YXR0YWNrJTIwb2lsJTIwdGFua2VyJTIwc3RyYWl0JTIwZGlwbG9tYWN5fGVufDF8MHx8fDE3OTg3Nzk3Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2027-01-01T02:00:00+00:00",
+      "published_at": "2027-01-01T04:16:21+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.7587,
+      "importance_score": 6.0,
+      "rank_score": 3.446,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
-          "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-          "snippet": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1196185",
+          "title": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা, নিখোঁজ ২ ভারতীয় নাবিক",
+          "snippet": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা, নিখোঁজ ২ ভারতীয় নাবিক"
         }
       ],
       "daily_buzz": {
-        "title_bn": "কিউবায় মার্কিন হামলার পর সংলাপের ইঙ্গিত দিয়েছেন দেশটির উপপররাষ্ট্রমন্ত্রী।",
-        "title_en": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence.",
-        "summary_bn": "মার্কিন হামলার কয়েক দিন পর কিউবার উপপররাষ্ট্রমন্ত্রী কার্লোস ফের্নান্দেস দে কোস্রিও কাঠামোগত ও দায়িত্বশীল সংলাপের সম্ভাবনার কথা জানিয়েছেন।",
-        "summary_en": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío has said the possibility of structured and responsible dialogue exists days after U.S. strikes.",
+        "title_bn": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা, নিখোঁজ দুই ভারতীয় নাবিক",
+        "title_en": "Attack on oil tanker in Strait of Hormuz, two Indian sailors missing",
+        "summary_bn": "হরমুজ প্রণালিতে একটি তেলবাহী জাহাজে হামলার ঘটনায় দুই ভারতীয় নাবিকসহ তিনজন নিখোঁজ হয়েছেন।",
+        "summary_en": "Three people, including two Indian sailors, are missing following an attack on an oil tanker in the Strait of Hormuz.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T02:00:00+00:00",
-        "lead_bn": "মার্কিন হামলার কয়েক দিন পর কিউবার উপপররাষ্ট্রমন্ত্রী কার্লোস ফের্নান্দেস দে কোস্রিও কাঠামোগত ও দায়িত্বশীল সংলাপের সম্ভাবনার কথা জানিয়েছেন।",
-        "lead_en": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío has said the possibility of structured and responsible dialogue exists days after U.S. strikes.",
+        "published_at": "2027-01-01T04:16:21+00:00",
+        "lead_bn": "হরমুজ প্রণালিতে একটি তেলবাহী জাহাজে হামলার ঘটনায় দুই ভারতীয় নাবিকসহ তিনজন নিখোঁজ হয়েছেন।",
+        "lead_en": "Three people, including two Indian sailors, are missing following an attack on an oil tanker in the Strait of Hormuz.",
         "bullets_bn": [
-          "কোস্রিও বলেছেন, যুক্তরাষ্ট্রকে আলোচনায় বসার সদিচ্ছা দেখাতে হবে এবং কিউবা ও আন্তর্জাতিক আইনকে শ্রদ্ধা জানাতে হবে।",
-          "যুক্তরাষ্ট্রের অভিযানের পর হাভানায় সড়কে সেনা টহল এবং মূল স্থানগুলোতে সামরিক যান মোতায়েন করা হয়েছে।",
-          "যুক্তরাষ্ট্রের এই হামলা ১৯৬১ সালের বে অব পিগস অভিযানের পর কিউবায় সবচেয়ে বড় সামরিক পদক্ষেপ।"
+          "এ ঘটনায় দুই ভারতীয় নাবিকসহ তিনজন নিখোঁজ হয়েছেন।",
+          "আক্রান্ত জাহাজটিতে মোট ১৩ জন ভারতীয় নাবিক ছিলেন।",
+          "ঘটনাটি হরমুজ প্রণালিতে তেলবাহী জাহাজে ঘটিত হয়েছে।"
         ],
         "bullets_en": [
-          "Cossío stressed that the U.S. needed to be willing to engage and respect Cuba and international law.",
-          "Soldiers patrolled the streets of Havana and military vehicles were stationed at key locations following the strikes.",
-          "The strikes marked the most significant known military action against Cuba since the 1961 Bay of Pigs invasion."
+          "Three people including two Indian sailors went missing in the incident.",
+          "There were a total of 13 Indian sailors on the attacked ship.",
+          "The incident occurred on an oil tanker in the Strait of Hormuz."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আদেশে রাজধানী হাভানার একটি নৌ শিপইয়ার্ডে বিমান হামলা চালানো হয়। ট্রাম্প দাবি করেছিলেন, ওই স্থানটি মার্কিন যুক্তরাষ্ট্রের জন্য সরাসরি হুমকি সৃষ্টিকারী ক্ষেপণাস্ত্র ও ড্রোন কর্মসূচির লক্ষ্যবস্তু ছিল। এই ঘটনায় একজন আহত হন এবং হাভানার বাসিন্দাদের মধ্যে আতঙ্ক ছড়িয়ে পড়ে।",
-        "details_en": "U.S. President Donald Trump ordered predawn airstrikes on a naval shipyard in Havana. Trump claimed it targeted a missile and drone programme posing a direct threat to the U.S. One person was injured, causing confusion and fear among residents.",
-        "hook_bn": "গঠনমূলক সংলাপের সম্ভাবনা রয়েছে কিউবায়",
-        "kicker_bn": null,
-        "beats_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T04:01:55.910915+00:00"
-      }
-    },
-    {
-      "story_id": "2aa2637a-8779-54a5-807e-f03c63995c4c",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "governance_law"
-      ],
-      "region": "international",
-      "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/7dd4/live/a9ef6f50-058f-11f2-857b-116d6e26972c.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-01T03:37:21+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5173,
-      "sources": [
-        {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss",
-          "title": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?",
-          "snippet": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প কানাডার গাড়ির ওপর শুল্ক বাড়িয়েছেন",
-        "title_en": "US President Donald Trump increased tariffs on Canadian cars",
-        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প কানাডীয় গাড়ি আমদানির ওপর যুক্তরাষ্ট্রের শুল্ক আরও ১০ শতাংশ বাড়িয়েছেন।",
-        "summary_en": "US President Donald Trump has increased US tariffs on Canadian car imports by an additional 10 percent.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T03:37:21+00:00",
-        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প কানাডীয় গাড়ি আমদানির ওপর যুক্তরাষ্ট্রের শুল্ক আরও ১০ শতাংশ বাড়িয়েছেন।",
-        "lead_en": "US President Donald Trump has increased US tariffs on Canadian car imports by an additional 10 percent.",
-        "bullets_bn": [
-          "ট্রাম্প একটি ঘোষণাপত্রে স্বাক্ষর করে গাড়ির শুল্ক ২৫ শতাংশ থেকে বাড়িয়ে ৩৫ শতাংশ করেছেন।",
-          "এক সপ্তাহের মধ্যে গাড়ির এই নতুন শুল্ক কার্যকর হবে।",
-          "কানাডীয় অটোমোবাইল যন্ত্রাংশের ওপরও ৩৫ শতাংশ শুল্ক আরোপ করা হবে।"
-        ],
-        "bullets_en": [
-          "Trump signed a proclamation on Thursday increasing car tariffs from 25 percent to 35 percent.",
-          "The new car tariffs will take effect within a week.",
-          "A 35 percent tariff will also be imposed on Canadian automobile parts."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ওয়াশিংটন এবং অটোয়া দুই পক্ষকেই একটি বাণিজ্য চুক্তির বিষয়ে ইতিবাচক মনে হলেও কিছু গুরুত্বপূর্ণ বিষয়ে এখনো সমাধান হয়নি। এর আগে অগাস্টে কানাডা ও যুক্তরাষ্ট্রের মধ্যে বাণিজ্য আলোচনা ভেস্তে যাওয়ার পর ট্রাম্প গাড়ির শুল্ক ৫০ শতাংশ পর্যন্ত বাড়ানোর হুমকি দিয়েছিলেন। হোয়াইট হাউস জানিয়েছে, ট্রাম্প মার্কিন অটোমোবাইল শিল্পকে লক্ষ্য করে কানাডার পাল্টা শুল্ক মোকাবিলা করতে এই পদক্ষেপ নিচ্ছেন।",
-        "details_en": "While Washington and Ottawa both appeared positive about a trade deal, some key issues remained unresolved. Earlier in August, after trade talks between Canada and the US collapsed, Trump had threatened to raise car tariffs by up to 50 percent. The White House stated that Trump is taking these steps to protect the US automobile industry and counter Canada's retaliatory tariffs.",
-        "hook_bn": "কানাডার গাড়ির ওপর শুল্ক বাড়ালেন ট্রাম্প",
-        "kicker_bn": "শুল্ক বৃদ্ধি",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "হরমুজ প্রণালিতে তেলবাহী জাহাজে হামলা",
+        "kicker_bn": "হামলা",
         "beats_bn": [
-          "শুল্ক বৃদ্ধি",
-          "কানাডার গাড়ি",
-          "৩৫ শতাংশ"
+          "তেলবাহী জাহাজে হামলা",
+          "হরমুজ প্রণালি",
+          "নিখোঁজ ২ ভারতীয়"
         ],
         "share_value": false,
         "question_bn": null
@@ -290,10 +289,10 @@
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T04:01:55.910915+00:00"
+        "checked_at": "2027-01-01T05:02:07.663639+00:00"
       }
     }
   ]
