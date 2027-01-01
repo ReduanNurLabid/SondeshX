@@ -1,448 +1,372 @@
 {
-  "updated_at": "2027-01-01T13:00:50.565704",
-  "total_stories": 6,
+  "updated_at": "2027-01-01T14:00:51.674803",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "1ec19fba-394b-5005-9f5d-333ca325806f",
-      "primary_category": "sports_fitness",
+      "story_id": "bf1251e3-e7f7-5311-9568-9fd0cd0c34c9",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "sports_fitness",
-        "governance_law"
+        "world_diplomacy",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Sports",
-        "#BangladeshCricket"
+        "#BSF",
+        "#BGB",
+        "#Panchagarh",
+        "#Tetulia"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fpaz78bkd%2FHa8JBVIaYAAEjg.jpg?w=1200&auto=format%2Ccompress",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/187986/new-project-31.jpg",
       "image_caption": null,
-      "published_at": "2027-01-01T12:06:51+00:00",
+      "published_at": "2027-01-01T14:01:19.810394+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3719,
+      "importance_score": 6.25,
+      "rank_score": 3.9046,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/cricket/mj7tyb8vsh",
-          "title": "সাইম আইয়ুবের ব্যাটে ২৬৪, দলের রান ৫৩৭",
-          "snippet": "সাইম আইয়ুবের ব্যাটে ২৬৪, দলের রান ৫৩৭"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bsf-man-detained-after-crossing-border-into-panchagarh",
+          "title": "BSF man detained after crossing border into Panchagarh",
+          "snippet": "BSF man detained after crossing border into Panchagarh"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/bsf-member-held-bangladesh/",
+          "title": "পঞ্চগড় সীমান্তে বাংলাদেশে প্রবেশ করা বিএসএফ সদস্য আটক",
+          "snippet": "পঞ্চগড় সীমান্তে বাংলাদেশে প্রবেশ করা বিএসএফ সদস্য আটক"
         }
       ],
       "daily_buzz": {
-        "title_bn": "লিস্ট এ ক্রিকেটে সাইম আইয়ুবের ২৬৪ রান",
-        "title_en": "Saim Ayub scores 264 runs in List A cricket",
-        "summary_bn": "করাচিতে সাইম আইয়ুব ১৪১ বলে ২৬৪ রানের ইনিংস খেলেছেন এবং তাঁর দল কিংসমেন একাডেমি ৫০ ওভারে ৪ উইকেটে ৫৩৭ রান তুলেছে।",
-        "summary_en": "Saim Ayub played an innings of 264 runs from 141 balls in Karachi, and his team Kingsmen Academy scored 537 runs for 4 wickets in 50 overs.",
+        "title_bn": "পঞ্চগড় সীমান্তে ভারতীয় বিএসএফ সদস্যকে আটক করেছে বিজিবি",
+        "title_en": "BGB detains Indian BSF member after crossing Panchagarh border",
+        "summary_bn": "বর্ডার গার্ড বাংলাদেশ কর্মীরা পঞ্চগড়ের তেঁতুলিয়া উপজেলায় সীমান্ত অতিক্রম করে বাংলাদেশে প্রবেশ করা ভারতীয় সীমান্তরক্ষী বাহিনীর এক সদস্যকে আটক করেছে।",
+        "summary_en": "Border Guard Bangladesh personnel detained a member of India's Border Security Force after he crossed the border into Tetulia upazila of Panchagarh.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness",
-          "governance_law"
+          "world_diplomacy",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T12:06:51+00:00",
-        "lead_bn": "করাচিতে সাইম আইয়ুব ১৪১ বলে ২৬৪ রানের ইনিংস খেলেছেন এবং তাঁর দল কিংসমেন একাডেমি ৫০ ওভারে ৪ উইকেটে ৫৩৭ রান তুলেছে।",
-        "lead_en": "Saim Ayub played an innings of 264 runs from 141 balls in Karachi, and his team Kingsmen Academy scored 537 runs for 4 wickets in 50 overs.",
+        "published_at": "2027-01-01T14:01:19.810394+00:00",
+        "lead_bn": "বর্ডার গার্ড বাংলাদেশ কর্মীরা পঞ্চগড়ের তেঁতুলিয়া উপজেলায় সীমান্ত অতিক্রম করে বাংলাদেশে প্রবেশ করা ভারতীয় সীমান্তরক্ষী বাহিনীর এক সদস্যকে আটক করেছে।",
+        "lead_en": "Border Guard Bangladesh personnel detained a member of India's Border Security Force after he crossed the border into Tetulia upazila of Panchagarh.",
         "bullets_bn": [
-          "সাইমের এই ইনিংসে ২০টি ছক্কা রয়েছে, যা লিস্ট এ ক্রিকেটে এক ইনিংসে চতুর্থ সর্বোচ্চ।",
-          "২০১৪ সালে শ্রীলঙ্কার বিপক্ষে ২৬৪ রান করেছিলেন ভারতের রোহিত শর্মা এবং তাঁর পাশে বসলেন পাকিস্তানের সাইম।",
-          "কিংসমেনের ৫৩৭ রান লিস্ট এ ক্রিকেটে দ্বিতীয় সর্বোচ্চ দলীয় সংগ্রহ।"
+          "স্থানীয় বাসিন্দাদের সহায়তায় ওই বিএসএফ সদস্যকে আটক করা হয়।",
+          "আটকের পর তাকে শারিয়ালজোত সীমান্ত ফাঁড়িতে নিয়ে যাওয়া হয়।",
+          "বিজিবি কর্মকর্তা জানান, এ ঘটনার বিষয়ে বিএসএফের সঙ্গে পতাকা বৈঠকের প্রস্তুতি চলছে।"
         ],
         "bullets_en": [
-          "Saim's innings included 20 sixes, which is the fourth highest in a single innings in List A cricket.",
-          "India's Rohit Sharma scored 264 runs against Sri Lanka in 2014, and Pakistan's Saim joins him.",
-          "Kingsmen's 537 runs is the second highest team total in List A cricket."
+          "The BSF member was detained with the help of local residents.",
+          "He was later taken to the Sharialjot Border Outpost after being taken into custody.",
+          "A BGB official stated that arrangements are underway to hold a flag meeting with the BSF."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "লিস্ট এ ক্রিকেটে সাইমের চেয়ে বড় ইনিংস খেলা দুজন হলেন নারায়ণ জগদীশান ও অ্যালিস্টার ব্রাউন। ২০২২-২৩ মৌসুমে অরুণাচল প্রদেশের বিপক্ষে তামিলনাড়ুর হয়ে ২৭৭ রান করেছিলেন জগদীশান এবং ২০০২ সালে গ্ল্যামরগনের বিপক্ষে সারের হয়ে ব্রাউনের ব্যাট থেকে আসে ২৬৮ রান। পাকিস্তানি ব্যাটসম্যানদের মধ্যে আগের সর্বোচ্চ ছিল ফখর জামানের, ২০১৮ সালে জিম্বাবুয়ের বিপক্ষে ওয়ানডেতে ২১০ রান। এক ইনিংসে সবচেয়ে বেশি ২৮টি ছক্কার রেকর্ড বৈভব সূর্যবংশীর। লিস্ট এ ক্রিকেটে দলীয় সর্বোচ্চ রানের তালিকায় সবার ওপরে বিহার, যারা ২০২৫ সালের ডিসেম্বরে রাঁচিতে অরুণাচল প্রদেশের বিপক্ষেই ৬ উইকেটে ৫৭৪ রান করেছিল।",
-        "details_en": "The two players who have played larger innings than Saim in List A cricket are N. Jagadeesan and Alistair Brown. Jagadeesan scored 277 runs for Tamil Nadu against Arunachal Pradesh in the 2022-23 season, and Brown scored 268 runs for Surrey against Glamorgan in 2002. Among Pakistani batsmen, the previous highest was Fakhar Zaman's 210 runs in an ODI against Zimbabwe in 2018. The record for the most sixes in an innings is 28 by Vaibhav Suryavanshi. At the top of the List A team totals list is Bihar, which scored 574 runs for 6 wickets against Arunachal Pradesh in Ranchi in December 2025.",
-        "hook_bn": "করাচিতে সাইমের ব্যাটে ২৬৪ রান",
+        "details_bn": "বিজিবি ও স্থানীয় সূত্রে জানা গেছে, ভারতীয় সীমান্তরক্ষী বাহিনীর ওই সদস্য সীমান্ত অতিক্রম করে বাংলাদেশের অভ্যন্তરે প্রবেশ করে ঘোরাফেরা করছিলেন। এ সময় স্থানীয় লোকজন তাকে দেখতে পেয়ে একটি স্থানীয় বাড়ির কাছে আটক করেন। খবর পেয়ে বিজিবি টহল দল ঘটনাস্থলে গিয়ে তাকে হেফাজতে নেয়। তিনি ভারতের তুলসী বিওপি ক্যাম্পের অধীনে কর্মরত ছিলেন বলে জানা গেছে। পঞ্চগড় বিজিবি-১৮ ব্যাটালিয়নের অধিনায়ক লেফটেন্যান্ট কর্নেল আব্দুল্লাহ মোহাম্মদ কায়েস আটকের বিষয়টি নিশ্চিত করে জানান যে প্রয়োজনীয় আইনি প্রক্রিয়া গ্রহণ করা হচ্ছে।",
+        "details_en": "According to BGB and local sources, the Indian border guard entered Bangladesh territory and was roaming around before local people spotted and detained him at a nearby house. A BGB patrol team rushed to the spot upon receiving information and took him into custody. He was reportedly serving under India's Tulsi BOP camp. Lt Col Abdullah Mohammad Kayes, commander of BGB-18 Battalion in Panchagarh, confirmed the detention and stated that necessary legal procedures were being taken.",
+        "hook_bn": "পঞ্চগড়ে সীমান্তে বিএসএফ সদস্য আটক",
+        "kicker_bn": "সীমান্তে আটক",
+        "beats_bn": [
+          "বিএসএফ সদস্য আটক",
+          "পঞ্চগড় সীমান্ত",
+          "বিজিবি হেফাজতে"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T14:02:18.143932+00:00"
+      }
+    },
+    {
+      "story_id": "975e8e5c-38dd-5486-94a9-b261ee6d42c6",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/tarique-rahman-modi-20270101195118.jpg?cid=509709",
+      "image_caption": null,
+      "published_at": "2027-01-01T13:51:18+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5639,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/international/509709",
+          "title": "নতুন বছরে প্রধানমন্ত্রী তারেক রহমানকে পাল্টা শুভেচ্ছা জানালেন মোদি",
+          "snippet": "নতুন বছরে প্রধানমন্ত্রী তারেক রহমানকে পাল্টা শুভেচ্ছা জানালেন মোদি"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "নরেন্দ্র মোদির নববর্ষের শুভেচ্ছা ও বার্তার জবাবে পাল্টা শুভেচ্ছা জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান।",
+        "title_en": "Prime Minister Tarique Rahman responded with New Year greetings to Indian Prime Minister Narendra Modi.",
+        "summary_bn": "ইংরেজি নববর্ষ ২০২৭ উপলক্ষ্যে ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে শুভেচ্ছা জানিয়ে দ্বিপাক্ষিক সম্পর্ক জোরদারের প্রত্যয় প্রকাশ করেছেন বাংলাদেশের প্রধানমন্ত্রী তারেক রহমান।",
+        "summary_en": "Marking the English New Year 2027, Bangladesh Prime Minister Tarique Rahman greeted Indian Prime Minister Narendra Modi and expressed commitment to strengthening bilateral ties.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T13:51:18+00:00",
+        "lead_bn": "ইংরেজি নববর্ষ ২০২৭ উপলক্ষ্যে ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে শুভেচ্ছা জানিয়ে দ্বিপাক্ষিক সম্পর্ক জোরদারের প্রত্যয় প্রকাশ করেছেন বাংলাদেশের প্রধানমন্ত্রী তারেক রহমান।",
+        "lead_en": "Marking the English New Year 2027, Bangladesh Prime Minister Tarique Rahman greeted Indian Prime Minister Narendra Modi and expressed commitment to strengthening bilateral ties.",
+        "bullets_bn": [
+          "নরেন্দ্র মোদি এক্সে দেওয়া পোস্টে দুই দেশের অভিন্ন আকাঙ্ক্ষা পূরণে একসঙ্গে কাজ করার প্রত্যাশা জানিয়েছেন।",
+          "নরেন্দ্র মোদির জন্য উপহার হিসেবে একটি জামদানি কুর্তা পাঠানো হয়েছে।",
+          "বাংলাদেশ মিশন এই উদ্যোগকে কূটনৈতিক সৌজন্যের এক নতুন অধ্যায় হিসেবে বর্ণনা করেছে।"
+        ],
+        "bullets_en": [
+          "Narendra Modi expressed expectations in an X post to work together to fulfill mutual aspirations of both countries.",
+          "A Jamdani kurta was sent as a gift for Narendra Modi.",
+          "The Bangladesh mission described this initiative as a new chapter in diplomatic courtesy."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "দুই বছরের বেশি সময় ধরে ভারতে অবস্থানরত বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টাকে কেন্দ্র করে সম্প্রতি ঢাকা ও নয়াদিল্লির মধ্যে উত্তেজনা দেখা দেয়। ওই ঘটনায় শেখ হাসিনাকে সহায়তার জন্য ভারতকে অভিযুক্ত করেছে ঢাকা।",
+        "details_en": "Tension recently arose between Dhaka and New Delhi over the attempt to return to Bangladesh by ousted former prime minister Sheikh Hasina, who has been staying in India for over two years. Dhaka accused India of assisting Sheikh Hasina in that incident.",
+        "hook_bn": "নরেন্দ্র মোদিকে জামদানি কুর্তা উপহার তারেক রহমানের",
+        "kicker_bn": "কূটনৈতিক সৌজন্য",
+        "beats_bn": null,
+        "share_value": false,
+        "question_bn": "বাংলাদেশ ও ভারতের মধ্যকার দ্বিপাক্ষিক সম্পর্ক উন্নয়নে এমন কূটনৈতিক উদ্যোগগুলোকে আপনারা কীভাবে দেখেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T14:02:18.143932+00:00"
+      }
+    },
+    {
+      "story_id": "a9c25c92-edde-59ac-849c-9aebf22f7d00",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "society_education"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2022-06%2F9042c812-0014-4bfc-9604-fc964e860e33%2Fdeath.png?w=1200&auto=format%2Ccompress",
+      "image_caption": null,
+      "published_at": "2027-01-01T12:57:08+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.3828,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/444cn4o4bw",
+          "title": "পিটুনির পর সড়কের পাশে ফেলে দেওয়া হয়, বাড়িতে ফিরতেই তরুণের মৃত্যু",
+          "snippet": "পিটুনির পর সড়কের পাশে ফেলে দেওয়া হয়, বাড়িতে ফিরতেই তরুণের মৃত্যু"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যশোরে পিটুনির পর বাড়িতে ফিরলে তরুণের মৃত্যু",
+        "title_en": "Youth dies at home after beating in Jashore",
+        "summary_bn": "যশোরের অভয়নগরে চুরির অভিযোগে এক তরুণকে পিটুনি দেওয়ার পর বাড়িতে নেওয়ার আধা ঘণ্টার মধ্যে তাঁর মৃত্যু হয়েছে।",
+        "summary_en": "A youth died within half an hour of being taken home after being beaten over theft allegations in Abhaynagar, Jashore.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T12:57:08+00:00",
+        "lead_bn": "যশোরের অভয়নগরে চুরির অভিযোগে এক তরুণকে পিটুনি দেওয়ার পর বাড়িতে নেওয়ার আধা ঘণ্টার মধ্যে তাঁর মৃত্যু হয়েছে।",
+        "lead_en": "A youth died within half an hour of being taken home after being beaten over theft allegations in Abhaynagar, Jashore.",
+        "bullets_bn": [
+          "পোতপাড়া গ্রামের একটি বাড়ির কবুতরের ঘরে ঢুকে পড়লে বাড়ির লোকজন ডালিম শেখকে ধরে ফেলেন।",
+          "এলাকার লোকজন জড়ো হয়ে ডালিমকে পিটুনি দিয়ে একটি ইজিবাইকে করে বাড়িতে পাঠিয়ে দেন।",
+          "অভয়নগর থানার ভারপ্রাপ্ত কর্মকর্তা মো. জিয়াউর রহমান জানান, ময়নাতদন্তের জন্য মরদেহ মর্গে পাঠানো হয়েছে এবং মামলা দায়েরের প্রস্তুতি চলছে।"
+        ],
+        "bullets_en": [
+          "Locals caught Dalim Sheikh after he entered a pigeon coop in a house in Potpara village.",
+          "People gathered and beat Dalim, then sent him home in an easy-bike.",
+          "Abhaynagar police station officer-in-charge Md. Ziaur Rahman said the body was sent to the morgue for autopsy and case preparation is underway."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নিহত মো. ডালিম শেখ অভয়নগর উপজেলার অভয়নগর গ্রামের আবদুল মালেক শেখের ছেলে। স্বজনেরা জানান, তিনি কবুতর পালন ও ব্যবসা করতেন। তাঁর বিরুদ্ধে কবুতর চুরির অভিযোগ ছিল। রাতের দিকে সড়ক দিয়ে যাওয়ার সময় তাঁকে রড ও লাঠি দিয়ে মারধর করা হয়। পুলিশ তাঁর মরদেহ উদ্ধার করে ময়নাতদন্তের জন্য যশোর ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতালের মর্গে পাঠায়।",
+        "details_en": "The deceased Md. Dalim Sheikh was the son of Abdul Malek Sheikh from Abhaynagar village in Abhaynagar upazila. Relatives said he raised and traded pigeons and faced pigeon theft allegations. While walking along a road at night, he was beaten with rods and sticks. Police recovered his body and sent it to the morgue at the 250-bed General Hospital in Jashore for autopsy.",
+        "hook_bn": "পিটুনির পর তরুণের মৃত্যু",
         "kicker_bn": null,
         "beats_bn": [
-          "২৬৪ রান",
-          "করাচি",
-          "সাইম আইয়ুব"
+          "পিটুনি",
+          "অভয়নগর",
+          "তরুণের মৃত্যু"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T14:02:18.143932+00:00"
+      }
+    },
+    {
+      "story_id": "60c28554-1d2f-5c92-b0f0-64139802abc5",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.channelionline.com/2027/01/%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%AF%E0%A6%BC%E0%A6%A8-22222.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2027-01-01T13:21:53+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.6524,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/jubodal-leader-nayon-shops-gopalganj/",
+          "title": "চ্যালেঞ্জের পর গোপালগঞ্জে বাজার করলেন যুবদল নেতা নয়ন",
+          "snippet": "চ্যালেঞ্জের পর গোপালগঞ্জে বাজার করলেন যুবদল নেতা নয়ন"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196349",
+          "title": "গোপালগঞ্জে যুবদল নেতা নয়ন, ভিডিও ভাইরাল",
+          "snippet": "গোপালগঞ্জে যুবদল নেতা নয়ন, ভিডিও ভাইরাল"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "গোপালগঞ্জে বাজার করলেন যুবদল নেতা নয়ন",
+        "title_en": "Jubo Dal leader Nayan shops in Gopalganj",
+        "summary_bn": "চ্যালেঞ্জের পর গোপালগঞ্জে গিয়ে বাজার করেছেন জাতীয়তাবাদী যুবদলের কেন্দ্রীয় যুগ্ম সাধারণ সম্পাদক রবিউল ইসলাম নয়ন।",
+        "summary_en": "Nationalist Jubo Dal central joint general secretary Rabiul Islam Nayan shopped in Gopalganj following a challenge.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T13:21:53+00:00",
+        "lead_bn": "চ্যালেঞ্জের পর গোপালগঞ্জে গিয়ে বাজার করেছেন জাতীয়তাবাদী যুবদলের কেন্দ্রীয় যুগ্ম সাধারণ সম্পাদক রবিউল ইসলাম নয়ন।",
+        "lead_en": "Nationalist Jubo Dal central joint general secretary Rabiul Islam Nayan shopped in Gopalganj following a challenge.",
+        "bullets_bn": [
+          "এ সংক্রান্ত একটি ভিডিও প্রকাশ্যে এসেছে।",
+          "মাগুরায় যাওয়ার পথে গোপালগঞ্জে যাত্রাবিরতি করেছেন তিনি।",
+          "তিনি গ্রামের বাড়িতে যাওয়ার সময় ও ঢাকায় ফেরার সময় গোপালগঞ্জের ওপর দিয়ে গেছেন।"
+        ],
+        "bullets_en": [
+          "A video regarding this has surfaced.",
+          "He made a stopover in Gopalganj on his way to Magura.",
+          "He travelled through Gopalganj while going to his village home and returning to Dhaka."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নিষিদ্ধঘোষিত ছাত্রলীগের টুঙ্গিপাড়া উপজেলা সভাপতি শামছুল হক যুবদল নেতা নয়নকে গোপালগঞ্জে আসার চ্যালেঞ্জ ও হুঁশিয়ারি দিয়েছিলেন। পরে রাজধানীতে এক বিক্ষোভ কর্মসূচিতে নয়ন জানান যে তিনি গোপালগঞ্জের ওপর দিয়ে যাতায়াত করেছেন।",
+        "details_en": "Shamsul Haq, president of the banned Chhatra League Tungipara upazila unit, had challenged and warned Jubo Dal leader Nayan to come to Gopalganj. Later, at a protest programme in the capital, Nayan stated that he had travelled through Gopalganj.",
+        "hook_bn": "গোপালগঞ্জে যুবদল নেতার বাজার",
+        "kicker_bn": null,
+        "beats_bn": [
+          "বাজার করলেন",
+          "যুবদল নেতা নয়ন",
+          "গোপালগঞ্জে"
         ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T13:03:46.701358+00:00"
-      }
-    },
-    {
-      "story_id": "87d7f786-8c21-546d-8210-ee29213dac22",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "society_education",
-        "pop_culture"
-      ],
-      "region": "national",
-      "tags": [
-        "#SibgatullahSibga",
-        "#AzizurRahmanAzad",
-        "#BangladeshIslamiChhatraShibir"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/big_3/public/images/2027/01/01/shibir.png",
-      "image_caption": null,
-      "published_at": "2027-01-01T12:20:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.771,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/politics/sibgatullah-sibga-elected-shibir-president-azizur-rahman-named-secretary-general",
-          "title": "Sibgatullah Sibga elected Shibir president, Azizur Rahman named secretary general",
-          "snippet": "Sibgatullah Sibga elected Shibir president, Azizur Rahman named secretary general"
-        },
-        {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/politics/post-1240014/",
-          "title": "ছাত্রশিবিরের নতুন সভাপতি সিবগাতুল্লাহ সিবগা",
-          "snippet": "ছাত্রশিবিরের নতুন সভাপতি সিবগাতুল্লাহ সিবগা"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ছাত্রশিবিরের নতুন সভাপতি সিবগাতুল্লাহ সিবগা ও সেক্রেটারি জেনারেল আজিজুর রহমান",
-        "title_en": "Sibgatullah Sibga elected Shibir president, Azizur Rahman named secretary general",
-        "summary_bn": "বাংলাদেশ ইসলামী ছাত্রশিবিরের ২০২৭ সেশনের কেন্দ্রীয় সভাপতি নির্বাচিত হয়েছেন সিবগাতুল্লাহ সিবগা এবং সেক্রেটারি জেনারেল হিসেবে মনোনীত হয়েছেন আজিজুর রহমান আজাদ।",
-        "summary_en": "Bangladesh Islami Chhatra Shibir has elected Sibgatullah Sibga as central president for the 2027 session and nominated Azizur Rahman Azad as secretary general.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "society_education",
-          "pop_culture"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T12:20:00+00:00",
-        "lead_bn": "বাংলাদেশ ইসলামী ছাত্রশিবিরের ২০২৭ সেশনের কেন্দ্রীয় সভাপতি নির্বাচিত হয়েছেন সিবগাতুল্লাহ সিবগা এবং সেক্রেটারি জেনারেল হিসেবে মনোনীত হয়েছেন আজিজুর রহমান আজাদ।",
-        "lead_en": "Bangladesh Islami Chhatra Shibir has elected Sibgatullah Sibga as central president for the 2027 session and nominated Azizur Rahman Azad as secretary general.",
-        "bullets_bn": [
-          "১ জানুয়ারি জাতীয় সংসদ ভবনের এলডি হলসংলগ্ন মাঠে কেন্দ্রীয় সদস্য সম্মেলনে এই ঘোষণা দেওয়া হয়।",
-          "৩০ ডিসেম্বর সকাল ১০টা থেকে ৩১ ডিসেম্বর সন্ধ্যা ৭টা পর্যন্ত সারা দেশে অনলাইনে সরাসরি ভোটগ্রহণ হয়।",
-          "সংবিধান অনুযায়ী নির্বাহী পরিষদের সঙ্গে পরামর্শ করে নবনির্বাচিত সভাপতি আজাদকে সেক্রেটারি জেনারেল হিসেবে মনোনীত করেন।"
-        ],
-        "bullets_en": [
-          "The announcement was made on 1 January at the central members conference at the field beside LD Hall at the Jatiya Sangsad Bhaban complex.",
-          "Voting for the central president was held online simultaneously across the country from 10am on 30 December to 7pm on 31 December.",
-          "Under the constitution, the newly elected president nominated Azad as secretary general after consulting the executive council."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সিবগাতুল্লাহ সিবগা এর আগে সংগঠনের সেক্রেটারি জেনারেল, কেন্দ্রীয় অফিস সম্পাদক, সাহিত্য সম্পাদক, প্রকাশনা সম্পাদক ও শিক্ষা সম্পাদক এবং ঢাকা বিশ্ববিদ্যালয় শাখার সভাপতি হিসেবে দায়িত্ব পালন করেছেন। তিনি ঢাকা বিশ্ববিদ্যালয়ের ইনস্টিটিউট অব সোশ্যাল ওয়েলওয়ার অ্যান্ড রিসার্চ থেকে বিএসএস ও এমএসএস ডিগ্রি অর্জন করেন এবং বর্তমানে ডেভলপমেন্ট স্টাডিজ বিভাগে মাস্টার্স করছেন। আজিজুর রহমান আজাদ এর আগে কেন্দ্রীয় অফিস সম্পাদক, প্রচার সম্পাদক, প্রকাশনা সম্পাদক ও মানবসম্পদ ব্যবস্থাপনা সম্পাদক এবং রাজশাহী বিশ্ববিদ্যালয় শাখার সভাপতি ছিলেন। সিবগাতুল্লাহ সিবগা জুলাই গণ-অভ্যুত্থানে বিশেষ ভূমিকার কারণে পরিচিত মুখ।",
-        "details_en": "Sibga previously served as secretary general, central office secretary, literature secretary, publication secretary and education secretary, and Dhaka University unit president. He completed BSS and MSS at the Institute of Social Welfare and Research, University of Dhaka, and is pursuing a master's in Development Studies. Azad previously served as central office secretary, publicity secretary, publication secretary, human resource management secretary, and Rajshahi University unit president. Sibga is also known for his role in the July mass uprising.",
-        "hook_bn": "ছাত্রশিবিরের নতুন সভাপতি সিবগাতুল্লাহ সিবগা",
-        "kicker_bn": null,
-        "beats_bn": [
-          "নতুন সভাপতি",
-          "সিবগাতুল্লাহ সিবগা",
-          "ছাত্রশিবির"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
       "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T13:03:46.701358+00:00"
-      }
-    },
-    {
-      "story_id": "82fd2df6-e56f-5534-90f5-2c01dfb1a260",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#TariqueRahman",
-        "#NarendraModi",
-        "#BangladeshIndia",
-        "#SheikhHasina"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/5fdtwn/article71871471.ece/alternates/LANDSCAPE_1200/2026-09-24T223258Z_1451524112_RC2YPNA24WM6_RTRMADP_3_UN-ASSEMBLY.JPG",
-      "image_caption": null,
-      "published_at": "2027-01-01T12:34:41+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.775,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
-          "title": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return",
-          "snippet": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারতের সঙ্গে সম্পর্ক পুনর্নির্ধারণের আহ্বান জানালেন প্রধানমন্ত্রী তারেক রহমান",
-        "title_en": "Prime Minister Tarique Rahman calls for reset in ties with India",
-        "summary_bn": "বাংলাদেশের প্রধানমন্ত্রী তারেক রহমান ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে নতুন বছরের শুভেচ্ছা জানানোর সময় দুই দেশের সম্পর্ক পুনর্নির্ধারণের আহ্বান জানিয়েছেন।",
-        "summary_en": "Bangladesh Prime Minister Tarique Rahman called for a reset in his country's relations with India while conveying New Year greetings to Indian Prime Minister Narendra Modi.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T12:34:41+00:00",
-        "lead_bn": "বাংলাদেশের প্রধানমন্ত্রী তারেক রহমান ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে নতুন বছরের শুভেচ্ছা জানানোর সময় দুই দেশের সম্পর্ক পুনর্নির্ধারণের আহ্বান জানিয়েছেন।",
-        "lead_en": "Bangladesh Prime Minister Tarique Rahman called for a reset in his country's relations with India while conveying New Year greetings to Indian Prime Minister Narendra Modi.",
-        "bullets_bn": [
-          "তারেক রহমান সামাজিক যোগাযোগ মাধ্যম এক্সে দেওয়া এক বার্তায় ২০২৭ সালকে বাংলাদেশ-ভারত সম্পর্কের নতুন দিগন্ত উন্মোচনের বছর করার আহ্বান জানান।",
-          "তারেক রহমানের পক্ষে নয়াদিল্লিতে বাংলাদেশ হাইকমিশন ভারতের পররাষ্ট্র মন্ত্রণালয়ের কাছে মোদির জন্য একটি জামদানি কুর্তা হস্তান্তর করে।",
-          "তারেক রহমান পাকিস্তানের প্রধানমন্ত্রীসহ দক্ষিণ এশীয় আঞ্চলিক সহযোগিতা সংস্থার আরও পাঁচ দেশের সরকারপ্রধানকে নতুন বছরের উপহার পাঠিয়েছেন।"
-        ],
-        "bullets_en": [
-          "Mr. Rahman said in a post on X that let 2027 be the year to reset into a new horizon for Bangladesh-India relations.",
-          "The Bangladesh High Commission in New Delhi handed over a jamdani kurta for Mr. Modi to the Ministry of External Affairs on behalf of Mr. Rahman.",
-          "Mr. Rahman sent New Year gifts to the heads of government of five other SAARC countries, including Pakistan."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গত বছরের ২৮ ডিসেম্বর বেনাপোল সীমান্ত দিয়ে সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টার জেরে দ্বিপক্ষীয় সম্পর্কে নতুন করে উত্তেজনা দেখা দেয়। এর পরই সম্পর্কের এই পুনর্নির্ধারণের আহ্বান এল। ঢাকা এ ঘটনায় নয়াদিল্লিকে দায়ী করে জানায় শেখ হাসিনাকে আনুষ্ঠানিক প্রত্যর্পণ প্রক্রিয়ার মাধ্যমে ফিরতে হবে। অন্যদিকে ভারত জানায় শেখ হাসিনার দেশে ফেরার ইচ্ছাটি তাঁর নিজের ছিল এবং ঢাকার প্রত্যর্পণ অনুরোধ আইনি প্রক্রিয়ায় খতিয়ে দেখা হচ্ছে।",
-        "details_en": "The message came amid fresh strains in bilateral ties following ousted Bangladesh Prime Minister Sheikh Hasina's attempt to return to her country through the Benapole border crossing on December 28, 2026. Dhaka subsequently accused New Delhi of facilitating the attempt and reiterated that she must return through the formal extradition process. India maintained that her desire to return was her own while examining Dhaka's extradition request through the established legal process.",
-        "hook_bn": "সম্পর্ক পুনর্নির্ধারণের আহ্বান প্রধানমন্ত্রী তারেক রহমানের",
-        "kicker_bn": "দ্বিপক্ষীয় সম্পর্ক",
-        "beats_bn": [
-          "সম্পর্ক পুনর্নির্ধারণ",
-          "তারেক রহমান",
-          "ভারত সম্পর্ক"
-        ],
-        "share_value": false,
-        "question_bn": "ভারতের সঙ্গে সম্পর্ক উন্নয়নের এই উদ্যোগে দুই দেশের দ্বিপক্ষীয় সহযোগিতায় কী ধরনের পরিবর্তন আসতে পারে বলে আপনার মনে হয়?"
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T13:03:46.701358+00:00"
-      }
-    },
-    {
-      "story_id": "bf9d4f64-2d07-50d6-b7fc-f4251443eba6",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#ChattogramPort",
-        "#RamadanPrices",
-        "#LighterVessels"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/very_big_1/public/images/2027/01/01/ctg_port_41.jpg.jpeg",
-      "image_caption": null,
-      "published_at": "2027-01-01T11:30:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.2964,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/lighter-vessel-crunch-container-congestion-may-fuel-price-hike-ahead-ramadan-1648686",
-          "title": "Lighter vessel crunch, container congestion may fuel price hike ahead of Ramadan",
-          "snippet": "Lighter vessel crunch, container congestion may fuel price hike ahead of Ramadan"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "চট্টগ্রাম বন্দরে পণ্যজট ও লাইটার জাহাজের সংকটে রমজানের আগে মূল্যবৃদ্ধির আশঙ্কা",
-        "title_en": "Lighter vessel crunch and container congestion at Chattogram port may fuel Ramadan price hike",
-        "summary_bn": "চট্টগ্রাম বন্দরে তীব্র লাইটার জাহাজের সংকট ও কনটেইনার জটের কারণে রমজানের আগে নিত্যপণ্যের দাম বাড়ার আশঙ্কা দেখা দিয়েছে।",
-        "summary_en": "An acute shortage of lighter vessels and mounting container congestion at Chattogram port are threatening to disrupt supply chains before Ramadan.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T11:30:00+00:00",
-        "lead_bn": "চট্টগ্রাম বন্দরে তীব্র লাইটার জাহাজের সংকট ও কনটেইনার জটের কারণে রমজানের আগে নিত্যপণ্যের দাম বাড়ার আশঙ্কা দেখা দিয়েছে।",
-        "lead_en": "An acute shortage of lighter vessels and mounting container congestion at Chattogram port are threatening to disrupt supply chains before Ramadan.",
-        "bullets_bn": [
-          "২৯ ডিসেম্বর পর্যন্ত বন্দরের বহির্নোঙরে খাদ্য ও নিত্যপণ্যবাহী অন্তত ৪৬টি মাদার ভেসেল অপেক্ষমাণ ছিল।",
-          "কনটেইনার ইয়ার্ডগুলোতে ৪৬,২৮৪ টিইউএস বা মোট ধারণক্ষমতার প্রায় ৮০ শতাংশ কনটেইনার জমা ছিল।",
-          "নিয়ম ভেঙে কিছু আমদানিকারক লাইটার জাহাজে মাসব্যাপী পণ্য আটকে রেখে সেগুলোকে ভাসমান গুদাম হিসেবে ব্যবহার করছেন।"
-        ],
-        "bullets_en": [
-          "As of 29 December, at least 46 mother vessels carrying food and essential commodities were waiting at the outer anchorage.",
-          "Container yards were holding 46,284 TEUs, which is around 80 percent of their total storage capacity.",
-          "Some importers are allegedly using lighter vessels as floating warehouses by keeping cargo aboard for months."
-        ],
-        "impact_bn": "রমজানের আগে এই সংকটের কারণে পরিবহন ব্যাহত হওয়া এবং সরবরাহ শৃঙ্খল ব্যাহত হওয়ার ফলে সাধারণ মানুষের জন্য নিত্যপণ্যের দাম বাড়ার আশঙ্কা তৈরি হয়েছে।",
-        "impact_en": "The crisis threatens to disrupt supply chains and raise commodity prices for ordinary people ahead of Ramadan.",
-        "details_bn": "চলমান রাজনৈতিক অস্থিরতার কারণে সড়ক পরিবহন ব্যাহত হওয়ায় এবং বন্দর থেকে আমদানিকৃত পণ্যের ডেলিভারি ধীরগতির হওয়ায় এই সংকট আরও ঘনীভূত হয়েছে। আগে মাদার ভেসেল থেকে পণ্য খালাস করতে ৮ থেকে ১০ দিন সময় লাগলেও বর্তমানে তা ৩০ থেকে ৪০ দিন পর্যন্ত সময় নিচ্ছে। ২৪ ডিসেম্বর বহির্নোঙরে যৌথ অভিযানে সামুদ্রিক বিধি লঙ্ঘনের দায়ে চারটি জাহাজকে মোট ৯৫,০০০ টাকা জরিমানা করা হয়। চট্টগ্রাম বন্দর কর্তৃপক্ষের সচিব সৈয়দ রেফায়েত হামিম জানান, রমজানের আগে আমদানি-রপ্তানি কনটেইনারের পরিমাণ বেড়ে যাওয়া এবং কনটেইনার ডেলিভারি ধীরগতির হওয়ার কারণে এই জট তৈরি হয়েছে।",
-        "details_en": "The crisis is compounded by political unrest disrupting road transportation and slowing delivery of imported goods. Mother vessels now take 30 to 40 days to unload compared to the usual eight to 10 days. On 24 December, four vessels were fined a total of Tk95,000 during a joint crackdown at the outer anchorage. Chattogram Port Authority Secretary Syed Refayet Hamim said seasonal increases in container volumes and slower deliveries contributed to the congestion.",
-        "hook_bn": "চট্টগ্রাম বন্দরে জাহাজের সংকট ও পণ্যজট",
-        "kicker_bn": "দাম বাড়ছে",
-        "beats_bn": [
-          "জাহাজের সংকট",
-          "চট্টগ্রাম বন্দর",
-          "পণ্যের দাম বৃদ্ধি"
-        ],
-        "share_value": true,
-        "question_bn": "আপনার এলাকায় কি রমজানের আগে নিত্যপণ্যের দামের ওপর কোনো প্রভাব লক্ষ্য করছেন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T13:03:46.701358+00:00"
+        "checked_at": "2027-01-01T14:02:18.143932+00:00"
       }
     },
     {
-      "story_id": "07f842d9-cbba-5f5d-8b34-d5342f9c7c97",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#ShahAmanatAirport",
-        "#CAAB",
-        "#BangladeshAviation"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2023/05/14/ctg_shah_amanat_airport_0.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-01T11:05:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.218,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/aviation/ctg-airport-bars-boarding-passes-if-ticket-names-mismatch-photo-ids-1648846",
-          "title": "Ctg airport bars boarding passes if ticket names mismatch photo IDs",
-          "snippet": "Ctg airport bars boarding passes if ticket names mismatch photo IDs"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "টিকিটের নামের সঙ্গে আইডি না মিললে বোর্ডিং পাস দেবে না চট্টগ্রাম বিমানবন্দর",
-        "title_en": "Ctg airport bars boarding passes if ticket names mismatch photo IDs",
-        "summary_bn": "চট্টগ্রাম শাহ আমানত আন্তর্জাতিক বিমানবন্দরে অভ্যন্তরীণ গন্তব্যের যাত্রীদের টিকিটের নামের সঙ্গে অফিশিয়াল ছবিযুক্ত পরিচয়পত্র না মিললে বোর্ডিং পাস না দেওয়ার নির্দেশনা দেওয়া হয়েছে।",
-        "summary_en": "Shah Amanat International Airport in Chattogram has barred airlines from issuing domestic boarding passes if passenger ticket names do not match their official photo IDs.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T11:05:00+00:00",
-        "lead_bn": "চট্টগ্রাম শাহ আমানত আন্তর্জাতিক বিমানবন্দরে অভ্যন্তরীণ গন্তব্যের যাত্রীদের টিকিটের নামের সঙ্গে অফিশিয়াল ছবিযুক্ত পরিচয়পত্র না মিললে বোর্ডিং পাস না দেওয়ার নির্দেশনা দেওয়া হয়েছে।",
-        "lead_en": "Shah Amanat International Airport in Chattogram has barred airlines from issuing domestic boarding passes if passenger ticket names do not match their official photo IDs.",
-        "bullets_bn": [
-          "এয়ারলাইন্স ও অনলাইন প্ল্যাটফর্মগুলোকে টিকিট বুকিংয়ের সময় যাত্রীদের পরিচয়পত্রের ধরন ও নম্বর সংরক্ষণ করতে হবে।",
-          "বেসামরিক বিমান চলাচল কর্তৃপক্ষের সদর দপ্তরের নির্দেশের পর বিমানবন্দর পরিচালক গ্রুপ ক্যাপ্টেন নূর হোসেন এই আদেশ দেন।",
-          "গেট অতিক্রমের আগে বোর্ডিং পাস ও ছবিযুক্ত পরিচয়পত্রের নাম মেলাতে যাত্রীদের পরিচয় পুনরায় যাচাই করবে নিরাপত্তা কর্মী।"
-        ],
-        "bullets_en": [
-          "Airlines and ticketing platforms must collect and retain passenger identification document details at the time of ticket booking.",
-          "Airport Director Group Captain Nur Hossain issued the directive following instructions from Civil Aviation Authority of Bangladesh headquarters.",
-          "Airlines and security personnel must re-verify passenger identities before boarding to ensure names on boarding passes match photo IDs."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "২৫ ডিসেম্বরের এই আদেশটি ২৪ ডিসেম্বরের বেসামরিক বিমান চলাচল কর্তৃপক্ষের নির্দেশনার পর কার্যকর হয়। এটি ২০১৭ সালের ৩০ জুনের সার্কুলার নির্দেশ করে, যেখানে বৈধ পাসপোর্ট, জাতীয় পরিচয়পত্র বা স্মার্ট কার্ড, ড্রাইভিং লাইসেন্স এবং স্বীকৃত প্রতিষ্ঠানের ছবিযুক্ত পরিচয়পত্রকে অভ্যন্তরীণ বিমান ভ্রমণের জন্য বৈধ বলা হয়েছে। বিদেশি নাগরিকদের ক্ষেত্রে মূল পাসপোর্ট ও ভিসা যাচাই বাধ্যতামূলক রাখা হয়েছে।",
-        "details_en": "The 25 December order follows a 24 December instruction from the Civil Aviation Authority of Bangladesh headquarters. It reiterates compliance with a 30 June 2017 circular specifying accepted identification documents for domestic air travel, including valid passports, National Identity or Smart Cards, valid driving licences, and recognised educational institution photo IDs. Foreign nationals must present original passports and visas.",
-        "hook_bn": "টিকিটের নামে অমিল থাকলে বোর্ডিং পাস মিলবে না",
-        "kicker_bn": "নতুন নিয়ম",
-        "beats_bn": [
-          "বোর্ডিং পাস বন্ধ",
-          "চট্টগ্রাম বিমানবন্দর",
-          "টিকিট-আইডি অমিল"
-        ],
-        "share_value": true,
-        "question_bn": "অভ্যন্তরীণ বিমান ভ্রমণের এই নতুন নিয়ম নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T13:03:46.701358+00:00"
-      }
-    },
-    {
-      "story_id": "bc41dd9c-e462-5664-8fac-9976ee2c23f1",
+      "story_id": "f00d3bbe-26b4-56c8-b3ba-a5f9fd8f4207",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law",
-        "society_education"
+        "economy_business"
       ],
       "region": "international",
       "tags": [
-        "#Gaza",
-        "#Israel",
-        "#Hamas"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://static.dw.com/image/80331332_6.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fmjjpvieg%2Fchina-car.jpg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2027-01-01T12:49:00+00:00",
+      "published_at": "2027-01-01T12:58:51+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.5569,
+      "rank_score": 3.3884,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
-          "title": "Family killed as Israeli strikes on Gaza continue",
-          "snippet": "Family killed as Israeli strikes on Gaza continue"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/world-business/u330pb4i2n",
+          "title": "চীনা গাড়ি আমদানি নিষিদ্ধ করলেন ট্রাম্প",
+          "snippet": "চীনা গাড়ি আমদানি নিষিদ্ধ করলেন ট্রাম্প"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গাজায় ইসরায়েলি হামলায় এক পরিবারের সাত সদস্যসহ ১৪ জন নিহত",
-        "title_en": "At least 14 killed in Israeli strikes on Gaza including seven family members",
-        "summary_bn": "ফিলিস্তিনি সংবাদ সংস্থা ওয়াফার তথ্য অনুযায়ী, গাজা উপত্যকায় রাতের ইসরায়েলি হামলায় চার বছরের এক শিশুসহ অন্তত ১৪ জন নিহত হয়েছেন।",
-        "summary_en": "At least 14 people were killed in Israeli strikes on the Gaza Strip overnight, according to Palestinian news agency WAFA.",
+        "title_bn": "যুক্তরাষ্ট্রের বাজারে চীনা গাড়ি বিক্রি নিষিদ্ধ করলেন ডোনাল্ড ট্রাম্প",
+        "title_en": "Donald Trump bans Chinese car sales in US markets",
+        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প দেশটির বাজারে চীনের তৈরি গাড়ি বিক্রি নিষিদ্ধ করে একটি আইনে সই করেছেন।",
+        "summary_en": "US President Donald Trump signed a law banning the sale of Chinese-made cars in the country's market.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law",
-          "society_education"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T12:49:00+00:00",
-        "lead_bn": "ফিলিস্তিনি সংবাদ সংস্থা ওয়াফার তথ্য অনুযায়ী, গাজা উপত্যকায় রাতের ইসরায়েলি হামলায় চার বছরের এক শিশুসহ অন্তত ১৪ জন নিহত হয়েছেন।",
-        "lead_en": "At least 14 people were killed in Israeli strikes on the Gaza Strip overnight, according to Palestinian news agency WAFA.",
+        "published_at": "2027-01-01T12:58:51+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প দেশটির বাজারে চীনের তৈরি গাড়ি বিক্রি নিষিদ্ধ করে একটি আইনে সই করেছেন।",
+        "lead_en": "US President Donald Trump signed a law banning the sale of Chinese-made cars in the country's market.",
         "bullets_bn": [
-          "নুসিরাত এলাকায় একটি গাড়িতে ড্রোন হামলায় আরও তিনজন নিহত হয়েছেন।",
-          "উত্তর গাজার জাবালিয়া এলাকায় আরও এক ফিলিস্তিনির নিহত হওয়ার খবর পাওয়া গেছে।",
-          "ইসরায়েলি সামরিক বাহিনী জানিয়েছে, তারা নুসিরাত ও জাবালিয়ায় হামাস সন্ত্রাসীদের বিরুদ্ধে হামলা চালিয়েছে।"
+          "হোয়াইট হাউস জানিয়েছে, অন্তত ২০৪২ সাল পর্যন্ত এই নিষেধাজ্ঞা বহাল থাকবে।",
+          "যুক্তরাষ্ট্রের বাণিজ্য বিভাগ চাইলে নিষেধাজ্ঞার মেয়াদ অনির্দিষ্টকালের জন্য বাড়াতে পারে।",
+          "চীন ছাড়াও উত্তর কোরিয়া, ইরান ও রাশিয়ার গাড়ির ক্ষেত্রে এই আইন প্রযোজ্য হবে।"
         ],
         "bullets_en": [
-          "Three more people were killed in a drone strike on a vehicle in the Nuseirat neighborhood.",
-          "Another Palestinian was reportedly killed in the northern Gazan neighborhood of Jabalia.",
-          "The Israeli military said it carried out attacks against Hamas terrorists in Nuseirat and Jabalia."
+          "The White House stated that this ban will remain in effect until at least the year 2042.",
+          "The US Department of Commerce may extend the duration of the ban indefinitely if it wishes.",
+          "This law will also apply to cars from North Korea, Iran, and Russia besides China."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "অক্টোবর ২০২৫ সালে একটি যুদ্ধবিরতি চুক্তি স্বাক্ষরের পরও গাজায় ইসরায়েলের সামরিক বাহিনী হামলা চালিয়ে যাচ্ছে। প্রধানমন্ত্রী গাদি আইসেনকোটের নতুন সরকার ক্ষমতা গ্রহণের পর এই হামলা অব্যাহত রয়েছে। এদিকে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প সমর্থিত পিস বোর্ড হামাসের নিরস্ত্রীকরণের জন্য ১৫ এপ্রিল সময়সীমা নির্ধারণ করেছে বলে জানিয়েছেন ইসরায়েলের প্রতিরক্ষামন্ত্রী আভিগদর লিবারম্যান। হামাস নিরস্ত্রীকরণ না করলে ইসরায়েলের কাজ করার স্বাধীনতা থাকবে বলে তিনি উল্লেখ করেন। ২০২৩ সালের ৭ অক্টোবর ইসরায়েলে হামাসের হামলার মধ্য দিয়ে এই যুদ্ধ শুরু হয় এবং এই সপ্তাহে গাজায় হতাহতের সংখ্যা ৭৫ হাজার ছাড়িয়েছে।",
-        "details_en": "Despite signing a ceasefire deal in October 2025, Israel's army has continued carrying out strikes in the enclave under Prime Minister Gadi Eisenkot's government. Israeli Defense Minister Avigdor Lieberman said the US Trump-backed Board of Peace set an April 15 deadline for Hamas to disarm, or Israel would have the freedom to act. The war started after Hamas' October 7, 2023, attacks on Israel, and casualties crossed the 75,000 mark this week.",
-        "hook_bn": "গাজায় হামলায় শিশুসহ নিহত ১৪",
-        "kicker_bn": "নিহত ১৪",
+        "details_bn": "জাতীয় নিরাপত্তা ও কর্মসংস্থান নিয়ে উদ্বেগ থেকে যুক্তরাষ্ট্রের আইনপ্রণেতারা এই উদ্যোগ নিয়েছেন। গত ১৭ ডিসেম্বর রিপাবলিকান ও ডেমোক্র্যাট উভয় দলের সমর্থন পাওয়া কানেকটেড ভেহিকল সিকিউরিটি অ্যাক্ট বিলটি আইনপ্রণেতারা পাস করেন। এদিকে একই দিন যুক্তরাষ্ট্রে আমদানি করা তামার ওপর শুল্ক আরোপের ঘোষণাপত্রেও স্বাক্ষর করেছেন ট্রাম্প।",
+        "details_en": "US lawmakers took this initiative out of concern for national security and employment. Lawmakers passed the Connected Vehicle Security Act bill, which received support from both Republican and Democratic parties, on December 17. Meanwhile, on the same day, Trump also signed a proclamation imposing tariffs on copper imported into the US.",
+        "hook_bn": "চীনা গাড়ি আমদানি নিষিদ্ধ করলেন ট্রাম্প",
+        "kicker_bn": "নতুন আইন",
         "beats_bn": [
-          "হামলায় নিহত ১৪",
-          "গাজা উপত্যকা",
-          "শিশুসহ এক পরিবার"
+          "নিষিদ্ধ গাড়ি",
+          "যুক্তরাষ্ট্র",
+          "২০৪২ সাল"
         ],
         "share_value": false,
         "question_bn": null
@@ -453,7 +377,7 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T13:03:46.701358+00:00"
+        "checked_at": "2027-01-01T14:02:18.143932+00:00"
       }
     }
   ]
