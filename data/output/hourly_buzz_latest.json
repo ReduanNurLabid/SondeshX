@@ -1,83 +1,308 @@
 {
-  "updated_at": "2027-01-01T06:00:46.115412",
-  "total_stories": 2,
+  "updated_at": "2027-01-01T07:00:51.415949",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "96deb4b1-e5de-5084-bf18-696b131183be",
-      "primary_category": "climate_environment",
+      "story_id": "14f5cabd-337a-51c0-8a34-4ff164370c2c",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "climate_environment",
+        "sports_fitness",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Climate",
-        "#Environment"
+        "#Sports",
+        "#BangladeshCricket"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fxb1bwhse%2FWinter-1.jfif?w=1200&auto=format%2Ccompress",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-05-11%2Fwpbs4bda%2FWhatsApp_Image_2026_05_11_at_3_51_04_PM__2_.jpeg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2027-01-01T05:37:48+00:00",
+      "published_at": "2027-01-01T06:30:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.4425,
+      "rank_score": 2.4252,
       "sources": [
         {
           "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/environment/s0360pkei7",
-          "title": "রাজধানীসহ বিভিন্ন স্থানে বেড়েছে শীত",
-          "snippet": "রাজধানীসহ বিভিন্ন স্থানে বেড়েছে শীত"
+          "url": "https://www.prothomalo.com/sports/other-sports/5rh48zrv40",
+          "title": "খেলাধুলায় বিনিয়োগ বাড়ুক",
+          "snippet": "খেলাধুলায় বিনিয়োগ বাড়ুক"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাজধানীসহ দেশের বিভিন্ন স্থানে শীত বেড়েছে",
-        "title_en": "Winter cold increases in Dhaka and various parts of the country",
-        "summary_bn": "রাজধানীসহ দেশের বিভিন্ন স্থানে তাপমাত্রা কমে শীত বেড়েছে এবং রাজশাহীতে দেশের সর্বনিম্ন তাপমাত্রা ৯ দশমিক ৪ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
-        "summary_en": "Temperature has decreased and winter cold has increased in Dhaka and various parts of the country, with Rajshahi recording the lowest temperature at 9.4 degrees Celsius.",
+        "title_bn": "খলাধুলায় বিনিয়োগ বাড়ানোর আহ্বান বাংলাদেশের দ্রুততম মানবের",
+        "title_en": "Bangladesh fastest human calls for increased sports investment",
+        "summary_bn": "বাংলাদেশের দ্রুততম মানব ইমরানুর রহমান আন্তর্জাতিক প্রতিযোগিতায় পদক জয়ের সম্ভাবনা বাড়াতে খেলাধুলায় বিনিয়োগ ও দীর্ঘমেয়াদি প্রস্তুতির ওপর জোর দিয়েছেন।",
+        "summary_en": "Bangladesh fastest human Imranur Rahman has stressed increased sports investment and long-term preparation to raise medal prospects internationally.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
+          "sports_fitness",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T05:37:48+00:00",
-        "lead_bn": "রাজধানীসহ দেশের বিভিন্ন স্থানে তাপমাত্রা কমে শীত বেড়েছে এবং রাজশাহীতে দেশের সর্বনিম্ন তাপমাত্রা ৯ দশমিক ৪ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
-        "lead_en": "Temperature has decreased and winter cold has increased in Dhaka and various parts of the country, with Rajshahi recording the lowest temperature at 9.4 degrees Celsius.",
+        "published_at": "2027-01-01T06:30:00+00:00",
+        "lead_bn": "বাংলাদেশের দ্রুততম মানব ইমরানুর রহমান আন্তর্জাতিক প্রতিযোগিতায় পদক জয়ের সম্ভাবনা বাড়াতে খেলাধুলায় বিনিয়োগ ও দীর্ঘমেয়াদি প্রস্তুতির ওপর জোর দিয়েছেন।",
+        "lead_en": "Bangladesh fastest human Imranur Rahman has stressed increased sports investment and long-term preparation to raise medal prospects internationally.",
         "bullets_bn": [
-          "রাজশাহীতে তাপমাত্রা কমে মৃদু শৈত্যপ্রবাহ বইলেও মাত্র একটি স্টেশনে তাপমাত্রা কমে যাওয়ায় একে শৈত্যপ্রবাহ বলছে না আবহাওয়া অধিদপ্তর।",
-          "রাজধানীতে এক দিনের মধ্যে তাপমাত্রা প্রায় তিন ডিগ্রি সেলসিয়াস কমে ১৬ দশমিক ৫ ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে।",
-          "জানুয়ারি মাসে অন্তত তিনটি শৈত্যপ্রবাহ বয়ে যেতে পারে বলে দীর্ঘমেয়াদি আবহাওয়ার পূর্বাভাসে জানিয়েছে আবহাওয়া অধিদপ্তর।"
+          "অ্যাথলেটিকস, আর্চারি ও শুটিংয়ে ভালো করার সুযোগ থাকায় সারা বছর প্রশিক্ষণ ও সুযোগ-সুবিধা নিশ্চিত করার কথা বলা হয়েছে।",
+          "খেলোয়াড়দের নিয়মিত আর্থিক সহায়তা, আধুনিক প্রশিক্ষণব্যবস্থা, পুষ্টিবিদ ও ফিজিওথেরাপিস্টের সহযোগিতার ওপর গুরুত্ব দেওয়া হয়েছে।",
+          "লস অ্যাঞ্জেলসে ২০২৮ অলিম্পিকে ভালো করতে হলে এখন থেকেই দীর্ঘমেয়াদি প্রস্তুতি নেওয়ার কথা বলেছেন ইমরানুর রহমান।"
         ],
         "bullets_en": [
-          "Although a mild cold wave is blowing in Rajshahi due to dropping temperatures, the Met Office is not calling it a cold wave as the temperature dropped at only one station.",
-          "In Dhaka, the temperature dropped by nearly three degrees Celsius in one day to record 16.5 degrees Celsius.",
-          "The Department of Meteorology stated in its long-term weather forecast that at least three cold waves may sweep across the country in January."
+          "Year-round training and facilities must be ensured in sports like athletics, archery, and shooting where good results are possible.",
+          "Regular financial support, modern training systems, nutritionists, and physiotherapists for athletes have been emphasized.",
+          "Imranur Rahman stated that long-term preparation must start now to perform well in the 2028 Los Angeles Olympics."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "আবহাওয়া অধিদপ্তরের দীর্ঘমেয়াদি পূর্বাভাস অনুযায়ী, চলতি জানুয়ারি মাসে তাপমাত্রা স্বাভাবিকের চেয়ে একটু বেশিই থাকতে পারে এবং ঘন কুয়াশার কারণে কোনো কোনো সময় শীতের অনুভূতি বাড়তে পারে। আবহাওয়াবিদ মো. ওমর ফারুক জানান, আগামীকাল দেশের দক্ষিণ-পশ্চিমাঞ্চলে তাপমাত্রা আরও কমতে পারে এবং উত্তরাঞ্চলে বাড়তে পারে।",
-        "details_en": "According to the long-term weather forecast of the Department of Meteorology, temperatures in January may remain slightly higher than normal, and the feeling of cold may increase at times due to dense fog. Meteorologist Md. Omar Faruq stated that tomorrow temperatures might decrease further in the southwestern part of the country and increase in the northern region.",
-        "hook_bn": "রাজশাহীতে সর্বনিম্ন তাপমাত্রা ৯.৪ ডিগ্রি সেলসিয়াস",
-        "kicker_bn": "শীতের পূর্বাভাস",
+        "details_bn": "প্যারিস অলিম্পিকে বড় চোট নিয়ে অংশ নেওয়ার অভিজ্ঞতার কথা জানিয়ে ইমরানুর রহমান বলেন, শুধু প্রতিযোগিতার আগে সহায়তা যথেষ্ট নয় এবং ক্রীড়া কার্ডের মতো উদ্যোগ দীর্ঘমেয়াদে চালু রাখতে হবে।",
+        "details_en": "Sharing his experience of competing with a major injury at the Paris Olympics, Imranur Rahman stated that pre-competition support is not enough and initiatives like sports cards must continue long-term.",
+        "hook_bn": "'খলাধুলায় বিনিয়োগ বাড়লে সাফল্যের সম্ভাবনাও বাড়ে'",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "সর্বনিম্ন তাপমাত্রা",
-          "রাজশাহী",
-          "৯.৪ ডিগ্রি"
+          "বিনিয়োগ বৃদ্ধি",
+          "খলাধুলা",
+          "সাফল্যের সম্ভাবনা"
         ],
         "share_value": false,
-        "question_bn": "আপনার এলাকায় কি শীতের প্রকোপ বেশি অনুভূত হচ্ছে?"
+        "question_bn": "আন্তর্জাতিক প্রতিযোগিতায় ভালো করতে আমাদের ক্রীড়াবিদদের জন্য আর কী ধরনের সহায়তা প্রয়োজন বলে আপনার মনে হয়?"
       },
       "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T07:02:08.962866+00:00"
+      }
+    },
+    {
+      "story_id": "57f27a3a-9a64-5e5e-85d7-1579f09d4727",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.channelionline.com/2027/01/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A7%87%E0%A6%A6-%E0%A6%96%E0%A6%BE%E0%A6%81%E0%A6%A8.jpg?w=1200",
+      "image_caption": null,
+      "published_at": "2027-01-01T06:53:36+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.8763,
+      "sources": [
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/sheikh-hasina-ship-joy-there/",
+          "title": "শেখ হাসিনার বহরে জয়ও ছিলেন, পরিস্থিতি প্রতিকূল দেখে সটকে পড়েন: রাশেদ খাঁন",
+          "snippet": "শেখ হাসিনার বহরে জয়ও ছিলেন, পরিস্থিতি প্রতিকূল দেখে সটকে পড়েন: রাশেদ খাঁন"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1196227",
+          "title": "শেখ হাসিনার বহরে তার পুত্র জয়ও ছিলেন: রাশেদ খাঁন",
+          "snippet": "শেখ হাসিনার বহরে তার পুত্র জয়ও ছিলেন: রাশেদ খাঁন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "শেখ হাসিনার বহরে জয়ও ছিলেন, জানিয়েছেন রাশেদ খাঁন",
+        "title_en": "Sajeeb Wazed Joy was in Sheikh Hasina convoy, says Rashed Khan",
+        "summary_bn": "প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন দাবি করেছেন যে শেখ হাসিনার বাংলাদেশে ফেরার চেষ্টার সময় তার সঙ্গে ছেলে সজীব ওয়াজেদ জয়ও ছিলেন।",
+        "summary_en": "Prime Minister's political assistant Rashed Khan claimed that Sajeeb Wazed Joy was with Sheikh Hasina during her attempt to return to Bangladesh.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T06:53:36+00:00",
+        "lead_bn": "প্রধানমন্ত্রীর রাজনৈতিক সহকারী রাশেদ খাঁন দাবি করেছেন যে শেখ হাসিনার বাংলাদেশে ফেরার চেষ্টার সময় তার সঙ্গে ছেলে সজীব ওয়াজেদ জয়ও ছিলেন।",
+        "lead_en": "Prime Minister's political assistant Rashed Khan claimed that Sajeeb Wazed Joy was with Sheikh Hasina during her attempt to return to Bangladesh.",
+        "bullets_bn": [
+          "রাশেদ খাঁন জানান, পরিস্থিতি প্রতিকূল দেখে জয় পেছন থেকে সরে পড়েন।",
+          "তিনি বলেন, বিএনপি সরকারকে নিয়ন্ত্রণে আনতে না পেরে আওয়ামী লীগকে ব্যবহার করে গৃহযুদ্ধের পরিস্থিতি তৈরির পরিকল্পনা করেছিল।",
+          "তার দাবি অনুযায়ী, রাষ্ট্রীয় সংস্থাগুলোর তৎপরতা এবং যৌথ বাহিনীর পদক্ষেপে সেই পরিকল্পনা সফল হয়নি।"
+        ],
+        "bullets_en": [
+          "Rashed Khan stated that Joy stepped back after seeing unfavorable conditions.",
+          "He said BNP failed to control the government and planned to create civil war conditions using Awami League.",
+          "According to his claim, that plan failed due to the activities of state agencies and joint forces."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "রাশেদ খাঁন ফেসবুক পোস্টে দাবি করেন, ভারত আওয়ামী লীগকে আশ্বস্ত করেছিল যে পরিকল্পনা ব্যর্থ হওয়ার সুযোগ নেই। তার ভাষ্য অনুযায়ী, নেতাকর্মীদের গোপালগঞ্জ থেকে বেনাপোল সীমান্ত পর্যন্ত পৌঁছানোর নির্দেশ দেওয়া হয়েছিল এবং প্রশাসনের একাংশের নিষ্ক্রিয়তার মধ্যেও অন্য অংশের তৎপরতায় কালনা সেতুতেই সেই পরিকল্পনা ভেস্তে যায়।",
+        "details_en": "Rashed Khan claimed in a Facebook post that India assured Awami League that the plan had no chance of failing. According to his account, party activists were instructed to reach from Gopalganj to Benapole border, and despite the inactivity of a section of the administration, that plan failed at Kalna Bridge due to the activities of another section.",
+        "hook_bn": "'শেখ হাসিনার বহরে জয়ও ছিলেন'",
+        "kicker_bn": null,
+        "beats_bn": [
+          "বহরে জয়",
+          "শেখ হাসিনা",
+          "রাশেদ খাঁনের দাবি"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T07:02:08.962866+00:00"
+      }
+    },
+    {
+      "story_id": "70175f76-49d2-5142-b759-45ec2677841d",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/sirajganj-arrest-20270101124449.jpg?cid=509624",
+      "image_caption": null,
+      "published_at": "2027-01-01T06:44:49+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5423,
+      "sources": [
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/509624",
+          "title": "বিদ্যুৎমন্ত্রীর বাড়িতে আগুনের ঘটনায় আ.লীগ ও যুবলীগের আরও ৪ নেতা গ্রেপ্তার",
+          "snippet": "বিদ্যুৎমন্ত্রীর বাড়িতে আগুনের ঘটনায় আ.লীগ ও যুবলীগের আরও ৪ নেতা গ্রেপ্তার"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বিদ্যুৎমন্ত্রীর বাড়িতে আগুন দেওয়ার ঘটনায় আরও চারজন গ্রেপ্তার",
+        "title_en": "Four more arrested over arson at power minister's house",
+        "summary_bn": "সিরাজগঞ্জে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদমন্ত্রী ইকবাল হাসান মাহমুদ টুকুর পৈতৃক বাড়িতে অগ্নিসংযোগের মামলায় আরও চারজনকে গ্রেপ্তার করেছে পুলিশ।",
+        "summary_en": "Police have arrested four more people in the case filed over the arson at the ancestral house of Power, Energy and Mineral Resources Minister Iqbal Hasan Mahmud Tuku in Sirajganj.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T06:44:49+00:00",
+        "lead_bn": "সিরাজগঞ্জে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদমন্ত্রী ইকবাল হাসান মাহমুদ টুকুর পৈতৃক বাড়িতে অগ্নিসংযোগের মামলায় আরও চারজনকে গ্রেপ্তার করেছে পুলিশ।",
+        "lead_en": "Police have arrested four more people in the case filed over the arson at the ancestral house of Power, Energy and Mineral Resources Minister Iqbal Hasan Mahmud Tuku in Sirajganj.",
+        "bullets_bn": [
+          "গ্রেপ্তারকৃতরা হলেন শাহবাজ উদ্দিন খান, রোকন তালুকদার, এসএম মামুন ও আরাফাত হোসেন।",
+          "সিরাজগঞ্জ সদর থানা পুলিশ বিভিন্ন স্থানে অভিযান চালিয়ে তাদের গ্রেপ্তার করে।",
+          "এই নিয়ে বিদ্যুৎমন্ত্রীর বাড়িতে আগুন দেওয়ার ঘটনায় সর্বমোট আটজনকে গ্রেপ্তার করা হলো।"
+        ],
+        "bullets_en": [
+          "The arrestees are Shahbaz Uddin Khan, Rokon Talukdar, SM Mamun, and Arafat Hossain.",
+          "Sirajganj Sadar police station personnel arrested them by conducting raids at various locations.",
+          "With this, a total of eight people have been arrested in connection with the arson at the power minister's house."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "২৬ ডিসেম্বর রাত দুইটার দিকে সিরাজগঞ্জ সদর উপজেলার শিয়ালকোল ইউনিয়নের কয়েলগাতী গ্রামে মন্ত্রী ইকবাল হাসান মাহমুদ টুকুর পুরোনো বাসভবনে অগ্নিসংযোগের ঘটনা ঘটে। এ ঘটনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীরা জড়িত বলে অভিযোগ রয়েছে। পরে শিয়ালকোল ইউনিয়ন বিএনপির সভাপতি আব্দুস সালাম সরকার বাদী হয়ে সিরাজগঞ্জ সদর থানায় মামলাটি দায়ের করেন।",
+        "details_en": "Around 2 am on December 26, the old residence of Minister Iqbal Hasan Mahmud Tuku was set on fire in Koyelgati village of Sialkol union under Sirajganj Sadar upazila. Leaders and activists of the banned Awami League are accused of involvement in the incident. Later, Sialkol union BNP president Abdus Salam Sarkar filed the case as the plaintiff at Sirajganj Sadar police station.",
+        "hook_bn": "বিদ্যুৎমন্ত্রীর বাড়িতে আগুন, গ্রেপ্তার আরও চার",
+        "kicker_bn": "গ্রেপ্তার",
+        "beats_bn": [
+          "আগুন",
+          "বিদ্যুৎমন্ত্রীর বাড়ি",
+          "চার গ্রেপ্তার"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T06:02:43.414465+00:00"
+        "checked_at": "2027-01-01T07:02:08.962866+00:00"
       }
     },
     {
-      "story_id": "c2d0b0dd-088a-58ef-976e-a36164863293",
+      "story_id": "6b765427-e939-5895-87f2-95a70edb20e5",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#DhakaAir",
+        "#AirQualityIndex",
+        "#Pollution"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2025/04/03/syedzakirhossain_1869.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-01T04:20:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.0814,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/dhakas-air-very-unhealthy-ranks-3rd-globally-1648646",
+          "title": "Dhaka's air 'very unhealthy', ranks 3rd globally",
+          "snippet": "Dhaka's air 'very unhealthy', ranks 3rd globally"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "১ জানুয়ারি ঢাকার বাতাস অত্যন্ত অস্বাস্থ্যকর, বিশ্বে তৃতীয় স্থান",
+        "title_en": "Dhaka air very unhealthy, ranks 3rd globally on 1 January",
+        "summary_bn": "১ জানুয়ারি সকাল নয়টায় ২২০ এয়ার কোয়ালিটি ইনডেক্স স্কোর নিয়ে বিশ্বের সবচেয়ে দূষিত শহরগুলোর তালিকায় ঢাকা তৃতীয় স্থানে রয়েছে।",
+        "summary_en": "Dhaka ranked third among the world's most polluted cities this morning on 1 January, recording an Air Quality Index score of 220 at 9am.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "climate_environment",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T04:20:00+00:00",
+        "lead_bn": "১ জানুয়ারি সকাল নয়টায় ২২০ এয়ার কোয়ালিটি ইনডেক্স স্কোর নিয়ে বিশ্বের সবচেয়ে দূষিত শহরগুলোর তালিকায় ঢাকা তৃতীয় স্থানে রয়েছে।",
+        "lead_en": "Dhaka ranked third among the world's most polluted cities this morning on 1 January, recording an Air Quality Index score of 220 at 9am.",
+        "bullets_bn": [
+          "ঢাকার বাতাসের মান খুব অস্বাস্থ্যকর হিসেবে শ্রেণীবদ্ধ করা হয়েছে, যা সব মানুষের জন্য গুরুতর স্বাস্থ্যঝুঁকি নির্দেশ করে।",
+          "২৮৪ স্কোর নিয়ে পাকিস্তানের লাহোর তালিকার শীর্ষে রয়েছে এবং ২৩৭ স্কোর নিয়ে ভারতের দিল্লি দ্বিতীয় স্থানে রয়েছে।",
+          "বাংলাদেশে পিএম১০, পিএম২.৫, নাইট্রোজেন ডাইঅক্সাইড, কার্বন মনোক্সাইড, সালফার ডাইঅক্সাইড ও ওজোন—এই পাঁচটি প্রধান দূষকের ওপর ভিত্তি করে এয়ার কোয়ালিটি ইনডেক্স গণনা করা হয়।"
+        ],
+        "bullets_en": [
+          "The city's air quality was classified as very unhealthy, indicating serious health effects for everyone.",
+          "Pakistan's Lahore topped the list with a score of 284, followed by India's Delhi in second place with 237.",
+          "In Bangladesh, the AQI is calculated based on five major pollutants including particulate matter, nitrogen dioxide, carbon monoxide, sulphur dioxide and ozone."
+        ],
+        "impact_bn": "বাতাস অত্যন্ত অস্বাস্থ্যকর হওয়ায় স্বাস্থ্যগত অবস্থা নির্বিশেষে স্বল্প সময়ের জন্যও বায়ুদূষণের সংস্পর্শে এলে সবাই গুরুতর স্বাস্থ্যগত প্রভাবের সম্মুখীন হতে পারেন।",
+        "impact_en": "Exposure to air pollution may cause everyone, regardless of their health condition, to experience serious health effects even over a short period.",
+        "details_bn": "ঢাকা দীর্ঘদিন ধরে বায়ুদূষণের সঙ্গে লড়াই করে আসছে এবং সাধারণত শীতকালে বাতাসের মানের অবনতি হয় ও বর্ষাকালে তা উন্নত হয়। বিশ্ব স্বাস্থ্য সংস্থার প্রাক্কলন অনুযায়ী, বায়ু দূষণের কারণে বিশ্বব্যাপী প্রতি বছর প্রায় ৭০ লক্ষ মানুষ মারা যায়।",
+        "details_en": "Dhaka has long struggled with air pollution, with air quality typically deteriorating during winter and improving during the monsoon season. The World Health Organization estimates that air pollution causes around 7 million deaths globally each year.",
+        "hook_bn": "ঢাকার বাতাস অত্যন্ত অস্বাস্থ্যকর",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "খুব অস্বাস্থ্যকর",
+          "ঢাকার বাতাস",
+          "তৃতীয় অবস্থান"
+        ],
+        "share_value": true,
+        "question_bn": "আপনার এলাকার বাতাসের বর্তমান অবস্থা কেমন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T07:02:08.962866+00:00"
+      }
+    },
+    {
+      "story_id": "c2e913f2-6e03-534e-93dd-3ac006498288",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
@@ -85,30 +310,29 @@
       ],
       "region": "international",
       "tags": [
-        "#LaiChingTe",
-        "#DonaldTrump",
-        "#Taiwan",
-        "#China"
+        "#AbdulElSayed",
+        "#StatePower",
+        "#WashingtonConsensus"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/fenv0o/article71879165.ece/alternates/LANDSCAPE_1200/2027-01-01T012843Z_1213507520_RC2CJPAOUI63_RTRMADP_3_NEW-YEAR-TAIWAN.JPG",
+      "image_url": "https://th-i.thgim.com/public/news/national/sbxa35/article71877675.ece/alternates/LANDSCAPE_1200/iStock-172928168.jpg",
       "image_caption": null,
-      "published_at": "2027-01-01T05:30:11+00:00",
+      "published_at": "2027-01-01T03:32:32+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 6.0,
-      "rank_score": 3.4915,
+      "rank_score": 2.9437,
       "sources": [
         {
           "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece",
-          "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark",
-          "snippet": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark"
+          "url": "https://www.thehindu.com/news/international/the-changing-role-of-the-state-in-an-era-of-growing-demands-for-security-and-welfare/article71876655.ece",
+          "title": "The changing role of the state in an era of growing demands for security and welfare",
+          "snippet": "The changing role of the state in an era of growing demands for security and welfare"
         }
       ],
       "daily_buzz": {
-        "title_bn": "তাইওয়ান ও চীনকে এক করে দেখা যাবে না: তাইওয়ানের প্রেসিডেন্ট",
-        "title_en": "Taiwan-made and China-made must not be confused: Taiwan President",
-        "summary_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মন্তব্যের প্রতিক্রিয়ায় তাইওয়ানের প্রেসিডেন্ট লাই চিং-তে বলেছেন, তাইওয়ান ও চীনের উৎপাদিত পণ্য সম্পূর্ণ আলাদা।",
-        "summary_en": "Taiwan President Lai Ching-te rejected U.S. President Donald Trump’s characterisation of Taiwan and its semiconductor industry, saying it was basically not factual.",
+        "title_bn": "যুক্তরাষ্ট্রের নির্বাচনে ভোটাররা বাজারের চেয়ে রাষ্ট্রীয় ক্ষমতার পক্ষে মত দিয়েছেন",
+        "title_en": "U.S. voters favored state power over the market during elections",
+        "summary_bn": "যুক্তরাষ্ট্রের মধ্যবর্তী নির্বাচনে ভোটাররা কম নয়, বরং রাষ্ট্রের কাছ থেকে বেশি কাজ করার পক্ষে রায় দিয়েছেন।",
+        "summary_en": "The U.S. midterm elections revealed that people want the state to do more, not less.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -116,40 +340,115 @@
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T05:30:11+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের মন্তব্যের প্রতিক্রিয়ায় তাইওয়ানের প্রেসিডেন্ট লাই চিং-তে বলেছেন, তাইওয়ান ও চীনের উৎপাদিত পণ্য সম্পূর্ণ আলাদা।",
-        "lead_en": "Taiwan President Lai Ching-te rejected U.S. President Donald Trump’s characterisation of Taiwan and its semiconductor industry, saying it was basically not factual.",
+        "published_at": "2027-01-01T03:32:32+00:00",
+        "lead_bn": "যুক্তরাষ্ট্রের মধ্যবর্তী নির্বাচনে ভোটাররা কম নয়, বরং রাষ্ট্রের কাছ থেকে বেশি কাজ করার পক্ষে রায় দিয়েছেন।",
+        "lead_en": "The U.S. midterm elections revealed that people want the state to do more, not less.",
         "bullets_bn": [
-          "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প তাইওয়ানকে চীনের অংশ হিসেবে উল্লেখ করেছিলেন।",
-          "তাইওয়ানের প্রেসিডেন্ট লাই চিং-তে বলেন, তাইওয়ান ও চীন সম্পূর্ণ আলাদা।",
-          "তাইওয়ানের প্রেসিডেন্ট জানান, তাইওয়ানের সেমিকন্ডাক্টর শিল্প ৪০ বছরের যৌথ প্রচেষ্টার ফল।"
+          "উভয় রাজনৈতিক দলই বড় রাষ্ট্র এবং জনকল্যাণমূলক নীতির পক্ষে অবস্থান নিয়েছে।",
+          "সেনেটর-নির্বাচিত আবদুল এল-সায়েদ সবার জন্য স্বাস্থ্যসেবা চালুর পক্ষে মত দিয়েছেন।",
+          "রিপাবলিকানরা আইন-শৃঙ্খলা রক্ষা এবং উদ্দীপনা চেক বিতরণের জন্য বড় রাষ্ট্রকে সমর্থন করেছে।"
         ],
         "bullets_en": [
-          "U.S. President Donald Trump earlier referred to Taiwan as part of China in a social media post.",
-          "Taiwan President Lai Ching-te stated that Taiwan and China are completely different.",
-          "Mr. Lai said Taiwan's semiconductor industry resulted from joint effort over forty years."
+          "Both political parties called for a bigger state and supported welfare policies.",
+          "Senator-elect Abdul El-Sayed spoke out in favor of healthcare for all.",
+          "Republicans supported a bigger state to maintain law and order and pay stimulus checks."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "'তাইওয়ান ও চীন সম্পূর্ণ আলাদা'",
-        "kicker_bn": "বক্তব্য",
+        "hook_bn": "রাষ্ট্রের ক্ষমতা বাড়াতে চান মার্কিন ভোটাররা",
+        "kicker_bn": null,
         "beats_bn": [
-          "তাইওয়ান ও চীন",
-          "সম্পূর্ণ আলাদা",
-          "প্রেসিডেন্ট লাই"
+          "রাষ্ট্রের ক্ষমতা",
+          "যুক্তরাষ্ট্র নির্বাচন",
+          "ভোটারদের রায়"
         ],
         "share_value": false,
-        "question_bn": "তাইওয়ান ও চীনের প্রযুক্তিগত পণ্যের ভিন্নতা নিয়ে আপনার মতামত কী?"
+        "question_bn": "বাজার অর্থনীতি নাকি কল্যাণমূলক রাষ্ট্র—কোন ব্যবস্থা সাধারণ মানুষের জন্য বেশি কার্যকর বলে আপনার মনে হয়?"
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T06:02:43.414465+00:00"
+        "checked_at": "2027-01-01T07:02:08.962866+00:00"
+      }
+    },
+    {
+      "story_id": "16fce2bd-4c37-511c-8222-16fac94cee84",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#RamlilaMaidan",
+        "#NewDelhi",
+        "#RussiaUkraineWar"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/bzgyqf/article71879222.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2011.18.48.jpeg",
+      "image_caption": null,
+      "published_at": "2027-01-01T06:25:32+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4147,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
+          "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+          "snippet": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাশিয়ান সামরিক বাহিনীতে আটকে থাকা ভারতীয়দের পরিবারের বিক্ষোভ",
+        "title_en": "Families of Indians trapped in Russian military service protest",
+        "summary_bn": "রাশিয়ার সামরিক বাহিনীতে আটকে থাকা আত্মীয়দের নিরাপদ ফেরার দাবিতে নতুন দিল্লির রামলীলা ময়দানে বিক্ষোভ শুরু করেছেন ভারতীয় পরিবারগুলো।",
+        "summary_en": "Family members of Indians trapped in the Russian military have started a protest at Ramlila Maidan in New Delhi.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T06:25:32+00:00",
+        "lead_bn": "রাশিয়ার সামরিক বাহিনীতে আটকে থাকা আত্মীয়দের নিরাপদ ফেরার দাবিতে নতুন দিল্লির রামলীলা ময়দানে বিক্ষোভ শুরু করেছেন ভারতীয় পরিবারগুলো।",
+        "lead_en": "Family members of Indians trapped in the Russian military have started a protest at Ramlila Maidan in New Delhi.",
+        "bullets_bn": [
+          "১ থেকে ৩ জানুয়ারি পর্যন্ত তিন দিনের এই বিক্ষোভের আয়োজন করা হয়েছে।",
+          "যুদ্ধক্ষেত্রে মোতায়েনকৃতদের অবিলম্বে প্রত্যাহার এবং তাদের অবস্থান সম্পর্কে স্বচ্ছ তথ্য দাবি করেছেন বিক্ষোভকারীরা।",
+          "মিথ্যা চাকরির আশ্বাসে রাশিয়ায় লোক পাঠানোর বিরুদ্ধে ব্যবস্থা নেওয়ার আহ্বান জানিয়েছেন তাঁরা।"
+        ],
+        "bullets_en": [
+          "The three-day protest is scheduled from January 1 to 3.",
+          "Protesters are demanding the immediate withdrawal of those deployed in combat zones and transparent information about their whereabouts.",
+          "They have called for action against misleading overseas employment offers that lured Indian nationals to Russia."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নতুন দিল্লির রামলীলা ময়দানে ভারতের বিভিন্ন প্রান্ত থেকে আসা পরিবারগুলো জানুয়ারি ১ তারিখ জমায়েত হন। সেন্ট্রাল জেলার পুলিশ ১ থেকে ৩ জানুয়ারি পর্যন্ত প্রতিদিন সকাল ১০টা থেকে বিকেল ৫টা পর্যন্ত বিক্ষোভের জন্য একটি নো-অবজেকশন সার্টিফিকেট বা অনাপত্তি পত্র জারি করেছে। বিহারের লখিসরাইয়ের বাসিন্দা চন্দন কুমার এই বিক্ষোভের আবেদন করেছিলেন।",
+        "details_en": "Family members from different parts of the country gathered at Ramlila Maidan in New Delhi January 1, 2027. The Central district police issued a no-objection certificate for the demonstration following an application by organizer Chandan Kumar, a resident of Lakhisarai in Bihar, allowing the protest from January 1 to 3 between 10 a.m. and 5 p.m.",
+        "hook_bn": "আমাদের প্রিয়জনেরা নিখোঁজ",
+        "kicker_bn": null,
+        "beats_bn": [
+          "নিখোঁজ প্রিয়জনেরা",
+          "রামলীলা ময়দান",
+          "বিক্ষোভ শুরু"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T07:02:08.962866+00:00"
       }
     }
   ]
