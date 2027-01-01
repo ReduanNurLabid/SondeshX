@@ -1,148 +1,68 @@
 {
-  "updated_at": "2027-01-01T11:00:48.335666",
-  "total_stories": 2,
+  "updated_at": "2027-01-01T12:01:05.224420",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "cb87d925-4011-50a0-a64a-9854738525ae",
-      "primary_category": "world_diplomacy",
+      "story_id": "4d365a57-0f21-5d0a-a6fc-40af1cc07a56",
+      "primary_category": "pop_culture",
       "interest_categories": [
-        "world_diplomacy"
+        "pop_culture"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Gaza",
-        "#Israel",
-        "#AlShifaHospital"
+        "#James",
+        "#Nancy",
+        "#ShaheedMinar",
+        "#ChhatraDal"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/dhxz24/article71879630.ece/alternates/LANDSCAPE_1200/2027-01-01T084333Z_617856854_RC2JJPAFH1UP_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2027-01/Untitled%20Design%285%29.png",
       "image_caption": null,
-      "published_at": "2027-01-01T08:55:01+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.1875,
-      "sources": [
-        {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
-          "title": "Israeli strikes in Gaza kill 13 including two children: rescue services",
-          "snippet": "Israeli strikes in Gaza kill 13 including two children: rescue services"
-        },
-        {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-          "title": "Israeli attacks in Gaza kill 15, including two children",
-          "snippet": "Israeli attacks in Gaza kill 15, including two children"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "গাজায় ইসরায়েলি হামলায় দুই শিশুসহ ১৩ জন নিহত",
-        "title_en": "Israeli strikes in Gaza kill 13 including two children",
-        "summary_bn": "গাজায় ইসরায়েলি বিমান হামলায় দুই শিশুসহ ১৩ জন নিহত হয়েছে বলে জানিয়েছে ফিলিস্তিনি অঞ্চলের উদ্ধারকারী সেবা।",
-        "summary_en": "Israeli airstrikes and gunfire killed 13 people in Gaza on January 1, 2027, including two children, according to rescue services.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-01T08:55:01+00:00",
-        "lead_bn": "গাজায় ইসরায়েলি বিমান হামলায় দুই শিশুসহ ১৩ জন নিহত হয়েছে বলে জানিয়েছে ফিলিস্তিনি অঞ্চলের উদ্ধারকারী সেবা।",
-        "lead_en": "Israeli airstrikes and gunfire killed 13 people in Gaza on January 1, 2027, including two children, according to rescue services.",
-        "bullets_bn": [
-          "মধ্য গাজার দের এল-বালাহের পশ্চিমে ড্রোন হামলায় দুজন নিহত এবং চারজন আহত হয়েছেন।",
-          "গাজা সিটির আল-তুফ্ফাহ এলাকায় একটি বাড়িতে হামলায় দুই শিশুসহ সাতজন নিহত হয়েছেন।",
-          "দের এল-বালাহের পূর্বে ইসরায়েলি বাহিনীর গুলিতে আরও একজন নিহত হয়েছেন।"
-        ],
-        "bullets_en": [
-          "Two people were killed and four wounded in a drone strike west of Deir al-Balah in the central Gaza Strip.",
-          "Seven people including two children were killed overnight in a strike on a house in the Al-Tuffah neighbourhood of Gaza City.",
-          "Another person was killed by Israeli army gunfire east of Deir al-Balah."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আল জাজিরার প্রতিবেদনে বলা হয়েছে, নিহতদের মধ্যে একই পরিবারের সাত সদস্য রয়েছেন, যারা গাজায় নিযুক্ত আল জাজিরার এক সংবাদদাতার চাচাতো ভাই। অন্যদিকে আল-শিফা হাসপাতাল চার বছরের এক শিশু ও ১৫ বছরের কিশোরসহ সাতটি মরদেহ গ্রহণের কথা জানিয়েছে।",
-        "details_en": "According to Al Jazeera, the dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent. Al-Shifa Hospital said it received seven bodies including a four-year-old child and a 15-year-old.",
-        "hook_bn": "গাজায় ইসরায়েলি হামলায় দুই শিশুসহ ১৩ নিহত",
-        "kicker_bn": null,
-        "beats_bn": [
-          "ইসরায়েলি হামলা",
-          "গাজা",
-          "১৩ নিহত"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-01T11:01:54.954819+00:00"
-      }
-    },
-    {
-      "story_id": "e675fb18-c0d6-5810-8cb7-e0ad487e2547",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "climate_environment"
-      ],
-      "region": "international",
-      "tags": [
-        "#Sulawesi",
-        "#Indonesia",
-        "#ParigiMoutong"
-      ],
-      "image_url": "https://th-i.thgim.com/public/incoming/gxdhcx/article71879644.ece/alternates/LANDSCAPE_1200/Indonesia_Flash_Flood_51537.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-01T09:07:13+00:00",
+      "published_at": "2027-01-01T09:27:37+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.2397,
+      "rank_score": 2.155,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
-          "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
-          "snippet": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing"
+          "name": "The Daily Star Entertainment",
+          "url": "https://www.thedailystar.net/culture/music/news/james-nancy-take-the-stage-shaheed-minar-today-4375161",
+          "title": "James, Nancy to take the stage at Shaheed Minar today",
+          "snippet": "James, Nancy to take the stage at Shaheed Minar today"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইন্দোনেশিয়ার সুলাওয়েসিতে আকস্মিক বন্যায় চার জনের মৃত্যু এবং ১৩ জন নিখোঁজ।",
-        "title_en": "Flash floods on Indonesia's Sulawesi island leave at least four dead and 13 missing.",
-        "summary_bn": "ইন্দোনেশিয়ার সুলাওয়েসিতে ভারী বৃষ্টিপাতের ফলে সৃষ্ট আকস্মিক বন্যায় অন্তত চার জনের মৃত্যু হয়েছে এবং ১৩ জন নিখোঁজ রয়েছেন।",
-        "summary_en": "Flash floods triggered by heavy rains killed at least four people and left 13 others missing on Indonesia’s Sulawesi island.",
+        "title_bn": "কেন্দ্রীয় শহীদ মিনারে জেমস ও নানসির গান",
+        "title_en": "James and Nancy to perform at Shaheed Minar",
+        "summary_bn": "নতুন বছরের প্রথম দিনে ঢাকার কেন্দ্রীয় শহীদ মিনারে বিশেষ কনসার্টে গান পরিবেশন করবেন জেমস ও নানসি।",
+        "summary_en": "James and Nancy will perform at a special concert at the Central Shaheed Minar in Dhaka on the first day of the new year.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "climate_environment"
+          "pop_culture"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T09:07:13+00:00",
-        "lead_bn": "ইন্দোনেশিয়ার সুলাওয়েসিতে ভারী বৃষ্টিপাতের ফলে সৃষ্ট আকস্মিক বন্যায় অন্তত চার জনের মৃত্যু হয়েছে এবং ১৩ জন নিখোঁজ রয়েছেন।",
-        "lead_en": "Flash floods triggered by heavy rains killed at least four people and left 13 others missing on Indonesia’s Sulawesi island.",
+        "published_at": "2027-01-01T09:27:37+00:00",
+        "lead_bn": "নতুন বছরের প্রথম দিনে ঢাকার কেন্দ্রীয় শহীদ মিনারে বিশেষ কনসার্টে গান পরিবেশন করবেন জেমস ও নানসি।",
+        "lead_en": "James and Nancy will perform at a special concert at the Central Shaheed Minar in Dhaka on the first day of the new year.",
         "bullets_bn": [
-          "দুর্যোগ কর্মকর্তারা জানিয়েছেন, ৩১ ডিসেম্বর বিকেলে সেন্ট্রাল সুলাওয়েসি প্রদেশের Parigi Moutong জেলার তিনটি গ্রামে এই বন্যা আঘাত হানে।",
-          "স্থানীয় উদ্ধার সংস্থার প্রধান মুহাম্মদ রিজাল জানিয়েছেন, ৩১ ডিসেম্বর সন্ধ্যায় একটি মৃতদেহ পাওয়া যায় এবং ১ জানুয়ারি সকালে আরও তিনটি মৃতদেহ উদ্ধার করা হয়।",
-          "বন্যার কারণে Bobalo এবং Ogoansam এলাকায় বেশ কিছু পরিবার বাস্তুচ্যুত হয়েছে এবং সেতুসহ অন্যান্য অবকাঠামো ক্ষতিগ্রস্ত হয়েছে।"
+          "বাংলাদেশ জাতীয়তাবাদী ছাত্রদলের ৪৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে এই কনসার্টের আয়োজন করা হয়েছে।",
+          "ছাত্রদল সভাপতি রাকিবুল ইসলাম রাকিব সংবাদ সম্মেলনে এই তথ্য জানান।",
+          "ছাত্রদলের তিন দিনব্যাপী কর্মসূচির অংশ হিসেবে শহীদ মিনারে ছাত্রসমাবেশ ও কনসার্ট অনুষ্ঠিত হবে।"
         ],
         "bullets_en": [
-          "Disaster officials said the floods struck three villages in the Parigi Moutong district of Central Sulawesi province on December 31.",
-          "Muhammad Rizal said one body was found on December 31 and three more bodies were recovered on January 1 as waters began to recede.",
-          "The floods displaced families, destroyed eight bridges, and damaged a local health facility in the affected areas."
+          "The concert is organised to celebrate the 48th founding anniversary of Bangladesh Jatiyatabadi Chhatra Dal.",
+          "JCD President Rakibul Islam Rakib announced the information at a press conference.",
+          "The student rally and concert will be held at the Shaheed Minar as part of Chhatra Dal's three-day programme."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "স্থানীয় সময় ৩১ ডিসেম্বর বিকেলে প্রবল বৃষ্টির কারণে নদী উপচে পড়ে এই আকস্মিক বন্যা শুরু হয়। এর ফলে আবাসিক এলাকা প্লাবিত হয় এবং বাড়িঘর ও সেতু ভেসে যায়। Pebounang, Bobalo এবং Ogoansam গ্রামগুলো সবচেয়ে বেশি ক্ষতিগ্রস্ত হয়েছে। Bobalo এলাকায় ২০ পরিবারের অন্তত ৭৬ জন এবং Ogoansam এলাকায় দুই পরিবার বাস্তুচ্যুত হয়েছে। Pebounang গ্রামটি বিচ্ছিন্ন থাকায় সেখানে কতজন মানুষ ক্ষতিগ্রস্ত হয়েছেন, তা এখনও জানা যায়নি।",
-        "details_en": "Torrential rains caused rivers to overflow on the afternoon of December 31, inundating residential areas and washing away houses and bridges in the Parigi Moutong district. The floods affected the villages of Pebounang, Bobalo, and Ogoansam, displacing dozens of families and cutting off access to some communities.",
-        "hook_bn": "ইন্দোনেশিয়ার সুলাওয়েসিতে বন্যায় চার জনের মৃত্যু",
-        "kicker_bn": "দুর্যোগ",
+        "details_bn": "ছাত্রদলের ৪৮তম প্রতিষ্ঠাবার্ষিকী উদযাপনের জন্য ১ থেকে ৩ জানুয়ারি পর্যন্ত তিন দিনের কর্মসূচি ঘোষণা করা হয়েছে। ১ জানুয়ারি দুপুর ২টায় কেন্দ্রীয় শহীদ মিনারে ছাত্রসমাবেশ দিয়ে এই কর্মসূচি শুরু হওয়ার কথা রয়েছে। অনুষ্ঠানে জাতীয় ও দলীয় পতাকা উত্তোলন এবং শ্রদ্ধা নিবেদনের কর্মসূচিও রাখা হয়েছে।",
+        "details_en": "To mark its 48th founding anniversary, Chhatra Dal has announced a three-day programme from January 1 to 3. The celebrations are scheduled to begin with a student rally at the Central Shaheed Minar starting at 2pm, including the hoisting of flags and a tribute-paying ceremony.",
+        "hook_bn": "শহীদ মিনারে জেমসের কনসার্ট",
+        "kicker_bn": "কনসার্ট",
         "beats_bn": [
-          "বন্যায় মৃত্যু",
-          "সুলাওয়েসি",
-          "চার জনের প্রাণহানি"
+          "কনসার্ট",
+          "শহীদ মিনার",
+          "জেমস ও নানসি"
         ],
         "share_value": false,
         "question_bn": null
@@ -150,10 +70,246 @@
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-01T11:01:54.954819+00:00"
+        "checked_at": "2027-01-01T12:02:26.365566+00:00"
+      }
+    },
+    {
+      "story_id": "1af70d4a-4769-5661-89a3-8915de076f94",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Ft8a9hdcr%2Fimage-375431-1798798435.jpg?w=1200&auto=format%2Ccompress",
+      "image_caption": null,
+      "published_at": "2027-01-01T11:42:40+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.25,
+      "rank_score": 5.16,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/4syme7tz6q",
+          "title": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকীর ছাত্রসমাবেশে যোগ দিলেন প্রধানমন্ত্রী",
+          "snippet": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকীর ছাত্রসমাবেশে যোগ দিলেন প্রধানমন্ত্রী"
+        },
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-joins-chhatra-dals-founding-anniversary-rally-1648831",
+          "title": "PM joins Chhatra Dal's founding anniversary rally",
+          "snippet": "PM joins Chhatra Dal's founding anniversary rally"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ছাত্রদলের ছাত্রসমাবেশে যোগ দিলেন প্রধানমন্ত্রী তারেক রহমান",
+        "title_en": "Prime Minister Tarique Rahman joins Chhatra Dal student rally",
+        "summary_bn": "প্রধানমন্ত্রী ও বিএনপির চেয়ারম্যান তারেক রহমান রাজধানীর কেন্দ্রীয় শহীদ মিনারে ছাত্রদলের ৪৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে আয়োজিত ছাত্রসমাবেশে যোগ দিয়েছেন।",
+        "summary_en": "Prime Minister and BNP Chairman Tarique Rahman has joined the student rally marking the 48th founding anniversary of Chhatra Dal at the capital's Central Shaheed Minar.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T11:42:40+00:00",
+        "lead_bn": "প্রধানমন্ত্রী ও বিএনপির চেয়ারম্যান তারেক রহমান রাজধানীর কেন্দ্রীয় শহীদ মিনারে ছাত্রদলের ৪৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে আয়োজিত ছাত্রসমাবেশে যোগ দিয়েছেন।",
+        "lead_en": "Prime Minister and BNP Chairman Tarique Rahman has joined the student rally marking the 48th founding anniversary of Chhatra Dal at the capital's Central Shaheed Minar.",
+        "bullets_bn": [
+          "প্রধানমন্ত্রী তারেক রহমান পায়রা ও বেলুন উড়িয়ে ছাত্রদলের ৪৮তম প্রতিষ্ঠাবার্ষিকী উপলক্ষে আয়োজিত সমাবেশের আনুষ্ঠানিক উদ্বোধন করেন।",
+          "প্রতিষ্ঠাবার্ষিকী উপলক্ষে আয়োজিত এ ছাত্রসমাবেশে প্রধান অতিথি হিসেবে যোগ দেন প্রধানমন্ত্রী তারেক রহমান।",
+          "প্রধানমন্ত্রীর উপস্থিতিতে সমাবেশস্থলে নেতা-কর্মী ও শিক্ষার্থীদের মধ্যে উৎসবমুখর পরিবেশের সৃষ্টি হয়।"
+        ],
+        "bullets_en": [
+          "Prime Minister Tarique Rahman formally inaugurated the rally by releasing pigeons and balloons.",
+          "He joined the rally as the chief guest for the founding anniversary event.",
+          "The presence of the Prime Minister created a festive atmosphere among leaders, activists, and students at the rally venue."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "শহীদ মিনারে ছাত্রদলের সমাবেশে প্রধানমন্ত্রী",
+        "kicker_bn": null,
+        "beats_bn": [
+          "ছাত্রসমাবেশ",
+          "কেন্দ্রীয় শহীদ মিনার",
+          "প্রধানমন্ত্রী"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T12:02:26.365566+00:00"
+      }
+    },
+    {
+      "story_id": "524f3b03-7f96-54f9-8d4a-6840f0a6e103",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#TariqueRahman",
+        "#NarendraModi",
+        "#PMO",
+        "#BangladeshIndia"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/03/25/pm_tarique_rahman.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-01T10:30:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.5,
+      "rank_score": 3.8674,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/pm-sends-new-year-greetings-5-south-asian-leaders-seeks-closer-ties-1648841",
+          "title": "PM sends New Year greetings to 5 South Asian leaders, seeks closer ties",
+          "snippet": "PM sends New Year greetings to 5 South Asian leaders, seeks closer ties"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/tarique-sends-modi-new-year-wishes-hopes-for-reset-in-bangladesh-india-ties",
+          "title": "Tarique sends Modi New Year wishes, hopes for reset in Bangladesh-India ties",
+          "snippet": "Tarique sends Modi New Year wishes, hopes for reset in Bangladesh-India ties"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/bangladesh-india-relations-new-horizon-expected/",
+          "title": "নরেন্দ্র মোদিকে নববর্ষের শুভেচ্ছা জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান",
+          "snippet": "নরেন্দ্র মোদিকে নববর্ষের শুভেচ্ছা জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "দক্ষিণ এশিয়ার পাঁচ নেতাকে নববর্ষের শুভেচ্ছা জানিয়েছেন প্রধানমন্ত্রী",
+        "title_en": "Prime Minister sends New Year greetings to five South Asian leaders",
+        "summary_bn": "প্রধানমন্ত্রী তারেক রহমান ১ জানুয়ারি ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিসহ পাঁচ দক্ষিণ এশীয় নেতার কাছে নববর্ষের শুভেচ্ছা বার্তা পাঠিয়েছেন।",
+        "summary_en": "Prime Minister Tarique Rahman on 1 January extended New Year greetings to five South Asian leaders, including Indian Prime Minister Narendra Modi.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T10:30:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারেক রহমান ১ জানুয়ারি ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিসহ পাঁচ দক্ষিণ এশীয় নেতার কাছে নববর্ষের শুভেচ্ছা বার্তা পাঠিয়েছেন।",
+        "lead_en": "Prime Minister Tarique Rahman on 1 January extended New Year greetings to five South Asian leaders, including Indian Prime Minister Narendra Modi.",
+        "bullets_bn": [
+          "প্রধানমন্ত্রী ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদির কাছে পাঠানো বার্তায় বাংলাদেশ-ভারত সম্পর্কের নতুন দিগন্ত উন্মোচনের কথা বলেছেন।",
+          "পাকিস্তানের প্রধানমন্ত্রী শাহবাজ শরিফের কাছে পাঠানো বার্তায় তিনি আগের উষ্ণ ও সৌহার্দ্যপূর্ণ বৈঠকের কথা স্মরণ করেন।",
+          "ভুটানের প্রধানমন্ত্রী ও মালদ্বীপের প্রেসিডেন্টের কাছে পাঠানো বার্তায় দ্বিপক্ষীয় সম্পর্ক জোরদার করার প্রত্যাশা ব্যক্ত করা হয়েছে।"
+        ],
+        "bullets_en": [
+          "In his message to Indian Prime Minister Narendra Modi, the prime minister spoke of resetting Bangladesh-India relations into a new horizon.",
+          "To Pakistan Prime Minister Shehbaz Sharif, he recalled their warm and cordial meetings held previously.",
+          "Messages sent to the prime minister of Bhutan and the president of the Maldives expressed hopes for strengthening bilateral relations."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রধানমন্ত্রী কার্যালয়ের ভেরিফায়েড ফেসবুক পেজে প্রকাশিত পৃথক বার্তায় এই শুভেচ্ছা জানানো হয়। ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি, পাকিস্তানের প্রধানমন্ত্রী শাহবাজ শরিফ, ভুটানের প্রধানমন্ত্রী শেরিং তোবগে এবং নেপালের প্রধানমন্ত্রীকে শুভেচ্ছা জানানোর পাশাপাশি মালদ্বীপের প্রেসিডেন্টের কাছেও বার্তা পাঠানো হয়।",
+        "details_en": "The greetings were conveyed in separate messages posted on the verified Facebook page of the Prime Minister's Office. Messages were sent to the leaders of India, Pakistan, Bhutan, Nepal, and the Maldives.",
+        "hook_bn": "সম্পর্ক জোরদারে দক্ষিণ এশীয় নেতাদের নববর্ষের শুভেচ্ছা",
+        "kicker_bn": null,
+        "beats_bn": null,
+        "share_value": false,
+        "question_bn": "প্রতিবেশী দেশগুলোর সঙ্গে সম্পর্ক উন্নয়নে এই ধরনের শুভেচ্ছা বার্তা কতটা গুরুত্বপূর্ণ বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T12:02:26.365566+00:00"
+      }
+    },
+    {
+      "story_id": "d99b08f0-2dd6-595c-839d-041b3013ee1f",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law"
+      ],
+      "region": "international",
+      "tags": [
+        "#TobaccoAndVapesAct",
+        "#HealthSecretary"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2027-01-01T09:41:06+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.1437,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+          "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+          "snippet": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাজ্যে নতুন প্রজন্মের জন্য সিগারেট কেনায় আজীবন নিষেধাজ্ঞা কার্যকর হয়েছে।",
+        "title_en": "UK enforces lifelong cigarette buying ban for new generation.",
+        "summary_bn": "যুক্তরাজ্যে নতুন একটি প্রজন্মের জন্য সিগারেট কেনার ওপর আজীবন নিষেধাজ্ঞা আরোপ করে একটি নতুন আইন কার্যকর করা হয়েছে।",
+        "summary_en": "Britain has enacted a landmark law imposing a lifelong ban on buying cigarettes for an entire generation.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T09:41:06+00:00",
+        "lead_bn": "যুক্তরাজ্যে নতুন একটি প্রজন্মের জন্য সিগারেট কেনার ওপর আজীবন নিষেধাজ্ঞা আরোপ করে একটি নতুন আইন কার্যকর করা হয়েছে।",
+        "lead_en": "Britain has enacted a landmark law imposing a lifelong ban on buying cigarettes for an entire generation.",
+        "bullets_bn": [
+          "ডিসেম্বর ৩১, ২০০৮ সালের পর জন্ম নেওয়া কাউকেই তামাক বিক্রি করা যাবে না।",
+          "স্বাস্থ্যমন্ত্রী ইভেট কুপার বলেছেন, ধূমপান আমাদের দেশে লাখ লাখ প্রাণ কেড়ে নিয়েছে।",
+          "স্থানীয় কর্তৃপক্ষ এই আইন প্রয়োগ করবে এবং দোকানগুলোকে বয়স প্রমাণের ব্যবস্থা করতে হবে।"
+        ],
+        "bullets_en": [
+          "The law bans the sale of tobacco to anyone born after December 31, 2008.",
+          "Health Secretary Yvette Cooper said smoking has claimed millions of lives in the country.",
+          "Local authorities will enforce the law and shops must establish customer age."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "এপ্রিল মাসে তামাক ও ভ্যাপ আইন ২০২৬ পার্লামেন্টে ক্রস-পার্টি সমর্থনে পাস হয়। পূর্বে আঠারো বছরের কম বয়সীদের কাছে সিগারেট বা তামাকজাত দ্রব্য বিক্রি অবৈধ ছিল। ইউনিভার্সিটি কলেজ লন্ডনের প্রাক্কলন অনুযায়ী, যুক্তরাজ্যে ১৮ থেকে ২৫ বছর বয়সী ৩৬০ জন প্রাপ্তবয়স্ক প্রতিদিন ধূমপান শুরু করেন। মালদ্বীপের পর যুক্তরাজ্য বিশ্বের দ্বিতীয় এবং ইউরোপের প্রথম দেশ হিসেবে এই আইন বাস্তবায়ন করল।",
+        "details_en": "The Tobacco and Vapes Act 2026 passed in parliament in April with cross-party support. A previous law made it illegal to sell tobacco products to under-18s. University College London estimated that 360 adults aged 18 to 25 take up smoking every day in the UK. The UK is the first nation in Europe and second worldwide to implement such a law after the Maldives.",
+        "hook_bn": "'নতুন প্রজন্মের জন্য আসক্তি শুরুর আগেই থামানো'",
+        "kicker_bn": "নতুন আইন",
+        "beats_bn": [
+          "আজীবন নিষেধাজ্ঞা",
+          "যুক্তরাজ্য",
+          "ধূমপানবিরোধী আইন"
+        ],
+        "share_value": false,
+        "question_bn": "কৈশোরে তামাকজাত পণ্যের আসক্তি রোধে এমন কঠোর আইন কি সব দেশে করা উচিত বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-01T12:02:26.365566+00:00"
       }
     }
   ]
