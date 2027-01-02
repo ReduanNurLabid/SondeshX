@@ -1,68 +1,70 @@
 {
-  "updated_at": "2027-01-02T03:00:51.885965",
-  "total_stories": 5,
+  "updated_at": "2027-01-02T04:00:48.864294",
+  "total_stories": 4,
   "stories": [
     {
-      "story_id": "ae3828eb-99ef-507c-b93a-a71e7f1d3b9a",
-      "primary_category": "sports_fitness",
+      "story_id": "cef7d0aa-8078-5bb9-aa1d-2712a688c99e",
+      "primary_category": "tech_innovation",
       "interest_categories": [
-        "sports_fitness"
+        "tech_innovation",
+        "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#SouthAfrica",
-        "#England",
-        "#TestCricket",
-        "#ShukriConrad"
+        "#AMD",
+        "#RDNA5",
+        "#Radeon",
+        "#TomaszGawronski"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2027-01/2026-12-29T130717Z_1160082247_UP1EMCT10G3R0_RTRMADP_3_CRICKET-TEST-ZAF-ENG.JPG",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/qRpN28d55xmqtKEL8PXaES-1920-80.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T02:30:00+00:00",
+      "published_at": "2027-01-01T19:10:18+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.425,
+      "rank_score": 1.4989,
       "sources": [
         {
-          "name": "The Daily Star Sports",
-          "url": "https://www.thedailystar.net/sports/cricket/news/south-africa-ponder-one-or-two-spinners-decisive-third-england-test-4375591",
-          "title": "South Africa ponder one or two spinners for decisive third England Test",
-          "snippet": "South Africa ponder one or two spinners for decisive third England Test"
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+          "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+          "snippet": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin drive"
         }
       ],
       "daily_buzz": {
-        "title_bn": "দক্ষিণ আফ্রিকা ইংল্যান্ডের বিপক্ষে তৃতীয় টেস্টে এক বা দুজন স্পিনার খেলাতে পারে",
-        "title_en": "South Africa may play one or two spinners in third England Test",
-        "summary_bn": "কোচ শুকরি কনরাড জানিয়েছেন, ইংল্যান্ডের বিপক্ষে তৃতীয় ও শেষ টেস্টে দক্ষিণ আফ্রিকা অন্তত একজন এবং সম্ভবত দুজন স্পিনার খেলাবে।",
-        "summary_en": "Coach Shukri Conrad said South Africa will play at least one spinner, and possibly two, in the third and final Test against England.",
+        "title_bn": "এএমডির আগামী প্রজন্মের জিপিইউতে থাকতে পারে ১৯২টি কম্পিউট ইউনিট",
+        "title_en": "AMD next-gen GPUs could pack 192 compute units",
+        "summary_bn": "এএমডির অ্যাডরেনালিন ড্রাইভারের তথ্যে জানা গেছে, তাদের পরবর্তী প্রজন্মের জিপিইউতে বর্তমান সংস্করণের তুলনায় তিন গুণ কম্পিউট ইউনিট থাকতে পারে।",
+        "summary_en": "AMD Adrenalin driver data suggests next-generation GPUs could feature three times the compute units of current versions.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "sports_fitness"
+          "tech_innovation",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T02:30:00+00:00",
-        "lead_bn": "কোচ শুকরি কনরাড জানিয়েছেন, ইংল্যান্ডের বিপক্ষে তৃতীয় ও শেষ টেস্টে দক্ষিণ আফ্রিকা অন্তত একজন এবং সম্ভবত দুজন স্পিনার খেলাবে।",
-        "lead_en": "Coach Shukri Conrad said South Africa will play at least one spinner, and possibly two, in the third and final Test against England.",
+        "published_at": "2027-01-01T19:10:18+00:00",
+        "lead_bn": "এএমডির অ্যাডরেনালিন ড্রাইভারের তথ্যে জানা গেছে, তাদের পরবর্তী প্রজন্মের জিপিইউতে বর্তমান সংস্করণের তুলনায় তিন গুণ কম্পিউট ইউনিট থাকতে পারে।",
+        "lead_en": "AMD Adrenalin driver data suggests next-generation GPUs could feature three times the compute units of current versions.",
         "bullets_bn": [
-          "সিরিজটি বর্তমানে ১-১ সমতায় রয়েছে।",
-          "অফ স্পিনার সাইমন হার্মার এবং কেশব মহারাজের দলে ফেরার সম্ভাবনা রয়েছে।",
-          "কোচ জানিয়েছেন, দলের আক্রমণভাগের ভারসাম্য এবং উইকেটের অবস্থা বিবেচনা করে এই সিদ্ধান্ত নেওয়া হবে।"
+          "হার্ডওয়্যার গবেষক টমাস গাওরোনস্কি এএমডির কার্নেল ড্রাইভার প্যাকেজে ১২টি শ্যাডার ইঞ্জিনের সন্ধান পেয়েছেন।",
+          "বর্তমান র‍্যাডিওন আরএক্স ৯০৭০ এক্সটি জিপিইউতে চারটি শ্যাডার ইঞ্জিন বা ৬৪টি কম্পিউট ইউনিট রয়েছে।",
+          "লিনাক্স কোডে আটটি শ্যাডার ইঞ্জিনের তালিকা থাকায় এই সংখ্যা ভিন্ন হতে পারে।"
         ],
         "bullets_en": [
-          "The series is level at 1-1.",
-          "Off-spinner Simon Harmer and experienced Keshav Maharaj are in contention to return.",
-          "Coach Conrad said the decision depends on the balance of the attack and the pitch."
+          "Hardware detective Tomasz Gawroński discovered up to 12 shader engines in AMD kernel driver packages.",
+          "The current Radeon RX 9070 XT features four shader engines, equivalent to 64 compute units.",
+          "Linux code listings showing up to eight shader engines indicate figures may vary."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "দক্ষিণ আফ্রিকা এর আগে প্রিটোরায় দ্বিতীয় টেস্টে পেসারদের দুর্দান্ত বোলিংয়ে ১৯১ রানের জয় পেয়েছিল এবং সিরিজটি ১-১ সমতায় এনেছিল। নিউল্যান্ডসের উইকেট সাধারণত খেলা গড়ালে স্পিন সহায়ক হয়, যেখানে গত অক্টোবরে অস্ট্রেলিয়ার বিপক্ষে ম্যাচে সাইমন হার্মার ১০-১২০ উইকেট শিকার করেছিলেন।",
-        "details_en": "South Africa claimed a 191-run victory in the second Test in Pretoria using a pace barrage to level the series. Newlands is likely to take turn later in the game, where off-spinner Simon Harmer took 10-120 against Australia in October.",
-        "hook_bn": "'স্পিনার ফিরিয়ে আনা হবে'",
-        "kicker_bn": null,
+        "details_bn": "এএমডির অ্যাডরেনালিন ২৬.১২.১ প্যাকেজে জিএফএক্স১৩ বা আরএনএ ৫ এর জন্য এই ড্রাইভার সীমা দেখা গেছে। বর্তমান জিএফএক্স১২ বা আরএনএ ৪ চালিত র‍্যাডিওন আরএক্স ৯০৭০ এক্সটি জিপিইউর শ্যাডার ইঞ্জিন সীমা ছয় হলেও সর্বোচ্চ চারটি ব্যবহৃত হয়েছে। এএমডি এখনো নিশ্চিত করেনি যে আরএনএ ৫ এই লেআউট বজায় রাখবে কি না।",
+        "details_en": "The driver limit was found in AMD Adrenalin 26.12.1 package for GFX13 or RDNA 5. While GFX12 or RDNA 4 has a limit of six shader engines, the Radeon RX 9070 XT uses four. AMD has not confirmed whether RDNA 5 will retain this exact layout.",
+        "hook_bn": "এএমডির নতুন জিপিইউতে ১৯২ কম্পিউট ইউনিট",
+        "kicker_bn": "নতুন প্রযুক্তি",
         "beats_bn": [
-          "স্পিনার ফিরিয়ে আনা",
-          "দক্ষিণ আফ্রিকা",
-          "টেস্ট ম্যাচ"
+          "১৯২ কম্পিউট ইউনিট",
+          "এএমডি জিপিইউ",
+          "নতুন ড্রাইভার"
         ],
         "share_value": false,
         "question_bn": null
@@ -73,297 +75,237 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T03:02:08.987971+00:00"
+        "checked_at": "2027-01-02T04:02:02.993119+00:00"
       }
     },
     {
-      "story_id": "5934fd15-c11c-502d-93f8-6c3d64970cb1",
-      "primary_category": "governance_law",
+      "story_id": "b175ac6b-ff3f-5bac-b288-e23fd2920554",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#Rangamati",
+        "#Khagrachhari",
+        "#Bandarban",
+        "#BananaFarming"
       ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/62d2/live/efc245e0-0655-11f2-a4f6-c92f915834ad.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/gemini_generated_image_7d34112655d47914.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T02:59:37+00:00",
+      "published_at": "2027-01-02T01:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8904,
+      "importance_score": 5.0,
+      "rank_score": 2.1604,
       "sources": [
         {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cjg44v203yd5o?at_medium=RSS&at_campaign=rss",
-          "title": "পত্রিকা: 'আলোচিত 'যশোর ষড়যন্ত্র'; কী ঘটেছিল পর্দার আড়ালে'",
-          "snippet": "পত্রিকা: 'আলোচিত 'যশোর ষড়যন্ত্র'; কী ঘটেছিল পর্দার আড়ালে'"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/agriculture/low-returns-push-hill-districts-shift-banana-farming-coffee-and-cashew-nuts-1649131",
+          "title": "Low returns push hill districts to shift from banana farming to coffee and cashew nuts",
+          "snippet": "Low returns push hill districts to shift from banana farming to coffee and cashew nuts"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যশোরে বড় ধরনের নাশকতার পরিকল্পনার তথ্য দিয়েছে গোয়েন্দারা",
-        "title_en": "Intelligence uncovers major sabotage plans in Jashore",
-        "summary_bn": "যুগান্তরের খবরে বলা হয়েছে, ২৮ ডিসেম্বর শেখ হাসিনার ঘোষণাকে কেন্দ্র করে ২৭ ডিসেম্বর যশোরে বড় ধরনের নাশকতা ও সহিংসতার পরিকল্পনা করা হয়েছিল।",
-        "summary_en": "According to Jugantor, a major sabotage and violence plan was set in Jashore for December 27 centering on Sheikh Hasina's December 28 announcement.",
+        "title_bn": "উচ্চ উৎপাদন খরচের কারণে পাহাড়ে কলা চাষ কমছে",
+        "title_en": "High production costs push hill districts to shift from banana farming",
+        "summary_bn": "উচ্চ উৎপাদন ও পরিবহন খরচ এবং কম মুনাফার কারণে রাঙামাটি, খাগড়াছড়ি ও বান্দরবানের কৃষকেরা কলা চাষ ছেড়ে কফি ও কাজুবাদাম চাষের দিকে ঝুঁকছেন।",
+        "summary_en": "Farmers in Rangamati, Khagrachhari, and Bandarban are shifting from banana farming to coffee and cashew nut cultivation due to high costs and low returns.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T02:59:37+00:00",
-        "lead_bn": "যুগান্তরের খবরে বলা হয়েছে, ২৮ ডিসেম্বর শেখ হাসিনার ঘোষণাকে কেন্দ্র করে ২৭ ডিসেম্বর যশোরে বড় ধরনের নাশকতা ও সহিংসতার পরিকল্পনা করা হয়েছিল।",
-        "lead_en": "According to Jugantor, a major sabotage and violence plan was set in Jashore for December 27 centering on Sheikh Hasina's December 28 announcement.",
+        "published_at": "2027-01-02T01:30:00+00:00",
+        "lead_bn": "উচ্চ উৎপাদন ও পরিবহন খরচ এবং কম মুনাফার কারণে রাঙামাটি, খাগড়াছড়ি ও বান্দরবানের কৃষকেরা কলা চাষ ছেড়ে কফি ও কাজুবাদাম চাষের দিকে ঝুঁকছেন।",
+        "lead_en": "Farmers in Rangamati, Khagrachhari, and Bandarban are shifting from banana farming to coffee and cashew nut cultivation due to high costs and low returns.",
         "bullets_bn": [
-          "যশোরের পাশাপাশি গোপালগঞ্জ, নড়াইল, মাগুরা ও ঝিনাইদহের আওয়ামী লীগের নেতাকর্মীদের সম্পৃক্ততার তথ্য পাওয়া গেছে।",
-          "পরিকল্পনার অংশ হিসাবে বিপুলসংখ্যক অস্ত্রধারীকে সংগঠিত করে যশোর শহর ও বেনাপোল এলাকায় অস্থিতিশীল পরিস্থিতি তৈরির উদ্যোগ নেওয়া হয়।",
-          "উদ্দেশ্য ছিল আইনশৃঙ্খলা পরিস্থিতির অবনতি ঘটিয়ে প্রশাসনকে চাপে ফেলা এবং রাজনৈতিক অস্থিরতার সুযোগে সরকার পতনের পরিস্থিতি তৈরি করা।"
+          "কৃষি সম্প্রসারণ অধিদপ্তরের তথ্য অনুযায়ী, রাঙামাটি, খাগড়াছড়ি ও বান্দরবানে কলা উৎপাদন আগের অর্থবছর থেকে ১৩.৯০ শতাংশ কমেছে।",
+          "অধিদপ্তরের রাঙামাটি আঞ্চলিক কার্যালয়ের অতিরিক্ত পরিচালক এম এম শাহ নেওয়াজ জানান, কৃষকেরা কফি ও কাজুবাদাম চারা রোপণ করায় কলার আবাদি জমি কমে যাচ্ছে।",
+          "খাগড়াছড়ির দীঘিনালার কলা চাষি আমিনুল ইসলাম জানান, কলা চাষে উচ্চ পরিবহন খরচ ও বড় শ্রমিকের প্রয়োজন হলেও রিটার্ন খুবই কম।"
         ],
         "bullets_en": [
-          "Information indicates involvement of Awami League leaders and activists from Jashore, Gopalganj, Narail, Magura, and Jhenaidah.",
-          "As part of the plan, a large number of armed individuals were organized to create instability in Jashore town and Benapole areas.",
-          "The objective was to deteriorate law and order to pressure the administration and create a government-falling situation amid political unrest."
+          "The three districts recorded a 13.90% decline in banana production from the previous fiscal year, according to the Department of Agricultural Extension.",
+          "MM Shah Newaz, additional director of the DAE's Rangamati regional office, stated that banana cultivation areas were shrinking as farmers planted alternative saplings.",
+          "Aminul Islam, a grower in Dighinala, said banana farming requires high transport costs and a large workforce with meagre returns."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ইতোমধ্যে যশোরের জেলা পুলিশ সুপার ও মাদারীপুরের রাজৈর থানার ওসিকে সাময়িক বরখাস্ত করা হয়েছে। এছাড়া, প্রত্যাহার করা হয়েছে যশোর জেলার কোতোয়ালি থানার ওসি, গোয়েন্দা পুলিশের ওসি, যশোরের জেলা প্রশাসক ও নড়াইলের জেলা প্রশাসককে। যশোরের তৎকালীন পুলিশ সুপারের মোবাইল ফোন চার ঘণ্টা বন্ধ থাকার বিষয়টি এই ষড়যন্ত্রের অংশ বলে মনে করছেন বিশ্লেষকরা।",
-        "details_en": "The Superintendent of Police of Jashore and the officer-in-charge of Rajoir Police Station in Madaripur have already been temporarily suspended. Additionally, the officer-in-charge of Kotwali Police Station in Jashore, the detective branch officer-in-charge, the Deputy Commissioner of Jashore, and the Deputy Commissioner of Narail have been withdrawn. Analysts consider the four-hour closure of the then Jashore SP's mobile phone as part of this conspiracy.",
-        "hook_bn": "যশোরে বড় ধরনের নাশকতার পরিকল্পনা",
-        "kicker_bn": "ষড়যন্ত্র",
+        "details_bn": "অর্থবছরে এই তিন জেলায় প্রায় সাত লাখ টন কলা উৎপাদিত হয়েছে, যার আনুমানিক মূল্য ৩,১৪৩ কোটি টাকা। পাহাড়ি অঞ্চলের অন্তত ৮৫,০০০ কৃষক কলা চাষের সঙ্গে জড়িত এবং উৎপাদিত কলা ঢাকা, চট্টগ্রাম, নোয়াখালী, চাঁদপুর ও কুমিল্লাসহ দেশের বিভিন্ন স্থানে সরবরাহ করা হয়। কঠিন পরিবহন পথ, উচ্চ পরিবহন খরচ, পাইকারদের ওপর নির্ভরতা এবং অপর্যাপ্ত সংরক্ষণ সুবিধার কারণে কৃষকদের লাভ কমে যাচ্ছে, যা তাদের বিকল্প ফসলের দিকে আকর্ষণ করছে।",
+        "details_en": "The three districts produced around seven lakh tonnes of bananas worth an estimated Tk3,143 crore, involving at least 85,000 farmers supplying to Dhaka, Chattogram, Noakhali, Chandpur, Cumilla and other parts. Difficult transport routes, high costs, dependence on wholesalers and inadequate storage are eating into profits.",
+        "hook_bn": "কম রিটার্নের কারণে পাহাড়ে কমছে কলা চাষ",
+        "kicker_bn": null,
         "beats_bn": [
-          "নাশকতার পরিকল্পনা",
-          "যশোর",
-          "গোয়েন্দা তথ্য"
+          "কম রিটার্ন",
+          "পাহাড়ে",
+          "কমছে কলা চাষ"
         ],
         "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T03:02:08.987971+00:00"
-      }
-    },
-    {
-      "story_id": "aa70e287-4071-536d-83ff-09311636ec4b",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/0517/live/b6f0e680-0520-11f2-b462-6bbda1ac84cb.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-02T02:33:29+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4331,
-      "sources": [
-        {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/ck200xzw651vo?at_medium=RSS&at_campaign=rss",
-          "title": "'বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত'",
-          "snippet": "'বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত'"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ ও বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত হচ্ছে।",
-        "title_en": "Bangladesh politics is revolving around the conflict of the July mass uprising forces.",
-        "summary_bn": "শেখ হাসিনার দেশে ফেরার চেষ্টাকে কেন্দ্র করে রাজনৈতিক সংঘাতে বাংলাদেশের রাজনীতিতে নতুন উত্তেজনা তৈরি হয়েছে।",
-        "summary_en": "New tension has been created in Bangladesh politics amid political clashes surrounding Sheikh Hasina's attempt to return home.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T02:33:29+00:00",
-        "lead_bn": "শেখ হাসিনার দেশে ফেরার চেষ্টাকে কেন্দ্র করে রাজনৈতিক সংঘাতে বাংলাদেশের রাজনীতিতে নতুন উত্তেজনা তৈরি হয়েছে।",
-        "lead_en": "New tension has been created in Bangladesh politics amid political clashes surrounding Sheikh Hasina's attempt to return home.",
-        "bullets_bn": [
-          "বিশ্লেষকরা আশঙ্কা করছেন রাজনৈতিক সংঘাত আরও বাড়তে পারে এবং উগ্র রাজনৈতিক তৎপরতার ঝুঁকি রয়েছে।",
-          "বিশ্লেষক মহিউদ্দিন আহমদ বলেছেন রাজনীতিবিদরাই আওয়ামী লীগের কার্যক্রম নিষিদ্ধ থাকলেও দলটিকে প্রাসঙ্গিক রাখছেন।",
-          "২৮শে ডিসেম্বর শেখ হাসিনার দেশে ফেরার চেষ্টা এবং বেনাপোল-পেট্রাপোল সীমান্ত ঘিরে ঘটনাপ্রবাহ নতুন প্রশ্ন সামনে এনেছে।"
-        ],
-        "bullets_en": [
-          "Analysts fear political conflict may increase further and there is a risk of radical political activities.",
-          "Analyst Mohiuddin Ahmad said politicians are keeping the Awami League relevant despite its activities being banned.",
-          "Events surrounding Sheikh Hasina's attempt to return home on ২৮ December and the Benapole-Petrapole border raised new questions."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "শেখ হাসিনার দেশে ফেরার চেষ্টাকে ঘিরে দেশের বিভিন্ন জায়গায় রাজনৈতিক সংঘাত, হামলা ও সহিংসতার ঘটনা ঘটেছে। কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে ঠেকাতে ক্ষমতাসীন ও বিরোধী দলসহ সক্রিয় রাজনৈতিক দলগুলোর অবস্থান এবং ভারতের সঙ্গে সম্পর্কের সমীকরণ মিলিয়ে বিশ্লেষকরা ভবিষ্যৎ রাজনীতি নিয়ে উদ্বেগ প্রকাশ করছেন। আওয়ামী লীগের কার্যক্রম নিষিদ্ধ থাকার পরও দলটির রাজনৈতিক তৎপরতা অব্যাহত রাখার চেষ্টা এবং অন্যদিকে বিএনপি, জামায়াতে ইসলামী ও এনসিপিসহ সক্রিয় দলগুলোর আওয়ামী লীগবিরোধী অবস্থান নিয়ে আলোচনা চলছে। বিশ্লেষক মহিউদ্দিন আহমদ জানান, আওয়ামী লীগবিরোধী অবস্থানে রাজনৈতিক দলগুলোর মধ্যে ঐক্য দেখা গেলেও অন্য অনেক গুরুত্বপূর্ণ প্রশ্নে তাদের মতপার্থক্য স্পষ্ট।",
-        "details_en": "Political clashes, attacks, and violence have occurred in various parts of the country centering on Sheikh Hasina's attempt to return home. Analysts are expressing concern over future politics considering the positions of active political parties including the ruling and opposition parties to prevent the banned Awami League and the equation of relations with India. Discussions are ongoing regarding the Awami League's attempt to continue political activities despite being banned and the anti-Awami League positions of active parties including the BNP, Bangladesh Jamaat-e-Islami, and NCP. Analyst Mohiuddin Ahmad stated that while unity is seen among political parties on the anti-Awami League position, their differences on many other important issues remain clear.",
-        "hook_bn": "রাজনীতি এখন চব্বিশের অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "নতুন উত্তেজনা",
-          "রাজনীতিতে সংঘাত",
-          "পক্ষ-বিপক্ষ দ্বন্দ্ব"
-        ],
-        "share_value": false,
-        "question_bn": "বাংলাদেশের বর্তমান রাজনৈতিক পরিস্থিতি নিয়ে আপনার মতামত কী?"
+        "question_bn": "আপনার এলাকায় কি কৃষকেরা ঐতিহ্যবাহী ফসল বাদ দিয়ে নতুন কোনো ফসলের চাষ শুরু করেছেন? আপনাদের অভিজ্ঞতা কমেন্টে জানান।"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T03:02:08.987971+00:00"
+        "checked_at": "2027-01-02T04:02:02.993119+00:00"
       }
     },
     {
-      "story_id": "e1766cae-9026-5347-a8ea-1901f3b3e264",
+      "story_id": "0d9557a0-d7c4-5af0-ac09-28c5b0ef8aa7",
       "primary_category": "world_diplomacy",
       "interest_categories": [
-        "world_diplomacy"
+        "world_diplomacy",
+        "governance_law"
       ],
       "region": "international",
       "tags": [
+        "#MojtabaKhamenei",
         "#Iran",
-        "#Cuba",
-        "#UnitedStates",
-        "#DonaldTrump"
+        "#USIsraelStrikes"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3803e8-1798833128.jpg?resize=1920%2C1440",
+      "image_url": "https://th-i.thgim.com/public/incoming/jazifs/article71882522.ece/alternates/LANDSCAPE_1200/Iran_US_War_46147.jpg",
       "image_caption": null,
-      "published_at": "2027-01-01T22:32:50+00:00",
+      "published_at": "2027-01-02T03:49:48+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 2.7791,
+      "importance_score": 7.0,
+      "rank_score": 4.8444,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-          "title": "Did Iran supply Cuba with drones? What we know about US claims",
-          "snippet": "Did Iran supply Cuba with drones? What we know about US claims"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
+          "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+          "snippet": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/middle-east/wosa7igx34",
+          "title": "মোজতবা খামেনিকে ‘লক্ষ্য করেই হামলা, তিনি কোথায় জানা যায়নি’",
+          "snippet": "মোজতবা খামেনিকে ‘লক্ষ্য করেই হামলা, তিনি কোথায় জানা যায়নি’"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/us-israel-attack-khamenei-adviser-killed/",
+          "title": "যুক্তরাষ্ট্র-ইসরায়েলের হামলায় স্ত্রী-সন্তানসহ খামেনির জ্যেষ্ঠ উপদেষ্টা নিহত",
+          "snippet": "যুক্তরাষ্ট্র-ইসরায়েলের হামলায় স্ত্রী-সন্তানসহ খামেনির জ্যেষ্ঠ উপদেষ্টা নিহত"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1196438",
+          "title": "মোজতবা খামেনি ও আইআরজিসি প্রধান সম্ভবত নিহত হয়েছেন: ট্রাম্প",
+          "snippet": "মোজতবা খামেনি ও আইআরজিসি প্রধান সম্ভবত নিহত হয়েছেন: ট্রাম্প"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মার্কিন হামলায় লক্ষ্যবস্তু হওয়া কেন্দ্রে ড্রোন তৈরির কথা স্বীকার করেছে কিউবা",
-        "title_en": "Cuba acknowledges producing drones at facility targeted by US strikes",
-        "summary_bn": "মার্কিন হামলার শিকার কেন্দ্রে ড্রোন তৈরির কথা স্বীকার করেছে কিউবা, তবে তাদের দাবি এগুলো প্রতিরক্ষামূলক উদ্দেশ্যে তৈরি করা হয়েছে।",
-        "summary_en": "Cuba has acknowledged developing drones at the facility targeted by US strikes, but insisted they were for defensive purposes.",
+        "title_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় ইরানের সর্বোচ্চ নেতা মোজতবা খামেনির ভাগ্য নিয়ে প্রশ্ন উঠেছে।",
+        "title_en": "U.S. and Israeli attacks raise questions over fate of Iran's Supreme Leader Mojtaba Khamenei.",
+        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের নতুন দফার হামলায় ইরানের সর্বোচ্চ নেতা মোজতবা খামেনির ভাগ্য ও অবস্থান নিয়ে প্রশ্ন দেখা দিয়েছে।",
+        "summary_en": "Renewed U.S. and Israeli strikes on Iran raise questions over the fate of Supreme Leader Mojtaba Khamenei.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "world_diplomacy",
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T22:32:50+00:00",
-        "lead_bn": "মার্কিন হামলার শিকার কেন্দ্রে ড্রোন তৈরির কথা স্বীকার করেছে কিউবা, তবে তাদের দাবি এগুলো প্রতিরক্ষামূলক উদ্দেশ্যে তৈরি করা হয়েছে।",
-        "lead_en": "Cuba has acknowledged developing drones at the facility targeted by US strikes, but insisted they were for defensive purposes.",
+        "published_at": "2027-01-02T03:49:48+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের নতুন দফার হামলায় ইরানের সর্বোচ্চ নেতা মোজতবা খামেনির ভাগ্য ও অবস্থান নিয়ে প্রশ্ন দেখা দিয়েছে।",
+        "lead_en": "Renewed U.S. and Israeli strikes on Iran raise questions over the fate of Supreme Leader Mojtaba Khamenei.",
         "bullets_bn": [
-          "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন কিউবার কিছু উন্নত অস্ত্র ইরান থেকে আসতে পারে।",
-          "কিউবা যুক্তরাষ্ট্রের জন্য কোনো হুমকি নয় বলে স্পষ্টভাবে অস্বীকার করেছে।",
-          "ইরানি কর্মকর্তারা এই দাবি প্রত্যাখ্যান করে যুক্তরাষ্ট্রকে হামলার অজুহাত তৈরির অভিযোগ করেছেন।"
+          "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় সর্বোচ্চ নেতার জ্যেষ্ঠ উপদেষ্টা ও সাবেক প্রধান পরমাণু মধ্যস্থতাকারী সাইদ জলিলি নিহত হয়েছেন।",
+          "সাইদ জলিলির মৃত্যুর এই হামলায় তার স্ত্রী ও ছেলেও প্রাণ হারিয়েছেন বলে জানিয়েছে আল-জাজিরা।",
+          "ট্রাম্প মন্তব্য করেছেন যে ইরানের সর্বোচ্চ নেতা ও আইআরজিসি প্রধান নিহত হয়ে থাকতে পারেন।"
         ],
         "bullets_en": [
-          "US President Donald Trump said some advanced weaponry could have come from Iran.",
-          "Cuba categorically denied it poses a threat to the United States.",
-          "Iranian officials rejected the claim and accused the US of creating a pretext for the attack."
+          "Saeed Jalili, the Supreme Leader's senior advisor and former chief nuclear negotiator, was killed in the strikes.",
+          "Al Jazeera reported that his wife and son also lost their lives in the same attack.",
+          "Trump commented that the Iranian Supreme Leader and the IRGC chief may have been killed."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মার্কিন পররাষ্ট্র দপ্তরের একটি প্রতিবেদন অনুসারে, কিউবা ইরান থেকে আক্রমণাত্মক ড্রোন সংগ্রহ করেছে এবং মার্কিন যুক্তরাষ্ট্রের সাথে সম্ভাব্য সংঘাতের বিষয়ে ইরানি উপদেষ্টাদের সাথে পরামর্শ করেছে বলে গোয়েন্দা প্রতিবেদনে ইঙ্গিত দেওয়া হয়েছে।",
-        "details_en": "A US Department of State report alleged that intelligence reports suggest Cuba acquired attack drones from Iran and consulted with Iranian advisers on asymmetrical drone warfare.",
-        "hook_bn": "কিউবায় ড্রোন তৈরির কথা স্বীকার",
-        "kicker_bn": "হামলার খবর",
+        "details_bn": "গত ২ জানুয়ারি ২০২৭ তারিখে তেহরান ও মাশহাদ শহরে যুক্তরাষ্ট্র ও ইসরায়েল নতুন দফার হামলা চালায়। এর আগে প্রথম দফার হামলায় নিহত হন সাবেক সর্বোচ্চ নেতা আলী খামেনি। সেই হামলায় গুরুতর আহত হন মোজতবা খামেনি। ইরানি কর্মকর্তারা জানিয়েছেন, আহত হওয়া সত্ত্বেও তিনি ইসলামী প্রজাতন্ত্রের নেতৃত্ব দিয়ে যাচ্ছেন।",
+        "details_en": "On January 2, 2027, the U.S. and Israel launched renewed strikes on Tehran and Mashhad. Previously, the first blitz of strikes killed former Supreme Leader Ali Khamenei and severely wounded Mojtaba Khamenei. Iranian officials stated that despite his wounds, he has continued to play an active role in leadership.",
+        "hook_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় সর্বোচ্চ নেতা নিখোঁজ",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "ড্রোন তৈরি",
-          "কিউবা",
-          "স্বীকারোক্তি"
+          "হামলা",
+          "ইরান",
+          "সর্বোচ্চ নেতা"
         ],
         "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
+      "outlet_count": 4,
+      "trending": true,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T03:02:08.987971+00:00"
+        "checked_at": "2027-01-02T04:02:02.993119+00:00"
       }
     },
     {
-      "story_id": "381bfc75-d6c4-5a38-8f8a-29b06efdc9a5",
-      "primary_category": "world_diplomacy",
+      "story_id": "a4b3f8bd-a6ed-5dbd-9883-f68bd296428c",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law",
-        "society_education",
-        "pop_culture"
+        "sports_fitness",
+        "world_diplomacy"
       ],
       "region": "international",
       "tags": [
-        "#JetBlue",
-        "#Florida",
-        "#Aviation"
+        "#Sports",
+        "#BangladeshCricket"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/5vk02o/article71882503.ece/alternates/LANDSCAPE_1200/iStock-868924070%201.jpg",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-02%2F3ul7ztbg%2F146056-01-02.jpg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2027-01-02T00:45:43+00:00",
+      "published_at": "2027-01-02T03:40:33+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.1933,
+      "rank_score": 2.4497,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
-          "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
-          "snippet": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/football/m61p1me2ao",
+          "title": "‘মেসি, মেসি’ স্লোগান শুনে নতুন বছর শুরু রোনালদোর, টানা ১০৩ ম্যাচে গোলের পর থামল আল নাসরও",
+          "snippet": "‘মেসি, মেসি’ স্লোগান শুনে নতুন বছর শুরু রোনালদোর, টানা ১০৩ ম্যাচে গোলের পর থামল আল নাসরও"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ফ্লোরিডার বিমানবন্দরে ল্যান্ডিং গিয়ার ব্যর্থ হয়ে রানওয়ে থেকে ছিটকে পড়ল জেটব্লু বিমান",
-        "title_en": "JetBlue plane slides off Florida runway after landing gear failure",
-        "summary_bn": "ফ্লোরিডার একটি বিমানবন্দরের রানওয়ে থেকে জেটব্লু বিমান ছিটকে পড়ার পর পাঁচ যাত্রীকে হাসপাতালে নেওয়া হয়েছে।",
-        "summary_en": "Five passengers were taken to a hospital after a JetBlue plane slid off a Florida airport runway.",
+        "title_bn": "আল হিলালের কাছে হেরে আল নাসরের নতুন বছর শুরু",
+        "title_en": "Al Nassr starts new year with defeat against Al Hilal",
+        "summary_bn": "সৌদি প্রো লিগে শিরোপা জয়ে প্রতিদ্বন্দ্বী আল হিলালের কাছে ১-০ গোলে হেরে নতুন বছর শুরু করেছে ক্রিস্টিয়ানো রোনালদোর দল আল নাসর।",
+        "summary_en": "Cristiano Ronaldo's Al Nassr started the new year with a 1-0 defeat against title rival Al Hilal in the Saudi Pro League.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law",
-          "society_education",
-          "pop_culture"
+          "sports_fitness",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T00:45:43+00:00",
-        "lead_bn": "ফ্লোরিডার একটি বিমানবন্দরের রানওয়ে থেকে জেটব্লু বিমান ছিটকে পড়ার পর পাঁচ যাত্রীকে হাসপাতালে নেওয়া হয়েছে।",
-        "lead_en": "Five passengers were taken to a hospital after a JetBlue plane slid off a Florida airport runway.",
+        "published_at": "2027-01-02T03:40:33+00:00",
+        "lead_bn": "সৌদি প্রো লিগে শিরোপা জয়ে প্রতিদ্বন্দ্বী আল হিলালের কাছে ১-০ গোলে হেরে নতুন বছর শুরু করেছে ক্রিস্টিয়ানো রোনালদোর দল আল নাসর।",
+        "lead_en": "Cristiano Ronaldo's Al Nassr started the new year with a 1-0 defeat against title rival Al Hilal in the Saudi Pro League.",
         "bullets_bn": [
-          "কলম্বিয়ার কার্তাগেনা থেকে আসা এয়ারবাস এ৩২০ বিমানটিতে ১৪১ জন আরোহী ছিলেন।",
-          "যুক্তরাষ্ট্রের ফেডারেল এভিয়েশন প্রশাসন জানিয়েছে, যাত্রীরা ও ক্রুরা জরুরি স্লাইড ব্যবহার করে বিমান থেকে নেমে আসেন।",
-          "ফেডারেল এভিয়েশন প্রশাসন জানিয়েছে, স্থানীয় সময় ১ জানুয়ারি ২০২৭ তারিখে বিকেল চারটা পঞ্চাশ মিনিটের দিকে বিমানটি অবতরণ করে।"
+          "ম্যাচের ৮১ মিনিটে বদলি হয়ে মাঠ ছাড়ার সময় আল হিলালের সমর্থকেরা রোনালদোকে লক্ষ্য করে মেসি স্লোগান দেন।",
+          "ক্যারিয়ারে ১ হাজার গোল করতে ক্রিস্টিয়ানো রোনালদোর আরও ৮ গোল প্রয়োজন।",
+          "এই হারের ফলে সৌদি আরবের শীর্ষ লিগে আল নাসরের টানা ১০৩ ম্যাচে গোল করার ধারায় ছেদ পড়ল।"
         ],
         "bullets_en": [
-          "The Airbus A320 carrying 141 people had originated from Cartagena, Colombia.",
-          "Passengers and crew used slides to exit the plane at the airport, according to the Federal Aviation Administration.",
-          "The Federal Aviation Administration said the plane landed around 4:50 p.m. on January 1, 2027."
+          "Al Hilal supporters chanted Messi slogans towards Ronaldo as he left the field as a substitute in the 81st minute.",
+          "Cristiano Ronaldo needs 8 more goals to reach 1,000 career goals.",
+          "This defeat ended Al Nassr's scoring streak of 103 consecutive matches in the Saudi top-flight league."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "ফ্লোরিডায় রানওয়ে থেকে ছিটকে পড়ল জেটব্লু বিমান",
-        "kicker_bn": "বিমান দুর্ঘটনা",
+        "hook_bn": "আল হিলালের কাছে হেরে আল নাসরের হার",
+        "kicker_bn": null,
         "beats_bn": [
-          "ছিটকে পড়ল",
-          "জেটব্লু বিমান",
-          "পাঁচ জন হাসপাতালে"
+          "আল নাসরের হার",
+          "আল হিলালের কাছে",
+          "১-০ গোলে"
         ],
         "share_value": false,
         "question_bn": null
@@ -371,10 +313,10 @@
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T03:02:08.987971+00:00"
+        "checked_at": "2027-01-02T04:02:02.993119+00:00"
       }
     }
   ]
