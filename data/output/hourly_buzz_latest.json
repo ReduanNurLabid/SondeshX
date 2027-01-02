@@ -1,70 +1,304 @@
 {
-  "updated_at": "2027-01-02T17:00:48.488877",
-  "total_stories": 2,
+  "updated_at": "2027-01-02T18:01:11.412509",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "0e7d09e1-2298-5216-95b6-99c63cc972ee",
-      "primary_category": "governance_law",
+      "story_id": "8358a6b4-eed7-5ea9-93e6-1d3745990e3e",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "governance_law",
+        "economy_business",
+        "world_diplomacy",
+        "climate_environment"
+      ],
+      "region": "national",
+      "tags": [
+        "#MiddleEastConflict",
+        "#BangladeshEconomy",
+        "#RAPID",
+        "#MARazzaque"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/very_big_1/public/images/2022/04/19/-abdur-razzaque-chairman-rapid.png",
+      "image_caption": null,
+      "published_at": "2027-01-02T15:25:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.0944,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/middle-east-conflict-could-complicate-bangladeshs-economic-recovery-rapid-chairman-1649771",
+          "title": "Middle East conflict could complicate Bangladesh's economic recovery: RAPID chairman",
+          "snippet": "Middle East conflict could complicate Bangladesh's economic recovery: RAPID chairman"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মধ্যপ্রাচ্যের সংঘাত বাংলাদেশের অর্থনৈতিক পুনরুদ্ধারকে জটিল করে তুলতে পারে",
+        "title_en": "Middle East conflict could complicate Bangladesh's economic recovery",
+        "summary_bn": "মধ্যপ্রাচ্যের নতুন সংঘাত জ্বালানি সরবরাহ ব্যাহত ও মূল্যস্ফীতি দীর্ঘায়িত করে বাংলাদেশের অর্থনৈতিক পুনরুদ্ধারকে জটিল করে তুলতে পারে বলে সতর্ক করেছেন RAPID চেয়ারম্যান।",
+        "summary_en": "A renewed Middle East conflict could seriously complicate Bangladesh's economic recovery by disrupting energy supplies and prolonging inflation, a RAPID chairman warned.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "world_diplomacy",
+          "climate_environment"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T15:25:00+00:00",
+        "lead_bn": "মধ্যপ্রাচ্যের নতুন সংঘাত জ্বালানি সরবরাহ ব্যাহত ও মূল্যস্ফীতি দীর্ঘায়িত করে বাংলাদেশের অর্থনৈতিক পুনরুদ্ধারকে জটিল করে তুলতে পারে বলে সতর্ক করেছেন RAPID চেয়ারম্যান।",
+        "lead_en": "A renewed Middle East conflict could seriously complicate Bangladesh's economic recovery by disrupting energy supplies and prolonging inflation, a RAPID chairman warned.",
+        "bullets_bn": [
+          "RAPID চেয়ারম্যান এম এ রাজ্জাক বলেছেন, সংঘাতের কারণে রপ্তানি প্রতিযোগিতা দুর্বল হতে পারে এবং রেমিট্যান্সের সম্ভাবনা ক্ষতিগ্রস্ত হতে পারে।",
+          "তিনি অর্থনৈতিক ধাক্কা ছড়ানোর চারটি প্রধান মাধ্যম চিহ্নিত করেছেন।",
+          "আমদানীকৃত জ্বালানির ওপর ভারী নির্ভরতা এবং সরবরাহ রুটের অনিশ্চয়তার কারণে বাংলাদেশ ঝুঁকিতে রয়েছে বলে তিনি উল্লেখ করেন।"
+        ],
+        "bullets_en": [
+          "RAPID Chairman MA Razzaque said the conflict could weaken export competitiveness and undermine remittance prospects.",
+          "He identified four major channels through which economic shocks could be transmitted.",
+          "Razzaque stated that Bangladesh's vulnerability stems from its heavy reliance on imported energy and uncertainty over supply routes."
+        ],
+        "impact_bn": "পণ্য ও পরিবহনের খরচ বাড়লে ভোক্তাদের ক্রয়ক্ষমতা আরও কমতে পারে এবং অভ্যন্তরীণ খরচ দুর্বল হতে পারে।",
+        "impact_en": "Any rise in commodity and transport costs could further erode purchasing power and weaken domestic consumption.",
+        "details_bn": "বিলম্বিত চালান অভ্যন্তরীণ জ্বালানি সংকট তীব্র করতে পারে এবং শিল্প উৎপাদন ব্যাহত করতে পারে। আনুষ্ঠানিক ও অনানুষ্ঠানিক বিনিময় হারের ব্যবধান বাড়ার কারণে উচ্চ আমদানি বিল টাকার ওপর চাপ সৃষ্টি করতে পারে। চার বছরের বেশি সময় ধরে চলা উচ্চ মূল্যস্ফীতির পর ভোক্তারা আর একটি মূল্য ধাক্কা সহ্য করতে পারবে না।",
+        "details_en": "Delayed shipments could intensify domestic energy shortages and disrupt industrial production. Higher import bills could put further pressure on the taka as the gap between formal and informal exchange rates widens. Consumers can scarcely afford another price shock after more than four years of persistently high inflation.",
+        "hook_bn": "অর্থনৈতিক পুনরুদ্ধার জটিল করতে পারে মধ্যপ্রাচ্যের সংঘাত",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "সংঘাতের আশঙ্কা",
+          "মধ্যপ্রাচ্য",
+          "অর্থনৈতিক পুনরুদ্ধার"
+        ],
+        "share_value": true,
+        "question_bn": "মধ্যপ্রাচ্যের চলমান সংঘাত বাংলাদেশের অর্থনীতিতে কী ধরনের প্রভাব ফেলতে পারে বলে আপনার মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T18:03:21.730985+00:00"
+      }
+    },
+    {
+      "story_id": "525f7394-b49e-5e38-bbaa-7520b6785512",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#Geopolitics",
+        "#Diplomacy"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-22%2F063gucx8%2FHUMAYUN.jpeg?w=1200&auto=format%2Ccompress",
+      "image_caption": null,
+      "published_at": "2027-01-02T16:59:32+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.25,
+      "rank_score": 2.5949,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/6ux5mk707b",
+          "title": "ভারতের সঙ্গে সম্পর্ক শেষ হয়ে যায়নি: পররাষ্ট্র প্রতিমন্ত্রী",
+          "snippet": "ভারতের সঙ্গে সম্পর্ক শেষ হয়ে যায়নি: পররাষ্ট্র প্রতিমন্ত্রী"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/no-date-finalised-yet-for-pms-india-visit-says-humaiun-kobir",
+          "title": "No date finalised yet for PM’s India visit, says Humaiun Kobir",
+          "snippet": "No date finalised yet for PM’s India visit, says Humaiun Kobir"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারতের সঙ্গে সম্পর্ক শেষ হয়ে যায়নি, বলেছেন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির",
+        "title_en": "Relations with India have not ended, says State Minister for Foreign Affairs Humaiun Kobir",
+        "summary_bn": "ভারতের সঙ্গে বাংলাদেশের সম্পর্ক শেষ হয়ে যায়নি এবং কূটনৈতিক যোগাযোগের দরজা খোলা রয়েছে বলে জানিয়েছেন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির।",
+        "summary_en": "State Minister for Foreign Affairs Humaiun Kobir said that Bangladesh's relations with India have not ended and the doors for diplomatic communication remain open.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T16:59:32+00:00",
+        "lead_bn": "ভারতের সঙ্গে বাংলাদেশের সম্পর্ক শেষ হয়ে যায়নি এবং কূটনৈতিক যোগাযোগের দরজা খোলা রয়েছে বলে জানিয়েছেন পররাষ্ট্র প্রতিমন্ত্রী হুমায়ুন কবির।",
+        "lead_en": "State Minister for Foreign Affairs Humaiun Kobir said that Bangladesh's relations with India have not ended and the doors for diplomatic communication remain open.",
+        "bullets_bn": [
+          "প্রধানমন্ত্রী তারেক রহমান খ্রিষ্টীয় নববর্ষে ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদিকে শুভেচ্ছা বার্তার সঙ্গে জামদানি কুর্তা পাঠিয়েছেন।",
+          "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল এই উপহারকে কূটনৈতিক শিষ্টাচার হিসেবে আখ্যায়িত করেছেন।",
+          "প্রধানমন্ত্রীর ভারত সফরের জন্য এখনো কোনো তারিখ চূড়ান্ত হয়নি বলে জানিয়েছেন হুমায়ুন কবির।"
+        ],
+        "bullets_en": [
+          "Prime Minister Tarique Rahman sent New Year greetings along with a Jamdani kurta to Indian Prime Minister Narendra Modi.",
+          "Indian Ministry of External Affairs spokesperson Randhir Jaiswal described this gift as diplomatic etiquette.",
+          "No date has been finalised yet for the Prime Minister's visit to India, said Humaiun Kobir."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "'সম্পর্ক শেষ হয়ে যায়নি'",
+        "kicker_bn": "দ্বিপক্ষীয় সম্পর্ক",
+        "beats_bn": [
+          "সম্পর্ক শেষ",
+          "ভারত বাংলাদেশ",
+          "পররাষ্ট্র প্রতিমন্ত্রী"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 4.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T18:03:21.730985+00:00"
+      }
+    },
+    {
+      "story_id": "74a913f4-cb63-5afb-81d1-6ddcfea4f495",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#MinistryOfHomeAffairs",
-        "#JointForces",
-        "#BangladeshPolice",
-        "#LawAndOrder"
+        "#BangladeshEmbassy",
+        "#UAE",
+        "#Iran"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2022/09/01/1660100471-four-arrested-with-hoarded-diesel-stock-l.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/188071/bangladeshi-in-uae.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T15:40:00+00:00",
+      "published_at": "2027-01-02T18:01:32.340613+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.3281,
+      "importance_score": 5.0,
+      "rank_score": 2.4984,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/30-more-arrested-joint-operations-across-10-districts-1649776",
-          "title": "30 more arrested in joint operations across 10 districts",
-          "snippet": "30 more arrested in joint operations across 10 districts"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/bangladesh-issues-safety-alert-for-expats-in-uae",
+          "title": "Bangladesh issues safety alert for expats in UAE",
+          "snippet": "Bangladesh issues safety alert for expats in UAE"
         }
       ],
       "daily_buzz": {
-        "title_bn": "১০ জেলায় যৌথ অভিযানে আরও ৩০ জন গ্রেপ্তার",
-        "title_en": "30 more arrested in joint operations across 10 districts",
-        "summary_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, গত ২৪ ঘণ্টায় দেশের ১০ জেলায় যৌথ বাহিনীর অভিযানে আরও ৩০ জনকে গ্রেপ্তার করা হয়েছে।",
-        "summary_en": "Joint forces have arrested 30 more people in operations across 10 districts over the past 24 hours, according to the Ministry of Home Affairs.",
+        "title_bn": "সংযুক্ত আরব আমিরাতে প্রবাসীদের জন্য নিরাপত্তা সতর্কতা জারি করেছে বাংলাদেশ দূতাবাস।",
+        "title_en": "Bangladesh issues safety alert for expats in UAE.",
+        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের যৌথ হামলার পর সংযুক্ত আরব আমিরাতে বসবাসকারী বাংলাদেশি প্রবাসীদের সর্বোচ্চ সতর্কতা অবলম্বনের নির্দেশ দিয়েছে বাংলাদেশ দূতাবাস।",
+        "summary_en": "The Bangladesh Embassy in the UAE has urged Bangladeshi expats to exercise heightened caution following joint US-Israeli strikes.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
+          "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T15:40:00+00:00",
-        "lead_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, গত ২৪ ঘণ্টায় দেশের ১০ জেলায় যৌথ বাহিনীর অভিযানে আরও ৩০ জনকে গ্রেপ্তার করা হয়েছে।",
-        "lead_en": "Joint forces have arrested 30 more people in operations across 10 districts over the past 24 hours, according to the Ministry of Home Affairs.",
+        "published_at": "2027-01-02T18:01:32.340613+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের যৌথ হামলার পর সংযুক্ত আরব আমিরাতে বসবাসকারী বাংলাদেশি প্রবাসীদের সর্বোচ্চ সতর্কতা অবলম্বনের নির্দেশ দিয়েছে বাংলাদেশ দূতাবাস।",
+        "lead_en": "The Bangladesh Embassy in the UAE has urged Bangladeshi expats to exercise heightened caution following joint US-Israeli strikes.",
         "bullets_bn": [
-          "মন্ত্রণালয়ের পাঠানো এক খুদেবার্তায় জানানো হয়, ১ জানুয়ারি সকাল আটটা থেকে ২ জানুয়ারি সকাল আটটার মধ্যে অভিযানগুলো পরিচালিত হয়।",
-          "দুই দিনে যৌথ বাহিনীর অভিযানে মোট গ্রেপ্তার হয়েছেন ৫৯ জন।",
-          "সেনাবাহিনীসহ অন্যান্য আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সমন্বয়ে গঠিত যৌথ বাহিনী ১০ জেলায় এই বিশেষ অভিযান চালাচ্ছে।"
+          "মোবাইলে জরুরি সতর্কতা পেলে প্রবাসীদের দ্রুত নিকটস্থ নিরাপদ ভবনে আশ্রয় নিতে বলা হয়েছে।",
+          "মিসাইল বা ড্রোন ইন্টারসেপশনের ছবি বা ভিডিও ধারণ এবং প্রচার নিষিদ্ধ করেছে দূতাবাস।",
+          "অপপ্রচারের বিরুদ্ধে আইনি ব্যবস্থা নেওয়ার হুঁশিয়ারি দিয়ে নাগরিকদের অফিসিয়াল তথ্যের ওপর ভরসা রাখতে বলা হয়েছে।"
         ],
         "bullets_en": [
-          "The ministry confirmed the latest arrests in a text message sent to the media tonight.",
-          "The total number of arrests has reached 59 in two days.",
-          "Home Minister Salahuddin Ahmed said joint forces comprising the army and other law enforcement agencies were conducting a special drive in 10 districts."
+          "Expats must immediately take shelter in the nearest safe building upon receiving an emergency mobile alert.",
+          "The embassy prohibited filming or circulating photos and videos of missile or drone interceptions and incident sites.",
+          "Citizens were warned that spreading unverified news could lead to legal action and urged to rely on official sources."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এর আগে স্বরাষ্ট্র মন্ত্রণালয় থেকে পাঠানো এক বিবৃতিতে জানানো হয়, ৩১ ডিসেম্বর সকাল আটটা থেকে ১ জানুয়ারি সকাল আটটার মধ্যে ১৭টি অভিযানে ২৯ জনকে গ্রেপ্তার করা হয়েছিল। স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন আহত পুলিশ সদস্য ও চালককে দেখতে গিয়ে ১০ জেলায় যৌথ বাহিনীর বিশেষ অভিযান চলার কথা জানান। এই জেলাগুলো হলো গোপালগঞ্জ, যশোর, খুলনা, বাগেরহাট, নড়াইল, শরীয়তপুর, মাদারীপুর, ফরিদপুর, পিরোজপুর ও বরিশাল।",
-        "details_en": "In an earlier statement issued the ministry said 29 people had been arrested in 17 operations between 8am on 31 December and 8am on 1 January. Meanwhile, Home Minister Salahuddin Ahmed said joint forces comprising the army and other law enforcement agencies were conducting a special drive in 10 districts. He made the remarks while visiting police constable Asad, who was injured in a terrorist attack in Jashore, and Zia, a driver for the Jashore civil surgeon, at Dhaka Medical College Hospital on Saturday. The 10 districts are Gopalganj, Jashore, Khulna, Bagerhat, Narail, Shariatpur, Madaripur, Faridpur, Pirojpur and Barishal.",
-        "hook_bn": "১০ জেলায় যৌথ অভিযানে গ্রেপ্তার ৫৯",
-        "kicker_bn": "যৌথ অভিযান",
+        "details_bn": "আবুধাবির বাংলাদেশ দূতাবাস থেকে একটি জরুরি বিজ্ঞপ্তি জারি করা হয়। এতে সংযুক্ত আরব আমিরাতে অবস্থানরত বাংলাদেশিদের জন্য ছয় দফা নিরাপত্তা ও জরুরি সেবামূলক নির্দেশনা দেওয়া হয়েছে। পাশাপাশি ভ্রমণকারীদের বিমানবন্দরে যাওয়ার আগে এয়ারলাইন্সের মাধ্যমে ফ্লাইটের সর্বশেষ অবস্থা যাচাই করতে বলা হয়েছে।",
+        "details_en": "The Bangladesh Embassy in Abu Dhabi issued an emergency notice on Saturday outlining a six-point directive on safety and emergency procedures. Travellers were also advised to check flight status with their respective airlines before heading to the airport.",
+        "hook_bn": "আমিরাতে প্রবাসীদের জন্য জরুরি সতর্কতা জারি",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "যৌথ অভিযান",
-          "১০ জেলায়",
-          "গ্রেপ্তার ৫৯"
+          "নিরাপত্তা সতর্কতা",
+          "সংযুক্ত আরব আমিরাত",
+          "বাংলাদেশ দূতাবাস"
+        ],
+        "share_value": true,
+        "question_bn": "সংযুক্ত আরব আমিরাতে অবস্থানরত প্রবাসী বাংলাদেশিদের বর্তমান পরিস্থিতি কেমন দেখছেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T18:03:21.730985+00:00"
+      }
+    },
+    {
+      "story_id": "de8d2abb-4693-561d-87a7-0f7a31f2f699",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "governance_law",
+        "climate_environment",
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#BangladeshEnergy",
+        "#LNG",
+        "#MiddleEastConflict"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/2027-01/energy-sector-text.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T18:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5924,
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/tough-year-looms-energy-sector-4376166",
+          "title": "A tough year looms for energy sector",
+          "snippet": "A tough year looms for energy sector"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলার ফলে জ্বালানি খাতে কঠিন সময় আসছে",
+        "title_en": "A tough year looms for the energy sector amid US and Israel attacks",
+        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের নতুন হামলার কারণে বাংলাদেশের জ্বালানি খাতের সংকট বাড়ার আশঙ্কা দেখা দিয়েছে।",
+        "summary_en": "Bangladesh faces a tough year in the energy sector as renewed US and Israel attacks threaten fuel supplies.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law",
+          "climate_environment",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T18:00:00+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের নতুন হামলার কারণে বাংলাদেশের জ্বালানি খাতের সংকট বাড়ার আশঙ্কা দেখা দিয়েছে।",
+        "lead_en": "Bangladesh faces a tough year in the energy sector as renewed US and Israel attacks threaten fuel supplies.",
+        "bullets_bn": [
+          "ইরানের রেভল্যুশনারি গার্ড উপসাগরীয় অঞ্চলে তেল ট্যাংকারগুলোর চলাচল নিষিদ্ধ করেছে।",
+          "কাতারএনার্জি পারস্য উপসাগরের বন্দরে তাদের কার্যক্রম স্থগিত করেছে।",
+          "দীর্ঘস্থায়ী সংঘাতের ফলে এলএনজি আমদানি কমতে পারে এবং ভর্তুকির বোঝা বাড়তে পারে।"
+        ],
+        "bullets_en": [
+          "Iran's Revolutionary Guards barred oil tankers from docking at terminals in the Gulf and the Gulf of Oman.",
+          "QatarEnergy suspended operations at its ports in the Persian Gulf because of direct threats to infrastructure.",
+          "A prolonged conflict could hit Bangladesh with fewer LNG cargoes and a heavier subsidy burden."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মধ্যপ্রাচ্যে সংঘাতের প্রভাবের কারণে ব্রেন্ট ক্রুড ব্যারেলপ্রতি ৭.১ শতাংশ বৃদ্ধি পেয়ে ৯০.৩৩ ডলারে পৌঁছেছে। বিশ্লেষকদের মতে, কাতার থেকে এলএনজি রপ্তানি কমে যেতে পারে এবং বৈশ্বিক এলএনজি মূল্য ৫০ ডলারে পৌঁছাতে পারে। কাতারএনার্জি এ বছর ৪০টির মধ্যে ২৬টি এবং ওকিউ ট্রেডিং ৩২টির মধ্যে ১৪টি চালান সরবরাহের কথা ছিল।",
+        "details_en": "Brent crude jumped 7.1 percent to $90.33 a barrel due to Middle East conflict risks. Analysts expect Qatari LNG exports to collapse and global LNG prices to climb towards $50 per MMBtu. QatarEnergy was expected to deliver 26 of 40 contracted cargoes this year, while OQ Trading agreed to 14 of 32.",
+        "hook_bn": "জ্বালানি খাতে কঠিন সময় আসছে",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "জ্বালানি সংকট",
+          "বাংলাদেশ",
+          "কঠিন সময়"
         ],
         "share_value": false,
         "question_bn": null
@@ -75,81 +309,77 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T17:02:35.273265+00:00"
+        "checked_at": "2027-01-02T18:03:21.730985+00:00"
       }
     },
     {
-      "story_id": "b9001b7b-4c8b-54bb-bd51-dc72f5fffe95",
-      "primary_category": "world_diplomacy",
+      "story_id": "b9883c91-02ff-5dbe-9ee7-93d23255c6bd",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy"
+        "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#DonaldTrump",
-        "#Iran",
-        "#UnitedStates",
-        "#Israel"
+        "#TariqueRahman",
+        "#BangladeshChinaFriendshipBridge",
+        "#Bauphal",
+        "#Patuakhali"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=1920%2C1440",
+      "image_url": "https://images.unsplash.com/photo-1669117420582-8abc592ce8b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8YmFuZ2xhZGVzaCUyMHdvbiUyMGFjY2VwdCUyMGFueSUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5ODkxMzAwMXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2027-01-02T14:43:40+00:00",
+      "published_at": "2027-01-02T18:00:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 3.6997,
+      "importance_score": 5.0,
+      "rank_score": 2.4948,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
-          "title": "Trump says military strikes on Iran will continue until ‘total victory’",
-          "snippet": "Trump says military strikes on Iran will continue until ‘total victory’"
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/bangladesh-wont-accept-any-hegemony-4376131",
+          "title": "‘Bangladesh won’t accept any hegemony’",
+          "snippet": "‘Bangladesh won’t accept any hegemony’"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইরানে সামরিক অভিযান চলবে, বলেছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প।",
-        "title_en": "US military strikes on Iran will continue, President Donald Trump says.",
-        "summary_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র ও ইসরায়েলের সামরিক অভিযান সর্বাত্মক জয় অর্জিত না হওয়া পর্যন্ত অব্যাহত থাকবে।",
-        "summary_en": "US President Donald Trump said that military operations by the US and Israel against Iran will continue until total victory is achieved.",
+        "title_bn": "বাংলাদেশ কোনো আধিপত্য মানবে না: প্রধানমন্ত্রী তারিক রহমান",
+        "title_en": "Bangladesh won't accept any hegemony: Prime Minister Tarique Rahman",
+        "summary_bn": "প্রধানমন্ত্রী তারিক রহমান বলেছেন, বাংলাদেশ কোনো ধরনের আধিপত্য মানবে না এবং দেশের মানুষ অতীতেও কোনো ধরনের শাসন মেনে নেয়নি।",
+        "summary_en": "Prime Minister Tarique Rahman said Bangladesh would not accept any form of hegemony and the country's people were unwilling to accept domination.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T14:43:40+00:00",
-        "lead_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প বলেছেন, ইরানের বিরুদ্ধে যুক্তরাষ্ট্র ও ইসরায়েলের সামরিক অভিযান সর্বাত্মক জয় অর্জিত না হওয়া পর্যন্ত অব্যাহত থাকবে।",
-        "lead_en": "US President Donald Trump said that military operations by the US and Israel against Iran will continue until total victory is achieved.",
+        "published_at": "2027-01-02T18:00:00+00:00",
+        "lead_bn": "প্রধানমন্ত্রী তারিক রহমান বলেছেন, বাংলাদেশ কোনো ধরনের আধিপত্য মানবে না এবং দেশের মানুষ অতীতেও কোনো ধরনের শাসন মেনে নেয়নি।",
+        "lead_en": "Prime Minister Tarique Rahman said Bangladesh would not accept any form of hegemony and the country's people were unwilling to accept domination.",
         "bullets_bn": [
-          "ফ্লোরিডার মার-এ-লাগো রিসোর্টে এক সংবাদ সম্মেলনে ডোনাল্ড ট্রাম্প এই ঘোষণা দেন।",
-          "মার্কিন প্রতিরক্ষামন্ত্রী পিট হেগসেথ জানিয়েছেন, সর্বশেষ হামলায় গত ফেব্রুয়ারির প্রথম হামলার দ্বিগুণ বায়ু ও নৌ শক্তি ব্যবহার করা হয়েছে।",
-          "যুক্তরাষ্ট্র ও ইসরায়েল গত ফেব্রুয়ারিতে ইরানের বিরুদ্ধে বিমান ও সমুদ্রপথে হামলা শুরু করে।"
+          "পটুয়াখালীর বাউফলে লোহালিয়া নদীর ওপর নবম বাংলাদেশ-চীন মৈত্রী অবীরা সেতুর ভিত্তিপ্রস্তর স্থাপনের পর তিনি এই মন্তব্য করেন।",
+          "তিনি বলেন, শহীদ রাষ্ট্রপতি জিয়াউর রহমান দেশের স্বাধীনতা ঘোষণা করেছিলেন এবং মুক্তিযোদ্ধারা অস্ত্র হাতে দেশ স্বাধীন করেছিলেন।",
+          "বিএনপি সরকার ভঙ্গুর অর্থনীতি উত্তরাধিকার সূত্রে পেয়েছে এবং চ্যালেঞ্জ মোকাবিলায় কাজ করছে বলে তিনি জানান।"
         ],
         "bullets_en": [
-          "Donald Trump made the announcement during a news conference at his Mar-a-Lago resort in Florida.",
-          "US Secretary of Defense Pete Hegseth stated that the latest attack involved twice the air and sea power of the opening attack.",
-          "The US and Israel began strikes against Iran in February using air and sea power."
+          "He made the remark after laying the foundation stone of the 9th Bangladesh-China Friendship Abira Bridge over the Lohalia River in Bauphal, Patuakhali.",
+          "He said Ziaur Rahman proclaimed the independence of the motherland and freedom fighters fought with arms to liberate it.",
+          "He said the BNP government inherited a fragile economy and was working to overcome the challenges."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ফ্লোরিডার মার-এ-লাগো রিসোর্টে জ্যেষ্ঠ সামরিক ও গোয়েন্দা কর্মকর্তাদের নিয়ে এক সংবাদ সম্মেলনে বলেন, সর্বশেষ হামলা আগের হামলাগুলোকে ছাড়িয়ে গেছে। তিনি ইরানি সরকারকে একটি ফ্যানাটিক্যাল সন্ত্রাসী রেজিম বলে অভিহিত করেন। সংবাদ সম্মেলনে মার্কিন প্রতিরক্ষামন্ত্রী পিট হেগসেথ এবং পররাষ্ট্রমন্ত্রী মার্কো রুবিও উপস্থিত ছিলেন। তবে ইরানের যুদ্ধের সমালোচক হিসেবে পরিচিত মার্কিন ভাইস প্রেসিডেন্ট জে ডি ভ্যান্স সেখানে উপস্থিত ছিলেন না।",
-        "details_en": "US President Donald Trump held a news conference at his Mar-a-Lago resort in Florida alongside senior military and intelligence officials, stating that the latest attack dwarfed previous strikes. He described the Iranian government as a fanatical terrorist regime. Secretary of Defense Pete Hegseth and Secretary of State Marco Rubio attended, while Vice President JD Vance, who has been critical of the war, was absent.",
-        "hook_bn": "'আমেরিকা অবশেষে লড়াই করছে'",
-        "kicker_bn": "যুক্তরাষ্ট্র",
-        "beats_bn": [
-          "সামরিক অভিযান",
-          "ডোনাল্ড ট্রাম্প",
-          "ইরান যুদ্ধ"
-        ],
+        "details_bn": "প্রধানমন্ত্রী বলেন, এক দশকের বেশি সময় ধরে ফ্যাসিবাদী শাসন দেশের শিক্ষা ব্যবস্থা, স্বাস্থ্যসেবা এবং অর্থনীতিকে মারাত্মকভাবে ক্ষতিগ্রস্ত করেছে। নদীর ভাঙন প্রসঙ্গে তিনি বাউফলসহ দক্ষিণাঞ্চলের মানুষের কষ্টের কথা স্বীকার করেন এবং জানান যে অর্থনৈতিক সংকটের কারণে সুরক্ষা প্রকল্পগুলো ধীরে ধীরে বাস্তবায়ন করতে হবে।",
+        "details_en": "The prime minister said more than a decade of fascist rule had severely damaged the education system, healthcare and economy. On river erosion, he acknowledged the suffering of people in Bauphal and other parts of the southern region, stating that economic constraints meant protection projects would have to be implemented gradually.",
+        "hook_bn": "'বাংলাদেশ কোনো আধিপত্য মানবে না'",
+        "kicker_bn": null,
+        "beats_bn": null,
         "share_value": false,
-        "question_bn": null
+        "question_bn": "দেশের বর্তমান অর্থনৈতিক পরিস্থিতি ও উন্নয়নের গতি নিয়ে আপনার মতামত কী?"
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 1,
-      "trending": true,
-      "social_appeal": 6.0,
+      "trending": false,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T17:02:35.273265+00:00"
+        "checked_at": "2027-01-02T18:03:21.730985+00:00"
       }
     }
   ]
