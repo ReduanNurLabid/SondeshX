@@ -1,9 +1,83 @@
 {
-  "updated_at": "2027-01-02T09:00:50.717307",
-  "total_stories": 5,
+  "updated_at": "2027-01-02T10:00:50.823067",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "cbfd23e3-9914-5916-b32c-03fe7d1112a7",
+      "story_id": "78decb3c-9614-58af-bccc-b700048429b0",
+      "primary_category": "pop_culture",
+      "interest_categories": [
+        "pop_culture"
+      ],
+      "region": "national",
+      "tags": [
+        "#ZiaulFaruqApurba",
+        "#NasirUddinKhan",
+        "#MosharrafKarim",
+        "#Hoichoi"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2027-01/Three%20popular%20OTT%20characters.png",
+      "image_caption": null,
+      "published_at": "2027-01-02T07:29:17+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.159,
+      "sources": [
+        {
+          "name": "The Daily Star Entertainment",
+          "url": "https://www.thedailystar.net/culture/entertainment/news/three-popular-ott-characters-set-comeback-4375696",
+          "title": "Three popular OTT characters set for comeback",
+          "snippet": "Three popular OTT characters set for comeback"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "তিন জনপ্রিয় ওটিটি চরিত্র নতুন গল্প নিয়ে ফিরছে",
+        "title_en": "Three popular OTT characters set for comeback",
+        "summary_bn": "বাংলাদেশের ওটিটি প্রযোজনার তিনটি পরিচিত চরিত্র নতুন গল্প নিয়ে এই বছর ফিরছে বলে জানা গেছে।",
+        "summary_en": "Three familiar characters from Bangladeshi OTT productions are set to return with new stories this year.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "pop_culture"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T07:29:17+00:00",
+        "lead_bn": "বাংলাদেশের ওটিটি প্রযোজনার তিনটি পরিচিত চরিত্র নতুন গল্প নিয়ে এই বছর ফিরছে বলে জানা গেছে।",
+        "lead_en": "Three familiar characters from Bangladeshi OTT productions are set to return with new stories this year.",
+        "bullets_bn": [
+          "জিয়াউল ফারুক অপূর্ব গোলাম মামুন চরিত্রে, নাসির উদ্দিন খান অ্যালেন স্বপন চরিত্রে এবং মোশাররফ করিম আলী আব্বাস চরিত্রে ফিরবেন।",
+          "পরিচালক শিহাব শাহীন বলেন, অ্যালেন স্বপন আরও অপ্রতিরোধ্য হয়ে উঠবেন এবং তাঁর তীক্ষ্ণ বুদ্ধিমত্তা আবার দর্শকদের যুক্ত করবে।",
+          "তৃতীয় মৌসুমের চিত্রগ্রহণ শেষ হয়েছে এবং এটি ঈদুল ফিতরে চরকিতে প্রিমিয়ার হবে বলে আশা করা হচ্ছে।"
+        ],
+        "bullets_en": [
+          "Ziaul Faruq Apurba will reprise his role as Golam Mamun, Nasir Uddin Khan as Allen Swapan, and Mosharraf Karim as Ali Abbas.",
+          "Director Shaheen said Allen Swapan would become even more unstoppable, with his sharp intelligence once again set to engage audiences.",
+          "Filming for the third season has already been completed and it is expected to premiere on Chorki during Eid-ul-Fitr."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ওটিটিতে ফিরছে জনপ্রিয় তিন চরিত্র",
+        "kicker_bn": null,
+        "beats_bn": [
+          "ফিরছে চরিত্র",
+          "তিন জনপ্রিয়",
+          "ওটিটি প্রযোজনা"
+        ],
+        "share_value": false,
+        "question_bn": "এই চরিত্রগুলোর মধ্যে কোনটির প্রত্যাবর্তন আপনি সবচেয়ে বেশি উপভোগ করেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T10:03:08.929982+00:00"
+      }
+    },
+    {
+      "story_id": "3afcf08a-f55d-51d1-a2c3-dbd74a47760a",
       "primary_category": "society_education",
       "interest_categories": [
         "society_education",
@@ -14,25 +88,25 @@
         "#Bangladesh",
         "#NationalAffairs"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2023-05%2F3da825ab-ebf9-4c4c-907e-65bca2d475d2%2F38334a17-6232-4315-af49-0acfda44b83e.jpeg?w=1200&auto=format%2Ccompress",
+      "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y2xhc3NlcyUyMGFjYWRlbWljJTIweWVhciUyMHN0YXJ0JTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTg4ODQxMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2027-01-02T08:03:25+00:00",
+      "published_at": "2027-01-02T09:52:50+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3636,
+      "importance_score": 6.0,
+      "rank_score": 3.5698,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/education/admission/c30l4jzag5",
-          "title": "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তি: আবেদনের সময় বৃদ্ধি, পরীক্ষা শুরু ১২ ফেব্রুয়ারি",
-          "snippet": "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তি: আবেদনের সময় বৃদ্ধি, পরীক্ষা শুরু ১২ ফেব্রুয়ারি"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/education/news/1196580",
+          "title": "শিক্ষার্থীর হাতে হাতে পাঠ্যবই, রোববার শুরু নতুন শিক্ষাবর্ষের ক্লাস",
+          "snippet": "শিক্ষার্থীর হাতে হাতে পাঠ্যবই, রোববার শুরু নতুন শিক্ষাবর্ষের ক্লাস"
         }
       ],
       "daily_buzz": {
-        "title_bn": "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তির আবেদনের সময় ৭ জানুয়ারি পর্যন্ত বাড়ল",
-        "title_en": "Rajshahi University admission application deadline extended to January 7",
-        "summary_bn": "রাজশাহী বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের প্রথম বর্ষ স্নাতক শ্রেণির ভর্তি পরীক্ষার অনলাইন আবেদনের সময় এক সপ্তাহ বাড়িয়ে ৭ জানুয়ারি রাত ১১টা ৫৯ মিনিট পর্যন্ত করা হয়েছে।",
-        "summary_en": "The online application deadline for the first-year undergraduate admission test of Rajshahi University for the 2026-27 academic year has been extended by one week to January 7 at 11:59 pm.",
+        "title_bn": "রোববার থেকে নতুন শিক্ষাবর্ষের ক্লাস শুরু হচ্ছে",
+        "title_en": "Classes for the new academic year start on Sunday",
+        "summary_bn": "শীতকালীন অবকাশ ও সাপ্তাহিক ছুটি শেষে রোববার শিক্ষাপ্রতিষ্ঠান খুলছে এবং এদিন থেকেই নতুন শিক্ষাবর্ষের পাঠদান শুরু হচ্ছে।",
+        "summary_en": "Educational institutions are reopening on Sunday after the winter vacation and weekly holiday, and classes for the new academic year begin on this day.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -40,326 +114,325 @@
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T08:03:25+00:00",
-        "lead_bn": "রাজশাহী বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের প্রথম বর্ষ স্নাতক শ্রেণির ভর্তি পরীক্ষার অনলাইন আবেদনের সময় এক সপ্তাহ বাড়িয়ে ৭ জানুয়ারি রাত ১১টা ৫৯ মিনিট পর্যন্ত করা হয়েছে।",
-        "lead_en": "The online application deadline for the first-year undergraduate admission test of Rajshahi University for the 2026-27 academic year has been extended by one week to January 7 at 11:59 pm.",
+        "published_at": "2027-01-02T09:52:50+00:00",
+        "lead_bn": "শীতকালীন অবকাশ ও সাপ্তাহিক ছুটি শেষে রোববার শিক্ষাপ্রতিষ্ঠান খুলছে এবং এদিন থেকেই নতুন শিক্ষাবর্ষের পাঠদান শুরু হচ্ছে।",
+        "lead_en": "Educational institutions are reopening on Sunday after the winter vacation and weekly holiday, and classes for the new academic year begin on this day.",
         "bullets_bn": [
-          "বি ইউনিট ব্যবসায় শিক্ষা ১২ ফেব্রুয়ারি, সি ইউনিট বিজ্ঞান ১৩ ফেব্রুয়ারি এবং এ ইউনিট মানবিক ২০ ফেব্রুয়ারি পরীক্ষা শুরু হবে।",
-          "বিশ্ববিদ্যালয়ের সহ–উপাচার্য প্রশাসন অধ্যাপক আবদুল আলীম এইচএসসি ও সমমানের ফল প্রকাশের পর আবেদনের সময় বৃদ্ধির কথা জানিয়েছিলেন।",
-          "প্রথম দফায় ১৫ নভেম্বর থেকে ৩০ নভেম্বর পর্যন্ত আবেদন গ্রহণ করা হয়েছিল এবং ওই সময়ে মোট ২ লাখ ৭১ হাজার ৪৭৪টি আবেদন জমা পড়ে।"
+          "রোববার থেকে নতুন শিক্ষাবর্ষের পাঠদান শুরু হচ্ছে।",
+          "বছর শুরুর আগেই নতুন পাঠ্যবই হাতে পেয়েছে শিক্ষার্থীরা।",
+          "শীতকালীন অবকাশ ও সাপ্তাহিক ছুটি শেষে শিক্ষাপ্রতিষ্ঠান খুলছে।"
         ],
         "bullets_en": [
-          "The B unit business studies test will begin on February 12, C unit science on February 13, and A unit humanities on February 20.",
-          "Pro-Vice-Chancellor administration Professor Abdul Alim earlier stated that application time would be extended after HSC results publication.",
-          "In the first phase, applications were accepted from November 15 to November 30, during which a total of 2,71,474 applications were submitted."
+          "Teaching for the new academic year starts from Sunday.",
+          "Students received new textbooks before the start of the year.",
+          "Educational institutions are reopening after the winter vacation and weekly holiday."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "গত ৩১ ডিসেম্বর বিশ্ববিদ্যালয়ের এক সংবাদ বিজ্ঞপ্তিতে জানানো হয়, অনলাইন আবেদন কার্যক্রম শুরু হয়ে ৭ জানুয়ারি রাত ১১টা ৫৯ মিনিট পর্যন্ত চলবে। এই প্রথমবার রাজশাহী বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা রাজশাহী, ঢাকা, চট্টগ্রাম, খুলনা, রংপুর, সিলেট, ময়মনসিংহ এবং বরিশাল আঞ্চলিক কেন্দ্রগুলোতে অনুষ্ঠিত হবে। সাপ্লিমেন্টারি পরীক্ষার্থীদের আবেদনের সময় শেষবারের মতো জরিমানা ছাড়া ছবি বা সেলফি পরিবর্তনের সুযোগ দেওয়া হয়েছে।",
-        "details_en": "A university press release issued on December 31 stated that online applications will run until January 7 at 11:59 pm. For the first time, Rajshahi University admission tests will be held in regional centers including Rajshahi, Dhaka, Chattogram, Khulna, Rangpur, Sylhet, Mymensingh, and বরিশাল. Supplementary examinees are given a final opportunity to change their photo or selfie without a fine during the application period.",
-        "hook_bn": "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তির আবেদনের সময় বৃদ্ধি",
-        "kicker_bn": "নতুন তারিখ",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "রোববার থেকে শুরু নতুন শিক্ষাবর্ষের ক্লাস",
+        "kicker_bn": "নতুন শিক্ষাবর্ষ",
         "beats_bn": [
-          "আবেদনের সময় বৃদ্ধি",
-          "রাজশাহী বিশ্ববিদ্যালয়",
-          "৭ জানুয়ারি শেষ"
+          "ক্লাস শুরু",
+          "নতুন শিক্ষাবর্ষ",
+          "রোববার"
         ],
         "share_value": true,
-        "question_bn": "রাজশাহী বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার এই সময় বাড়ানোয় আপনাদের কতটুকু সুবিধা হলো?"
+        "question_bn": "আপনার এলাকায় শিক্ষার্থীরা কি বছর শুরুর আগেই সব নতুন পাঠ্যবই হাতে পেয়েছে?"
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T10:03:08.929982+00:00"
+      }
+    },
+    {
+      "story_id": "8553527c-e645-5d96-bca0-1dd6c9500033",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#BangladeshJatriKalyanSamity",
+        "#RoadAccidents",
+        "#Bangladesh"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/very_big_1/public/images/2027/01/02/unb_jatri_kalyan_samity_1.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T09:45:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.543,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/9262-killed-bangladesh-roads-2026-accidents-rise-jatri-kalyan-samity-1649466",
+          "title": "9,262 killed on Bangladesh roads in 2026 as accidents rise: Jatri Kalyan Samity",
+          "snippet": "9,262 killed on Bangladesh roads in 2026 as accidents rise: Jatri Kalyan Samity"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বাংলাদেশে ২০২৬ সালে সড়ক দুর্ঘটনায় ৯ হাজার ২৬২ জনের মৃত্যু হয়েছে",
+        "title_en": "9,262 killed in road accidents across Bangladesh in 2026",
+        "summary_bn": "বাংলাদেশ যাত্রী কল্যাণ সমিতির তথ্য অনুযায়ী, ২০২৬ সালে দেশের বিভিন্ন সড়কে ৬ হাজার ৯৬৩টি দুর্ঘটনায় অন্তত ৯ হাজার ২৬২ জন নিহত এবং ১৪ হাজার ৯৮৩ জন আহত হয়েছেন।",
+        "summary_en": "At least 9,262 people were killed and 14,983 injured in 6,963 road accidents across Bangladesh in 2026, according to the Bangladesh Jatri Kalyan Samity.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "society_education",
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T09:45:00+00:00",
+        "lead_bn": "বাংলাদেশ যাত্রী কল্যাণ সমিতির তথ্য অনুযায়ী, ২০২৬ সালে দেশের বিভিন্ন সড়কে ৬ হাজার ৯৬৩টি দুর্ঘটনায় অন্তত ৯ হাজার ২৬২ জন নিহত এবং ১৪ হাজার ৯৮৩ জন আহত হয়েছেন।",
+        "lead_en": "At least 9,262 people were killed and 14,983 injured in 6,963 road accidents across Bangladesh in 2026, according to the Bangladesh Jatri Kalyan Samity.",
+        "bullets_bn": [
+          "সমিতির তথ্যমতে, আগের বছরের তুলনায় সড়ক দুর্ঘটনা ৩ দশমিক ৩৬ শতাংশ, প্রাণহানি ১ দশমিক ৬৩ শতাংশ এবং আহত ১ দশমিক ১৪ শতাংশ বেড়েছে।",
+          "সংগঠনের মহাসচিব মোজাম্মেল হক চৌধুরী ঢাকা রিপোর্টার্স ইউনিটিতে আয়োজিত এক সংবাদ সম্মেলনে এই প্রতিবেদন প্রকাশ করেন।",
+          "রেল ও নৌপথের দুর্ঘটনা যুক্ত করলে মোট প্রাণহানির সংখ্যা দাঁড়ায় ৯ হাজার ৮১২ জনে।"
+        ],
+        "bullets_en": [
+          "Compared with 2025, road accidents rose by 3.36%, fatalities by 1.63% and injuries by 1.14%, the association said.",
+          "Secretary General Md Mozammel Haque Chowdhury revealed the findings at a press conference at Dhaka Reporters Unity.",
+          "Including rail and waterway accidents, a total of 9,812 people were killed in these incidents."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "সড়ক দুর্ঘটনায় প্রাণহানি ৯২৬২",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "প্রাণহানি ৯২৬২",
+          "সড়ক দুর্ঘটনা",
+          "২০২৬ সাল"
+        ],
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T09:02:04.402137+00:00"
+        "checked_at": "2027-01-02T10:03:08.929982+00:00"
       }
     },
     {
-      "story_id": "bdf6b9ae-a9f2-53c9-a392-e90cdefedced",
+      "story_id": "dd7579db-100d-5b5e-9b34-5e7d07c66ffd",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law",
-        "economy_business",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#TariqueRahman",
-        "#BangladeshChinaFriendshipBridge",
-        "#Bauphal",
-        "#Patuakhali"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/3143452.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-02T08:35:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4366,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/bangladesh-will-not-accept-any-form-hegemony-pm-1649386",
-          "title": "Bangladesh will not accept any form of hegemony: PM",
-          "snippet": "Bangladesh will not accept any form of hegemony: PM"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলাদেশ কোনো ধরনের আধিপত্য বা হেজিমনির কাছে মাথা নোয়াবে না: প্রধানমন্ত্রী",
-        "title_en": "Bangladesh will not accept any form of hegemony: PM",
-        "summary_bn": "প্রধানমন্ত্রী তারিক রহমান বলেছেন, বাংলাদেশ কোনো ধরনের হেজমোনি বা আধিপত্য মেনে নেবে না এবং দেশের মানুষ বারবার এর বিরোধিতা করেছে।",
-        "summary_en": "Prime Minister Tarique Rahman said Bangladesh would not accept any form of hegemony, stressing people's repeated opposition to domination.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T08:35:00+00:00",
-        "lead_bn": "প্রধানমন্ত্রী তারিক রহমান বলেছেন, বাংলাদেশ কোনো ধরনের হেজমোনি বা আধিপত্য মেনে নেবে না এবং দেশের মানুষ বারবার এর বিরোধিতা করেছে।",
-        "lead_en": "Prime Minister Tarique Rahman said Bangladesh would not accept any form of hegemony, stressing people's repeated opposition to domination.",
-        "bullets_bn": [
-          "প্রধানমন্ত্রী পটুয়াখালীর বাউফলে লোহালিয়া নদীর ওপর নবম বাংলাদেশ-চীন মৈত্রী অবিরা সেতুর ভিত্তিপ্রস্তর স্থাপন করেছেন।",
-          "তিনি বলেন, বিগত এক দশকের বেশি সময় ধরে চলা ফ্যাসিস্ট শাসন ব্যবস্থা শিক্ষা খাত, স্বাস্থ্যসেবা ও অর্থনীতিকে মারাত্মকভাবে ক্ষতিগ্রস্ত করেছে।",
-          "সরকার দেশের অর্থনৈতিক সীমাবদ্ধতা বিবেচনা করে নদী ভাঙনের কবলে পড়া দক্ষিণাঞ্চলের ক্ষতিগ্রস্ত এলাকায় পর্যায়ক্রমে নদী রক্ষা প্রকল্প বাস্তবায়ন করবে।"
-        ],
-        "bullets_en": [
-          "The Prime Minister laid the foundation stone of the 9th Bangladesh-China Friendship Abira Bridge over the Lohalia River in Bauphal, Patuakhali.",
-          "He said more than a decade of fascist rule severely damaged the education system, healthcare, and economy.",
-          "The government will gradually implement river protection projects in affected areas of the southern region, considering economic constraints."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "প্রধানমন্ত্রী তারিক রহমান জানান, বিএনপি সরকার ক্ষমতা গ্রহণের পর একটি ভঙ্গুর অর্থনীতি উত্তরাধিকার সূত্রে পেয়েছে এবং চ্যালেঞ্জ সত্ত্বেও দেশটিকে এগিয়ে নিতে কাজ করছে। তিনি আরও উল্লেখ করেন, বাউফলসহ সারা দেশের মানুষের জন্য প্রয়োজনীয় প্রকল্পগুলো পর্যায়ক্রমে হাতে নেওয়া হচ্ছে।",
-        "details_en": "Prime Minister Tarique Rahman stated that the BNP government inherited a fragile economy after taking office and is working to move the country forward despite challenges. He added that projects needed for people across the country are being gradually taken up.",
-        "hook_bn": "'কোনো ধরনের হেজমোনি গ্রহণ করব না'",
-        "kicker_bn": "প্রধানমন্ত্রী",
-        "beats_bn": [
-          "হেজমোনি গ্রহণ নয়",
-          "প্রধানমন্ত্রী",
-          "পটুয়াখালী"
-        ],
-        "share_value": false,
-        "question_bn": "দেশের দক্ষিণ অঞ্চলে নদী ভাঙন রোধে কী ধরনের পদক্ষেপ নেওয়া প্রয়োজন বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T09:02:04.402137+00:00"
-      }
-    },
-    {
-      "story_id": "55f37b34-5817-594f-aff3-1ced772bdc95",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "economy_business",
-        "society_education"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2F31vnidgf%2FPathok-Somabesh.jpg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-02T08:14:28+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3889,
-      "sources": [
-        {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/politics/228a7rwftu",
-          "title": "এনসিপির কয়েকজন নেতার কর্মকাণ্ড নিয়ে প্রশ্ন, এবার ‘হার্ডলাইনে’ যাচ্ছে দলটি",
-          "snippet": "এনসিপির কয়েকজন নেতার কর্মকাণ্ড নিয়ে প্রশ্ন, এবার ‘হার্ডলাইনে’ যাচ্ছে দলটি"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "নেতাদের কর্মকাণ্ড নিয়ে প্রশ্ন ওঠায় কঠোর অবস্থানে জাতীয় নাগরিক পার্টি",
-        "title_en": "National Citizens Party takes hardline stance amid questions over leaders' activities",
-        "summary_bn": "কয়েকজন কেন্দ্রীয় নেতার সাম্প্রতিক কর্মকাণ্ডের কারণে দলের ভাবমূর্তি ক্ষুণ্ণ হওয়ায় দলীয় শৃঙ্খলা বজায় রাখতে হার্ডলাইনে যাচ্ছে জাতীয় নাগরিক পার্টি।",
-        "summary_en": "National Citizens Party is taking a hardline stance to maintain discipline as activities of some central leaders tarnished the party's image.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "economy_business",
-          "society_education"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T08:14:28+00:00",
-        "lead_bn": "কয়েকজন কেন্দ্রীয় নেতার সাম্প্রতিক কর্মকাণ্ডের কারণে দলের ভাবমূর্তি ক্ষুণ্ণ হওয়ায় দলীয় শৃঙ্খলা বজায় রাখতে হার্ডলাইনে যাচ্ছে জাতীয় নাগরিক পার্টি।",
-        "lead_en": "National Citizens Party is taking a hardline stance to maintain discipline as activities of some central leaders tarnished the party's image.",
-        "bullets_bn": [
-          "কোনো নেতা হঠকারী কিংবা উসকানিমূলক কাজ করলে ব্যবস্থা নেওয়া হবে বলে দলের সব পর্যায়ে বার্তা পাঠানো হয়েছে।",
-          "নীতিনির্ধারণী পর্যায়ের নেতারা চাইছেন নেতা-কর্মীরা হঠকারী কাজ বা বক্তব্য ও অযাচিত ব্যক্তিগত আক্রমণ থেকে বিরত থাকবেন।",
-          "আওয়ামী লীগ ও ভারতীয় আধিপত্যবাদ প্রশ্নে এনসিপি কঠোর অবস্থানে আছে ও থাকবে বলে দলটির নেতারা জানিয়েছেন।"
-        ],
-        "bullets_en": [
-          "A message has been sent to all levels that action will be taken if any leader engages in reckless or provocative acts.",
-          "Policymaking leaders want members to refrain from reckless acts, statements, and unwarranted personal attacks.",
-          "Party leaders stated that NCP is and will remain in a strict position regarding the Awami League and Indian hegemony."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "জুলাই গণ-অভ্যুত্থানে ক্ষমতাচ্যুত ও মানবতাবিরোধী অপরাধের দায়ে মৃত্যুদণ্ডপ্রাপ্ত শেখ হাসিনার ভারত-বাংলাদেশ সীমান্তের শূন্যরেখায় আসার ঘটনাকে কেন্দ্র করে গত ২৮ ডিসেম্বর দেশের বিভিন্ন স্থানে সংঘর্ষ ও ভাঙচুরের ঘটনা ঘটে। ওই দিন ঢাকায় আওয়ামী লীগের পরিত্যক্ত কার্যালয় ভাঙচুর, জাতীয় পার্টির কার্যালয়ে যাওয়া, আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষ এবং শাহবাগে পাঠক সমাবেশ ও ঢাকা বিশ্ববিদ্যালয় ক্যাম্পাসে প্রপদের কার্যালয় দখলের ঘটনায় জাতীয় নাগরিক পার্টির কিছু নেতার ভূমিকা নিয়ে বিতর্ক তৈরি হয়। এসব ঘটনার পর নীতিনির্ধারণী পর্যায়ের বৈঠকে দলটির পক্ষ থেকে এই কঠোর সিদ্ধান্ত আসে।",
-        "details_en": "Following the arrival of death-row war criminal and ousted leader Sheikh Hasan at the India-Bangladesh border zero line, clashes and vandalism occurred in various places on 28 December. Controversy arose regarding the role of some National Citizens Party leaders in incidents including the vandalism of the abandoned Awami League office, visiting the Jatiya Party office, clashes with law enforcement, vandalism at Pathok Samabesh in Shahbag, and the takeover of the Propod office at Dhaka University. The party's policymaking meeting decided on this strict stance following these events.",
-        "hook_bn": "শৃঙ্খলার বিষয়ে কঠোর অবস্থানে জাতীয় নাগরিক পার্টি",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "কঠোর অবস্থান",
-          "জাতীয় নাগরিক পার্টি",
-          "শৃঙ্খলা রক্ষা"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T09:02:04.402137+00:00"
-      }
-    },
-    {
-      "story_id": "1d103eed-92e9-54a8-86fa-9bc286ac2bed",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Climate",
-        "#Environment"
+        "#AsifNazrul",
+        "#BangladeshGovernment",
+        "#RuleOfLaw"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-01%2Fzycqdll8%2FScreenshot-2027-01-02-035715.png?w=1200&auto=format%2Ccompress",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/01/13/asif_nazrul.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T08:01:09+00:00",
+      "published_at": "2027-01-02T07:55:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.3585,
+      "importance_score": 6.0,
+      "rank_score": 3.187,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/environment/9rt2m0qpit",
-          "title": "উষ্ণ হচ্ছে ডিসেম্বর, জানুয়ারি মাসেও কম শীতের পূর্বাভাস",
-          "snippet": "উষ্ণ হচ্ছে ডিসেম্বর, জানুয়ারি মাসেও কম শীতের পূর্বাভাস"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/asif-nazrul-urges-govt-rein-mob-violence-uphold-rule-law-1649361",
+          "title": "Asif Nazrul urges govt to rein in mob violence, uphold rule of law",
+          "snippet": "Asif Nazrul urges govt to rein in mob violence, uphold rule of law"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ডিসেম্বরে তাপমাত্রা স্বাভাবিকের চেয়ে বেশি ছিল এবং জানুয়ারি মাসে কম শীতের পূর্বাভাস রয়েছে।",
-        "title_en": "December temperatures were higher than normal and a forecast predicts less cold in January.",
-        "summary_bn": "আবহাওয়া অধিদপ্তরের তথ্য অনুযায়ী, সদ্য বিদায়ী ডিসেম্বর মাসে দেশের সর্বোচ্চ, সর্বনিম্ন ও গড় তাপমাত্রা স্বাভাবিকের চেয়ে বেশি ছিল এবং জানুয়ারি মাসেও কম শীতের পূর্বাভাস দেওয়া হয়েছে।",
-        "summary_en": "According to the Department of Meteorology, the country's maximum, minimum and average temperatures during the recently concluded December were higher than normal, and a forecast predicts less cold in January.",
+        "title_bn": "মোব ভায়োলেন্স রোধে কঠোর পদক্ষেপ নেওয়ার আহ্বান আসিফ নজরুলের",
+        "title_en": "Asif Nazrul urges government to rein in mob violence",
+        "summary_bn": "সাবেক আইন উপদেষ্টা আসিফ নজরুল জুলাই অভ্যুত্থানের নামে মব ভায়োলেন্স বা দলবদ্ধ সহিংসতা রোধে সরকারের প্রতি কঠোর পদক্ষেপ নেওয়ার আহ্বান জানিয়েছেন।",
+        "summary_en": "Former law adviser Asif Nazrul has called on the government to take firm action against mob violence.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T07:55:00+00:00",
+        "lead_bn": "সাবেক আইন উপদেষ্টা আসিফ নজরুল জুলাই অভ্যুত্থানের নামে মব ভায়োলেন্স বা দলবদ্ধ সহিংসতা রোধে সরকারের প্রতি কঠোর পদক্ষেপ নেওয়ার আহ্বান জানিয়েছেন।",
+        "lead_en": "Former law adviser Asif Nazrul has called on the government to take firm action against mob violence.",
+        "bullets_bn": [
+          "আইন ও আদালত থাকার কারণে কারো হাতে আইন তুলে নেওয়ার কোনো যুক্তি নেই বলে ফেসবুকে জানান আসিফ নজরুল।",
+          "অভ্যুত্থান অংশগ্রহণকারীদের রাজনৈতিক বিভাজন ও তীব্র ক্ষোভের কারণে অন্তর্বর্তী সরকারের আমলে মব ভায়োলেন্স নিয়ন্ত্রণে আনা যায়নি বলে জানান তিনি।",
+          "জুলাইয়ের অর্জন রক্ষা করতে হলে মব রুল কোনোভাবেই গ্রহণযোগ্য নয় বলে মন্তব্য করেন তিনি।"
+        ],
+        "bullets_en": [
+          "Asif Nazrul stated on Facebook that there is no justification for taking the law into one's own hands.",
+          "He said mob violence could not be controlled during the interim government due to intense anger and political divisions.",
+          "He warned that the continuation of mob rule two and a half years after the mass uprising is unacceptable."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "আসিফ নজরুল জানান, জুলাই অভ্যুত্থানে বাম, ডান, কেন্দ্র, উদারপন্থী ও চরমপন্থীরা অংশ নিলেও কেউ অন্যের আধিপত্য মেনে নিতে রাজি ছিল না। অনেকেই নিজেদের উপস্থিতি ও প্রভাব অ্যাগ্রেসিভলি জাহির করার রাজনীতি করেছেন। তবে ১০ মাস আগে জনগণ দেশ পরিচালনার জন্য পরিষ্কার রায় দেওয়ায় পরিস্থিতির পরিবর্তন হয়েছে বলে জানান তিনি।",
+        "details_en": "Asif Nazrul said the uprising brought together people from the left, right and centre, as well as liberals and extremists, with none willing to accept another's dominance. Some pursued politics centred on aggressively asserting their presence. He said the situation had since changed after people delivered a clear mandate on who should govern 10 months ago.",
+        "hook_bn": "আইন নিজের হাতে নেওয়ার কোনো যুক্তি নেই",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "আইন নিজের হাতে",
+          "নেওয়ার সুযোগ নেই",
+          "আসিফ নজরুল"
+        ],
+        "share_value": false,
+        "question_bn": "দলবদ্ধ সহিংসতা রোধে সরকারের কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T10:03:08.929982+00:00"
+      }
+    },
+    {
+      "story_id": "0e84a540-c14a-57ed-a24f-d32aa8bc37e0",
+      "primary_category": "climate_environment",
+      "interest_categories": [
+        "climate_environment",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#Sundarbans",
+        "#BangladeshTourism",
+        "#WildlifeProtection",
+        "#EcotourismPolicy"
+      ],
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_db33d51d59cab53629b7de562d4164a3.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T10:01:11.753891+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.499,
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/govt-plans-to-ban-tourism-at-three-sundarbans-spots",
+          "title": "Govt plans to ban tourism at three Sundarbans spots",
+          "snippet": "Govt plans to ban tourism at three Sundarbans spots"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বন্যপ্রাণী রক্ষায় সুন্দরবনের তিনটি স্থানে পর্যটন নিষিদ্ধের পরিকল্পনা সরকারের",
+        "title_en": "Government plans to ban tourism at three Sundarbans spots to protect wildlife",
+        "summary_bn": "সুন্দরবনের বন্যপ্রাণী ও জীববৈচিত্র্য রক্ষায় কটকা, কচিখালী ও নীলকমল এলাকায় পর্যটক প্রবেশ সম্পূর্ণ নিষিদ্ধ করার পরিকল্পনা করেছে সরকার।",
+        "summary_en": "The government plans to ban tourist access to Katka, Kochikhali, and Nilkamal in the Sundarbans to protect the forest's wildlife and biodiversity.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "climate_environment",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T08:01:09+00:00",
-        "lead_bn": "আবহাওয়া অধিদপ্তরের তথ্য অনুযায়ী, সদ্য বিদায়ী ডিসেম্বর মাসে দেশের সর্বোচ্চ, সর্বনিম্ন ও গড় তাপমাত্রা স্বাভাবিকের চেয়ে বেশি ছিল এবং জানুয়ারি মাসেও কম শীতের পূর্বাভাস দেওয়া হয়েছে।",
-        "lead_en": "According to the Department of Meteorology, the country's maximum, minimum and average temperatures during the recently concluded December were higher than normal, and a forecast predicts less cold in January.",
+        "published_at": "2027-01-02T10:01:11.753891+00:00",
+        "lead_bn": "সুন্দরবনের বন্যপ্রাণী ও জীববৈচিত্র্য রক্ষায় কটকা, কচিখালী ও নীলকমল এলাকায় পর্যটক প্রবেশ সম্পূর্ণ নিষিদ্ধ করার পরিকল্পনা করেছে সরকার।",
+        "lead_en": "The government plans to ban tourist access to Katka, Kochikhali, and Nilkamal in the Sundarbans to protect the forest's wildlife and biodiversity.",
         "bullets_bn": [
-          "ডিসেম্বর মাসের সর্বোচ্চ ও সর্বনিম্ন তাপমাত্রা স্বাভাবিকের চেয়ে শূন্য দশমিক ৩ ডিগ্রি সেলসিয়াস এবং গড় তাপমাত্রা শূন্য দশমিক ২ ডিগ্রি সেলসিয়াস বেশি ছিল।",
-          "উষ্ণতার পেছনে শক্তিশালী এল নিনোকে একটি বড় কারণ হিসেবে দেখা হচ্ছে।",
-          "রাজধানীর মণিপুরিপাড়ার বৈদ্যুতিক পণ্যের দোকানদার মোরশেদুল ইসলাম জানিয়েছেন, এবার গিজার বিক্রি অন্তত ৪০ শতাংশ কম।"
+          "খসড়া নীতিমালায় অভয়ারণ্যের তিনটি স্থানে সম্পূর্ণ নিষেধাজ্ঞা এবং বাইরের ৯টি পর্যটন কেন্দ্রে পর্যটক ও নৌযান চলাচলে কড়াকড়ির প্রস্তাব করা হয়েছে।",
+          "ট্যুর অপারেটরস অ্যাসোসিয়েশন অব সুন্দরবন প্রস্তাবিত বিধিনিষেধ নিয়ে উদ্বেগ প্রকাশ করে সিদ্ধান্তটি পুনর্বিবেচনার আহ্বান জানিয়েছে।",
+          "প্রস্তাবিত নীতিমালায় পর্যটকদের অবস্থান সর্বোচ্চ চার ঘণ্টা নির্ধারণসহ লাল মাংস এবং অনুমতি ছাড়া ড্রোন উড়ানো নিষিদ্ধ করার কথা বলা হয়েছে।"
         ],
         "bullets_en": [
-          "The maximum and minimum temperatures for December were 0.3 degrees Celsius higher than normal and the average temperature was 0.2 degrees Celsius higher.",
-          "A strong El Nino is seen as a major reason behind this warmth.",
-          "Morshedul Islam, an electrical goods shop owner in Manipuripara of the capital, said that geyser sales are at least 40 percent lower this time."
+          "The draft policy proposes a complete tourism ban in three wildlife sanctuary spots and restrictions at nine other centres.",
+          "The Tour Operators Association of Sundarbans expressed concern over the proposed restrictions and requested a reconsideration of the decision.",
+          "The proposed rules would also limit tourist stays to four hours per centre and ban unauthorized drones and red meat."
         ],
-        "impact_bn": "কম শীতের কারণে গিজারের বিক্রি ও মিস্ত্রির ডাক অন্তত ৪০ শতাংশ কমে গেছে।",
-        "impact_en": "Due to less cold, geyser sales and calls for mechanics have decreased by at least 40 percent.",
-        "details_bn": "ডিসেম্বর উষ্ণ হয়ে ওঠার প্রবণতা শুধু এবারের নয়। আবহাওয়ার দীর্ঘমেয়াদি তথ্য-উপাত্ত নিয়ে করা একাধিক গবেষণা বলছে, বিশেষ করে ডিসেম্বরে রাতের তাপমাত্রা বাড়ছে। ২০২১ থেকে ২০২৪ সাল পর্যন্ত ডিসেম্বরে গড় তাপমাত্রা যথাক্রমে শূন্য দশমিক ২৫, শূন্য দশমিক ৬, ১ দশমিক ১ এবং ১ দশমিক ৬ ডিগ্রি সেলসিয়াস বেড়েছে। এর আগে নভেম্বরেও দেশে স্বাভাবিকের চেয়ে বেশি তাপমাত্রা ছিল এবং বিশ্ব আবহাওয়া সংস্থার তথ্য অনুযায়ী বিশ্বব্যাপীও ২০২৬ সালের নভেম্বর ছিল সবচেয়ে উষ্ণ। আবহাওয়াবিদ মো. ওমর ফারুকের মতে, ২০১৯ সালের পর থেকে ডিসেম্বর মাসের স্বাভাবিক তাপমাত্রা বেড়ে যাচ্ছে।",
-        "details_en": "The trend of December getting warmer is not just for this time. Multiple studies on long-term weather data show that night temperatures are rising, especially in December. From 2021 to 2024, the average temperature in December increased by 0.25, 0.6, 1.1 and 1.6 degrees Celsius respectively. Earlier in November, the country also had higher than normal temperatures, and according to the World Meteorological Organization, November 2026 was the warmest November since records began globally. According to meteorologist Md Omar Faruk, the normal temperature of December has been increasing since 2019.",
-        "hook_bn": "কম শীতের পূর্বাভাস ও উষ্ণ ডিসেম্বর",
-        "kicker_bn": "আবহাওয়া পূর্বাভাস",
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "সুন্দরবন সুরক্ষা প্রকল্পের অধীনে ২০১৪ সালের ভ্রমণ নীতিমালা সংশোধন করে 'সুন্দরবন পরিবেশবান্ধব পর্যটন নীতিমালা-২০২৭'-এর খসড়া তৈরি করা হয়েছে। প্রাথমিক খসড়ায় অভয়ারণ্য এলাকায় প্রবেশ সীমিত করার প্রস্তাব থাকলেও ২৭ ডিসেম্বর সংশোধনের পর তা সম্পূর্ণ নিষিদ্ধের প্রস্তাবে রূপ নেয়। এছাড়া বনের চারপাশের ৫ কিলোমিটার প্রভাবক এলাকায় থাকা ইকো-রিসোর্ট ও কটেজ কঠোর বিধিনিষেধের আওতায় আসবে।",
+        "details_en": "The proposals are part of the draft Sundarbans Ecotourism Policy-2027, updating the 2014 travel policy under the Sundarbans Protection Project. An initial draft suggested restricting access to sanctuary areas, but revisions on December 27 changed it to a complete ban. The policy also introduces strict regulations for eco-resorts within the five-kilometre impact zone surrounding the forest.",
+        "hook_bn": "সুন্দরবনের তিনটি স্থানে পর্যটন নিষিদ্ধের পরিকল্পনা",
+        "kicker_bn": "নতুন প্রস্তাব",
         "beats_bn": [
-          "উষ্ণ ডিসেম্বর",
-          "কম শীত",
-          "তাপমাত্রা বেশি"
+          "পর্যটন নিষিদ্ধ",
+          "সুন্দরবনের ৩ স্থান",
+          "নতুন পরিকল্পনা"
         ],
-        "share_value": false,
-        "question_bn": "আপনার এলাকায় কি এ বছর শীত কম অনুভূত হচ্ছে?"
+        "share_value": true,
+        "question_bn": "সুন্দরবনের অভয়ারণ্যে পর্যটন নিষিদ্ধ করার এই প্রস্তাবকে আপনি কীভাবে দেখছেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T09:02:04.402137+00:00"
+        "checked_at": "2027-01-02T10:03:08.929982+00:00"
       }
     },
     {
-      "story_id": "117988a4-e5ab-5144-afc1-47957a2d2997",
+      "story_id": "5372df9b-4b33-5d13-8359-a88e356960dd",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law"
+        "economy_business"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#Germany",
+        "#Iran",
+        "#Israel"
       ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "image_url": "https://static.dw.com/image/79971632_6.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T08:19:59+00:00",
+      "published_at": "2027-01-02T09:20:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.4016,
+      "rank_score": 2.4019,
       "sources": [
         {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cj3vv573q3gzo?at_medium=RSS&at_campaign=rss",
-          "title": "বিশ্লেষণ: ট্রাম্প কেন আবার ইরান যুদ্ধ শুরু করলেন?",
-          "snippet": "বিশ্লেষণ: ট্রাম্প কেন আবার ইরান যুদ্ধ শুরু করলেন?"
+          "name": "Deutsche Welle World",
+          "url": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf",
+          "title": "Germany news: Industry expects surge in electric vehicle sales",
+          "snippet": "Germany news: Industry expects surge in electric vehicle sales"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে ক্ষেপণাস্ত্র ও ড্রোন হামলা চালিয়েছেন।",
-        "title_en": "US President Donald Trump has launched missile and drone strikes against Iran.",
-        "summary_bn": "আমেরিকান ভোটারদের ব্যাপক প্রত্যাখ্যান এবং জ্বালানির ক্রমবর্ধমান মূল্যের আশঙ্কার পর ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে নতুন সামরিক অভিযান শুরু করেছেন।",
-        "summary_en": "Donald Trump has launched a new military campaign against Iran following widespread rejection by American voters and fuel price concerns.",
+        "title_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলার পর জার্মানি নিরাপত্তা ক্যাবিনেটের সভা ডেকেছে।",
+        "title_en": "Germany called a security cabinet meeting after US and Israel strikes on Iran.",
+        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েল ইরানে বড় ধরনের যৌথ হামলা চালানোর পর জার্মানি তার নিরাপত্তা ক্যাবিনেটের একটি কনফারেন্স কল সভা ডেকেছে।",
+        "summary_en": "Germany called a conference call meeting of its security cabinet after the US and Israel launched major joint strikes on Iran.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T08:19:59+00:00",
-        "lead_bn": "আমেরিকান ভোটারদের ব্যাপক প্রত্যাখ্যান এবং জ্বালানির ক্রমবর্ধমান মূল্যের আশঙ্কার পর ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে নতুন সামরিক অভিযান শুরু করেছেন।",
-        "lead_en": "Donald Trump has launched a new military campaign against Iran following widespread rejection by American voters and fuel price concerns.",
+        "published_at": "2027-01-02T09:20:00+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েল ইরানে বড় ধরনের যৌথ হামলা চালানোর পর জার্মানি তার নিরাপত্তা ক্যাবিনেটের একটি কনফারেন্স কল সভা ডেকেছে।",
+        "lead_en": "Germany called a conference call meeting of its security cabinet after the US and Israel launched major joint strikes on Iran.",
         "bullets_bn": [
-          "ট্রাম্প নিজের ট্রুথ সোশ্যাল ওয়েবসাইটে নববর্ষের দিনে বড় ধরনের ক্ষেপণাস্ত্র ও ড্রোন হামলাগুলোর ঘোষণা দেন।",
-          "ট্রাম্প পারমাণবিক ও রাসায়নিক অস্ত্র তৈরির চেষ্টা এবং মার্কিন রাজনৈতিক নেতাদের বিরুদ্ধে ষড়যন্ত্রের নতুন প্রমাণ প্রকাশ করার কথা জানিয়েছেন।",
-          "সংযুক্ত আরব আমিরাত ও সৌদি আরবসহ এই অঞ্চলের মার্কিন মিত্রদের লক্ষ্য করে ইরানের ক্ষেপণাস্ত্র ছোড়ার খবর পাওয়া যাচ্ছে।"
+          "মন্ত্রিরা পরিস্থিতি মূল্যায়ন করবেন এবং অঞ্চলে জার্মান নাগরিক, কূটনীতিক ও সামরিক কর্মীদের সুরক্ষার বিষয়ে আলোচনা করবেন।",
+          "ইসরায়েলের প্রতি সমর্থনও এই সভার এজেন্ডায় ছিল বলে একজন সরকারি মুখপাত্র জানিয়েছেন।",
+          "চ্যান্সেলর ফ্রিডরিখ মেৎসকে লড়াই আবার শুরু হওয়ার বিষয়ে রাতে অবহিত করা হয়েছিল।"
         ],
         "bullets_en": [
-          "Trump announced the major missile and drone strikes on New Year's Day on his Truth Social website.",
-          "Trump stated he is releasing new evidence of efforts to build nuclear and chemical weapons and conspiracies against US political leaders.",
-          "Reports indicate Iran has fired missiles targeting US allies in the region, including the United Arab Emirates and Saudi Arabia."
+          "Ministers would assess the situation and discuss how to protect German nationals, diplomats, and military personnel in the region.",
+          "Support for Israel was also on the agenda, a government spokesperson said.",
+          "Chancellor Friedrich Merz was informed overnight that fighting had resumed, according to the spokesperson."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "নভেম্বরে যুক্তরাষ্ট্রের তিক্ততাপূর্ণ মধ্যবর্তী নির্বাচনের পর মনে হয়েছিল ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে নতুন সামরিক অভিযান থেকে সরে এসেছেন। জনমত জরিপে ইরান যুদ্ধের অর্থনৈতিক ক্ষতি এবং জ্বালানির ক্রমবর্ধমান মূল্য একটি প্রধান কারণ হিসেবে দেখা গিয়েছিল। সিবিএস-কে ট্রাম্প বলেছিলেন তিনি সংঘাত আরও বাড়াতে চান না। তবে সাম্প্রতিক সময়ে তিনি অবস্থান পরিবর্তন করে শীর্ষ সামরিক উপদেষ্টাদের সাথে বৈঠক করেন।",
-        "details_en": "Following the bitter US midterm elections in November, it seemed Donald Trump had moved away from launching new military operations against Iran. Opinion polls showed economic costs and rising fuel prices were a major factor. Trump told CBS he did not want to escalate the conflict. However, he recently changed his position and held meetings with top military advisers.",
-        "hook_bn": "ইরানের বিরুদ্ধে ট্রাম্পের ক্ষেপণাস্ত্র ও ড্রোন হামলা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ইরানে হামলা, জার্মানি নিরাপত্তা ক্যাবিনেটের সভা ডেকেছে",
         "kicker_bn": "সতর্কতা",
         "beats_bn": null,
         "share_value": false,
@@ -368,10 +441,10 @@
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T09:02:04.402137+00:00"
+        "checked_at": "2027-01-02T10:03:08.929982+00:00"
       }
     }
   ]
