@@ -1,440 +1,246 @@
 {
-  "updated_at": "2027-01-02T10:00:50.823067",
-  "total_stories": 6,
+  "updated_at": "2027-01-02T11:00:51.490169",
+  "total_stories": 3,
   "stories": [
     {
-      "story_id": "78decb3c-9614-58af-bccc-b700048429b0",
-      "primary_category": "pop_culture",
+      "story_id": "d81350af-a75e-50ec-8c06-8eeb509b8a55",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "pop_culture"
+        "sports_fitness",
+        "world_diplomacy"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#ZiaulFaruqApurba",
-        "#NasirUddinKhan",
-        "#MosharrafKarim",
-        "#Hoichoi"
+        "#VaibhavSooryavanshi",
+        "#GregChappell",
+        "#IndiaCricket",
+        "#Australia"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2027-01/Three%20popular%20OTT%20characters.png",
+      "image_url": "https://www.thedailystar.net/sites/default/files/2026-12/Vaibhav%20Sooryavanshi.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T07:29:17+00:00",
+      "published_at": "2027-01-02T07:52:20+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.159,
+      "importance_score": 5.25,
+      "rank_score": 2.2973,
       "sources": [
         {
-          "name": "The Daily Star Entertainment",
-          "url": "https://www.thedailystar.net/culture/entertainment/news/three-popular-ott-characters-set-comeback-4375696",
-          "title": "Three popular OTT characters set for comeback",
-          "snippet": "Three popular OTT characters set for comeback"
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/cricket/news/let-him-play-chappell-urges-india-unleash-sooryavanshi-tests-4375741",
+          "title": "‘Let him play’: Chappell urges India to unleash Sooryavanshi in Tests",
+          "snippet": "‘Let him play’: Chappell urges India to unleash Sooryavanshi in Tests"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/ktfe6vqsk3",
+          "title": "টেন্ডুলকার, লারা, ধোনিকে মনে করিয়ে দেওয়া সূর্যবংশীকে অস্ট্রেলিয়ার বিপক্ষে টেস্টে চান চ্যাপেল",
+          "snippet": "টেন্ডুলকার, লারা, ধোনিকে মনে করিয়ে দেওয়া সূর্যবংশীকে অস্ট্রেলিয়ার বিপক্ষে টেস্টে চান চ্যাপেল"
         }
       ],
       "daily_buzz": {
-        "title_bn": "তিন জনপ্রিয় ওটিটি চরিত্র নতুন গল্প নিয়ে ফিরছে",
-        "title_en": "Three popular OTT characters set for comeback",
-        "summary_bn": "বাংলাদেশের ওটিটি প্রযোজনার তিনটি পরিচিত চরিত্র নতুন গল্প নিয়ে এই বছর ফিরছে বলে জানা গেছে।",
-        "summary_en": "Three familiar characters from Bangladeshi OTT productions are set to return with new stories this year.",
+        "title_bn": "সূর্যবংশীকে টেস্টে দেখতে চান চ্যাপেল",
+        "title_en": "Chappell urges India to unleash Sooryavanshi in Tests",
+        "summary_bn": "অস্ট্রেলিয়ার বিপক্ষে আসন্ন সিরিজে ভারতের ১৫ বছর বয়সি ব্যাটার বৈভব সূর্যবংশীকে টেস্টে অভিষেক ঘটানোর পরামর্শ দিয়েছেন গ্রেগ চ্যাপেল।",
+        "summary_en": "Former Australia captain Greg Chappell urged India to give teenage batting sensation Vaibhav Sooryavanshi a test debut against Australia.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "pop_culture"
+          "sports_fitness",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T07:29:17+00:00",
-        "lead_bn": "বাংলাদেশের ওটিটি প্রযোজনার তিনটি পরিচিত চরিত্র নতুন গল্প নিয়ে এই বছর ফিরছে বলে জানা গেছে।",
-        "lead_en": "Three familiar characters from Bangladeshi OTT productions are set to return with new stories this year.",
+        "published_at": "2027-01-02T07:52:20+00:00",
+        "lead_bn": "অস্ট্রেলিয়ার বিপক্ষে আসন্ন সিরিজে ভারতের ১৫ বছর বয়সি ব্যাটার বৈভব সূর্যবংশীকে টেস্টে অভিষেক ঘটানোর পরামর্শ দিয়েছেন গ্রেগ চ্যাপেল।",
+        "lead_en": "Former Australia captain Greg Chappell urged India to give teenage batting sensation Vaibhav Sooryavanshi a test debut against Australia.",
         "bullets_bn": [
-          "জিয়াউল ফারুক অপূর্ব গোলাম মামুন চরিত্রে, নাসির উদ্দিন খান অ্যালেন স্বপন চরিত্রে এবং মোশাররফ করিম আলী আব্বাস চরিত্রে ফিরবেন।",
-          "পরিচালক শিহাব শাহীন বলেন, অ্যালেন স্বপন আরও অপ্রতিরোধ্য হয়ে উঠবেন এবং তাঁর তীক্ষ্ণ বুদ্ধিমত্তা আবার দর্শকদের যুক্ত করবে।",
-          "তৃতীয় মৌসুমের চিত্রগ্রহণ শেষ হয়েছে এবং এটি ঈদুল ফিতরে চরকিতে প্রিমিয়ার হবে বলে আশা করা হচ্ছে।"
+          "সূর্যবংশীকে ছয় নম্বরে ব্যাট করতে নামানোর পক্ষে মত দিয়েছেন অস্ট্রেলিয়ার সাবেক অধিনায়ক গ্রেগ চ্যাপেল।",
+          "ক্রিকইনফো ওয়েবসাইটে প্রকাশিত এক নিবন্ধে চ্যাপেল বলেছেন, এই তরুণ নিজ দায়িত্বে ভারতকে এক বা দুটি টেস্ট জেতাতে পারেন।",
+          "চ্যাপেল উল্লেখ করেছেন যে সূর্যবংশীর ব্যাকলিফ্ট তাকে ওয়েস্ট ইন্ডিজের ব্রায়ান লারার কথা মনে করিয়ে দেয়।"
         ],
         "bullets_en": [
-          "Ziaul Faruq Apurba will reprise his role as Golam Mamun, Nasir Uddin Khan as Allen Swapan, and Mosharraf Karim as Ali Abbas.",
-          "Director Shaheen said Allen Swapan would become even more unstoppable, with his sharp intelligence once again set to engage audiences.",
-          "Filming for the third season has already been completed and it is expected to premiere on Chorki during Eid-ul-Fitr."
+          "Former Australian captain Greg Chappell suggested putting the youngster in at six to see what happens to the fields.",
+          "Chappell wrote in an article on the Cricinfo website that the player could win India a test or two on his own.",
+          "Chappell said that Sooryavanshi's backlift reminded him of West Indies great Brian Lara."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "ওটিটিতে ফিরছে জনপ্রিয় তিন চরিত্র",
-        "kicker_bn": null,
+        "details_bn": "পঞ্চাশ ওভারের ঘরোয়া ক্রিকেটে সামান্য গড় থাকলেও এই বাঁহাতি ব্যাটার টি-টোয়েন্টি ক্রিকেটে ঝড় তুলেছেন এবং পুরুষদের টি-টোয়েন্টি ক্রিকেটে দ্রুততম সেঞ্চুরির রেকর্ড গড়েছেন। গত বছর ইন্ডিয়ান প্রিমিয়ার লিগে সর্বাধিক রান সংগ্রাহক হওয়ার পাশাপাশি রেকর্ড ৭২টি ছক্কা হাঁকিয়ে ভারতের টি-টোয়েন্টি দলে জায়গা করে নেন তিনি।",
+        "details_en": "Although averaging a modest 23.47 in first-class cricket, the left-hander became the youngest centurion in men's T20 cricket with a 35-ball hundred in the Indian Premier League. He finished as the league's highest run-scorer last year, hitting a record 72 sixes, and was fast-tracked into India's T20 squad.",
+        "hook_bn": "‘ভারতকে টেস্ট জেতাতে পারেন সূর্যবংশী’",
+        "kicker_bn": "টেস্ট অভিষেক",
         "beats_bn": [
-          "ফিরছে চরিত্র",
-          "তিন জনপ্রিয়",
-          "ওটিটি প্রযোজনা"
+          "টেস্ট জেতাতে পারেন",
+          "বৈভব সূর্যবংশী",
+          "গ্রেগ চ্যাপেল"
         ],
         "share_value": false,
-        "question_bn": "এই চরিত্রগুলোর মধ্যে কোনটির প্রত্যাবর্তন আপনি সবচেয়ে বেশি উপভোগ করেন?"
+        "question_bn": "অস্ট্রেলিয়ার বিপক্ষে টেস্ট সিরিজে বৈভব সূর্যবংশীর কি অভিষেক হওয়া উচিত বলে আপনি মনে করেন?"
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 7.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T10:03:08.929982+00:00"
+        "checked_at": "2027-01-02T11:02:06.473013+00:00"
       }
     },
     {
-      "story_id": "3afcf08a-f55d-51d1-a2c3-dbd74a47760a",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#NationalAffairs"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Y2xhc3NlcyUyMGFjYWRlbWljJTIweWVhciUyMHN0YXJ0JTIwZWR1Y2F0aW9ufGVufDF8MHx8fDE3OTg4ODQxMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2027-01-02T09:52:50+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5698,
-      "sources": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/education/news/1196580",
-          "title": "শিক্ষার্থীর হাতে হাতে পাঠ্যবই, রোববার শুরু নতুন শিক্ষাবর্ষের ক্লাস",
-          "snippet": "শিক্ষার্থীর হাতে হাতে পাঠ্যবই, রোববার শুরু নতুন শিক্ষাবর্ষের ক্লাস"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রোববার থেকে নতুন শিক্ষাবর্ষের ক্লাস শুরু হচ্ছে",
-        "title_en": "Classes for the new academic year start on Sunday",
-        "summary_bn": "শীতকালীন অবকাশ ও সাপ্তাহিক ছুটি শেষে রোববার শিক্ষাপ্রতিষ্ঠান খুলছে এবং এদিন থেকেই নতুন শিক্ষাবর্ষের পাঠদান শুরু হচ্ছে।",
-        "summary_en": "Educational institutions are reopening on Sunday after the winter vacation and weekly holiday, and classes for the new academic year begin on this day.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T09:52:50+00:00",
-        "lead_bn": "শীতকালীন অবকাশ ও সাপ্তাহিক ছুটি শেষে রোববার শিক্ষাপ্রতিষ্ঠান খুলছে এবং এদিন থেকেই নতুন শিক্ষাবর্ষের পাঠদান শুরু হচ্ছে।",
-        "lead_en": "Educational institutions are reopening on Sunday after the winter vacation and weekly holiday, and classes for the new academic year begin on this day.",
-        "bullets_bn": [
-          "রোববার থেকে নতুন শিক্ষাবর্ষের পাঠদান শুরু হচ্ছে।",
-          "বছর শুরুর আগেই নতুন পাঠ্যবই হাতে পেয়েছে শিক্ষার্থীরা।",
-          "শীতকালীন অবকাশ ও সাপ্তাহিক ছুটি শেষে শিক্ষাপ্রতিষ্ঠান খুলছে।"
-        ],
-        "bullets_en": [
-          "Teaching for the new academic year starts from Sunday.",
-          "Students received new textbooks before the start of the year.",
-          "Educational institutions are reopening after the winter vacation and weekly holiday."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "রোববার থেকে শুরু নতুন শিক্ষাবর্ষের ক্লাস",
-        "kicker_bn": "নতুন শিক্ষাবর্ষ",
-        "beats_bn": [
-          "ক্লাস শুরু",
-          "নতুন শিক্ষাবর্ষ",
-          "রোববার"
-        ],
-        "share_value": true,
-        "question_bn": "আপনার এলাকায় শিক্ষার্থীরা কি বছর শুরুর আগেই সব নতুন পাঠ্যবই হাতে পেয়েছে?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 8.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T10:03:08.929982+00:00"
-      }
-    },
-    {
-      "story_id": "8553527c-e645-5d96-bca0-1dd6c9500033",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#BangladeshJatriKalyanSamity",
-        "#RoadAccidents",
-        "#Bangladesh"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/very_big_1/public/images/2027/01/02/unb_jatri_kalyan_samity_1.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-02T09:45:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.543,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/9262-killed-bangladesh-roads-2026-accidents-rise-jatri-kalyan-samity-1649466",
-          "title": "9,262 killed on Bangladesh roads in 2026 as accidents rise: Jatri Kalyan Samity",
-          "snippet": "9,262 killed on Bangladesh roads in 2026 as accidents rise: Jatri Kalyan Samity"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলাদেশে ২০২৬ সালে সড়ক দুর্ঘটনায় ৯ হাজার ২৬২ জনের মৃত্যু হয়েছে",
-        "title_en": "9,262 killed in road accidents across Bangladesh in 2026",
-        "summary_bn": "বাংলাদেশ যাত্রী কল্যাণ সমিতির তথ্য অনুযায়ী, ২০২৬ সালে দেশের বিভিন্ন সড়কে ৬ হাজার ৯৬৩টি দুর্ঘটনায় অন্তত ৯ হাজার ২৬২ জন নিহত এবং ১৪ হাজার ৯৮৩ জন আহত হয়েছেন।",
-        "summary_en": "At least 9,262 people were killed and 14,983 injured in 6,963 road accidents across Bangladesh in 2026, according to the Bangladesh Jatri Kalyan Samity.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "society_education",
-          "economy_business",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T09:45:00+00:00",
-        "lead_bn": "বাংলাদেশ যাত্রী কল্যাণ সমিতির তথ্য অনুযায়ী, ২০২৬ সালে দেশের বিভিন্ন সড়কে ৬ হাজার ৯৬৩টি দুর্ঘটনায় অন্তত ৯ হাজার ২৬২ জন নিহত এবং ১৪ হাজার ৯৮৩ জন আহত হয়েছেন।",
-        "lead_en": "At least 9,262 people were killed and 14,983 injured in 6,963 road accidents across Bangladesh in 2026, according to the Bangladesh Jatri Kalyan Samity.",
-        "bullets_bn": [
-          "সমিতির তথ্যমতে, আগের বছরের তুলনায় সড়ক দুর্ঘটনা ৩ দশমিক ৩৬ শতাংশ, প্রাণহানি ১ দশমিক ৬৩ শতাংশ এবং আহত ১ দশমিক ১৪ শতাংশ বেড়েছে।",
-          "সংগঠনের মহাসচিব মোজাম্মেল হক চৌধুরী ঢাকা রিপোর্টার্স ইউনিটিতে আয়োজিত এক সংবাদ সম্মেলনে এই প্রতিবেদন প্রকাশ করেন।",
-          "রেল ও নৌপথের দুর্ঘটনা যুক্ত করলে মোট প্রাণহানির সংখ্যা দাঁড়ায় ৯ হাজার ৮১২ জনে।"
-        ],
-        "bullets_en": [
-          "Compared with 2025, road accidents rose by 3.36%, fatalities by 1.63% and injuries by 1.14%, the association said.",
-          "Secretary General Md Mozammel Haque Chowdhury revealed the findings at a press conference at Dhaka Reporters Unity.",
-          "Including rail and waterway accidents, a total of 9,812 people were killed in these incidents."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": null,
-        "details_en": null,
-        "hook_bn": "সড়ক দুর্ঘটনায় প্রাণহানি ৯২৬২",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "প্রাণহানি ৯২৬২",
-          "সড়ক দুর্ঘটনা",
-          "২০২৬ সাল"
-        ],
-        "share_value": true,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T10:03:08.929982+00:00"
-      }
-    },
-    {
-      "story_id": "dd7579db-100d-5b5e-9b34-5e7d07c66ffd",
+      "story_id": "5cc9a9f8-cf25-562c-ba82-79d74b5c8a38",
       "primary_category": "governance_law",
       "interest_categories": [
-        "governance_law"
+        "governance_law",
+        "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#AsifNazrul",
-        "#BangladeshGovernment",
-        "#RuleOfLaw"
+        "#Khulna",
+        "#LazzPharma",
+        "#SonadangaPolice"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/01/13/asif_nazrul.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/lazzpharma_khulna.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T07:55:00+00:00",
+      "published_at": "2027-01-02T09:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.187,
+      "importance_score": 5.75,
+      "rank_score": 3.0274,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/asif-nazrul-urges-govt-rein-mob-violence-uphold-rule-law-1649361",
-          "title": "Asif Nazrul urges govt to rein in mob violence, uphold rule of law",
-          "snippet": "Asif Nazrul urges govt to rein in mob violence, uphold rule of law"
+          "url": "https://www.tbsnews.net/bangladesh/gunfire-khulna-lazz-pharma-outlet-over-extortion-demand-1649451",
+          "title": "Gunfire at Khulna Lazz Pharma outlet over extortion demand",
+          "snippet": "Gunfire at Khulna Lazz Pharma outlet over extortion demand"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/yd2xl37na8",
+          "title": "খুলনায় মোটরসাইকেলে এসে লাজ ফার্মায় গুলি",
+          "snippet": "খুলনায় মোটরসাইকেলে এসে লাজ ফার্মায় গুলি"
+        },
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/gunmen-fire-lazz-pharma-outlet-khulna-4375811",
+          "title": "Gunmen fire at Lazz Pharma outlet in Khulna",
+          "snippet": "Gunmen fire at Lazz Pharma outlet in Khulna"
+        },
+        {
+          "name": "Dhaka Post",
+          "url": "https://www.dhakapost.com/country/509902",
+          "title": "খুলনায় লাজফার্মায় দুর্বৃত্তদের গুলিবর্ষণ",
+          "snippet": "খুলনায় লাজফার্মায় দুর্বৃত্তদের গুলিবর্ষণ"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মোব ভায়োলেন্স রোধে কঠোর পদক্ষেপ নেওয়ার আহ্বান আসিফ নজরুলের",
-        "title_en": "Asif Nazrul urges government to rein in mob violence",
-        "summary_bn": "সাবেক আইন উপদেষ্টা আসিফ নজরুল জুলাই অভ্যুত্থানের নামে মব ভায়োলেন্স বা দলবদ্ধ সহিংসতা রোধে সরকারের প্রতি কঠোর পদক্ষেপ নেওয়ার আহ্বান জানিয়েছেন।",
-        "summary_en": "Former law adviser Asif Nazrul has called on the government to take firm action against mob violence.",
+        "title_bn": "খুলনায় লাজ ফার্মার একটি শাখায় দুর্বৃত্তের গুলি",
+        "title_en": "Gunfire reported at Lazz Pharma outlet in Khulna",
+        "summary_bn": "খুলনা নগরের ময়লাপোতা এলাকায় লাজ ফার্মার একটি শাখায় গুলি চালিয়েছে অজ্ঞাতপরিচয় দুর্বৃত্তরা।",
+        "summary_en": "Unidentified gunmen fired shots at a Lazz Pharma outlet in Khulna's Moylapota area.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law"
+          "governance_law",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T07:55:00+00:00",
-        "lead_bn": "সাবেক আইন উপদেষ্টা আসিফ নজরুল জুলাই অভ্যুত্থানের নামে মব ভায়োলেন্স বা দলবদ্ধ সহিংসতা রোধে সরকারের প্রতি কঠোর পদক্ষেপ নেওয়ার আহ্বান জানিয়েছেন।",
-        "lead_en": "Former law adviser Asif Nazrul has called on the government to take firm action against mob violence.",
+        "published_at": "2027-01-02T09:30:00+00:00",
+        "lead_bn": "খুলনা নগরের ময়লাপোতা এলাকায় লাজ ফার্মার একটি শাখায় গুলি চালিয়েছে অজ্ঞাতপরিচয় দুর্বৃত্তরা।",
+        "lead_en": "Unidentified gunmen fired shots at a Lazz Pharma outlet in Khulna's Moylapota area.",
         "bullets_bn": [
-          "আইন ও আদালত থাকার কারণে কারো হাতে আইন তুলে নেওয়ার কোনো যুক্তি নেই বলে ফেসবুকে জানান আসিফ নজরুল।",
-          "অভ্যুত্থান অংশগ্রহণকারীদের রাজনৈতিক বিভাজন ও তীব্র ক্ষোভের কারণে অন্তর্বর্তী সরকারের আমলে মব ভায়োলেন্স নিয়ন্ত্রণে আনা যায়নি বলে জানান তিনি।",
-          "জুলাইয়ের অর্জন রক্ষা করতে হলে মব রুল কোনোভাবেই গ্রহণযোগ্য নয় বলে মন্তব্য করেন তিনি।"
+          "গুলিবর্ষণে ফার্মেসিটির সামনের কাচ ভেঙে গেলেও কোনো হতাহতের ঘটনা ঘটেনি।",
+          "ঘটনার পর সোনাডাঙ্গা মডেল থানার পুলিশ ঘটনাস্থলে গিয়ে আলামত সংগ্রহ ও সিসিটিভি ফুটেজ পরীক্ষা শুরু করেছে।",
+          "চাঁদাবাজির দাবিতে স্থানীয় কোনো অপরাধী চক্র এই হামলা চালিয়ে থাকতে পারে বলে প্রাথমিক ধারণা পুলিশের।"
         ],
         "bullets_en": [
-          "Asif Nazrul stated on Facebook that there is no justification for taking the law into one's own hands.",
-          "He said mob violence could not be controlled during the interim government due to intense anger and political divisions.",
-          "He warned that the continuation of mob rule two and a half years after the mass uprising is unacceptable."
+          "The glass entrance door of the pharmacy was shattered by bullets, but no casualties were reported.",
+          "Police from Sonadanga Model Police Station rushed to the scene to collect evidence and examine CCTV footage.",
+          "Police initially suspect a local criminal group carried out the attack over an extortion demand."
         ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "আসিফ নজরুল জানান, জুলাই অভ্যুত্থানে বাম, ডান, কেন্দ্র, উদারপন্থী ও চরমপন্থীরা অংশ নিলেও কেউ অন্যের আধিপত্য মেনে নিতে রাজি ছিল না। অনেকেই নিজেদের উপস্থিতি ও প্রভাব অ্যাগ্রেসিভলি জাহির করার রাজনীতি করেছেন। তবে ১০ মাস আগে জনগণ দেশ পরিচালনার জন্য পরিষ্কার রায় দেওয়ায় পরিস্থিতির পরিবর্তন হয়েছে বলে জানান তিনি।",
-        "details_en": "Asif Nazrul said the uprising brought together people from the left, right and centre, as well as liberals and extremists, with none willing to accept another's dominance. Some pursued politics centred on aggressively asserting their presence. He said the situation had since changed after people delivered a clear mandate on who should govern 10 months ago.",
-        "hook_bn": "আইন নিজের হাতে নেওয়ার কোনো যুক্তি নেই",
-        "kicker_bn": "সতর্কতা",
+        "impact_bn": "এই ঘটনায় কাছাকাছি থাকা ব্যবসায়ী ও পথচারীদের মধ্যে আতঙ্ক ছড়িয়ে পড়ে।",
+        "impact_en": "The attack triggered panic among nearby traders and pedestrians.",
+        "details_bn": "ঘটনাটি ঘটেছে খুলনা নগরের ময়লাপোতা এলাকায় লাজ ফার্মার শাখায়। দুপুর ১টার দিকে এই হামলার ঘটনা ঘটে। খবর পেয়ে সোনাডাঙ্গা মডেল থানার পুলিশ ঘটনাস্থলে পৌঁছে তদন্ত শুরু করে এবং জড়িত ব্যক্তিদের শনাক্ত ও গ্রেপ্তারের চেষ্টা চালাচ্ছে।",
+        "details_en": "The incident took place around 1pm at the Moylapota branch of Lazz Pharma in Khulna. Upon receiving information, police from Sonadanga Model Police Station rushed to the spot, launched an investigation, and are working to identify and arrest those involved.",
+        "hook_bn": "ময়লাপোতায় লাজ ফার্মায় গুলিবর্ষণ",
+        "kicker_bn": "ব্রেকিং",
         "beats_bn": [
-          "আইন নিজের হাতে",
-          "নেওয়ার সুযোগ নেই",
-          "আসিফ নজরুল"
+          "গুলিবর্ষণ",
+          "ময়লাপোতা লাজ ফার্মা",
+          "কোনো হতাহত নেই"
         ],
         "share_value": false,
-        "question_bn": "দলবদ্ধ সহিংসতা রোধে সরকারের কী ধরনের পদক্ষেপ নেওয়া উচিত বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T10:03:08.929982+00:00"
-      }
-    },
-    {
-      "story_id": "0e84a540-c14a-57ed-a24f-d32aa8bc37e0",
-      "primary_category": "climate_environment",
-      "interest_categories": [
-        "climate_environment",
-        "economy_business"
-      ],
-      "region": "international",
-      "tags": [
-        "#Sundarbans",
-        "#BangladeshTourism",
-        "#WildlifeProtection",
-        "#EcotourismPolicy"
-      ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/merged/merged_db33d51d59cab53629b7de562d4164a3.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-02T10:01:11.753891+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.499,
-      "sources": [
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/trade/govt-plans-to-ban-tourism-at-three-sundarbans-spots",
-          "title": "Govt plans to ban tourism at three Sundarbans spots",
-          "snippet": "Govt plans to ban tourism at three Sundarbans spots"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বন্যপ্রাণী রক্ষায় সুন্দরবনের তিনটি স্থানে পর্যটন নিষিদ্ধের পরিকল্পনা সরকারের",
-        "title_en": "Government plans to ban tourism at three Sundarbans spots to protect wildlife",
-        "summary_bn": "সুন্দরবনের বন্যপ্রাণী ও জীববৈচিত্র্য রক্ষায় কটকা, কচিখালী ও নীলকমল এলাকায় পর্যটক প্রবেশ সম্পূর্ণ নিষিদ্ধ করার পরিকল্পনা করেছে সরকার।",
-        "summary_en": "The government plans to ban tourist access to Katka, Kochikhali, and Nilkamal in the Sundarbans to protect the forest's wildlife and biodiversity.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "climate_environment",
-          "economy_business"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T10:01:11.753891+00:00",
-        "lead_bn": "সুন্দরবনের বন্যপ্রাণী ও জীববৈচিত্র্য রক্ষায় কটকা, কচিখালী ও নীলকমল এলাকায় পর্যটক প্রবেশ সম্পূর্ণ নিষিদ্ধ করার পরিকল্পনা করেছে সরকার।",
-        "lead_en": "The government plans to ban tourist access to Katka, Kochikhali, and Nilkamal in the Sundarbans to protect the forest's wildlife and biodiversity.",
-        "bullets_bn": [
-          "খসড়া নীতিমালায় অভয়ারণ্যের তিনটি স্থানে সম্পূর্ণ নিষেধাজ্ঞা এবং বাইরের ৯টি পর্যটন কেন্দ্রে পর্যটক ও নৌযান চলাচলে কড়াকড়ির প্রস্তাব করা হয়েছে।",
-          "ট্যুর অপারেটরস অ্যাসোসিয়েশন অব সুন্দরবন প্রস্তাবিত বিধিনিষেধ নিয়ে উদ্বেগ প্রকাশ করে সিদ্ধান্তটি পুনর্বিবেচনার আহ্বান জানিয়েছে।",
-          "প্রস্তাবিত নীতিমালায় পর্যটকদের অবস্থান সর্বোচ্চ চার ঘণ্টা নির্ধারণসহ লাল মাংস এবং অনুমতি ছাড়া ড্রোন উড়ানো নিষিদ্ধ করার কথা বলা হয়েছে।"
-        ],
-        "bullets_en": [
-          "The draft policy proposes a complete tourism ban in three wildlife sanctuary spots and restrictions at nine other centres.",
-          "The Tour Operators Association of Sundarbans expressed concern over the proposed restrictions and requested a reconsideration of the decision.",
-          "The proposed rules would also limit tourist stays to four hours per centre and ban unauthorized drones and red meat."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "সুন্দরবন সুরক্ষা প্রকল্পের অধীনে ২০১৪ সালের ভ্রমণ নীতিমালা সংশোধন করে 'সুন্দরবন পরিবেশবান্ধব পর্যটন নীতিমালা-২০২৭'-এর খসড়া তৈরি করা হয়েছে। প্রাথমিক খসড়ায় অভয়ারণ্য এলাকায় প্রবেশ সীমিত করার প্রস্তাব থাকলেও ২৭ ডিসেম্বর সংশোধনের পর তা সম্পূর্ণ নিষিদ্ধের প্রস্তাবে রূপ নেয়। এছাড়া বনের চারপাশের ৫ কিলোমিটার প্রভাবক এলাকায় থাকা ইকো-রিসোর্ট ও কটেজ কঠোর বিধিনিষেধের আওতায় আসবে।",
-        "details_en": "The proposals are part of the draft Sundarbans Ecotourism Policy-2027, updating the 2014 travel policy under the Sundarbans Protection Project. An initial draft suggested restricting access to sanctuary areas, but revisions on December 27 changed it to a complete ban. The policy also introduces strict regulations for eco-resorts within the five-kilometre impact zone surrounding the forest.",
-        "hook_bn": "সুন্দরবনের তিনটি স্থানে পর্যটন নিষিদ্ধের পরিকল্পনা",
-        "kicker_bn": "নতুন প্রস্তাব",
-        "beats_bn": [
-          "পর্যটন নিষিদ্ধ",
-          "সুন্দরবনের ৩ স্থান",
-          "নতুন পরিকল্পনা"
-        ],
-        "share_value": true,
-        "question_bn": "সুন্দরবনের অভয়ারণ্যে পর্যটন নিষিদ্ধ করার এই প্রস্তাবকে আপনি কীভাবে দেখছেন?"
+        "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
+      "outlet_count": 4,
       "trending": false,
-      "social_appeal": 5.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T10:03:08.929982+00:00"
+        "checked_at": "2027-01-02T11:02:06.473013+00:00"
       }
     },
     {
-      "story_id": "5372df9b-4b33-5d13-8359-a88e356960dd",
-      "primary_category": "world_diplomacy",
+      "story_id": "2cdac176-4229-5c29-84a3-fcf2462592c4",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
+        "sports_fitness",
+        "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#Germany",
-        "#Iran",
-        "#Israel"
+        "#AlexanderZverev",
+        "#JannikSinner",
+        "#CarlosAlcaraz",
+        "#ATPTour"
       ],
-      "image_url": "https://static.dw.com/image/79971632_6.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2027-01/photo-collage.png-21.png",
       "image_caption": null,
-      "published_at": "2027-01-02T09:20:00+00:00",
+      "published_at": "2027-01-02T06:09:47+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.4019,
+      "rank_score": 1.8878,
       "sources": [
         {
-          "name": "Deutsche Welle World",
-          "url": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf",
-          "title": "Germany news: Industry expects surge in electric vehicle sales",
-          "snippet": "Germany news: Industry expects surge in electric vehicle sales"
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/more-sports/news/new-atp-era-the-chasing-pack-falling-behind-4375666",
+          "title": "A new ATP era, but is the chasing pack falling behind?",
+          "snippet": "A new ATP era, but is the chasing pack falling behind?"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলার পর জার্মানি নিরাপত্তা ক্যাবিনেটের সভা ডেকেছে।",
-        "title_en": "Germany called a security cabinet meeting after US and Israel strikes on Iran.",
-        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েল ইরানে বড় ধরনের যৌথ হামলা চালানোর পর জার্মানি তার নিরাপত্তা ক্যাবিনেটের একটি কনফারেন্স কল সভা ডেকেছে।",
-        "summary_en": "Germany called a conference call meeting of its security cabinet after the US and Israel launched major joint strikes on Iran.",
+        "title_bn": "আলেকজান্ডার জাভেরেভ ২০২৭ সাল শুরু করবেন পুরুষদের বিশ্ব র‍্যাঙ্কিংয়ের এক নম্বর হিসেবে।",
+        "title_en": "Alexander Zverev will begin 2027 as the men's world number one.",
+        "summary_bn": "আলেকজান্ডার জাভেরেভ পুরুষদের বিশ্ব র‍্যাঙ্কিংয়ের এক নম্বর হিসেবে বছর শুরু করবেন, তবে তাঁর উত্থান ট্যুরের শক্তি নিয়ে বিতর্ক তুলেছে।",
+        "summary_en": "Alexander Zverev will begin as the men's world number one, but his rise has sparked debate about the tour's strength.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business"
+          "sports_fitness",
+          "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T09:20:00+00:00",
-        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েল ইরানে বড় ধরনের যৌথ হামলা চালানোর পর জার্মানি তার নিরাপত্তা ক্যাবিনেটের একটি কনফারেন্স কল সভা ডেকেছে।",
-        "lead_en": "Germany called a conference call meeting of its security cabinet after the US and Israel launched major joint strikes on Iran.",
+        "published_at": "2027-01-02T06:09:47+00:00",
+        "lead_bn": "আলেকজান্ডার জাভেরেভ পুরুষদের বিশ্ব র‍্যাঙ্কিংয়ের এক নম্বর হিসেবে বছর শুরু করবেন, তবে তাঁর উত্থান ট্যুরের শক্তি নিয়ে বিতর্ক তুলেছে।",
+        "lead_en": "Alexander Zverev will begin as the men's world number one, but his rise has sparked debate about the tour's strength.",
         "bullets_bn": [
-          "মন্ত্রিরা পরিস্থিতি মূল্যায়ন করবেন এবং অঞ্চলে জার্মান নাগরিক, কূটনীতিক ও সামরিক কর্মীদের সুরক্ষার বিষয়ে আলোচনা করবেন।",
-          "ইসরায়েলের প্রতি সমর্থনও এই সভার এজেন্ডায় ছিল বলে একজন সরকারি মুখপাত্র জানিয়েছেন।",
-          "চ্যান্সেলর ফ্রিডরিখ মেৎসকে লড়াই আবার শুরু হওয়ার বিষয়ে রাতে অবহিত করা হয়েছিল।"
+          "জার্মান এই খেলোয়াড় দুটি গ্র্যান্ড স্লাম জিতেছেন এবং ৮৯টি ম্যাচের মধ্যে ৭০টিতে জয় পেয়েছেন।",
+          "ইতালির ইয়ানিক সিনারের জয়ের হার ছিল ৯৪ শতাংশ এবং স্পেনের কার্লোস আলকারাজের জয়ের হার ছিল ৯১ শতাংশ।",
+          "জাভেরেভ দুই প্রধান প্রতিদ্বন্দ্বীর বিরুদ্ধে সাতটি ম্যাচের সবকটিতেই হেরেছেন।"
         ],
         "bullets_en": [
-          "Ministers would assess the situation and discuss how to protect German nationals, diplomats, and military personnel in the region.",
-          "Support for Israel was also on the agenda, a government spokesperson said.",
-          "Chancellor Friedrich Merz was informed overnight that fighting had resumed, according to the spokesperson."
+          "The German player won two Grand Slam titles and finished with 70 victories from 89 matches.",
+          "Italians Jannik Sinner recorded a 94 per cent win rate while Spaniard Carlos Alcaraz recorded 91 per cent.",
+          "Zverev lost all seven of his meetings against his two biggest rivals."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "ইরানে হামলা, জার্মানি নিরাপত্তা ক্যাবিনেটের সভা ডেকেছে",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": null,
+        "hook_bn": "এক নম্বর জাভেরেভ ও শীর্ষ টেনিস তারকারা",
+        "kicker_bn": null,
+        "beats_bn": [
+          "বিশ্ব এক নম্বর",
+          "আলেকজান্ডার জাভেরেভ",
+          "২০২৭ মৌসুম"
+        ],
         "share_value": false,
         "question_bn": null
       },
@@ -444,7 +250,7 @@
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T10:03:08.929982+00:00"
+        "checked_at": "2027-01-02T11:02:06.473013+00:00"
       }
     }
   ]
