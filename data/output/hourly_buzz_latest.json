@@ -1,239 +1,410 @@
 {
-  "updated_at": "2027-01-02T13:00:50.383149",
-  "total_stories": 5,
+  "updated_at": "2027-01-02T14:00:52.272835",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "4bd6b648-8fc8-515d-8955-0e1efc095325",
-      "primary_category": "governance_law",
+      "story_id": "d4e3be2c-583b-56cb-bb5e-816d044096e0",
+      "primary_category": "pop_culture",
       "interest_categories": [
-        "governance_law",
-        "society_education",
-        "economy_business"
+        "pop_culture"
       ],
       "region": "national",
       "tags": [
-        "#Gopalganj",
-        "#BangladeshPolice",
-        "#JointForces",
-        "#AliHossainFakir"
+        "#NotunKuri",
+        "#BTV",
+        "#BangladeshTelevision"
       ],
-      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/188064/u814jw7ywzlhc3yyvdxld6fdkrekdbepcjqbafnq-1600x1012.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/2027-01/Screenshot%202027-01-02%20at%203.24.17%20PM.png",
       "image_caption": null,
-      "published_at": "2027-01-02T13:01:13.179020+00:00",
+      "published_at": "2027-01-02T09:25:06+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.599,
+      "importance_score": 5.25,
+      "rank_score": 2.1119,
       "sources": [
         {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/authorities-yet-to-identify-who-fired-shots-that-killed-9-in-gopalganj-igp",
-          "title": "Authorities yet to identify who fired shots that killed 9 in Gopalganj: IGP",
-          "snippet": "Authorities yet to identify who fired shots that killed 9 in Gopalganj: IGP"
+          "name": "The Daily Star Entertainment",
+          "url": "https://www.thedailystar.net/culture/tv-film/news/notun-kuri-2026-regional-auditions-begin-today-4375786",
+          "title": "‘Notun Kuri 2026’ regional auditions begin today",
+          "snippet": "‘Notun Kuri 2026’ regional auditions begin today"
+        },
+        {
+          "name": "The Business Standard Splash",
+          "url": "https://www.tbsnews.net/splash/btv-begins-regional-auditions-notun-kuri-2026-1649656",
+          "title": "BTV begins regional auditions for Notun Kuri 2026",
+          "snippet": "BTV begins regional auditions for Notun Kuri 2026"
         }
       ],
       "daily_buzz": {
-        "title_bn": "গোপালগঞ্জে গোলাগুলির জন্য দায়ীদের চিহ্নিত করা যায়নি, জানিয়েছেন আইজিপি",
-        "title_en": "Authorities yet to identify who fired fatal shots in Gopalganj, says IGP",
-        "summary_bn": "গোপালগঞ্জে সংঘাতের ঘটনায় গুলিতে নয়জন নিহত ও ২৫ জন আহতের জন্য কারা দায়ী, তা কর্তৃপক্ষ চিহ্নিত করতে পারেনি বলে জানিয়েছেন আইজিপি আলী হোসেন ফকির।",
-        "summary_en": "Inspector General of Police Ali Hossain Fakir said authorities have not determined who fired the shots that killed nine people and injured 25 in Gopalganj.",
+        "title_bn": "বাংলাদেশ টেলিভিশনের নতুন কুঁড়ির আঞ্চলিক প্রাক-বাছাই শুরু",
+        "title_en": "Regional auditions for Notun Kuri begin",
+        "summary_bn": "বাংলাদেশ টেলিভিশনের শিশু-কিশোর প্রতিভা অন্বেষণ প্রতিযোগিতা নতুন কুঁড়ি ২০২৬-এর আঞ্চলিক প্রাক-বাছাই শুরু হয়েছে।",
+        "summary_en": "Regional auditions for Bangladesh Television’s talent-hunt programme Notun Kuri 2026 began today.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
-          "society_education",
-          "economy_business"
+          "pop_culture"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T13:01:13.179020+00:00",
-        "lead_bn": "গোপালগঞ্জে সংঘাতের ঘটনায় গুলিতে নয়জন নিহত ও ২৫ জন আহতের জন্য কারা দায়ী, তা কর্তৃপক্ষ চিহ্নিত করতে পারেনি বলে জানিয়েছেন আইজিপি আলী হোসেন ফকির।",
-        "lead_en": "Inspector General of Police Ali Hossain Fakir said authorities have not determined who fired the shots that killed nine people and injured 25 in Gopalganj.",
+        "published_at": "2027-01-02T09:25:06+00:00",
+        "lead_bn": "বাংলাদেশ টেলিভিশনের শিশু-কিশোর প্রতিভা অন্বেষণ প্রতিযোগিতা নতুন কুঁড়ি ২০২৬-এর আঞ্চলিক প্রাক-বাছাই শুরু হয়েছে।",
+        "lead_en": "Regional auditions for Bangladesh Television’s talent-hunt programme Notun Kuri 2026 began today.",
         "bullets_bn": [
-          "নিহতদের মরদেহের ময়নাতদন্ত করতে না দেওয়ায় তদন্ত ব্যাহত হচ্ছে বলে জানান আইজিপি।",
-          "যৌথ বাহিনী নির্বিচারে গুলি চালিয়েছে—সোশ্যাল মিডিয়ার এমন দাবি কৃত্রিম বুদ্ধিমত্তা দিয়ে তৈরি ও ভুয়া বলে জানান তিনি।",
-          "সশস্ত্র অপরাধীদের বিরুদ্ধে যৌথ বাহিনীর অভিযানের সময় মসজিদের মাইক ব্যবহার করে হামলা চালানো হয় বলে জানান আইজিপি।"
+          "রামপুরায় বাংলাদেশ টেলিভিশন কেন্দ্রে ঢাকা-১ ও ঢাকা-২ অঞ্চলের প্রতিযোগিতায় উদ্বোধন করেন মহাপরিচালক কাজী জেসিন।",
+          "ঢাকা-১, ঢাকা-২, ঢাকা-৪ এবং ময়মনসিংহ অঞ্চলের বাছাই চলবে আগামী ৭ জানুয়ারি পর্যন্ত।",
+          "প্রতিযোগিতায় দুটি বয়স গ্রুপে ১৮টি বিভাগ রয়েছে এবং আঞ্চলিক পর্যায়ে যারা ইয়েস কার্ড পাবেন তারা বিভাগীয় রাউন্ডে যাবেন।"
         ],
         "bullets_en": [
-          "The IGP stated that investigations are being hampered because the bodies of the deceased were not allowed to undergo autopsies.",
-          "Ali Hossain Fakir said social media videos showing joint forces firing indiscriminately were false and digitally manipulated using artificial intelligence.",
-          "The joint forces had launched a special operation against armed criminals who then used mosque loudspeakers to mobilize attacks."
+          "Director General Kazi Jesin inaugurated the event featuring contestants from the Dhaka-1 and Dhaka-2 regions at the BTV centre.",
+          "Auditions for Dhaka-1, Dhaka-2, Dhaka-4 and Mymensingh will continue until January 7.",
+          "The competition features 18 categories across two age groups, and contestants receiving a Yes Card qualify for the divisional round."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সামাজিক যোগাযোগমাধ্যমে ভিডিও ছড়িয়ে পড়া সশস্ত্র অপরাধীদের গ্রেপ্তারে যৌথ বাহিনী বিশেষ অভিযান শুরু করে। অভিযানকালে অপরাধীরা মসজিদের মাইক ব্যবহার করে লোকজনকে সংগঠিত করে যৌথ বাহিনীকে ঘিরে ফেলে এবং গুলি ও বোমা হামলা জানায়। টুঙ্গিপাড়ায় নিষিদ্ধ ঘোষিত আওয়ামী লীগের কর্মীদের সাথে যৌথ বাহিনীর এই সংঘর্ষ ঘটে। আইজিপি জানান, ময়নাতদন্ত পরীক্ষা ছাড়া কার দায় ছিল তা বলা উপযুক্ত হবে না।",
-        "details_en": "Joint forces launched a special operation in Gopalganj to identify and arrest armed criminals whose videos went viral on social media. During the operation, criminals used mosque loudspeakers to mobilize people and surround the joint forces before launching gun and bomb attacks. Clashes occurred between joint forces and activists of the activity-banned Awami League in Tungipara, Gopalganj, leaving nine people dead and 25 others injured. The IGP added that post-mortem examinations are necessary to determine responsibility.",
-        "hook_bn": "গোপালগঞ্জে সংঘর্ষে ৯ জন নিহত",
-        "kicker_bn": null,
+        "details_bn": "মোস্তফা মনোয়ারের প্রযোজনায় ১৯৭৬ সালে বিটিভিতে প্রথম প্রচারিত হয় নতুন কুঁড়ি। দীর্ঘদিন বিরতির পর ২০২৫ সালে প্রতিযোগিতাটি পুনরায় শুরু হয়।",
+        "details_en": "Originally produced by Mustafa Monwar, Notun Kuri first aired on BTV in 1976 and returned in 2025 after a prolonged hiatus.",
+        "hook_bn": "নতুন কুঁড়ি ২০২৬-এর আঞ্চলিক প্রাক-বাছাই শুরু",
+        "kicker_bn": "নতুন কুঁড়ি",
         "beats_bn": [
-          "সংঘর্ষের ঘটনা",
-          "গোপালগঞ্জে",
-          "৯ জন নিহত"
+          "বাছাই শুরু",
+          "বিটিভি কেন্দ্র",
+          "নতুন কুঁড়ি"
         ],
         "share_value": false,
-        "question_bn": null
+        "question_bn": "আপনার কি মনে আছে আপনার ছোটবেলায় কোন সাংস্কৃতিক প্রতিযোগিতায় অংশ নেওয়ার কথা?"
       },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
+      "desk_importance": 5.0,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 8.0,
+      "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T13:10:09.689244+00:00"
+        "checked_at": "2027-01-02T14:02:30.741912+00:00"
       }
     },
     {
-      "story_id": "5776cca1-eac8-5099-aa4c-863d32a4f11c",
-      "primary_category": "tech_innovation",
+      "story_id": "a54ab835-f255-55fa-a274-9a652d0ea82f",
+      "primary_category": "world_diplomacy",
       "interest_categories": [
-        "tech_innovation",
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#UCBerkeley",
-        "#BrainMapping",
-        "#SelfDrivingTech"
-      ],
-      "image_url": "https://cdn.mos.cms.futurecdn.net/Cb7gNEpdyEocuVgc2A2aCd-1920-80.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-02T12:40:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.5262,
-      "sources": [
-        {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes",
-          "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes",
-          "snippet": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove t"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ইউসি বার্কলির বিজ্ঞানীরা ভার্চুয়াল ড্রাইভিং গেম ও এফএমআরআই ব্যবহার করে মস্তিষ্কের নেভিগেশন নেটওয়ার্ক মানচিত্রায়িত করেছেন",
-        "title_en": "UC Berkeley scientists mapped the brain's navigation network using virtual driving games and fMRI",
-        "summary_bn": "ইউসি বার্কলির গবেষকরা এফএমআরআই যন্ত্রে ভার্চুয়াল ড্রাইভিং গেম খেলা স্বেচ্ছাসেবকদের স্ক্যান করে মানুষের নেভিগেশনের প্রথম পূর্ণাঙ্গ মস্তিষ্কের মডেল তৈরি করার দাবি করেছেন।",
-        "summary_en": "UC Berkeley researchers claim to have created the first full-brain model of human navigation by scanning volunteers playing a virtual driving game in fMRI machines.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "tech_innovation",
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T12:40:00+00:00",
-        "lead_bn": "ইউসি বার্কলির গবেষকরা এফএমআরআই যন্ত্রে ভার্চুয়াল ড্রাইভিং গেম খেলা স্বেচ্ছাসেবকদের স্ক্যান করে মানুষের নেভিগেশনের প্রথম পূর্ণাঙ্গ মস্তিষ্কের মডেল তৈরি করার দাবি করেছেন।",
-        "lead_en": "UC Berkeley researchers claim to have created the first full-brain model of human navigation by scanning volunteers playing a virtual driving game in fMRI machines.",
-        "bullets_bn": [
-          "গবেষণাটি হিপোক্যাম্পাসের পাশাপাশি পাঁচটি প্রিফ্রন্টাল, তিনটি প্যারাইটাল এবং তিনটি ভিজ্যুয়ালসহ ১১টি সক্রিয় কর্টিকাল অঞ্চল চিহ্নিত করেছে।",
-          "প্রতি দুই সেকেন্ডে ৬০,০০০ ভক্সেল রেকর্ড করে প্রতি ১০ মিনিটে প্রায় ৫০ গিগাবাইট ডেটা তৈরি হয়, যা জিপিইউ ব্যবহার করে প্রক্রিয়াজাত করা হয়।",
-          "গবেষকরা বলছেন, এই তথ্য স্বয়ংক্রিয় চালিত গাড়ির প্রযুক্তি উন্নত করতে এবং আলঝেইমারের মতো সংজ্ঞানাত্মক রোগ নির্ণয়ে সাহায্য করতে পারে।"
-        ],
-        "bullets_en": [
-          "The study identified 11 active cortical regions, including five prefrontal, three parietal, and three visual regions, alongside the hippocampus.",
-          "Recording 60,000 voxels every two seconds generated roughly 50 gigabytes of data every 10 minutes, which was processed using GPUs.",
-          "Researchers say the findings could help advance self-driving car technology and diagnose cognitive illnesses like Alzheimer's disease."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "বিজ্ঞানীরা বাণিজ্যিক রেসিং গেম ব্যবহারের বদলে রাস্তা, পেট্রোল পাম্প, পথচারী ও আবহাওয়া সমৃদ্ধ নিজস্ব দুই গুণ তিন কিলোমিটারের ভার্চুয়াল শহর তৈরি করেন। ইউসি বার্কলি নিউজ ব্লগের তথ্য মতে, এই গেম গবেষক তিয়ানজিয়াও ঝাং ও তাঁর সহকর্মীদের পরীক্ষা পুনর্নির্মাণ এবং মস্তিষ্কের নেভিগেশনের ৩৮টি তত্ত্বের সাথে মেলাতে ৩৮ ধরনের তথ্য নিষ্কাশন করার সুযোগ দেয়। ২০১২ সালের আগের গবেষণায় বাণিজ্যিক গেম ব্যবহারে কিছু সীমাবদ্ধতা দেখা দিয়েছিল।",
-        "details_en": "Scientists built a custom two-by-three-kilometer virtual city with roads, gas stations, pedestrians, and weather, rather than using commercial racing games. According to the UC Berkeley News blog, this custom game allowed researcher Tianjiao Zhang and colleagues to reconstruct the experiment and extract 38 classes of information to fit 38 theories of brain navigation. Scientists noted that commercial games had caused limiting issues during earlier studies in 2012.",
-        "hook_bn": "ভার্চুয়াল ড্রাইভিংয়ে মস্তিষ্কের নেভিগেশন মানচিত্র তৈরি",
-        "kicker_bn": null,
-        "beats_bn": [
-          "নেভিগেশন মানচিত্র",
-          "ভার্চুয়াল ড্রাইভিং",
-          "ইউসি বার্কলি"
-        ],
-        "share_value": false,
-        "question_bn": "মস্তিষ্কের প্রযুক্তিভিত্তিক এই উদ্ভাবন নিয়ে আপনার মতামত কী?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T13:10:09.689244+00:00"
-      }
-    },
-    {
-      "story_id": "336cb2d2-142c-523f-ae9c-5f484565ae6e",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
         "world_diplomacy",
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#AwamiLeague",
-        "#HafizUddinAhmad",
-        "#BangladeshDefenceJournal"
+        "#BimanBangladeshAirlines",
+        "#FlightCancellation",
+        "#MiddleEast"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/speaker_cht.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/biman_737.png",
       "image_caption": null,
-      "published_at": "2027-01-02T12:50:00+00:00",
+      "published_at": "2027-01-02T13:35:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4725,
+      "importance_score": 6.5,
+      "rank_score": 4.1178,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/awami-league-india-india-and-india-speaker-1649611",
-          "title": "Awami League is of the India, by the India and for the India: Speaker",
-          "snippet": "Awami League is of the India, by the India and for the India: Speaker"
+          "url": "https://www.tbsnews.net/economy/aviation/biman-turns-back-dammam-flight-near-uae-airspace-cancels-dhaka-kuwait-service",
+          "title": "Biman turns back Dammam flight near UAE airspace, cancels Dhaka-Kuwait service",
+          "snippet": "Biman turns back Dammam flight near UAE airspace, cancels Dhaka-Kuwait service"
+        },
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/gcblrmi1su",
+          "title": "গন্তব্যে পৌঁছানোর আগেই ঢাকায় ফিরিয়ে আনা হচ্ছে বিমানের দাম্মামগামী ফ্লাইট, কুয়েতের ফ্লাইট বাতিল",
+          "snippet": "গন্তব্যে পৌঁছানোর আগেই ঢাকায় ফিরিয়ে আনা হচ্ছে বিমানের দাম্মামগামী ফ্লাইট, কুয়েতের ফ্লাইট বাতিল"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/biman-cancels-kuwait-flight-turns-back-dammam-flight",
+          "title": "Biman cancels Kuwait flight, turns back Dammam flight",
+          "snippet": "Biman cancels Kuwait flight, turns back Dammam flight"
         }
       ],
       "daily_buzz": {
-        "title_bn": "আওয়ামী লীগ ভারতের জন্য এবং ভারতের মাধ্যমে পরিচালিত দল: স্পিকার",
-        "title_en": "Awami League is of and for India: Speaker",
-        "summary_bn": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমেদ বলেছেন, আওয়ামী লীগ মূলত ভারতের দ্বারাই পরিচালিত একটি দল।",
-        "summary_en": "Jatiya Sangsad Speaker Major (retd) Hafiz Uddin Ahmad stated that the Awami League is of, by, and for India.",
+        "title_bn": "মধ্যপ্রাচ্যের নিরাপত্তা পরিস্থিতিতে বিমানের দাম্মাম ফ্লাইট ফেরত ও কুয়েত ফ্লাইট বাতিল",
+        "title_en": "Biman turns back Dammam flight and cancels Kuwait service amid security concerns",
+        "summary_bn": "মধ্যপ্রাচ্যের নিরাপত্তা পরিস্থিতির কারণে বিমান বাংলাদেশ এয়ারলাইন্স তাদের ঢাকা থেকে দাম্মামগামী ফ্লাইট মাঝপথ থেকে ঢাকায় ফিরিয়ে এনেছে এবং কুয়েতের ফ্লাইট বাতিল করেছে।",
+        "summary_en": "Biman Bangladesh Airlines has turned back its Dhaka-Dammam flight and cancelled its scheduled Dhaka-Kuwait flight amid security concerns in the Middle East.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "governance_law",
           "world_diplomacy",
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T12:50:00+00:00",
-        "lead_bn": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমেদ বলেছেন, আওয়ামী লীগ মূলত ভারতের দ্বারাই পরিচালিত একটি দল।",
-        "lead_en": "Jatiya Sangsad Speaker Major (retd) Hafiz Uddin Ahmad stated that the Awami League is of, by, and for India.",
+        "published_at": "2027-01-02T13:35:00+00:00",
+        "lead_bn": "মধ্যপ্রাচ্যের নিরাপত্তা পরিস্থিতির কারণে বিমান বাংলাদেশ এয়ারলাইন্স তাদের ঢাকা থেকে দাম্মামগামী ফ্লাইট মাঝপথ থেকে ঢাকায় ফিরিয়ে এনেছে এবং কুয়েতের ফ্লাইট বাতিল করেছে।",
+        "lead_en": "Biman Bangladesh Airlines has turned back its Dhaka-Dammam flight and cancelled its scheduled Dhaka-Kuwait flight amid security concerns in the Middle East.",
         "bullets_bn": [
-          "গত ১৫-১৬ বছরে ভারতীয় প্রভাব বিস্তারের ফলে মানুষের একটি অংশের মধ্যে ভারতের প্রতি আনুগত্য তৈরি হয়েছে।",
-          "চট্টগ্রাম হিল ট্র্যাক্টস, বর্ডার ম্যানেজমেন্ট অ্যান্ড ন্যাশনাল সিকিউরিটি শীর্ষক সেমিনারে এই মন্তব্য করা হয়।",
-          "জাতীয় নিরাপত্তা রক্ষায় রাজনৈতিক মতপার্থক্য ভুলে ঐক্য গড়ে তোলার ওপর জোর দেওয়া হয়েছে।"
+          "দাম্মামগামী ফ্লাইটটি সংযুক্ত আরব আমিরাতের আকাশসীমার কাছ থেকে ঢাকায় ফিরিয়ে আনা হয়।",
+          "যাত্রী ও ফ্লাইটের নিরাপত্তার কথা মাথায় রেখে এই জরুরি সিদ্ধান্ত নেওয়া হয়েছে বলে বিমান জানিয়েছে।",
+          "যাত্রীদের সংশোধিত সময়সূচি, বুকিং পরিবর্তন ও রিফান্ডের জন্য কল সেন্টার বা বিক্রয় অফিসে যোগাযোগ করতে বলা হয়েছে।"
         ],
         "bullets_en": [
-          "Expansion of Indian influence over 15-16 years fostered allegiance toward India among a segment of the population.",
-          "The remarks were made at a seminar titled Chittagong Hill Tracts, Border Management and National Security.",
-          "The speaker emphasized forging unity transcending political differences to protect independence and sovereignty."
+          "The Dammam-bound flight was turned back from an area near the United Arab Emirates' airspace.",
+          "The national flag carrier said the decision was taken with passenger and flight safety in mind in an emergency notice.",
+          "Passengers have been advised to contact the call centre or nearest sales office for revised schedules, rebooking and refunds."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বাংলাদেশ ডিফেন্স জার্নালের আয়োজনে এবং পত্রিকার সম্পাদক আবু রুশদের সভাপতিত্বে সেমিনারটি অনুষ্ঠিত হয়। এতে সাবেক সামরিক কর্মকর্তা, নিরাপত্তা বিশ্লেষক ও রাজনৈতিক বিশেষজ্ঞরা অংশ নেন।",
-        "details_en": "The seminar was organized by the Bangladesh Defence Journal and chaired by its editor-in-chief Abu Rushd, with former military officers and security analysts in attendance.",
-        "hook_bn": "আওয়ামী লীগ ভারতের দল: স্পিকার",
+        "details_bn": "বিমান জানিয়েছে তারা মধ্যপ্রাচ্যের পরিস্থিতি নিবিড়ভাবে পর্যবেক্ষণ করছে এবং ফ্লাইট পরিচালনার বিষয়ে পরবর্তী সিদ্ধান্ত নেওয়ার আগে পরিস্থিতি পর্যালোচনা করবে। যাত্রীদের যেকোনো সিদ্ধান্তের বিষয়ে জানানো হবে এবং সাময়িক অসুবিধার জন্য বিমান দুঃখ প্রকাশ করেছে। যাত্রীরা ১৩৬৩৬ বা +৮৮০৯৬১০৯১৩৬৩৬ নম্বরে যোগাযোগ করতে পারবেন।",
+        "details_en": "Biman said it was closely monitoring developments in the Middle East and would review the situation before deciding on further flight operations. Passengers can reach the airline at 13636 or +8809610913636, and the airline apologized for the temporary inconvenience.",
+        "hook_bn": "বিমানের দাম্মাম ফ্লাইট ফেরত ও কুয়েত ফ্লাইট বাতিল",
         "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "ভারতের দল",
-          "আওয়ামী লীগ",
-          "স্পিকার"
+          "ফ্লাইট বাতিল",
+          "বিমান বাংলাদেশ",
+          "দাম্মাম ও কুয়েত"
+        ],
+        "share_value": true,
+        "question_bn": "মধ্যপ্রাচ্যের বর্তমান পরিস্থিতিতে বিমান যাত্রীদের জন্য আপনার কোনো পরামর্শ আছে কি?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T14:02:30.741912+00:00"
+      }
+    },
+    {
+      "story_id": "bb1cef88-b1e7-5ea4-9de5-2a13a443bd56",
+      "primary_category": "sports_fitness",
+      "interest_categories": [
+        "sports_fitness"
+      ],
+      "region": "national",
+      "tags": [
+        "#BCB",
+        "#BangladeshCricket",
+        "#CentralContract"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c3RhZGl1bSUyMGZvb3RiYWxsJTIwY3JpY2tldCUyMHNwb3J0cyUyMG1hdGNofGVufDF8MHx8fDE3OTg4OTg1MzF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2027-01-02T12:08:25+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.25,
+      "rank_score": 3.5027,
+      "sources": [
+        {
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/cricket/news/bcb-trims-central-contract-22-players-2027-4375861",
+          "title": "BCB trims central contract to 22 players for 2027",
+          "snippet": "BCB trims central contract to 22 players for 2027"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/sports/cricket/1196695",
+          "title": "কেন্দ্রীয় চুক্তিতে নেই মুশফিক, বাদ পড়লেন সৌম্য-সোহানসহ ৬জন",
+          "snippet": "কেন্দ্রীয় চুক্তিতে নেই মুশফিক, বাদ পড়লেন সৌম্য-সোহানসহ ৬জন"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বিসিবি ২০২৭ সালের জন্য ২২ সদস্যের কেন্দ্রীয় চুক্তি ঘোষণা করেছে",
+        "title_en": "BCB trims central contract to 22 players for 2027",
+        "summary_bn": "বাংলাদেশ ক্রিকেট বোর্ড ২০২৭ সালের জন্য জাতীয় পুরুষ দলের কেন্দ্রীয় চুক্তি তালিকা ২৮ জন থেকে কমিয়ে ২২ জনে নামিয়ে এনেছে।",
+        "summary_en": "The Bangladesh Cricket Board has trimmed its national men's central contract list from 28 cricketers last year to 22 for 2027.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T12:08:25+00:00",
+        "lead_bn": "বাংলাদেশ ক্রিকেট বোর্ড ২০২৭ সালের জন্য জাতীয় পুরুষ দলের কেন্দ্রীয় চুক্তি তালিকা ২৮ জন থেকে কমিয়ে ২২ জনে নামিয়ে এনেছে।",
+        "lead_en": "The Bangladesh Cricket Board has trimmed its national men's central contract list from 28 cricketers last year to 22 for 2027.",
+        "bullets_bn": [
+          "লিটন দাস, নাজমুল হোসেন শান্ত, মেহেদী হাসান মিরাজ ও তাসকিন আহমেদ এ গ্রেড থেকে বি গ্রেডে নেমে গেছেন।",
+          "তৌহিদ হৃদয়, হাসান মাহমুদ ও নাহিদ রানাকে বি গ্রেড থেকে এ গ্রেডে উন্নীত করা হয়েছে।",
+          "মুশফিকুর রহিম ও সৌম্য সরকারসহ সাতজন খেলোয়াড় এবারের তালিকা থেকে বাদ পড়েছেন।"
+        ],
+        "bullets_en": [
+          "Litton Das, Najmul Hossain Shanto, Mehidy Hasan Miraz and Taskin Ahmed dropped from Category A to B.",
+          "Tawhid Hridoy, Hasan Mahmud and Nahid Rana have earned promotions from Category B to A.",
+          "Seven players from last year's contract have been left out, including veteran wicketkeeper-batter Mushfiqur Rahim."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "নতুন এই চুক্তি ১ জানুয়ারি থেকে ৩১ ডিসেম্বর সময়কাল কভার করবে। এই বছরও সর্বোচ্চ পারিশ্রমিকের এ প্লাস ক্যাটাগরিতে কোনো খেলোয়াড় নেই। পেসার এবাদত হোসেন নতুন মুখ হিসেবে ডি ক্যাটাগরিতে যুক্ত হয়েছেন।",
+        "details_en": "The board announced the new contract covering the period from January 1 to December 31, with no player included in the highest-paying A+ category this year as well. Pacer Ebadot Hossain is the only new addition to this year's list, placed in Category D.",
+        "hook_bn": "চুক্তিতে নেই মুশফিক, কমলো খেলোয়াড় সংখ্যা",
+        "kicker_bn": "ক্রিকেট সংবাদ",
+        "beats_bn": [
+          "নেই মুশফিক",
+          "বাংলাদেশ ক্রিকেট বোর্ড",
+          "২২ খেলোয়াড়"
+        ],
+        "share_value": false,
+        "question_bn": "জাতীয় দলের কেন্দ্রীয় চুক্তিতে এই পরিবর্তনগুলোকে আপনি কীভাবে দেখছেন?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T14:02:30.741912+00:00"
+      }
+    },
+    {
+      "story_id": "83bd338e-708e-535e-91e2-d48629e8117f",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-02%2Fzh5erwau%2FWhatsApp-Image-2027-01-02-at-7.31.07-PM.jpeg?w=1200&auto=format%2Ccompress",
+      "image_caption": null,
+      "published_at": "2027-01-02T13:27:11+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.5,
+      "rank_score": 2.9262,
+      "sources": [
+        {
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/capital/ewg5bym4vn",
+          "title": "জামায়াতের সমাবেশ ঘিরে যানজট, ঘণ্টার পর ঘণ্টা ভোগান্তিতে মানুষ",
+          "snippet": "জামায়াতের সমাবেশ ঘিরে যানজট, ঘণ্টার পর ঘণ্টা ভোগান্তিতে মানুষ"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "জামায়াতের সমাবেশ ঘিরে যানজট, ভোগান্তিতে মানুষ",
+        "title_en": "Jamaat rally causes traffic congestion and public suffering",
+        "summary_bn": "রাজধানীর সোহরাওয়ার্দী উদ্যানে বাংলাদেশ জামায়াতে ইসলামীর জাতীয় সমাবেশ ঘিরে দুপুরের পর থেকে রাজধানীর বিভিন্ন এলাকায় যানজট ছড়িয়ে পড়ে।",
+        "summary_en": "Traffic congestion spread across various areas of the capital following the national rally of Bangladesh Jamaat-e-Islami at Suhrawardy Udyan.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T13:27:11+00:00",
+        "lead_bn": "রাজধানীর সোহরাওয়ার্দী উদ্যানে বাংলাদেশ জামায়াতে ইসলামীর জাতীয় সমাবেশ ঘিরে দুপুরের পর থেকে রাজধানীর বিভিন্ন এলাকায় যানজট ছড়িয়ে পড়ে।",
+        "lead_en": "Traffic congestion spread across various areas of the capital following the national rally of Bangladesh Jamaat-e-Islami at Suhrawardy Udyan.",
+        "bullets_bn": [
+          "সমাবেশের উদ্দেশে আসা নেতা-কর্মী ও পরিবহনের চাপে সোহরাওয়ার্দী উদ্যানের আশপাশে যান চলাচল ধীর হয়ে যায়।",
+          "দুপুর থেকে শাহবাগ, নীলক্ষেত, কারওয়ান বাজার, ফার্মগেটসহ বিভিন্ন এলাকায় যানজট তৈরি হয়।",
+          "ডিএমপির ট্রাফিক বিভাগের অতিরিক্ত পুলিশ কমিশনার মো. আনিসুর রহমান জানান, পরিস্থিতি অসহনীয় পর্যায়ে পৌঁছায়নি।"
+        ],
+        "bullets_en": [
+          "Traffic movement slowed down around Suhrawardy Udyan due to the pressure of leaders, activists, and transports coming for the rally.",
+          "Traffic congestion formed from afternoon in areas including Shahbagh, Nilkhet, Karwan Bazar, and Farmgate.",
+          "DMP Traffic Division Additional Police Commissioner Md. Anisur Rahman stated that the situation did not reach an unbearable level."
+        ],
+        "impact_bn": "যানজটের কারণে সমাবেশে যোগ দিতে আসা ব্যক্তিদের পাশাপাশি সড়কে বের হওয়া সাধারণ যাত্রী ও পথচারীরা ভোগান্তিতে পড়েন।",
+        "impact_en": "Due to the traffic jam, ordinary passengers and pedestrians out on the roads suffered alongside those attending the rally.",
+        "details_bn": "জুলাই জাতীয় সনদ ও গণভোটের গণরায় বাস্তবায়ন, দ্রব্যমূল্যের ঊর্ধ্বগতি নিয়ন্ত্রণ এবং আইনশৃঙ্খলা পরিস্থিতির উন্নয়নের দাবিতে এই সমাবেশের আয়োজন করা হয়। সকাল পৌনে ১০টায় সাংস্কৃতিক অনুষ্ঠানের মধ্য দিয়ে কার্যক্রম শুরু হয়ে বেলা পৌনে দুটায় মূল সমাবেশ শুরু হয় এবং বিকেল সোয়া চারটার দিকে শেষ হয়।",
+        "details_en": "The rally was organized with various demands including the implementation of the July National Charter and referendum mandate, controlling the upward trend of commodity prices, and improving the law and order situation. Activities began with a cultural program at 9:45 am, the main rally started at 1:45 pm, and it ended around 4:15 pm.",
+        "hook_bn": "রাজধানীতে জামায়াতের সমাবেশ ঘিরে তীব্র যানজট",
+        "kicker_bn": "যানজট",
+        "beats_bn": [
+          "তীব্র যানজট",
+          "জামায়াতের সমাবেশ",
+          "রাজধানী জুড়ে ভোগান্তি"
+        ],
+        "share_value": false,
+        "question_bn": "রাজধানীর সমাবেশে যাতায়াতে আপনাদের কেমন ভোগান্তি পোহাতে হয়েছে?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": true,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T14:02:30.741912+00:00"
+      }
+    },
+    {
+      "story_id": "25b49e6d-c794-550f-bb55-d25b61e9cc62",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "economy_business",
+        "society_education"
+      ],
+      "region": "international",
+      "tags": [
+        "#Kuwait",
+        "#Iran",
+        "#Egypt",
+        "#MinistryOfDefence"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/screenshot_2027-01-02_190431.png",
+      "image_caption": null,
+      "published_at": "2027-01-02T13:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.75,
+      "rank_score": 4.2935,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/world/3-egyptian-nationals-killed-3-injured-iranian-attacks-kuwait-1649661",
+          "title": "3 Egyptian nationals killed, 3 injured in Iranian attacks on Kuwait",
+          "snippet": "3 Egyptian nationals killed, 3 injured in Iranian attacks on Kuwait"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/iran-attack-kills-three-kuwait/",
+          "title": "ইরানের হামলায় কুয়েতে তিনজন নিহত: সেনাবাহিনী",
+          "snippet": "ইরানের হামলায় কুয়েতে তিনজন নিহত: সেনাবাহিনী"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইরানের হামলায় কুয়েতে তিন মিশরীয় নাগরিক নিহত হয়েছেন",
+        "title_en": "Three Egyptian nationals killed in Iranian attacks on Kuwait",
+        "summary_bn": "ইরানের হামলায় কুয়েতে তিন মিশরীয় নাগরিক নিহত এবং আরও তিনজন আহত হয়েছেন বলে দেশটির প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে।",
+        "summary_en": "Three Egyptian nationals have been killed and three others injured in Kuwait following Iranian attacks, the country's Ministry of Defence said.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "economy_business",
+          "society_education"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T13:00:00+00:00",
+        "lead_bn": "ইরানের হামলায় কুয়েতে তিন মিশরীয় নাগরিক নিহত এবং আরও তিনজন আহত হয়েছেন বলে দেশটির প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে।",
+        "lead_en": "Three Egyptian nationals have been killed and three others injured in Kuwait following Iranian attacks, the country's Ministry of Defence said.",
+        "bullets_bn": [
+          "প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে, বেশ কয়েকটি এলাকায় প্রতিহত করা বায়বীয় হুমকির ধ্বংসাবশেষ পড়ার কারণে হতাহতের এই ঘটনা ঘটেছে।",
+          "কুয়েতের সশস্ত্র বাহিনী দেশের আকাশসীমায় একাধিক প্রতিকূল বায়বীয় হুমকি শনাক্ত ও প্রতিহত করেছে।",
+          "আহত তিনজন মিশরীয় নাগরিক বর্তমানে চিকিৎসা গ্রহণ করছেন।"
+        ],
+        "bullets_en": [
+          "The Ministry of Defence said the casualties occurred after debris from intercepted aerial threats fell in several areas.",
+          "Kuwait's armed forces detected and intercepted multiple hostile aerial threats within the country's airspace.",
+          "The three injured Egyptian nationals are currently receiving medical treatment."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "কুয়েতের সশস্ত্র বাহিনী চলমান আঞ্চলিক সংঘাতের মধ্যে শত্রুভাবাপন্ন বায়বীয় হুমকি মোকাবেলায় তৎপর রয়েছে। দাপ্তরিক মুখপাত্র স্টাফ কর্নেল সৌদ আবদুল আজিজ আল-আতওয়ান জানিয়েছেন, আক্রমণগুলো বেশ কিছু গুরুত্বপূর্ণ ও বেসামরিক স্থাপনা এবং আবাসিক এলাকাকে লক্ষ্য করে চালানো হয়েছে।",
+        "details_en": "Kuwait's armed forces continued responding to hostile aerial threats amid the escalating regional conflict. Official spokesperson Staff Colonel Saud Abdulaziz Al-Atwan said the attacks had targeted several vital and civilian facilities, as well as residential areas, causing fatalities, injuries and material damage.",
+        "hook_bn": "ইরানের হামলায় কুয়েতে নিহত তিন",
+        "kicker_bn": null,
+        "beats_bn": [
+          "নিহত তিন",
+          "কুয়েতে",
+          "ইরানের হামলা"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
+      "desk_importance": 6.0,
+      "outlet_count": 2,
+      "trending": true,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T13:10:09.689244+00:00"
+        "checked_at": "2027-01-02T14:02:30.741912+00:00"
       }
     },
     {
-      "story_id": "ad23f800-7442-583f-809b-9a8551e67eb6",
+      "story_id": "f85d1006-0409-59de-840b-ff9df317da62",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
@@ -241,30 +412,30 @@
       ],
       "region": "international",
       "tags": [
-        "#QatarEnergy",
-        "#Iran",
-        "#RasLaffan",
-        "#EducationCity"
+        "#USIranStrikes",
+        "#MiddleEastAirTravel",
+        "#DubaiAirport",
+        "#IraqAirspace"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/10/24/qatar_energy.jpg",
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2021/04/2019-02-15T101344Z_1018502762_RC1263A11080_RTRMADP_3_EMIRATES-DRONES.jpg?resize=1920%2C1440",
       "image_caption": null,
-      "published_at": "2027-01-02T11:20:00+00:00",
+      "published_at": "2027-01-02T10:43:57+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.2673,
+      "rank_score": 2.0666,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/worldbiz/middle-east/qatarenergy-suspends-port-operations-after-iranian-threats-1649556",
-          "title": "QatarEnergy suspends port operations after Iranian threats",
-          "snippet": "QatarEnergy suspends port operations after Iranian threats"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+          "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+          "snippet": "New wave of US-Iran strikes disrupts air travel across Middle East"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইরানের হুমকির পর কাতারএনার্জি বন্দর কার্যক্রম স্থগিত করেছে",
-        "title_en": "QatarEnergy suspends port operations after Iranian threats",
-        "summary_bn": "ইরানি হুমকির মুখে কাতারএনার্জি তাদের সব বন্দর কার্যক্রম স্থগিত করেছে এবং রাস লাফান ও মেসাইয়েদ শিল্প শহরের বন্দরগুলো অবিলম্বে ত্যাগের নির্দেশ দিয়েছে।",
-        "summary_en": "QatarEnergy suspended all port operations and directed vessels to immediately leave its ports following Iranian threats.",
+        "title_bn": "যুক্তরাষ্ট্র ও ইরানের নতুন হামলায় মধ্যপ্রাচ্যে বিমান চলাচল ব্যাহত",
+        "title_en": "New US-Iran strikes disrupt air travel across the Middle East",
+        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের বিমান হামলার পর মধ্যপ্রাচ্যজুড়ে বিমান চলাচলে বিঘ্ন ঘটেছে এবং বিভিন্ন দেশ আকাশসীমা বন্ধ ও ফ্লাইট বাতিল করেছে।",
+        "summary_en": "Flight disruptions have spread across the Middle East as airspace closures, cancellations and delays follow renewed US and Israeli air strikes on Iran.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
@@ -272,32 +443,32 @@
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T11:20:00+00:00",
-        "lead_bn": "ইরানি হুমকির মুখে কাতারএনার্জি তাদের সব বন্দর কার্যক্রম স্থগিত করেছে এবং রাস লাফান ও মেসাইয়েদ শিল্প শহরের বন্দরগুলো অবিলম্বে ত্যাগের নির্দেশ দিয়েছে।",
-        "lead_en": "QatarEnergy suspended all port operations and directed vessels to immediately leave its ports following Iranian threats.",
+        "published_at": "2027-01-02T10:43:57+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের বিমান হামলার পর মধ্যপ্রাচ্যজুড়ে বিমান চলাচলে বিঘ্ন ঘটেছে এবং বিভিন্ন দেশ আকাশসীমা বন্ধ ও ফ্লাইট বাতিল করেছে।",
+        "lead_en": "Flight disruptions have spread across the Middle East as airspace closures, cancellations and delays follow renewed US and Israeli air strikes on Iran.",
         "bullets_bn": [
-          "আঞ্চলিক বন্দরের ওপর সরাসরি হুমকির প্রেক্ষাপটে সামাজিক যোগাযোগ মাধ্যম এক্সে দেওয়া এক বিবৃতিতে এই সিদ্ধান্ত ঘোষণা করা হয়।",
-          "ইরানের ইসলামিক রেভল্যুশনি গার্ড কোর জানিয়েছে, তারা তেহরানের সময় বিকেল ৫টার পর ট্যাংকার বোঝাইয়ে যুক্ত আঞ্চলিক বন্দরগুলোকে টার্গেট করবে।",
-          "কাতারের স্বরাষ্ট্র মন্ত্রণালয় জানিয়েছে, এডুকেশন সিটির একটি ভবনে ড্রোন হামলার খবর পেয়ে কর্তৃপক্ষ ঘটনাস্থলে কাজ করেছে এবং এতে ভবন ক্ষতিগ্রস্ত হলেও কোনো হতাহতের ঘটনা ঘটেনি।"
+          "ইরাক ২৪ ঘণ্টার জন্য তাদের আকাশসীমা সব ফ্লাইটের জন্য বন্ধ ঘোষণা করেছে।",
+          "সংযুক্ত আরব আমিরাত এবং কাতার ফ্লাইট বিলম্ব ও বাতিলের কথা জানিয়েছে।",
+          "সৌদিয়া কুয়েত, আবুধাবি, দুবাই, দোহা এবং বাহরাইনের ফ্লাইট রোববার সকাল পর্যন্ত বাতিল করেছে।"
         ],
         "bullets_en": [
-          "The decision was announced in a statement posted on X in view of a direct threat to regional ports.",
-          "Iran's Islamic Revolutionary Guard Corps warned it would target regional ports involved in loading tankers after 5 pm Tehran time on Saturday.",
-          "Qatar's interior ministry stated that a drone targeted an Education City building resulting in damage but no injuries."
+          "Iraq announced a 24-hour closure of its airspace to all flights.",
+          "The United Arab Emirates and Qatar reported delays and cancellations.",
+          "Saudia cancelled flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until Sunday morning."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের পক্ষ থেকে ইরানে নতুন হামলার পর এবং এর প্রতিক্রিয়ায় উপসাগরীয় অঞ্চলে ইরানি হামলার পর আঞ্চলিক উত্তেজনা বৃদ্ধি পায়। পরবর্তী সময়ে নিরাপত্তা নিশ্চিত করতে কাতারএনার্জি জানায় যে তারা পরিস্থিতি নিবিড়ভাবে পর্যবেক্ষণ করছে এবং কর্মী ও কার্যক্রমের সুরক্ষায় সব প্রয়োজনীয় ব্যবস্থা নেবে।",
-        "details_en": "The development comes amid escalating regional tensions after fresh US and Israeli strikes on Iran, followed by Iranian attacks across the Gulf. QatarEnergy stated it is closely monitoring the situation and will implement all necessary measures to ensure safety.",
-        "hook_bn": "ইরানি হুমকির মুখে কাতারে বন্দর কার্যক্রম স্থগিত",
+        "details_bn": "যুক্তরাষ্ট্র ও ইসরায়েল ইরানে বিমান হামলা চালায়, যা ইরানের পারমাণবিক কর্মসূচি ও হরমুজ প্রণালী নিয়ে কয়েক মাসের অচলাবস্থার পর ১০ মাসব্যাপী যুদ্ধে সামরিক শত্রুতার বড় ধরনের পুনরুত্থান চিহ্নিত করে এবং সমগ্র অঞ্চলে ইরানি বিমান হামলার ঢেউ উসকে দেয়।",
+        "details_en": "The United States and Israel launched air strikes on Iran, marking a major resumption of military hostilities in the 10-month-old war after months of deadlocked talks over Iran's nuclear programme and the Strait of Hormuz, and igniting a wave of Iranian air attacks across the region.",
+        "hook_bn": "মধ্যপ্রাচ্যে বিমান চলাচল ব্যাহত",
         "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "বন্দর কার্যক্রম স্থগিত",
-          "কাতারএনার্জি",
-          "ইরানি হুমকি"
+          "বিমান চলাচল ব্যাহত",
+          "মধ্যপ্রাচ্য",
+          "ফ্লাইট বাতিল"
         ],
         "share_value": true,
-        "question_bn": null
+        "question_bn": "মধ্যপ্রাচ্যে আপনার পরিচিত কেউ কি ফ্লাইট বিলম্ব বা বাতিলের মুখে পড়েছেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -305,85 +476,7 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T13:10:09.689244+00:00"
-      }
-    },
-    {
-      "story_id": "f0c5f5a5-b825-5462-9b2d-64d19706e406",
-      "primary_category": "economy_business",
-      "interest_categories": [
-        "economy_business",
-        "governance_law",
-        "world_diplomacy"
-      ],
-      "region": "national",
-      "tags": [
-        "#KhandakerAbdulMuktadir",
-        "#BangladeshJute",
-        "#IndiaTariffs",
-        "#CommerceMinistry"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/957157105_29756485244043928_6384945235946395884_n.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-02T12:50:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4725,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/no-reason-be-alarmed-over-indias-new-tariffs-bangladeshi-jute-products-minister-1649626",
-          "title": "No reason to be alarmed over India's new tariffs on Bangladeshi jute products: Minister",
-          "snippet": "No reason to be alarmed over India's new tariffs on Bangladeshi jute products: Minister"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "ভারতের নতুন পাট শুল্ক নিয়ে আতঙ্কিত হওয়ার কারণ নেই: বাণিজ্যমন্ত্রী",
-        "title_en": "No reason to be alarmed over India's new tariffs on Bangladeshi jute products: Minister",
-        "summary_bn": "বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির বলেছেন, ভারতের নতুন পাট শুল্ক নিয়ে বাংলাদেশি রপ্তানিকারকদের আতঙ্কিত হওয়ার কোনো কারণ নেই।",
-        "summary_en": "Commerce Minister Khandaker Abdul Muktadir has said there is no reason for Bangladeshi exporters to be alarmed by India's latest duties on jute products.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "economy_business",
-          "governance_law",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T12:50:00+00:00",
-        "lead_bn": "বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির বলেছেন, ভারতের নতুন পাট শুল্ক নিয়ে বাংলাদেশি রপ্তানিকারকদের আতঙ্কিত হওয়ার কোনো কারণ নেই।",
-        "lead_en": "Commerce Minister Khandaker Abdul Muktadir has said there is no reason for Bangladeshi exporters to be alarmed by India's latest duties on jute products.",
-        "bullets_bn": [
-          "সরকার দেশের পাটপণ্যের বাজার সম্প্রসারণের জন্য কাজ করছে এবং আন্তর্জাতিক বাণিজ্যে প্রতিযোগিতা স্বাভাবিক হিসেবে গ্রহণ করছে।",
-          "ভারতের অর্থ মন্ত্রণালয়ের জারি করা প্রজ্ঞাপন অনুযায়ী, কাউন্টারভেলিং ডিউটিস বা পাল্টা শুল্ক প্রতি টনে ১০১.৫৪ ডলার থেকে ১৪০.৪০ ডলার পর্যন্ত নির্ধারণ করা হয়েছে।",
-          "প্রস্তাবিত নতুন মার্কিন শুল্কের বিষয়ে বাণিজ্য সম্প্রসারণকে অগ্রাধিকার দিয়ে আপাতত কোনো পাল্টা ব্যবস্থা নেবে না বাংলাদেশ।"
-        ],
-        "bullets_en": [
-          "The government is working to expand markets for the country's jute products while accepting competition as a normal part of international trade.",
-          "According to India's Ministry of Finance, the countervailing duties range from $101.54 to $140.40 per tonne depending on the manufacturing company.",
-          "Bangladesh will not take any retaliatory measures for now regarding proposed new US tariffs, prioritizing the expansion of trade."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "ভারত এর আগে বাংলাদেশি পাটপণ্য রপ্তানিকারকদের ওপর অ্যান্টি-ডাম্পিং শুল্ক আরোপ করেছিল। ভর্তুকির কথা বলে দেশটি সম্প্রতি একই পণ্যের ওপর নতুন করে পাল্টা শুল্ক বা কাউন্টারভেলিং ডিউটিস চালু করেছে, যা গত সপ্তাহে পাঁচ বছরের জন্য কার্যকর হয়েছে এবং ভারতীয় মুদ্রায় সংগ্রহ করা হবে।",
-        "details_en": "India had already imposed anti-dumping duties on Bangladeshi jute product exporters and has now introduced additional countervailing duties citing subsidies, which were imposed for five years and will be collected in Indian currency.",
-        "hook_bn": "'আতঙ্কিত হওয়ার কোনো কারণ নেই'",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "কোনো কারণ নেই",
-          "আতঙ্কিত হওয়ার",
-          "বাণিজ্যমন্ত্রী"
-        ],
-        "share_value": false,
-        "question_bn": "ভারতের নতুন শুল্কের প্রভাব বাংলাদেশের পাটশিল্পে কতটা পড়তে পারে বলে আপনি মনে করেন?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T13:10:09.689244+00:00"
+        "checked_at": "2027-01-02T14:02:30.741912+00:00"
       }
     }
   ]
