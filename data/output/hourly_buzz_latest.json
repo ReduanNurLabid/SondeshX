@@ -1,69 +1,227 @@
 {
-  "updated_at": "2027-01-02T12:00:51.114801",
+  "updated_at": "2027-01-02T13:00:50.383149",
   "total_stories": 5,
   "stories": [
     {
-      "story_id": "d01218b6-5c64-57a3-bf05-8c93cad4f9a0",
-      "primary_category": "tech_innovation",
+      "story_id": "4bd6b648-8fc8-515d-8955-0e1efc095325",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "tech_innovation"
+        "governance_law",
+        "society_education",
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#PewDiePie",
-        "#OpenAI"
+        "#Gopalganj",
+        "#BangladeshPolice",
+        "#JointForces",
+        "#AliHossainFakir"
       ],
-      "image_url": "https://cdn.mos.cms.futurecdn.net/YNhTgEAw2goVDjJyKTy62f-1920-80.png",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/188064/u814jw7ywzlhc3yyvdxld6fdkrekdbepcjqbafnq-1600x1012.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T11:30:00+00:00",
+      "published_at": "2027-01-02T13:01:13.179020+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4254,
+      "importance_score": 6.0,
+      "rank_score": 3.599,
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
-          "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
-          "snippet": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/authorities-yet-to-identify-who-fired-shots-that-killed-9-in-gopalganj-igp",
+          "title": "Authorities yet to identify who fired shots that killed 9 in Gopalganj: IGP",
+          "snippet": "Authorities yet to identify who fired shots that killed 9 in Gopalganj: IGP"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইউটিউবার পিউডিপাই ৫.৮ জিবি ফাইলের এআই মডেল প্রকাশ করেছেন",
-        "title_en": "YouTuber PewDiePie releases 5.8GB AI model file",
-        "summary_bn": "ইউটিউবার পিউডিপাই এজাক্স নামের একটি মুক্ত ও সেন্সরহীন কৃত্রিম বুদ্ধিমত্তা মডেল প্রকাশ করেছেন যা সাধারণ পিসিতে চালানো যাবে।",
-        "summary_en": "YouTuber PewDiePie released Ajax, a free and uncensored artificial intelligence model that will run on a normal PC.",
+        "title_bn": "গোপালগঞ্জে গোলাগুলির জন্য দায়ীদের চিহ্নিত করা যায়নি, জানিয়েছেন আইজিপি",
+        "title_en": "Authorities yet to identify who fired fatal shots in Gopalganj, says IGP",
+        "summary_bn": "গোপালগঞ্জে সংঘাতের ঘটনায় গুলিতে নয়জন নিহত ও ২৫ জন আহতের জন্য কারা দায়ী, তা কর্তৃপক্ষ চিহ্নিত করতে পারেনি বলে জানিয়েছেন আইজিপি আলী হোসেন ফকির।",
+        "summary_en": "Inspector General of Police Ali Hossain Fakir said authorities have not determined who fired the shots that killed nine people and injured 25 in Gopalganj.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation"
+          "governance_law",
+          "society_education",
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T11:30:00+00:00",
-        "lead_bn": "ইউটিউবার পিউডিপাই এজাক্স নামের একটি মুক্ত ও সেন্সরহীন কৃত্রিম বুদ্ধিমত্তা মডেল প্রকাশ করেছেন যা সাধারণ পিসিতে চালানো যাবে।",
-        "lead_en": "YouTuber PewDiePie released Ajax, a free and uncensored artificial intelligence model that will run on a normal PC.",
+        "published_at": "2027-01-02T13:01:13.179020+00:00",
+        "lead_bn": "গোপালগঞ্জে সংঘাতের ঘটনায় গুলিতে নয়জন নিহত ও ২৫ জন আহতের জন্য কারা দায়ী, তা কর্তৃপক্ষ চিহ্নিত করতে পারেনি বলে জানিয়েছেন আইজিপি আলী হোসেন ফকির।",
+        "lead_en": "Inspector General of Police Ali Hossain Fakir said authorities have not determined who fired the shots that killed nine people and injured 25 in Gopalganj.",
         "bullets_bn": [
-          "মডেলটির ভিত্তি হলো আলিবাবার কিউয়েন৩.৫-৯বি এবং এটি ওডিসিয়াস নামক অ্যাপের ভেতরে কাজ করার জন্য তৈরি করা হয়েছে।",
-          "প্রশিক্ষণের সময় ওপেনএআই তাকে কমপক্ষে এক ডজনেরও বেশি বার নিষিদ্ধ করেছে বলে তিনি জানান।",
-          "মডেলটি তৈরিতে লোরা পদ্ধতি ব্যবহার করা হয়েছে যা পুরো মডেল পরিবর্তন না করে অল্প অংশ প্রশিক্ষণ দেয়।"
+          "নিহতদের মরদেহের ময়নাতদন্ত করতে না দেওয়ায় তদন্ত ব্যাহত হচ্ছে বলে জানান আইজিপি।",
+          "যৌথ বাহিনী নির্বিচারে গুলি চালিয়েছে—সোশ্যাল মিডিয়ার এমন দাবি কৃত্রিম বুদ্ধিমত্তা দিয়ে তৈরি ও ভুয়া বলে জানান তিনি।",
+          "সশস্ত্র অপরাধীদের বিরুদ্ধে যৌথ বাহিনীর অভিযানের সময় মসজিদের মাইক ব্যবহার করে হামলা চালানো হয় বলে জানান আইজিপি।"
         ],
         "bullets_en": [
-          "The model is based on Alibaba’s Qwen3.5-9B and is designed to work inside an app named Odysseus.",
-          "He stated that OpenAI banned him at least a dozen more times during the training process.",
-          "The training used the LoRA method, which trains a small module instead of modifying the whole model."
+          "The IGP stated that investigations are being hampered because the bodies of the deceased were not allowed to undergo autopsies.",
+          "Ali Hossain Fakir said social media videos showing joint forces firing indiscriminately were false and digitally manipulated using artificial intelligence.",
+          "The joint forces had launched a special operation against armed criminals who then used mosque loudspeakers to mobilize attacks."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মডেলটি প্রশিক্ষণের কাজটি পিউডিপাইয়ের জন্য অত্যন্ত কঠিন ছিল এবং তিনি এর জন্য চীনা এআই গবেষণার ওপর নির্ভর করেছিলেন। প্রথম ভাগে ৯৬ জিবি আরটিএক্স প্র ৬০৭০ এবং দ্বিতীয় ভাগে মডিফিকেশন করা ৪৮ জিবি আরটিএক্স ৪০৯০ ডি কার্ড ব্যবহার করা হয়।",
-        "details_en": "Training the model was very difficult, and he relied on Chinese AI research for guidance. He used a 96GB RTX Pro 6000 for the first part and modded 48GB RTX 4090 D cards for the second part.",
-        "hook_bn": "মুক্ত ও সেন্সরহীন এআই মডেল প্রকাশ করলেন পিউডিপাই",
-        "kicker_bn": "প্রযুক্তি",
+        "details_bn": "সামাজিক যোগাযোগমাধ্যমে ভিডিও ছড়িয়ে পড়া সশস্ত্র অপরাধীদের গ্রেপ্তারে যৌথ বাহিনী বিশেষ অভিযান শুরু করে। অভিযানকালে অপরাধীরা মসজিদের মাইক ব্যবহার করে লোকজনকে সংগঠিত করে যৌথ বাহিনীকে ঘিরে ফেলে এবং গুলি ও বোমা হামলা জানায়। টুঙ্গিপাড়ায় নিষিদ্ধ ঘোষিত আওয়ামী লীগের কর্মীদের সাথে যৌথ বাহিনীর এই সংঘর্ষ ঘটে। আইজিপি জানান, ময়নাতদন্ত পরীক্ষা ছাড়া কার দায় ছিল তা বলা উপযুক্ত হবে না।",
+        "details_en": "Joint forces launched a special operation in Gopalganj to identify and arrest armed criminals whose videos went viral on social media. During the operation, criminals used mosque loudspeakers to mobilize people and surround the joint forces before launching gun and bomb attacks. Clashes occurred between joint forces and activists of the activity-banned Awami League in Tungipara, Gopalganj, leaving nine people dead and 25 others injured. The IGP added that post-mortem examinations are necessary to determine responsibility.",
+        "hook_bn": "গোপালগঞ্জে সংঘর্ষে ৯ জন নিহত",
+        "kicker_bn": null,
         "beats_bn": [
-          "এআই মডেল প্রকাশ",
-          "পিউডিপাই",
-          "৫.৮ জিবি ফাইল"
+          "সংঘর্ষের ঘটনা",
+          "গোপালগঞ্জে",
+          "৯ জন নিহত"
         ],
         "share_value": false,
-        "question_bn": "সাধারণ পিসিতে কৃত্রিম বুদ্ধিমত্তা মডেল ব্যবহারের সুবিধা নিয়ে আপনার মতামত কী?"
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 8.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T13:10:09.689244+00:00"
+      }
+    },
+    {
+      "story_id": "5776cca1-eac8-5099-aa4c-863d32a4f11c",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#UCBerkeley",
+        "#BrainMapping",
+        "#SelfDrivingTech"
+      ],
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Cb7gNEpdyEocuVgc2A2aCd-1920-80.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T12:40:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5262,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes",
+          "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes",
+          "snippet": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove t"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ইউসি বার্কলির বিজ্ঞানীরা ভার্চুয়াল ড্রাইভিং গেম ও এফএমআরআই ব্যবহার করে মস্তিষ্কের নেভিগেশন নেটওয়ার্ক মানচিত্রায়িত করেছেন",
+        "title_en": "UC Berkeley scientists mapped the brain's navigation network using virtual driving games and fMRI",
+        "summary_bn": "ইউসি বার্কলির গবেষকরা এফএমআরআই যন্ত্রে ভার্চুয়াল ড্রাইভিং গেম খেলা স্বেচ্ছাসেবকদের স্ক্যান করে মানুষের নেভিগেশনের প্রথম পূর্ণাঙ্গ মস্তিষ্কের মডেল তৈরি করার দাবি করেছেন।",
+        "summary_en": "UC Berkeley researchers claim to have created the first full-brain model of human navigation by scanning volunteers playing a virtual driving game in fMRI machines.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T12:40:00+00:00",
+        "lead_bn": "ইউসি বার্কলির গবেষকরা এফএমআরআই যন্ত্রে ভার্চুয়াল ড্রাইভিং গেম খেলা স্বেচ্ছাসেবকদের স্ক্যান করে মানুষের নেভিগেশনের প্রথম পূর্ণাঙ্গ মস্তিষ্কের মডেল তৈরি করার দাবি করেছেন।",
+        "lead_en": "UC Berkeley researchers claim to have created the first full-brain model of human navigation by scanning volunteers playing a virtual driving game in fMRI machines.",
+        "bullets_bn": [
+          "গবেষণাটি হিপোক্যাম্পাসের পাশাপাশি পাঁচটি প্রিফ্রন্টাল, তিনটি প্যারাইটাল এবং তিনটি ভিজ্যুয়ালসহ ১১টি সক্রিয় কর্টিকাল অঞ্চল চিহ্নিত করেছে।",
+          "প্রতি দুই সেকেন্ডে ৬০,০০০ ভক্সেল রেকর্ড করে প্রতি ১০ মিনিটে প্রায় ৫০ গিগাবাইট ডেটা তৈরি হয়, যা জিপিইউ ব্যবহার করে প্রক্রিয়াজাত করা হয়।",
+          "গবেষকরা বলছেন, এই তথ্য স্বয়ংক্রিয় চালিত গাড়ির প্রযুক্তি উন্নত করতে এবং আলঝেইমারের মতো সংজ্ঞানাত্মক রোগ নির্ণয়ে সাহায্য করতে পারে।"
+        ],
+        "bullets_en": [
+          "The study identified 11 active cortical regions, including five prefrontal, three parietal, and three visual regions, alongside the hippocampus.",
+          "Recording 60,000 voxels every two seconds generated roughly 50 gigabytes of data every 10 minutes, which was processed using GPUs.",
+          "Researchers say the findings could help advance self-driving car technology and diagnose cognitive illnesses like Alzheimer's disease."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বিজ্ঞানীরা বাণিজ্যিক রেসিং গেম ব্যবহারের বদলে রাস্তা, পেট্রোল পাম্প, পথচারী ও আবহাওয়া সমৃদ্ধ নিজস্ব দুই গুণ তিন কিলোমিটারের ভার্চুয়াল শহর তৈরি করেন। ইউসি বার্কলি নিউজ ব্লগের তথ্য মতে, এই গেম গবেষক তিয়ানজিয়াও ঝাং ও তাঁর সহকর্মীদের পরীক্ষা পুনর্নির্মাণ এবং মস্তিষ্কের নেভিগেশনের ৩৮টি তত্ত্বের সাথে মেলাতে ৩৮ ধরনের তথ্য নিষ্কাশন করার সুযোগ দেয়। ২০১২ সালের আগের গবেষণায় বাণিজ্যিক গেম ব্যবহারে কিছু সীমাবদ্ধতা দেখা দিয়েছিল।",
+        "details_en": "Scientists built a custom two-by-three-kilometer virtual city with roads, gas stations, pedestrians, and weather, rather than using commercial racing games. According to the UC Berkeley News blog, this custom game allowed researcher Tianjiao Zhang and colleagues to reconstruct the experiment and extract 38 classes of information to fit 38 theories of brain navigation. Scientists noted that commercial games had caused limiting issues during earlier studies in 2012.",
+        "hook_bn": "ভার্চুয়াল ড্রাইভিংয়ে মস্তিষ্কের নেভিগেশন মানচিত্র তৈরি",
+        "kicker_bn": null,
+        "beats_bn": [
+          "নেভিগেশন মানচিত্র",
+          "ভার্চুয়াল ড্রাইভিং",
+          "ইউসি বার্কলি"
+        ],
+        "share_value": false,
+        "question_bn": "মস্তিষ্কের প্রযুক্তিভিত্তিক এই উদ্ভাবন নিয়ে আপনার মতামত কী?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T13:10:09.689244+00:00"
+      }
+    },
+    {
+      "story_id": "336cb2d2-142c-523f-ae9c-5f484565ae6e",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "world_diplomacy",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#AwamiLeague",
+        "#HafizUddinAhmad",
+        "#BangladeshDefenceJournal"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/speaker_cht.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T12:50:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4725,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/awami-league-india-india-and-india-speaker-1649611",
+          "title": "Awami League is of the India, by the India and for the India: Speaker",
+          "snippet": "Awami League is of the India, by the India and for the India: Speaker"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "আওয়ামী লীগ ভারতের জন্য এবং ভারতের মাধ্যমে পরিচালিত দল: স্পিকার",
+        "title_en": "Awami League is of and for India: Speaker",
+        "summary_bn": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমেদ বলেছেন, আওয়ামী লীগ মূলত ভারতের দ্বারাই পরিচালিত একটি দল।",
+        "summary_en": "Jatiya Sangsad Speaker Major (retd) Hafiz Uddin Ahmad stated that the Awami League is of, by, and for India.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "world_diplomacy",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T12:50:00+00:00",
+        "lead_bn": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমেদ বলেছেন, আওয়ামী লীগ মূলত ভারতের দ্বারাই পরিচালিত একটি দল।",
+        "lead_en": "Jatiya Sangsad Speaker Major (retd) Hafiz Uddin Ahmad stated that the Awami League is of, by, and for India.",
+        "bullets_bn": [
+          "গত ১৫-১৬ বছরে ভারতীয় প্রভাব বিস্তারের ফলে মানুষের একটি অংশের মধ্যে ভারতের প্রতি আনুগত্য তৈরি হয়েছে।",
+          "চট্টগ্রাম হিল ট্র্যাক্টস, বর্ডার ম্যানেজমেন্ট অ্যান্ড ন্যাশনাল সিকিউরিটি শীর্ষক সেমিনারে এই মন্তব্য করা হয়।",
+          "জাতীয় নিরাপত্তা রক্ষায় রাজনৈতিক মতপার্থক্য ভুলে ঐক্য গড়ে তোলার ওপর জোর দেওয়া হয়েছে।"
+        ],
+        "bullets_en": [
+          "Expansion of Indian influence over 15-16 years fostered allegiance toward India among a segment of the population.",
+          "The remarks were made at a seminar titled Chittagong Hill Tracts, Border Management and National Security.",
+          "The speaker emphasized forging unity transcending political differences to protect independence and sovereignty."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাংলাদেশ ডিফেন্স জার্নালের আয়োজনে এবং পত্রিকার সম্পাদক আবু রুশদের সভাপতিত্বে সেমিনারটি অনুষ্ঠিত হয়। এতে সাবেক সামরিক কর্মকর্তা, নিরাপত্তা বিশ্লেষক ও রাজনৈতিক বিশেষজ্ঞরা অংশ নেন।",
+        "details_en": "The seminar was organized by the Bangladesh Defence Journal and chaired by its editor-in-chief Abu Rushd, with former military officers and security analysts in attendance.",
+        "hook_bn": "আওয়ামী লীগ ভারতের দল: স্পিকার",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "ভারতের দল",
+          "আওয়ামী লীগ",
+          "স্পিকার"
+        ],
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -71,239 +229,153 @@
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T12:01:50.421391+00:00"
+        "checked_at": "2027-01-02T13:10:09.689244+00:00"
       }
     },
     {
-      "story_id": "9fdf11b4-18da-5644-b157-f3b94b898f3f",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law",
-        "climate_environment"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-09-23%2F8tsqw0xp%2Ffd3712e1_a131_4003_857f_2bd3890ea7be.jfif?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-02T11:05:12+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 7.75,
-      "rank_score": 5.6895,
-      "sources": [
-        {
-          "name": "প্রথম আলো রাজনীতি",
-          "url": "https://www.prothomalo.com/politics/9qsg13c4a7",
-          "title": "গোপালগঞ্জের ২৯ ইউপিতে নির্বাচন স্থগিত",
-          "snippet": "গোপালগঞ্জের ২৯ ইউপিতে নির্বাচন স্থগিত"
-        },
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/ec-suspends-election-activities-29-gopalganj-union-parishads-amid-violence-1649571",
-          "title": "EC suspends election activities in 29 Gopalganj union parishads amid violence",
-          "snippet": "EC suspends election activities in 29 Gopalganj union parishads amid violence"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/gopalganj-unrest-ec-suspends-up-elections-in-29-union-parishads",
-          "title": "Gopalganj unrest: EC suspends UP elections in 29 Union Parishads",
-          "snippet": "Gopalganj unrest: EC suspends UP elections in 29 Union Parishads"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/gopalganj-29-up-election-suspended/",
-          "title": "গোপালগঞ্জের ২৯ ইউপিতে নির্বাচন স্থগিত",
-          "snippet": "গোপালগঞ্জের ২৯ ইউপিতে নির্বাচন স্থগিত"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "আইনশৃঙ্খলা পরিস্থিতির অবনতিতে গোপালগঞ্জের ২৯ ইউপিতে নির্বাচন স্থগিত করেছে ইসি",
-        "title_en": "EC suspends election in 29 Gopalganj union parishads amid deteriorating law and order",
-        "summary_bn": "আইনশৃঙ্খলা পরিস্থিতির অবনতি ও ১৪৪ ধারা জারির কারণে গোপালগঞ্জ জেলার দুই উপজেলার ২৯টি ইউনিয়ন পরিষদের নির্বাচন স্থগিত করেছে নির্বাচন কমিশন।",
-        "summary_en": "The Election Commission has suspended elections in 29 union parishads across two upazilas in Gopalganj due to deteriorating law and order and Section 144.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law",
-          "climate_environment"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T11:05:12+00:00",
-        "lead_bn": "আইনশৃঙ্খলা পরিস্থিতির অবনতি ও ১৪৪ ধারা জারির কারণে গোপালগঞ্জ জেলার দুই উপজেলার ২৯টি ইউনিয়ন পরিষদের নির্বাচন স্থগিত করেছে নির্বাচন কমিশন।",
-        "lead_en": "The Election Commission has suspended elections in 29 union parishads across two upazilas in Gopalganj due to deteriorating law and order and Section 144.",
-        "bullets_bn": [
-          "কাশিয়ানি উপজেলার ১৪টি ইউপিতে ২১ জানুয়ারি এবং সদর উপজেলার ১৫টি ইউপিতে ৪ ফেব্রুয়ারি ভোট হওয়ার কথা ছিল।",
-          "নির্বাচন অনুষ্ঠানের জন্য উৎসবমুখর পরিবেশ না থাকায় এই সিদ্ধান্ত নেওয়া হয়েছে বলে ইসি জানিয়েছে।",
-          "গোপালগঞ্জ জেলা নির্বাচন কর্মকর্তা প্রথম ও দ্বিতীয় ধাপের ইউপি নির্বাচনের সব কার্যক্রম স্থগিত করার সুপারিশ করে চিঠি দিয়েছিলেন।"
-        ],
-        "bullets_en": [
-          "Polls were scheduled for 14 union parishads in Kashiani on January 21 and 15 union parishads in Sadar on February 4.",
-          "The EC stated the decision was taken as there was no festive environment to hold elections.",
-          "The Gopalganj district election officer had sent a letter recommending the suspension of all activities for the UP elections."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গোপালগঞ্জে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সংঘর্ষের ঘটনায় অন্তত ৬ জন নিহত হওয়ার খবর পাওয়া যায় এবং জেলা প্রশাসন অনির্দিষ্টকালের জন্য ১৪৪ ধারা জারি করে। পরে পুলিশ মহাপরিদর্শক জানান, যৌথ বাহিনীর অভিযানে এ পর্যন্ত ৯ জন নিহত ও ২৫ জন আহত হয়েছেন।",
-        "details_en": "Following clashes between law enforcement agencies and leaders and activists of the banned Awami League in Gopalganj, at least 6 deaths were reported and the district administration imposed an indefinite Section 144. Later, the Inspector General of Police stated that 9 people have been killed and 25 injured in joint force operations so far.",
-        "hook_bn": "গোপালগঞ্জের ২৯ ইউপিতে নির্বাচন স্থগিত",
-        "kicker_bn": "নির্বাচন স্থগিত",
-        "beats_bn": null,
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 7.0,
-      "outlet_count": 4,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T12:01:50.421391+00:00"
-      }
-    },
-    {
-      "story_id": "f5945881-f243-54af-881e-f221fbe73ce1",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-02%2F19c3ihyt%2FBogra.jpeg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-02T11:15:43+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6375,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/ro8vi9xoq9",
-          "title": "বগুড়ায় একই পরিবারের তিনজনের মরদেহ উদ্ধার, পাশে পড়ে ছিল চিরকুট",
-          "snippet": "বগুড়ায় একই পরিবারের তিনজনের মরদেহ উদ্ধার, পাশে পড়ে ছিল চিরকুট"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/three-family-found-dead-bogura-house-4375791",
-          "title": "Three of a family found dead in Bogura house",
-          "snippet": "Three of a family found dead in Bogura house"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বগুড়ায় একই পরিবারের তিনজনের মরদেহ উদ্ধার করেছে পুলিশ",
-        "title_en": "Three of a family found dead in Bogura house",
-        "summary_bn": "বগুড়া সদর উপজেলায় একটি বাড়ি থেকে স্বামী, স্ত্রী ও তাঁদের স্কুলপড়ুয়া মেয়ের মরদেহ উদ্ধার করেছে পুলিশ।",
-        "summary_en": "Police have recovered the bodies of a husband, wife, and their school-going daughter from a house in Bogura sadar upazila.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T11:15:43+00:00",
-        "lead_bn": "বগুড়া সদর উপজেলায় একটি বাড়ি থেকে স্বামী, স্ত্রী ও তাঁদের স্কুলপড়ুয়া মেয়ের মরদেহ উদ্ধার করেছে পুলিশ।",
-        "lead_en": "Police have recovered the bodies of a husband, wife, and their school-going daughter from a house in Bogura sadar upazila.",
-        "bullets_bn": [
-          "বাড়ির একটি কক্ষে খাটের ওপর মা ও মেয়ের মরদেহ এবং পাশের কক্ষে স্বামীর ঝুলন্ত লাশ পাওয়া যায়।",
-          "পুলিশ জানায়, মরদেহের পাশ থেকে উদ্ধার করা চিরকুটে স্ত্রী ও মেয়েকে হত্যার পর আত্মহত্যা করার কথা লেখা আছে।",
-          "তিনজনের মরদেহ উদ্ধার করে ময়নাতদন্তের জন্য শহীদ জিয়াউর রহমান মেডিকেল কলেজ হাসপাতাল মর্গে পাঠানো হয়েছে।"
-        ],
-        "bullets_en": [
-          "The bodies of the mother and daughter were found on a bed in one room, and the hanging body of the husband in another room.",
-          "Police say a note recovered near the bodies states that the man killed his wife and daughter before dying by suicide.",
-          "The bodies of the three have been sent to the morgue of Shaheed Ziaur Rahman Medical College Hospital for autopsy."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "শফিকুল ইসলাম এলপিজি গ্যাস সিলিন্ডারের ব্যবসা করতেন এবং গোকুল ইউনিয়নের বেহুলার বাসরঘর এলাকায় পরিবার নিয়ে ভাড়া থাকতেন। স্থানীয় এক বাসিন্দা জানান, সংসারে ঋণ ছিল এবং এ নিয়ে শফিকুল মানসিকভাবে হতাশাগ্রস্ত ছিলেন। পুলিশ জানিয়েছে, প্রাথমিক তদন্তে ধারণা করা হচ্ছে তিনি স্ত্রী ও মেয়েকে হত্যার পর আত্মহত্যা করেছেন। সিসিটিভি ফুটেজ ও চিরকুটের লেখা যাচাই করা হচ্ছে।",
-        "details_en": "Shaফিকুল Islam was an LPG gas cylinder businessman and lived with his family in a rented house in the Behular Basorghor area of Gokul union. A local resident said there were debts in the family, and Shafiqul was mentally depressed about it. Police stated that initial investigation suggests he killed his wife and daughter before dying by suicide. CCTV footage and the writing on the note are being verified.",
-        "hook_bn": "বগুড়ায় একই পরিবারের তিনজনের মরদেহ উদ্ধার",
-        "kicker_bn": null,
-        "beats_bn": [
-          "তিনজনের মরদেহ",
-          "বগুড়া সদর",
-          "পুলিশ উদ্ধার"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T12:01:50.421391+00:00"
-      }
-    },
-    {
-      "story_id": "647d91c7-8f11-5fa6-9611-f74b5c11a5d2",
+      "story_id": "ad23f800-7442-583f-809b-9a8551e67eb6",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law"
+        "economy_business"
       ],
       "region": "international",
       "tags": [
-        "#Geopolitics",
-        "#Diplomacy"
+        "#QatarEnergy",
+        "#Iran",
+        "#RasLaffan",
+        "#EducationCity"
       ],
-      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/2be9/live/e3edb7c0-0689-11f2-b462-6bbda1ac84cb.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2026/10/24/qatar_energy.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T09:20:13+00:00",
+      "published_at": "2027-01-02T11:20:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.1405,
+      "rank_score": 2.2673,
       "sources": [
         {
-          "name": "BBC News বাংলা",
-          "url": "https://www.bbc.com/bengali/articles/cwe8814xz6d5o?at_medium=RSS&at_campaign=rss",
-          "title": "ইরানে হামলায় যুক্তরাষ্ট্রের ব্যবহার করা 'মাদার অব অল বম্বস' কী?",
-          "snippet": "ইরানে হামলায় যুক্তরাষ্ট্রের ব্যবহার করা 'মাদার অব অল বম্বস' কী?"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/qatarenergy-suspends-port-operations-after-iranian-threats-1649556",
+          "title": "QatarEnergy suspends port operations after Iranian threats",
+          "snippet": "QatarEnergy suspends port operations after Iranian threats"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইরানে হামলায় মাদার অব অল বম্বস ব্যবহার করেছে যুক্তরাষ্ট্র",
-        "title_en": "US used Mother of All Bombs in attack on Iran",
-        "summary_bn": "যুক্তরাষ্ট্রের সেন্ট্রাল কমান্ড নিশ্চিত করেছে যে তারা ইরানের একটি দ্বীপে সাম্প্রতিক হামলায় মাদার অব অল বম্বস ব্যবহার করেছে।",
-        "summary_en": "The United States Central Command has confirmed using the Mother of All Bombs in a recent attack on an Iranian island.",
+        "title_bn": "ইরানের হুমকির পর কাতারএনার্জি বন্দর কার্যক্রম স্থগিত করেছে",
+        "title_en": "QatarEnergy suspends port operations after Iranian threats",
+        "summary_bn": "ইরানি হুমকির মুখে কাতারএনার্জি তাদের সব বন্দর কার্যক্রম স্থগিত করেছে এবং রাস লাফান ও মেসাইয়েদ শিল্প শহরের বন্দরগুলো অবিলম্বে ত্যাগের নির্দেশ দিয়েছে।",
+        "summary_en": "QatarEnergy suspended all port operations and directed vessels to immediately leave its ports following Iranian threats.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T09:20:13+00:00",
-        "lead_bn": "যুক্তরাষ্ট্রের সেন্ট্রাল কমান্ড নিশ্চিত করেছে যে তারা ইরানের একটি দ্বীপে সাম্প্রতিক হামলায় মাদার অব অল বম্বস ব্যবহার করেছে।",
-        "lead_en": "The United States Central Command has confirmed using the Mother of All Bombs in a recent attack on an Iranian island.",
+        "published_at": "2027-01-02T11:20:00+00:00",
+        "lead_bn": "ইরানি হুমকির মুখে কাতারএনার্জি তাদের সব বন্দর কার্যক্রম স্থগিত করেছে এবং রাস লাফান ও মেসাইয়েদ শিল্প শহরের বন্দরগুলো অবিলম্বে ত্যাগের নির্দেশ দিয়েছে।",
+        "lead_en": "QatarEnergy suspended all port operations and directed vessels to immediately leave its ports following Iranian threats.",
         "bullets_bn": [
-          "সামাজিক যোগাযোগমাধ্যম এক্সে দেওয়া এক বার্তায় সেন্টকম জানিয়েছে, ইরানের একটি দ্বীপে এই বোমা ব্যবহার করা হয়েছে।",
-          "সেন্টকমের দাবি, বিপ্লবী গার্ড বাহিনী ওই দ্বীপ ব্যবহার করে প্রতিবেশী দেশ ও বাণিজ্যিক জাহাজকে হুমকি দিয়ে আসছে।",
-          "যুক্তরাষ্ট্রের সামরিক বাহিনী দ্বীপটির নাম কিংবা হামলায় সম্ভাব্য ক্ষয়ক্ষতি ও হতাহতের বিষয়ে কিছু জানায়নি।"
+          "আঞ্চলিক বন্দরের ওপর সরাসরি হুমকির প্রেক্ষাপটে সামাজিক যোগাযোগ মাধ্যম এক্সে দেওয়া এক বিবৃতিতে এই সিদ্ধান্ত ঘোষণা করা হয়।",
+          "ইরানের ইসলামিক রেভল্যুশনি গার্ড কোর জানিয়েছে, তারা তেহরানের সময় বিকেল ৫টার পর ট্যাংকার বোঝাইয়ে যুক্ত আঞ্চলিক বন্দরগুলোকে টার্গেট করবে।",
+          "কাতারের স্বরাষ্ট্র মন্ত্রণালয় জানিয়েছে, এডুকেশন সিটির একটি ভবনে ড্রোন হামলার খবর পেয়ে কর্তৃপক্ষ ঘটনাস্থলে কাজ করেছে এবং এতে ভবন ক্ষতিগ্রস্ত হলেও কোনো হতাহতের ঘটনা ঘটেনি।"
         ],
         "bullets_en": [
-          "In a message on social media platform X, Centcom stated that this bomb was used on an Iranian island.",
-          "Centcom claimed that the Revolutionary Guard Corps has been using the island to threaten neighboring countries and commercial ships.",
-          "The US military did not disclose the name of the island or potential damage and casualties in the attack."
+          "The decision was announced in a statement posted on X in view of a direct threat to regional ports.",
+          "Iran's Islamic Revolutionary Guard Corps warned it would target regional ports involved in loading tankers after 5 pm Tehran time on Saturday.",
+          "Qatar's interior ministry stated that a drone targeted an Education City building resulting in damage but no injuries."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এমওএবি সংক্ষিপ্ত এই নামে পরিচিত বোমাটি তৈরি করা হয় ২০০০-এর দশকের শুরুর দিকে। সে সময় এটিকে যুক্তরাষ্ট্রের সবচেয়ে শক্তিশালী অ-পারমাণবিক বোমা হিসেবে বিবেচনা করা হতো। বোমাটির প্রচণ্ড বিস্ফোরণক্ষমতার কারণে অনানুষ্ঠানিকভাবে এর নাম দেওয়া হয়েছে মাদার অব অল বম্বস এবং এটি জিবিইউ-৪৩ ম্যাসিভ অর্ডন্যান্স এয়ার ব্লাস্ট নামেও পরিচিত। এটি একটি অ-পারমাণবিক অস্ত্র, যা এর আগে মাত্র একবারই যুদ্ধে ব্যবহার করা হয়েছিল।",
-        "details_en": "Known by the acronym MOAB, this bomb was created in the early 2000s. At that time, it was considered the United States' most powerful non-nuclear bomb. Due to its massive explosive power, it was informally named the Mother of All Bombs and is also known as the GBU-43 Massive Ordnance Air Blast. It is a non-nuclear weapon that had previously been used in combat only once.",
-        "hook_bn": "ইরানে হামলায় মাদার অব অল বম্বস ব্যবহার",
-        "kicker_bn": null,
+        "details_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের পক্ষ থেকে ইরানে নতুন হামলার পর এবং এর প্রতিক্রিয়ায় উপসাগরীয় অঞ্চলে ইরানি হামলার পর আঞ্চলিক উত্তেজনা বৃদ্ধি পায়। পরবর্তী সময়ে নিরাপত্তা নিশ্চিত করতে কাতারএনার্জি জানায় যে তারা পরিস্থিতি নিবিড়ভাবে পর্যবেক্ষণ করছে এবং কর্মী ও কার্যক্রমের সুরক্ষায় সব প্রয়োজনীয় ব্যবস্থা নেবে।",
+        "details_en": "The development comes amid escalating regional tensions after fresh US and Israeli strikes on Iran, followed by Iranian attacks across the Gulf. QatarEnergy stated it is closely monitoring the situation and will implement all necessary measures to ensure safety.",
+        "hook_bn": "ইরানি হুমকির মুখে কাতারে বন্দর কার্যক্রম স্থগিত",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "বোমা ব্যবহার",
-          "ইরানে হামলা",
-          "যুক্তরাষ্ট্রের সেন্টকম"
+          "বন্দর কার্যক্রম স্থগিত",
+          "কাতারএনার্জি",
+          "ইরানি হুমকি"
+        ],
+        "share_value": true,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T13:10:09.689244+00:00"
+      }
+    },
+    {
+      "story_id": "f0c5f5a5-b825-5462-9b2d-64d19706e406",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#KhandakerAbdulMuktadir",
+        "#BangladeshJute",
+        "#IndiaTariffs",
+        "#CommerceMinistry"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/957157105_29756485244043928_6384945235946395884_n.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T12:50:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4725,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/no-reason-be-alarmed-over-indias-new-tariffs-bangladeshi-jute-products-minister-1649626",
+          "title": "No reason to be alarmed over India's new tariffs on Bangladeshi jute products: Minister",
+          "snippet": "No reason to be alarmed over India's new tariffs on Bangladeshi jute products: Minister"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ভারতের নতুন পাট শুল্ক নিয়ে আতঙ্কিত হওয়ার কারণ নেই: বাণিজ্যমন্ত্রী",
+        "title_en": "No reason to be alarmed over India's new tariffs on Bangladeshi jute products: Minister",
+        "summary_bn": "বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির বলেছেন, ভারতের নতুন পাট শুল্ক নিয়ে বাংলাদেশি রপ্তানিকারকদের আতঙ্কিত হওয়ার কোনো কারণ নেই।",
+        "summary_en": "Commerce Minister Khandaker Abdul Muktadir has said there is no reason for Bangladeshi exporters to be alarmed by India's latest duties on jute products.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T12:50:00+00:00",
+        "lead_bn": "বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির বলেছেন, ভারতের নতুন পাট শুল্ক নিয়ে বাংলাদেশি রপ্তানিকারকদের আতঙ্কিত হওয়ার কোনো কারণ নেই।",
+        "lead_en": "Commerce Minister Khandaker Abdul Muktadir has said there is no reason for Bangladeshi exporters to be alarmed by India's latest duties on jute products.",
+        "bullets_bn": [
+          "সরকার দেশের পাটপণ্যের বাজার সম্প্রসারণের জন্য কাজ করছে এবং আন্তর্জাতিক বাণিজ্যে প্রতিযোগিতা স্বাভাবিক হিসেবে গ্রহণ করছে।",
+          "ভারতের অর্থ মন্ত্রণালয়ের জারি করা প্রজ্ঞাপন অনুযায়ী, কাউন্টারভেলিং ডিউটিস বা পাল্টা শুল্ক প্রতি টনে ১০১.৫৪ ডলার থেকে ১৪০.৪০ ডলার পর্যন্ত নির্ধারণ করা হয়েছে।",
+          "প্রস্তাবিত নতুন মার্কিন শুল্কের বিষয়ে বাণিজ্য সম্প্রসারণকে অগ্রাধিকার দিয়ে আপাতত কোনো পাল্টা ব্যবস্থা নেবে না বাংলাদেশ।"
+        ],
+        "bullets_en": [
+          "The government is working to expand markets for the country's jute products while accepting competition as a normal part of international trade.",
+          "According to India's Ministry of Finance, the countervailing duties range from $101.54 to $140.40 per tonne depending on the manufacturing company.",
+          "Bangladesh will not take any retaliatory measures for now regarding proposed new US tariffs, prioritizing the expansion of trade."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ভারত এর আগে বাংলাদেশি পাটপণ্য রপ্তানিকারকদের ওপর অ্যান্টি-ডাম্পিং শুল্ক আরোপ করেছিল। ভর্তুকির কথা বলে দেশটি সম্প্রতি একই পণ্যের ওপর নতুন করে পাল্টা শুল্ক বা কাউন্টারভেলিং ডিউটিস চালু করেছে, যা গত সপ্তাহে পাঁচ বছরের জন্য কার্যকর হয়েছে এবং ভারতীয় মুদ্রায় সংগ্রহ করা হবে।",
+        "details_en": "India had already imposed anti-dumping duties on Bangladeshi jute product exporters and has now introduced additional countervailing duties citing subsidies, which were imposed for five years and will be collected in Indian currency.",
+        "hook_bn": "'আতঙ্কিত হওয়ার কোনো কারণ নেই'",
+        "kicker_bn": "সতর্কতা",
+        "beats_bn": [
+          "কোনো কারণ নেই",
+          "আতঙ্কিত হওয়ার",
+          "বাণিজ্যমন্ত্রী"
         ],
         "share_value": false,
-        "question_bn": null
+        "question_bn": "ভারতের নতুন শুল্কের প্রভাব বাংলাদেশের পাটশিল্পে কতটা পড়তে পারে বলে আপনি মনে করেন?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -311,85 +383,7 @@
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T12:01:50.421391+00:00"
-      }
-    },
-    {
-      "story_id": "c3d2610c-267f-5b48-a8ed-9e1eddae3429",
-      "primary_category": "governance_law",
-      "interest_categories": [
-        "governance_law"
-      ],
-      "region": "national",
-      "tags": [
-        "#Bangladesh",
-        "#Governance"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-02%2Fah723mhf%2Frangpurdh201220270102img-20270102-wa0018.jpg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-02T11:12:31+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.6293,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/n1paoqqdfh",
-          "title": "চাঁদাবাজির মামলার আসামিদের ধরতে গিয়ে হামলার শিকার ডিবি পুলিশের চার সদস্য",
-          "snippet": "চাঁদাবাজির মামলার আসামিদের ধরতে গিয়ে হামলার শিকার ডিবি পুলিশের চার সদস্য"
-        },
-        {
-          "name": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/crime-justice/news/four-police-personnel-injured-attack-during-arrest-attempt-rangpur-4375821",
-          "title": "Four police personnel injured in attack during arrest attempt in Rangpur",
-          "snippet": "Four police personnel injured in attack during arrest attempt in Rangpur"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "রংপুরে চাঁদাবাজির আসামিদের ধরতে গিয়ে ডিবির চার সদস্যসহ ছয় পুলিশ সদস্য হামলার শিকার হয়েছেন।",
-        "title_en": "Six police personnel including four DB members were attacked while trying to arrest extortion accused in Rangpur.",
-        "summary_bn": "রংপুর নগরের পশ্চিম গণেশপুরে চাঁদাবাজির মামলার আসামি ধরতে গিয়ে গোয়েন্দা পুলিশের ছয় সদস্য হামলার শিকার হয়েছেন।",
-        "summary_en": "Six detective branch police members were attacked while trying to arrest extortion case accused in West Goneshpur of Rangpur city.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "governance_law"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T11:12:31+00:00",
-        "lead_bn": "রংপুর নগরের পশ্চিম গণেশপুরে চাঁদাবাজির মামলার আসামি ধরতে গিয়ে গোয়েন্দা পুলিশের ছয় সদস্য হামলার শিকার হয়েছেন।",
-        "lead_en": "Six detective branch police members were attacked while trying to arrest extortion case accused in West Goneshpur of Rangpur city.",
-        "bullets_bn": [
-          "আহত পুলিশ সদস্যদের উদ্ধার করে রংপুর মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়েছে।",
-          "এ ঘটনায় আনোয়ার হোসেন নামের একজনকে গ্রেপ্তার করা হয়েছে।",
-          "পুলিশের ওপর হামলা, মারধর ও সরকারি কাজে বাধা দেওয়ার ঘটনায় ১০ জনের নাম উল্লেখ করে মামলা হয়েছে।"
-        ],
-        "bullets_en": [
-          "Injured police personnel were rescued and admitted to Rangpur Medical College Hospital.",
-          "One person named Anwar Hossain has been arrested in this incident.",
-          "A case has been filed naming 10 people for attacking, beating police, and obstructing government work."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "রংপুর নগরের বাস টার্মিনাল সড়কের পাশে আকিজ গ্রুপের উদ্যোগে আদ্‌–দ্বীন হাসপাতাল বড় পরিসরে নির্মাণের জন্য জমি কেনা হয়েছে। ওই জমি ঘিরে এলাকার কয়েকজন ব্যক্তি চাঁদা দাবি করে নির্মাণকাজে বাধা দেন বলে অভিযোগ উঠেছে। এ ঘটনায় আকিজ গ্রুপের ডেপুটি ম্যানেজার (ল্যান্ড) মমিনুর রহমান বাদী হয়ে ২৬ ডিসেম্বর রংপুর কোতোয়ালি থানায় মামলা করেন। মামলায় ৯ জনের নাম উল্লেখ করে অজ্ঞাতনামা আরও ৩০ থেকে ৪০ জনকে আসামি করা হয়েছে।",
-        "details_en": "Land was purchased for a large-scale construction of Ad-Din Hospital initiated by Akij Group beside the bus terminal road in Rangpur city. Allegedly, several individuals demanded extortion and obstructed construction work around the land. In this connection, Akij Group's Deputy Manager (Land) Mominur Rahman filed a case at Rangpur Kotwali Police Station on December 26, naming 9 individuals and 30 to 40 unnamed others.",
-        "hook_bn": "রংপুরে আসামি ধরতে গিয়ে ডিবির ওপর হামলা",
-        "kicker_bn": "আইনশৃঙ্খলা",
-        "beats_bn": [
-          "ডিবির ওপর হামলা",
-          "রংপুর",
-          "আহত চার পুলিশ"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T12:01:50.421391+00:00"
+        "checked_at": "2027-01-02T13:10:09.689244+00:00"
       }
     }
   ]
