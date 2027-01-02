@@ -1,155 +1,380 @@
 {
-  "updated_at": "2027-01-02T02:01:17.955171",
-  "total_stories": 2,
+  "updated_at": "2027-01-02T03:00:51.885965",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "691db0ce-0db2-5f58-a8e1-76e1820bcf00",
-      "primary_category": "climate_environment",
+      "story_id": "ae3828eb-99ef-507c-b93a-a71e7f1d3b9a",
+      "primary_category": "sports_fitness",
       "interest_categories": [
-        "climate_environment",
-        "governance_law"
+        "sports_fitness"
       ],
       "region": "national",
       "tags": [
-        "#Climate",
-        "#Environment"
+        "#SouthAfrica",
+        "#England",
+        "#TestCricket",
+        "#ShukriConrad"
       ],
-      "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2027January/dhaka-post-20-20270102075153.jpg?cid=509764",
+      "image_url": "https://www.thedailystar.net/sites/default/files/styles/big_1/public/2027-01/2026-12-29T130717Z_1160082247_UP1EMCT10G3R0_RTRMADP_3_CRICKET-TEST-ZAF-ENG.JPG",
       "image_caption": null,
-      "published_at": "2027-01-02T01:51:53+00:00",
+      "published_at": "2027-01-02T02:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.0,
-      "rank_score": 3.566,
+      "importance_score": 5.0,
+      "rank_score": 2.425,
       "sources": [
         {
-          "name": "Dhaka Post",
-          "url": "https://www.dhakapost.com/country/509764",
-          "title": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
-          "snippet": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ"
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/cricket/news/south-africa-ponder-one-or-two-spinners-decisive-third-england-test-4375591",
+          "title": "South Africa ponder one or two spinners for decisive third England Test",
+          "snippet": "South Africa ponder one or two spinners for decisive third England Test"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
-        "title_en": "Ferry services suspended on Paturia-Goalundo route due to dense fog",
-        "summary_bn": "ঘন কুয়াশার কারণে পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল সাময়িক বন্ধ রেখেছে বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন করপোরেশন।",
-        "summary_en": "Bangladesh Inland Water Transport Corporation has temporarily suspended ferry services on the Paturia-Goalundo route due to dense fog.",
+        "title_bn": "দক্ষিণ আফ্রিকা ইংল্যান্ডের বিপক্ষে তৃতীয় টেস্টে এক বা দুজন স্পিনার খেলাতে পারে",
+        "title_en": "South Africa may play one or two spinners in third England Test",
+        "summary_bn": "কোচ শুকরি কনরাড জানিয়েছেন, ইংল্যান্ডের বিপক্ষে তৃতীয় ও শেষ টেস্টে দক্ষিণ আফ্রিকা অন্তত একজন এবং সম্ভবত দুজন স্পিনার খেলাবে।",
+        "summary_en": "Coach Shukri Conrad said South Africa will play at least one spinner, and possibly two, in the third and final Test against England.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "climate_environment",
-          "governance_law"
+          "sports_fitness"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T01:51:53+00:00",
-        "lead_bn": "ঘন কুয়াশার কারণে পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল সাময়িক বন্ধ রেখেছে বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন করপোরেশন।",
-        "lead_en": "Bangladesh Inland Water Transport Corporation has temporarily suspended ferry services on the Paturia-Goalundo route due to dense fog.",
+        "published_at": "2027-01-02T02:30:00+00:00",
+        "lead_bn": "কোচ শুকরি কনরাড জানিয়েছেন, ইংল্যান্ডের বিপক্ষে তৃতীয় ও শেষ টেস্টে দক্ষিণ আফ্রিকা অন্তত একজন এবং সম্ভবত দুজন স্পিনার খেলাবে।",
+        "lead_en": "Coach Shukri Conrad said South Africa will play at least one spinner, and possibly two, in the third and final Test against England.",
         "bullets_bn": [
-          "দুর্ঘটনা এড়াতে ২ জানুয়ারি ভোর সাড়ে ৫টা থেকে ফেরি চলাচল সম্পূর্ণ বন্ধ ঘোষণা করা হয়।",
-          "পাটুরিয়া ও দৌলতদিয়া ঘাটের বিভিন্ন পয়েন্টে ৭টি ফেরি নোঙর করে রাখা হয়েছে।",
-          "কুয়াশার ঘনত্ব কমে এলে ফেরি চলাচল স্বাভাবিক করা হবে বলে জানিয়েছেন বিআইডব্লিউটিসি কর্মকর্তা আবদুস সালাম।"
+          "সিরিজটি বর্তমানে ১-১ সমতায় রয়েছে।",
+          "অফ স্পিনার সাইমন হার্মার এবং কেশব মহারাজের দলে ফেরার সম্ভাবনা রয়েছে।",
+          "কোচ জানিয়েছেন, দলের আক্রমণভাগের ভারসাম্য এবং উইকেটের অবস্থা বিবেচনা করে এই সিদ্ধান্ত নেওয়া হবে।"
         ],
         "bullets_en": [
-          "Ferry operations were completely halted from 5:30 am 2 January to avoid accidents.",
-          "Seven ferries have been anchored at various points of Paturia and Goalundo terminals.",
-          "BIWTC official Abdus Salam stated that ferry services will resume when the fog density decreases."
+          "The series is level at 1-1.",
+          "Off-spinner Simon Harmer and experienced Keshav Maharaj are in contention to return.",
+          "Coach Conrad said the decision depends on the balance of the attack and the pitch."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "ঘন কুয়াশার কারণে পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল ব্যাহত হচ্ছিল। কুয়াশা তীব্র আকার ধারণ করলে চ্যানেলের বিকন বাতি ও মার্কিং পয়েন্ট কিছুই দেখা যাচ্ছিল না। এ সময় পাটুরিয়া ঘাটের ৩ নম্বর পন্টুনে এনায়েতপুরী এবং ৪ নম্বর পন্টুনে শাহ পরান ফেরি নোঙর করে রাখা হয়। অন্যদিকে দৌলতদিয়া ঘাটের ১ নম্বর পন্টুনে ধলেশ্বরী ও বিএস ডা. গোলাম মাওলা, ২ নম্বর পন্টুনে কেরামত আলী ও পায়রা এবং ৫ নম্বর পন্টুনে ভাষাশহীদ বরকত ফেরি নোঙর করে রাখা হয়েছে।",
-        "details_en": "Ferry movement on the Paturia-Goalundo route was being disrupted due to fog. When the fog became intense, channel beacon lights and marking points were completely invisible. Enayetpurí and Shah Paran were anchored at pontoons 3 and 4 of Paturia ghat, while Dhaleswari, BS Dr. Golam Mawla, Keramat Ali, Payra, and Bhasha Shaheed Barkat were anchored at pontoons 1, 2, and 5 of Goalundo ghat.",
-        "hook_bn": "পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "দক্ষিণ আফ্রিকা এর আগে প্রিটোরায় দ্বিতীয় টেস্টে পেসারদের দুর্দান্ত বোলিংয়ে ১৯১ রানের জয় পেয়েছিল এবং সিরিজটি ১-১ সমতায় এনেছিল। নিউল্যান্ডসের উইকেট সাধারণত খেলা গড়ালে স্পিন সহায়ক হয়, যেখানে গত অক্টোবরে অস্ট্রেলিয়ার বিপক্ষে ম্যাচে সাইমন হার্মার ১০-১২০ উইকেট শিকার করেছিলেন।",
+        "details_en": "South Africa claimed a 191-run victory in the second Test in Pretoria using a pace barrage to level the series. Newlands is likely to take turn later in the game, where off-spinner Simon Harmer took 10-120 against Australia in October.",
+        "hook_bn": "'স্পিনার ফিরিয়ে আনা হবে'",
+        "kicker_bn": null,
         "beats_bn": [
-          "ফেরি চলাচল বন্ধ",
-          "পাটুরিয়া-দৌলতদিয়া",
-          "ঘন কুয়াশা"
+          "স্পিনার ফিরিয়ে আনা",
+          "দক্ষিণ আফ্রিকা",
+          "টেস্ট ম্যাচ"
         ],
-        "share_value": true,
+        "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T03:02:08.987971+00:00"
+      }
+    },
+    {
+      "story_id": "5934fd15-c11c-502d-93f8-6c3d64970cb1",
+      "primary_category": "governance_law",
+      "interest_categories": [
+        "governance_law",
+        "economy_business"
+      ],
+      "region": "national",
+      "tags": [
+        "#Bangladesh",
+        "#Governance"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/62d2/live/efc245e0-0655-11f2-a4f6-c92f915834ad.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T02:59:37+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 7.0,
+      "rank_score": 4.8904,
+      "sources": [
+        {
+          "name": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/cjg44v203yd5o?at_medium=RSS&at_campaign=rss",
+          "title": "পত্রিকা: 'আলোচিত 'যশোর ষড়যন্ত্র'; কী ঘটেছিল পর্দার আড়ালে'",
+          "snippet": "পত্রিকা: 'আলোচিত 'যশোর ষড়যন্ত্র'; কী ঘটেছিল পর্দার আড়ালে'"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "যশোরে বড় ধরনের নাশকতার পরিকল্পনার তথ্য দিয়েছে গোয়েন্দারা",
+        "title_en": "Intelligence uncovers major sabotage plans in Jashore",
+        "summary_bn": "যুগান্তরের খবরে বলা হয়েছে, ২৮ ডিসেম্বর শেখ হাসিনার ঘোষণাকে কেন্দ্র করে ২৭ ডিসেম্বর যশোরে বড় ধরনের নাশকতা ও সহিংসতার পরিকল্পনা করা হয়েছিল।",
+        "summary_en": "According to Jugantor, a major sabotage and violence plan was set in Jashore for December 27 centering on Sheikh Hasina's December 28 announcement.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "governance_law",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T02:59:37+00:00",
+        "lead_bn": "যুগান্তরের খবরে বলা হয়েছে, ২৮ ডিসেম্বর শেখ হাসিনার ঘোষণাকে কেন্দ্র করে ২৭ ডিসেম্বর যশোরে বড় ধরনের নাশকতা ও সহিংসতার পরিকল্পনা করা হয়েছিল।",
+        "lead_en": "According to Jugantor, a major sabotage and violence plan was set in Jashore for December 27 centering on Sheikh Hasina's December 28 announcement.",
+        "bullets_bn": [
+          "যশোরের পাশাপাশি গোপালগঞ্জ, নড়াইল, মাগুরা ও ঝিনাইদহের আওয়ামী লীগের নেতাকর্মীদের সম্পৃক্ততার তথ্য পাওয়া গেছে।",
+          "পরিকল্পনার অংশ হিসাবে বিপুলসংখ্যক অস্ত্রধারীকে সংগঠিত করে যশোর শহর ও বেনাপোল এলাকায় অস্থিতিশীল পরিস্থিতি তৈরির উদ্যোগ নেওয়া হয়।",
+          "উদ্দেশ্য ছিল আইনশৃঙ্খলা পরিস্থিতির অবনতি ঘটিয়ে প্রশাসনকে চাপে ফেলা এবং রাজনৈতিক অস্থিরতার সুযোগে সরকার পতনের পরিস্থিতি তৈরি করা।"
+        ],
+        "bullets_en": [
+          "Information indicates involvement of Awami League leaders and activists from Jashore, Gopalganj, Narail, Magura, and Jhenaidah.",
+          "As part of the plan, a large number of armed individuals were organized to create instability in Jashore town and Benapole areas.",
+          "The objective was to deteriorate law and order to pressure the administration and create a government-falling situation amid political unrest."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ইতোমধ্যে যশোরের জেলা পুলিশ সুপার ও মাদারীপুরের রাজৈর থানার ওসিকে সাময়িক বরখাস্ত করা হয়েছে। এছাড়া, প্রত্যাহার করা হয়েছে যশোর জেলার কোতোয়ালি থানার ওসি, গোয়েন্দা পুলিশের ওসি, যশোরের জেলা প্রশাসক ও নড়াইলের জেলা প্রশাসককে। যশোরের তৎকালীন পুলিশ সুপারের মোবাইল ফোন চার ঘণ্টা বন্ধ থাকার বিষয়টি এই ষড়যন্ত্রের অংশ বলে মনে করছেন বিশ্লেষকরা।",
+        "details_en": "The Superintendent of Police of Jashore and the officer-in-charge of Rajoir Police Station in Madaripur have already been temporarily suspended. Additionally, the officer-in-charge of Kotwali Police Station in Jashore, the detective branch officer-in-charge, the Deputy Commissioner of Jashore, and the Deputy Commissioner of Narail have been withdrawn. Analysts consider the four-hour closure of the then Jashore SP's mobile phone as part of this conspiracy.",
+        "hook_bn": "যশোরে বড় ধরনের নাশকতার পরিকল্পনা",
+        "kicker_bn": "ষড়যন্ত্র",
+        "beats_bn": [
+          "নাশকতার পরিকল্পনা",
+          "যশোর",
+          "গোয়েন্দা তথ্য"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 7.0,
       "outlet_count": 1,
       "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T02:02:38.737406+00:00"
+        "checked_at": "2027-01-02T03:02:08.987971+00:00"
       }
     },
     {
-      "story_id": "9a3354e5-e108-585f-8e25-6d30d998687a",
-      "primary_category": "tech_innovation",
+      "story_id": "aa70e287-4071-536d-83ff-09311636ec4b",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "tech_innovation",
-        "world_diplomacy",
+        "governance_law",
         "society_education"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#SocialMedia",
-        "#Threads"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "image_url": "https://ichef.bbci.co.uk/news/1200/branded_bengali/0517/live/b6f0e680-0520-11f2-b462-6bbda1ac84cb.jpg",
       "image_caption": null,
-      "published_at": "2027-01-01T18:00:00+00:00",
+      "published_at": "2027-01-02T02:33:29+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 1.5723,
+      "rank_score": 2.4331,
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-          "title": "How to regain control of your feed if you’re sticking with social media",
-          "snippet": "How to regain control of your feed if you’re sticking with social media"
+          "name": "BBC News বাংলা",
+          "url": "https://www.bbc.com/bengali/articles/ck200xzw651vo?at_medium=RSS&at_campaign=rss",
+          "title": "'বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত'",
+          "snippet": "'বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত'"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সামাজিক যোগাযোগ মাধ্যম ব্যবহারকারীদের কৃত্রিম বুদ্ধিমত্তার সাহায্যে ফিড নিয়ন্ত্রণের সুযোগ দিচ্ছে।",
-        "title_en": "Social media platforms are giving users the ability to control feeds using artificial intelligence.",
-        "summary_bn": "সোশ্যাল মিডিয়া প্রতিষ্ঠানগুলো কৃত্রিম বুদ্ধিমত্তার সহায়তায় ব্যবহারকারীদের নিজেদের অ্যালগরিদম ব্যক্তিগতকরণের সুযোগ দিচ্ছে।",
-        "summary_en": "Social media companies are allowing users to personalize their algorithms with the help of artificial intelligence.",
+        "title_bn": "বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ ও বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত হচ্ছে।",
+        "title_en": "Bangladesh politics is revolving around the conflict of the July mass uprising forces.",
+        "summary_bn": "শেখ হাসিনার দেশে ফেরার চেষ্টাকে কেন্দ্র করে রাজনৈতিক সংঘাতে বাংলাদেশের রাজনীতিতে নতুন উত্তেজনা তৈরি হয়েছে।",
+        "summary_en": "New tension has been created in Bangladesh politics amid political clashes surrounding Sheikh Hasina's attempt to return home.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
-          "world_diplomacy",
+          "governance_law",
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T18:00:00+00:00",
-        "lead_bn": "সোশ্যাল মিডিয়া প্রতিষ্ঠানগুলো কৃত্রিম বুদ্ধিমত্তার সহায়তায় ব্যবহারকারীদের নিজেদের অ্যালগরিদম ব্যক্তিগতকরণের সুযোগ দিচ্ছে।",
-        "lead_en": "Social media companies are allowing users to personalize their algorithms with the help of artificial intelligence.",
+        "published_at": "2027-01-02T02:33:29+00:00",
+        "lead_bn": "শেখ হাসিনার দেশে ফেরার চেষ্টাকে কেন্দ্র করে রাজনৈতিক সংঘাতে বাংলাদেশের রাজনীতিতে নতুন উত্তেজনা তৈরি হয়েছে।",
+        "lead_en": "New tension has been created in Bangladesh politics amid political clashes surrounding Sheikh Hasina's attempt to return home.",
         "bullets_bn": [
-          "থ্রেডস, ইনস্টাগ্রাম, ব্লুস্কাই এবং টিকটক এমন সব টুল এনেছে যা ব্যবহারকারীদের নিজেদের অ্যালগরিদম প্রশিক্ষণ দিতে সাহায্য করে।",
-          "থ্রেডস দুই হাজার ছাব্বিশ সালের জুন মাসে একটি নতুন তোমার অ্যালগো ফিচার চালু করেছে।",
-          "নতুন ফিচারের সাহায্যে ব্যবহারকারীরা ব্যক্তিগতভাবে পছন্দ ও অপছন্দ জানাতে পারেন।"
+          "বিশ্লেষকরা আশঙ্কা করছেন রাজনৈতিক সংঘাত আরও বাড়তে পারে এবং উগ্র রাজনৈতিক তৎপরতার ঝুঁকি রয়েছে।",
+          "বিশ্লেষক মহিউদ্দিন আহমদ বলেছেন রাজনীতিবিদরাই আওয়ামী লীগের কার্যক্রম নিষিদ্ধ থাকলেও দলটিকে প্রাসঙ্গিক রাখছেন।",
+          "২৮শে ডিসেম্বর শেখ হাসিনার দেশে ফেরার চেষ্টা এবং বেনাপোল-পেট্রাপোল সীমান্ত ঘিরে ঘটনাপ্রবাহ নতুন প্রশ্ন সামনে এনেছে।"
         ],
         "bullets_en": [
-          "Threads, Instagram, Bluesky, and TikTok have introduced tools that let people train their own algorithms.",
-          "Threads launched a new Your Algo feature in June 2026.",
-          "The new feature lets users make preferences privately without having to post publicly."
+          "Analysts fear political conflict may increase further and there is a risk of radical political activities.",
+          "Analyst Mohiuddin Ahmad said politicians are keeping the Awami League relevant despite its activities being banned.",
+          "Events surrounding Sheikh Hasina's attempt to return home on ২৮ December and the Benapole-Petrapole border raised new questions."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "সামাজিক যোগাযোগ মাধ্যম ফিডগুলো একসময় একরঙা টিভি চ্যানেলের মতো ছিল, যা এখন স্ট্রিমিং সার্ভিসের মতো বিকশিত হচ্ছে।",
-        "details_en": "Social media feeds are moving away from a one-size-fits-all TV channel and toward something more like a streaming service.",
-        "hook_bn": "কৃত্রিম বুদ্ধিমত্তার সাহায্যে নিজেদের ফিড নিয়ন্ত্রণ করুন",
-        "kicker_bn": "প্রযুক্তি",
+        "details_bn": "শেখ হাসিনার দেশে ফেরার চেষ্টাকে ঘিরে দেশের বিভিন্ন জায়গায় রাজনৈতিক সংঘাত, হামলা ও সহিংসতার ঘটনা ঘটেছে। কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে ঠেকাতে ক্ষমতাসীন ও বিরোধী দলসহ সক্রিয় রাজনৈতিক দলগুলোর অবস্থান এবং ভারতের সঙ্গে সম্পর্কের সমীকরণ মিলিয়ে বিশ্লেষকরা ভবিষ্যৎ রাজনীতি নিয়ে উদ্বেগ প্রকাশ করছেন। আওয়ামী লীগের কার্যক্রম নিষিদ্ধ থাকার পরও দলটির রাজনৈতিক তৎপরতা অব্যাহত রাখার চেষ্টা এবং অন্যদিকে বিএনপি, জামায়াতে ইসলামী ও এনসিপিসহ সক্রিয় দলগুলোর আওয়ামী লীগবিরোধী অবস্থান নিয়ে আলোচনা চলছে। বিশ্লেষক মহিউদ্দিন আহমদ জানান, আওয়ামী লীগবিরোধী অবস্থানে রাজনৈতিক দলগুলোর মধ্যে ঐক্য দেখা গেলেও অন্য অনেক গুরুত্বপূর্ণ প্রশ্নে তাদের মতপার্থক্য স্পষ্ট।",
+        "details_en": "Political clashes, attacks, and violence have occurred in various parts of the country centering on Sheikh Hasina's attempt to return home. Analysts are expressing concern over future politics considering the positions of active political parties including the ruling and opposition parties to prevent the banned Awami League and the equation of relations with India. Discussions are ongoing regarding the Awami League's attempt to continue political activities despite being banned and the anti-Awami League positions of active parties including the BNP, Bangladesh Jamaat-e-Islami, and NCP. Analyst Mohiuddin Ahmad stated that while unity is seen among political parties on the anti-Awami League position, their differences on many other important issues remain clear.",
+        "hook_bn": "রাজনীতি এখন চব্বিশের অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "ফিড নিয়ন্ত্রণ",
-          "সামাজিক মাধ্যম",
-          "কৃত্রিম বুদ্ধিমত্তা"
+          "নতুন উত্তেজনা",
+          "রাজনীতিতে সংঘাত",
+          "পক্ষ-বিপক্ষ দ্বন্দ্ব"
         ],
         "share_value": false,
-        "question_bn": "সামাজিক যোগাযোগ মাধ্যমে ফিড নিয়ন্ত্রণে কৃত্রিম বুদ্ধিমত্তার ব্যবহার নিয়ে আপনার মতামত কী?"
+        "question_bn": "বাংলাদেশের বর্তমান রাজনৈতিক পরিস্থিতি নিয়ে আপনার মতামত কী?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T02:02:38.737406+00:00"
+        "checked_at": "2027-01-02T03:02:08.987971+00:00"
+      }
+    },
+    {
+      "story_id": "e1766cae-9026-5347-a8ea-1901f3b3e264",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy"
+      ],
+      "region": "international",
+      "tags": [
+        "#Iran",
+        "#Cuba",
+        "#UnitedStates",
+        "#DonaldTrump"
+      ],
+      "image_url": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3803e8-1798833128.jpg?resize=1920%2C1440",
+      "image_caption": null,
+      "published_at": "2027-01-01T22:32:50+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 2.7791,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+          "title": "Did Iran supply Cuba with drones? What we know about US claims",
+          "snippet": "Did Iran supply Cuba with drones? What we know about US claims"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "মার্কিন হামলায় লক্ষ্যবস্তু হওয়া কেন্দ্রে ড্রোন তৈরির কথা স্বীকার করেছে কিউবা",
+        "title_en": "Cuba acknowledges producing drones at facility targeted by US strikes",
+        "summary_bn": "মার্কিন হামলার শিকার কেন্দ্রে ড্রোন তৈরির কথা স্বীকার করেছে কিউবা, তবে তাদের দাবি এগুলো প্রতিরক্ষামূলক উদ্দেশ্যে তৈরি করা হয়েছে।",
+        "summary_en": "Cuba has acknowledged developing drones at the facility targeted by US strikes, but insisted they were for defensive purposes.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-01T22:32:50+00:00",
+        "lead_bn": "মার্কিন হামলার শিকার কেন্দ্রে ড্রোন তৈরির কথা স্বীকার করেছে কিউবা, তবে তাদের দাবি এগুলো প্রতিরক্ষামূলক উদ্দেশ্যে তৈরি করা হয়েছে।",
+        "lead_en": "Cuba has acknowledged developing drones at the facility targeted by US strikes, but insisted they were for defensive purposes.",
+        "bullets_bn": [
+          "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন কিউবার কিছু উন্নত অস্ত্র ইরান থেকে আসতে পারে।",
+          "কিউবা যুক্তরাষ্ট্রের জন্য কোনো হুমকি নয় বলে স্পষ্টভাবে অস্বীকার করেছে।",
+          "ইরানি কর্মকর্তারা এই দাবি প্রত্যাখ্যান করে যুক্তরাষ্ট্রকে হামলার অজুহাত তৈরির অভিযোগ করেছেন।"
+        ],
+        "bullets_en": [
+          "US President Donald Trump said some advanced weaponry could have come from Iran.",
+          "Cuba categorically denied it poses a threat to the United States.",
+          "Iranian officials rejected the claim and accused the US of creating a pretext for the attack."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "মার্কিন পররাষ্ট্র দপ্তরের একটি প্রতিবেদন অনুসারে, কিউবা ইরান থেকে আক্রমণাত্মক ড্রোন সংগ্রহ করেছে এবং মার্কিন যুক্তরাষ্ট্রের সাথে সম্ভাব্য সংঘাতের বিষয়ে ইরানি উপদেষ্টাদের সাথে পরামর্শ করেছে বলে গোয়েন্দা প্রতিবেদনে ইঙ্গিত দেওয়া হয়েছে।",
+        "details_en": "A US Department of State report alleged that intelligence reports suggest Cuba acquired attack drones from Iran and consulted with Iranian advisers on asymmetrical drone warfare.",
+        "hook_bn": "কিউবায় ড্রোন তৈরির কথা স্বীকার",
+        "kicker_bn": "হামলার খবর",
+        "beats_bn": [
+          "ড্রোন তৈরি",
+          "কিউবা",
+          "স্বীকারোক্তি"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T03:02:08.987971+00:00"
+      }
+    },
+    {
+      "story_id": "381bfc75-d6c4-5a38-8f8a-29b06efdc9a5",
+      "primary_category": "world_diplomacy",
+      "interest_categories": [
+        "world_diplomacy",
+        "governance_law",
+        "society_education",
+        "pop_culture"
+      ],
+      "region": "international",
+      "tags": [
+        "#JetBlue",
+        "#Florida",
+        "#Aviation"
+      ],
+      "image_url": "https://th-i.thgim.com/public/incoming/5vk02o/article71882503.ece/alternates/LANDSCAPE_1200/iStock-868924070%201.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T00:45:43+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.1933,
+      "sources": [
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
+          "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+          "snippet": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "ফ্লোরিডার বিমানবন্দরে ল্যান্ডিং গিয়ার ব্যর্থ হয়ে রানওয়ে থেকে ছিটকে পড়ল জেটব্লু বিমান",
+        "title_en": "JetBlue plane slides off Florida runway after landing gear failure",
+        "summary_bn": "ফ্লোরিডার একটি বিমানবন্দরের রানওয়ে থেকে জেটব্লু বিমান ছিটকে পড়ার পর পাঁচ যাত্রীকে হাসপাতালে নেওয়া হয়েছে।",
+        "summary_en": "Five passengers were taken to a hospital after a JetBlue plane slid off a Florida airport runway.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "world_diplomacy",
+          "governance_law",
+          "society_education",
+          "pop_culture"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T00:45:43+00:00",
+        "lead_bn": "ফ্লোরিডার একটি বিমানবন্দরের রানওয়ে থেকে জেটব্লু বিমান ছিটকে পড়ার পর পাঁচ যাত্রীকে হাসপাতালে নেওয়া হয়েছে।",
+        "lead_en": "Five passengers were taken to a hospital after a JetBlue plane slid off a Florida airport runway.",
+        "bullets_bn": [
+          "কলম্বিয়ার কার্তাগেনা থেকে আসা এয়ারবাস এ৩২০ বিমানটিতে ১৪১ জন আরোহী ছিলেন।",
+          "যুক্তরাষ্ট্রের ফেডারেল এভিয়েশন প্রশাসন জানিয়েছে, যাত্রীরা ও ক্রুরা জরুরি স্লাইড ব্যবহার করে বিমান থেকে নেমে আসেন।",
+          "ফেডারেল এভিয়েশন প্রশাসন জানিয়েছে, স্থানীয় সময় ১ জানুয়ারি ২০২৭ তারিখে বিকেল চারটা পঞ্চাশ মিনিটের দিকে বিমানটি অবতরণ করে।"
+        ],
+        "bullets_en": [
+          "The Airbus A320 carrying 141 people had originated from Cartagena, Colombia.",
+          "Passengers and crew used slides to exit the plane at the airport, according to the Federal Aviation Administration.",
+          "The Federal Aviation Administration said the plane landed around 4:50 p.m. on January 1, 2027."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "ফ্লোরিডায় রানওয়ে থেকে ছিটকে পড়ল জেটব্লু বিমান",
+        "kicker_bn": "বিমান দুর্ঘটনা",
+        "beats_bn": [
+          "ছিটকে পড়ল",
+          "জেটব্লু বিমান",
+          "পাঁচ জন হাসপাতালে"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T03:02:08.987971+00:00"
       }
     }
   ]
