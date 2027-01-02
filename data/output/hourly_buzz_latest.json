@@ -1,482 +1,407 @@
 {
-  "updated_at": "2027-01-02T14:00:52.272835",
-  "total_stories": 6,
+  "updated_at": "2027-01-02T15:01:07.301747",
+  "total_stories": 5,
   "stories": [
     {
-      "story_id": "d4e3be2c-583b-56cb-bb5e-816d044096e0",
-      "primary_category": "pop_culture",
+      "story_id": "767bdf26-6243-5b04-9556-eb5895cbbbcb",
+      "primary_category": "sports_fitness",
       "interest_categories": [
+        "sports_fitness",
+        "governance_law",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#SabinaKhatun",
+        "#WomensFootballLeague",
+        "#ARKS",
+        "#ChandpurSportingClub"
+      ],
+      "image_url": "https://www.thedailystar.net/sites/default/files/2027-01/Arks.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T13:44:03+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.32,
+      "sources": [
+        {
+          "name": "The Daily Star Sports",
+          "url": "https://www.thedailystar.net/sports/football/news/sabina-co-drive-arks-opening-win-star-studded-chandpur-stumble-4375921",
+          "title": "Sabina &amp; Co drive ARKS to opening win, star-studded Chandpur stumble",
+          "snippet": "Sabina &amp; Co drive ARKS to opening win, star-studded Chandpur stumble"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "সাবিনার গোলে এর্কস ক্রীড়া একাডেমির জয় এবং চন্দপুরের হার",
+        "title_en": "Sabina leads ARKS to win as Chandpur suffers defeat",
+        "summary_bn": "মহিলা ফুটবল লিগে সাবিনা খাতুনের ফেরার ম্যাচে বাংলাদেশ পুলিশ ফুটবল ক্লাবকে ২-০ গোলে হারিয়েছে নবাগত এর্কস ক্রীড়া একাডেমী।",
+        "summary_en": "Newcomers ARKS Krira Academy started their Women's Football League campaign with a 2-0 victory over Bangladesh Police Football Club.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "sports_fitness",
+          "governance_law",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T13:44:03+00:00",
+        "lead_bn": "মহিলা ফুটবল লিগে সাবিনা খাতুনের ফেরার ম্যাচে বাংলাদেশ পুলিশ ফুটবল ক্লাবকে ২-০ গোলে হারিয়েছে নবাগত এর্কস ক্রীড়া একাডেমী।",
+        "lead_en": "Newcomers ARKS Krira Academy started their Women's Football League campaign with a 2-0 victory over Bangladesh Police Football Club.",
+        "bullets_bn": [
+          "ম্যাচের ৭৯তম মিনিটে সাবিনার কর্নার থেকে হেডে গোল করেন শামসুন্নাহার।",
+          "৮৯তম মিনিটে মনিকা চাকমার পাস থেকে এর্কসের হয়ে দ্বিতীয় গোলটি করেন আলমিনা।",
+          "দিনের অন্য ম্যাচে বাংলাদেশ সেনাবাহিনী ক্রীড়া ক্লাবের কাছে ১-০ গোলে হেরেছে তারকাখচিত চাঁদপুর স্পোর্টিং ক্লাব।"
+        ],
+        "bullets_en": [
+          "Shamsunnahar headed home from Sabina's corner in the 79th minute to give ARKS the breakthrough.",
+          "Almina sealed the victory in the 89th minute by finishing off a pass from Monika Chakma.",
+          "Earlier in the day, star-studded Chandpur Sporting Club suffered a 1-0 defeat against Bangladesh Army Sports Club."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "প্রায় দুই বছর মূলধারার দেশীয় ও আন্তর্জাতিক ফুটবল থেকে দূরে থাকার পর লিগ ম্যাচে ফিরেছেন সাবেক বাংলাদেশ নারী জাতীয় দলের অধিনায়ক সাবিনা খাতুন। ২০২৪ সাফ উইমেন্স চ্যাম্পিয়নশিপের পর থেকে জাতীয় দলের বাইরে থাকা সাবিনা, মাসুরা পারভিন, সুমাইয়া ও সানজিদা আক্তার বিদেশ ও ফুটসাল লিগে খেললেও গত মৌসুমের দেশীয় লিগে খেলেননি।",
+        "details_en": "Former Bangladesh women's national team captain Sabina Khatun returned to league action after nearly two years away from mainstream domestic and international football. Sabina, Masura Parvin, Sumaiya and Sanjida Akter had been out of the national setup since the 2024 SAFF Women's Championship, spending time in overseas leagues and futsal competitions while missing last season's domestic league.",
+        "hook_bn": "পুলিশ ক্লাবকে হারিয়ে এর্কসের জয়",
+        "kicker_bn": null,
+        "beats_bn": [
+          "২-০ গোলে জয়",
+          "এর্কস ক্রীড়া একাডেমী",
+          "পুলিশ ফুটবল ক্লাব"
+        ],
+        "share_value": false,
+        "question_bn": null
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T15:02:43.991234+00:00"
+      }
+    },
+    {
+      "story_id": "4cc3e142-21e8-5781-afb9-909e54830497",
+      "primary_category": "society_education",
+      "interest_categories": [
+        "society_education",
+        "economy_business",
+        "governance_law",
+        "world_diplomacy",
         "pop_culture"
       ],
       "region": "national",
       "tags": [
-        "#NotunKuri",
-        "#BTV",
-        "#BangladeshTelevision"
+        "#MostafaJamalHaider",
+        "#JatiyaParty",
+        "#Dhaka"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/2027-01/Screenshot%202027-01-02%20at%203.24.17%20PM.png",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/bf0934fb50f55c25019e647d35b74ba8.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T09:25:06+00:00",
+      "published_at": "2027-01-02T14:10:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.1119,
-      "sources": [
-        {
-          "name": "The Daily Star Entertainment",
-          "url": "https://www.thedailystar.net/culture/tv-film/news/notun-kuri-2026-regional-auditions-begin-today-4375786",
-          "title": "‘Notun Kuri 2026’ regional auditions begin today",
-          "snippet": "‘Notun Kuri 2026’ regional auditions begin today"
-        },
-        {
-          "name": "The Business Standard Splash",
-          "url": "https://www.tbsnews.net/splash/btv-begins-regional-auditions-notun-kuri-2026-1649656",
-          "title": "BTV begins regional auditions for Notun Kuri 2026",
-          "snippet": "BTV begins regional auditions for Notun Kuri 2026"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বাংলাদেশ টেলিভিশনের নতুন কুঁড়ির আঞ্চলিক প্রাক-বাছাই শুরু",
-        "title_en": "Regional auditions for Notun Kuri begin",
-        "summary_bn": "বাংলাদেশ টেলিভিশনের শিশু-কিশোর প্রতিভা অন্বেষণ প্রতিযোগিতা নতুন কুঁড়ি ২০২৬-এর আঞ্চলিক প্রাক-বাছাই শুরু হয়েছে।",
-        "summary_en": "Regional auditions for Bangladesh Television’s talent-hunt programme Notun Kuri 2026 began today.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "pop_culture"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T09:25:06+00:00",
-        "lead_bn": "বাংলাদেশ টেলিভিশনের শিশু-কিশোর প্রতিভা অন্বেষণ প্রতিযোগিতা নতুন কুঁড়ি ২০২৬-এর আঞ্চলিক প্রাক-বাছাই শুরু হয়েছে।",
-        "lead_en": "Regional auditions for Bangladesh Television’s talent-hunt programme Notun Kuri 2026 began today.",
-        "bullets_bn": [
-          "রামপুরায় বাংলাদেশ টেলিভিশন কেন্দ্রে ঢাকা-১ ও ঢাকা-২ অঞ্চলের প্রতিযোগিতায় উদ্বোধন করেন মহাপরিচালক কাজী জেসিন।",
-          "ঢাকা-১, ঢাকা-২, ঢাকা-৪ এবং ময়মনসিংহ অঞ্চলের বাছাই চলবে আগামী ৭ জানুয়ারি পর্যন্ত।",
-          "প্রতিযোগিতায় দুটি বয়স গ্রুপে ১৮টি বিভাগ রয়েছে এবং আঞ্চলিক পর্যায়ে যারা ইয়েস কার্ড পাবেন তারা বিভাগীয় রাউন্ডে যাবেন।"
-        ],
-        "bullets_en": [
-          "Director General Kazi Jesin inaugurated the event featuring contestants from the Dhaka-1 and Dhaka-2 regions at the BTV centre.",
-          "Auditions for Dhaka-1, Dhaka-2, Dhaka-4 and Mymensingh will continue until January 7.",
-          "The competition features 18 categories across two age groups, and contestants receiving a Yes Card qualify for the divisional round."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "মোস্তফা মনোয়ারের প্রযোজনায় ১৯৭৬ সালে বিটিভিতে প্রথম প্রচারিত হয় নতুন কুঁড়ি। দীর্ঘদিন বিরতির পর ২০২৫ সালে প্রতিযোগিতাটি পুনরায় শুরু হয়।",
-        "details_en": "Originally produced by Mustafa Monwar, Notun Kuri first aired on BTV in 1976 and returned in 2025 after a prolonged hiatus.",
-        "hook_bn": "নতুন কুঁড়ি ২০২৬-এর আঞ্চলিক প্রাক-বাছাই শুরু",
-        "kicker_bn": "নতুন কুঁড়ি",
-        "beats_bn": [
-          "বাছাই শুরু",
-          "বিটিভি কেন্দ্র",
-          "নতুন কুঁড়ি"
-        ],
-        "share_value": false,
-        "question_bn": "আপনার কি মনে আছে আপনার ছোটবেলায় কোন সাংস্কৃতিক প্রতিযোগিতায় অংশ নেওয়ার কথা?"
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T14:02:30.741912+00:00"
-      }
-    },
-    {
-      "story_id": "a54ab835-f255-55fa-a274-9a652d0ea82f",
-      "primary_category": "world_diplomacy",
-      "interest_categories": [
-        "world_diplomacy",
-        "economy_business"
-      ],
-      "region": "national",
-      "tags": [
-        "#BimanBangladeshAirlines",
-        "#FlightCancellation",
-        "#MiddleEast"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/biman_737.png",
-      "image_caption": null,
-      "published_at": "2027-01-02T13:35:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.1178,
+      "importance_score": 5.75,
+      "rank_score": 3.1458,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/aviation/biman-turns-back-dammam-flight-near-uae-airspace-cancels-dhaka-kuwait-service",
-          "title": "Biman turns back Dammam flight near UAE airspace, cancels Dhaka-Kuwait service",
-          "snippet": "Biman turns back Dammam flight near UAE airspace, cancels Dhaka-Kuwait service"
+          "url": "https://www.tbsnews.net/bangladesh/obituary/former-minister-mostafa-jamal-haider-dies-84-1649721",
+          "title": "Former minister Mostafa Jamal Haider dies at 84",
+          "snippet": "Former minister Mostafa Jamal Haider dies at 84"
         },
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/gcblrmi1su",
-          "title": "গন্তব্যে পৌঁছানোর আগেই ঢাকায় ফিরিয়ে আনা হচ্ছে বিমানের দাম্মামগামী ফ্লাইট, কুয়েতের ফ্লাইট বাতিল",
-          "snippet": "গন্তব্যে পৌঁছানোর আগেই ঢাকায় ফিরিয়ে আনা হচ্ছে বিমানের দাম্মামগামী ফ্লাইট, কুয়েতের ফ্লাইট বাতিল"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/national/biman-cancels-kuwait-flight-turns-back-dammam-flight",
-          "title": "Biman cancels Kuwait flight, turns back Dammam flight",
-          "snippet": "Biman cancels Kuwait flight, turns back Dammam flight"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/politics/post-1240279/",
+          "title": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার আর নেই",
+          "snippet": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার আর নেই"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মধ্যপ্রাচ্যের নিরাপত্তা পরিস্থিতিতে বিমানের দাম্মাম ফ্লাইট ফেরত ও কুয়েত ফ্লাইট বাতিল",
-        "title_en": "Biman turns back Dammam flight and cancels Kuwait service amid security concerns",
-        "summary_bn": "মধ্যপ্রাচ্যের নিরাপত্তা পরিস্থিতির কারণে বিমান বাংলাদেশ এয়ারলাইন্স তাদের ঢাকা থেকে দাম্মামগামী ফ্লাইট মাঝপথ থেকে ঢাকায় ফিরিয়ে এনেছে এবং কুয়েতের ফ্লাইট বাতিল করেছে।",
-        "summary_en": "Biman Bangladesh Airlines has turned back its Dhaka-Dammam flight and cancelled its scheduled Dhaka-Kuwait flight amid security concerns in the Middle East.",
+        "title_bn": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার মারা গেছেন",
+        "title_en": "Former minister Mostafa Jamal Haider dies",
+        "summary_bn": "জাতীয় পার্টি কাজী জাফর এর চেয়ারম্যান ও সাবেক মন্ত্রী মোস্তফা জামাল হায়দার ৮৪ বছর বয়সে ঢাকায় মারা গেছেন।",
+        "summary_en": "Mostafa Jamal Haider, chairman of the Jatiya Party Kazi Zafar and a former minister, died in Dhaka at age 84.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
+          "economy_business",
+          "governance_law",
           "world_diplomacy",
-          "economy_business"
+          "pop_culture"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T13:35:00+00:00",
-        "lead_bn": "মধ্যপ্রাচ্যের নিরাপত্তা পরিস্থিতির কারণে বিমান বাংলাদেশ এয়ারলাইন্স তাদের ঢাকা থেকে দাম্মামগামী ফ্লাইট মাঝপথ থেকে ঢাকায় ফিরিয়ে এনেছে এবং কুয়েতের ফ্লাইট বাতিল করেছে।",
-        "lead_en": "Biman Bangladesh Airlines has turned back its Dhaka-Dammam flight and cancelled its scheduled Dhaka-Kuwait flight amid security concerns in the Middle East.",
+        "published_at": "2027-01-02T14:10:00+00:00",
+        "lead_bn": "জাতীয় পার্টি কাজী জাফর এর চেয়ারম্যান ও সাবেক মন্ত্রী মোস্তফা জামাল হায়দার ৮৪ বছর বয়সে ঢাকায় মারা গেছেন।",
+        "lead_en": "Mostafa Jamal Haider, chairman of the Jatiya Party Kazi Zafar and a former minister, died in Dhaka at age 84.",
         "bullets_bn": [
-          "দাম্মামগামী ফ্লাইটটি সংযুক্ত আরব আমিরাতের আকাশসীমার কাছ থেকে ঢাকায় ফিরিয়ে আনা হয়।",
-          "যাত্রী ও ফ্লাইটের নিরাপত্তার কথা মাথায় রেখে এই জরুরি সিদ্ধান্ত নেওয়া হয়েছে বলে বিমান জানিয়েছে।",
-          "যাত্রীদের সংশোধিত সময়সূচি, বুকিং পরিবর্তন ও রিফান্ডের জন্য কল সেন্টার বা বিক্রয় অফিসে যোগাযোগ করতে বলা হয়েছে।"
+          "তিনি রাজধানীর ধানমন্ডির ল্যাবএইড হাসপাতালে চিকিৎসাধীন অবস্থায় মারা যান।",
+          "তার মৃত্যুর বিষয়টি নিশ্চিত করেছেন ১২ দলীয় জোটের সাবেক মুখপাত্র ও বিএনপি নেতা সৈয়দ এহসানুল হুদা।",
+          "থাইল্যান্ডে উন্নত চিকিৎসার জন্য যাওয়ার কথা থাকলেও বিমানবন্দরে শারীরিক অবস্থার অবনতি হলে তাকে হাসপাতালে নেওয়া হয়।"
         ],
         "bullets_en": [
-          "The Dammam-bound flight was turned back from an area near the United Arab Emirates' airspace.",
-          "The national flag carrier said the decision was taken with passenger and flight safety in mind in an emergency notice.",
-          "Passengers have been advised to contact the call centre or nearest sales office for revised schedules, rebooking and refunds."
+          "He breathed his last while undergoing treatment at LabAid Hospital in Dhanmondi, Dhaka.",
+          "His death was confirmed by Syed Ehsanul Huda, former spokesperson of the 12-Party Alliance and a BNP leader.",
+          "He was scheduled to travel to Thailand for advanced medical treatment, but was taken to the hospital after falling ill at the airport."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "বিমান জানিয়েছে তারা মধ্যপ্রাচ্যের পরিস্থিতি নিবিড়ভাবে পর্যবেক্ষণ করছে এবং ফ্লাইট পরিচালনার বিষয়ে পরবর্তী সিদ্ধান্ত নেওয়ার আগে পরিস্থিতি পর্যালোচনা করবে। যাত্রীদের যেকোনো সিদ্ধান্তের বিষয়ে জানানো হবে এবং সাময়িক অসুবিধার জন্য বিমান দুঃখ প্রকাশ করেছে। যাত্রীরা ১৩৬৩৬ বা +৮৮০৯৬১০৯১৩৬৩৬ নম্বরে যোগাযোগ করতে পারবেন।",
-        "details_en": "Biman said it was closely monitoring developments in the Middle East and would review the situation before deciding on further flight operations. Passengers can reach the airline at 13636 or +8809610913636, and the airline apologized for the temporary inconvenience.",
-        "hook_bn": "বিমানের দাম্মাম ফ্লাইট ফেরত ও কুয়েত ফ্লাইট বাতিল",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": "মোস্তফা জামাল হায়দার ১৯৪২ সালের ১০ ডিসেম্বর তৎকালীন ব্রিটিশ ভারতের বেঙ্গল প্রদেশের বাকেরগঞ্জ জেলার বড়ইবুনিয়া গ্রামে জন্মগ্রহণ করেন। তার বাবা ছিলেন মরহুম আবদুল গনি। অস্ট্রেলিয়া থেকে তার এক ছেলে দেশে ফেরার পর জানাজা ও দাফনের বিষয়ে সিদ্ধান্ত নেওয়া হবে।",
+        "details_en": "Mostafa Jamal Haider was born on 10 December 1942 in Baroibunia village in Bakerganj district of the Bengal Province of British India. His father was the late Abdul Gani. Decisions regarding his funeral will be made after one of his sons returns from Australia.",
+        "hook_bn": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার মারা গেছেন",
+        "kicker_bn": null,
         "beats_bn": [
-          "ফ্লাইট বাতিল",
-          "বিমান বাংলাদেশ",
-          "দাম্মাম ও কুয়েত"
-        ],
-        "share_value": true,
-        "question_bn": "মধ্যপ্রাচ্যের বর্তমান পরিস্থিতিতে বিমান যাত্রীদের জন্য আপনার কোনো পরামর্শ আছে কি?"
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 3,
-      "trending": false,
-      "social_appeal": 7.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T14:02:30.741912+00:00"
-      }
-    },
-    {
-      "story_id": "bb1cef88-b1e7-5ea4-9de5-2a13a443bd56",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness"
-      ],
-      "region": "national",
-      "tags": [
-        "#BCB",
-        "#BangladeshCricket",
-        "#CentralContract"
-      ],
-      "image_url": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8c3RhZGl1bSUyMGZvb3RiYWxsJTIwY3JpY2tldCUyMHNwb3J0cyUyMG1hdGNofGVufDF8MHx8fDE3OTg4OTg1MzF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
-      "image_caption": null,
-      "published_at": "2027-01-02T12:08:25+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 6.25,
-      "rank_score": 3.5027,
-      "sources": [
-        {
-          "name": "The Daily Star Sports",
-          "url": "https://www.thedailystar.net/sports/cricket/news/bcb-trims-central-contract-22-players-2027-4375861",
-          "title": "BCB trims central contract to 22 players for 2027",
-          "snippet": "BCB trims central contract to 22 players for 2027"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/sports/cricket/1196695",
-          "title": "কেন্দ্রীয় চুক্তিতে নেই মুশফিক, বাদ পড়লেন সৌম্য-সোহানসহ ৬জন",
-          "snippet": "কেন্দ্রীয় চুক্তিতে নেই মুশফিক, বাদ পড়লেন সৌম্য-সোহানসহ ৬জন"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "বিসিবি ২০২৭ সালের জন্য ২২ সদস্যের কেন্দ্রীয় চুক্তি ঘোষণা করেছে",
-        "title_en": "BCB trims central contract to 22 players for 2027",
-        "summary_bn": "বাংলাদেশ ক্রিকেট বোর্ড ২০২৭ সালের জন্য জাতীয় পুরুষ দলের কেন্দ্রীয় চুক্তি তালিকা ২৮ জন থেকে কমিয়ে ২২ জনে নামিয়ে এনেছে।",
-        "summary_en": "The Bangladesh Cricket Board has trimmed its national men's central contract list from 28 cricketers last year to 22 for 2027.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T12:08:25+00:00",
-        "lead_bn": "বাংলাদেশ ক্রিকেট বোর্ড ২০২৭ সালের জন্য জাতীয় পুরুষ দলের কেন্দ্রীয় চুক্তি তালিকা ২৮ জন থেকে কমিয়ে ২২ জনে নামিয়ে এনেছে।",
-        "lead_en": "The Bangladesh Cricket Board has trimmed its national men's central contract list from 28 cricketers last year to 22 for 2027.",
-        "bullets_bn": [
-          "লিটন দাস, নাজমুল হোসেন শান্ত, মেহেদী হাসান মিরাজ ও তাসকিন আহমেদ এ গ্রেড থেকে বি গ্রেডে নেমে গেছেন।",
-          "তৌহিদ হৃদয়, হাসান মাহমুদ ও নাহিদ রানাকে বি গ্রেড থেকে এ গ্রেডে উন্নীত করা হয়েছে।",
-          "মুশফিকুর রহিম ও সৌম্য সরকারসহ সাতজন খেলোয়াড় এবারের তালিকা থেকে বাদ পড়েছেন।"
-        ],
-        "bullets_en": [
-          "Litton Das, Najmul Hossain Shanto, Mehidy Hasan Miraz and Taskin Ahmed dropped from Category A to B.",
-          "Tawhid Hridoy, Hasan Mahmud and Nahid Rana have earned promotions from Category B to A.",
-          "Seven players from last year's contract have been left out, including veteran wicketkeeper-batter Mushfiqur Rahim."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "নতুন এই চুক্তি ১ জানুয়ারি থেকে ৩১ ডিসেম্বর সময়কাল কভার করবে। এই বছরও সর্বোচ্চ পারিশ্রমিকের এ প্লাস ক্যাটাগরিতে কোনো খেলোয়াড় নেই। পেসার এবাদত হোসেন নতুন মুখ হিসেবে ডি ক্যাটাগরিতে যুক্ত হয়েছেন।",
-        "details_en": "The board announced the new contract covering the period from January 1 to December 31, with no player included in the highest-paying A+ category this year as well. Pacer Ebadot Hossain is the only new addition to this year's list, placed in Category D.",
-        "hook_bn": "চুক্তিতে নেই মুশফিক, কমলো খেলোয়াড় সংখ্যা",
-        "kicker_bn": "ক্রিকেট সংবাদ",
-        "beats_bn": [
-          "নেই মুশফিক",
-          "বাংলাদেশ ক্রিকেট বোর্ড",
-          "২২ খেলোয়াড়"
+          "মারা গেছেন",
+          "সাবেক মন্ত্রী",
+          "মোস্তফা জামাল হায়দার"
         ],
         "share_value": false,
-        "question_bn": "জাতীয় দলের কেন্দ্রীয় চুক্তিতে এই পরিবর্তনগুলোকে আপনি কীভাবে দেখছেন?"
+        "question_bn": null
       },
-      "desk_importance": 6.0,
+      "desk_importance": 5.0,
       "outlet_count": 2,
-      "trending": false,
-      "social_appeal": 7.0,
+      "trending": true,
+      "social_appeal": 4.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T14:02:30.741912+00:00"
+        "checked_at": "2027-01-02T15:02:43.991234+00:00"
       }
     },
     {
-      "story_id": "83bd338e-708e-535e-91e2-d48629e8117f",
-      "primary_category": "governance_law",
+      "story_id": "8b9d1e73-07de-5397-9740-93445c5b3526",
+      "primary_category": "society_education",
       "interest_categories": [
+        "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#Bangladesh",
-        "#Governance"
+        "#SardarMdSakhawatHusain",
+        "#NarsingdiDistrictHospital",
+        "#NarsingdiMedicalCollege"
       ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-02%2Fzh5erwau%2FWhatsApp-Image-2027-01-02-at-7.31.07-PM.jpeg?w=1200&auto=format%2Ccompress",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/screenshot_2027-01-02_193056.png",
       "image_caption": null,
-      "published_at": "2027-01-02T13:27:11+00:00",
+      "published_at": "2027-01-02T13:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.5,
-      "rank_score": 2.9262,
+      "importance_score": 5.25,
+      "rank_score": 2.5234,
       "sources": [
         {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/capital/ewg5bym4vn",
-          "title": "জামায়াতের সমাবেশ ঘিরে যানজট, ঘণ্টার পর ঘণ্টা ভোগান্তিতে মানুষ",
-          "snippet": "জামায়াতের সমাবেশ ঘিরে যানজট, ঘণ্টার পর ঘণ্টা ভোগান্তিতে মানুষ"
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/advanced-healthcare-system-become-visible-country-within-year-sakhawat-1649691",
+          "title": "Advanced healthcare system to become visible in country within a year: Sakhawat",
+          "snippet": "Advanced healthcare system to become visible in country within a year: Sakhawat"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196712",
+          "title": "এক বছরের মধ্যে দেশে উন্নত চিকিৎসাব্যবস্থা দৃশ্যমান হবে",
+          "snippet": "এক বছরের মধ্যে দেশে উন্নত চিকিৎসাব্যবস্থা দৃশ্যমান হবে"
         }
       ],
       "daily_buzz": {
-        "title_bn": "জামায়াতের সমাবেশ ঘিরে যানজট, ভোগান্তিতে মানুষ",
-        "title_en": "Jamaat rally causes traffic congestion and public suffering",
-        "summary_bn": "রাজধানীর সোহরাওয়ার্দী উদ্যানে বাংলাদেশ জামায়াতে ইসলামীর জাতীয় সমাবেশ ঘিরে দুপুরের পর থেকে রাজধানীর বিভিন্ন এলাকায় যানজট ছড়িয়ে পড়ে।",
-        "summary_en": "Traffic congestion spread across various areas of the capital following the national rally of Bangladesh Jamaat-e-Islami at Suhrawardy Udyan.",
+        "title_bn": "এক বছরের মধ্যে দেশে উন্নত চিকিৎসাব্যবস্থা দৃশ্যমান হবে",
+        "title_en": "Advanced healthcare system to become visible in country within a year",
+        "summary_bn": "স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন আশা প্রকাশ করেছেন যে আগামী এক বছরের মধ্যে দেশে অত্যন্ত উন্নত মানের চিকিৎসাব্যবস্থা দৃশ্যমান হবে।",
+        "summary_en": "Health Minister Sardar Md Sakhawat Husain expressed hope that a highly advanced healthcare system would become visible in the country within a year.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
+          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T13:27:11+00:00",
-        "lead_bn": "রাজধানীর সোহরাওয়ার্দী উদ্যানে বাংলাদেশ জামায়াতে ইসলামীর জাতীয় সমাবেশ ঘিরে দুপুরের পর থেকে রাজধানীর বিভিন্ন এলাকায় যানজট ছড়িয়ে পড়ে।",
-        "lead_en": "Traffic congestion spread across various areas of the capital following the national rally of Bangladesh Jamaat-e-Islami at Suhrawardy Udyan.",
+        "published_at": "2027-01-02T13:30:00+00:00",
+        "lead_bn": "স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন আশা প্রকাশ করেছেন যে আগামী এক বছরের মধ্যে দেশে অত্যন্ত উন্নত মানের চিকিৎসাব্যবস্থা দৃশ্যমান হবে।",
+        "lead_en": "Health Minister Sardar Md Sakhawat Husain expressed hope that a highly advanced healthcare system would become visible in the country within a year.",
         "bullets_bn": [
-          "সমাবেশের উদ্দেশে আসা নেতা-কর্মী ও পরিবহনের চাপে সোহরাওয়ার্দী উদ্যানের আশপাশে যান চলাচল ধীর হয়ে যায়।",
-          "দুপুর থেকে শাহবাগ, নীলক্ষেত, কারওয়ান বাজার, ফার্মগেটসহ বিভিন্ন এলাকায় যানজট তৈরি হয়।",
-          "ডিএমপির ট্রাফিক বিভাগের অতিরিক্ত পুলিশ কমিশনার মো. আনিসুর রহমান জানান, পরিস্থিতি অসহনীয় পর্যায়ে পৌঁছায়নি।"
+          "মন্ত্রী নরসিংদী জেলা হাসপাতালে সার্জারি ও ইউরোলজি বিভাগের জন্য দুটি ল্যাপারোস্কোপি মেশিনের স্থাপন উদ্বোধন করেন।",
+          "সরকার ঘাটতি মেটাতে প্রায় ৫ হাজার ৮০০ জন চিকিৎসক নিয়োগের উদ্যোগ নিয়েছে।",
+          "নরসিংদী মেডিকেল কলেজ স্থাপনের প্রক্রিয়া শুরু হয়েছে এবং ৫০ জন শিক্ষার্থীর ভর্তি অনুমোদন দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "Traffic movement slowed down around Suhrawardy Udyan due to the pressure of leaders, activists, and transports coming for the rally.",
-          "Traffic congestion formed from afternoon in areas including Shahbagh, Nilkhet, Karwan Bazar, and Farmgate.",
-          "DMP Traffic Division Additional Police Commissioner Md. Anisur Rahman stated that the situation did not reach an unbearable level."
+          "The minister inaugurated the installation of two laparoscopic machines for surgery and urology at Narsingdi District Hospital.",
+          "The government has taken an initiative to recruit around 5,800 doctors to address the shortage.",
+          "The process of establishing Narsingdi Medical College has begun with admission approval granted for 50 students."
         ],
-        "impact_bn": "যানজটের কারণে সমাবেশে যোগ দিতে আসা ব্যক্তিদের পাশাপাশি সড়কে বের হওয়া সাধারণ যাত্রী ও পথচারীরা ভোগান্তিতে পড়েন।",
-        "impact_en": "Due to the traffic jam, ordinary passengers and pedestrians out on the roads suffered alongside those attending the rally.",
-        "details_bn": "জুলাই জাতীয় সনদ ও গণভোটের গণরায় বাস্তবায়ন, দ্রব্যমূল্যের ঊর্ধ্বগতি নিয়ন্ত্রণ এবং আইনশৃঙ্খলা পরিস্থিতির উন্নয়নের দাবিতে এই সমাবেশের আয়োজন করা হয়। সকাল পৌনে ১০টায় সাংস্কৃতিক অনুষ্ঠানের মধ্য দিয়ে কার্যক্রম শুরু হয়ে বেলা পৌনে দুটায় মূল সমাবেশ শুরু হয় এবং বিকেল সোয়া চারটার দিকে শেষ হয়।",
-        "details_en": "The rally was organized with various demands including the implementation of the July National Charter and referendum mandate, controlling the upward trend of commodity prices, and improving the law and order situation. Activities began with a cultural program at 9:45 am, the main rally started at 1:45 pm, and it ended around 4:15 pm.",
-        "hook_bn": "রাজধানীতে জামায়াতের সমাবেশ ঘিরে তীব্র যানজট",
-        "kicker_bn": "যানজট",
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "স্বাস্থ্যমন্ত্রী জানান, প্রধানমন্ত্রীর নির্বাচনী ইশতেহারের প্রতিশ্রুতির সঙ্গে সামঞ্জস্য রেখে সারা দেশে স্বাস্থ্যসেবার মান উন্নত করতে কাজ করছে সরকার। নরসিংদী মেডিকেল কলেজের একাডেমিক কার্যক্রম চলতি বছরের এপ্রিল-মে মাসে বিদ্যমান ভবন ব্যবহার করে শুরু হবে, পরবর্তীতে নির্ধারিত স্থানে নতুন ভবন নির্মিত হবে এবং বর্তমান ভবনটি ১২ তলা বিশিষ্ট করার পরিকল্পনা রয়েছে।",
+        "details_en": "The health minister said the government is working to improve healthcare services in line with the Prime Minister's election manifesto commitments. Academic activities at Narsingdi Medical College will begin in April-May this year using the existing building, with a new building to be constructed later and the current building planned for a 12-storey upgrade.",
+        "hook_bn": "এক বছরের মধ্যে উন্নত চিকিৎসাব্যবস্থা",
+        "kicker_bn": null,
         "beats_bn": [
-          "তীব্র যানজট",
-          "জামায়াতের সমাবেশ",
-          "রাজধানী জুড়ে ভোগান্তি"
+          "উন্নত চিকিৎসাব্যবস্থা",
+          "স্বাস্থ্যমন্ত্রী",
+          "এক বছর"
         ],
         "share_value": false,
-        "question_bn": "রাজধানীর সমাবেশে যাতায়াতে আপনাদের কেমন ভোগান্তি পোহাতে হয়েছে?"
+        "question_bn": "আপনার এলাকার হাসপাতালে স্বাস্থ্যসেবার মান উন্নত করতে কী করা উচিত বলে আপনি মনে করেন?"
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": true,
+      "outlet_count": 2,
+      "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T14:02:30.741912+00:00"
+        "checked_at": "2027-01-02T15:02:43.991234+00:00"
       }
     },
     {
-      "story_id": "25b49e6d-c794-550f-bb55-d25b61e9cc62",
+      "story_id": "dac84d24-d60c-5185-8879-5a9922e4b31d",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
         "economy_business",
+        "governance_law",
         "society_education"
       ],
       "region": "international",
       "tags": [
-        "#Kuwait",
-        "#Iran",
-        "#Egypt",
-        "#MinistryOfDefence"
+        "#MiddleEast",
+        "#MinistryOfForeignAffairs",
+        "#Bangladesh",
+        "#ForeignAffairs"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/screenshot_2027-01-02_190431.png",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2025/01/20/foreign_ministry.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T13:00:00+00:00",
+      "published_at": "2027-01-02T14:30:00+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.75,
-      "rank_score": 4.2935,
+      "importance_score": 6.5,
+      "rank_score": 4.0982,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/world/3-egyptian-nationals-killed-3-injured-iranian-attacks-kuwait-1649661",
-          "title": "3 Egyptian nationals killed, 3 injured in Iranian attacks on Kuwait",
-          "snippet": "3 Egyptian nationals killed, 3 injured in Iranian attacks on Kuwait"
-        },
-        {
-          "name": "Channel i",
-          "url": "https://www.channelionline.com/iran-attack-kills-three-kuwait/",
-          "title": "ইরানের হামলায় কুয়েতে তিনজন নিহত: সেনাবাহিনী",
-          "snippet": "ইরানের হামলায় কুয়েতে তিনজন নিহত: সেনাবাহিনী"
+          "url": "https://www.tbsnews.net/bangladesh/dhaka-issues-urgent-safety-advisory-bangladeshis-middle-east-1649731",
+          "title": "Dhaka issues urgent safety advisory for Bangladeshis in Middle East",
+          "snippet": "Dhaka issues urgent safety advisory for Bangladeshis in Middle East"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইরানের হামলায় কুয়েতে তিন মিশরীয় নাগরিক নিহত হয়েছেন",
-        "title_en": "Three Egyptian nationals killed in Iranian attacks on Kuwait",
-        "summary_bn": "ইরানের হামলায় কুয়েতে তিন মিশরীয় নাগরিক নিহত এবং আরও তিনজন আহত হয়েছেন বলে দেশটির প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে।",
-        "summary_en": "Three Egyptian nationals have been killed and three others injured in Kuwait following Iranian attacks, the country's Ministry of Defence said.",
+        "title_bn": "মধ্যপ্রাচ্যে বাংলাদেশিদের জন্য জরুরি নিরাপত্তা সতর্কতা জারি করল পররাষ্ট্র মন্ত্রণালয়",
+        "title_en": "Ministry of Foreign Affairs issues urgent safety advisory for Bangladeshis in Middle East",
+        "summary_bn": "মধ্যপ্রাচ্যে বসবাসরত বাংলাদেশিদের নিরাপত্তা পরিস্থিতির অবনতির প্রেক্ষাপটে সতর্কতা অবলম্বনের আহ্বান জানিয়েছে পররাষ্ট্র মন্ত্রণালয়।",
+        "summary_en": "The Ministry of Foreign Affairs has urged Bangladeshi nationals living in the Middle East to exercise caution amid the region's security situation.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
           "economy_business",
+          "governance_law",
           "society_education"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T13:00:00+00:00",
-        "lead_bn": "ইরানের হামলায় কুয়েতে তিন মিশরীয় নাগরিক নিহত এবং আরও তিনজন আহত হয়েছেন বলে দেশটির প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে।",
-        "lead_en": "Three Egyptian nationals have been killed and three others injured in Kuwait following Iranian attacks, the country's Ministry of Defence said.",
+        "published_at": "2027-01-02T14:30:00+00:00",
+        "lead_bn": "মধ্যপ্রাচ্যে বসবাসরত বাংলাদেশিদের নিরাপত্তা পরিস্থিতির অবনতির প্রেক্ষাপটে সতর্কতা অবলম্বনের আহ্বান জানিয়েছে পররাষ্ট্র মন্ত্রণালয়।",
+        "lead_en": "The Ministry of Foreign Affairs has urged Bangladeshi nationals living in the Middle East to exercise caution amid the region's security situation.",
         "bullets_bn": [
-          "প্রতিরক্ষা মন্ত্রণালয় জানিয়েছে, বেশ কয়েকটি এলাকায় প্রতিহত করা বায়বীয় হুমকির ধ্বংসাবশেষ পড়ার কারণে হতাহতের এই ঘটনা ঘটেছে।",
-          "কুয়েতের সশস্ত্র বাহিনী দেশের আকাশসীমায় একাধিক প্রতিকূল বায়বীয় হুমকি শনাক্ত ও প্রতিহত করেছে।",
-          "আহত তিনজন মিশরীয় নাগরিক বর্তমানে চিকিৎসা গ্রহণ করছেন।"
+          "যুদ্ধসংক্রান্ত কোনো ঘটনার ছবি বা ভিডিও ধারণ না করার অনুরোধ করা হয়েছে।",
+          "সামাজিক যোগাযোগমাধ্যমে যুদ্ধের ছবি, ভিডিও বা কোনো তথ্য শেয়ার করা থেকে বিরত থাকতে বলা হয়েছে।",
+          "জরুরি পরিস্থিতিতে নিকটস্থ বাংলাদেশ দূতাবাস বা মিশনে যোগাযোগের পরামর্শ দেওয়া হয়েছে।"
         ],
         "bullets_en": [
-          "The Ministry of Defence said the casualties occurred after debris from intercepted aerial threats fell in several areas.",
-          "Kuwait's armed forces detected and intercepted multiple hostile aerial threats within the country's airspace.",
-          "The three injured Egyptian nationals are currently receiving medical treatment."
+          "Bangladeshis were advised not to photograph or film war-related developments.",
+          "Citizens were asked not to share war-related images, videos or information on social media.",
+          "Bangladeshis were advised to contact the nearest Bangladesh embassy or mission in case of an emergency."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "কুয়েতের সশস্ত্র বাহিনী চলমান আঞ্চলিক সংঘাতের মধ্যে শত্রুভাবাপন্ন বায়বীয় হুমকি মোকাবেলায় তৎপর রয়েছে। দাপ্তরিক মুখপাত্র স্টাফ কর্নেল সৌদ আবদুল আজিজ আল-আতওয়ান জানিয়েছেন, আক্রমণগুলো বেশ কিছু গুরুত্বপূর্ণ ও বেসামরিক স্থাপনা এবং আবাসিক এলাকাকে লক্ষ্য করে চালানো হয়েছে।",
-        "details_en": "Kuwait's armed forces continued responding to hostile aerial threats amid the escalating regional conflict. Official spokesperson Staff Colonel Saud Abdulaziz Al-Atwan said the attacks had targeted several vital and civilian facilities, as well as residential areas, causing fatalities, injuries and material damage.",
-        "hook_bn": "ইরানের হামলায় কুয়েতে নিহত তিন",
-        "kicker_bn": null,
+        "details_bn": "২ জানুয়ারি তারিখে জারিকৃত এই জরুরি সতর্কবার্তায় স্থানীয় কর্তৃপক্ষের নির্দেশ মেনে নিরাপদ স্থানে থাকতে এবং অপ্রয়োজনীয় চলাচল এড়িয়ে চলতে বলা হয়েছে। নাগরিকদের স্বাগতিক দেশের সরকারি ঘোষণা ও নির্ভরযোগ্য গণমাধ্যম অনুসরণ করতে এবং সামাজিক যোগাযোগমাধ্যমে অপপ্রচার থেকে সতর্ক থাকতে বলা হয়েছে।",
+        "details_en": "In an urgent advisory issued on 2 January, the ministry asked Bangladeshis to follow local instructions, remain in safe locations, and avoid unnecessary movement. Citizens were also advised to follow reliable news outlets and official announcements while remaining cautious about unverified information on social media.",
+        "hook_bn": "মধ্যপ্রাচ্যে বাংলাদেশিদের জন্য জরুরি সতর্কতা",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "নিহত তিন",
-          "কুয়েতে",
-          "ইরানের হামলা"
+          "জরুরি সতর্কতা",
+          "মধ্যপ্রাচ্য",
+          "বাংলাদেশি নাগরিক"
         ],
-        "share_value": false,
+        "share_value": true,
         "question_bn": null
       },
       "desk_importance": 6.0,
-      "outlet_count": 2,
+      "outlet_count": 1,
       "trending": true,
-      "social_appeal": 6.0,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T14:02:30.741912+00:00"
+        "checked_at": "2027-01-02T15:02:43.991234+00:00"
       }
     },
     {
-      "story_id": "f85d1006-0409-59de-840b-ff9df317da62",
+      "story_id": "a737fe6e-7ffc-5f77-a071-2d7f8377d35c",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "economy_business"
+        "governance_law"
       ],
       "region": "international",
       "tags": [
-        "#USIranStrikes",
-        "#MiddleEastAirTravel",
-        "#DubaiAirport",
-        "#IraqAirspace"
+        "#GadiEisenkot",
+        "#Israel",
+        "#Iran",
+        "#TrueAlliance"
       ],
-      "image_url": "https://www.aljazeera.com/wp-content/uploads/2021/04/2019-02-15T101344Z_1018502762_RC1263A11080_RTRMADP_3_EMIRATES-DRONES.jpg?resize=1920%2C1440",
+      "image_url": "https://th-i.thgim.com/public/incoming/bqpo9s/article71884159.ece/alternates/LANDSCAPE_1200/Israel_Politics_17915.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T10:43:57+00:00",
+      "published_at": "2027-01-02T14:49:49+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.0666,
+      "rank_score": 2.4716,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
-          "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
-          "snippet": "New wave of US-Iran strikes disrupts air travel across Middle East"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/israels-campaign-against-iran-limited-in-scope-but-could-evolve-pm-eisenkot/article71884131.ece",
+          "title": "Israel’s campaign against Iran 'limited' in scope but could evolve: PM Eisenkot",
+          "snippet": "Israel’s campaign against Iran 'limited' in scope but could evolve: PM Eisenkot"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্র ও ইরানের নতুন হামলায় মধ্যপ্রাচ্যে বিমান চলাচল ব্যাহত",
-        "title_en": "New US-Iran strikes disrupt air travel across the Middle East",
-        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের বিমান হামলার পর মধ্যপ্রাচ্যজুড়ে বিমান চলাচলে বিঘ্ন ঘটেছে এবং বিভিন্ন দেশ আকাশসীমা বন্ধ ও ফ্লাইট বাতিল করেছে।",
-        "summary_en": "Flight disruptions have spread across the Middle East as airspace closures, cancellations and delays follow renewed US and Israeli air strikes on Iran.",
+        "title_bn": "ইসরায়েলের ইরান অভিযান সীমিত পরিসরের হবে বলে জানিয়েছেন প্রধানমন্ত্রী আইজেনকট",
+        "title_en": "Israel's campaign against Iran will be limited in scope, says PM Eisenkot",
+        "summary_bn": "ইসরায়েলের প্রধানমন্ত্রী গাদি আইজেনকট জানিয়েছেন, ইরানের বিরুদ্ধে তাদের সামরিক অভিযান সীমিত পরিসরের হবে তবে তা পরিবর্তিত হতে পারে।",
+        "summary_en": "Israeli Prime Minister Gadi Eisenkot said that Israel's military operation against Iran will be limited in scope but could change.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "economy_business"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T10:43:57+00:00",
-        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের বিমান হামলার পর মধ্যপ্রাচ্যজুড়ে বিমান চলাচলে বিঘ্ন ঘটেছে এবং বিভিন্ন দেশ আকাশসীমা বন্ধ ও ফ্লাইট বাতিল করেছে।",
-        "lead_en": "Flight disruptions have spread across the Middle East as airspace closures, cancellations and delays follow renewed US and Israeli air strikes on Iran.",
+        "published_at": "2027-01-02T14:49:49+00:00",
+        "lead_bn": "ইসরায়েলের প্রধানমন্ত্রী গাদি আইজেনকট জানিয়েছেন, ইরানের বিরুদ্ধে তাদের সামরিক অভিযান সীমিত পরিসরের হবে তবে তা পরিবর্তিত হতে পারে।",
+        "lead_en": "Israeli Prime Minister Gadi Eisenkot said that Israel's military operation against Iran will be limited in scope but could change.",
         "bullets_bn": [
-          "ইরাক ২৪ ঘণ্টার জন্য তাদের আকাশসীমা সব ফ্লাইটের জন্য বন্ধ ঘোষণা করেছে।",
-          "সংযুক্ত আরব আমিরাত এবং কাতার ফ্লাইট বিলম্ব ও বাতিলের কথা জানিয়েছে।",
-          "সৌদিয়া কুয়েত, আবুধাবি, দুবাই, দোহা এবং বাহরাইনের ফ্লাইট রোববার সকাল পর্যন্ত বাতিল করেছে।"
+          "যুক্তরাষ্ট্রের সঙ্গে প্রাথমিক পর্যায়ের আক্রমণকে অত্যন্ত সফল বলে উল্লেখ করেছেন প্রধানমন্ত্রী গাদি আইজেনকট।",
+          "অপারেশন ট্রু অ্যালায়েন্স নামের এই পরিকল্পনাটি নববর্ষের রাতে মন্ত্রিসভা অনুমোদন করেছিল।",
+          "অভিযানটি নির্ধারিত দিনে অপারেশনাল লক্ষ্য অর্জনের চেষ্টা করবে এবং আগেরটির চেয়ে ছোট হবে।"
         ],
         "bullets_en": [
-          "Iraq announced a 24-hour closure of its airspace to all flights.",
-          "The United Arab Emirates and Qatar reported delays and cancellations.",
-          "Saudia cancelled flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until Sunday morning."
+          "Prime Minister Gadi Eisenkot called the initial wave of strikes alongside the U.S. very successful.",
+          "The operation dubbed True Alliance had been approved by his Cabinet on New Year's Eve.",
+          "The operation will aim to achieve goals in planned days and be shorter than the previous one."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "যুক্তরাষ্ট্র ও ইসরায়েল ইরানে বিমান হামলা চালায়, যা ইরানের পারমাণবিক কর্মসূচি ও হরমুজ প্রণালী নিয়ে কয়েক মাসের অচলাবস্থার পর ১০ মাসব্যাপী যুদ্ধে সামরিক শত্রুতার বড় ধরনের পুনরুত্থান চিহ্নিত করে এবং সমগ্র অঞ্চলে ইরানি বিমান হামলার ঢেউ উসকে দেয়।",
-        "details_en": "The United States and Israel launched air strikes on Iran, marking a major resumption of military hostilities in the 10-month-old war after months of deadlocked talks over Iran's nuclear programme and the Strait of Hormuz, and igniting a wave of Iranian air attacks across the region.",
-        "hook_bn": "মধ্যপ্রাচ্যে বিমান চলাচল ব্যাহত",
+        "details_bn": "জরুরি মন্ত্রিসভার বৈঠকের শুরুতে প্রধানমন্ত্রী গাদি আইজেনকট জানান, অভিযানটি প্রতিরক্ষা ও আক্রমণ উভয় ক্ষেত্রেই অত্যন্ত সফল ১২ থেকে ১৪ ঘণ্টা দিয়ে শুরু হয়েছে। তিনি বলেন, মার্কিন ও ইসরায়েলি সামরিক প্রধানরা এই পরিকল্পনা নিয়ে দীর্ঘ সময় ধরে কাজ করেছেন। এর আগে গত বছরের ফেব্রুয়ারি মাসে যৌথ সামরিক অভিযান শুরু হয়ে ৪০ দিন ধরে চলেছিল।",
+        "details_en": "At the start of an emergency Cabinet meeting, Prime Minister Gadi Eisenkot said the operation began with 12-14 very successful hours in defence and attack. He said U.S. and Israeli military chiefs had been working on this plan for a long time. The previous joint military campaign against Iran began in February last year and continued for 40 days.",
+        "hook_bn": "'সীমিত পরিসরের অভিযান কিন্তু পরিবর্তিত হতে পারে'",
         "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "বিমান চলাচল ব্যাহত",
-          "মধ্যপ্রাচ্য",
-          "ফ্লাইট বাতিল"
+          "সীমিত অভিযান",
+          "ইসরায়েল ও ইরান",
+          "১২-১৪ ঘণ্টার হামলা"
         ],
-        "share_value": true,
-        "question_bn": "মধ্যপ্রাচ্যে আপনার পরিচিত কেউ কি ফ্লাইট বিলম্ব বা বাতিলের মুখে পড়েছেন?"
+        "share_value": false,
+        "question_bn": null
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T14:02:30.741912+00:00"
+        "checked_at": "2027-01-02T15:02:43.991234+00:00"
       }
     }
   ]
