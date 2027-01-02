@@ -1,399 +1,380 @@
 {
-  "updated_at": "2027-01-02T15:01:07.301747",
-  "total_stories": 5,
+  "updated_at": "2027-01-02T16:00:51.254456",
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "767bdf26-6243-5b04-9556-eb5895cbbbcb",
+      "story_id": "d83ec9be-91fc-51cd-8cbc-6e79420554d8",
       "primary_category": "sports_fitness",
       "interest_categories": [
-        "sports_fitness",
-        "governance_law",
-        "world_diplomacy"
+        "sports_fitness"
       ],
-      "region": "national",
+      "region": "international",
       "tags": [
-        "#SabinaKhatun",
-        "#WomensFootballLeague",
-        "#ARKS",
-        "#ChandpurSportingClub"
+        "#ManchesterUnited",
+        "#Brighton",
+        "#PremierLeague"
       ],
-      "image_url": "https://www.thedailystar.net/sites/default/files/2027-01/Arks.jpg",
+      "image_url": "https://www.thedailystar.net/sites/default/files/2027-01/Brighton.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T13:44:03+00:00",
+      "published_at": "2027-01-02T14:52:28+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.32,
+      "importance_score": 6.25,
+      "rank_score": 3.6524,
       "sources": [
         {
           "name": "The Daily Star Sports",
-          "url": "https://www.thedailystar.net/sports/football/news/sabina-co-drive-arks-opening-win-star-studded-chandpur-stumble-4375921",
-          "title": "Sabina &amp; Co drive ARKS to opening win, star-studded Chandpur stumble",
-          "snippet": "Sabina &amp; Co drive ARKS to opening win, star-studded Chandpur stumble"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "সাবিনার গোলে এর্কস ক্রীড়া একাডেমির জয় এবং চন্দপুরের হার",
-        "title_en": "Sabina leads ARKS to win as Chandpur suffers defeat",
-        "summary_bn": "মহিলা ফুটবল লিগে সাবিনা খাতুনের ফেরার ম্যাচে বাংলাদেশ পুলিশ ফুটবল ক্লাবকে ২-০ গোলে হারিয়েছে নবাগত এর্কস ক্রীড়া একাডেমী।",
-        "summary_en": "Newcomers ARKS Krira Academy started their Women's Football League campaign with a 2-0 victory over Bangladesh Police Football Club.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness",
-          "governance_law",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T13:44:03+00:00",
-        "lead_bn": "মহিলা ফুটবল লিগে সাবিনা খাতুনের ফেরার ম্যাচে বাংলাদেশ পুলিশ ফুটবল ক্লাবকে ২-০ গোলে হারিয়েছে নবাগত এর্কস ক্রীড়া একাডেমী।",
-        "lead_en": "Newcomers ARKS Krira Academy started their Women's Football League campaign with a 2-0 victory over Bangladesh Police Football Club.",
-        "bullets_bn": [
-          "ম্যাচের ৭৯তম মিনিটে সাবিনার কর্নার থেকে হেডে গোল করেন শামসুন্নাহার।",
-          "৮৯তম মিনিটে মনিকা চাকমার পাস থেকে এর্কসের হয়ে দ্বিতীয় গোলটি করেন আলমিনা।",
-          "দিনের অন্য ম্যাচে বাংলাদেশ সেনাবাহিনী ক্রীড়া ক্লাবের কাছে ১-০ গোলে হেরেছে তারকাখচিত চাঁদপুর স্পোর্টিং ক্লাব।"
-        ],
-        "bullets_en": [
-          "Shamsunnahar headed home from Sabina's corner in the 79th minute to give ARKS the breakthrough.",
-          "Almina sealed the victory in the 89th minute by finishing off a pass from Monika Chakma.",
-          "Earlier in the day, star-studded Chandpur Sporting Club suffered a 1-0 defeat against Bangladesh Army Sports Club."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "প্রায় দুই বছর মূলধারার দেশীয় ও আন্তর্জাতিক ফুটবল থেকে দূরে থাকার পর লিগ ম্যাচে ফিরেছেন সাবেক বাংলাদেশ নারী জাতীয় দলের অধিনায়ক সাবিনা খাতুন। ২০২৪ সাফ উইমেন্স চ্যাম্পিয়নশিপের পর থেকে জাতীয় দলের বাইরে থাকা সাবিনা, মাসুরা পারভিন, সুমাইয়া ও সানজিদা আক্তার বিদেশ ও ফুটসাল লিগে খেললেও গত মৌসুমের দেশীয় লিগে খেলেননি।",
-        "details_en": "Former Bangladesh women's national team captain Sabina Khatun returned to league action after nearly two years away from mainstream domestic and international football. Sabina, Masura Parvin, Sumaiya and Sanjida Akter had been out of the national setup since the 2024 SAFF Women's Championship, spending time in overseas leagues and futsal competitions while missing last season's domestic league.",
-        "hook_bn": "পুলিশ ক্লাবকে হারিয়ে এর্কসের জয়",
-        "kicker_bn": null,
-        "beats_bn": [
-          "২-০ গোলে জয়",
-          "এর্কস ক্রীড়া একাডেমী",
-          "পুলিশ ফুটবল ক্লাব"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 5.0,
-      "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 5.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T15:02:43.991234+00:00"
-      }
-    },
-    {
-      "story_id": "4cc3e142-21e8-5781-afb9-909e54830497",
-      "primary_category": "society_education",
-      "interest_categories": [
-        "society_education",
-        "economy_business",
-        "governance_law",
-        "world_diplomacy",
-        "pop_culture"
-      ],
-      "region": "national",
-      "tags": [
-        "#MostafaJamalHaider",
-        "#JatiyaParty",
-        "#Dhaka"
-      ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/bf0934fb50f55c25019e647d35b74ba8.jpg",
-      "image_caption": null,
-      "published_at": "2027-01-02T14:10:00+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.75,
-      "rank_score": 3.1458,
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/obituary/former-minister-mostafa-jamal-haider-dies-84-1649721",
-          "title": "Former minister Mostafa Jamal Haider dies at 84",
-          "snippet": "Former minister Mostafa Jamal Haider dies at 84"
+          "url": "https://www.thedailystar.net/sports/football/news/brighton-halt-man-utd-revival-six-goal-thriller-4375941",
+          "title": "Brighton halt Man Utd revival in six-goal thriller",
+          "snippet": "Brighton halt Man Utd revival in six-goal thriller"
         },
         {
-          "name": "Sarabangla",
-          "url": "https://sarabangla.net/politics/post-1240279/",
-          "title": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার আর নেই",
-          "snippet": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার আর নেই"
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+          "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
+          "snippet": "Brighton beat Manchester United 4-2 to move second in Premier League"
+        },
+        {
+          "name": "Channel i",
+          "url": "https://www.channelionline.com/manchester-united-start-year-defeat-brighton/",
+          "title": "ব্রাইটনে বিধ্বস্ত হয়ে বছর শুরু ম্যানচেস্টার ইউনাইটেডের",
+          "snippet": "ব্রাইটনে বিধ্বস্ত হয়ে বছর শুরু ম্যানচেস্টার ইউনাইটেডের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার মারা গেছেন",
-        "title_en": "Former minister Mostafa Jamal Haider dies",
-        "summary_bn": "জাতীয় পার্টি কাজী জাফর এর চেয়ারম্যান ও সাবেক মন্ত্রী মোস্তফা জামাল হায়দার ৮৪ বছর বয়সে ঢাকায় মারা গেছেন।",
-        "summary_en": "Mostafa Jamal Haider, chairman of the Jatiya Party Kazi Zafar and a former minister, died in Dhaka at age 84.",
+        "title_bn": "ব্রাইটনের কাছে হেরে গেল ম্যানচেস্টার ইউনাইটেড",
+        "title_en": "Brighton defeat Manchester United in six-goal thriller",
+        "summary_bn": "ইংলিশ প্রিমিয়ার লিগে ব্রাইটনের কাছে ৪-২ গোলে হেরে গেছে ম্যানচেস্টার ইউনাইটেড।",
+        "summary_en": "Manchester United suffered a 4-2 defeat against Brighton in the Premier League.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
-          "economy_business",
-          "governance_law",
-          "world_diplomacy",
-          "pop_culture"
+          "sports_fitness"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T14:10:00+00:00",
-        "lead_bn": "জাতীয় পার্টি কাজী জাফর এর চেয়ারম্যান ও সাবেক মন্ত্রী মোস্তফা জামাল হায়দার ৮৪ বছর বয়সে ঢাকায় মারা গেছেন।",
-        "lead_en": "Mostafa Jamal Haider, chairman of the Jatiya Party Kazi Zafar and a former minister, died in Dhaka at age 84.",
+        "published_at": "2027-01-02T14:52:28+00:00",
+        "lead_bn": "ইংলিশ প্রিমিয়ার লিগে ব্রাইটনের কাছে ৪-২ গোলে হেরে গেছে ম্যানচেস্টার ইউনাইটেড।",
+        "lead_en": "Manchester United suffered a 4-2 defeat against Brighton in the Premier League.",
         "bullets_bn": [
-          "তিনি রাজধানীর ধানমন্ডির ল্যাবএইড হাসপাতালে চিকিৎসাধীন অবস্থায় মারা যান।",
-          "তার মৃত্যুর বিষয়টি নিশ্চিত করেছেন ১২ দলীয় জোটের সাবেক মুখপাত্র ও বিএনপি নেতা সৈয়দ এহসানুল হুদা।",
-          "থাইল্যান্ডে উন্নত চিকিৎসার জন্য যাওয়ার কথা থাকলেও বিমানবন্দরে শারীরিক অবস্থার অবনতি হলে তাকে হাসপাতালে নেওয়া হয়।"
+          "ম্যাচে ব্রাইটনের হয়ে প্রথম গোলটি করেন ম্যাক্সিম ডি কুইপার।",
+          "দ্বিতীয়ার্ধের শুরুতে মাত্র ছয় মিনিটে তিনটি গোল হয়।",
+          "এই জয়ে ব্রাইটনের পয়েন্ট দাঁড়িয়েছে টেবিলে দ্বিতীয় স্থানে।"
         ],
         "bullets_en": [
-          "He breathed his last while undergoing treatment at LabAid Hospital in Dhanmondi, Dhaka.",
-          "His death was confirmed by Syed Ehsanul Huda, former spokesperson of the 12-Party Alliance and a BNP leader.",
-          "He was scheduled to travel to Thailand for advanced medical treatment, but was taken to the hospital after falling ill at the airport."
+          "Maxim De Cuyper scored the opening goal for the home team.",
+          "Three goals were scored in the early minutes of the second half within six minutes.",
+          "The victory lifted Brighton to second place in the Premier League table."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "মোস্তফা জামাল হায়দার ১৯৪২ সালের ১০ ডিসেম্বর তৎকালীন ব্রিটিশ ভারতের বেঙ্গল প্রদেশের বাকেরগঞ্জ জেলার বড়ইবুনিয়া গ্রামে জন্মগ্রহণ করেন। তার বাবা ছিলেন মরহুম আবদুল গনি। অস্ট্রেলিয়া থেকে তার এক ছেলে দেশে ফেরার পর জানাজা ও দাফনের বিষয়ে সিদ্ধান্ত নেওয়া হবে।",
-        "details_en": "Mostafa Jamal Haider was born on 10 December 1942 in Baroibunia village in Bakerganj district of the Bengal Province of British India. His father was the late Abdul Gani. Decisions regarding his funeral will be made after one of his sons returns from Australia.",
-        "hook_bn": "সাবেক মন্ত্রী মোস্তফা জামাল হায়দার মারা গেছেন",
+        "details_bn": "মরিসিও পচেত্তিনোর দল এর আগে দুটি ম্যাচ জিতেছিল। ফাবিয়ান হুরজেলের দলের বিপক্ষে এই হারের ফলে ম্যানচেস্টার ইউনাইটেড ১৬তম স্থানে নেমে গেছে।",
+        "details_en": "Mauricio Pochettino's side had won their past two games before coming unstuck against Fabian Hurzeler's team, dropping to 16th spot.",
+        "hook_bn": "ব্রাইটনের কাছে ৪-২ গোলে হারল ম্যানচেস্টার ইউনাইটেড",
         "kicker_bn": null,
         "beats_bn": [
-          "মারা গেছেন",
-          "সাবেক মন্ত্রী",
-          "মোস্তফা জামাল হায়দার"
+          "৪-২ গোলে হার",
+          "ম্যানচেস্টার ইউনাইটেড",
+          "ব্রাইটন"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
-      "outlet_count": 2,
-      "trending": true,
-      "social_appeal": 4.0,
+      "desk_importance": 6.0,
+      "outlet_count": 3,
+      "trending": false,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T15:02:43.991234+00:00"
+        "checked_at": "2027-01-02T16:02:44.536694+00:00"
       }
     },
     {
-      "story_id": "8b9d1e73-07de-5397-9740-93445c5b3526",
-      "primary_category": "society_education",
+      "story_id": "ca0fa196-b3a2-5f6f-9ca6-baebe92925ab",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "society_education",
         "governance_law"
       ],
       "region": "national",
       "tags": [
-        "#SardarMdSakhawatHusain",
-        "#NarsingdiDistrictHospital",
-        "#NarsingdiMedicalCollege"
+        "#Bangladesh",
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/screenshot_2027-01-02_193056.png",
+      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-28%2Fx8b44hvl%2FSajeeb-Wazed-Joy.jpg?w=1200&auto=format%2Ccompress",
       "image_caption": null,
-      "published_at": "2027-01-02T13:30:00+00:00",
+      "published_at": "2027-01-02T14:46:18+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.25,
-      "rank_score": 2.5234,
+      "importance_score": 6.25,
+      "rank_score": 3.6309,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/advanced-healthcare-system-become-visible-country-within-year-sakhawat-1649691",
-          "title": "Advanced healthcare system to become visible in country within a year: Sakhawat",
-          "snippet": "Advanced healthcare system to become visible in country within a year: Sakhawat"
+          "name": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/capital/xsb4a22ubo",
+          "title": "সজীব ওয়াজেদ জয়ের বিরুদ্ধে রাষ্ট্রদ্রোহের লিখিত অভিযোগ",
+          "snippet": "সজীব ওয়াজেদ জয়ের বিরুদ্ধে রাষ্ট্রদ্রোহের লিখিত অভিযোগ"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1196712",
-          "title": "এক বছরের মধ্যে দেশে উন্নত চিকিৎসাব্যবস্থা দৃশ্যমান হবে",
-          "snippet": "এক বছরের মধ্যে দেশে উন্নত চিকিৎসাব্যবস্থা দৃশ্যমান হবে"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/national/complaint-seeks-sedition-proceeding-against-sajeeb-wazed-joy",
+          "title": "Complaint seeks sedition proceeding against Sajeeb Wazed Joy",
+          "snippet": "Complaint seeks sedition proceeding against Sajeeb Wazed Joy"
         }
       ],
       "daily_buzz": {
-        "title_bn": "এক বছরের মধ্যে দেশে উন্নত চিকিৎসাব্যবস্থা দৃশ্যমান হবে",
-        "title_en": "Advanced healthcare system to become visible in country within a year",
-        "summary_bn": "স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন আশা প্রকাশ করেছেন যে আগামী এক বছরের মধ্যে দেশে অত্যন্ত উন্নত মানের চিকিৎসাব্যবস্থা দৃশ্যমান হবে।",
-        "summary_en": "Health Minister Sardar Md Sakhawat Husain expressed hope that a highly advanced healthcare system would become visible in the country within a year.",
+        "title_bn": "সজীব ওয়াজেদ জয়ের বিরুদ্ধে রাষ্ট্রদ্রোহের লিখিত অভিযোগ",
+        "title_en": "Complaint seeks sedition proceeding against Sajeeb Wazed Joy",
+        "summary_bn": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ছেলে সজীব ওয়াজেদ জয়ের বিরুদ্ধে শাহবাগ থানায় রাষ্ট্রদ্রোহের লিখিত অভিযোগ করা হয়েছে।",
+        "summary_en": "A written sedition complaint has been filed against Sajeeb Wazed Joy, son of ousted prime minister Sheikh Hasina, at Shahbagh police station.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "society_education",
           "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T13:30:00+00:00",
-        "lead_bn": "স্বাস্থ্যমন্ত্রী সরদার মো. সাখাওয়াত হোসেন আশা প্রকাশ করেছেন যে আগামী এক বছরের মধ্যে দেশে অত্যন্ত উন্নত মানের চিকিৎসাব্যবস্থা দৃশ্যমান হবে।",
-        "lead_en": "Health Minister Sardar Md Sakhawat Husain expressed hope that a highly advanced healthcare system would become visible in the country within a year.",
+        "published_at": "2027-01-02T14:46:18+00:00",
+        "lead_bn": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার ছেলে সজীব ওয়াজেদ জয়ের বিরুদ্ধে শাহবাগ থানায় রাষ্ট্রদ্রোহের লিখিত অভিযোগ করা হয়েছে।",
+        "lead_en": "A written sedition complaint has been filed against Sajeeb Wazed Joy, son of ousted prime minister Sheikh Hasina, at Shahbagh police station.",
         "bullets_bn": [
-          "মন্ত্রী নরসিংদী জেলা হাসপাতালে সার্জারি ও ইউরোলজি বিভাগের জন্য দুটি ল্যাপারোস্কোপি মেশিনের স্থাপন উদ্বোধন করেন।",
-          "সরকার ঘাটতি মেটাতে প্রায় ৫ হাজার ৮০০ জন চিকিৎসক নিয়োগের উদ্যোগ নিয়েছে।",
-          "নরসিংদী মেডিকেল কলেজ স্থাপনের প্রক্রিয়া শুরু হয়েছে এবং ৫০ জন শিক্ষার্থীর ভর্তি অনুমোদন দেওয়া হয়েছে।"
+          "বাংলাদেশ মঞ্চের সদস্যসচিব মো. ফুয়াদ সাকী শাহবাগ থানায় এই লিখিত অভিযোগ করেন।",
+          "অভিযোগে দণ্ডবিধির ১২৪ক, ১২২ এবং ১২১ক ধারার প্রয়োগযোগ্যতা বিবেচনার আবেদন জানানো হয়েছে।",
+          "অভিযোগটি গ্রহণ করা হয়েছে এবং সিদ্ধান্তের জন্য মন্ত্রণালয়ে পাঠানো হবে।"
         ],
         "bullets_en": [
-          "The minister inaugurated the installation of two laparoscopic machines for surgery and urology at Narsingdi District Hospital.",
-          "The government has taken an initiative to recruit around 5,800 doctors to address the shortage.",
-          "The process of establishing Narsingdi Medical College has begun with admission approval granted for 50 students."
+          "Md Fuad Saki, member secretary of Bangladesh Mancha, filed the written complaint at Shahbagh police station.",
+          "The complaint requests consideration of applying sections 124A, 122 and 121A of the Penal Code.",
+          "The complaint has been accepted and will be sent to the ministry for a decision."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "স্বাস্থ্যমন্ত্রী জানান, প্রধানমন্ত্রীর নির্বাচনী ইশতেহারের প্রতিশ্রুতির সঙ্গে সামঞ্জস্য রেখে সারা দেশে স্বাস্থ্যসেবার মান উন্নত করতে কাজ করছে সরকার। নরসিংদী মেডিকেল কলেজের একাডেমিক কার্যক্রম চলতি বছরের এপ্রিল-মে মাসে বিদ্যমান ভবন ব্যবহার করে শুরু হবে, পরবর্তীতে নির্ধারিত স্থানে নতুন ভবন নির্মিত হবে এবং বর্তমান ভবনটি ১২ তলা বিশিষ্ট করার পরিকল্পনা রয়েছে।",
-        "details_en": "The health minister said the government is working to improve healthcare services in line with the Prime Minister's election manifesto commitments. Academic activities at Narsingdi Medical College will begin in April-May this year using the existing building, with a new building to be constructed later and the current building planned for a 12-storey upgrade.",
-        "hook_bn": "এক বছরের মধ্যে উন্নত চিকিৎসাব্যবস্থা",
-        "kicker_bn": null,
+        "details_bn": "অভিযোগকারী ফুয়াদ সাকী উল্লেখ করেন, ভারতীয় সংবাদমাধ্যম এনডিটিভিকে দেওয়া সজীব ওয়াজেদ জয়ের একটি সাক্ষাৎকার তিনি সামাজিক যোগাযোগমাধ্যমে দেখতে পান। ওই সাক্ষাৎকারে জয় বাংলাদেশের বিরুদ্ধে ভারতের সর্বাত্মক প্রভাব ও শক্তি প্রয়োগ এবং নিষেধাজ্ঞা আরোপের আহ্বান জানান। পাশাপাশি বাংলাদেশকে ভারতের পূর্বাঞ্চলীয় সীমান্তের নিরাপত্তার জন্য হুমকি এবং আরেকটি পাকিস্তানে পরিণত হওয়ার সঙ্গে তুলনা করা হয়েছে বলে অভিযোগে উল্লেখ করা হয়।",
+        "details_en": "Complainant Fuad Saki stated that he saw on social media an interview given by Sajeeb Wazed Joy to Indian media outlet NDTV. In that interview, Joy called for India's comprehensive influence and use of force as well as sanctions against Bangladesh. The complaint also stated that Bangladesh was presented as a threat to the security of India's eastern border and compared to becoming another Pakistan.",
+        "hook_bn": "সজীব ওয়াজেদ জয়ের বিরুদ্ধে রাষ্ট্রদ্রোহের অভিযোগ",
+        "kicker_bn": "রাষ্ট্রদ্রোহ অভিযোগ",
         "beats_bn": [
-          "উন্নত চিকিৎসাব্যবস্থা",
-          "স্বাস্থ্যমন্ত্রী",
-          "এক বছর"
+          "রাষ্ট্রদ্রোহের অভিযোগ",
+          "শাহবাগ থানা",
+          "সজীব ওয়াজেদ জয়"
         ],
         "share_value": false,
-        "question_bn": "আপনার এলাকার হাসপাতালে স্বাস্থ্যসেবার মান উন্নত করতে কী করা উচিত বলে আপনি মনে করেন?"
+        "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 2,
+      "trending": false,
+      "social_appeal": 7.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T16:02:44.536694+00:00"
+      }
+    },
+    {
+      "story_id": "15590f93-916c-5ad1-a47c-12b12472d948",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "governance_law"
+      ],
+      "region": "national",
+      "tags": [
+        "#DhakaStockExchange",
+        "#DSEX",
+        "#StockMarket"
+      ],
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2024/11/05/dsex.png",
+      "image_caption": null,
+      "published_at": "2027-01-02T15:45:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 6.0,
+      "rank_score": 3.5407,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/stocks/political-easing-lifts-dsex-118-points-final-trading-week-2026-1649781",
+          "title": "Political easing lifts DSEX 118 points in final trading week of 2026",
+          "snippet": "Political easing lifts DSEX 118 points in final trading week of 2026"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "রাজনৈতিক অনিশ্চয়তা কাটায় ২০২৬ সালের শেষ সপ্তাহে ডিএসইর সূচক বেড়েছে ১১৮ পয়েন্ট।",
+        "title_en": "Political easing lifts DSEX 118 points in final trading week of 2026.",
+        "summary_bn": "রাজনৈতিক অনিশ্চয়তা কমায় বিনিয়োগকারীদের আস্থা ফিরে আসায় ঢাকা স্টক এক্সচেঞ্জের প্রধান সূচক ১১৮ পয়েন্ট বেড়েছে।",
+        "summary_en": "Easing political uncertainty helped restore investor confidence, lifting the Dhaka Stock Exchange benchmark index by 118 points.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "governance_law"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T15:45:00+00:00",
+        "lead_bn": "রাজনৈতিক অনিশ্চয়তা কমায় বিনিয়োগকারীদের আস্থা ফিরে আসায় ঢাকা স্টক এক্সচেঞ্জের প্রধান সূচক ১১৮ পয়েন্ট বেড়েছে।",
+        "lead_en": "Easing political uncertainty helped restore investor confidence, lifting the Dhaka Stock Exchange benchmark index by 118 points.",
+        "bullets_bn": [
+          "চার কার্যদিবসে ডিএসইএক্স সূচক ২ দশমিক ১১ শতাংশ বেড়ে ৫ হাজার ৭২৩ পয়েন্টে দাঁড়িয়েছে।",
+          "ডিএস৩০ সূচক ৩৪ পয়েন্ট এবং ডিএসইএস শরিয়াহ সূচক ১৪ পয়েন্ট বৃদ্ধি পেয়েছে।",
+          "গড় দৈনিক লেনদেন ৭ দশমিক ১৭ শতাংশ বেড়ে ৯৬০ কোটি টাকায় উন্নীত হয়েছে।"
+        ],
+        "bullets_en": [
+          "Over four trading sessions, the DSEX rose 2.11 percent to close at 5,723 points.",
+          "The DS30 index gained 34 points and the DSES Shariah index rose 14 points.",
+          "Average daily turnover increased 7.17 percent to Tk960 crore."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাজারের সাপ্তাহিক পর্যালোচনা অনুযায়ী, রাজনৈতিক উত্তেজনা হ্রাসের ফলে পুঁজিম বাজারে বিনিয়োগকারীদের অংশগ্রহণ ও শেয়ারের চাহিদা পুনরুজ্জীবিত হয়েছে। এই সপ্তাহে চার কার্যদিবসের মধ্যে মোট লেনদেন দাঁড়িয়েছে ৩ হাজার ৮৪০ দশমিক ৯২ কোটি টাকা। বাজার ইতিবাচক ধারায় থেকে ২২৭টি কোম্পানির শেয়ারের দাম বাড়ার বিপরীতে ১১৯টির কমেছে এবং ৩৭টির দাম অপরিবর্তিত ছিল।",
+        "details_en": "According to the weekly market review, easing political tensions restored investor confidence and revived appetite for equities. Total weekly turnover stood at Tk3,840.92 crore over four trading sessions, with 227 securities advancing against 119 declining and 37 remaining unchanged.",
+        "hook_bn": "শেয়ার বাজারে সূচক বাড়ল ১১৮ পয়েন্ট",
+        "kicker_bn": "বাজারের খবর",
+        "beats_bn": [
+          "সূচক বাড়ল",
+          "ঢাকা স্টক এক্সচেঞ্জ",
+          "১১৮ পয়েন্ট"
+        ],
+        "share_value": false,
+        "question_bn": "শেয়ার বাজারের এই গতিশীলতা নিয়ে আপনার কী মনে হয়?"
+      },
+      "desk_importance": 6.0,
+      "outlet_count": 1,
       "trending": false,
       "social_appeal": 6.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T15:02:43.991234+00:00"
+        "checked_at": "2027-01-02T16:02:44.536694+00:00"
       }
     },
     {
-      "story_id": "dac84d24-d60c-5185-8879-5a9922e4b31d",
-      "primary_category": "world_diplomacy",
+      "story_id": "755645c5-0e71-5915-9f07-b8d8550f6160",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "world_diplomacy",
-        "economy_business",
-        "governance_law",
-        "society_education"
+        "governance_law"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#MiddleEast",
-        "#MinistryOfForeignAffairs",
         "#Bangladesh",
-        "#ForeignAffairs"
+        "#Governance"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2025/01/20/foreign_ministry.jpg",
+      "image_url": "https://images.unsplash.com/photo-1612527996364-07e05b875f86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8cGVvcGxlJTIwaW5jbHVkaW5nJTIwanVibyUyMGRhbCUyMGdvdmVybm1lbnR8ZW58MXwwfHx8MTc5ODkwNTc1N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
       "image_caption": null,
-      "published_at": "2027-01-02T14:30:00+00:00",
+      "published_at": "2027-01-02T15:30:41+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 6.5,
-      "rank_score": 4.0982,
+      "importance_score": 6.0,
+      "rank_score": 3.4922,
       "sources": [
         {
-          "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/dhaka-issues-urgent-safety-advisory-bangladeshis-middle-east-1649731",
-          "title": "Dhaka issues urgent safety advisory for Bangladeshis in Middle East",
-          "snippet": "Dhaka issues urgent safety advisory for Bangladeshis in Middle East"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196729",
+          "title": "বগুড়ায় যুবদল নেতাসহ দুইজনকে ছুরিকাঘাতে হত্যা",
+          "snippet": "বগুড়ায় যুবদল নেতাসহ দুইজনকে ছুরিকাঘাতে হত্যা"
         }
       ],
       "daily_buzz": {
-        "title_bn": "মধ্যপ্রাচ্যে বাংলাদেশিদের জন্য জরুরি নিরাপত্তা সতর্কতা জারি করল পররাষ্ট্র মন্ত্রণালয়",
-        "title_en": "Ministry of Foreign Affairs issues urgent safety advisory for Bangladeshis in Middle East",
-        "summary_bn": "মধ্যপ্রাচ্যে বসবাসরত বাংলাদেশিদের নিরাপত্তা পরিস্থিতির অবনতির প্রেক্ষাপটে সতর্কতা অবলম্বনের আহ্বান জানিয়েছে পররাষ্ট্র মন্ত্রণালয়।",
-        "summary_en": "The Ministry of Foreign Affairs has urged Bangladeshi nationals living in the Middle East to exercise caution amid the region's security situation.",
+        "title_bn": "বগুড়ায় যুবদল নেতাসহ দুইজনকে ছুরিকাঘাতে হত্যা করা হয়েছে।",
+        "title_en": "Two people, including a Jubo Dal leader, were stabbed to death in Bogura.",
+        "summary_bn": "বগুড়া শহরের চকসূত্রাপুর চামড়াগুদাম এলাকায় যুবদল নেতাসহ দুইজনকে ছুরিকাঘাতে হত্যা করা হয়েছে।",
+        "summary_en": "Two people, including a Jubo Dal leader, have been stabbed to death in the Choksutrapur Chamragudam area of Bogura town.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "economy_business",
-          "governance_law",
-          "society_education"
+          "governance_law"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T14:30:00+00:00",
-        "lead_bn": "মধ্যপ্রাচ্যে বসবাসরত বাংলাদেশিদের নিরাপত্তা পরিস্থিতির অবনতির প্রেক্ষাপটে সতর্কতা অবলম্বনের আহ্বান জানিয়েছে পররাষ্ট্র মন্ত্রণালয়।",
-        "lead_en": "The Ministry of Foreign Affairs has urged Bangladeshi nationals living in the Middle East to exercise caution amid the region's security situation.",
+        "published_at": "2027-01-02T15:30:41+00:00",
+        "lead_bn": "বগুড়া শহরের চকসূত্রাপুর চামড়াগুদাম এলাকায় যুবদল নেতাসহ দুইজনকে ছুরিকাঘাতে হত্যা করা হয়েছে।",
+        "lead_en": "Two people, including a Jubo Dal leader, have been stabbed to death in the Choksutrapur Chamragudam area of Bogura town.",
         "bullets_bn": [
-          "যুদ্ধসংক্রান্ত কোনো ঘটনার ছবি বা ভিডিও ধারণ না করার অনুরোধ করা হয়েছে।",
-          "সামাজিক যোগাযোগমাধ্যমে যুদ্ধের ছবি, ভিডিও বা কোনো তথ্য শেয়ার করা থেকে বিরত থাকতে বলা হয়েছে।",
-          "জরুরি পরিস্থিতিতে নিকটস্থ বাংলাদেশ দূতাবাস বা মিশনে যোগাযোগের পরামর্শ দেওয়া হয়েছে।"
+          "বগুড়া শহরের চকসূত্রাপুর চামড়াগুদাম এলাকায় এই হত্যাকাণ্ডের ঘটনা ঘটে।",
+          "নিহতদের মধ্যে একজন যুবদল নেতা রয়েছেন।",
+          "ছুরিকাঘাতে মোট দুইজনকে হত্যা করা হয়েছে।"
         ],
         "bullets_en": [
-          "Bangladeshis were advised not to photograph or film war-related developments.",
-          "Citizens were asked not to share war-related images, videos or information on social media.",
-          "Bangladeshis were advised to contact the nearest Bangladesh embassy or mission in case of an emergency."
+          "The killing took place in the Choksutrapur Chamragudam area of Bogura town.",
+          "One of the deceased individuals is a Jubo Dal leader.",
+          "A total of two people were killed in the stabbing."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "২ জানুয়ারি তারিখে জারিকৃত এই জরুরি সতর্কবার্তায় স্থানীয় কর্তৃপক্ষের নির্দেশ মেনে নিরাপদ স্থানে থাকতে এবং অপ্রয়োজনীয় চলাচল এড়িয়ে চলতে বলা হয়েছে। নাগরিকদের স্বাগতিক দেশের সরকারি ঘোষণা ও নির্ভরযোগ্য গণমাধ্যম অনুসরণ করতে এবং সামাজিক যোগাযোগমাধ্যমে অপপ্রচার থেকে সতর্ক থাকতে বলা হয়েছে।",
-        "details_en": "In an urgent advisory issued on 2 January, the ministry asked Bangladeshis to follow local instructions, remain in safe locations, and avoid unnecessary movement. Citizens were also advised to follow reliable news outlets and official announcements while remaining cautious about unverified information on social media.",
-        "hook_bn": "মধ্যপ্রাচ্যে বাংলাদেশিদের জন্য জরুরি সতর্কতা",
-        "kicker_bn": "সতর্কতা",
+        "details_bn": null,
+        "details_en": null,
+        "hook_bn": "বগুড়ায় যুবদল নেতাসহ দুইজনকে হত্যা",
+        "kicker_bn": "হত্যা",
         "beats_bn": [
-          "জরুরি সতর্কতা",
-          "মধ্যপ্রাচ্য",
-          "বাংলাদেশি নাগরিক"
+          "দুইজনকে হত্যা",
+          "বগুড়ায়",
+          "যুবদল নেতাসহ"
         ],
-        "share_value": true,
+        "share_value": false,
         "question_bn": null
       },
       "desk_importance": 6.0,
       "outlet_count": 1,
-      "trending": true,
+      "trending": false,
       "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T15:02:43.991234+00:00"
+        "checked_at": "2027-01-02T16:02:44.536694+00:00"
       }
     },
     {
-      "story_id": "a737fe6e-7ffc-5f77-a071-2d7f8377d35c",
-      "primary_category": "world_diplomacy",
+      "story_id": "7c88a32c-1696-529d-84e5-2e0d41ee75ae",
+      "primary_category": "economy_business",
       "interest_categories": [
-        "world_diplomacy",
-        "governance_law"
+        "economy_business"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#GadiEisenkot",
-        "#Israel",
-        "#Iran",
-        "#TrueAlliance"
+        "#NationalBoardOfRevenue",
+        "#IncomeTax",
+        "#TaxScam"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/bqpo9s/article71884159.ece/alternates/LANDSCAPE_1200/Israel_Politics_17915.jpg",
+      "image_url": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/188068/nbr-new-building-1.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T14:49:49+00:00",
+      "published_at": "2027-01-02T16:01:44.662078+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.4716,
+      "rank_score": 2.4988,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/israels-campaign-against-iran-limited-in-scope-but-could-evolve-pm-eisenkot/article71884131.ece",
-          "title": "Israel’s campaign against Iran 'limited' in scope but could evolve: PM Eisenkot",
-          "snippet": "Israel’s campaign against Iran 'limited' in scope but could evolve: PM Eisenkot"
+          "name": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/trade/nbr-warns-taxpayers-against-fake-income-tax-refund-scams",
+          "title": "NBR warns taxpayers against fake income tax refund scams",
+          "snippet": "NBR warns taxpayers against fake income tax refund scams"
         }
       ],
       "daily_buzz": {
-        "title_bn": "ইসরায়েলের ইরান অভিযান সীমিত পরিসরের হবে বলে জানিয়েছেন প্রধানমন্ত্রী আইজেনকট",
-        "title_en": "Israel's campaign against Iran will be limited in scope, says PM Eisenkot",
-        "summary_bn": "ইসরায়েলের প্রধানমন্ত্রী গাদি আইজেনকট জানিয়েছেন, ইরানের বিরুদ্ধে তাদের সামরিক অভিযান সীমিত পরিসরের হবে তবে তা পরিবর্তিত হতে পারে।",
-        "summary_en": "Israeli Prime Minister Gadi Eisenkot said that Israel's military operation against Iran will be limited in scope but could change.",
+        "title_bn": "জাতীয় রাজস্ব বোর্ড আয়কর রিফান্ডের প্রলোভন নিয়ে প্রতারণার বিরুদ্ধে সতর্কবার্তা দিয়েছে।",
+        "title_en": "National Board of Revenue warns taxpayers against fake income tax refund scams.",
+        "summary_bn": "জাতীয় রাজস্ব বোর্ড পৃথক পৃথক আয়কর রিফান্ডের প্রলোভন দেখিয়ে প্রতারণাকারীদের পাতা ফাঁদে পা না দেওয়ার জন্য করদাতাদের সতর্ক করেছে।",
+        "summary_en": "The National Board of Revenue has warned individual taxpayers of a scam that uses the promise of income tax refunds as bait.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "world_diplomacy",
-          "governance_law"
+          "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T14:49:49+00:00",
-        "lead_bn": "ইসরায়েলের প্রধানমন্ত্রী গাদি আইজেনকট জানিয়েছেন, ইরানের বিরুদ্ধে তাদের সামরিক অভিযান সীমিত পরিসরের হবে তবে তা পরিবর্তিত হতে পারে।",
-        "lead_en": "Israeli Prime Minister Gadi Eisenkot said that Israel's military operation against Iran will be limited in scope but could change.",
+        "published_at": "2027-01-02T16:01:44.662078+00:00",
+        "lead_bn": "জাতীয় রাজস্ব বোর্ড পৃথক পৃথক আয়কর রিফান্ডের প্রলোভন দেখিয়ে প্রতারণাকারীদের পাতা ফাঁদে পা না দেওয়ার জন্য করদাতাদের সতর্ক করেছে।",
+        "lead_en": "The National Board of Revenue has warned individual taxpayers of a scam that uses the promise of income tax refunds as bait.",
         "bullets_bn": [
-          "যুক্তরাষ্ট্রের সঙ্গে প্রাথমিক পর্যায়ের আক্রমণকে অত্যন্ত সফল বলে উল্লেখ করেছেন প্রধানমন্ত্রী গাদি আইজেনকট।",
-          "অপারেশন ট্রু অ্যালায়েন্স নামের এই পরিকল্পনাটি নববর্ষের রাতে মন্ত্রিসভা অনুমোদন করেছিল।",
-          "অভিযানটি নির্ধারিত দিনে অপারেশনাল লক্ষ্য অর্জনের চেষ্টা করবে এবং আগেরটির চেয়ে ছোট হবে।"
+          "রাজস্ব কর্তৃপক্ষ এক সতর্কবার্তায় লোকজনকে এই ফাঁদে না পড়ার আহ্বান জানিয়েছে।",
+          "রাজস্ব কর্তৃপক্ষ দুটি জাল ওয়েবসাইট শনাক্ত করেছে।",
+          "করদাতারা এখনও রিটার্ন দাখিল করছেন এবং তারা এই চক্রের লক্ষ্যবস্তু হতে পারেন।"
         ],
         "bullets_en": [
-          "Prime Minister Gadi Eisenkot called the initial wave of strikes alongside the U.S. very successful.",
-          "The operation dubbed True Alliance had been approved by his Cabinet on New Year's Eve.",
-          "The operation will aim to achieve goals in planned days and be shorter than the previous one."
+          "The revenue authority urged people not to fall into the trap in an alert.",
+          "The NBR has identified two fake websites.",
+          "Taxpayers still filing returns could be targeted by fraudsters."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "জরুরি মন্ত্রিসভার বৈঠকের শুরুতে প্রধানমন্ত্রী গাদি আইজেনকট জানান, অভিযানটি প্রতিরক্ষা ও আক্রমণ উভয় ক্ষেত্রেই অত্যন্ত সফল ১২ থেকে ১৪ ঘণ্টা দিয়ে শুরু হয়েছে। তিনি বলেন, মার্কিন ও ইসরায়েলি সামরিক প্রধানরা এই পরিকল্পনা নিয়ে দীর্ঘ সময় ধরে কাজ করেছেন। এর আগে গত বছরের ফেব্রুয়ারি মাসে যৌথ সামরিক অভিযান শুরু হয়ে ৪০ দিন ধরে চলেছিল।",
-        "details_en": "At the start of an emergency Cabinet meeting, Prime Minister Gadi Eisenkot said the operation began with 12-14 very successful hours in defence and attack. He said U.S. and Israeli military chiefs had been working on this plan for a long time. The previous joint military campaign against Iran began in February last year and continued for 40 days.",
-        "hook_bn": "'সীমিত পরিসরের অভিযান কিন্তু পরিবর্তিত হতে পারে'",
+        "details_bn": "যখন কোনো করদাতা উৎসে কর্তন বা অন্য কোনো উপায়ে প্রদেয় পরিমাণের চেয়ে বেশি অর্থ পরিশোধ করেন, তখন রিফান্ড প্রযোজ্য হয়। অতিরিক্ত এই অর্থ বর্তমানে পরের বছরের করের সাথে সমন্বয় করা যেতে পারে। জাতীয় রাজস্ব বোর্ডের বিশ্বাস, প্রতারণাকারীরা ব্যক্তিদের চলমান রিটার্ন দাখিলের সময়টিকে কাজে লাগাচ্ছে।",
+        "details_en": "A refund applies when a taxpayer has paid more than the amount due, through deduction at source or otherwise. The excess can currently be adjusted against tax for the following year. The NBR believes fraudsters are exploiting the ongoing filing period for individuals.",
+        "hook_bn": "আয়কর রিফান্ডের প্রলোভনে প্রতারণার ফাঁদ",
         "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "সীমিত অভিযান",
-          "ইসরায়েল ও ইরান",
-          "১২-১৪ ঘণ্টার হামলা"
+          "প্রতারণার ফাঁদ",
+          "আয়কর রিফান্ড",
+          "রাজস্ব বোর্ডের সতর্কতা"
         ],
-        "share_value": false,
-        "question_bn": null
+        "share_value": true,
+        "question_bn": "অনলাইনে কর রিটার্ন জমা দিতে গিয়ে আপনি কখনো কোনো ধরনের বিভ্রান্তির মুখে পড়েছেন কি?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
@@ -401,7 +382,82 @@
       "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T15:02:43.991234+00:00"
+        "checked_at": "2027-01-02T16:02:44.536694+00:00"
+      }
+    },
+    {
+      "story_id": "38094181-50c9-5c7b-bfba-c572b8e3ceb5",
+      "primary_category": "tech_innovation",
+      "interest_categories": [
+        "tech_innovation",
+        "economy_business"
+      ],
+      "region": "international",
+      "tags": [
+        "#Steam",
+        "#Linux",
+        "#HardwareSurvey"
+      ],
+      "image_url": "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-2560-80.jpg",
+      "image_caption": null,
+      "published_at": "2027-01-02T15:30:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4236,
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/rtx-3060-retakes-the-crown-in-end-of-year-steam-gaming-pc-hardware-survey-16gb-ram-configs-remain-king-as-linux-ends-2026-with-4-4-percent-share-of-all-users",
+          "title": "RTX 3060 retakes the crown in end-of-year Steam gaming PC hardware survey — 16GB RAM configs remain king as Linux ends 2026 with 4.4% share of all users",
+          "snippet": "RTX 3060 retakes the crown in end-of-year Steam gaming PC hardware survey — 16GB RAM configs remain king as Li"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "স্টিম হার্ডওয়্যার জরিপে শীর্ষস্থান ফিরে পেল আরটিএক্স ৩০৬০ জিপিইউ",
+        "title_en": "RTX 3060 retakes the top spot in Steam hardware survey",
+        "summary_bn": "ডিসেম্বর মাসের স্টিম হার্ডওয়্যার জরিপে আরটিএক্স ৩০৬০ জিপিইউ আবার সবচেয়ে জনপ্রিয় জিপিইউর খেতাব ফিরে পেয়েছে।",
+        "summary_en": "The RTX 3060 GPU reclaimed its title as the most popular GPU in Steam's hardware survey for December.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "tech_innovation",
+          "economy_business"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T15:30:00+00:00",
+        "lead_bn": "ডিসেম্বর মাসের স্টিম হার্ডওয়্যার জরিপে আরটিএক্স ৩০৬০ জিপিইউ আবার সবচেয়ে জনপ্রিয় জিপিইউর খেতাব ফিরে পেয়েছে।",
+        "lead_en": "The RTX 3060 GPU reclaimed its title as the most popular GPU in Steam's hardware survey for December.",
+        "bullets_bn": [
+          "ডিসেম্বর মাসে লিনাক্সের ব্যবহারকারীর শেয়ার বেড়ে ৪.৪ শতাংশ হয়েছে।",
+          "১৬ জিবি র‍্যাম কনফিগারেশন ৩২ জিবি সিস্টেমের চেয়ে এগিয়ে রয়েছে।",
+          "এসেনশিয়াল বা জনপ্রিয় জিপিইউ হিসেবে আরটিএক্স ৩০৬০ ৫২০৭ জিপিইউর নভেম্বর মাসের অগ্রগতি উল্টে দিয়েছে।"
+        ],
+        "bullets_en": [
+          "Linux user share increased to 4.4 percent at the end of December.",
+          "16GB RAM configurations remain ahead of 32GB systems among users.",
+          "The RTX 3060 reversed the gains made by the RTX 5070 in November."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "ডিসেম্বর মাসে স্টিমের জরিপে মাঝারি মানের হার্ডওয়্যার এবং ৮ জিবি মেশিনের ব্যবহারও কিছুটা বৃদ্ধি পেয়েছে। লিনাক্স ব্যবহারকারীদের মধ্যে এএমডি সিপিইউ সবচেয়ে জনপ্রিয় এবং এর ব্যবহারকারীর শেয়ার ৬৫.৮ শতাংশ। এছাড়া উইন্ডোজ ১১ অপারেটিং সিস্টেম স্টিম ব্যবহারকারীদের মধ্যে সবচেয়ে জনপ্রিয় হিসেবে টিকে আছে।",
+        "details_en": "The December Steam survey also showed modest gains for mid-range hardware and 8GB machines. AMD remains the most popular CPU platform for Linux gamers with a 65.8 percent share. Windows 11 continues to be the most popular operating system among Steam users.",
+        "hook_bn": "স্টিম জরিপে শীর্ষস্থান ফিরে পেল আরটিএক্স ৩০৬০",
+        "kicker_bn": "নতুন জরিপ",
+        "beats_bn": [
+          "শীর্ষস্থান লাভ",
+          "আরটিএক্স ৩০৬০",
+          "স্টিম জরিপ"
+        ],
+        "share_value": false,
+        "question_bn": "আপনার কম্পিউটারে বর্তমানে কোন গ্রাফিক্স কার্ড ব্যবহার করছেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 6.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T16:02:44.536694+00:00"
       }
     }
   ]
