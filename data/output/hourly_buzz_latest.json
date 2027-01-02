@@ -1,322 +1,312 @@
 {
-  "updated_at": "2027-01-02T04:00:48.864294",
+  "updated_at": "2027-01-02T05:00:52.553714",
   "total_stories": 4,
   "stories": [
     {
-      "story_id": "cef7d0aa-8078-5bb9-aa1d-2712a688c99e",
-      "primary_category": "tech_innovation",
+      "story_id": "10af0c27-4c17-569c-b8bc-34166bf89ea1",
+      "primary_category": "governance_law",
       "interest_categories": [
-        "tech_innovation",
+        "governance_law",
         "world_diplomacy"
       ],
-      "region": "international",
+      "region": "national",
       "tags": [
-        "#AMD",
-        "#RDNA5",
-        "#Radeon",
-        "#TomaszGawronski"
+        "#SheikhHasina",
+        "#Gopalganj",
+        "#Bangladesh"
       ],
-      "image_url": "https://cdn.mos.cms.futurecdn.net/qRpN28d55xmqtKEL8PXaES-1920-80.jpg",
+      "image_url": "https://th-i.thgim.com/public/incoming/412l8r/article71882641.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000519A.jpg",
       "image_caption": null,
-      "published_at": "2027-01-01T19:10:18+00:00",
+      "published_at": "2027-01-02T04:32:18+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 1.4989,
+      "importance_score": 6.5,
+      "rank_score": 4.1069,
       "sources": [
         {
-          "name": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
-          "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
-          "snippet": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin drive"
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+          "title": "Six killed, 20 hurt in latest violence in Bangladesh after ex-premier Hasina’s failed bid to end exile",
+          "snippet": "Six killed, 20 hurt in latest violence in Bangladesh after ex-premier Hasina’s failed bid to end exile"
         }
       ],
       "daily_buzz": {
-        "title_bn": "এএমডির আগামী প্রজন্মের জিপিইউতে থাকতে পারে ১৯২টি কম্পিউট ইউনিট",
-        "title_en": "AMD next-gen GPUs could pack 192 compute units",
-        "summary_bn": "এএমডির অ্যাডরেনালিন ড্রাইভারের তথ্যে জানা গেছে, তাদের পরবর্তী প্রজন্মের জিপিইউতে বর্তমান সংস্করণের তুলনায় তিন গুণ কম্পিউট ইউনিট থাকতে পারে।",
-        "summary_en": "AMD Adrenalin driver data suggests next-generation GPUs could feature three times the compute units of current versions.",
+        "title_bn": "গোপালগঞ্জে সংঘর্ষে ছয়জন নিহত ও বিশজন আহত হয়েছেন",
+        "title_en": "Six killed and twenty injured in clashes in Gopalganj",
+        "summary_bn": "কেন্দ্রীয় সুরক্ষাবাহিনীর গুলিতে গোপালগঞ্জের টুঙ্গিপাড়ায় অন্তত ছয়জন নিহত এবং বিশজন আহত হয়েছেন।",
+        "summary_en": "Security officials in central Bangladesh opened fire on supporters of deposed Prime Minister Sheikh Hasina, leaving at least six dead and 20 injured.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
-          "tech_innovation",
+          "governance_law",
           "world_diplomacy"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-01T19:10:18+00:00",
-        "lead_bn": "এএমডির অ্যাডরেনালিন ড্রাইভারের তথ্যে জানা গেছে, তাদের পরবর্তী প্রজন্মের জিপিইউতে বর্তমান সংস্করণের তুলনায় তিন গুণ কম্পিউট ইউনিট থাকতে পারে।",
-        "lead_en": "AMD Adrenalin driver data suggests next-generation GPUs could feature three times the compute units of current versions.",
+        "published_at": "2027-01-02T04:32:18+00:00",
+        "lead_bn": "কেন্দ্রীয় সুরক্ষাবাহিনীর গুলিতে গোপালগঞ্জের টুঙ্গিপাড়ায় অন্তত ছয়জন নিহত এবং বিশজন আহত হয়েছেন।",
+        "lead_en": "Security officials in central Bangladesh opened fire on supporters of deposed Prime Minister Sheikh Hasina, leaving at least six dead and 20 injured.",
         "bullets_bn": [
-          "হার্ডওয়্যার গবেষক টমাস গাওরোনস্কি এএমডির কার্নেল ড্রাইভার প্যাকেজে ১২টি শ্যাডার ইঞ্জিনের সন্ধান পেয়েছেন।",
-          "বর্তমান র‍্যাডিওন আরএক্স ৯০৭০ এক্সটি জিপিইউতে চারটি শ্যাডার ইঞ্জিন বা ৬৪টি কম্পিউট ইউনিট রয়েছে।",
-          "লিনাক্স কোডে আটটি শ্যাডার ইঞ্জিনের তালিকা থাকায় এই সংখ্যা ভিন্ন হতে পারে।"
+          "ঘটনাটি ঘটেছে গোপালগঞ্জ জেলার টুঙ্গিপাড়ায়",
+          "নিহত ব্যক্তিরা সবাই গুলিবিদ্ধ হয়েছেন বলে জানিয়েছেন গোপালগঞ্জ মেডিকেল কলেজ হাসপাতালের সহকারী পরিচালক হাবিবুর রহমান।",
+          "সহিংসতার পর কর্তৃপক্ষ ওই এলাকায় সব ধরনের জনসমাগম নিষিদ্ধ করেছে।"
         ],
         "bullets_en": [
-          "Hardware detective Tomasz Gawroński discovered up to 12 shader engines in AMD kernel driver packages.",
-          "The current Radeon RX 9070 XT features four shader engines, equivalent to 64 compute units.",
-          "Linux code listings showing up to eight shader engines indicate figures may vary."
+          "The violence took place late Friday at Tungipara in Gopalganj district.",
+          "Habibur Rahman, an assistant director at Gopalganj Medical College Hospital, stated that all six dead sustained bullet injuries.",
+          "Authorities banned all gatherings in the area after the violence broke out."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "এএমডির অ্যাডরেনালিন ২৬.১২.১ প্যাকেজে জিএফএক্স১৩ বা আরএনএ ৫ এর জন্য এই ড্রাইভার সীমা দেখা গেছে। বর্তমান জিএফএক্স১২ বা আরএনএ ৪ চালিত র‍্যাডিওন আরএক্স ৯০৭০ এক্সটি জিপিইউর শ্যাডার ইঞ্জিন সীমা ছয় হলেও সর্বোচ্চ চারটি ব্যবহৃত হয়েছে। এএমডি এখনো নিশ্চিত করেনি যে আরএনএ ৫ এই লেআউট বজায় রাখবে কি না।",
-        "details_en": "The driver limit was found in AMD Adrenalin 26.12.1 package for GFX13 or RDNA 5. While GFX12 or RDNA 4 has a limit of six shader engines, the Radeon RX 9070 XT uses four. AMD has not confirmed whether RDNA 5 will retain this exact layout.",
-        "hook_bn": "এএমডির নতুন জিপিইউতে ১৯২ কম্পিউট ইউনিট",
-        "kicker_bn": "নতুন প্রযুক্তি",
+        "details_bn": "সাবেক প্রধানমন্ত্রী শেখ হাসিনা গত মাসের শেষের দিকে ভারত থেকে দেশে ফেরার ব্যর্থ চেষ্টা চালানোর পর তাঁর অনুসারীদের ওপর দমনপীড়ন শুরু হয়। এর প্রতিবাদে তাঁর সমর্থকেরা রাস্তায় নামার চেষ্টা করলে এই সহিংসতার ঘটনা ঘটে। এই অঞ্চলে গত কয়েক দিনে নিরাপত্তা কর্মকর্তারা ডজনখানেক সমর্থককে গ্রেপ্তার করেছেন।",
+        "details_en": "The latest violence followed former Prime Minister Sheikh Hasina's failed bid to return to the country from exile in India late last month, which led to a crackdown and arrests of dozens of her supporters.",
+        "hook_bn": "টুঙ্গিপাড়ায় সংঘর্ষে নিহত ছয়",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "১৯২ কম্পিউট ইউনিট",
-          "এএমডি জিপিইউ",
-          "নতুন ড্রাইভার"
+          "নিহত ছয়",
+          "টুঙ্গিপাড়া",
+          "সংঘর্ষে আহত বিশ"
         ],
         "share_value": false,
         "question_bn": null
       },
-      "desk_importance": 5.0,
+      "desk_importance": 6.0,
       "outlet_count": 1,
-      "trending": false,
-      "social_appeal": 6.0,
+      "trending": true,
+      "social_appeal": 7.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T04:02:02.993119+00:00"
+        "checked_at": "2027-01-02T05:02:35.958983+00:00"
       }
     },
     {
-      "story_id": "b175ac6b-ff3f-5bac-b288-e23fd2920554",
+      "story_id": "6e02acf2-3de8-511f-8213-b16f50d766d4",
+      "primary_category": "economy_business",
+      "interest_categories": [
+        "economy_business",
+        "tech_innovation",
+        "world_diplomacy"
+      ],
+      "region": "national",
+      "tags": [
+        "#RobiAxiata",
+        "#Grameenphone",
+        "#Amtob"
+      ],
+      "image_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA5NTgwfDB8MXxzZWFyY2h8MXx8Z3Jvd2luZyUyMGRhdGElMjByZXZlbnVlJTIwaGVscGVkJTIwYnVzaW5lc3N8ZW58MXwwfHx8MTc5ODg2NjEzNXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=dorpon_daily&utm_medium=referral",
+      "image_caption": null,
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "is_bcs_pro_selected": false,
+      "importance_score": 5.0,
+      "rank_score": 2.4958,
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangladesh/telecom/how-data-revenue-helps-robi-outpace-market-leader-grameenphone-1649161",
+          "title": "How data revenue helps Robi outpace market leader Grameenphone",
+          "snippet": "How data revenue helps Robi outpace market leader Grameenphone"
+        }
+      ],
+      "daily_buzz": {
+        "title_bn": "বৃদ্ধি পাওয়া ডেটা আয়ের সুবাদে গ্রামীণফোনকে ছাড়িয়ে গেছে রবি।",
+        "title_en": "Growing data revenue helped Robi outpace market leader Grameenphone.",
+        "summary_bn": "গত দুই বছরে গ্রামীণফোনকে রাজস্ব ও মুনাফা বৃদ্ধিতে ছাড়িয়ে গেছে রবি Axiata, যার মূল কারণ তাদের বর্ধিত ডেটা আয়।",
+        "summary_en": "Growing data revenue has helped Robi Axiata outpace market leader Grameenphone in both revenue and profit growth over the past two years.",
+        "why_it_matters_bn": null,
+        "why_it_matters_en": null,
+        "interest_categories": [
+          "economy_business",
+          "tech_innovation",
+          "world_diplomacy"
+        ],
+        "read_time_seconds": 60,
+        "published_at": "2027-01-02T05:00:00+00:00",
+        "lead_bn": "গত দুই বছরে গ্রামীণফোনকে রাজস্ব ও মুনাফা বৃদ্ধিতে ছাড়িয়ে গেছে রবি Axiata, যার মূল কারণ তাদের বর্ধিত ডেটা আয়।",
+        "lead_en": "Growing data revenue has helped Robi Axiata outpace market leader Grameenphone in both revenue and profit growth over the past two years.",
+        "bullets_bn": [
+          "গ্রামীণফোনের রাজস্ব প্রায় ০.২ শতাংশ কমেছে এবং নিট মুনাফা ১৮.৫ শতাংশ হ্রাস পেয়েছে।",
+          "রবি ০.৪ শতাংশ রাজস্ব প্রবৃদ্ধি এবং ৩৩.৩ শতাংশ নিট মুনাফা বৃদ্ধি রেকর্ড করেছে।",
+          "গ্রামীণফোনের ভয়েস ও ডেটা উভয় খাতের আয় কমলেও রবি ডেটা সেবা থেকে আয় বাড়িয়েছে।"
+        ],
+        "bullets_en": [
+          "Grameenphone's revenue declined by around 0.2% and its net profit plunged 18.5%.",
+          "Robi recorded 0.4% revenue growth and a 33.3% increase in net profit.",
+          "Robi increased its data service revenue while Grameenphone suffered declines in both voice and data revenue."
+        ],
+        "impact_bn": null,
+        "impact_en": null,
+        "details_bn": "বাংলাদেশ অ্যাসোসিয়েশন অব মোবাইল টেলিকম অপারেটরসের তথ্য অনুযায়ী, সামগ্রিক বাজার মন্দার কারণে ২০২৪ ও ২০২৫ সালে দেশের টেলিকম খাতের রাজস্ব ০.৮ শতাংশ কমেছে। বিশ্ব বাজারের বিপরীতে দেশের খাতের এই মন্দা সত্ত্বেও অপারেটরগুলো বিনিয়োগ অব্যাহত রেখেছে।",
+        "details_en": "According to the Association of Mobile Telecom Operators of Bangladesh, industry revenue declined by 0.8% in both 2024 and 2025 due to a broader market slowdown, contrasting with global telecom growth.",
+        "hook_bn": "গ্রাফীফোনকে পেছনে ফেলল রবি",
+        "kicker_bn": null,
+        "beats_bn": [
+          "গ্রামীণফোনকে পেছনে",
+          "রবি",
+          "মুনাফা বৃদ্ধি"
+        ],
+        "share_value": false,
+        "question_bn": "মোবাইল ইন্টারনেট সেবায় আপনি কোন অপারেটরের সেবা বেশি পছন্দ করেন এবং কেন?"
+      },
+      "desk_importance": 5.0,
+      "outlet_count": 1,
+      "trending": false,
+      "social_appeal": 5.0,
+      "fact_check": {
+        "status": "passed",
+        "checked_at": "2027-01-02T05:02:35.958983+00:00"
+      }
+    },
+    {
+      "story_id": "f6cb9795-9f42-5684-86fb-4b2bee46d70d",
       "primary_category": "economy_business",
       "interest_categories": [
         "economy_business"
       ],
       "region": "national",
       "tags": [
-        "#Rangamati",
-        "#Khagrachhari",
-        "#Bandarban",
-        "#BananaFarming"
+        "#EnergyDivision",
+        "#BGMEA",
+        "#LPGPolicy"
       ],
-      "image_url": "https://www.tbsnews.net/sites/default/files/images/2027/01/02/gemini_generated_image_7d34112655d47914.jpg",
+      "image_url": "https://www.tbsnews.net/sites/default/files/images/2020/10/06/sap_8025_1.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T01:30:00+00:00",
+      "published_at": "2027-01-02T04:30:00+00:00",
       "is_bcs_pro_selected": false,
       "importance_score": 5.0,
-      "rank_score": 2.1604,
+      "rank_score": 2.4248,
       "sources": [
         {
           "name": "The Business Standard",
-          "url": "https://www.tbsnews.net/agriculture/low-returns-push-hill-districts-shift-banana-farming-coffee-and-cashew-nuts-1649131",
-          "title": "Low returns push hill districts to shift from banana farming to coffee and cashew nuts",
-          "snippet": "Low returns push hill districts to shift from banana farming to coffee and cashew nuts"
+          "url": "https://www.tbsnews.net/economy/energy/govt-considering-5-tax-cut-easy-loans-push-industries-towards-lpg-1649151",
+          "title": "Govt considering 5% tax cut, easy loans to push industries towards LPG",
+          "snippet": "Govt considering 5% tax cut, easy loans to push industries towards LPG"
         }
       ],
       "daily_buzz": {
-        "title_bn": "উচ্চ উৎপাদন খরচের কারণে পাহাড়ে কলা চাষ কমছে",
-        "title_en": "High production costs push hill districts to shift from banana farming",
-        "summary_bn": "উচ্চ উৎপাদন ও পরিবহন খরচ এবং কম মুনাফার কারণে রাঙামাটি, খাগড়াছড়ি ও বান্দরবানের কৃষকেরা কলা চাষ ছেড়ে কফি ও কাজুবাদাম চাষের দিকে ঝুঁকছেন।",
-        "summary_en": "Farmers in Rangamati, Khagrachhari, and Bandarban are shifting from banana farming to coffee and cashew nut cultivation due to high costs and low returns.",
+        "title_bn": "শিল্প কারখানায় এলপিজি ব্যবহারে পাঁচ শতাংশ কর ছাড়ের চিন্তা সরকারের",
+        "title_en": "Govt considers 5% tax cut and easy loans to push industries towards LPG",
+        "summary_bn": "কারখানাগুলোকে প্রাকৃতিক গ্যাস ও কয়লার পরিবর্তে এলপিজি ব্যবহারে উৎসাহিত করতে পাঁচ বছরের জন্য পাঁচ শতাংশ কর ছাড়ের প্রস্তাব করেছে জ্বালানি বিভাগ।",
+        "summary_en": "The Energy Division has proposed a five percent corporate tax cut for five years to encourage factories to use LPG instead of natural gas and coal.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "economy_business"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T01:30:00+00:00",
-        "lead_bn": "উচ্চ উৎপাদন ও পরিবহন খরচ এবং কম মুনাফার কারণে রাঙামাটি, খাগড়াছড়ি ও বান্দরবানের কৃষকেরা কলা চাষ ছেড়ে কফি ও কাজুবাদাম চাষের দিকে ঝুঁকছেন।",
-        "lead_en": "Farmers in Rangamati, Khagrachhari, and Bandarban are shifting from banana farming to coffee and cashew nut cultivation due to high costs and low returns.",
+        "published_at": "2027-01-02T04:30:00+00:00",
+        "lead_bn": "কারখানাগুলোকে প্রাকৃতিক গ্যাস ও কয়লার পরিবর্তে এলপিজি ব্যবহারে উৎসাহিত করতে পাঁচ বছরের জন্য পাঁচ শতাংশ কর ছাড়ের প্রস্তাব করেছে জ্বালানি বিভাগ।",
+        "lead_en": "The Energy Division has proposed a five percent corporate tax cut for five years to encourage factories to use LPG instead of natural gas and coal.",
         "bullets_bn": [
-          "কৃষি সম্প্রসারণ অধিদপ্তরের তথ্য অনুযায়ী, রাঙামাটি, খাগড়াছড়ি ও বান্দরবানে কলা উৎপাদন আগের অর্থবছর থেকে ১৩.৯০ শতাংশ কমেছে।",
-          "অধিদপ্তরের রাঙামাটি আঞ্চলিক কার্যালয়ের অতিরিক্ত পরিচালক এম এম শাহ নেওয়াজ জানান, কৃষকেরা কফি ও কাজুবাদাম চারা রোপণ করায় কলার আবাদি জমি কমে যাচ্ছে।",
-          "খাগড়াছড়ির দীঘিনালার কলা চাষি আমিনুল ইসলাম জানান, কলা চাষে উচ্চ পরিবহন খরচ ও বড় শ্রমিকের প্রয়োজন হলেও রিটার্ন খুবই কম।"
+          "ড্রাফট ইন্টিগ্রেটেড এলপিজি পলিসি ২০২৬-এর অধীনে যন্ত্রপাতি আমদানিতে কম শুল্ক এবং রূপান্তরের জন্য কম সুদে ঋণের প্রস্তাব করা হয়েছে।",
+          "বাংলাদেশ পোশাক প্রস্তুতকারক ও রফতানিকারক সমিতির সভাপতি মাহমুদ হাসান খান গ্যাস সংকটের কথা উল্লেখ করে এই উদ্যোগকে স্বাগত জানিয়েছেন।",
+          "হাইড্রোকাব্রন ইউনিটের মূল্যায়নের ভিত্তিতে পাঁচ বছর পর এই প্রণোদনা বাড়ানোর বা প্রত্যাহারের বিষয়ে সিদ্ধান্ত নেওয়া হবে।"
         ],
         "bullets_en": [
-          "The three districts recorded a 13.90% decline in banana production from the previous fiscal year, according to the Department of Agricultural Extension.",
-          "MM Shah Newaz, additional director of the DAE's Rangamati regional office, stated that banana cultivation areas were shrinking as farmers planted alternative saplings.",
-          "Aminul Islam, a grower in Dighinala, said banana farming requires high transport costs and a large workforce with meagre returns."
+          "The draft Integrated LPG Policy 2026 proposes lower import duties on machinery and low-interest loans for facility conversions.",
+          "Mahmud Hasan Khan, president of the Bangladesh Garment Manufacturers and exporters Association, welcomed the initiative citing gas shortages.",
+          "The incentives will remain in force for a maximum of five years before a review by the Hydrocarbon Unit."
         ],
         "impact_bn": null,
         "impact_en": null,
-        "details_bn": "অর্থবছরে এই তিন জেলায় প্রায় সাত লাখ টন কলা উৎপাদিত হয়েছে, যার আনুমানিক মূল্য ৩,১৪৩ কোটি টাকা। পাহাড়ি অঞ্চলের অন্তত ৮৫,০০০ কৃষক কলা চাষের সঙ্গে জড়িত এবং উৎপাদিত কলা ঢাকা, চট্টগ্রাম, নোয়াখালী, চাঁদপুর ও কুমিল্লাসহ দেশের বিভিন্ন স্থানে সরবরাহ করা হয়। কঠিন পরিবহন পথ, উচ্চ পরিবহন খরচ, পাইকারদের ওপর নির্ভরতা এবং অপর্যাপ্ত সংরক্ষণ সুবিধার কারণে কৃষকদের লাভ কমে যাচ্ছে, যা তাদের বিকল্প ফসলের দিকে আকর্ষণ করছে।",
-        "details_en": "The three districts produced around seven lakh tonnes of bananas worth an estimated Tk3,143 crore, involving at least 85,000 farmers supplying to Dhaka, Chattogram, Noakhali, Chandpur, Cumilla and other parts. Difficult transport routes, high costs, dependence on wholesalers and inadequate storage are eating into profits.",
-        "hook_bn": "কম রিটার্নের কারণে পাহাড়ে কমছে কলা চাষ",
-        "kicker_bn": null,
+        "details_bn": "ঘরোয়া প্রাকৃতিক গ্যাসের মজুদ কমে যাওয়ায় নিরবচ্ছিন্ন শিল্প উৎপাদন নিশ্চিত করতে বিকল্প জ্বালানিকে গুরুত্বপূর্ণ হিসেবে দেখছেন জ্বালানি কর্মকর্তারা। সরকারি প্রক্ষেপণ অনুযায়ী, ২০৩০ সালের মধ্যে দেশে এলপিজির চাহিদা ২৫ লাখ টন এবং ২০৪১ সালের মধ্যে ৫০ লাখ টনে পৌঁছাবে। সাভার, গাজীপুর ও আশুলিয়ার মতো শিল্পাঞ্চলের কারখানাগুলো গ্যাস সংকটের কারণে পূর্ণ সক্ষমতায় চলতে পারছে না বলে জানিয়েছে বিজিএমইএ।",
+        "details_en": "Declining domestic natural gas reserves have made alternative fuels critical to ensuring uninterrupted industrial production, according to energy officials. Government projections estimate domestic LPG demand will reach 2.5 million tonnes by 2030 and 5 million tonnes by 2041. BGMEA stated that gas shortages have forced factories in industrial hubs like Savar, Gazipur, and Ashulia to operate below capacity.",
+        "hook_bn": "'গ্যাস সংকটে স্থবির নতুন বিনিয়োগ'",
+        "kicker_bn": "নতুন নীতি",
         "beats_bn": [
-          "কম রিটার্ন",
-          "পাহাড়ে",
-          "কমছে কলা চাষ"
+          "গ্যাস সংকট",
+          "শিল্প কারখানা",
+          "কর ছাড়"
         ],
         "share_value": false,
-        "question_bn": "আপনার এলাকায় কি কৃষকেরা ঐতিহ্যবাহী ফসল বাদ দিয়ে নতুন কোনো ফসলের চাষ শুরু করেছেন? আপনাদের অভিজ্ঞতা কমেন্টে জানান।"
+        "question_bn": "গ্যাস সংকটের কারণে আপনার কারখানায় উৎপাদন কি ব্যাহত হচ্ছে?"
       },
       "desk_importance": 5.0,
       "outlet_count": 1,
       "trending": false,
-      "social_appeal": 4.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T04:02:02.993119+00:00"
+        "checked_at": "2027-01-02T05:02:35.958983+00:00"
       }
     },
     {
-      "story_id": "0d9557a0-d7c4-5af0-ac09-28c5b0ef8aa7",
+      "story_id": "9f0d9ce4-f507-54f6-b8f3-c6f0af912de9",
       "primary_category": "world_diplomacy",
       "interest_categories": [
         "world_diplomacy",
-        "governance_law"
+        "society_education",
+        "pop_culture"
       ],
       "region": "international",
       "tags": [
-        "#MojtabaKhamenei",
-        "#Iran",
-        "#USIsraelStrikes"
+        "#Geopolitics",
+        "#Diplomacy"
       ],
-      "image_url": "https://th-i.thgim.com/public/incoming/jazifs/article71882522.ece/alternates/LANDSCAPE_1200/Iran_US_War_46147.jpg",
+      "image_url": "https://sarabangla.net/wp-content/uploads/2027/01/attack.jpg",
       "image_caption": null,
-      "published_at": "2027-01-02T03:49:48+00:00",
+      "published_at": "2027-01-02T04:01:36+00:00",
       "is_bcs_pro_selected": false,
-      "importance_score": 7.0,
-      "rank_score": 4.8444,
+      "importance_score": 5.25,
+      "rank_score": 2.6012,
       "sources": [
         {
-          "name": "The Hindu International",
-          "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
-          "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
-          "snippet": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader"
-        },
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/middle-east/wosa7igx34",
-          "title": "মোজতবা খামেনিকে ‘লক্ষ্য করেই হামলা, তিনি কোথায় জানা যায়নি’",
-          "snippet": "মোজতবা খামেনিকে ‘লক্ষ্য করেই হামলা, তিনি কোথায় জানা যায়নি’"
+          "name": "Sarabangla",
+          "url": "https://sarabangla.net/news/post-1240166/",
+          "title": "যুক্তরাষ্ট্র-ইসরায়েলি হামলার জবাবে ‘চূড়ান্ত প্রতিশোধ’ শুরুর ঘোষণা ইরানের",
+          "snippet": "যুক্তরাষ্ট্র-ইসরায়েলি হামলার জবাবে ‘চূড়ান্ত প্রতিশোধ’ শুরুর ঘোষণা ইরানের"
         },
         {
           "name": "Channel i",
-          "url": "https://www.channelionline.com/us-israel-attack-khamenei-adviser-killed/",
-          "title": "যুক্তরাষ্ট্র-ইসরায়েলের হামলায় স্ত্রী-সন্তানসহ খামেনির জ্যেষ্ঠ উপদেষ্টা নিহত",
-          "snippet": "যুক্তরাষ্ট্র-ইসরায়েলের হামলায় স্ত্রী-সন্তানসহ খামেনির জ্যেষ্ঠ উপদেষ্টা নিহত"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/international/news/1196438",
-          "title": "মোজতবা খামেনি ও আইআরজিসি প্রধান সম্ভবত নিহত হয়েছেন: ট্রাম্প",
-          "snippet": "মোজতবা খামেনি ও আইআরজিসি প্রধান সম্ভবত নিহত হয়েছেন: ট্রাম্প"
+          "url": "https://www.channelionline.com/iran-warns-us-israel-lesson/",
+          "title": "যুক্তরাষ্ট্র-ইসরায়েলকে ‘স্মরণীয় শিক্ষা’ দেওয়ার হুঁশিয়ারি ইরানের",
+          "snippet": "যুক্তরাষ্ট্র-ইসরায়েলকে ‘স্মরণীয় শিক্ষা’ দেওয়ার হুঁশিয়ারি ইরানের"
         }
       ],
       "daily_buzz": {
-        "title_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় ইরানের সর্বোচ্চ নেতা মোজতবা খামেনির ভাগ্য নিয়ে প্রশ্ন উঠেছে।",
-        "title_en": "U.S. and Israeli attacks raise questions over fate of Iran's Supreme Leader Mojtaba Khamenei.",
-        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের নতুন দফার হামলায় ইরানের সর্বোচ্চ নেতা মোজতবা খামেনির ভাগ্য ও অবস্থান নিয়ে প্রশ্ন দেখা দিয়েছে।",
-        "summary_en": "Renewed U.S. and Israeli strikes on Iran raise questions over the fate of Supreme Leader Mojtaba Khamenei.",
+        "title_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলার জবাবে চূড়ান্ত প্রতিশোধের ঘোষণা ইরানের",
+        "title_en": "Iran announces final retaliation in response to US-Israeli attacks",
+        "summary_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের সামরিক হামলার জবাবে চূড়ান্ত ও কঠোর প্রতিশোধ শুরুর ঘোষণা দিয়েছে ইরানের সশস্ত্র বাহিনী।",
+        "summary_en": "The Iranian armed forces announced the start of a final and harsh retaliation in response to US-Israeli military attacks.",
         "why_it_matters_bn": null,
         "why_it_matters_en": null,
         "interest_categories": [
           "world_diplomacy",
-          "governance_law"
+          "society_education",
+          "pop_culture"
         ],
         "read_time_seconds": 60,
-        "published_at": "2027-01-02T03:49:48+00:00",
-        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের নতুন দফার হামলায় ইরানের সর্বোচ্চ নেতা মোজতবা খামেনির ভাগ্য ও অবস্থান নিয়ে প্রশ্ন দেখা দিয়েছে।",
-        "lead_en": "Renewed U.S. and Israeli strikes on Iran raise questions over the fate of Supreme Leader Mojtaba Khamenei.",
+        "published_at": "2027-01-02T04:01:36+00:00",
+        "lead_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের সামরিক হামলার জবাবে চূড়ান্ত ও কঠোর প্রতিশোধ শুরুর ঘোষণা দিয়েছে ইরানের সশস্ত্র বাহিনী।",
+        "lead_en": "The Iranian armed forces announced the start of a final and harsh retaliation in response to US-Israeli military attacks.",
         "bullets_bn": [
-          "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় সর্বোচ্চ নেতার জ্যেষ্ঠ উপদেষ্টা ও সাবেক প্রধান পরমাণু মধ্যস্থতাকারী সাইদ জলিলি নিহত হয়েছেন।",
-          "সাইদ জলিলির মৃত্যুর এই হামলায় তার স্ত্রী ও ছেলেও প্রাণ হারিয়েছেন বলে জানিয়েছে আল-জাজিরা।",
-          "ট্রাম্প মন্তব্য করেছেন যে ইরানের সর্বোচ্চ নেতা ও আইআরজিসি প্রধান নিহত হয়ে থাকতে পারেন।"
+          "যুক্তরাষ্ট্র ও ইসরায়েল অতীতের আগ্রাসন অব্যাহত রেখে ইরানের বিভিন্ন স্থানে হামলা চালিয়েছে বলে জানিয়েছে খাতাম আল-আনবিয়া কেন্দ্রীয় সদর দপ্তর।",
+          "ইরানের সর্বোচ্চ জাতীয় নিরাপত্তা পরিষদের সচিবালয় হামলাকারীদের স্মরণীয় শিক্ষা দেওয়ার পাশাপাশি সীমান্তের বাইরে যুদ্ধ বিস্তারের হুঁশিয়ারি দিয়েছে।",
+          "ইসরায়েলি সামরিক বাহিনী জানিয়েছে, ইরানের সামরিক কমান্ডার, ক্ষেপণাস্ত্র উৎক্ষেপণকেন্দ্র এবং আকাশ প্রতিরক্ষাব্যবস্থাকে লক্ষ্য করে প্রাথমিক হামলা চালানো হয়েছে।"
         ],
         "bullets_en": [
-          "Saeed Jalili, the Supreme Leader's senior advisor and former chief nuclear negotiator, was killed in the strikes.",
-          "Al Jazeera reported that his wife and son also lost their lives in the same attack.",
-          "Trump commented that the Iranian Supreme Leader and the IRGC chief may have been killed."
-        ],
-        "impact_bn": null,
-        "impact_en": null,
-        "details_bn": "গত ২ জানুয়ারি ২০২৭ তারিখে তেহরান ও মাশহাদ শহরে যুক্তরাষ্ট্র ও ইসরায়েল নতুন দফার হামলা চালায়। এর আগে প্রথম দফার হামলায় নিহত হন সাবেক সর্বোচ্চ নেতা আলী খামেনি। সেই হামলায় গুরুতর আহত হন মোজতবা খামেনি। ইরানি কর্মকর্তারা জানিয়েছেন, আহত হওয়া সত্ত্বেও তিনি ইসলামী প্রজাতন্ত্রের নেতৃত্ব দিয়ে যাচ্ছেন।",
-        "details_en": "On January 2, 2027, the U.S. and Israel launched renewed strikes on Tehran and Mashhad. Previously, the first blitz of strikes killed former Supreme Leader Ali Khamenei and severely wounded Mojtaba Khamenei. Iranian officials stated that despite his wounds, he has continued to play an active role in leadership.",
-        "hook_bn": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় সর্বোচ্চ নেতা নিখোঁজ",
-        "kicker_bn": "সতর্কতা",
-        "beats_bn": [
-          "হামলা",
-          "ইরান",
-          "সর্বোচ্চ নেতা"
-        ],
-        "share_value": false,
-        "question_bn": null
-      },
-      "desk_importance": 6.0,
-      "outlet_count": 4,
-      "trending": true,
-      "social_appeal": 6.0,
-      "fact_check": {
-        "status": "passed",
-        "checked_at": "2027-01-02T04:02:02.993119+00:00"
-      }
-    },
-    {
-      "story_id": "a4b3f8bd-a6ed-5dbd-9883-f68bd296428c",
-      "primary_category": "sports_fitness",
-      "interest_categories": [
-        "sports_fitness",
-        "world_diplomacy"
-      ],
-      "region": "international",
-      "tags": [
-        "#Sports",
-        "#BangladeshCricket"
-      ],
-      "image_url": "https://media.prothomalo.com/prothomalo-bangla%2F2027-01-02%2F3ul7ztbg%2F146056-01-02.jpg?w=1200&auto=format%2Ccompress",
-      "image_caption": null,
-      "published_at": "2027-01-02T03:40:33+00:00",
-      "is_bcs_pro_selected": false,
-      "importance_score": 5.0,
-      "rank_score": 2.4497,
-      "sources": [
-        {
-          "name": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/football/m61p1me2ao",
-          "title": "‘মেসি, মেসি’ স্লোগান শুনে নতুন বছর শুরু রোনালদোর, টানা ১০৩ ম্যাচে গোলের পর থামল আল নাসরও",
-          "snippet": "‘মেসি, মেসি’ স্লোগান শুনে নতুন বছর শুরু রোনালদোর, টানা ১০৩ ম্যাচে গোলের পর থামল আল নাসরও"
-        }
-      ],
-      "daily_buzz": {
-        "title_bn": "আল হিলালের কাছে হেরে আল নাসরের নতুন বছর শুরু",
-        "title_en": "Al Nassr starts new year with defeat against Al Hilal",
-        "summary_bn": "সৌদি প্রো লিগে শিরোপা জয়ে প্রতিদ্বন্দ্বী আল হিলালের কাছে ১-০ গোলে হেরে নতুন বছর শুরু করেছে ক্রিস্টিয়ানো রোনালদোর দল আল নাসর।",
-        "summary_en": "Cristiano Ronaldo's Al Nassr started the new year with a 1-0 defeat against title rival Al Hilal in the Saudi Pro League.",
-        "why_it_matters_bn": null,
-        "why_it_matters_en": null,
-        "interest_categories": [
-          "sports_fitness",
-          "world_diplomacy"
-        ],
-        "read_time_seconds": 60,
-        "published_at": "2027-01-02T03:40:33+00:00",
-        "lead_bn": "সৌদি প্রো লিগে শিরোপা জয়ে প্রতিদ্বন্দ্বী আল হিলালের কাছে ১-০ গোলে হেরে নতুন বছর শুরু করেছে ক্রিস্টিয়ানো রোনালদোর দল আল নাসর।",
-        "lead_en": "Cristiano Ronaldo's Al Nassr started the new year with a 1-0 defeat against title rival Al Hilal in the Saudi Pro League.",
-        "bullets_bn": [
-          "ম্যাচের ৮১ মিনিটে বদলি হয়ে মাঠ ছাড়ার সময় আল হিলালের সমর্থকেরা রোনালদোকে লক্ষ্য করে মেসি স্লোগান দেন।",
-          "ক্যারিয়ারে ১ হাজার গোল করতে ক্রিস্টিয়ানো রোনালদোর আরও ৮ গোল প্রয়োজন।",
-          "এই হারের ফলে সৌদি আরবের শীর্ষ লিগে আল নাসরের টানা ১০৩ ম্যাচে গোল করার ধারায় ছেদ পড়ল।"
-        ],
-        "bullets_en": [
-          "Al Hilal supporters chanted Messi slogans towards Ronaldo as he left the field as a substitute in the 81st minute.",
-          "Cristiano Ronaldo needs 8 more goals to reach 1,000 career goals.",
-          "This defeat ended Al Nassr's scoring streak of 103 consecutive matches in the Saudi top-flight league."
+          "The Khatam al-Anbia central headquarters stated that the US and Israel continued past aggression by attacking various locations in Iran.",
+          "The secretariat of Iran's Supreme National Security Council warned of giving a memorable lesson to attackers and expanding the war beyond borders.",
+          "The Israeli military stated that initial attacks targeted military commanders, missile launchers, and air defense systems in Iran."
         ],
         "impact_bn": null,
         "impact_en": null,
         "details_bn": null,
         "details_en": null,
-        "hook_bn": "আল হিলালের কাছে হেরে আল নাসরের হার",
-        "kicker_bn": null,
+        "hook_bn": "চূড়ান্ত প্রতিশোধ শুরুর ঘোষণা ইরানের",
+        "kicker_bn": "সতর্কতা",
         "beats_bn": [
-          "আল নাসরের হার",
-          "আল হিলালের কাছে",
-          "১-০ গোলে"
+          "চূড়ান্ত প্রতিশোধ",
+          "ইরান",
+          "ঘোষণা"
         ],
-        "share_value": false,
+        "share_value": true,
         "question_bn": null
       },
       "desk_importance": 5.0,
-      "outlet_count": 1,
+      "outlet_count": 2,
       "trending": false,
-      "social_appeal": 6.0,
+      "social_appeal": 5.0,
       "fact_check": {
         "status": "passed",
-        "checked_at": "2027-01-02T04:02:02.993119+00:00"
+        "checked_at": "2027-01-02T05:02:35.958983+00:00"
       }
     }
   ]
